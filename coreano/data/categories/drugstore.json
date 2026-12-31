@@ -1,0 +1,2362 @@
+{
+  "default": {
+    "medication": {
+      "ar": {
+        "value": "دواء",
+        "romanization": "dawa'"
+      },
+      "az": {
+        "value": "Dərman"
+      },
+      "be": {
+        "value": "Лякарства"
+      },
+      "bg": {
+        "value": "Лекарство",
+        "romanization": "Lekarstvo"
+      },
+      "bn": {
+        "value": "ওষুধ",
+        "romanization": "oshudh"
+      },
+      "ca": {
+        "value": "Medicació",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Lék"
+      },
+      "da": {
+        "value": "Medicin"
+      },
+      "de": {
+        "value": "Medikament",
+        "article": "das"
+      },
+      "el": {
+        "value": "Φάρμακο",
+        "article": "το",
+        "romanization": "Farmako"
+      },
+      "en": {
+        "value": "Medication"
+      },
+      "es": {
+        "value": "Medicamento",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دارو",
+        "romanization": "daru"
+      },
+      "fi": {
+        "value": "Lääke"
+      },
+      "fil": {
+        "value": "Gamot"
+      },
+      "fr": {
+        "value": "Médicament",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cógas"
+      },
+      "ha": {
+        "value": "Magani"
+      },
+      "he": {
+        "value": "תרופה",
+        "romanization": "trufa"
+      },
+      "hi": {
+        "value": "दवा",
+        "romanization": "davā"
+      },
+      "hu": {
+        "value": "Gyógyszer"
+      },
+      "hr": {
+        "value": "Lijek"
+      },
+      "id": {
+        "value": "Obat"
+      },
+      "is": {
+        "value": "Lyf"
+      },
+      "it": {
+        "value": "Medicinale",
+        "article": "il"
+      },
+      "ja": {
+        "value": "薬",
+        "hiragana": "くすり",
+        "katakana": "クスリ",
+        "kanji": "薬",
+        "romanization": "kusuri"
+      },
+      "ko": {
+        "value": "약",
+        "romanization": "yak"
+      },
+      "lt": {
+        "value": "Vaistas"
+      },
+      "lv": {
+        "value": "Medikaments"
+      },
+      "mn": {
+        "value": "Эм",
+        "romanization": "Em"
+      },
+      "ms": {
+        "value": "Ubat-ubatan"
+      },
+      "nb": {
+        "value": "Medisin",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Medicijn",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Lekarstwo"
+      },
+      "pt-BR": {
+        "value": "Medicamento",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Medicamento",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Medicament"
+      },
+      "ru": {
+        "value": "Лекарство",
+        "romanization": "Lekarstvo"
+      },
+      "sk": {
+        "value": "Lieky"
+      },
+      "sl": {
+        "value": "Zdravilo"
+      },
+      "sq": {
+        "value": "Ilaç"
+      },
+      "sv": {
+        "value": "Läkemedel",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Dawa"
+      },
+      "th": {
+        "value": "ยารักษาโรค",
+        "romanization": "ya raksa rok"
+      },
+      "tr": {
+        "value": "İlaç"
+      },
+      "uk": {
+        "value": "Ліки",
+        "romanization": "Liky"
+      },
+      "ur": {
+        "value": "دوائی",
+        "romanization": "dawāī"
+      },
+      "uz": {
+        "value": "Dori"
+      },
+      "vi": {
+        "value": "Thuốc"
+      },
+      "zh": {
+        "value": "药物",
+        "romanization": "yàowù"
+      }
+    },
+    "aspirin": {
+      "ar": {
+        "value": "أسبرين",
+        "romanization": "asbirin"
+      },
+      "az": {
+        "value": "Aspirin"
+      },
+      "be": {
+        "value": "Аспірын"
+      },
+      "bg": {
+        "value": "Аспирин",
+        "romanization": "Aspirin"
+      },
+      "bn": {
+        "value": "অ্যাসপিরিন",
+        "romanization": "aspirin"
+      },
+      "ca": {
+        "value": "Aspirina",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Aspirin"
+      },
+      "da": {
+        "value": "Aspirin",
+        "article": "en"
+      },
+      "de": {
+        "value": "Aspirin",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ασπιρίνη",
+        "article": "η",
+        "romanization": "Aspirini"
+      },
+      "en": {
+        "value": "Aspirin"
+      },
+      "es": {
+        "value": "Aspirina",
+        "article": "la"
+      },
+      "fa": {
+        "value": "آسپرین",
+        "romanization": "aspirin"
+      },
+      "fi": {
+        "value": "Aspiriini"
+      },
+      "fil": {
+        "value": "Aspirin"
+      },
+      "fr": {
+        "value": "Aspirine",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Aspairín"
+      },
+      "ha": {
+        "value": "Aspirin"
+      },
+      "he": {
+        "value": "אספירין",
+        "romanization": "aspirin"
+      },
+      "hi": {
+        "value": "एस्पिरिन",
+        "romanization": "espirin"
+      },
+      "hu": {
+        "value": "Aszpirin"
+      },
+      "hr": {
+        "value": "Aspirin"
+      },
+      "id": {
+        "value": "Aspirin"
+      },
+      "is": {
+        "value": "Aspirín"
+      },
+      "it": {
+        "value": "Aspirina",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "アスピリン",
+        "hiragana": "あすぴりん",
+        "katakana": "アスピリン",
+        "romanization": "asupirin"
+      },
+      "ko": {
+        "value": "아스피린",
+        "romanization": "aseupirin"
+      },
+      "lt": {
+        "value": "Aspirinas"
+      },
+      "lv": {
+        "value": "Aspirīns"
+      },
+      "mn": {
+        "value": "Аспирин",
+        "romanization": "Aspirin"
+      },
+      "ms": {
+        "value": "Aspirin"
+      },
+      "nb": {
+        "value": "Aspirin",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Aspirine",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Aspiryna"
+      },
+      "pt-BR": {
+        "value": "Aspirina",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Aspirina",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Aspirină"
+      },
+      "ru": {
+        "value": "Аспирин",
+        "romanization": "Aspirin"
+      },
+      "sk": {
+        "value": "Aspirín"
+      },
+      "sl": {
+        "value": "Aspirin"
+      },
+      "sq": {
+        "value": "Aspirinë"
+      },
+      "sv": {
+        "value": "Aspirin",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Aspirini"
+      },
+      "th": {
+        "value": "แอสไพริน",
+        "romanization": "aetphairin"
+      },
+      "tr": {
+        "value": "Aspirin"
+      },
+      "uk": {
+        "value": "Аспірин",
+        "romanization": "Aspiryn"
+      },
+      "ur": {
+        "value": "ایسپرین",
+        "romanization": "espirīn"
+      },
+      "uz": {
+        "value": "Aspirin"
+      },
+      "vi": {
+        "value": "Aspirin"
+      },
+      "zh": {
+        "value": "阿司匹林",
+        "romanization": "āsīpǐlín"
+      }
+    },
+    "band_aid": {
+      "with_image": true,
+      "ar": {
+        "value": "ضمادة",
+        "romanization": "dimada"
+      },
+      "az": {
+        "value": "Plastır"
+      },
+      "be": {
+        "value": "Лейкапластыр"
+      },
+      "bg": {
+        "value": "Лейкопласт",
+        "romanization": "Leykoplast"
+      },
+      "bn": {
+        "value": "ব্যান্ডেজ",
+        "romanization": "banḍej"
+      },
+      "ca": {
+        "value": "Tireta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Náplast"
+      },
+      "da": {
+        "value": "Plaster",
+        "article": "et"
+      },
+      "de": {
+        "value": "Pflaster",
+        "article": "das"
+      },
+      "el": {
+        "value": "Λευκοπλάστης",
+        "article": "ο",
+        "romanization": "Lefkoplastis"
+      },
+      "en": {
+        "value": "Adhesive bandage"
+      },
+      "es": {
+        "value": "Tirita",
+        "article": "la"
+      },
+      "fa": {
+        "value": "چسب زخم",
+        "romanization": "chasb-e zakhm"
+      },
+      "fi": {
+        "value": "Laastari"
+      },
+      "fil": {
+        "value": "Band-aid"
+      },
+      "fr": {
+        "value": "Pansement",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bindealán"
+      },
+      "ha": {
+        "value": "Bandeji"
+      },
+      "he": {
+        "value": "פלסטר",
+        "romanization": "plaster"
+      },
+      "hi": {
+        "value": "बैंड-एड",
+        "romanization": "bainḍ-eḍ"
+      },
+      "hu": {
+        "value": "Sebtapasz"
+      },
+      "hr": {
+        "value": "Flaster"
+      },
+      "id": {
+        "value": "Plester"
+      },
+      "is": {
+        "value": "Plástur"
+      },
+      "it": {
+        "value": "Cerotto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "バンソウコウ",
+        "hiragana": "ばんそうこう",
+        "katakana": "バンソウコウ",
+        "kanji": "絆創膏",
+        "romanization": "bansōkō"
+      },
+      "ko": {
+        "value": "반창고",
+        "romanization": "banchanggo"
+      },
+      "lt": {
+        "value": "Pleistras"
+      },
+      "lv": {
+        "value": "Plāksteris"
+      },
+      "mn": {
+        "value": "Шархны наалт",
+        "romanization": "Sharkhny naalt"
+      },
+      "ms": {
+        "value": "Kain pembalut"
+      },
+      "nb": {
+        "value": "Plaster",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Pleister",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Plaster"
+      },
+      "pt-BR": {
+        "value": "Curativo adesivo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Penso rápido",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Plasture"
+      },
+      "ru": {
+        "value": "Пластырь",
+        "romanization": "Plastyr"
+      },
+      "sk": {
+        "value": "Náplasť"
+      },
+      "sl": {
+        "value": "Obliž"
+      },
+      "sq": {
+        "value": "Leukoplast"
+      },
+      "sv": {
+        "value": "Plåster",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Plasta"
+      },
+      "th": {
+        "value": "พลาสเตอร์ปิดแผล",
+        "romanization": "phlatsatoe pit phlae"
+      },
+      "tr": {
+        "value": "Yara bandı"
+      },
+      "uk": {
+        "value": "Пластир",
+        "romanization": "Plastyr"
+      },
+      "ur": {
+        "value": "بینڈ ایڈ",
+        "romanization": "bainḍ eḍ"
+      },
+      "uz": {
+        "value": "Leykoplastir"
+      },
+      "vi": {
+        "value": "Băng cá nhân"
+      },
+      "zh": {
+        "value": "创可贴",
+        "romanization": "chuāngkětiē"
+      }
+    },
+    "mask": {
+      "with_image": true,
+      "ar": {
+        "value": "كمامة",
+        "romanization": "kimama"
+      },
+      "az": {
+        "value": "Maska"
+      },
+      "be": {
+        "value": "Маска"
+      },
+      "bg": {
+        "value": "Маска",
+        "romanization": "Maska"
+      },
+      "bn": {
+        "value": "মাস্ক",
+        "romanization": "mask"
+      },
+      "ca": {
+        "value": "Mascareta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Rouška"
+      },
+      "da": {
+        "value": "Maske",
+        "article": "en"
+      },
+      "de": {
+        "value": "Maske",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μάσκα",
+        "article": "η",
+        "romanization": "Maska"
+      },
+      "en": {
+        "value": "Mask"
+      },
+      "es": {
+        "value": "Mascarilla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ماسک",
+        "romanization": "mask"
+      },
+      "fi": {
+        "value": "Maski"
+      },
+      "fil": {
+        "value": "Face mask"
+      },
+      "fr": {
+        "value": "Masque",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Masc"
+      },
+      "ha": {
+        "value": "Abin rufe fuska"
+      },
+      "he": {
+        "value": "מסכה",
+        "romanization": "masekha"
+      },
+      "hi": {
+        "value": "मास्क",
+        "romanization": "māsk"
+      },
+      "hu": {
+        "value": "Maszk"
+      },
+      "hr": {
+        "value": "Maska"
+      },
+      "id": {
+        "value": "Masker"
+      },
+      "is": {
+        "value": "Gríma"
+      },
+      "it": {
+        "value": "Mascherina",
+        "article": "la"
+      },
+      "ja": {
+        "value": "マスク",
+        "hiragana": "ますく",
+        "katakana": "マスク",
+        "romanization": "masuku"
+      },
+      "ko": {
+        "value": "마스크",
+        "romanization": "maseukeu"
+      },
+      "lt": {
+        "value": "Kaukė"
+      },
+      "lv": {
+        "value": "Maska"
+      },
+      "mn": {
+        "value": "Амны хаалт",
+        "romanization": "Amny khaalt"
+      },
+      "ms": {
+        "value": "Pelitup muka"
+      },
+      "nb": {
+        "value": "Maske",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Mondkapje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Maska"
+      },
+      "pt-BR": {
+        "value": "Máscara",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Máscara",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Mască"
+      },
+      "ru": {
+        "value": "Маска",
+        "romanization": "Maska"
+      },
+      "sk": {
+        "value": "Rúško"
+      },
+      "sl": {
+        "value": "Maska"
+      },
+      "sq": {
+        "value": "Maskë"
+      },
+      "sv": {
+        "value": "Munskydd",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Barakoa"
+      },
+      "th": {
+        "value": "หน้ากากอนามัย",
+        "romanization": "nakak anamai"
+      },
+      "tr": {
+        "value": "Maske"
+      },
+      "uk": {
+        "value": "Маска",
+        "romanization": "Maska"
+      },
+      "ur": {
+        "value": "ماسک",
+        "romanization": "māsk"
+      },
+      "uz": {
+        "value": "Niqob"
+      },
+      "vi": {
+        "value": "Khẩu trang"
+      },
+      "zh": {
+        "value": "口罩",
+        "romanization": "kǒuzhào"
+      }
+    },
+    "vitamins": {
+      "ar": {
+        "value": "فيتامينات",
+        "romanization": "fitaminat"
+      },
+      "az": {
+        "value": "Vitaminlər"
+      },
+      "be": {
+        "value": "Вітаміны"
+      },
+      "bg": {
+        "value": "Витамини",
+        "romanization": "Vitamini"
+      },
+      "bn": {
+        "value": "ভিটামিন",
+        "romanization": "bhiṭamin"
+      },
+      "ca": {
+        "value": "Vitamines",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Vitamíny"
+      },
+      "da": {
+        "value": "Vitaminer"
+      },
+      "de": {
+        "value": "Vitamine",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βιταμίνες",
+        "article": "οι",
+        "romanization": "Vitamines"
+      },
+      "en": {
+        "value": "Vitamins"
+      },
+      "es": {
+        "value": "Vitaminas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "ویتامین",
+        "romanization": "vitamin"
+      },
+      "fi": {
+        "value": "Vitamiinit"
+      },
+      "fil": {
+        "value": "Bitamina"
+      },
+      "fr": {
+        "value": "Vitamines",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Vitimíní"
+      },
+      "ha": {
+        "value": "Bitamin"
+      },
+      "he": {
+        "value": "ויטמינים",
+        "romanization": "vitaminim"
+      },
+      "hi": {
+        "value": "विटामिन",
+        "romanization": "viṭāmin"
+      },
+      "hu": {
+        "value": "Vitaminok"
+      },
+      "hr": {
+        "value": "Vitamini"
+      },
+      "id": {
+        "value": "Vitamin"
+      },
+      "is": {
+        "value": "Vítamín"
+      },
+      "it": {
+        "value": "Vitamine",
+        "article": "le"
+      },
+      "ja": {
+        "value": "ビタミン",
+        "hiragana": "びたみん",
+        "katakana": "ビタミン",
+        "romanization": "bitamin"
+      },
+      "ko": {
+        "value": "비타민",
+        "romanization": "bitamin"
+      },
+      "lt": {
+        "value": "Vitaminai"
+      },
+      "lv": {
+        "value": "Vitamīni"
+      },
+      "mn": {
+        "value": "Витамин",
+        "romanization": "Vitamin"
+      },
+      "ms": {
+        "value": "Vitamin"
+      },
+      "nb": {
+        "value": "Vitaminer"
+      },
+      "nl": {
+        "value": "Vitaminen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Witaminy"
+      },
+      "pt-BR": {
+        "value": "Vitaminas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Vitaminas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Vitamine"
+      },
+      "ru": {
+        "value": "Витамины",
+        "romanization": "Vitaminy"
+      },
+      "sk": {
+        "value": "Vitamíny"
+      },
+      "sl": {
+        "value": "Vitamini"
+      },
+      "sq": {
+        "value": "Vitamina"
+      },
+      "sv": {
+        "value": "Vitaminer"
+      },
+      "sw": {
+        "value": "Vitamini"
+      },
+      "th": {
+        "value": "วิตามิน",
+        "romanization": "witamin"
+      },
+      "tr": {
+        "value": "Vitamin"
+      },
+      "uk": {
+        "value": "Вітаміни",
+        "romanization": "Vitaminy"
+      },
+      "ur": {
+        "value": "وٹامنز",
+        "romanization": "viṭāminz"
+      },
+      "uz": {
+        "value": "Vitaminlar"
+      },
+      "vi": {
+        "value": "Vitamin"
+      },
+      "zh": {
+        "value": "维生素",
+        "romanization": "wéishēngsù"
+      }
+    },
+    "tablet": {
+      "with_image": true,
+      "ar": {
+        "value": "قرص",
+        "romanization": "qurs"
+      },
+      "az": {
+        "value": "Həb"
+      },
+      "be": {
+        "value": "Таблетка"
+      },
+      "bg": {
+        "value": "Таблетка",
+        "romanization": "Tabletka"
+      },
+      "bn": {
+        "value": "ট্যাবলেট",
+        "romanization": "ṭableṭ"
+      },
+      "ca": {
+        "value": "Pastilla",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Tableta"
+      },
+      "da": {
+        "value": "Pille",
+        "article": "en"
+      },
+      "de": {
+        "value": "Tablette",
+        "article": "die"
+      },
+      "el": {
+        "value": "Χάπι",
+        "article": "το",
+        "romanization": "Chapi"
+      },
+      "en": {
+        "value": "Tablet"
+      },
+      "es": {
+        "value": "Pastilla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "قرص",
+        "romanization": "ghors"
+      },
+      "fi": {
+        "value": "Tabletti"
+      },
+      "fil": {
+        "value": "Tableta"
+      },
+      "fr": {
+        "value": "Comprimé",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Táibléad"
+      },
+      "ha": {
+        "value": "Kwaya"
+      },
+      "he": {
+        "value": "כדור",
+        "romanization": "kadur"
+      },
+      "hi": {
+        "value": "गोली",
+        "romanization": "golī"
+      },
+      "hu": {
+        "value": "Tabletta"
+      },
+      "hr": {
+        "value": "Tableta"
+      },
+      "id": {
+        "value": "Pil"
+      },
+      "is": {
+        "value": "Tafla"
+      },
+      "it": {
+        "value": "Compressa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "錠剤",
+        "hiragana": "じょうざい",
+        "katakana": "ジョウザイ",
+        "kanji": "錠剤",
+        "romanization": "jōzai"
+      },
+      "ko": {
+        "value": "알약",
+        "romanization": "allyak"
+      },
+      "lt": {
+        "value": "Tabletė"
+      },
+      "lv": {
+        "value": "Tablete"
+      },
+      "mn": {
+        "value": "Шахмал эм",
+        "romanization": "Shakhmal em"
+      },
+      "ms": {
+        "value": "Tablet"
+      },
+      "nb": {
+        "value": "Pille",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Tablet",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Tabletka"
+      },
+      "pt-BR": {
+        "value": "Comprimido",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Comprimido",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Comprimat"
+      },
+      "ru": {
+        "value": "Таблетка",
+        "romanization": "Tabletka"
+      },
+      "sk": {
+        "value": "Tableta"
+      },
+      "sl": {
+        "value": "Tableta"
+      },
+      "sq": {
+        "value": "Tabletë"
+      },
+      "sv": {
+        "value": "Tablett",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kidonge"
+      },
+      "th": {
+        "value": "ยาเม็ด",
+        "romanization": "ya met"
+      },
+      "tr": {
+        "value": "Hap"
+      },
+      "uk": {
+        "value": "Таблетка",
+        "romanization": "Tabletka"
+      },
+      "ur": {
+        "value": "گولی",
+        "romanization": "golī"
+      },
+      "uz": {
+        "value": "Tabletka"
+      },
+      "vi": {
+        "value": "Viên thuốc"
+      },
+      "zh": {
+        "value": "药片",
+        "romanization": "yàopiàn"
+      }
+    },
+    "capsule": {
+      "with_image": true,
+      "ar": {
+        "value": "كبسولة",
+        "romanization": "kabsula"
+      },
+      "az": {
+        "value": "Kapsul"
+      },
+      "be": {
+        "value": "Капсула"
+      },
+      "bg": {
+        "value": "Капсула",
+        "romanization": "Kapsula"
+      },
+      "bn": {
+        "value": "ক্যাপসুল",
+        "romanization": "kapsul"
+      },
+      "ca": {
+        "value": "Càpsula",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kapsle"
+      },
+      "da": {
+        "value": "Kapsel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kapsel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κάψουλα",
+        "article": "η",
+        "romanization": "Kapsoula"
+      },
+      "en": {
+        "value": "Capsule"
+      },
+      "es": {
+        "value": "Cápsula",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کپسول",
+        "romanization": "kapsul"
+      },
+      "fi": {
+        "value": "Kapseli"
+      },
+      "fil": {
+        "value": "Kapsula"
+      },
+      "fr": {
+        "value": "Gélule",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Capsúl"
+      },
+      "ha": {
+        "value": "Kapsula"
+      },
+      "he": {
+        "value": "קפסולה",
+        "romanization": "kapsula"
+      },
+      "hi": {
+        "value": "कैप्सूल",
+        "romanization": "kaipsūl"
+      },
+      "hu": {
+        "value": "Kapszula"
+      },
+      "hr": {
+        "value": "Kapsula"
+      },
+      "id": {
+        "value": "Kapsul"
+      },
+      "is": {
+        "value": "Hylki"
+      },
+      "it": {
+        "value": "Capsula",
+        "article": "la"
+      },
+      "ja": {
+        "value": "カプセル",
+        "hiragana": "かぷせる",
+        "katakana": "カプセル",
+        "romanization": "kapuseru"
+      },
+      "ko": {
+        "value": "캡슐",
+        "romanization": "kaepsyul"
+      },
+      "lt": {
+        "value": "Kapsulė"
+      },
+      "lv": {
+        "value": "Kapsula"
+      },
+      "mn": {
+        "value": "Капсул",
+        "romanization": "Kapsul"
+      },
+      "ms": {
+        "value": "Kapsul"
+      },
+      "nb": {
+        "value": "Kapsel",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Capsule",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kapsułka"
+      },
+      "pt-BR": {
+        "value": "Cápsula",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cápsula",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Capsulă"
+      },
+      "ru": {
+        "value": "Капсула",
+        "romanization": "Kapsula"
+      },
+      "sk": {
+        "value": "Kapsula"
+      },
+      "sl": {
+        "value": "Kapsula"
+      },
+      "sq": {
+        "value": "Kapsulë"
+      },
+      "sv": {
+        "value": "Kapsel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kapsula"
+      },
+      "th": {
+        "value": "แคปซูล",
+        "romanization": "khaepsun"
+      },
+      "tr": {
+        "value": "Kapsül"
+      },
+      "uk": {
+        "value": "Капсула",
+        "romanization": "Kapsula"
+      },
+      "ur": {
+        "value": "کیپسول",
+        "romanization": "kaipsūl"
+      },
+      "uz": {
+        "value": "Kapsula"
+      },
+      "vi": {
+        "value": "Viên nang"
+      },
+      "zh": {
+        "value": "胶囊",
+        "romanization": "jiāonáng"
+      }
+    },
+    "cough_syrup": {
+      "ar": {
+        "value": "شراب السعال",
+        "romanization": "sharab as-su'al"
+      },
+      "az": {
+        "value": "Öskürək siropu"
+      },
+      "be": {
+        "value": "Сіроп ад кашлю"
+      },
+      "bg": {
+        "value": "Сироп за кашлица",
+        "romanization": "Sirop za kashlitsa"
+      },
+      "bn": {
+        "value": "কফ সিরাপ",
+        "romanization": "koph sirap"
+      },
+      "ca": {
+        "value": "Xarop per a la tos",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sirup proti kašli"
+      },
+      "da": {
+        "value": "Hostesaft",
+        "article": "en"
+      },
+      "de": {
+        "value": "Hustensaft",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σιρόπι για τον βήχα",
+        "article": "το",
+        "romanization": "Siropi gia ton vicha"
+      },
+      "en": {
+        "value": "Cough syrup"
+      },
+      "es": {
+        "value": "Jarabe para la tos",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شربت سرفه",
+        "romanization": "sharbat-e sorfeh"
+      },
+      "fi": {
+        "value": "Yskänlääke"
+      },
+      "fil": {
+        "value": "Gamot sa ubo"
+      },
+      "fr": {
+        "value": "Sirop contre la toux",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Síoróip chasachta"
+      },
+      "ha": {
+        "value": "Maganin tari"
+      },
+      "he": {
+        "value": "סירופ שיעול",
+        "romanization": "sirop shi'ul"
+      },
+      "hi": {
+        "value": "खाँसी का सिरप",
+        "romanization": "khānsī kā sirap"
+      },
+      "hu": {
+        "value": "Köhögés elleni szirup"
+      },
+      "hr": {
+        "value": "Sirup protiv kašlja"
+      },
+      "id": {
+        "value": "Sirup obat batuk"
+      },
+      "is": {
+        "value": "Hóstasaft"
+      },
+      "it": {
+        "value": "Sciroppo per la tosse",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "咳止めシロップ",
+        "hiragana": "せきどめしろっぷ",
+        "katakana": "セキドメシロップ",
+        "kanji": "咳止めシロップ",
+        "romanization": "sekidomeshiroppu"
+      },
+      "ko": {
+        "value": "기침 시럽",
+        "romanization": "gichim sireop"
+      },
+      "lt": {
+        "value": "Kosulio sirupas"
+      },
+      "lv": {
+        "value": "Klepus sīrups"
+      },
+      "mn": {
+        "value": "Ханиалгын сироп",
+        "romanization": "Khanialgyn sirop"
+      },
+      "ms": {
+        "value": "Sirap batuk"
+      },
+      "nb": {
+        "value": "Hostesaft",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Hoestsiroop",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Syrop na kaszel"
+      },
+      "pt-BR": {
+        "value": "Xarope para tosse",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Xarope",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sirop de tuse"
+      },
+      "ru": {
+        "value": "Сироп от кашля",
+        "romanization": "Sirop ot kashlya"
+      },
+      "sk": {
+        "value": "Sirup proti kašľu"
+      },
+      "sl": {
+        "value": "Sirup proti kašlju"
+      },
+      "sq": {
+        "value": "Shurup për kollë"
+      },
+      "sv": {
+        "value": "Hostmedicin",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Dawa ya kikohozi"
+      },
+      "th": {
+        "value": "ยาแก้ไอ",
+        "romanization": "ya kae ai"
+      },
+      "tr": {
+        "value": "Öksürük şurubu"
+      },
+      "uk": {
+        "value": "Сироп від кашлю",
+        "romanization": "Syrop vid kashlyu"
+      },
+      "ur": {
+        "value": "کھانسی کا شربت",
+        "romanization": "khānsī kā sharbat"
+      },
+      "uz": {
+        "value": "Yo‘tal sharbati"
+      },
+      "vi": {
+        "value": "Siro ho"
+      },
+      "zh": {
+        "value": "止咳糖浆",
+        "romanization": "zhǐké tángjiāng"
+      }
+    },
+    "ointment": {
+      "with_image": true,
+      "ar": {
+        "value": "مرهم",
+        "romanization": "marham"
+      },
+      "az": {
+        "value": "Məlhəm"
+      },
+      "be": {
+        "value": "Мазь"
+      },
+      "bg": {
+        "value": "Мехлем",
+        "romanization": "Mehlem"
+      },
+      "bn": {
+        "value": "মলম",
+        "romanization": "molom"
+      },
+      "ca": {
+        "value": "Ungüent",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Mast"
+      },
+      "da": {
+        "value": "Salve",
+        "article": "en"
+      },
+      "de": {
+        "value": "Salbe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αλοιφή",
+        "article": "η",
+        "romanization": "Aloifi"
+      },
+      "en": {
+        "value": "Ointment"
+      },
+      "es": {
+        "value": "Pomada",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پماد",
+        "romanization": "pomad"
+      },
+      "fi": {
+        "value": "Voide"
+      },
+      "fil": {
+        "value": "Pamahid"
+      },
+      "fr": {
+        "value": "Pommade",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Ungadh"
+      },
+      "ha": {
+        "value": "Man shafawa"
+      },
+      "he": {
+        "value": "משחה",
+        "romanization": "mishkha"
+      },
+      "hi": {
+        "value": "मलहम",
+        "romanization": "malham"
+      },
+      "hu": {
+        "value": "Kenőcs"
+      },
+      "hr": {
+        "value": "Mast"
+      },
+      "id": {
+        "value": "Salep"
+      },
+      "is": {
+        "value": "Smyrsl"
+      },
+      "it": {
+        "value": "Pomata",
+        "article": "la"
+      },
+      "ja": {
+        "value": "軟膏",
+        "hiragana": "なんこう",
+        "katakana": "ナンコウ",
+        "kanji": "軟膏",
+        "romanization": "nankō"
+      },
+      "ko": {
+        "value": "연고",
+        "romanization": "yeongo"
+      },
+      "lt": {
+        "value": "Tepalas"
+      },
+      "lv": {
+        "value": "Ziede"
+      },
+      "mn": {
+        "value": "Тосон түрхэц",
+        "romanization": "Toson türkhets"
+      },
+      "ms": {
+        "value": "Salap"
+      },
+      "nb": {
+        "value": "Salve",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Zalf",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Maść"
+      },
+      "pt-BR": {
+        "value": "Pomada",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pomada",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Unguent"
+      },
+      "ru": {
+        "value": "Мазь",
+        "romanization": "Maz"
+      },
+      "sk": {
+        "value": "Masť"
+      },
+      "sl": {
+        "value": "Mazilo"
+      },
+      "sq": {
+        "value": "Pomadë"
+      },
+      "sv": {
+        "value": "Salva",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mafuta ya kupaka"
+      },
+      "th": {
+        "value": "ยาขี้ผึ้ง",
+        "romanization": "ya khi phueng"
+      },
+      "tr": {
+        "value": "Merhem"
+      },
+      "uk": {
+        "value": "Мазь",
+        "romanization": "Maz"
+      },
+      "ur": {
+        "value": "مرہم",
+        "romanization": "marham"
+      },
+      "uz": {
+        "value": "Malham"
+      },
+      "vi": {
+        "value": "Thuốc mỡ"
+      },
+      "zh": {
+        "value": "软膏",
+        "romanization": "ruǎngāo"
+      }
+    },
+    "nasal_spray": {
+      "with_image": true,
+      "ar": {
+        "value": "رذاذ الأنف",
+        "romanization": "radhadh al-anf"
+      },
+      "az": {
+        "value": "Burun spreyi"
+      },
+      "be": {
+        "value": "Спрэй для носа"
+      },
+      "bg": {
+        "value": "Назален спрей",
+        "romanization": "Nazalen sprey"
+      },
+      "bn": {
+        "value": "নাসাল স্প্রে",
+        "romanization": "nasal spre"
+      },
+      "ca": {
+        "value": "Esprai nasal",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Nosní sprej"
+      },
+      "da": {
+        "value": "Næsespray",
+        "article": "en"
+      },
+      "de": {
+        "value": "Nasenspray",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ρινικό σπρέι",
+        "article": "το",
+        "romanization": "Riniko sprei"
+      },
+      "en": {
+        "value": "Nasal spray"
+      },
+      "es": {
+        "value": "Espray nasal",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اسپری بینی",
+        "romanization": "espray-e bini"
+      },
+      "fi": {
+        "value": "Nenäsumute"
+      },
+      "fil": {
+        "value": "Spray sa ilong"
+      },
+      "fr": {
+        "value": "Spray nasal",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Sprae sróine"
+      },
+      "ha": {
+        "value": "Feshin hanci"
+      },
+      "he": {
+        "value": "ספריי אף",
+        "romanization": "sprey af"
+      },
+      "hi": {
+        "value": "नाक का स्प्रे",
+        "romanization": "nāk kā spre"
+      },
+      "hu": {
+        "value": "Orrspray"
+      },
+      "hr": {
+        "value": "Sprej za nos"
+      },
+      "id": {
+        "value": "Semprotan hidung"
+      },
+      "is": {
+        "value": "Nefúði"
+      },
+      "it": {
+        "value": "Spray nasale",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "点鼻薬",
+        "hiragana": "てんびやく",
+        "katakana": "テンビヤク",
+        "kanji": "点鼻薬",
+        "romanization": "tenbiyaku"
+      },
+      "ko": {
+        "value": "코 스프레이",
+        "romanization": "ko seupeurei"
+      },
+      "lt": {
+        "value": "Nosies purškalas"
+      },
+      "lv": {
+        "value": "Deguna aerosols"
+      },
+      "mn": {
+        "value": "Хамрын шүршигч",
+        "romanization": "Khamryn shürshigch"
+      },
+      "ms": {
+        "value": "Semburan hidung"
+      },
+      "nb": {
+        "value": "Nesespray",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Neusspray",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Spray do nosa"
+      },
+      "pt-BR": {
+        "value": "Spray nasal",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Spray nasal",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Spray nazal"
+      },
+      "ru": {
+        "value": "Назальный спрей",
+        "romanization": "Nazalnyy sprey"
+      },
+      "sk": {
+        "value": "Nosný sprej"
+      },
+      "sl": {
+        "value": "Pršilo za nos"
+      },
+      "sq": {
+        "value": "Spray për hundë"
+      },
+      "sv": {
+        "value": "Nässpray",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Dawa ya pua"
+      },
+      "th": {
+        "value": "ยาพ่นจมูก",
+        "romanization": "ya phon chamuk"
+      },
+      "tr": {
+        "value": "Burun spreyi"
+      },
+      "uk": {
+        "value": "Назальний спрей",
+        "romanization": "Nazalnyy sprey"
+      },
+      "ur": {
+        "value": "ناک کا اسپرے",
+        "romanization": "nāk kā ispre"
+      },
+      "uz": {
+        "value": "Burun spreyi"
+      },
+      "vi": {
+        "value": "Thuốc xịt mũi"
+      },
+      "zh": {
+        "value": "喷鼻剂",
+        "romanization": "pēnbíjì"
+      }
+    },
+    "alcohol_gel": {
+      "with_image": true,
+      "ar": {
+        "value": "هلام الكحول",
+        "romanization": "hulam al-kuhul"
+      },
+      "az": {
+        "value": "Spirt geli"
+      },
+      "be": {
+        "value": "Спіртавы гель"
+      },
+      "bg": {
+        "value": "Алкохолен гел",
+        "romanization": "Alkoholen gel"
+      },
+      "bn": {
+        "value": "অ্যালকোহল জেল",
+        "romanization": "alkohol jel"
+      },
+      "ca": {
+        "value": "Gel hidroalcohòlic",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Dezinfekční gel"
+      },
+      "da": {
+        "value": "Håndsprit",
+        "article": "en"
+      },
+      "de": {
+        "value": "Desinfektionsgel",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αντισηπτικό",
+        "article": "το",
+        "romanization": "Andisiptiko"
+      },
+      "en": {
+        "value": "Alcohol gel"
+      },
+      "es": {
+        "value": "Gel hidroalcohólico",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ژل ضدعفونی‌کننده",
+        "romanization": "zhel-e zedd-e ofuni-konandeh"
+      },
+      "fi": {
+        "value": "Käsidesi"
+      },
+      "fil": {
+        "value": "Alcohol gel"
+      },
+      "fr": {
+        "value": "Gel hydroalcoolique",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Glóthach alcóil"
+      },
+      "ha": {
+        "value": "Gel din barasa"
+      },
+      "he": {
+        "value": "אלכוג׳ל",
+        "romanization": "alkojel"
+      },
+      "hi": {
+        "value": "सैनिटाइज़र",
+        "romanization": "sainiṭāizar"
+      },
+      "hu": {
+        "value": "Fertőtlenítő gél"
+      },
+      "hr": {
+        "value": "Alkoholni gel"
+      },
+      "id": {
+        "value": "Hand sanitizer"
+      },
+      "is": {
+        "value": "Handspritt"
+      },
+      "it": {
+        "value": "Gel igienizzante",
+        "article": "il"
+      },
+      "ja": {
+        "value": "アルコールジェル",
+        "hiragana": "あるこーるじぇる",
+        "katakana": "アルコールジェル",
+        "romanization": "arukōrujeru"
+      },
+      "ko": {
+        "value": "손 소독제",
+        "romanization": "son sodokje"
+      },
+      "lt": {
+        "value": "Rankų dezinfekavimo gelis"
+      },
+      "lv": {
+        "value": "Alkohola gēls"
+      },
+      "mn": {
+        "value": "Гар ариутгагч гель",
+        "romanization": "Gar ariutgagch geli"
+      },
+      "ms": {
+        "value": "Gel alkohol"
+      },
+      "nb": {
+        "value": "Håndsprit",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Handgel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Żel antybakteryjny"
+      },
+      "pt-BR": {
+        "value": "Álcool em gel",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Gel desinfetante",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Gel dezinfectant"
+      },
+      "ru": {
+        "value": "Спиртовой гель",
+        "romanization": "Spirtovoy gel"
+      },
+      "sk": {
+        "value": "Alkoholový gél"
+      },
+      "sl": {
+        "value": "Razkužilo za roke"
+      },
+      "sq": {
+        "value": "Xhel alkooli"
+      },
+      "sv": {
+        "value": "Handsprit",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jeli ya kusafisha mikono"
+      },
+      "th": {
+        "value": "เจลแอลกอฮอล์",
+        "romanization": "chen aenkoho"
+      },
+      "tr": {
+        "value": "El dezenfektanı"
+      },
+      "uk": {
+        "value": "Антисептик для рук",
+        "romanization": "Antyseptyk dlya ruk"
+      },
+      "ur": {
+        "value": "الکحل جیل",
+        "romanization": "alkuhal jel"
+      },
+      "uz": {
+        "value": "Spirtli gel"
+      },
+      "vi": {
+        "value": "Gel cồn"
+      },
+      "zh": {
+        "value": "酒精凝胶",
+        "romanization": "jiǔjīng níngjiāo"
+      }
+    },
+    "anti_inflammatory": {
+      "ar": {
+        "value": "مضاد التهاب",
+        "romanization": "mudadd iltihab"
+      },
+      "az": {
+        "value": "İltihab əleyhinə dərman"
+      },
+      "be": {
+        "value": "Супрацьзапаленчыя"
+      },
+      "bg": {
+        "value": "Противовъзпалително",
+        "romanization": "Protivovazpalitelno"
+      },
+      "bn": {
+        "value": "অ্যান্টি-ইনফ্ল্যামেটরি",
+        "romanization": "anṭi-inphlameṭori"
+      },
+      "ca": {
+        "value": "Antiinflamatori"
+      },
+      "cs": {
+        "value": "Protizánětlivý lék"
+      },
+      "da": {
+        "value": "Betændelseshæmmende middel",
+        "article": "et"
+      },
+      "de": {
+        "value": "Entzündungshemmer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αντιφλεγμονώδες",
+        "romanization": "Andiflegmonodes"
+      },
+      "en": {
+        "value": "Anti-inflammatory"
+      },
+      "es": {
+        "value": "Antiinflamatorio"
+      },
+      "fa": {
+        "value": "ضد التهاب",
+        "romanization": "zedd-e eltehab"
+      },
+      "fi": {
+        "value": "Tulehduskipulääke"
+      },
+      "fil": {
+        "value": "Anti-inflammatory"
+      },
+      "fr": {
+        "value": "Anti-inflammatoire"
+      },
+      "ga": {
+        "value": "Frith-athlastach"
+      },
+      "ha": {
+        "value": "Maganin kumburi"
+      },
+      "he": {
+        "value": "נוגד דלקת",
+        "romanization": "noged daleket"
+      },
+      "hi": {
+        "value": "सूजनरोधी",
+        "romanization": "sūjanrodhī"
+      },
+      "hu": {
+        "value": "Gyulladáscsökkentő"
+      },
+      "hr": {
+        "value": "Protuupalni lijek"
+      },
+      "id": {
+        "value": "Antiinflamasi"
+      },
+      "is": {
+        "value": "Bólgueyðandi lyf"
+      },
+      "it": {
+        "value": "Antinfiammatorio"
+      },
+      "ja": {
+        "value": "抗炎症剤",
+        "hiragana": "こうえんしょうざい",
+        "katakana": "コウエンショウザイ",
+        "kanji": "抗炎症剤",
+        "romanization": "kōenshōzai"
+      },
+      "ko": {
+        "value": "항염증약",
+        "romanization": "hangnyeomjeungnyak"
+      },
+      "lt": {
+        "value": "Priešuždegiminis vaistas"
+      },
+      "lv": {
+        "value": "Pretiekaisuma līdzeklis"
+      },
+      "mn": {
+        "value": "Үрэвслийн эсрэг эм",
+        "romanization": "Ürevsliyn esreg em"
+      },
+      "ms": {
+        "value": "Antikeradangan"
+      },
+      "nb": {
+        "value": "Betennelsesdempende middel",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Ontstekingsremmer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lek przeciwzapalny"
+      },
+      "pt-BR": {
+        "value": "Anti-inflamatório"
+      },
+      "pt-PT": {
+        "value": "Anti-inflamatório"
+      },
+      "ro": {
+        "value": "Antiinflamator"
+      },
+      "ru": {
+        "value": "Противовоспалительное",
+        "romanization": "Protivovospalitelnoye"
+      },
+      "sk": {
+        "value": "Protizápalový liek"
+      },
+      "sl": {
+        "value": "Protivnetno zdravilo"
+      },
+      "sq": {
+        "value": "Antiinflamator"
+      },
+      "sv": {
+        "value": "Antiinflammatoriskt läkemedel",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Dawa ya uvimbe"
+      },
+      "th": {
+        "value": "ยาแก้อักเสบ",
+        "romanization": "ya kae aksep"
+      },
+      "tr": {
+        "value": "Antienflamatuar"
+      },
+      "uk": {
+        "value": "Протизапальний засіб",
+        "romanization": "Protyzapalnyy zasib"
+      },
+      "ur": {
+        "value": "اینٹی انفلیمیٹری",
+        "romanization": "ainṭī inflaimeṭrī"
+      },
+      "uz": {
+        "value": "Yallig‘lanishga qarshi"
+      },
+      "vi": {
+        "value": "Thuốc chống viêm"
+      },
+      "zh": {
+        "value": "消炎药",
+        "romanization": "xiāoyányào"
+      }
+    },
+    "serum": {
+      "ar": {
+        "value": "سيروم",
+        "romanization": "sirum"
+      },
+      "az": {
+        "value": "Serum"
+      },
+      "be": {
+        "value": "Сыроватка"
+      },
+      "bg": {
+        "value": "Серум",
+        "romanization": "Serum"
+      },
+      "bn": {
+        "value": "সিরাম",
+        "romanization": "siram"
+      },
+      "ca": {
+        "value": "Sèrum",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Fyziologický roztok"
+      },
+      "da": {
+        "value": "Saltvandsopløsning",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kochsalzlösung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ορός",
+        "article": "ο",
+        "romanization": "Oros"
+      },
+      "en": {
+        "value": "Saline solution"
+      },
+      "es": {
+        "value": "Suero fisiológico",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سرم",
+        "romanization": "serom"
+      },
+      "fi": {
+        "value": "Keittosuolaliuos"
+      },
+      "fil": {
+        "value": "Serum"
+      },
+      "fr": {
+        "value": "Sérum physiologique",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Séiream"
+      },
+      "ha": {
+        "value": "Sirum"
+      },
+      "he": {
+        "value": "סרום",
+        "romanization": "serum"
+      },
+      "hi": {
+        "value": "सीरम",
+        "romanization": "sīram"
+      },
+      "hu": {
+        "value": "Fiziológiás sóoldat"
+      },
+      "hr": {
+        "value": "Fiziološka otopina"
+      },
+      "id": {
+        "value": "Serum"
+      },
+      "is": {
+        "value": "Saltvatnslausn"
+      },
+      "it": {
+        "value": "Soluzione fisiologica",
+        "article": "la"
+      },
+      "ja": {
+        "value": "生理食塩水",
+        "hiragana": "せいりしょくえんすい",
+        "katakana": "セイリショクエンスイ",
+        "kanji": "生理食塩水",
+        "romanization": "seirishokuensui"
+      },
+      "ko": {
+        "value": "세럼",
+        "romanization": "sereom"
+      },
+      "lt": {
+        "value": "Fiziologinis tirpalas"
+      },
+      "lv": {
+        "value": "Fizioloģiskais šķīdums"
+      },
+      "mn": {
+        "value": "Физиологийн уусмал",
+        "romanization": "Fiziologiyn uusmal"
+      },
+      "ms": {
+        "value": "Serum"
+      },
+      "nb": {
+        "value": "Saltvannsløsning",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Fysiologisch zout",
+        "article": "het",
+        "word_with_article": "fysiologische zout"
+      },
+      "pl": {
+        "value": "Serum"
+      },
+      "pt-BR": {
+        "value": "Soro fisiológico",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Soro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ser fiziologic"
+      },
+      "ru": {
+        "value": "Сыворотка",
+        "romanization": "Syvorotka"
+      },
+      "sk": {
+        "value": "Fyziologický roztok"
+      },
+      "sl": {
+        "value": "Fiziološka raztopina"
+      },
+      "sq": {
+        "value": "Serum fiziologjik"
+      },
+      "sv": {
+        "value": "Koksaltlösning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Seramu"
+      },
+      "th": {
+        "value": "เซรั่ม",
+        "romanization": "seram"
+      },
+      "tr": {
+        "value": "Serum fizyolojik"
+      },
+      "uk": {
+        "value": "Сироватка",
+        "romanization": "Syrovatka"
+      },
+      "ur": {
+        "value": "سیرم",
+        "romanization": "sīram"
+      },
+      "uz": {
+        "value": "Serum"
+      },
+      "vi": {
+        "value": "Huyết thanh"
+      },
+      "zh": {
+        "value": "精华液",
+        "romanization": "jīnghuáyè"
+      }
+    }
+  }
+}

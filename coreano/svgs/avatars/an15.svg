@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <path d="m190 380c-26 30-44 64-50 104 34-14 58-40 72-74z" fill="#1f6f5c"/>
+  <path d="m206 392c-6 34-2 68 12 98 20-26 26-60 20-94z" fill="#17594a"/>
+  <path d="m250 246c-74-20-142-74-176-150 84 6 154 54 194 122z" fill="#2f9c7c"/>
+  <ellipse transform="rotate(35 244 304)" cx="244" cy="304" rx="68" ry="118" fill="#2f9c7c"/>
+  <ellipse transform="rotate(35 262 318)" cx="262" cy="318" rx="32" ry="74" fill="#d9f2e6"/>
+  <path d="m244 268c-66-6-124-32-160-76 74-8 136 14 176 52z" fill="#7fd6b4"/>
+  <circle cx="306" cy="196" r="58" fill="#2f9c7c"/>
+  <clipPath id="hd15">
+    <circle cx="306" cy="196" r="58"/>
+  </clipPath>
+  <g clip-path="url(#hd15)">
+    <ellipse transform="rotate(-20 322 250)" cx="322" cy="250" rx="52" ry="34" fill="#e8476a"/>
+    <ellipse transform="rotate(-20 330 236)" cx="330" cy="236" rx="30" ry="14" fill="#f2678a"/>
+  </g>
+  <path d="m356 184 130-30-128 50z" fill="#3a3253"/>
+  <ellipse cx="320" cy="184" rx="13" ry="15" fill="#2f271e"/>
+  <circle cx="325" cy="178" r="4.5" fill="#fff"/>
+</svg>

@@ -1,0 +1,1985 @@
+{
+  "default": {
+    "shoe_store": {
+      "ar": {
+        "value": "متجر أحذية",
+        "romanization": "matjar ahdhiya"
+      },
+      "az": {
+        "value": "Ayaqqabı mağazası"
+      },
+      "be": {
+        "value": "Крама абутку"
+      },
+      "bg": {
+        "value": "Магазин за обувки",
+        "romanization": "Magazin za obuvki"
+      },
+      "bn": {
+        "value": "জুতার দোকান",
+        "romanization": "jutar dokan"
+      },
+      "ca": {
+        "value": "Botiga de sabates",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Obchod s obuví"
+      },
+      "da": {
+        "value": "Skobutik",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schuhladen",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κατάστημα υποδημάτων",
+        "article": "το",
+        "romanization": "Katastima ypodimaton"
+      },
+      "en": {
+        "value": "Shoe store"
+      },
+      "es": {
+        "value": "Zapatería",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فروشگاه کفش",
+        "romanization": "forushgah-e kafsh"
+      },
+      "fi": {
+        "value": "Kenkäkauppa"
+      },
+      "fil": {
+        "value": "Tindahan ng sapatos"
+      },
+      "fr": {
+        "value": "Magasin de chaussures",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Siopa bróg"
+      },
+      "ha": {
+        "value": "Shagon takalma"
+      },
+      "he": {
+        "value": "חנות נעליים",
+        "romanization": "khanut na'alayim"
+      },
+      "hi": {
+        "value": "जूते की दुकान",
+        "romanization": "jūte kī dukān"
+      },
+      "hu": {
+        "value": "Cipőbolt"
+      },
+      "hr": {
+        "value": "Trgovina obućom"
+      },
+      "id": {
+        "value": "Toko sepatu"
+      },
+      "is": {
+        "value": "Skóbúð"
+      },
+      "it": {
+        "value": "Negozio di scarpe",
+        "article": "il"
+      },
+      "ja": {
+        "value": "靴屋",
+        "hiragana": "くつや",
+        "katakana": "クツヤ",
+        "kanji": "靴屋",
+        "romanization": "kutsuya"
+      },
+      "ko": {
+        "value": "신발 가게",
+        "romanization": "sinbal gage"
+      },
+      "lt": {
+        "value": "Batų parduotuvė"
+      },
+      "lv": {
+        "value": "Apavu veikals"
+      },
+      "mn": {
+        "value": "Гутлын дэлгүүр",
+        "romanization": "Gutlyn delgüür"
+      },
+      "ms": {
+        "value": "Kedai kasut"
+      },
+      "nb": {
+        "value": "Skobutikk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Schoenwinkel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sklep z butami"
+      },
+      "pt-BR": {
+        "value": "Loja de sapatos",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Sapataria",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Magazin de încălțăminte"
+      },
+      "ru": {
+        "value": "Магазин обуви",
+        "romanization": "Magazin obuvi"
+      },
+      "sk": {
+        "value": "Obchod s obuvou"
+      },
+      "sl": {
+        "value": "Trgovina s čevlji"
+      },
+      "sq": {
+        "value": "Dyqan këpucësh"
+      },
+      "sv": {
+        "value": "Skoaffär",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Duka la viatu"
+      },
+      "th": {
+        "value": "ร้านรองเท้า",
+        "romanization": "ran rongthao"
+      },
+      "tr": {
+        "value": "Ayakkabı mağazası"
+      },
+      "uk": {
+        "value": "Магазин взуття",
+        "romanization": "Mahazyn vzuttya"
+      },
+      "ur": {
+        "value": "جوتوں کی دکان",
+        "romanization": "jūton kī dukān"
+      },
+      "uz": {
+        "value": "Poyafzal do‘koni"
+      },
+      "vi": {
+        "value": "Cửa hàng giày"
+      },
+      "zh": {
+        "value": "鞋店",
+        "romanization": "xiédiàn"
+      }
+    },
+    "toy_store": {
+      "ar": {
+        "value": "متجر ألعاب",
+        "romanization": "matjar al'ab"
+      },
+      "az": {
+        "value": "Oyuncaq mağazası"
+      },
+      "be": {
+        "value": "Крама цацак"
+      },
+      "bg": {
+        "value": "Магазин за играчки",
+        "romanization": "Magazin za igrachki"
+      },
+      "bn": {
+        "value": "খেলনার দোকান",
+        "romanization": "khelnar dokan"
+      },
+      "ca": {
+        "value": "Botiga de joguines",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Hračkářství"
+      },
+      "da": {
+        "value": "Legetøjsbutik",
+        "article": "en"
+      },
+      "de": {
+        "value": "Spielwarengeschäft",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κατάστημα παιχνιδιών",
+        "article": "το",
+        "romanization": "Katastima paichnidion"
+      },
+      "en": {
+        "value": "Toy store"
+      },
+      "es": {
+        "value": "Tienda de juguetes",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فروشگاه اسباب‌بازی",
+        "romanization": "forushgah-e asbab-bazi"
+      },
+      "fi": {
+        "value": "Lelukauppa"
+      },
+      "fil": {
+        "value": "Tindahan ng laruan"
+      },
+      "fr": {
+        "value": "Magasin de jouets",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Siopa bréagán"
+      },
+      "ha": {
+        "value": "Shagon kayan wasa"
+      },
+      "he": {
+        "value": "חנות צעצועים",
+        "romanization": "khanut tsa'atsu'im"
+      },
+      "hi": {
+        "value": "खिलौनों की दुकान",
+        "romanization": "khilaunon kī dukān"
+      },
+      "hu": {
+        "value": "Játékbolt"
+      },
+      "hr": {
+        "value": "Trgovina igračaka"
+      },
+      "id": {
+        "value": "Toko mainan"
+      },
+      "is": {
+        "value": "Leikfangaverslun"
+      },
+      "it": {
+        "value": "Negozio di giocattoli",
+        "article": "il"
+      },
+      "ja": {
+        "value": "おもちゃ屋",
+        "hiragana": "おもちゃや",
+        "katakana": "オモチャヤ",
+        "kanji": "玩具屋",
+        "romanization": "omochaya"
+      },
+      "ko": {
+        "value": "장난감 가게",
+        "romanization": "jangnangam gage"
+      },
+      "lt": {
+        "value": "Žaislų parduotuvė"
+      },
+      "lv": {
+        "value": "Rotaļlietu veikals"
+      },
+      "mn": {
+        "value": "Тоглоомын дэлгүүр",
+        "romanization": "Togloomyn delgüür"
+      },
+      "ms": {
+        "value": "Kedai mainan"
+      },
+      "nb": {
+        "value": "Lekebutikk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Speelgoedwinkel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sklep z zabawkami"
+      },
+      "pt-BR": {
+        "value": "Loja de brinquedos",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Loja de brinquedos",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Magazin de jucării"
+      },
+      "ru": {
+        "value": "Магазин игрушек",
+        "romanization": "Magazin igrushek"
+      },
+      "sk": {
+        "value": "Obchod s hračkami"
+      },
+      "sl": {
+        "value": "Trgovina z igračami"
+      },
+      "sq": {
+        "value": "Dyqan lodrash"
+      },
+      "sv": {
+        "value": "Leksaksaffär",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Duka la vichezeo"
+      },
+      "th": {
+        "value": "ร้านของเล่น",
+        "romanization": "ran khong len"
+      },
+      "tr": {
+        "value": "Oyuncak mağazası"
+      },
+      "uk": {
+        "value": "Магазин іграшок",
+        "romanization": "Mahazyn ihrashok"
+      },
+      "ur": {
+        "value": "کھلونوں کی دکان",
+        "romanization": "khilaunon kī dukān"
+      },
+      "uz": {
+        "value": "O‘yinchoq do‘koni"
+      },
+      "vi": {
+        "value": "Cửa hàng đồ chơi"
+      },
+      "zh": {
+        "value": "玩具店",
+        "romanization": "wánjùdiàn"
+      }
+    },
+    "womens_clothing": {
+      "ar": {
+        "value": "ملابس نسائية",
+        "romanization": "malabis nisa'iyya"
+      },
+      "az": {
+        "value": "Qadın geyimləri"
+      },
+      "be": {
+        "value": "Жаночае адзенне"
+      },
+      "bg": {
+        "value": "Дамски дрехи",
+        "romanization": "Damski drehi"
+      },
+      "bn": {
+        "value": "নারীদের পোশাক",
+        "romanization": "narider poshak"
+      },
+      "ca": {
+        "value": "Roba de dona",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Dámské oblečení"
+      },
+      "da": {
+        "value": "Dametøj"
+      },
+      "de": {
+        "value": "Damenmode",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γυναικεία ρούχα",
+        "article": "τα",
+        "romanization": "Gynaikeia roucha"
+      },
+      "en": {
+        "value": "Women’s clothing"
+      },
+      "es": {
+        "value": "Ropa de mujer",
+        "article": "la"
+      },
+      "fa": {
+        "value": "لباس زنانه",
+        "romanization": "lebas-e zanane"
+      },
+      "fi": {
+        "value": "Naistenvaatteet"
+      },
+      "fil": {
+        "value": "Damit pambabae"
+      },
+      "fr": {
+        "value": "Vêtements pour femmes",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Éadaí do mhná"
+      },
+      "ha": {
+        "value": "Tufafin mata"
+      },
+      "he": {
+        "value": "בגדי נשים",
+        "romanization": "bigdei nashim"
+      },
+      "hi": {
+        "value": "महिला वस्त्र",
+        "romanization": "mahilā vastra"
+      },
+      "hu": {
+        "value": "Női ruházat"
+      },
+      "hr": {
+        "value": "Ženska odjeća"
+      },
+      "id": {
+        "value": "Pakaian wanita"
+      },
+      "is": {
+        "value": "Kvenfatnaður"
+      },
+      "it": {
+        "value": "Abbigliamento da donna",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "婦人服",
+        "hiragana": "ふじんふく",
+        "katakana": "フジンフク",
+        "kanji": "婦人服",
+        "romanization": "fujinfuku"
+      },
+      "ko": {
+        "value": "여성 의류",
+        "romanization": "yeoseong uiryu"
+      },
+      "lt": {
+        "value": "Moteriški drabužiai"
+      },
+      "lv": {
+        "value": "Sieviešu apģērbs"
+      },
+      "mn": {
+        "value": "Эмэгтэй хувцас",
+        "romanization": "Emegtey khuvtsas"
+      },
+      "ms": {
+        "value": "Pakaian wanita"
+      },
+      "nb": {
+        "value": "Dameklær"
+      },
+      "nl": {
+        "value": "Dameskleding",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Odzież damska"
+      },
+      "pt-BR": {
+        "value": "Roupa de mulher",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Roupa de senhora",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Îmbrăcăminte pentru femei"
+      },
+      "ru": {
+        "value": "Женская одежда",
+        "romanization": "Zhenskaya odezhda"
+      },
+      "sk": {
+        "value": "Dámske oblečenie"
+      },
+      "sl": {
+        "value": "Ženska oblačila"
+      },
+      "sq": {
+        "value": "Veshje për gra"
+      },
+      "sv": {
+        "value": "Damkläder"
+      },
+      "sw": {
+        "value": "Mavazi ya wanawake"
+      },
+      "th": {
+        "value": "เสื้อผ้าผู้หญิง",
+        "romanization": "suea pha phu ying"
+      },
+      "tr": {
+        "value": "Kadın giyim"
+      },
+      "uk": {
+        "value": "Жіночий одяг",
+        "romanization": "Zhinochyy odyah"
+      },
+      "ur": {
+        "value": "خواتین کے کپڑے",
+        "romanization": "khawātīn ke kapṛe"
+      },
+      "uz": {
+        "value": "Ayollar kiyimlari"
+      },
+      "vi": {
+        "value": "Quần áo nữ"
+      },
+      "zh": {
+        "value": "女装",
+        "romanization": "nǚzhuāng"
+      }
+    },
+    "mens_clothing": {
+      "ar": {
+        "value": "ملابس رجالية",
+        "romanization": "malabis rijaliyya"
+      },
+      "az": {
+        "value": "Kişi geyimləri"
+      },
+      "be": {
+        "value": "Мужчынскае адзенне"
+      },
+      "bg": {
+        "value": "Мъжки дрехи",
+        "romanization": "Mazhki drehi"
+      },
+      "bn": {
+        "value": "পুরুষদের পোশাক",
+        "romanization": "purushoder poshak"
+      },
+      "ca": {
+        "value": "Roba d’home",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Pánské oblečení"
+      },
+      "da": {
+        "value": "Herretøj"
+      },
+      "de": {
+        "value": "Herrenmode",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ανδρικά ρούχα",
+        "article": "τα",
+        "romanization": "Andrika roucha"
+      },
+      "en": {
+        "value": "Men’s clothing"
+      },
+      "es": {
+        "value": "Ropa de caballero",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پوشاک مردانه",
+        "romanization": "pushak-e mardane"
+      },
+      "fi": {
+        "value": "Miestenvaatteet"
+      },
+      "fil": {
+        "value": "Damit panlalaki"
+      },
+      "fr": {
+        "value": "Vêtements pour hommes",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Éadaí d’fhir"
+      },
+      "ha": {
+        "value": "Tufafin maza"
+      },
+      "he": {
+        "value": "בגדי גברים",
+        "romanization": "bigdei gvarim"
+      },
+      "hi": {
+        "value": "पुरुषों के कपड़े",
+        "romanization": "purushon ke kapṛe"
+      },
+      "hu": {
+        "value": "Férfi ruházat"
+      },
+      "hr": {
+        "value": "Muška odjeća"
+      },
+      "id": {
+        "value": "Pakaian pria"
+      },
+      "is": {
+        "value": "Karlmannsföt"
+      },
+      "it": {
+        "value": "Abbigliamento da uomo",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "紳士服",
+        "hiragana": "しんしふく",
+        "katakana": "シンシフク",
+        "kanji": "紳士服",
+        "romanization": "shinshifuku"
+      },
+      "ko": {
+        "value": "남성 의류",
+        "romanization": "namseong uiryu"
+      },
+      "lt": {
+        "value": "Vyriški drabužiai"
+      },
+      "lv": {
+        "value": "Vīriešu apģērbs"
+      },
+      "mn": {
+        "value": "Эрэгтэй хувцас",
+        "romanization": "Eregtey khuvtsas"
+      },
+      "ms": {
+        "value": "Pakaian lelaki"
+      },
+      "nb": {
+        "value": "Herreklær"
+      },
+      "nl": {
+        "value": "Herenkleding",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Odzież męska"
+      },
+      "pt-BR": {
+        "value": "Roupa de homem",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Roupa de homem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Îmbrăcăminte pentru bărbați"
+      },
+      "ru": {
+        "value": "Мужская одежда",
+        "romanization": "Muzhskaya odezhda"
+      },
+      "sk": {
+        "value": "Pánske oblečenie"
+      },
+      "sl": {
+        "value": "Moška oblačila"
+      },
+      "sq": {
+        "value": "Rroba burrash"
+      },
+      "sv": {
+        "value": "Herrkläder"
+      },
+      "sw": {
+        "value": "Nguo za wanaume"
+      },
+      "th": {
+        "value": "เสื้อผ้าผู้ชาย",
+        "romanization": "suea pha phu chai"
+      },
+      "tr": {
+        "value": "Erkek giyim"
+      },
+      "uk": {
+        "value": "Чоловічий одяг",
+        "romanization": "Cholovichyy odyah"
+      },
+      "ur": {
+        "value": "مردوں کے کپڑے",
+        "romanization": "mardon ke kapṛe"
+      },
+      "uz": {
+        "value": "Erkaklar kiyimlari"
+      },
+      "vi": {
+        "value": "Quần áo nam"
+      },
+      "zh": {
+        "value": "男装",
+        "romanization": "nánzhuāng"
+      }
+    },
+    "childrens_clothing": {
+      "ar": {
+        "value": "ملابس الأطفال",
+        "romanization": "malabis al-atfal"
+      },
+      "az": {
+        "value": "Uşaq geyimləri"
+      },
+      "be": {
+        "value": "Дзіцячае адзенне"
+      },
+      "bg": {
+        "value": "Детски дрехи",
+        "romanization": "Detski drehi"
+      },
+      "bn": {
+        "value": "শিশুদের পোশাক",
+        "romanization": "shishuder poshak"
+      },
+      "ca": {
+        "value": "Roba infantil",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Dětské oblečení"
+      },
+      "da": {
+        "value": "Børnetøj"
+      },
+      "de": {
+        "value": "Kinderkleidung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Παιδικά ρούχα",
+        "article": "τα",
+        "romanization": "Paidika roucha"
+      },
+      "en": {
+        "value": "Children’s clothing"
+      },
+      "es": {
+        "value": "Ropa de niños",
+        "article": "la"
+      },
+      "fa": {
+        "value": "لباس بچه‌گانه",
+        "romanization": "lebas-e bachegane"
+      },
+      "fi": {
+        "value": "Lastenvaatteet"
+      },
+      "fil": {
+        "value": "Damit pambata"
+      },
+      "fr": {
+        "value": "Vêtements pour enfants",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Éadaí do pháistí"
+      },
+      "ha": {
+        "value": "Tufafin yara"
+      },
+      "he": {
+        "value": "בגדי ילדים",
+        "romanization": "bigdei yeladim"
+      },
+      "hi": {
+        "value": "बच्चों के कपड़े",
+        "romanization": "bachchon ke kapṛe"
+      },
+      "hu": {
+        "value": "Gyermekruházat"
+      },
+      "hr": {
+        "value": "Dječja odjeća"
+      },
+      "id": {
+        "value": "Pakaian anak-anak"
+      },
+      "is": {
+        "value": "Barnaföt"
+      },
+      "it": {
+        "value": "Abbigliamento per bambini",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "子供服",
+        "hiragana": "こどもふく",
+        "katakana": "コドモフク",
+        "kanji": "子供服",
+        "romanization": "kodomofuku"
+      },
+      "ko": {
+        "value": "아동복",
+        "romanization": "adongbok"
+      },
+      "lt": {
+        "value": "Vaikiški drabužiai"
+      },
+      "lv": {
+        "value": "Bērnu apģērbs"
+      },
+      "mn": {
+        "value": "Хүүхдийн хувцас",
+        "romanization": "Khüükhdiyn khuvtsas"
+      },
+      "ms": {
+        "value": "Pakaian kanak-kanak"
+      },
+      "nb": {
+        "value": "Barneklær"
+      },
+      "nl": {
+        "value": "Kinderkleding",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ubranka dziecięce"
+      },
+      "pt-BR": {
+        "value": "Roupa infantil",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Roupa de criança",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Îmbrăcăminte pentru copii"
+      },
+      "ru": {
+        "value": "Детская одежда",
+        "romanization": "Detskaya odezhda"
+      },
+      "sk": {
+        "value": "Detské oblečenie"
+      },
+      "sl": {
+        "value": "Otroška oblačila"
+      },
+      "sq": {
+        "value": "Rroba fëmijësh"
+      },
+      "sv": {
+        "value": "Barnkläder"
+      },
+      "sw": {
+        "value": "Nguo za watoto"
+      },
+      "th": {
+        "value": "เสื้อผ้าเด็ก",
+        "romanization": "suea pha dek"
+      },
+      "tr": {
+        "value": "Çocuk giyim"
+      },
+      "uk": {
+        "value": "Дитячий одяг",
+        "romanization": "Dytyachyy odyah"
+      },
+      "ur": {
+        "value": "بچوں کے کپڑے",
+        "romanization": "bachchon ke kapṛe"
+      },
+      "uz": {
+        "value": "Bolalar kiyimlari"
+      },
+      "vi": {
+        "value": "Quần áo trẻ em"
+      },
+      "zh": {
+        "value": "童装",
+        "romanization": "tóngzhuāng"
+      }
+    },
+    "food_court": {
+      "ar": {
+        "value": "ساحة الطعام",
+        "romanization": "sahat at-ta'am"
+      },
+      "az": {
+        "value": "Yemək meydançası"
+      },
+      "be": {
+        "value": "Фудкорт"
+      },
+      "bg": {
+        "value": "Фуд корт",
+        "romanization": "Fud kort"
+      },
+      "bn": {
+        "value": "ফুড কোর্ট",
+        "romanization": "phuḍ korṭ"
+      },
+      "ca": {
+        "value": "Zona de restauració",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Jídelní zóna"
+      },
+      "da": {
+        "value": "Food court",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gastronomiebereich",
+        "article": "der"
+      },
+      "el": {
+        "value": "Χώρος εστίασης",
+        "article": "ο",
+        "romanization": "Choros estiasis"
+      },
+      "en": {
+        "value": "Food court"
+      },
+      "es": {
+        "value": "Zona de restauración",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فودکورت",
+        "romanization": "fudkort"
+      },
+      "fi": {
+        "value": "Food court"
+      },
+      "fil": {
+        "value": "Food court"
+      },
+      "fr": {
+        "value": "Aire de restauration",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Cúirt bhia"
+      },
+      "ha": {
+        "value": "Filin cin abinci"
+      },
+      "he": {
+        "value": "אזור אוכל",
+        "romanization": "ezor okhel"
+      },
+      "hi": {
+        "value": "फ़ूड कोर्ट",
+        "romanization": "fūḍ korṭ"
+      },
+      "hu": {
+        "value": "Ételudvar"
+      },
+      "hr": {
+        "value": "Food court"
+      },
+      "id": {
+        "value": "Pujasera"
+      },
+      "is": {
+        "value": "Mathöll"
+      },
+      "it": {
+        "value": "Zona ristoro",
+        "article": "la"
+      },
+      "ja": {
+        "value": "フードコート",
+        "hiragana": "ふーどこーと",
+        "katakana": "フードコート",
+        "romanization": "fūdokōto"
+      },
+      "ko": {
+        "value": "푸드 코트",
+        "romanization": "pudeu koteu"
+      },
+      "lt": {
+        "value": "Maisto aikštelė"
+      },
+      "lv": {
+        "value": "Ēdināšanas zona"
+      },
+      "mn": {
+        "value": "Хоолны талбай",
+        "romanization": "Khoolny talbay"
+      },
+      "ms": {
+        "value": "Medan selera"
+      },
+      "nb": {
+        "value": "Food court",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Foodcourt",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Strefa gastronomiczna"
+      },
+      "pt-BR": {
+        "value": "Praça de alimentação",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Zona de restauração",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Zonă de restaurante"
+      },
+      "ru": {
+        "value": "Фуд-корт",
+        "romanization": "Fud-kort"
+      },
+      "sk": {
+        "value": "Jedálenská zóna"
+      },
+      "sl": {
+        "value": "Prehrambno območje"
+      },
+      "sq": {
+        "value": "Zonë ushqimore"
+      },
+      "sv": {
+        "value": "Restaurangtorg",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Eneo la chakula"
+      },
+      "th": {
+        "value": "ศูนย์อาหาร",
+        "romanization": "sun ahan"
+      },
+      "tr": {
+        "value": "Yemek katı"
+      },
+      "uk": {
+        "value": "Фуд-корт",
+        "romanization": "Fud-kort"
+      },
+      "ur": {
+        "value": "فوڈ کورٹ",
+        "romanization": "fūḍ korṭ"
+      },
+      "uz": {
+        "value": "Oziq-ovqat maydoni"
+      },
+      "vi": {
+        "value": "Khu ăn uống"
+      },
+      "zh": {
+        "value": "美食广场",
+        "romanization": "měishí guǎngchǎng"
+      }
+    },
+    "fitting_room": {
+      "ar": {
+        "value": "غرفة تبديل الملابس",
+        "romanization": "ghurfat tabdil al-malabis"
+      },
+      "az": {
+        "value": "Geyinmə otağı"
+      },
+      "be": {
+        "value": "Прымерачная"
+      },
+      "bg": {
+        "value": "Пробна",
+        "romanization": "Probna"
+      },
+      "bn": {
+        "value": "ট্রায়াল রুম",
+        "romanization": "ṭrayal rum"
+      },
+      "ca": {
+        "value": "Provador",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Zkušební kabinka"
+      },
+      "da": {
+        "value": "Prøverum",
+        "article": "et"
+      },
+      "de": {
+        "value": "Umkleidekabine",
+        "article": "die"
+      },
+      "el": {
+        "value": "Δοκιμαστήριο",
+        "article": "το",
+        "romanization": "Dokimastirio"
+      },
+      "en": {
+        "value": "Fitting room"
+      },
+      "es": {
+        "value": "Probador",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اتاق پرو",
+        "romanization": "otagh-e poro"
+      },
+      "fi": {
+        "value": "Sovituskoppi"
+      },
+      "fil": {
+        "value": "Fitting room"
+      },
+      "fr": {
+        "value": "Cabines d’essayage",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Seomra gléasta"
+      },
+      "ha": {
+        "value": "Dakunan gwajin kaya"
+      },
+      "he": {
+        "value": "חדר מדידה",
+        "romanization": "khadar medida"
+      },
+      "hi": {
+        "value": "ट्रायल रूम",
+        "romanization": "ṭrāyal rūm"
+      },
+      "hu": {
+        "value": "Próbafülke"
+      },
+      "hr": {
+        "value": "Kabina za probu"
+      },
+      "id": {
+        "value": "Ruang ganti"
+      },
+      "is": {
+        "value": "Mátunarklefi"
+      },
+      "it": {
+        "value": "Camerini",
+        "article": "i"
+      },
+      "ja": {
+        "value": "試着室",
+        "hiragana": "しちゃくしつ",
+        "katakana": "シチャクシツ",
+        "kanji": "試着室",
+        "romanization": "shichakushitsu"
+      },
+      "ko": {
+        "value": "피팅 룸",
+        "romanization": "piting rum"
+      },
+      "lt": {
+        "value": "Matavimosi kabina"
+      },
+      "lv": {
+        "value": "Pielaikošanas kabīne"
+      },
+      "mn": {
+        "value": "Хувцас өмсөж үзэх өрөө",
+        "romanization": "Khuvtsas ömsöj üzekh öröö"
+      },
+      "ms": {
+        "value": "Bilik acu"
+      },
+      "nb": {
+        "value": "Prøverom",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Paskamer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przebieralnia"
+      },
+      "pt-BR": {
+        "value": "Provador",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Provadores",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Cabină de probă"
+      },
+      "ru": {
+        "value": "Примерочная",
+        "romanization": "Primerochnaya"
+      },
+      "sk": {
+        "value": "Skúšobná kabína"
+      },
+      "sl": {
+        "value": "Pomerjalnica"
+      },
+      "sq": {
+        "value": "Dhomë provash"
+      },
+      "sv": {
+        "value": "Provrum",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Chumba cha kujaribu nguo"
+      },
+      "th": {
+        "value": "ห้องลองเสื้อผ้า",
+        "romanization": "hong long suea pha"
+      },
+      "tr": {
+        "value": "Deneme kabini"
+      },
+      "uk": {
+        "value": "Примірювальна",
+        "romanization": "Prymiryuvalna"
+      },
+      "ur": {
+        "value": "فٹنگ روم",
+        "romanization": "fiṭing rūm"
+      },
+      "uz": {
+        "value": "Kiyim almashtirish xonasi"
+      },
+      "vi": {
+        "value": "Phòng thử đồ"
+      },
+      "zh": {
+        "value": "试衣间",
+        "romanization": "shìyījiān"
+      }
+    },
+    "escalator": {
+      "ar": {
+        "value": "سلم متحرك",
+        "romanization": "sullam mutaharrik"
+      },
+      "az": {
+        "value": "Eskalator"
+      },
+      "be": {
+        "value": "Эскалатар"
+      },
+      "bg": {
+        "value": "Ескалатор",
+        "romanization": "Eskalator"
+      },
+      "bn": {
+        "value": "এসক্যালেটর",
+        "romanization": "eskaleṭor"
+      },
+      "ca": {
+        "value": "Escales mecàniques",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Eskalátor"
+      },
+      "da": {
+        "value": "Rulletrappe",
+        "article": "en"
+      },
+      "de": {
+        "value": "Rolltreppe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κυλιόμενη σκάλα",
+        "article": "η",
+        "romanization": "Kyliomeni skala"
+      },
+      "en": {
+        "value": "Escalator"
+      },
+      "es": {
+        "value": "Escalera mecánica",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پله‌برقی",
+        "romanization": "pelle barghi"
+      },
+      "fi": {
+        "value": "Liukuportaat"
+      },
+      "fil": {
+        "value": "Escalator"
+      },
+      "fr": {
+        "value": "Escalator",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Staighre beo"
+      },
+      "ha": {
+        "value": "Matakala mai motsi"
+      },
+      "he": {
+        "value": "מדרגות נעות",
+        "romanization": "madregot na'ot"
+      },
+      "hi": {
+        "value": "चलती सीढ़ी",
+        "romanization": "chaltī sīṛhī"
+      },
+      "hu": {
+        "value": "Mozgólépcső"
+      },
+      "hr": {
+        "value": "Pokretne stepenice"
+      },
+      "id": {
+        "value": "Eskalator"
+      },
+      "is": {
+        "value": "Rúllustigi"
+      },
+      "it": {
+        "value": "Scala mobile",
+        "article": "la"
+      },
+      "ja": {
+        "value": "エスカレーター",
+        "hiragana": "えすかれーたー",
+        "katakana": "エスカレーター",
+        "romanization": "esukarētā"
+      },
+      "ko": {
+        "value": "에스컬레이터",
+        "romanization": "eseukeolleiteo"
+      },
+      "lt": {
+        "value": "Eskalatorius"
+      },
+      "lv": {
+        "value": "Eskalators"
+      },
+      "mn": {
+        "value": "Урсдаг шат",
+        "romanization": "Ursdag shat"
+      },
+      "ms": {
+        "value": "Tangga gerak"
+      },
+      "nb": {
+        "value": "Rulletrapp",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Roltrap",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ruchome schody"
+      },
+      "pt-BR": {
+        "value": "Escada rolante",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Escadas rolantes",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Scară rulantă"
+      },
+      "ru": {
+        "value": "Эскалатор",
+        "romanization": "Eskalator"
+      },
+      "sk": {
+        "value": "Eskalátor"
+      },
+      "sl": {
+        "value": "Tekoče stopnice"
+      },
+      "sq": {
+        "value": "Shkallë lëvizëse"
+      },
+      "sv": {
+        "value": "Rulltrappa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ngazi za mwendo"
+      },
+      "th": {
+        "value": "บันไดเลื่อน",
+        "romanization": "bandai luean"
+      },
+      "tr": {
+        "value": "Yürüyen merdiven"
+      },
+      "uk": {
+        "value": "Ескалатор",
+        "romanization": "Eskalator"
+      },
+      "ur": {
+        "value": "اسکیلیٹر",
+        "romanization": "iskaileṭar"
+      },
+      "uz": {
+        "value": "Eskalator"
+      },
+      "vi": {
+        "value": "Thang cuốn"
+      },
+      "zh": {
+        "value": "自动扶梯",
+        "romanization": "zìdòng fútī"
+      }
+    },
+    "electronics": {
+      "ar": {
+        "value": "إلكترونيات",
+        "romanization": "iliktruniyyat"
+      },
+      "az": {
+        "value": "Elektronika"
+      },
+      "be": {
+        "value": "Электроніка"
+      },
+      "bg": {
+        "value": "Електроника",
+        "romanization": "Elektronika"
+      },
+      "bn": {
+        "value": "ইলেকট্রনিক্স",
+        "romanization": "ilekṭroniks"
+      },
+      "ca": {
+        "value": "Electrònica",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Elektronika"
+      },
+      "da": {
+        "value": "Elektronik"
+      },
+      "de": {
+        "value": "Elektronik",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ηλεκτρονικά",
+        "article": "τα",
+        "romanization": "Ilektronika"
+      },
+      "en": {
+        "value": "Electronics"
+      },
+      "es": {
+        "value": "Electrónica",
+        "article": "la"
+      },
+      "fa": {
+        "value": "الکترونیک",
+        "romanization": "elektronik"
+      },
+      "fi": {
+        "value": "Elektroniikka"
+      },
+      "fil": {
+        "value": "Electronics"
+      },
+      "fr": {
+        "value": "Électronique",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Fearas leictreonach"
+      },
+      "ha": {
+        "value": "Kayan lantarki"
+      },
+      "he": {
+        "value": "אלקטרוניקה",
+        "romanization": "elektronika"
+      },
+      "hi": {
+        "value": "इलेक्ट्रॉनिक्स",
+        "romanization": "ilekṭroniks"
+      },
+      "hu": {
+        "value": "Elektronika"
+      },
+      "hr": {
+        "value": "Elektronika"
+      },
+      "id": {
+        "value": "Elektronik"
+      },
+      "is": {
+        "value": "Rafeindatæki"
+      },
+      "it": {
+        "value": "Elettronica",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "電子機器",
+        "hiragana": "でんしきき",
+        "katakana": "デンシキキ",
+        "kanji": "電子機器",
+        "romanization": "denshikiki"
+      },
+      "ko": {
+        "value": "전자 제품",
+        "romanization": "jeonja jepum"
+      },
+      "lt": {
+        "value": "Elektronika"
+      },
+      "lv": {
+        "value": "Elektronika"
+      },
+      "mn": {
+        "value": "Цахилгаан бараа",
+        "romanization": "Tsakhilgaan baraa"
+      },
+      "ms": {
+        "value": "Barangan elektronik"
+      },
+      "nb": {
+        "value": "Elektronikk"
+      },
+      "nl": {
+        "value": "Elektronica",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Elektronika użytkowa"
+      },
+      "pt-BR": {
+        "value": "Eletrônicos",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Eletrónica",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Electronice"
+      },
+      "ru": {
+        "value": "Электроника",
+        "romanization": "Elektronika"
+      },
+      "sk": {
+        "value": "Elektronika"
+      },
+      "sl": {
+        "value": "Elektronika"
+      },
+      "sq": {
+        "value": "Pajisje elektronike"
+      },
+      "sv": {
+        "value": "Elektronik"
+      },
+      "sw": {
+        "value": "Vifaa vya kielektroniki"
+      },
+      "th": {
+        "value": "อุปกรณ์อิเล็กทรอนิกส์",
+        "romanization": "upakon ilekthronik"
+      },
+      "tr": {
+        "value": "Elektronik"
+      },
+      "uk": {
+        "value": "Електроніка",
+        "romanization": "Elektronika"
+      },
+      "ur": {
+        "value": "الیکٹرانکس",
+        "romanization": "ilekṭrāniks"
+      },
+      "uz": {
+        "value": "Elektronika"
+      },
+      "vi": {
+        "value": "Thiết bị điện tử"
+      },
+      "zh": {
+        "value": "电子产品",
+        "romanization": "diànzǐ chǎnpǐn"
+      }
+    },
+    "books_and_magazines": {
+      "ar": {
+        "value": "كتب ومجلات",
+        "romanization": "kutub wa majallat"
+      },
+      "az": {
+        "value": "Kitablar və jurnallar"
+      },
+      "be": {
+        "value": "Кнігі і часопісы"
+      },
+      "bg": {
+        "value": "Книги и списания",
+        "romanization": "Knigi i spisaniya"
+      },
+      "bn": {
+        "value": "বই ও ম্যাগাজিন",
+        "romanization": "boi o magajin"
+      },
+      "ca": {
+        "value": "Llibres i revistes",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Knihy a časopisy"
+      },
+      "da": {
+        "value": "Bøger og blade"
+      },
+      "de": {
+        "value": "Bücher und Zeitschriften",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βιβλία και περιοδικά",
+        "article": "τα",
+        "romanization": "Vivlia kai periodika"
+      },
+      "en": {
+        "value": "Books and magazines"
+      },
+      "es": {
+        "value": "Libros y revistas",
+        "article": "los"
+      },
+      "fa": {
+        "value": "کتاب و مجلات",
+        "romanization": "ketab va majallat"
+      },
+      "fi": {
+        "value": "Kirjat ja lehdet"
+      },
+      "fil": {
+        "value": "Libro at magasin"
+      },
+      "fr": {
+        "value": "Livres et magazines",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Leabhair agus irisí"
+      },
+      "ha": {
+        "value": "Littattafai da mujallu"
+      },
+      "he": {
+        "value": "ספרים וכתבי עת",
+        "romanization": "sfarim vekitvei et"
+      },
+      "hi": {
+        "value": "किताबें और पत्रिकाएँ",
+        "romanization": "kitāben aur patrikāen"
+      },
+      "hu": {
+        "value": "Könyvek és magazinok"
+      },
+      "hr": {
+        "value": "Knjige i časopisi"
+      },
+      "id": {
+        "value": "Buku dan majalah"
+      },
+      "is": {
+        "value": "Bækur og tímarit"
+      },
+      "it": {
+        "value": "Libri e riviste",
+        "article": "i"
+      },
+      "ja": {
+        "value": "書籍・雑誌",
+        "hiragana": "しょせき・ざっし",
+        "katakana": "ショセキ・ザッシ",
+        "kanji": "書籍・雑誌",
+        "romanization": "shoseki zasshi"
+      },
+      "ko": {
+        "value": "책과 잡지",
+        "romanization": "chaekgwa japji"
+      },
+      "lt": {
+        "value": "Knygos ir žurnalai"
+      },
+      "lv": {
+        "value": "Grāmatas un žurnāli"
+      },
+      "mn": {
+        "value": "Ном, сэтгүүл",
+        "romanization": "Nom, setgüül"
+      },
+      "ms": {
+        "value": "Buku dan majalah"
+      },
+      "nb": {
+        "value": "Bøker og blader"
+      },
+      "nl": {
+        "value": "Boeken en tijdschriften",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Książki i czasopisma"
+      },
+      "pt-BR": {
+        "value": "Livros e revistas",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Livros e revistas",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Cărți și reviste"
+      },
+      "ru": {
+        "value": "Книги и журналы",
+        "romanization": "Knigi i zhurnaly"
+      },
+      "sk": {
+        "value": "Knihy a časopisy"
+      },
+      "sl": {
+        "value": "Knjige in revije"
+      },
+      "sq": {
+        "value": "Libra dhe revista"
+      },
+      "sv": {
+        "value": "Böcker och tidskrifter"
+      },
+      "sw": {
+        "value": "Vitabu na majarida"
+      },
+      "th": {
+        "value": "หนังสือและนิตยสาร",
+        "romanization": "nangsue lae nittayasan"
+      },
+      "tr": {
+        "value": "Kitaplar ve dergiler"
+      },
+      "uk": {
+        "value": "Книги та журнали",
+        "romanization": "Knyhy ta zhurnaly"
+      },
+      "ur": {
+        "value": "کتابیں اور رسالے",
+        "romanization": "kitābein aur risāle"
+      },
+      "uz": {
+        "value": "Kitoblar va jurnallar"
+      },
+      "vi": {
+        "value": "Sách và tạp chí"
+      },
+      "zh": {
+        "value": "书籍和杂志",
+        "romanization": "shūjí hé zázhì"
+      }
+    },
+    "accessories": {
+      "ar": {
+        "value": "إكسسوارات",
+        "romanization": "iksiswarat"
+      },
+      "az": {
+        "value": "Aksesuarlar"
+      },
+      "be": {
+        "value": "Аксэсуары"
+      },
+      "bg": {
+        "value": "Аксесоари",
+        "romanization": "Aksesoari"
+      },
+      "bn": {
+        "value": "আনুষঙ্গিক",
+        "romanization": "anushongik"
+      },
+      "ca": {
+        "value": "Accessoris",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Doplňky"
+      },
+      "da": {
+        "value": "Tilbehør"
+      },
+      "de": {
+        "value": "Accessoires",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αξεσουάρ",
+        "article": "τα",
+        "romanization": "Axesouar"
+      },
+      "en": {
+        "value": "Accessories"
+      },
+      "es": {
+        "value": "Accesorios",
+        "article": "los"
+      },
+      "fa": {
+        "value": "اکسسوری",
+        "romanization": "eksesuri"
+      },
+      "fi": {
+        "value": "Asusteet"
+      },
+      "fil": {
+        "value": "Aksesorya"
+      },
+      "fr": {
+        "value": "Accessoires",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Oiriúintí"
+      },
+      "ha": {
+        "value": "Kayan haɗi"
+      },
+      "he": {
+        "value": "אביזרים",
+        "romanization": "avizarim"
+      },
+      "hi": {
+        "value": "एक्सेसरीज़",
+        "romanization": "eksesarīz"
+      },
+      "hu": {
+        "value": "Kiegészítők"
+      },
+      "hr": {
+        "value": "Dodaci"
+      },
+      "id": {
+        "value": "Aksesori"
+      },
+      "is": {
+        "value": "Fylgihlutir"
+      },
+      "it": {
+        "value": "Accessori",
+        "article": "gli"
+      },
+      "ja": {
+        "value": "アクセサリー",
+        "hiragana": "あくせさりー",
+        "katakana": "アクセサリー",
+        "romanization": "akusesarī"
+      },
+      "ko": {
+        "value": "액세서리",
+        "romanization": "aekseseori"
+      },
+      "lt": {
+        "value": "Aksesuarai"
+      },
+      "lv": {
+        "value": "Aksesuāri"
+      },
+      "mn": {
+        "value": "Дагалдах хэрэгсэл",
+        "romanization": "Dagaldakh kheregsel"
+      },
+      "ms": {
+        "value": "Aksesori"
+      },
+      "nb": {
+        "value": "Tilbehør"
+      },
+      "nl": {
+        "value": "Accessoires",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Akcesoria"
+      },
+      "pt-BR": {
+        "value": "Acessórios",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Acessórios",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Accesorii"
+      },
+      "ru": {
+        "value": "Аксессуары",
+        "romanization": "Aksessuary"
+      },
+      "sk": {
+        "value": "Doplnky"
+      },
+      "sl": {
+        "value": "Dodatki"
+      },
+      "sq": {
+        "value": "Aksesorë"
+      },
+      "sv": {
+        "value": "Accessoarer"
+      },
+      "sw": {
+        "value": "Vifaa vya mapambo"
+      },
+      "th": {
+        "value": "แอ็กเซสซอรี่",
+        "romanization": "aeksetsori"
+      },
+      "tr": {
+        "value": "Aksesuarlar"
+      },
+      "uk": {
+        "value": "Аксесуари",
+        "romanization": "Aksesuary"
+      },
+      "ur": {
+        "value": "لوازمات",
+        "romanization": "lawāzmāt"
+      },
+      "uz": {
+        "value": "Aksessuarlar"
+      },
+      "vi": {
+        "value": "Phụ kiện"
+      },
+      "zh": {
+        "value": "配饰",
+        "romanization": "pèishì"
+      }
+    }
+  }
+}

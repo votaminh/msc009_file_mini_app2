@@ -1,0 +1,2152 @@
+{
+  "default": {
+    "open": {
+      "ar": {
+        "value": "مفتوح",
+        "romanization": "maftuh"
+      },
+      "az": {
+        "value": "Açıq"
+      },
+      "be": {
+        "value": "Адчынена"
+      },
+      "bg": {
+        "value": "Отворено",
+        "romanization": "Otvoreno"
+      },
+      "bn": {
+        "value": "খোলা",
+        "romanization": "khola"
+      },
+      "ca": {
+        "value": "Obert"
+      },
+      "cs": {
+        "value": "Otevřeno"
+      },
+      "da": {
+        "value": "Åbent"
+      },
+      "de": {
+        "value": "Offen"
+      },
+      "el": {
+        "value": "Ανοιχτό",
+        "romanization": "Anoichto"
+      },
+      "en": {
+        "value": "Open"
+      },
+      "es": {
+        "value": "Abierto"
+      },
+      "fa": {
+        "value": "باز",
+        "romanization": "baz"
+      },
+      "fi": {
+        "value": "Avoinna"
+      },
+      "fil": {
+        "value": "Bukas"
+      },
+      "fr": {
+        "value": "Ouvert"
+      },
+      "ga": {
+        "value": "Oscailte"
+      },
+      "ha": {
+        "value": "A buɗe"
+      },
+      "he": {
+        "value": "פתוח",
+        "romanization": "patuakh"
+      },
+      "hi": {
+        "value": "खुला",
+        "romanization": "khulā"
+      },
+      "hu": {
+        "value": "Nyitva"
+      },
+      "hr": {
+        "value": "Otvoreno"
+      },
+      "id": {
+        "value": "Buka"
+      },
+      "is": {
+        "value": "Opið"
+      },
+      "it": {
+        "value": "Aperto"
+      },
+      "ja": {
+        "value": "営業中",
+        "hiragana": "えいぎょうちゅう",
+        "katakana": "エイギョウチュウ",
+        "kanji": "営業中",
+        "romanization": "eigyōchū"
+      },
+      "ko": {
+        "value": "영업중",
+        "romanization": "yeongeopjung"
+      },
+      "lt": {
+        "value": "Atidaryta"
+      },
+      "lv": {
+        "value": "Atvērts"
+      },
+      "mn": {
+        "value": "Нээлттэй",
+        "romanization": "Neelttey"
+      },
+      "ms": {
+        "value": "Buka"
+      },
+      "nb": {
+        "value": "Åpen"
+      },
+      "nl": {
+        "value": "Open"
+      },
+      "pl": {
+        "value": "Otwarte"
+      },
+      "pt-BR": {
+        "value": "Aberto"
+      },
+      "pt-PT": {
+        "value": "Aberto"
+      },
+      "ro": {
+        "value": "Deschis"
+      },
+      "ru": {
+        "value": "Открыто",
+        "romanization": "Otkryto"
+      },
+      "sk": {
+        "value": "Otvorené"
+      },
+      "sl": {
+        "value": "Odprto"
+      },
+      "sq": {
+        "value": "Hapur"
+      },
+      "sv": {
+        "value": "Öppet"
+      },
+      "sw": {
+        "value": "Wazi"
+      },
+      "th": {
+        "value": "เปิด",
+        "romanization": "poet"
+      },
+      "tr": {
+        "value": "Açık"
+      },
+      "uk": {
+        "value": "Відчинено",
+        "romanization": "Vidchyneno"
+      },
+      "ur": {
+        "value": "کھلا",
+        "romanization": "khulā"
+      },
+      "uz": {
+        "value": "Ochiq"
+      },
+      "vi": {
+        "value": "Mở"
+      },
+      "zh": {
+        "value": "营业中",
+        "romanization": "yíngyè zhōng"
+      }
+    },
+    "closed": {
+      "ar": {
+        "value": "مغلق",
+        "romanization": "mughlaq"
+      },
+      "az": {
+        "value": "Bağlı"
+      },
+      "be": {
+        "value": "Зачынена"
+      },
+      "bg": {
+        "value": "Затворено",
+        "romanization": "Zatvoreno"
+      },
+      "bn": {
+        "value": "বন্ধ",
+        "romanization": "bondho"
+      },
+      "ca": {
+        "value": "Tancat"
+      },
+      "cs": {
+        "value": "Zavřeno"
+      },
+      "da": {
+        "value": "Lukket"
+      },
+      "de": {
+        "value": "Geschlossen"
+      },
+      "el": {
+        "value": "Κλειστό",
+        "romanization": "Kleisto"
+      },
+      "en": {
+        "value": "Closed"
+      },
+      "es": {
+        "value": "Cerrado"
+      },
+      "fa": {
+        "value": "بسته",
+        "romanization": "baste"
+      },
+      "fi": {
+        "value": "Suljettu"
+      },
+      "fil": {
+        "value": "Sarado"
+      },
+      "fr": {
+        "value": "Fermé"
+      },
+      "ga": {
+        "value": "Dúnta"
+      },
+      "ha": {
+        "value": "A rufe"
+      },
+      "he": {
+        "value": "סגור",
+        "romanization": "sagur"
+      },
+      "hi": {
+        "value": "बंद",
+        "romanization": "band"
+      },
+      "hu": {
+        "value": "Zárva"
+      },
+      "hr": {
+        "value": "Zatvoreno"
+      },
+      "id": {
+        "value": "Tutup"
+      },
+      "is": {
+        "value": "Lokað"
+      },
+      "it": {
+        "value": "Chiuso"
+      },
+      "ja": {
+        "value": "閉店",
+        "hiragana": "へいてん",
+        "katakana": "ヘイテン",
+        "kanji": "閉店",
+        "romanization": "heiten"
+      },
+      "ko": {
+        "value": "영업 종료",
+        "romanization": "yeongeop jongnyo"
+      },
+      "lt": {
+        "value": "Uždaryta"
+      },
+      "lv": {
+        "value": "Slēgts"
+      },
+      "mn": {
+        "value": "Хаалттай",
+        "romanization": "Khaalttay"
+      },
+      "ms": {
+        "value": "Tutup"
+      },
+      "nb": {
+        "value": "Lukket"
+      },
+      "nl": {
+        "value": "Gesloten"
+      },
+      "pl": {
+        "value": "Zamknięte"
+      },
+      "pt-BR": {
+        "value": "Fechado"
+      },
+      "pt-PT": {
+        "value": "Fechado"
+      },
+      "ro": {
+        "value": "Închis"
+      },
+      "ru": {
+        "value": "Закрыто",
+        "romanization": "Zakryto"
+      },
+      "sk": {
+        "value": "Zatvorené"
+      },
+      "sl": {
+        "value": "Zaprto"
+      },
+      "sq": {
+        "value": "Mbyllur"
+      },
+      "sv": {
+        "value": "Stängt"
+      },
+      "sw": {
+        "value": "Imefungwa"
+      },
+      "th": {
+        "value": "ปิด",
+        "romanization": "pit"
+      },
+      "tr": {
+        "value": "Kapalı"
+      },
+      "uk": {
+        "value": "Зачинено",
+        "romanization": "Zachyneno"
+      },
+      "ur": {
+        "value": "بند",
+        "romanization": "band"
+      },
+      "uz": {
+        "value": "Yopiq"
+      },
+      "vi": {
+        "value": "Đóng cửa"
+      },
+      "zh": {
+        "value": "休息中",
+        "romanization": "xiūxi zhōng"
+      }
+    },
+    "entrance": {
+      "ar": {
+        "value": "مدخل",
+        "romanization": "madkhal"
+      },
+      "az": {
+        "value": "Giriş"
+      },
+      "be": {
+        "value": "Уваход"
+      },
+      "bg": {
+        "value": "Вход",
+        "romanization": "Vhod"
+      },
+      "bn": {
+        "value": "প্রবেশদ্বার",
+        "romanization": "probeshodbar"
+      },
+      "ca": {
+        "value": "Entrada",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Vchod"
+      },
+      "da": {
+        "value": "Indgang",
+        "article": "en"
+      },
+      "de": {
+        "value": "Eingang",
+        "article": "der"
+      },
+      "el": {
+        "value": "Είσοδος",
+        "article": "η",
+        "romanization": "Eisodos"
+      },
+      "en": {
+        "value": "Entrance"
+      },
+      "es": {
+        "value": "Entrada",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ورود",
+        "romanization": "vorud"
+      },
+      "fi": {
+        "value": "Sisäänkäynti"
+      },
+      "fil": {
+        "value": "Pasukan"
+      },
+      "fr": {
+        "value": "Entrée",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Bealach isteach"
+      },
+      "ha": {
+        "value": "Shiga"
+      },
+      "he": {
+        "value": "כניסה",
+        "romanization": "knisa"
+      },
+      "hi": {
+        "value": "प्रवेश",
+        "romanization": "pravesh"
+      },
+      "hu": {
+        "value": "Bejárat"
+      },
+      "hr": {
+        "value": "Ulaz"
+      },
+      "id": {
+        "value": "Pintu masuk"
+      },
+      "is": {
+        "value": "Inngangur"
+      },
+      "it": {
+        "value": "Ingresso",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "入り口",
+        "hiragana": "いりぐち",
+        "katakana": "イリグチ",
+        "kanji": "入り口",
+        "romanization": "iriguchi"
+      },
+      "ko": {
+        "value": "입구",
+        "romanization": "ipgu"
+      },
+      "lt": {
+        "value": "Įėjimas"
+      },
+      "lv": {
+        "value": "Ieeja"
+      },
+      "mn": {
+        "value": "Орц",
+        "romanization": "Orts"
+      },
+      "ms": {
+        "value": "Pintu masuk"
+      },
+      "nb": {
+        "value": "Inngang",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Ingang",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wejście"
+      },
+      "pt-BR": {
+        "value": "Entrada",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Entrada",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Intrare"
+      },
+      "ru": {
+        "value": "Вход",
+        "romanization": "Vkhod"
+      },
+      "sk": {
+        "value": "Vstup"
+      },
+      "sl": {
+        "value": "Vhod"
+      },
+      "sq": {
+        "value": "Hyrje"
+      },
+      "sv": {
+        "value": "Ingång",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mlango wa kuingia"
+      },
+      "th": {
+        "value": "ทางเข้า",
+        "romanization": "thang khao"
+      },
+      "tr": {
+        "value": "Giriş"
+      },
+      "uk": {
+        "value": "Вхід",
+        "romanization": "Vkhid"
+      },
+      "ur": {
+        "value": "داخلہ",
+        "romanization": "dākhla"
+      },
+      "uz": {
+        "value": "Kirish"
+      },
+      "vi": {
+        "value": "Cổng vào"
+      },
+      "zh": {
+        "value": "入口",
+        "romanization": "rùkǒu"
+      }
+    },
+    "exit": {
+      "with_image": true,
+      "ar": {
+        "value": "مخرج",
+        "romanization": "makhraj"
+      },
+      "az": {
+        "value": "Çıxış"
+      },
+      "be": {
+        "value": "Выйсце"
+      },
+      "bg": {
+        "value": "Изход",
+        "romanization": "Izhod"
+      },
+      "bn": {
+        "value": "বাহির",
+        "romanization": "bahir"
+      },
+      "ca": {
+        "value": "Sortida",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Východ"
+      },
+      "da": {
+        "value": "Udgang",
+        "article": "en"
+      },
+      "de": {
+        "value": "Ausgang",
+        "article": "der"
+      },
+      "el": {
+        "value": "Έξοδος",
+        "article": "η",
+        "romanization": "Exodos"
+      },
+      "en": {
+        "value": "Exit"
+      },
+      "es": {
+        "value": "Salida",
+        "article": "la"
+      },
+      "fa": {
+        "value": "خروج",
+        "romanization": "khoruj"
+      },
+      "fi": {
+        "value": "Uloskäynti"
+      },
+      "fil": {
+        "value": "Labasan"
+      },
+      "fr": {
+        "value": "Sortie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Bealach amach"
+      },
+      "ha": {
+        "value": "Fita"
+      },
+      "he": {
+        "value": "יציאה",
+        "romanization": "yetsia"
+      },
+      "hi": {
+        "value": "निकास",
+        "romanization": "nikās"
+      },
+      "hu": {
+        "value": "Kijárat"
+      },
+      "hr": {
+        "value": "Izlaz"
+      },
+      "id": {
+        "value": "Keluar"
+      },
+      "is": {
+        "value": "Útgangur"
+      },
+      "it": {
+        "value": "Uscita",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "出口",
+        "hiragana": "でぐち",
+        "katakana": "デグチ",
+        "kanji": "出口",
+        "romanization": "deguchi"
+      },
+      "ko": {
+        "value": "출구",
+        "romanization": "chulgu"
+      },
+      "lt": {
+        "value": "Išėjimas"
+      },
+      "lv": {
+        "value": "Izeja"
+      },
+      "mn": {
+        "value": "Гарц",
+        "romanization": "Garts"
+      },
+      "ms": {
+        "value": "Keluar"
+      },
+      "nb": {
+        "value": "Utgang",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Uitgang",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wyjście"
+      },
+      "pt-BR": {
+        "value": "Saída",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Saída",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Ieșire"
+      },
+      "ru": {
+        "value": "Выход",
+        "romanization": "Vykhod"
+      },
+      "sk": {
+        "value": "Východ"
+      },
+      "sl": {
+        "value": "Izhod"
+      },
+      "sq": {
+        "value": "Dalje"
+      },
+      "sv": {
+        "value": "Utgång",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mlango wa kutoka"
+      },
+      "th": {
+        "value": "ทางออก",
+        "romanization": "thang ok"
+      },
+      "tr": {
+        "value": "Çıkış"
+      },
+      "uk": {
+        "value": "Вихід",
+        "romanization": "Vykhid"
+      },
+      "ur": {
+        "value": "خروج",
+        "romanization": "khurūj"
+      },
+      "uz": {
+        "value": "Chiqish"
+      },
+      "vi": {
+        "value": "Cổng ra"
+      },
+      "zh": {
+        "value": "出口",
+        "romanization": "chūkǒu"
+      }
+    },
+    "stop": {
+      "with_image": true,
+      "ar": {
+        "value": "توقف",
+        "romanization": "tawaqquf"
+      },
+      "az": {
+        "value": "Dayan"
+      },
+      "be": {
+        "value": "Стоп"
+      },
+      "bg": {
+        "value": "Стоп",
+        "romanization": "Stop"
+      },
+      "bn": {
+        "value": "থামুন",
+        "romanization": "thamun"
+      },
+      "ca": {
+        "value": "Parada",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Stop"
+      },
+      "da": {
+        "value": "Stop"
+      },
+      "de": {
+        "value": "Stop",
+        "article": "der"
+      },
+      "el": {
+        "value": "Στοπ",
+        "article": "το",
+        "romanization": "Stop"
+      },
+      "en": {
+        "value": "Stop"
+      },
+      "es": {
+        "value": "Stop",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ایست",
+        "romanization": "ist"
+      },
+      "fi": {
+        "value": "Stop"
+      },
+      "fil": {
+        "value": "Stop"
+      },
+      "fr": {
+        "value": "Stop",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Stop"
+      },
+      "ha": {
+        "value": "Tsaya"
+      },
+      "he": {
+        "value": "עצור",
+        "romanization": "atsur"
+      },
+      "hi": {
+        "value": "रुकें",
+        "romanization": "ruken"
+      },
+      "hu": {
+        "value": "Állj"
+      },
+      "hr": {
+        "value": "Stop"
+      },
+      "id": {
+        "value": "Stop"
+      },
+      "is": {
+        "value": "Stans"
+      },
+      "it": {
+        "value": "Stop",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "止まれ",
+        "hiragana": "とまれ",
+        "katakana": "トマレ",
+        "kanji": "止まれ",
+        "romanization": "tomare"
+      },
+      "ko": {
+        "value": "정지",
+        "romanization": "jeongji"
+      },
+      "lt": {
+        "value": "Stop"
+      },
+      "lv": {
+        "value": "Stop"
+      },
+      "mn": {
+        "value": "Зогс",
+        "romanization": "Zogs"
+      },
+      "ms": {
+        "value": "Berhenti"
+      },
+      "nb": {
+        "value": "Stopp"
+      },
+      "nl": {
+        "value": "Stop"
+      },
+      "pl": {
+        "value": "Stop"
+      },
+      "pt-BR": {
+        "value": "Pare"
+      },
+      "pt-PT": {
+        "value": "Stop",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Stop"
+      },
+      "ru": {
+        "value": "Стоп",
+        "romanization": "Stop"
+      },
+      "sk": {
+        "value": "Stop"
+      },
+      "sl": {
+        "value": "Stop"
+      },
+      "sq": {
+        "value": "Ndalo"
+      },
+      "sv": {
+        "value": "Stop"
+      },
+      "sw": {
+        "value": "Simama"
+      },
+      "th": {
+        "value": "หยุด",
+        "romanization": "yut"
+      },
+      "tr": {
+        "value": "Dur"
+      },
+      "uk": {
+        "value": "Стоп",
+        "romanization": "Stop"
+      },
+      "ur": {
+        "value": "رکیں",
+        "romanization": "rukein"
+      },
+      "uz": {
+        "value": "To‘xtash"
+      },
+      "vi": {
+        "value": "Dừng lại"
+      },
+      "zh": {
+        "value": "停",
+        "romanization": "tíng"
+      }
+    },
+    "washrooms": {
+      "with_image": true,
+      "ar": {
+        "value": "حمامات",
+        "romanization": "hammamat"
+      },
+      "az": {
+        "value": "Tualetlər"
+      },
+      "be": {
+        "value": "Туалеты"
+      },
+      "bg": {
+        "value": "Тоалетни",
+        "romanization": "Toaletni"
+      },
+      "bn": {
+        "value": "শৌচাগার",
+        "romanization": "shouchagar"
+      },
+      "ca": {
+        "value": "Lavabos",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Toalety"
+      },
+      "da": {
+        "value": "Toiletter"
+      },
+      "de": {
+        "value": "Toiletten",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τουαλέτες",
+        "article": "οι",
+        "romanization": "Toualetes"
+      },
+      "en": {
+        "value": "Washrooms"
+      },
+      "es": {
+        "value": "Aseos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "دستشویی‌ها",
+        "romanization": "dastshuyiha"
+      },
+      "fi": {
+        "value": "WC"
+      },
+      "fil": {
+        "value": "CR"
+      },
+      "fr": {
+        "value": "Toilettes",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Leithris"
+      },
+      "ha": {
+        "value": "Dakunan wanka"
+      },
+      "he": {
+        "value": "שירותים",
+        "romanization": "sherutim"
+      },
+      "hi": {
+        "value": "शौचालय",
+        "romanization": "shauchālay"
+      },
+      "hu": {
+        "value": "Mosdók"
+      },
+      "hr": {
+        "value": "Toaleti"
+      },
+      "id": {
+        "value": "Toilet"
+      },
+      "is": {
+        "value": "Snyrting"
+      },
+      "it": {
+        "value": "Servizi igienici",
+        "article": "i"
+      },
+      "ja": {
+        "value": "お手洗い",
+        "hiragana": "おてあらい",
+        "katakana": "オテアライ",
+        "kanji": "お手洗い",
+        "romanization": "otearai"
+      },
+      "ko": {
+        "value": "화장실",
+        "romanization": "hwajangsil"
+      },
+      "lt": {
+        "value": "Tualetai"
+      },
+      "lv": {
+        "value": "Tualetes"
+      },
+      "mn": {
+        "value": "Ариун цэврийн өрөө",
+        "romanization": "Ariun tsevriyn öröö"
+      },
+      "ms": {
+        "value": "Bilik air"
+      },
+      "nb": {
+        "value": "Toaletter"
+      },
+      "nl": {
+        "value": "Toiletten",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Toalety"
+      },
+      "pt-BR": {
+        "value": "Banheiros",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Casas de banho",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Toalete"
+      },
+      "ru": {
+        "value": "Туалет",
+        "romanization": "Tualet"
+      },
+      "sk": {
+        "value": "Toalety"
+      },
+      "sl": {
+        "value": "Stranišča"
+      },
+      "sq": {
+        "value": "Tualete"
+      },
+      "sv": {
+        "value": "Toaletter"
+      },
+      "sw": {
+        "value": "Vyoo"
+      },
+      "th": {
+        "value": "ห้องน้ำ",
+        "romanization": "hong nam"
+      },
+      "tr": {
+        "value": "Tuvaletler"
+      },
+      "uk": {
+        "value": "Туалети",
+        "romanization": "Tualety"
+      },
+      "ur": {
+        "value": "غسل خانے",
+        "romanization": "ghusal khāne"
+      },
+      "uz": {
+        "value": "Hojatxona"
+      },
+      "vi": {
+        "value": "Phòng vệ sinh"
+      },
+      "zh": {
+        "value": "洗手间",
+        "romanization": "xǐshǒujiān"
+      }
+    },
+    "cashier": {
+      "ar": {
+        "value": "نقطة الدفع",
+        "romanization": "nuqtat ad-daf'"
+      },
+      "az": {
+        "value": "Kassa"
+      },
+      "be": {
+        "value": "Касір"
+      },
+      "bg": {
+        "value": "Каса",
+        "romanization": "Kasa"
+      },
+      "bn": {
+        "value": "ক্যাশিয়ার",
+        "romanization": "kashiyar"
+      },
+      "ca": {
+        "value": "Caixa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Pokladna"
+      },
+      "da": {
+        "value": "Kasse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kasse",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ταμείο",
+        "article": "το",
+        "romanization": "Tameio"
+      },
+      "en": {
+        "value": "Cashier"
+      },
+      "es": {
+        "value": "Caja",
+        "article": "la"
+      },
+      "fa": {
+        "value": "صندوق",
+        "romanization": "sandugh"
+      },
+      "fi": {
+        "value": "Kassa"
+      },
+      "fil": {
+        "value": "Cashier"
+      },
+      "fr": {
+        "value": "Caisse",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Airgeadóir"
+      },
+      "ha": {
+        "value": "Mai karɓar kuɗi"
+      },
+      "he": {
+        "value": "קופה",
+        "romanization": "kupa"
+      },
+      "hi": {
+        "value": "कैशियर",
+        "romanization": "kaishiyar"
+      },
+      "hu": {
+        "value": "Pénztár"
+      },
+      "hr": {
+        "value": "Blagajna"
+      },
+      "id": {
+        "value": "Kasir"
+      },
+      "is": {
+        "value": "Afgreiðslukassi"
+      },
+      "it": {
+        "value": "Cassa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "レジ",
+        "hiragana": "れじ",
+        "katakana": "レジ",
+        "romanization": "reji"
+      },
+      "ko": {
+        "value": "계산대",
+        "romanization": "gyesandae"
+      },
+      "lt": {
+        "value": "Kasa"
+      },
+      "lv": {
+        "value": "Kase"
+      },
+      "mn": {
+        "value": "Касс",
+        "romanization": "Kass"
+      },
+      "ms": {
+        "value": "Juruwang"
+      },
+      "nb": {
+        "value": "Kasse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kassa",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kasa"
+      },
+      "pt-BR": {
+        "value": "Caixa",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Caixa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Casierie"
+      },
+      "ru": {
+        "value": "Касса",
+        "romanization": "Kassa"
+      },
+      "sk": {
+        "value": "Pokladňa"
+      },
+      "sl": {
+        "value": "Blagajna"
+      },
+      "sq": {
+        "value": "Arkë"
+      },
+      "sv": {
+        "value": "Kassa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sehemu ya malipo"
+      },
+      "th": {
+        "value": "จุดชำระเงิน",
+        "romanization": "chut chamra ngoen"
+      },
+      "tr": {
+        "value": "Kasa"
+      },
+      "uk": {
+        "value": "Каса",
+        "romanization": "Kasa"
+      },
+      "ur": {
+        "value": "کیشئر",
+        "romanization": "kaishiyar"
+      },
+      "uz": {
+        "value": "Kassa"
+      },
+      "vi": {
+        "value": "Thu ngân"
+      },
+      "zh": {
+        "value": "收银台",
+        "romanization": "shōuyíntái"
+      }
+    },
+    "elevators": {
+      "ar": {
+        "value": "مصاعد",
+        "romanization": "masa'id"
+      },
+      "az": {
+        "value": "Liftlər"
+      },
+      "be": {
+        "value": "Ліфты"
+      },
+      "bg": {
+        "value": "Асансьори",
+        "romanization": "Asansyori"
+      },
+      "bn": {
+        "value": "লিফট",
+        "romanization": "liphṭ"
+      },
+      "ca": {
+        "value": "Ascensors",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Výtahy"
+      },
+      "da": {
+        "value": "Elevatorer"
+      },
+      "de": {
+        "value": "Aufzug",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ανελκυστήρες",
+        "article": "οι",
+        "romanization": "Anelkystires"
+      },
+      "en": {
+        "value": "Elevators"
+      },
+      "es": {
+        "value": "Ascensores",
+        "article": "los"
+      },
+      "fa": {
+        "value": "آسانسورها",
+        "romanization": "asansorha"
+      },
+      "fi": {
+        "value": "Hissit"
+      },
+      "fil": {
+        "value": "Elevator"
+      },
+      "fr": {
+        "value": "Ascenseurs",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Ardaitheoirí"
+      },
+      "ha": {
+        "value": "Lif"
+      },
+      "he": {
+        "value": "מעליות",
+        "romanization": "ma'aliyot"
+      },
+      "hi": {
+        "value": "लिफ़्ट",
+        "romanization": "lifṭ"
+      },
+      "hu": {
+        "value": "Lift"
+      },
+      "hr": {
+        "value": "Dizala"
+      },
+      "id": {
+        "value": "Lift"
+      },
+      "is": {
+        "value": "Lyftur"
+      },
+      "it": {
+        "value": "Ascensori",
+        "article": "gli"
+      },
+      "ja": {
+        "value": "エレベーター",
+        "hiragana": "えれべーたー",
+        "katakana": "エレベーター",
+        "romanization": "erebētā"
+      },
+      "ko": {
+        "value": "엘리베이터",
+        "romanization": "ellibeiteo"
+      },
+      "lt": {
+        "value": "Liftai"
+      },
+      "lv": {
+        "value": "Lifti"
+      },
+      "mn": {
+        "value": "Цахилгаан шат",
+        "romanization": "Tsakhilgaan shat"
+      },
+      "ms": {
+        "value": "Lif"
+      },
+      "nb": {
+        "value": "Heis",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Liften",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Windy"
+      },
+      "pt-BR": {
+        "value": "Elevadores",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Elevadores",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Ascensoare"
+      },
+      "ru": {
+        "value": "Лифт",
+        "romanization": "Lift"
+      },
+      "sk": {
+        "value": "Výťahy"
+      },
+      "sl": {
+        "value": "Dvigala"
+      },
+      "sq": {
+        "value": "Ashensorë"
+      },
+      "sv": {
+        "value": "Hissar"
+      },
+      "sw": {
+        "value": "Lifti"
+      },
+      "th": {
+        "value": "ลิฟต์",
+        "romanization": "lip"
+      },
+      "tr": {
+        "value": "Asansör"
+      },
+      "uk": {
+        "value": "Ліфт",
+        "romanization": "Lift"
+      },
+      "ur": {
+        "value": "لفٹ",
+        "romanization": "lifṭ"
+      },
+      "uz": {
+        "value": "Liftlar"
+      },
+      "vi": {
+        "value": "Thang máy"
+      },
+      "zh": {
+        "value": "电梯",
+        "romanization": "diàntī"
+      }
+    },
+    "arrivals": {
+      "ar": {
+        "value": "وصول",
+        "romanization": "wusul"
+      },
+      "az": {
+        "value": "Gəlişlər"
+      },
+      "be": {
+        "value": "Прылёты"
+      },
+      "bg": {
+        "value": "Кацащи",
+        "romanization": "Katsashti"
+      },
+      "bn": {
+        "value": "আগমন",
+        "romanization": "agomon"
+      },
+      "ca": {
+        "value": "Arribades",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Přílety"
+      },
+      "da": {
+        "value": "Ankomster"
+      },
+      "de": {
+        "value": "Ankunft",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αφίξεις",
+        "article": "οι",
+        "romanization": "Afixeis"
+      },
+      "en": {
+        "value": "Arrivals"
+      },
+      "es": {
+        "value": "Llegadas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "پروازهای ورودی",
+        "romanization": "parvazha-ye vorudi"
+      },
+      "fi": {
+        "value": "Saapuvat"
+      },
+      "fil": {
+        "value": "Arrivals"
+      },
+      "fr": {
+        "value": "Arrivées",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Eitiltí isteach"
+      },
+      "ha": {
+        "value": "Masu zuwa"
+      },
+      "he": {
+        "value": "נחיתות",
+        "romanization": "nekhitot"
+      },
+      "hi": {
+        "value": "आगमन",
+        "romanization": "āgaman"
+      },
+      "hu": {
+        "value": "Érkezések"
+      },
+      "hr": {
+        "value": "Dolasci"
+      },
+      "id": {
+        "value": "Kedatangan"
+      },
+      "is": {
+        "value": "Komur"
+      },
+      "it": {
+        "value": "Arrivi",
+        "article": "gli"
+      },
+      "ja": {
+        "value": "到着",
+        "hiragana": "とうちゃく",
+        "katakana": "トウチャク",
+        "kanji": "到着",
+        "romanization": "tōchaku"
+      },
+      "ko": {
+        "value": "도착",
+        "romanization": "dochak"
+      },
+      "lt": {
+        "value": "Atvykimas"
+      },
+      "lv": {
+        "value": "Ielidošana"
+      },
+      "mn": {
+        "value": "Ирэх нислэг",
+        "romanization": "Irekh nisleg"
+      },
+      "ms": {
+        "value": "Ketibaan"
+      },
+      "nb": {
+        "value": "Ankomst",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Aankomst",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przyloty"
+      },
+      "pt-BR": {
+        "value": "Chegadas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Chegadas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Sosiri"
+      },
+      "ru": {
+        "value": "Прилёт",
+        "romanization": "Prilët"
+      },
+      "sk": {
+        "value": "Príchody"
+      },
+      "sl": {
+        "value": "Prihodi"
+      },
+      "sq": {
+        "value": "Mbërritjet"
+      },
+      "sv": {
+        "value": "Ankomster"
+      },
+      "sw": {
+        "value": "Kuwasili"
+      },
+      "th": {
+        "value": "ขาเข้า",
+        "romanization": "kha khao"
+      },
+      "tr": {
+        "value": "Geliş"
+      },
+      "uk": {
+        "value": "Прибуття",
+        "romanization": "Prybuttya"
+      },
+      "ur": {
+        "value": "آمد",
+        "romanization": "āmad"
+      },
+      "uz": {
+        "value": "Kelish"
+      },
+      "vi": {
+        "value": "Đến"
+      },
+      "zh": {
+        "value": "到达",
+        "romanization": "dàodá"
+      }
+    },
+    "departures": {
+      "ar": {
+        "value": "مغادرة",
+        "romanization": "mughadara"
+      },
+      "az": {
+        "value": "Gedişlər"
+      },
+      "be": {
+        "value": "Вылеты"
+      },
+      "bg": {
+        "value": "Излитащи",
+        "romanization": "Izlitashti"
+      },
+      "bn": {
+        "value": "প্রস্থান",
+        "romanization": "prosthan"
+      },
+      "ca": {
+        "value": "Sortides",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Odlety"
+      },
+      "da": {
+        "value": "Afgange"
+      },
+      "de": {
+        "value": "Abflug",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αναχωρήσεις",
+        "article": "οι",
+        "romanization": "Anachoriseis"
+      },
+      "en": {
+        "value": "Departures"
+      },
+      "es": {
+        "value": "Salidas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "پروازهای خروجی",
+        "romanization": "parvazha-ye khoruji"
+      },
+      "fi": {
+        "value": "Lähtevät"
+      },
+      "fil": {
+        "value": "Departures"
+      },
+      "fr": {
+        "value": "Départs",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Eitiltí amach"
+      },
+      "ha": {
+        "value": "Masu tafiya"
+      },
+      "he": {
+        "value": "המראות",
+        "romanization": "hamra'ot"
+      },
+      "hi": {
+        "value": "प्रस्थान",
+        "romanization": "prasthān"
+      },
+      "hu": {
+        "value": "Indulások"
+      },
+      "hr": {
+        "value": "Odlasci"
+      },
+      "id": {
+        "value": "Keberangkatan"
+      },
+      "is": {
+        "value": "Brottfarir"
+      },
+      "it": {
+        "value": "Partenze",
+        "article": "le"
+      },
+      "ja": {
+        "value": "出発",
+        "hiragana": "しゅっぱつ",
+        "katakana": "シュッパツ",
+        "kanji": "出発",
+        "romanization": "shuppatsu"
+      },
+      "ko": {
+        "value": "출발",
+        "romanization": "chulbal"
+      },
+      "lt": {
+        "value": "Išvykimas"
+      },
+      "lv": {
+        "value": "Izlidošana"
+      },
+      "mn": {
+        "value": "Явах нислэг",
+        "romanization": "Yavakh nisleg"
+      },
+      "ms": {
+        "value": "Pelepasan"
+      },
+      "nb": {
+        "value": "Avgang",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vertrek",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Odloty"
+      },
+      "pt-BR": {
+        "value": "Partidas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Partidas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Plecări"
+      },
+      "ru": {
+        "value": "Вылет",
+        "romanization": "Vylet"
+      },
+      "sk": {
+        "value": "Odchody"
+      },
+      "sl": {
+        "value": "Odhodi"
+      },
+      "sq": {
+        "value": "Nisjet"
+      },
+      "sv": {
+        "value": "Avgångar"
+      },
+      "sw": {
+        "value": "Kuondoka"
+      },
+      "th": {
+        "value": "ขาออก",
+        "romanization": "kha ok"
+      },
+      "tr": {
+        "value": "Gidiş"
+      },
+      "uk": {
+        "value": "Відправлення",
+        "romanization": "Vidpravlennya"
+      },
+      "ur": {
+        "value": "روانگی",
+        "romanization": "rawāngī"
+      },
+      "uz": {
+        "value": "Jo‘nash"
+      },
+      "vi": {
+        "value": "Khởi hành"
+      },
+      "zh": {
+        "value": "出发",
+        "romanization": "chūfā"
+      }
+    },
+    "food_court": {
+      "with_image": true,
+      "ar": {
+        "value": "ساحة الطعام",
+        "romanization": "sahat at-ta'am"
+      },
+      "az": {
+        "value": "Yemək meydançası"
+      },
+      "be": {
+        "value": "Фудкорт"
+      },
+      "bg": {
+        "value": "Фуд корт",
+        "romanization": "Fud kort"
+      },
+      "bn": {
+        "value": "ফুড কোর্ট",
+        "romanization": "phuḍ korṭ"
+      },
+      "ca": {
+        "value": "Zona de restauració",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Jídelní zóna"
+      },
+      "da": {
+        "value": "Food court",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gastronomiebereich",
+        "article": "der"
+      },
+      "el": {
+        "value": "Χώρος εστίασης",
+        "article": "ο",
+        "romanization": "Choros estiasis"
+      },
+      "en": {
+        "value": "Food court"
+      },
+      "es": {
+        "value": "Zona de restauración",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فودکورت",
+        "romanization": "fudkort"
+      },
+      "fi": {
+        "value": "Food court"
+      },
+      "fil": {
+        "value": "Food court"
+      },
+      "fr": {
+        "value": "Aire de restauration",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Cúirt bhia"
+      },
+      "ha": {
+        "value": "Filin cin abinci"
+      },
+      "he": {
+        "value": "אזור אוכל",
+        "romanization": "ezor okhel"
+      },
+      "hi": {
+        "value": "फ़ूड कोर्ट",
+        "romanization": "fūḍ korṭ"
+      },
+      "hu": {
+        "value": "Ételudvar"
+      },
+      "hr": {
+        "value": "Food court"
+      },
+      "id": {
+        "value": "Pujasera"
+      },
+      "is": {
+        "value": "Mathöll"
+      },
+      "it": {
+        "value": "Zona ristoro",
+        "article": "la"
+      },
+      "ja": {
+        "value": "フードコート",
+        "hiragana": "ふーどこーと",
+        "katakana": "フードコート",
+        "romanization": "fūdokōto"
+      },
+      "ko": {
+        "value": "푸드 코트",
+        "romanization": "pudeu koteu"
+      },
+      "lt": {
+        "value": "Maisto aikštelė"
+      },
+      "lv": {
+        "value": "Ēdināšanas zona"
+      },
+      "mn": {
+        "value": "Хоолны талбай",
+        "romanization": "Khoolny talbay"
+      },
+      "ms": {
+        "value": "Medan selera"
+      },
+      "nb": {
+        "value": "Food court",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Foodcourt",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Strefa gastronomiczna"
+      },
+      "pt-BR": {
+        "value": "Praça de alimentação",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Zona de restauração",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Zonă de restaurante"
+      },
+      "ru": {
+        "value": "Фуд-корт",
+        "romanization": "Fud-kort"
+      },
+      "sk": {
+        "value": "Jedálenská zóna"
+      },
+      "sl": {
+        "value": "Prehrambno območje"
+      },
+      "sq": {
+        "value": "Zonë ushqimore"
+      },
+      "sv": {
+        "value": "Restaurangtorg",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Eneo la chakula"
+      },
+      "th": {
+        "value": "ศูนย์อาหาร",
+        "romanization": "sun ahan"
+      },
+      "tr": {
+        "value": "Yemek katı"
+      },
+      "uk": {
+        "value": "Фуд-корт",
+        "romanization": "Fud-kort"
+      },
+      "ur": {
+        "value": "فوڈ کورٹ",
+        "romanization": "fūḍ korṭ"
+      },
+      "uz": {
+        "value": "Oziq-ovqat maydoni"
+      },
+      "vi": {
+        "value": "Khu ăn uống"
+      },
+      "zh": {
+        "value": "美食广场",
+        "romanization": "měishí guǎngchǎng"
+      }
+    },
+    "fitting_room": {
+      "with_image": true,
+      "ar": {
+        "value": "غرفة تبديل الملابس",
+        "romanization": "ghurfat tabdil al-malabis"
+      },
+      "az": {
+        "value": "Geyinmə otaqları"
+      },
+      "be": {
+        "value": "Прымерачныя"
+      },
+      "bg": {
+        "value": "Пробни",
+        "romanization": "Probni"
+      },
+      "bn": {
+        "value": "ট্রায়াল রুম",
+        "romanization": "ṭrayal rum"
+      },
+      "ca": {
+        "value": "Provadors",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Zkušební kabinky"
+      },
+      "da": {
+        "value": "Prøverum",
+        "article": "et"
+      },
+      "de": {
+        "value": "Umkleidekabine",
+        "article": "die"
+      },
+      "el": {
+        "value": "Δοκιμαστήρια",
+        "article": "τα",
+        "romanization": "Dokimastiria"
+      },
+      "en": {
+        "value": "Fitting rooms"
+      },
+      "es": {
+        "value": "Probadores",
+        "article": "los"
+      },
+      "fa": {
+        "value": "اتاق‌های پرو",
+        "romanization": "otaghha-ye poro"
+      },
+      "fi": {
+        "value": "Sovituskopit"
+      },
+      "fil": {
+        "value": "Fitting room"
+      },
+      "fr": {
+        "value": "Cabines d’essayage",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Seomraí gléasta"
+      },
+      "ha": {
+        "value": "Dakunan gwajin kaya"
+      },
+      "he": {
+        "value": "חדרי מדידה",
+        "romanization": "khadrei medida"
+      },
+      "hi": {
+        "value": "ट्रायल रूम",
+        "romanization": "ṭrāyal rūm"
+      },
+      "hu": {
+        "value": "Próbafülkék"
+      },
+      "hr": {
+        "value": "Kabine za probu"
+      },
+      "id": {
+        "value": "Ruang ganti"
+      },
+      "is": {
+        "value": "Mátunarklefar"
+      },
+      "it": {
+        "value": "Camerini",
+        "article": "i"
+      },
+      "ja": {
+        "value": "試着室",
+        "hiragana": "しちゃくしつ",
+        "katakana": "シチャクシツ",
+        "kanji": "試着室",
+        "romanization": "shichakushitsu"
+      },
+      "ko": {
+        "value": "피팅 룸",
+        "romanization": "piting rum"
+      },
+      "lt": {
+        "value": "Matavimosi kabinos"
+      },
+      "lv": {
+        "value": "Pielaikošanas kabīnes"
+      },
+      "mn": {
+        "value": "Хувцас өмсөж үзэх өрөө",
+        "romanization": "Khuvtsas ömsöj üzekh öröö"
+      },
+      "ms": {
+        "value": "Bilik acu"
+      },
+      "nb": {
+        "value": "Prøverom",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Paskamer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przebieralnie"
+      },
+      "pt-BR": {
+        "value": "Provadores",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Provadores",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Cabine de probă"
+      },
+      "ru": {
+        "value": "Примерочные",
+        "romanization": "Primerochnyye"
+      },
+      "sk": {
+        "value": "Skúšobné kabíny"
+      },
+      "sl": {
+        "value": "Pomerjalnice"
+      },
+      "sq": {
+        "value": "Dhoma provash"
+      },
+      "sv": {
+        "value": "Provrum",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Chumba cha kujaribu nguo"
+      },
+      "th": {
+        "value": "ห้องลองเสื้อผ้า",
+        "romanization": "hong long suea pha"
+      },
+      "tr": {
+        "value": "Deneme kabinleri"
+      },
+      "uk": {
+        "value": "Примірювальна",
+        "romanization": "Prymiryuvalna"
+      },
+      "ur": {
+        "value": "فٹنگ روم",
+        "romanization": "fiṭing rūm"
+      },
+      "uz": {
+        "value": "Kiyim almashtirish xonalari"
+      },
+      "vi": {
+        "value": "Phòng thử đồ"
+      },
+      "zh": {
+        "value": "试衣间",
+        "romanization": "shìyījiān"
+      }
+    }
+  }
+}

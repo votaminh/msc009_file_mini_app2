@@ -1,0 +1,2169 @@
+{
+  "default": {
+    "cake": {
+      "with_image": true,
+      "ar": {
+        "value": "كعكة",
+        "romanization": "ka'ka"
+      },
+      "az": {
+        "value": "Tort"
+      },
+      "be": {
+        "value": "Торт"
+      },
+      "bg": {
+        "value": "Торта",
+        "romanization": "Torta"
+      },
+      "bn": {
+        "value": "কেক",
+        "romanization": "kek"
+      },
+      "ca": {
+        "value": "Pastís",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Dort"
+      },
+      "da": {
+        "value": "Kage",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kuchen",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τούρτα",
+        "article": "η",
+        "romanization": "Tourta"
+      },
+      "en": {
+        "value": "Cake"
+      },
+      "es": {
+        "value": "Tarta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کیک",
+        "romanization": "keyk"
+      },
+      "fi": {
+        "value": "Kakku"
+      },
+      "fil": {
+        "value": "Keyk"
+      },
+      "fr": {
+        "value": "Gâteau",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cáca"
+      },
+      "ha": {
+        "value": "Kek"
+      },
+      "he": {
+        "value": "עוגה",
+        "romanization": "uga"
+      },
+      "hi": {
+        "value": "केक",
+        "romanization": "kek"
+      },
+      "hu": {
+        "value": "Torta"
+      },
+      "hr": {
+        "value": "Torta"
+      },
+      "id": {
+        "value": "Kue"
+      },
+      "is": {
+        "value": "Kaka"
+      },
+      "it": {
+        "value": "Torta",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ケーキ",
+        "hiragana": "けーき",
+        "katakana": "ケーキ",
+        "romanization": "kēki"
+      },
+      "ko": {
+        "value": "케이크",
+        "romanization": "keikeu"
+      },
+      "lt": {
+        "value": "Tortas"
+      },
+      "lv": {
+        "value": "Kūka"
+      },
+      "mn": {
+        "value": "Бялуу",
+        "romanization": "Byaluu"
+      },
+      "ms": {
+        "value": "Kek"
+      },
+      "nb": {
+        "value": "Kake",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Taart",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Tort"
+      },
+      "pt-BR": {
+        "value": "Bolo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Bolo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tort"
+      },
+      "ru": {
+        "value": "Торт",
+        "romanization": "Tort"
+      },
+      "sk": {
+        "value": "Torta"
+      },
+      "sl": {
+        "value": "Torta"
+      },
+      "sq": {
+        "value": "Tortë"
+      },
+      "sv": {
+        "value": "Tårta",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Keki"
+      },
+      "th": {
+        "value": "เค้ก",
+        "romanization": "khek"
+      },
+      "tr": {
+        "value": "Pasta"
+      },
+      "uk": {
+        "value": "Торт",
+        "romanization": "Tort"
+      },
+      "ur": {
+        "value": "کیک",
+        "romanization": "kek"
+      },
+      "uz": {
+        "value": "Tort"
+      },
+      "vi": {
+        "value": "Bánh kem"
+      },
+      "zh": {
+        "value": "蛋糕",
+        "romanization": "dàngāo"
+      }
+    },
+    "balloons": {
+      "with_image": true,
+      "ar": {
+        "value": "بالونات",
+        "romanization": "balunat"
+      },
+      "az": {
+        "value": "Şarlar"
+      },
+      "be": {
+        "value": "Паветраныя шары"
+      },
+      "bg": {
+        "value": "Балони",
+        "romanization": "Baloni"
+      },
+      "bn": {
+        "value": "বেলুন",
+        "romanization": "belun"
+      },
+      "ca": {
+        "value": "Globus",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Balónky"
+      },
+      "da": {
+        "value": "Balloner"
+      },
+      "de": {
+        "value": "Luftballons",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μπαλόνια",
+        "article": "τα",
+        "romanization": "Balonia"
+      },
+      "en": {
+        "value": "Balloons"
+      },
+      "es": {
+        "value": "Globos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "بادکنک‌ها",
+        "romanization": "badkonakha"
+      },
+      "fi": {
+        "value": "Ilmapallot"
+      },
+      "fil": {
+        "value": "Lobo"
+      },
+      "fr": {
+        "value": "Ballons",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Balúin"
+      },
+      "ha": {
+        "value": "Balan-balan"
+      },
+      "he": {
+        "value": "בלונים",
+        "romanization": "balonim"
+      },
+      "hi": {
+        "value": "गुब्बारे",
+        "romanization": "gubbāre"
+      },
+      "hu": {
+        "value": "Lufik"
+      },
+      "hr": {
+        "value": "Baloni"
+      },
+      "id": {
+        "value": "Balon"
+      },
+      "is": {
+        "value": "Blöðrur"
+      },
+      "it": {
+        "value": "Palloncini",
+        "article": "i"
+      },
+      "ja": {
+        "value": "風船",
+        "hiragana": "ふうせん",
+        "katakana": "フウセン",
+        "kanji": "風船",
+        "romanization": "fūsen"
+      },
+      "ko": {
+        "value": "풍선",
+        "romanization": "pungseon"
+      },
+      "lt": {
+        "value": "Balionai"
+      },
+      "lv": {
+        "value": "Baloni"
+      },
+      "mn": {
+        "value": "Бөмбөлөг",
+        "romanization": "Bömbölög"
+      },
+      "ms": {
+        "value": "Belon"
+      },
+      "nb": {
+        "value": "Ballonger"
+      },
+      "nl": {
+        "value": "Ballonnen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Balony"
+      },
+      "pt-BR": {
+        "value": "Balões",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Balões",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Baloane"
+      },
+      "ru": {
+        "value": "Воздушные шары",
+        "romanization": "Vozdushnyye shary"
+      },
+      "sk": {
+        "value": "Balóny"
+      },
+      "sl": {
+        "value": "Baloni"
+      },
+      "sq": {
+        "value": "Balona"
+      },
+      "sv": {
+        "value": "Ballonger"
+      },
+      "sw": {
+        "value": "Maputo"
+      },
+      "th": {
+        "value": "ลูกโป่ง",
+        "romanization": "luk pong"
+      },
+      "tr": {
+        "value": "Balon"
+      },
+      "uk": {
+        "value": "Повітряні кульки",
+        "romanization": "Povitryani kulky"
+      },
+      "ur": {
+        "value": "غبارے",
+        "romanization": "ghubāre"
+      },
+      "uz": {
+        "value": "Sharlar"
+      },
+      "vi": {
+        "value": "Bóng bay"
+      },
+      "zh": {
+        "value": "气球",
+        "romanization": "qìqiú"
+      }
+    },
+    "confetti": {
+      "with_image": true,
+      "ar": {
+        "value": "قصاصات ورق",
+        "romanization": "qusasat waraq"
+      },
+      "az": {
+        "value": "Konfeti"
+      },
+      "be": {
+        "value": "Канфеці"
+      },
+      "bg": {
+        "value": "Конфети",
+        "romanization": "Konfeti"
+      },
+      "bn": {
+        "value": "কনফেটি",
+        "romanization": "konopheṭi"
+      },
+      "ca": {
+        "value": "Confeti",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Konfety"
+      },
+      "da": {
+        "value": "Konfetti"
+      },
+      "de": {
+        "value": "Konfetti",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κομφετί",
+        "article": "το",
+        "romanization": "Komfeti"
+      },
+      "en": {
+        "value": "Confetti"
+      },
+      "es": {
+        "value": "Confeti",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کانفتی",
+        "romanization": "kanfeti"
+      },
+      "fi": {
+        "value": "Konfetti"
+      },
+      "fil": {
+        "value": "Kumpitis"
+      },
+      "fr": {
+        "value": "Confettis",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Confetti"
+      },
+      "ha": {
+        "value": "Ƙananan takardun biki"
+      },
+      "he": {
+        "value": "קונפטי",
+        "romanization": "konfeti"
+      },
+      "hi": {
+        "value": "कंफ़ेटी",
+        "romanization": "kamfeṭī"
+      },
+      "hu": {
+        "value": "Konfetti"
+      },
+      "hr": {
+        "value": "Konfeti"
+      },
+      "id": {
+        "value": "Konfeti"
+      },
+      "is": {
+        "value": "Konfetti"
+      },
+      "it": {
+        "value": "Coriandoli",
+        "article": "i"
+      },
+      "ja": {
+        "value": "紙吹雪",
+        "hiragana": "かみふぶき",
+        "katakana": "カミフブキ",
+        "kanji": "紙吹雪",
+        "romanization": "kamifubuki"
+      },
+      "ko": {
+        "value": "색종이 조각",
+        "romanization": "saekjongi jogak"
+      },
+      "lt": {
+        "value": "Konfeti"
+      },
+      "lv": {
+        "value": "Konfeti"
+      },
+      "mn": {
+        "value": "Конфетти",
+        "romanization": "Konfetti"
+      },
+      "ms": {
+        "value": "Konfeti"
+      },
+      "nb": {
+        "value": "Konfetti"
+      },
+      "nl": {
+        "value": "Confetti",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Konfetti"
+      },
+      "pt-BR": {
+        "value": "Confete",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Confetis",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Confetti"
+      },
+      "ru": {
+        "value": "Конфетти",
+        "romanization": "Konfetti"
+      },
+      "sk": {
+        "value": "Konfety"
+      },
+      "sl": {
+        "value": "Konfeti"
+      },
+      "sq": {
+        "value": "Konfeti"
+      },
+      "sv": {
+        "value": "Konfetti"
+      },
+      "sw": {
+        "value": "Konfeti"
+      },
+      "th": {
+        "value": "กระดาษโปรย",
+        "romanization": "kradat proi"
+      },
+      "tr": {
+        "value": "Konfeti"
+      },
+      "uk": {
+        "value": "Конфеті",
+        "romanization": "Konfeti"
+      },
+      "ur": {
+        "value": "کنفیٹی",
+        "romanization": "kanfeṭī"
+      },
+      "uz": {
+        "value": "Konfetti"
+      },
+      "vi": {
+        "value": "Pháo giấy"
+      },
+      "zh": {
+        "value": "五彩纸屑",
+        "romanization": "wǔcǎi zhǐxiè"
+      }
+    },
+    "candles": {
+      "with_image": true,
+      "ar": {
+        "value": "شموع",
+        "romanization": "shumu'"
+      },
+      "az": {
+        "value": "Şamlar"
+      },
+      "be": {
+        "value": "Свечкі"
+      },
+      "bg": {
+        "value": "Свещи",
+        "romanization": "Sveshti"
+      },
+      "bn": {
+        "value": "মোমবাতি",
+        "romanization": "mombati"
+      },
+      "ca": {
+        "value": "Espelmes",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Svíčky"
+      },
+      "da": {
+        "value": "Stearinlys"
+      },
+      "de": {
+        "value": "Kerzen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κεριά",
+        "article": "τα",
+        "romanization": "Keria"
+      },
+      "en": {
+        "value": "Candles"
+      },
+      "es": {
+        "value": "Velas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "شمع‌ها",
+        "romanization": "sham'ha"
+      },
+      "fi": {
+        "value": "Kynttilät"
+      },
+      "fil": {
+        "value": "Kandila"
+      },
+      "fr": {
+        "value": "Bougies",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Coinnle"
+      },
+      "ha": {
+        "value": "Kyandirori"
+      },
+      "he": {
+        "value": "נרות",
+        "romanization": "nerot"
+      },
+      "hi": {
+        "value": "मोमबत्तियाँ",
+        "romanization": "mombattiyān"
+      },
+      "hu": {
+        "value": "Gyertyák"
+      },
+      "hr": {
+        "value": "Svijeće"
+      },
+      "id": {
+        "value": "Lilin"
+      },
+      "is": {
+        "value": "Kerti"
+      },
+      "it": {
+        "value": "Candele",
+        "article": "le"
+      },
+      "ja": {
+        "value": "ろうそく",
+        "hiragana": "ろうそく",
+        "katakana": "ロウソク",
+        "kanji": "蝋燭",
+        "romanization": "rōsoku"
+      },
+      "ko": {
+        "value": "양초",
+        "romanization": "yangcho"
+      },
+      "lt": {
+        "value": "Žvakės"
+      },
+      "lv": {
+        "value": "Sveces"
+      },
+      "mn": {
+        "value": "Лаа",
+        "romanization": "Laa"
+      },
+      "ms": {
+        "value": "Lilin"
+      },
+      "nb": {
+        "value": "Stearinlys"
+      },
+      "nl": {
+        "value": "Kaarsen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Świeczki"
+      },
+      "pt-BR": {
+        "value": "Velas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Velas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Lumânări"
+      },
+      "ru": {
+        "value": "Свечи",
+        "romanization": "Svechi"
+      },
+      "sk": {
+        "value": "Sviečky"
+      },
+      "sl": {
+        "value": "Sveče"
+      },
+      "sq": {
+        "value": "Qirinj"
+      },
+      "sv": {
+        "value": "Ljus"
+      },
+      "sw": {
+        "value": "Mishumaa"
+      },
+      "th": {
+        "value": "เทียน",
+        "romanization": "thian"
+      },
+      "tr": {
+        "value": "Mum"
+      },
+      "uk": {
+        "value": "Свічки",
+        "romanization": "Svichky"
+      },
+      "ur": {
+        "value": "موم بتیاں",
+        "romanization": "mom battiyān"
+      },
+      "uz": {
+        "value": "Shamlar"
+      },
+      "vi": {
+        "value": "Nến"
+      },
+      "zh": {
+        "value": "蜡烛",
+        "romanization": "làzhú"
+      }
+    },
+    "gifts": {
+      "with_image": true,
+      "ar": {
+        "value": "هدايا",
+        "romanization": "hadaya"
+      },
+      "az": {
+        "value": "Hədiyyələr"
+      },
+      "be": {
+        "value": "Падарункі"
+      },
+      "bg": {
+        "value": "Подаръци",
+        "romanization": "Podaratsi"
+      },
+      "bn": {
+        "value": "উপহার",
+        "romanization": "upohar"
+      },
+      "ca": {
+        "value": "Regals",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Dárky"
+      },
+      "da": {
+        "value": "Gaver"
+      },
+      "de": {
+        "value": "Geschenke",
+        "article": "die"
+      },
+      "el": {
+        "value": "Δώρα",
+        "article": "τα",
+        "romanization": "Dora"
+      },
+      "en": {
+        "value": "Gifts"
+      },
+      "es": {
+        "value": "Regalos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "هدایا",
+        "romanization": "hedaya"
+      },
+      "fi": {
+        "value": "Lahjat"
+      },
+      "fil": {
+        "value": "Regalo"
+      },
+      "fr": {
+        "value": "Cadeaux",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Bronntanais"
+      },
+      "ha": {
+        "value": "Kyaututtuka"
+      },
+      "he": {
+        "value": "מתנות",
+        "romanization": "matanot"
+      },
+      "hi": {
+        "value": "उपहार",
+        "romanization": "upahār"
+      },
+      "hu": {
+        "value": "Ajándékok"
+      },
+      "hr": {
+        "value": "Pokloni"
+      },
+      "id": {
+        "value": "Hadiah"
+      },
+      "is": {
+        "value": "Gjafir"
+      },
+      "it": {
+        "value": "Regali",
+        "article": "i"
+      },
+      "ja": {
+        "value": "プレゼント",
+        "hiragana": "ぷれぜんと",
+        "katakana": "プレゼント",
+        "romanization": "purezento"
+      },
+      "ko": {
+        "value": "선물",
+        "romanization": "seonmul"
+      },
+      "lt": {
+        "value": "Dovanos"
+      },
+      "lv": {
+        "value": "Dāvanas"
+      },
+      "mn": {
+        "value": "Бэлэг",
+        "romanization": "Beleg"
+      },
+      "ms": {
+        "value": "Hadiah"
+      },
+      "nb": {
+        "value": "Gaver"
+      },
+      "nl": {
+        "value": "Cadeaus",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Prezenty"
+      },
+      "pt-BR": {
+        "value": "Presentes",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Presentes",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Cadouri"
+      },
+      "ru": {
+        "value": "Подарки",
+        "romanization": "Podarki"
+      },
+      "sk": {
+        "value": "Darčeky"
+      },
+      "sl": {
+        "value": "Darila"
+      },
+      "sq": {
+        "value": "Dhurata"
+      },
+      "sv": {
+        "value": "Presenter"
+      },
+      "sw": {
+        "value": "Zawadi"
+      },
+      "th": {
+        "value": "ของขวัญ",
+        "romanization": "khong khwan"
+      },
+      "tr": {
+        "value": "Hediye"
+      },
+      "uk": {
+        "value": "Подарунки",
+        "romanization": "Podarunky"
+      },
+      "ur": {
+        "value": "تحفے",
+        "romanization": "tohfe"
+      },
+      "uz": {
+        "value": "Sovg‘alar"
+      },
+      "vi": {
+        "value": "Quà tặng"
+      },
+      "zh": {
+        "value": "礼物",
+        "romanization": "lǐwù"
+      }
+    },
+    "decorations": {
+      "ar": {
+        "value": "زينة",
+        "romanization": "zina"
+      },
+      "az": {
+        "value": "Bəzəklər"
+      },
+      "be": {
+        "value": "Дэкарацыі"
+      },
+      "bg": {
+        "value": "Украси",
+        "romanization": "Ukrasi"
+      },
+      "bn": {
+        "value": "সাজসজ্জা",
+        "romanization": "sajsojja"
+      },
+      "ca": {
+        "value": "Decoracions",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Výzdoba"
+      },
+      "da": {
+        "value": "Dekorationer"
+      },
+      "de": {
+        "value": "Dekorationen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Διακοσμήσεις",
+        "article": "οι",
+        "romanization": "Diakosmiseis"
+      },
+      "en": {
+        "value": "Decorations"
+      },
+      "es": {
+        "value": "Adornos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "تزئینات",
+        "romanization": "tazyinat"
+      },
+      "fi": {
+        "value": "Koristeet"
+      },
+      "fil": {
+        "value": "Palamuti"
+      },
+      "fr": {
+        "value": "Décorations",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Maisiúcháin"
+      },
+      "ha": {
+        "value": "Kayan ado"
+      },
+      "he": {
+        "value": "קישוטים",
+        "romanization": "kishutim"
+      },
+      "hi": {
+        "value": "सजावट",
+        "romanization": "sajāvaṭ"
+      },
+      "hu": {
+        "value": "Díszek"
+      },
+      "hr": {
+        "value": "Dekoracije"
+      },
+      "id": {
+        "value": "Dekorasi"
+      },
+      "is": {
+        "value": "Skreytingar"
+      },
+      "it": {
+        "value": "Decorazioni",
+        "article": "le"
+      },
+      "ja": {
+        "value": "飾り付け",
+        "hiragana": "かざりつけ",
+        "katakana": "カザリツケ",
+        "kanji": "飾り付け",
+        "romanization": "kazaritsuke"
+      },
+      "ko": {
+        "value": "장식",
+        "romanization": "jangsik"
+      },
+      "lt": {
+        "value": "Dekoracijos"
+      },
+      "lv": {
+        "value": "Dekorācijas"
+      },
+      "mn": {
+        "value": "Чимэглэл",
+        "romanization": "Chimeglel"
+      },
+      "ms": {
+        "value": "Hiasan"
+      },
+      "nb": {
+        "value": "Dekorasjoner"
+      },
+      "nl": {
+        "value": "Versieringen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Dekoracje"
+      },
+      "pt-BR": {
+        "value": "Decorações",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Decorações",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Decorațiuni"
+      },
+      "ru": {
+        "value": "Украшения",
+        "romanization": "Ukrasheniya"
+      },
+      "sk": {
+        "value": "Dekorácie"
+      },
+      "sl": {
+        "value": "Okraski"
+      },
+      "sq": {
+        "value": "Dekorime"
+      },
+      "sv": {
+        "value": "Dekorationer"
+      },
+      "sw": {
+        "value": "Mapambo"
+      },
+      "th": {
+        "value": "ของตกแต่ง",
+        "romanization": "khong tok taeng"
+      },
+      "tr": {
+        "value": "Süsleme"
+      },
+      "uk": {
+        "value": "Прикраси",
+        "romanization": "Prykrasy"
+      },
+      "ur": {
+        "value": "سجاوٹ",
+        "romanization": "sajāvaṭ"
+      },
+      "uz": {
+        "value": "Bezash buyumlari"
+      },
+      "vi": {
+        "value": "Đồ trang trí"
+      },
+      "zh": {
+        "value": "装饰品",
+        "romanization": "zhuāngshìpǐn"
+      }
+    },
+    "invitation": {
+      "with_image": true,
+      "ar": {
+        "value": "دعوة",
+        "romanization": "da'wa"
+      },
+      "az": {
+        "value": "Dəvətnamə"
+      },
+      "be": {
+        "value": "Запрашэнне"
+      },
+      "bg": {
+        "value": "Покана",
+        "romanization": "Pokana"
+      },
+      "bn": {
+        "value": "আমন্ত্রণপত্র",
+        "romanization": "amontronpotro"
+      },
+      "ca": {
+        "value": "Invitació",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Pozvánka"
+      },
+      "da": {
+        "value": "Invitation",
+        "article": "en"
+      },
+      "de": {
+        "value": "Einladung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πρόσκληση",
+        "article": "η",
+        "romanization": "Prosklisi"
+      },
+      "en": {
+        "value": "Invitation"
+      },
+      "es": {
+        "value": "Invitación",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کارت دعوت",
+        "romanization": "kart-e da'vat"
+      },
+      "fi": {
+        "value": "Kutsu"
+      },
+      "fil": {
+        "value": "Imbitasyon"
+      },
+      "fr": {
+        "value": "Invitation",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Cuireadh"
+      },
+      "ha": {
+        "value": "Gayyata"
+      },
+      "he": {
+        "value": "הזמנה",
+        "romanization": "hazmana"
+      },
+      "hi": {
+        "value": "निमंत्रण",
+        "romanization": "nimantraṇ"
+      },
+      "hu": {
+        "value": "Meghívó"
+      },
+      "hr": {
+        "value": "Pozivnica"
+      },
+      "id": {
+        "value": "Undangan"
+      },
+      "is": {
+        "value": "Boðskort"
+      },
+      "it": {
+        "value": "Invito",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "招待状",
+        "hiragana": "しょうたいじょう",
+        "katakana": "ショウタイジョウ",
+        "kanji": "招待状",
+        "romanization": "shōtaijō"
+      },
+      "ko": {
+        "value": "초대장",
+        "romanization": "chodaejang"
+      },
+      "lt": {
+        "value": "Kvietimas"
+      },
+      "lv": {
+        "value": "Ielūgums"
+      },
+      "mn": {
+        "value": "Урилга",
+        "romanization": "Urilga"
+      },
+      "ms": {
+        "value": "Jemputan"
+      },
+      "nb": {
+        "value": "Invitasjon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Uitnodiging",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zaproszenie"
+      },
+      "pt-BR": {
+        "value": "Convite",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Convite",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Invitație"
+      },
+      "ru": {
+        "value": "Приглашение",
+        "romanization": "Priglasheniye"
+      },
+      "sk": {
+        "value": "Pozvánka"
+      },
+      "sl": {
+        "value": "Vabilo"
+      },
+      "sq": {
+        "value": "Ftesë"
+      },
+      "sv": {
+        "value": "Inbjudan",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mwaliko"
+      },
+      "th": {
+        "value": "บัตรเชิญ",
+        "romanization": "bat choen"
+      },
+      "tr": {
+        "value": "Davetiye"
+      },
+      "uk": {
+        "value": "Запрошення",
+        "romanization": "Zaproshennya"
+      },
+      "ur": {
+        "value": "دعوت نامہ",
+        "romanization": "da'wat nāma"
+      },
+      "uz": {
+        "value": "Taklifnoma"
+      },
+      "vi": {
+        "value": "Thiệp mời"
+      },
+      "zh": {
+        "value": "请柬",
+        "romanization": "qǐngjiǎn"
+      }
+    },
+    "party_hats": {
+      "with_image": true,
+      "ar": {
+        "value": "قبعات حفلات",
+        "romanization": "qubba'at hafalat"
+      },
+      "az": {
+        "value": "Şənlik papaqları"
+      },
+      "be": {
+        "value": "Святочныя капялюшыкі"
+      },
+      "bg": {
+        "value": "Парти шапки",
+        "romanization": "Parti shapki"
+      },
+      "bn": {
+        "value": "পার্টি হ্যাট",
+        "romanization": "parṭi haṭ"
+      },
+      "ca": {
+        "value": "Barrets de festa",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Párty čepičky"
+      },
+      "da": {
+        "value": "Festhatte"
+      },
+      "de": {
+        "value": "Partyhüte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Καπελάκια πάρτι",
+        "article": "τα",
+        "romanization": "Kapelakia parti"
+      },
+      "en": {
+        "value": "Party hats"
+      },
+      "es": {
+        "value": "Gorros de fiesta",
+        "article": "los"
+      },
+      "fa": {
+        "value": "کلاه‌های مهمانی",
+        "romanization": "kolahha-ye mehmani"
+      },
+      "fi": {
+        "value": "Juhlahatut"
+      },
+      "fil": {
+        "value": "Party hat"
+      },
+      "fr": {
+        "value": "Chapeaux de fête",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Hataí cóisire"
+      },
+      "ha": {
+        "value": "Hulunan biki"
+      },
+      "he": {
+        "value": "כובעי מסיבה",
+        "romanization": "kov'ei mesiba"
+      },
+      "hi": {
+        "value": "पार्टी टोपी",
+        "romanization": "pārṭī ṭopī"
+      },
+      "hu": {
+        "value": "Partisapkák"
+      },
+      "hr": {
+        "value": "Šeširi za zabavu"
+      },
+      "id": {
+        "value": "Topi pesta"
+      },
+      "is": {
+        "value": "Veisluhattar"
+      },
+      "it": {
+        "value": "Cappellini da festa",
+        "article": "i"
+      },
+      "ja": {
+        "value": "パーティーハット",
+        "hiragana": "ぱーてぃーはっと",
+        "katakana": "パーティーハット",
+        "romanization": "pātīhatto"
+      },
+      "ko": {
+        "value": "파티 모자",
+        "romanization": "pati moja"
+      },
+      "lt": {
+        "value": "Vakarėlių kepuraitės"
+      },
+      "lv": {
+        "value": "Ballīšu cepurītes"
+      },
+      "mn": {
+        "value": "Үдэшлэгийн малгай",
+        "romanization": "Üdeshlegiyn malgay"
+      },
+      "ms": {
+        "value": "Topi pesta"
+      },
+      "nb": {
+        "value": "Festhatter"
+      },
+      "nl": {
+        "value": "Feesthoedjes",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Czapeczki imprezowe"
+      },
+      "pt-BR": {
+        "value": "Chapeuzinhos de festa",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Chapéus de festa",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Pălării de petrecere"
+      },
+      "ru": {
+        "value": "Праздничные колпаки",
+        "romanization": "Prazdnichnyye kolpaki"
+      },
+      "sk": {
+        "value": "Párty klobúčiky"
+      },
+      "sl": {
+        "value": "Zabavni klobučki"
+      },
+      "sq": {
+        "value": "Kapele feste"
+      },
+      "sv": {
+        "value": "Partyhattar"
+      },
+      "sw": {
+        "value": "Kofia za Sherehe"
+      },
+      "th": {
+        "value": "หมวกปาร์ตี้",
+        "romanization": "muak pati"
+      },
+      "tr": {
+        "value": "Parti şapkası"
+      },
+      "uk": {
+        "value": "Святкові ковпаки",
+        "romanization": "Svyatkovi kovpaky"
+      },
+      "ur": {
+        "value": "پارٹی ٹوپیاں",
+        "romanization": "pārṭī ṭopiyān"
+      },
+      "uz": {
+        "value": "Bayram qalpoqlari"
+      },
+      "vi": {
+        "value": "Mũ tiệc"
+      },
+      "zh": {
+        "value": "派对帽",
+        "romanization": "pàiduì mào"
+      }
+    },
+    "fireworks": {
+      "with_image": true,
+      "ar": {
+        "value": "ألعاب نارية",
+        "romanization": "al'ab nariyya"
+      },
+      "az": {
+        "value": "Atəşfəşanlıq"
+      },
+      "be": {
+        "value": "Феерверкі"
+      },
+      "bg": {
+        "value": "Фойерверки",
+        "romanization": "Foyerverki"
+      },
+      "bn": {
+        "value": "আতশবাজি",
+        "romanization": "atoshbaji"
+      },
+      "ca": {
+        "value": "Focs artificials",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Ohňostroj"
+      },
+      "da": {
+        "value": "Fyrværkeri",
+        "article": "et"
+      },
+      "de": {
+        "value": "Feuerwerk",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πυροτεχνήματα",
+        "article": "τα",
+        "romanization": "Pyrotechnimata"
+      },
+      "en": {
+        "value": "Fireworks"
+      },
+      "es": {
+        "value": "Fuegos artificiales",
+        "article": "los"
+      },
+      "fa": {
+        "value": "آتش‌بازی",
+        "romanization": "atashbazi"
+      },
+      "fi": {
+        "value": "Ilotulitus"
+      },
+      "fil": {
+        "value": "Paputok"
+      },
+      "fr": {
+        "value": "Feux d’artifice",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Tinte ealaíne"
+      },
+      "ha": {
+        "value": "Wasan wuta"
+      },
+      "he": {
+        "value": "זיקוקים",
+        "romanization": "zikukim"
+      },
+      "hi": {
+        "value": "आतिशबाज़ी",
+        "romanization": "ātishbāzī"
+      },
+      "hu": {
+        "value": "Tűzijáték"
+      },
+      "hr": {
+        "value": "Vatromet"
+      },
+      "id": {
+        "value": "Kembang api"
+      },
+      "is": {
+        "value": "Flugeldar"
+      },
+      "it": {
+        "value": "Fuochi d’artificio",
+        "article": "i"
+      },
+      "ja": {
+        "value": "花火",
+        "hiragana": "はなび",
+        "katakana": "ハナビ",
+        "kanji": "花火",
+        "romanization": "hanabi"
+      },
+      "ko": {
+        "value": "불꽃놀이",
+        "romanization": "bulkkonnori"
+      },
+      "lt": {
+        "value": "Fejerverkai"
+      },
+      "lv": {
+        "value": "Uguņošana"
+      },
+      "mn": {
+        "value": "Салют",
+        "romanization": "Salyut"
+      },
+      "ms": {
+        "value": "Bunga api"
+      },
+      "nb": {
+        "value": "Fyrverkeri"
+      },
+      "nl": {
+        "value": "Vuurwerk",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Fajerwerki"
+      },
+      "pt-BR": {
+        "value": "Fogos de artifício",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Fogo de artifício",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Artificii"
+      },
+      "ru": {
+        "value": "Фейерверк",
+        "romanization": "Feyyerverk"
+      },
+      "sk": {
+        "value": "Ohňostroj"
+      },
+      "sl": {
+        "value": "Ognjemet"
+      },
+      "sq": {
+        "value": "Fishekzjarre"
+      },
+      "sv": {
+        "value": "Fyrverkerier"
+      },
+      "sw": {
+        "value": "Fataki"
+      },
+      "th": {
+        "value": "ดอกไม้ไฟ",
+        "romanization": "dok mai fai"
+      },
+      "tr": {
+        "value": "Havai fişek"
+      },
+      "uk": {
+        "value": "Феєрверк",
+        "romanization": "Feyerverk"
+      },
+      "ur": {
+        "value": "آتشبازی",
+        "romanization": "ātishbāzī"
+      },
+      "uz": {
+        "value": "Feyerverk"
+      },
+      "vi": {
+        "value": "Pháo hoa"
+      },
+      "zh": {
+        "value": "烟花",
+        "romanization": "yānhuā"
+      }
+    },
+    "toast": {
+      "with_image": true,
+      "ar": {
+        "value": "نخب",
+        "romanization": "nakhb"
+      },
+      "az": {
+        "value": "Badə qaldırma"
+      },
+      "be": {
+        "value": "Тост"
+      },
+      "bg": {
+        "value": "Наздравица",
+        "romanization": "Nazdravitsa"
+      },
+      "bn": {
+        "value": "টোস্ট",
+        "romanization": "ṭosṭ"
+      },
+      "ca": {
+        "value": "Brindis",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Přípitek"
+      },
+      "da": {
+        "value": "Skål",
+        "article": "en"
+      },
+      "de": {
+        "value": "Trinkspruch",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πρόποση",
+        "article": "η",
+        "romanization": "Proposi"
+      },
+      "en": {
+        "value": "Toast"
+      },
+      "es": {
+        "value": "Brindis",
+        "article": "el"
+      },
+      "fa": {
+        "value": "نوشیدن به سلامتی",
+        "romanization": "nushidan be salamati"
+      },
+      "fi": {
+        "value": "Malja"
+      },
+      "fil": {
+        "value": "Brindis"
+      },
+      "fr": {
+        "value": "Toast",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Sláinte"
+      },
+      "ha": {
+        "value": "Gaisuwa"
+      },
+      "he": {
+        "value": "הרמת כוסית",
+        "romanization": "haramat kosit"
+      },
+      "hi": {
+        "value": "जाम",
+        "romanization": "jām"
+      },
+      "hu": {
+        "value": "Koccintás"
+      },
+      "hr": {
+        "value": "Zdravica"
+      },
+      "id": {
+        "value": "Bersulang"
+      },
+      "is": {
+        "value": "Skál"
+      },
+      "it": {
+        "value": "Brindisi",
+        "article": "il"
+      },
+      "ja": {
+        "value": "乾杯",
+        "hiragana": "かんぱい",
+        "katakana": "カンパイ",
+        "kanji": "乾杯",
+        "romanization": "kanpai"
+      },
+      "ko": {
+        "value": "건배",
+        "romanization": "geonbae"
+      },
+      "lt": {
+        "value": "Tostas"
+      },
+      "lv": {
+        "value": "Tosts"
+      },
+      "mn": {
+        "value": "Хундага өргөх",
+        "romanization": "Khundaga örgökh"
+      },
+      "ms": {
+        "value": "Ucapan"
+      },
+      "nb": {
+        "value": "Skål",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Toost",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Toast"
+      },
+      "pt-BR": {
+        "value": "Brinde",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Brinde",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Toast"
+      },
+      "ru": {
+        "value": "Тост",
+        "romanization": "Tost"
+      },
+      "sk": {
+        "value": "Prípitok"
+      },
+      "sl": {
+        "value": "Zdravica"
+      },
+      "sq": {
+        "value": "Dolli"
+      },
+      "sv": {
+        "value": "Skål",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Toast"
+      },
+      "th": {
+        "value": "การชนแก้ว",
+        "romanization": "kan chon kaeo"
+      },
+      "tr": {
+        "value": "Kadeh kaldırma"
+      },
+      "uk": {
+        "value": "Тост",
+        "romanization": "Tost"
+      },
+      "ur": {
+        "value": "جامِ صحت",
+        "romanization": "jām-e-sehat"
+      },
+      "uz": {
+        "value": "Qadahlash"
+      },
+      "vi": {
+        "value": "Nâng cốc chúc mừng"
+      },
+      "zh": {
+        "value": "敬酒",
+        "romanization": "jìngjiǔ"
+      }
+    },
+    "party_favors": {
+      "ar": {
+        "value": "هدايا تذكارية للحفل",
+        "romanization": "hadaya tadhkariyya lil-hafl"
+      },
+      "az": {
+        "value": "Xatirə hədiyyələri"
+      },
+      "be": {
+        "value": "Сувеніры для гасцей"
+      },
+      "bg": {
+        "value": "Подаръчета за гости",
+        "romanization": "Podaracheta za gosti"
+      },
+      "bn": {
+        "value": "স্মারক উপহার",
+        "romanization": "smarok upohar"
+      },
+      "ca": {
+        "value": "Detalls de festa",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Dárky pro hosty"
+      },
+      "da": {
+        "value": "Gaveposer"
+      },
+      "de": {
+        "value": "Gastgeschenke",
+        "article": "die"
+      },
+      "el": {
+        "value": "Δωράκια",
+        "article": "τα",
+        "romanization": "Dorakia"
+      },
+      "en": {
+        "value": "Party favors"
+      },
+      "es": {
+        "value": "Detalles de fiesta",
+        "article": "los"
+      },
+      "fa": {
+        "value": "گیفت",
+        "romanization": "gift"
+      },
+      "fi": {
+        "value": "Pienet lahjat"
+      },
+      "fil": {
+        "value": "Souvenir"
+      },
+      "fr": {
+        "value": "Cadeaux de fête",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Bronntanais bheaga cuimhneacháin"
+      },
+      "ha": {
+        "value": "Kyaututtukan biki"
+      },
+      "he": {
+        "value": "מזכרות למסיבה",
+        "romanization": "mazkarot lemesiba"
+      },
+      "hi": {
+        "value": "पार्टी फ़ेवर्स",
+        "romanization": "pārṭī fevars"
+      },
+      "hu": {
+        "value": "Apró ajándékok"
+      },
+      "hr": {
+        "value": "Poklončići za goste"
+      },
+      "id": {
+        "value": "Bingkisan pesta"
+      },
+      "is": {
+        "value": "Litlar gjafir"
+      },
+      "it": {
+        "value": "Bomboniere",
+        "article": "le"
+      },
+      "ja": {
+        "value": "プチギフト",
+        "hiragana": "ぷちぎふと",
+        "katakana": "プチギフト",
+        "romanization": "puchigifuto"
+      },
+      "ko": {
+        "value": "파티 선물",
+        "romanization": "pati seonmul"
+      },
+      "lt": {
+        "value": "Vakarėlio dovanėlės"
+      },
+      "lv": {
+        "value": "Ballītes suvenīri"
+      },
+      "mn": {
+        "value": "Дурсгалын бэлэг",
+        "romanization": "Dursgalyn beleg"
+      },
+      "ms": {
+        "value": "Cenderamata kecil"
+      },
+      "nb": {
+        "value": "Festgaver"
+      },
+      "nl": {
+        "value": "Bedankjes",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Upominki"
+      },
+      "pt-BR": {
+        "value": "Lembrancinhas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Lembranças",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Cadouri pentru oaspeți"
+      },
+      "ru": {
+        "value": "Сувениры для гостей",
+        "romanization": "Suveniry dlya gostey"
+      },
+      "sk": {
+        "value": "Darčeky pre hostí"
+      },
+      "sl": {
+        "value": "Spominki za goste"
+      },
+      "sq": {
+        "value": "Dhurata për mysafirë"
+      },
+      "sv": {
+        "value": "Kalaspåsar"
+      },
+      "sw": {
+        "value": "Zawadi ndogo ndogo"
+      },
+      "th": {
+        "value": "ของชำร่วย",
+        "romanization": "khong chamruai"
+      },
+      "tr": {
+        "value": "Parti hediyesi"
+      },
+      "uk": {
+        "value": "Подарунки для гостей",
+        "romanization": "Podarunky dlya hostey"
+      },
+      "ur": {
+        "value": "یادگاری تحفے",
+        "romanization": "yādgārī tohfe"
+      },
+      "uz": {
+        "value": "Ziyofat sovg‘alari"
+      },
+      "vi": {
+        "value": "Quà lưu niệm"
+      },
+      "zh": {
+        "value": "小礼品",
+        "romanization": "xiǎo lǐpǐn"
+      }
+    },
+    "dance_floor": {
+      "ar": {
+        "value": "حلبة رقص",
+        "romanization": "halbat raqs"
+      },
+      "az": {
+        "value": "Rəqs meydançası"
+      },
+      "be": {
+        "value": "Танцпляцоўка"
+      },
+      "bg": {
+        "value": "Дансинг",
+        "romanization": "Dansing"
+      },
+      "bn": {
+        "value": "নাচের মেঝে",
+        "romanization": "nacher mejhe"
+      },
+      "ca": {
+        "value": "Pista de ball",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Taneční parket"
+      },
+      "da": {
+        "value": "Dansegulv",
+        "article": "et"
+      },
+      "de": {
+        "value": "Tanzfläche",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πίστα χορού",
+        "article": "η",
+        "romanization": "Pista chorou"
+      },
+      "en": {
+        "value": "Dance floor"
+      },
+      "es": {
+        "value": "Pista de baile",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پیست رقص",
+        "romanization": "pist-e raghs"
+      },
+      "fi": {
+        "value": "Tanssilattia"
+      },
+      "fil": {
+        "value": "Dance floor"
+      },
+      "fr": {
+        "value": "Piste de danse",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Urlár rince"
+      },
+      "ha": {
+        "value": "Dandalin rawa"
+      },
+      "he": {
+        "value": "רחבת ריקודים",
+        "romanization": "rakhavat rikudim"
+      },
+      "hi": {
+        "value": "डांस फ़्लोर",
+        "romanization": "ḍāns flor"
+      },
+      "hu": {
+        "value": "Táncparkett"
+      },
+      "hr": {
+        "value": "Plesni podij"
+      },
+      "id": {
+        "value": "Lantai dansa"
+      },
+      "is": {
+        "value": "Dansgólf"
+      },
+      "it": {
+        "value": "Pista da ballo",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ダンスフロア",
+        "hiragana": "だんすふろあ",
+        "katakana": "ダンスフロア",
+        "romanization": "dansufuroa"
+      },
+      "ko": {
+        "value": "댄스 플로어",
+        "romanization": "daenseu peulloeo"
+      },
+      "lt": {
+        "value": "Šokių aikštelė"
+      },
+      "lv": {
+        "value": "Deju grīda"
+      },
+      "mn": {
+        "value": "Бүжгийн талбай",
+        "romanization": "Büjgiyn talbay"
+      },
+      "ms": {
+        "value": "Lantai tarian"
+      },
+      "nb": {
+        "value": "Dansegulv",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Dansvloer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Parkiet taneczny"
+      },
+      "pt-BR": {
+        "value": "Pista de dança",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pista de dança",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Ring de dans"
+      },
+      "ru": {
+        "value": "Танцпол",
+        "romanization": "Tantspol"
+      },
+      "sk": {
+        "value": "Tanečný parket"
+      },
+      "sl": {
+        "value": "Plesišče"
+      },
+      "sq": {
+        "value": "Pista vallëzimi"
+      },
+      "sv": {
+        "value": "Dansgolv",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Sakafu ya dansi"
+      },
+      "th": {
+        "value": "ฟลอร์เต้นรำ",
+        "romanization": "flo ten ram"
+      },
+      "tr": {
+        "value": "Dans pisti"
+      },
+      "uk": {
+        "value": "Танцювальний майданчик",
+        "romanization": "Tantsyuvalnyy maydanchyk"
+      },
+      "ur": {
+        "value": "ڈانس فلور",
+        "romanization": "ḍāns flor"
+      },
+      "uz": {
+        "value": "Raqs maydoni"
+      },
+      "vi": {
+        "value": "Sàn nhảy"
+      },
+      "zh": {
+        "value": "舞池",
+        "romanization": "wǔchí"
+      }
+    }
+  }
+}

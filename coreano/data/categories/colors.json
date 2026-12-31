@@ -1,0 +1,2729 @@
+{
+  "default": {
+    "black": {
+      "with_image": true,
+      "ar": {
+        "value": "أسود",
+        "romanization": "aswad"
+      },
+      "az": {
+        "value": "Qara"
+      },
+      "be": {
+        "value": "Чорны"
+      },
+      "bg": {
+        "value": "Черен",
+        "romanization": "Cheren"
+      },
+      "bn": {
+        "value": "কালো",
+        "romanization": "kalo"
+      },
+      "ca": {
+        "value": "Negre"
+      },
+      "cs": {
+        "value": "Černá"
+      },
+      "da": {
+        "value": "Sort"
+      },
+      "de": {
+        "value": "Schwarz"
+      },
+      "el": {
+        "value": "Μαύρο",
+        "romanization": "Mavro"
+      },
+      "en": {
+        "value": "Black"
+      },
+      "es": {
+        "value": "Negro"
+      },
+      "fa": {
+        "value": "سیاه",
+        "romanization": "siyah"
+      },
+      "fi": {
+        "value": "Musta"
+      },
+      "fil": {
+        "value": "Itim"
+      },
+      "fr": {
+        "value": "Noir"
+      },
+      "ga": {
+        "value": "Dubh"
+      },
+      "ha": {
+        "value": "Baƙi"
+      },
+      "he": {
+        "value": "שחור",
+        "romanization": "shakhor"
+      },
+      "hi": {
+        "value": "काला",
+        "romanization": "kālā"
+      },
+      "hu": {
+        "value": "Fekete"
+      },
+      "hr": {
+        "value": "Crna"
+      },
+      "id": {
+        "value": "Hitam"
+      },
+      "is": {
+        "value": "Svartur"
+      },
+      "it": {
+        "value": "Nero"
+      },
+      "ja": {
+        "value": "黒",
+        "hiragana": "くろ",
+        "katakana": "クロ",
+        "kanji": "黒",
+        "romanization": "kuro"
+      },
+      "ko": {
+        "value": "검은색",
+        "romanization": "geomeunsaek"
+      },
+      "lt": {
+        "value": "Juoda"
+      },
+      "lv": {
+        "value": "Melns"
+      },
+      "mn": {
+        "value": "Хар",
+        "romanization": "Khar"
+      },
+      "ms": {
+        "value": "Hitam"
+      },
+      "nb": {
+        "value": "Svart"
+      },
+      "nl": {
+        "value": "Zwart"
+      },
+      "pl": {
+        "value": "Czarny"
+      },
+      "pt-BR": {
+        "value": "Preto"
+      },
+      "pt-PT": {
+        "value": "Preto"
+      },
+      "ro": {
+        "value": "Negru"
+      },
+      "ru": {
+        "value": "Чёрный",
+        "romanization": "Chërnyy"
+      },
+      "sk": {
+        "value": "Čierna"
+      },
+      "sl": {
+        "value": "Črna"
+      },
+      "sq": {
+        "value": "E zezë"
+      },
+      "sv": {
+        "value": "Svart"
+      },
+      "sw": {
+        "value": "Nyeusi"
+      },
+      "th": {
+        "value": "ดำ",
+        "romanization": "dam"
+      },
+      "tr": {
+        "value": "Siyah"
+      },
+      "uk": {
+        "value": "Чорний",
+        "romanization": "Chornyy"
+      },
+      "ur": {
+        "value": "کالا",
+        "romanization": "kālā"
+      },
+      "uz": {
+        "value": "Qora"
+      },
+      "vi": {
+        "value": "Đen"
+      },
+      "zh": {
+        "value": "黑色",
+        "romanization": "hēisè"
+      }
+    },
+    "white": {
+      "ar": {
+        "value": "أبيض",
+        "romanization": "abyad"
+      },
+      "az": {
+        "value": "Ağ"
+      },
+      "be": {
+        "value": "Белы"
+      },
+      "bg": {
+        "value": "Бял",
+        "romanization": "Byal"
+      },
+      "bn": {
+        "value": "সাদা",
+        "romanization": "sada"
+      },
+      "ca": {
+        "value": "Blanc"
+      },
+      "cs": {
+        "value": "Bílá"
+      },
+      "da": {
+        "value": "Hvid"
+      },
+      "de": {
+        "value": "Weiß"
+      },
+      "el": {
+        "value": "Άσπρο",
+        "romanization": "Aspro"
+      },
+      "en": {
+        "value": "White"
+      },
+      "es": {
+        "value": "Blanco"
+      },
+      "fa": {
+        "value": "سفید",
+        "romanization": "sefid"
+      },
+      "fi": {
+        "value": "Valkoinen"
+      },
+      "fil": {
+        "value": "Puti"
+      },
+      "fr": {
+        "value": "Blanc"
+      },
+      "ga": {
+        "value": "Bán"
+      },
+      "ha": {
+        "value": "Fari"
+      },
+      "he": {
+        "value": "לבן",
+        "romanization": "lavan"
+      },
+      "hi": {
+        "value": "सफ़ेद",
+        "romanization": "safed"
+      },
+      "hu": {
+        "value": "Fehér"
+      },
+      "hr": {
+        "value": "Bijela"
+      },
+      "id": {
+        "value": "Putih"
+      },
+      "is": {
+        "value": "Hvítur"
+      },
+      "it": {
+        "value": "Bianco"
+      },
+      "ja": {
+        "value": "白",
+        "hiragana": "しろ",
+        "katakana": "シロ",
+        "kanji": "白",
+        "romanization": "shiro"
+      },
+      "ko": {
+        "value": "하얀색",
+        "romanization": "hayansaek"
+      },
+      "lt": {
+        "value": "Balta"
+      },
+      "lv": {
+        "value": "Balts"
+      },
+      "mn": {
+        "value": "Цагаан",
+        "romanization": "Tsagaan"
+      },
+      "ms": {
+        "value": "Putih"
+      },
+      "nb": {
+        "value": "Hvit"
+      },
+      "nl": {
+        "value": "Wit"
+      },
+      "pl": {
+        "value": "Biały"
+      },
+      "pt-BR": {
+        "value": "Branco"
+      },
+      "pt-PT": {
+        "value": "Branco"
+      },
+      "ro": {
+        "value": "Alb"
+      },
+      "ru": {
+        "value": "Белый",
+        "romanization": "Belyy"
+      },
+      "sk": {
+        "value": "Biela"
+      },
+      "sl": {
+        "value": "Bela"
+      },
+      "sq": {
+        "value": "E bardhë"
+      },
+      "sv": {
+        "value": "Vit"
+      },
+      "sw": {
+        "value": "Nyeupe"
+      },
+      "th": {
+        "value": "ขาว",
+        "romanization": "khao"
+      },
+      "tr": {
+        "value": "Beyaz"
+      },
+      "uk": {
+        "value": "Білий",
+        "romanization": "Bilyy"
+      },
+      "ur": {
+        "value": "سفید",
+        "romanization": "safed"
+      },
+      "uz": {
+        "value": "Oq"
+      },
+      "vi": {
+        "value": "Trắng"
+      },
+      "zh": {
+        "value": "白色",
+        "romanization": "báisè"
+      }
+    },
+    "red": {
+      "with_image": true,
+      "ar": {
+        "value": "أحمر",
+        "romanization": "ahmar"
+      },
+      "az": {
+        "value": "Qırmızı"
+      },
+      "be": {
+        "value": "Чырвоны"
+      },
+      "bg": {
+        "value": "Червен",
+        "romanization": "Cherven"
+      },
+      "bn": {
+        "value": "লাল",
+        "romanization": "lal"
+      },
+      "ca": {
+        "value": "Vermell"
+      },
+      "cs": {
+        "value": "Červená"
+      },
+      "da": {
+        "value": "Rød"
+      },
+      "de": {
+        "value": "Rot"
+      },
+      "el": {
+        "value": "Κόκκινο",
+        "romanization": "Kokkino"
+      },
+      "en": {
+        "value": "Red"
+      },
+      "es": {
+        "value": "Rojo"
+      },
+      "fa": {
+        "value": "قرمز",
+        "romanization": "ghermez"
+      },
+      "fi": {
+        "value": "Punainen"
+      },
+      "fil": {
+        "value": "Pula"
+      },
+      "fr": {
+        "value": "Rouge"
+      },
+      "ga": {
+        "value": "Dearg"
+      },
+      "ha": {
+        "value": "Ja"
+      },
+      "he": {
+        "value": "אדום",
+        "romanization": "adom"
+      },
+      "hi": {
+        "value": "लाल",
+        "romanization": "lāl"
+      },
+      "hu": {
+        "value": "Piros"
+      },
+      "hr": {
+        "value": "Crvena"
+      },
+      "id": {
+        "value": "Merah"
+      },
+      "is": {
+        "value": "Rauður"
+      },
+      "it": {
+        "value": "Rosso"
+      },
+      "ja": {
+        "value": "赤",
+        "hiragana": "あか",
+        "katakana": "アカ",
+        "kanji": "赤",
+        "romanization": "aka"
+      },
+      "ko": {
+        "value": "빨간색",
+        "romanization": "ppalgansaek"
+      },
+      "lt": {
+        "value": "Raudona"
+      },
+      "lv": {
+        "value": "Sarkans"
+      },
+      "mn": {
+        "value": "Улаан",
+        "romanization": "Ulaan"
+      },
+      "ms": {
+        "value": "Merah"
+      },
+      "nb": {
+        "value": "Rød"
+      },
+      "nl": {
+        "value": "Rood"
+      },
+      "pl": {
+        "value": "Czerwony"
+      },
+      "pt-BR": {
+        "value": "Vermelho"
+      },
+      "pt-PT": {
+        "value": "Vermelho"
+      },
+      "ro": {
+        "value": "Roșu"
+      },
+      "ru": {
+        "value": "Красный",
+        "romanization": "Krasnyy"
+      },
+      "sk": {
+        "value": "Červená"
+      },
+      "sl": {
+        "value": "Rdeča"
+      },
+      "sq": {
+        "value": "E kuqe"
+      },
+      "sv": {
+        "value": "Röd"
+      },
+      "sw": {
+        "value": "Nyekundu"
+      },
+      "th": {
+        "value": "แดง",
+        "romanization": "daeng"
+      },
+      "tr": {
+        "value": "Kırmızı"
+      },
+      "uk": {
+        "value": "Червоний",
+        "romanization": "Chervonyy"
+      },
+      "ur": {
+        "value": "سرخ",
+        "romanization": "surkh"
+      },
+      "uz": {
+        "value": "Qizil"
+      },
+      "vi": {
+        "value": "Đỏ"
+      },
+      "zh": {
+        "value": "红色",
+        "romanization": "hóngsè"
+      }
+    },
+    "blue": {
+      "with_image": true,
+      "ar": {
+        "value": "أزرق",
+        "romanization": "azraq"
+      },
+      "az": {
+        "value": "Mavi"
+      },
+      "be": {
+        "value": "Сіні"
+      },
+      "bg": {
+        "value": "Син",
+        "romanization": "Sin"
+      },
+      "bn": {
+        "value": "নীল",
+        "romanization": "nil"
+      },
+      "ca": {
+        "value": "Blau"
+      },
+      "cs": {
+        "value": "Modrá"
+      },
+      "da": {
+        "value": "Blå"
+      },
+      "de": {
+        "value": "Blau"
+      },
+      "el": {
+        "value": "Μπλε",
+        "romanization": "Ble"
+      },
+      "en": {
+        "value": "Blue"
+      },
+      "es": {
+        "value": "Azul"
+      },
+      "fa": {
+        "value": "آبی",
+        "romanization": "abi"
+      },
+      "fi": {
+        "value": "Sininen"
+      },
+      "fil": {
+        "value": "Asul"
+      },
+      "fr": {
+        "value": "Bleu"
+      },
+      "ga": {
+        "value": "Gorm"
+      },
+      "ha": {
+        "value": "Shuɗi"
+      },
+      "he": {
+        "value": "כחול",
+        "romanization": "kakhol"
+      },
+      "hi": {
+        "value": "नीला",
+        "romanization": "nīlā"
+      },
+      "hu": {
+        "value": "Kék"
+      },
+      "hr": {
+        "value": "Plava"
+      },
+      "id": {
+        "value": "Biru"
+      },
+      "is": {
+        "value": "Blár"
+      },
+      "it": {
+        "value": "Blu"
+      },
+      "ja": {
+        "value": "青",
+        "hiragana": "あお",
+        "katakana": "アオ",
+        "kanji": "青",
+        "romanization": "ao"
+      },
+      "ko": {
+        "value": "파란색",
+        "romanization": "paransaek"
+      },
+      "lt": {
+        "value": "Mėlyna"
+      },
+      "lv": {
+        "value": "Zils"
+      },
+      "mn": {
+        "value": "Цэнхэр",
+        "romanization": "Tsenkher"
+      },
+      "ms": {
+        "value": "Biru"
+      },
+      "nb": {
+        "value": "Blå"
+      },
+      "nl": {
+        "value": "Blauw"
+      },
+      "pl": {
+        "value": "Niebieski"
+      },
+      "pt-BR": {
+        "value": "Azul"
+      },
+      "pt-PT": {
+        "value": "Azul"
+      },
+      "ro": {
+        "value": "Albastru"
+      },
+      "ru": {
+        "value": "Синий",
+        "romanization": "Siniy"
+      },
+      "sk": {
+        "value": "Modrá"
+      },
+      "sl": {
+        "value": "Modra"
+      },
+      "sq": {
+        "value": "Blu"
+      },
+      "sv": {
+        "value": "Blå"
+      },
+      "sw": {
+        "value": "Bluu"
+      },
+      "th": {
+        "value": "น้ำเงิน",
+        "romanization": "nam ngoen"
+      },
+      "tr": {
+        "value": "Mavi"
+      },
+      "uk": {
+        "value": "Синій",
+        "romanization": "Syniy"
+      },
+      "ur": {
+        "value": "نیلا",
+        "romanization": "nīlā"
+      },
+      "uz": {
+        "value": "Ko‘k"
+      },
+      "vi": {
+        "value": "Xanh lam"
+      },
+      "zh": {
+        "value": "蓝色",
+        "romanization": "lánsè"
+      }
+    },
+    "green": {
+      "with_image": true,
+      "ar": {
+        "value": "أخضر",
+        "romanization": "akhdar"
+      },
+      "az": {
+        "value": "Yaşıl"
+      },
+      "be": {
+        "value": "Зялёны"
+      },
+      "bg": {
+        "value": "Зелен",
+        "romanization": "Zelen"
+      },
+      "bn": {
+        "value": "সবুজ",
+        "romanization": "sobuj"
+      },
+      "ca": {
+        "value": "Verd"
+      },
+      "cs": {
+        "value": "Zelená"
+      },
+      "da": {
+        "value": "Grøn"
+      },
+      "de": {
+        "value": "Grün"
+      },
+      "el": {
+        "value": "Πράσινο",
+        "romanization": "Prasino"
+      },
+      "en": {
+        "value": "Green"
+      },
+      "es": {
+        "value": "Verde"
+      },
+      "fa": {
+        "value": "سبز",
+        "romanization": "sabz"
+      },
+      "fi": {
+        "value": "Vihreä"
+      },
+      "fil": {
+        "value": "Berde"
+      },
+      "fr": {
+        "value": "Vert"
+      },
+      "ga": {
+        "value": "Glas"
+      },
+      "ha": {
+        "value": "Kore"
+      },
+      "he": {
+        "value": "ירוק",
+        "romanization": "yarok"
+      },
+      "hi": {
+        "value": "हरा",
+        "romanization": "harā"
+      },
+      "hu": {
+        "value": "Zöld"
+      },
+      "hr": {
+        "value": "Zelena"
+      },
+      "id": {
+        "value": "Hijau"
+      },
+      "is": {
+        "value": "Grænn"
+      },
+      "it": {
+        "value": "Verde"
+      },
+      "ja": {
+        "value": "緑",
+        "hiragana": "みどり",
+        "katakana": "ミドリ",
+        "kanji": "緑",
+        "romanization": "midori"
+      },
+      "ko": {
+        "value": "초록색",
+        "romanization": "choroksaek"
+      },
+      "lt": {
+        "value": "Žalia"
+      },
+      "lv": {
+        "value": "Zaļš"
+      },
+      "mn": {
+        "value": "Ногоон",
+        "romanization": "Nogoon"
+      },
+      "ms": {
+        "value": "Hijau"
+      },
+      "nb": {
+        "value": "Grønn"
+      },
+      "nl": {
+        "value": "Groen"
+      },
+      "pl": {
+        "value": "Zielony"
+      },
+      "pt-BR": {
+        "value": "Verde"
+      },
+      "pt-PT": {
+        "value": "Verde"
+      },
+      "ro": {
+        "value": "Verde"
+      },
+      "ru": {
+        "value": "Зелёный",
+        "romanization": "Zelënyy"
+      },
+      "sk": {
+        "value": "Zelená"
+      },
+      "sl": {
+        "value": "Zelena"
+      },
+      "sq": {
+        "value": "E gjelbër"
+      },
+      "sv": {
+        "value": "Grön"
+      },
+      "sw": {
+        "value": "Kijani"
+      },
+      "th": {
+        "value": "เขียว",
+        "romanization": "khiao"
+      },
+      "tr": {
+        "value": "Yeşil"
+      },
+      "uk": {
+        "value": "Зелений",
+        "romanization": "Zelenyy"
+      },
+      "ur": {
+        "value": "سبز",
+        "romanization": "sabz"
+      },
+      "uz": {
+        "value": "Yashil"
+      },
+      "vi": {
+        "value": "Xanh lá cây"
+      },
+      "zh": {
+        "value": "绿色",
+        "romanization": "lǜsè"
+      }
+    },
+    "yellow": {
+      "with_image": true,
+      "ar": {
+        "value": "أصفر",
+        "romanization": "asfar"
+      },
+      "az": {
+        "value": "Sarı"
+      },
+      "be": {
+        "value": "Жоўты"
+      },
+      "bg": {
+        "value": "Жълт",
+        "romanization": "Zhalt"
+      },
+      "bn": {
+        "value": "হলুদ",
+        "romanization": "holud"
+      },
+      "ca": {
+        "value": "Groc"
+      },
+      "cs": {
+        "value": "Žlutá"
+      },
+      "da": {
+        "value": "Gul"
+      },
+      "de": {
+        "value": "Gelb"
+      },
+      "el": {
+        "value": "Κίτρινο",
+        "romanization": "Kitrino"
+      },
+      "en": {
+        "value": "Yellow"
+      },
+      "es": {
+        "value": "Amarillo"
+      },
+      "fa": {
+        "value": "زرد",
+        "romanization": "zard"
+      },
+      "fi": {
+        "value": "Keltainen"
+      },
+      "fil": {
+        "value": "Dilaw"
+      },
+      "fr": {
+        "value": "Jaune"
+      },
+      "ga": {
+        "value": "Buí"
+      },
+      "ha": {
+        "value": "Rawaya"
+      },
+      "he": {
+        "value": "צהוב",
+        "romanization": "tsahov"
+      },
+      "hi": {
+        "value": "पीला",
+        "romanization": "pīlā"
+      },
+      "hu": {
+        "value": "Sárga"
+      },
+      "hr": {
+        "value": "Žuta"
+      },
+      "id": {
+        "value": "Kuning"
+      },
+      "is": {
+        "value": "Gulur"
+      },
+      "it": {
+        "value": "Giallo"
+      },
+      "ja": {
+        "value": "黄色",
+        "hiragana": "きいろ",
+        "katakana": "キイロ",
+        "kanji": "黄色",
+        "romanization": "kiiro"
+      },
+      "ko": {
+        "value": "노란색",
+        "romanization": "noransaek"
+      },
+      "lt": {
+        "value": "Geltona"
+      },
+      "lv": {
+        "value": "Dzeltens"
+      },
+      "mn": {
+        "value": "Шар",
+        "romanization": "Shar"
+      },
+      "ms": {
+        "value": "Kuning"
+      },
+      "nb": {
+        "value": "Gul"
+      },
+      "nl": {
+        "value": "Geel"
+      },
+      "pl": {
+        "value": "Żółty"
+      },
+      "pt-BR": {
+        "value": "Amarelo"
+      },
+      "pt-PT": {
+        "value": "Amarelo"
+      },
+      "ro": {
+        "value": "Galben"
+      },
+      "ru": {
+        "value": "Жёлтый",
+        "romanization": "Zhëltyy"
+      },
+      "sk": {
+        "value": "Žltá"
+      },
+      "sl": {
+        "value": "Rumena"
+      },
+      "sq": {
+        "value": "E verdhë"
+      },
+      "sv": {
+        "value": "Gul"
+      },
+      "sw": {
+        "value": "Njano"
+      },
+      "th": {
+        "value": "เหลือง",
+        "romanization": "lueang"
+      },
+      "tr": {
+        "value": "Sarı"
+      },
+      "uk": {
+        "value": "Жовтий",
+        "romanization": "Zhovtyy"
+      },
+      "ur": {
+        "value": "پیلا",
+        "romanization": "pīlā"
+      },
+      "uz": {
+        "value": "Sariq"
+      },
+      "vi": {
+        "value": "Vàng"
+      },
+      "zh": {
+        "value": "黄色",
+        "romanization": "huángsè"
+      }
+    },
+    "brown": {
+      "with_image": true,
+      "ar": {
+        "value": "بني",
+        "romanization": "bunni"
+      },
+      "az": {
+        "value": "Qəhvəyi"
+      },
+      "be": {
+        "value": "Карычневы"
+      },
+      "bg": {
+        "value": "Кафяв",
+        "romanization": "Kafyav"
+      },
+      "bn": {
+        "value": "বাদামি",
+        "romanization": "badami"
+      },
+      "ca": {
+        "value": "Marró"
+      },
+      "cs": {
+        "value": "Hnědá"
+      },
+      "da": {
+        "value": "Brun"
+      },
+      "de": {
+        "value": "Braun"
+      },
+      "el": {
+        "value": "Καφέ",
+        "romanization": "Kafe"
+      },
+      "en": {
+        "value": "Brown"
+      },
+      "es": {
+        "value": "Marrón"
+      },
+      "fa": {
+        "value": "قهوه‌ای",
+        "romanization": "ghahve'i"
+      },
+      "fi": {
+        "value": "Ruskea"
+      },
+      "fil": {
+        "value": "Brown"
+      },
+      "fr": {
+        "value": "Marron"
+      },
+      "ga": {
+        "value": "Donn"
+      },
+      "ha": {
+        "value": "Ruwan ƙasa"
+      },
+      "he": {
+        "value": "חום",
+        "romanization": "khum"
+      },
+      "hi": {
+        "value": "भूरा",
+        "romanization": "bhūrā"
+      },
+      "hu": {
+        "value": "Barna"
+      },
+      "hr": {
+        "value": "Smeđa"
+      },
+      "id": {
+        "value": "Cokelat"
+      },
+      "is": {
+        "value": "Brúnn"
+      },
+      "it": {
+        "value": "Marrone"
+      },
+      "ja": {
+        "value": "茶色",
+        "hiragana": "ちゃいろ",
+        "katakana": "チャイロ",
+        "kanji": "茶色",
+        "romanization": "chairo"
+      },
+      "ko": {
+        "value": "갈색",
+        "romanization": "galsaek"
+      },
+      "lt": {
+        "value": "Ruda"
+      },
+      "lv": {
+        "value": "Brūns"
+      },
+      "mn": {
+        "value": "Бор",
+        "romanization": "Bor"
+      },
+      "ms": {
+        "value": "Coklat"
+      },
+      "nb": {
+        "value": "Brun"
+      },
+      "nl": {
+        "value": "Bruin"
+      },
+      "pl": {
+        "value": "Brązowy"
+      },
+      "pt-BR": {
+        "value": "Marrom"
+      },
+      "pt-PT": {
+        "value": "Castanho"
+      },
+      "ro": {
+        "value": "Maro"
+      },
+      "ru": {
+        "value": "Коричневый",
+        "romanization": "Korichnevyy"
+      },
+      "sk": {
+        "value": "Hnedá"
+      },
+      "sl": {
+        "value": "Rjava"
+      },
+      "sq": {
+        "value": "Kafe"
+      },
+      "sv": {
+        "value": "Brun"
+      },
+      "sw": {
+        "value": "Kahawia"
+      },
+      "th": {
+        "value": "น้ำตาล",
+        "romanization": "nam tan"
+      },
+      "tr": {
+        "value": "Kahverengi"
+      },
+      "uk": {
+        "value": "Коричневий",
+        "romanization": "Korychnevyy"
+      },
+      "ur": {
+        "value": "بھورا",
+        "romanization": "bhūrā"
+      },
+      "uz": {
+        "value": "Jigarrang"
+      },
+      "vi": {
+        "value": "Nâu"
+      },
+      "zh": {
+        "value": "棕色",
+        "romanization": "zōngsè"
+      }
+    },
+    "orange": {
+      "with_image": true,
+      "ar": {
+        "value": "برتقالي",
+        "romanization": "burtuqali"
+      },
+      "az": {
+        "value": "Narıncı"
+      },
+      "be": {
+        "value": "Аранжавы"
+      },
+      "bg": {
+        "value": "Оранжев",
+        "romanization": "Oranzhev"
+      },
+      "bn": {
+        "value": "কমলা",
+        "romanization": "komola"
+      },
+      "ca": {
+        "value": "Taronja"
+      },
+      "cs": {
+        "value": "Oranžová"
+      },
+      "da": {
+        "value": "Orange"
+      },
+      "de": {
+        "value": "Orange"
+      },
+      "el": {
+        "value": "Πορτοκαλί",
+        "romanization": "Portokali"
+      },
+      "en": {
+        "value": "Orange"
+      },
+      "es": {
+        "value": "Naranja"
+      },
+      "fa": {
+        "value": "نارنجی",
+        "romanization": "narenji"
+      },
+      "fi": {
+        "value": "Oranssi"
+      },
+      "fil": {
+        "value": "Kahel"
+      },
+      "fr": {
+        "value": "Orange"
+      },
+      "ga": {
+        "value": "Oráiste"
+      },
+      "ha": {
+        "value": "Lemu"
+      },
+      "he": {
+        "value": "כתום",
+        "romanization": "katom"
+      },
+      "hi": {
+        "value": "नारंगी",
+        "romanization": "nārangī"
+      },
+      "hu": {
+        "value": "Narancssárga"
+      },
+      "hr": {
+        "value": "Narančasta"
+      },
+      "id": {
+        "value": "Jingga"
+      },
+      "is": {
+        "value": "Appelsínugulur"
+      },
+      "it": {
+        "value": "Arancione"
+      },
+      "ja": {
+        "value": "オレンジ",
+        "hiragana": "おれんじ",
+        "katakana": "オレンジ",
+        "romanization": "orenji"
+      },
+      "ko": {
+        "value": "주황색",
+        "romanization": "juhwangsaek"
+      },
+      "lt": {
+        "value": "Oranžinė"
+      },
+      "lv": {
+        "value": "Oranžs"
+      },
+      "mn": {
+        "value": "Улбар шар",
+        "romanization": "Ulbar shar"
+      },
+      "ms": {
+        "value": "Jingga"
+      },
+      "nb": {
+        "value": "Oransje"
+      },
+      "nl": {
+        "value": "Oranje"
+      },
+      "pl": {
+        "value": "Pomarańczowy"
+      },
+      "pt-BR": {
+        "value": "Laranja"
+      },
+      "pt-PT": {
+        "value": "Cor de laranja"
+      },
+      "ro": {
+        "value": "Portocaliu"
+      },
+      "ru": {
+        "value": "Оранжевый",
+        "romanization": "Oranzhevyy"
+      },
+      "sk": {
+        "value": "Oranžová"
+      },
+      "sl": {
+        "value": "Oranžna"
+      },
+      "sq": {
+        "value": "Portokalli"
+      },
+      "sv": {
+        "value": "Orange"
+      },
+      "sw": {
+        "value": "Rangi ya chungwa"
+      },
+      "th": {
+        "value": "ส้ม",
+        "romanization": "som"
+      },
+      "tr": {
+        "value": "Turuncu"
+      },
+      "uk": {
+        "value": "Помаранчевий",
+        "romanization": "Pomaranchevyy"
+      },
+      "ur": {
+        "value": "نارنجی",
+        "romanization": "nārangī"
+      },
+      "uz": {
+        "value": "To‘q sariq"
+      },
+      "vi": {
+        "value": "Cam"
+      },
+      "zh": {
+        "value": "橙色",
+        "romanization": "chéngsè"
+      }
+    },
+    "pink": {
+      "with_image": true,
+      "ar": {
+        "value": "وردي",
+        "romanization": "wardi"
+      },
+      "az": {
+        "value": "Çəhrayı"
+      },
+      "be": {
+        "value": "Ружовы"
+      },
+      "bg": {
+        "value": "Розов",
+        "romanization": "Rozov"
+      },
+      "bn": {
+        "value": "গোলাপি",
+        "romanization": "golapi"
+      },
+      "ca": {
+        "value": "Rosa"
+      },
+      "cs": {
+        "value": "Růžová"
+      },
+      "da": {
+        "value": "Lyserød"
+      },
+      "de": {
+        "value": "Rosa"
+      },
+      "el": {
+        "value": "Ροζ",
+        "romanization": "Roz"
+      },
+      "en": {
+        "value": "Pink"
+      },
+      "es": {
+        "value": "Rosa"
+      },
+      "fa": {
+        "value": "صورتی",
+        "romanization": "surati"
+      },
+      "fi": {
+        "value": "Vaaleanpunainen"
+      },
+      "fil": {
+        "value": "Kulay-rosas"
+      },
+      "fr": {
+        "value": "Rose"
+      },
+      "ga": {
+        "value": "Bándearg"
+      },
+      "ha": {
+        "value": "Ruwan hoda"
+      },
+      "he": {
+        "value": "ורוד",
+        "romanization": "varod"
+      },
+      "hi": {
+        "value": "गुलाबी",
+        "romanization": "gulābī"
+      },
+      "hu": {
+        "value": "Rózsaszín"
+      },
+      "hr": {
+        "value": "Ružičasta"
+      },
+      "id": {
+        "value": "Merah muda"
+      },
+      "is": {
+        "value": "Bleikur"
+      },
+      "it": {
+        "value": "Rosa"
+      },
+      "ja": {
+        "value": "ピンク",
+        "hiragana": "ぴんく",
+        "katakana": "ピンク",
+        "romanization": "pinku"
+      },
+      "ko": {
+        "value": "분홍색",
+        "romanization": "bunhongsaek"
+      },
+      "lt": {
+        "value": "Rožinė"
+      },
+      "lv": {
+        "value": "Rozā"
+      },
+      "mn": {
+        "value": "Ягаан",
+        "romanization": "Yagaan"
+      },
+      "ms": {
+        "value": "Merah jambu"
+      },
+      "nb": {
+        "value": "Rosa"
+      },
+      "nl": {
+        "value": "Roze"
+      },
+      "pl": {
+        "value": "Różowy"
+      },
+      "pt-BR": {
+        "value": "Rosa"
+      },
+      "pt-PT": {
+        "value": "Cor-de-rosa"
+      },
+      "ro": {
+        "value": "Roz"
+      },
+      "ru": {
+        "value": "Розовый",
+        "romanization": "Rozovyy"
+      },
+      "sk": {
+        "value": "Ružová"
+      },
+      "sl": {
+        "value": "Roza"
+      },
+      "sq": {
+        "value": "Rozë"
+      },
+      "sv": {
+        "value": "Rosa"
+      },
+      "sw": {
+        "value": "Pinki"
+      },
+      "th": {
+        "value": "ชมพู",
+        "romanization": "chomphu"
+      },
+      "tr": {
+        "value": "Pembe"
+      },
+      "uk": {
+        "value": "Рожевий",
+        "romanization": "Rozhevyy"
+      },
+      "ur": {
+        "value": "گلابی",
+        "romanization": "gulābī"
+      },
+      "uz": {
+        "value": "Pushti"
+      },
+      "vi": {
+        "value": "Hồng"
+      },
+      "zh": {
+        "value": "粉红色",
+        "romanization": "fěnhóngsè"
+      }
+    },
+    "purple": {
+      "ar": {
+        "value": "بنفسجي",
+        "romanization": "banafsaji"
+      },
+      "az": {
+        "value": "Bənövşəyi"
+      },
+      "be": {
+        "value": "Фіялетавы"
+      },
+      "bg": {
+        "value": "Лилав",
+        "romanization": "Lilav"
+      },
+      "bn": {
+        "value": "বেগুনি",
+        "romanization": "beguni"
+      },
+      "ca": {
+        "value": "Lila"
+      },
+      "cs": {
+        "value": "Fialová"
+      },
+      "da": {
+        "value": "Lilla"
+      },
+      "de": {
+        "value": "Lila"
+      },
+      "el": {
+        "value": "Μοβ",
+        "romanization": "Mov"
+      },
+      "en": {
+        "value": "Purple"
+      },
+      "es": {
+        "value": "Morado"
+      },
+      "fa": {
+        "value": "بنفش",
+        "romanization": "banafsh"
+      },
+      "fi": {
+        "value": "Violetti"
+      },
+      "fil": {
+        "value": "Lila"
+      },
+      "fr": {
+        "value": "Violet"
+      },
+      "ga": {
+        "value": "Corcra"
+      },
+      "ha": {
+        "value": "Shunayya"
+      },
+      "he": {
+        "value": "סגול",
+        "romanization": "sagol"
+      },
+      "hi": {
+        "value": "बैंगनी",
+        "romanization": "baingnī"
+      },
+      "hu": {
+        "value": "Lila"
+      },
+      "hr": {
+        "value": "Ljubičasta"
+      },
+      "id": {
+        "value": "Ungu"
+      },
+      "is": {
+        "value": "Fjólublár"
+      },
+      "it": {
+        "value": "Viola"
+      },
+      "ja": {
+        "value": "紫",
+        "hiragana": "むらさき",
+        "katakana": "ムラサキ",
+        "kanji": "紫",
+        "romanization": "murasaki"
+      },
+      "ko": {
+        "value": "보라색",
+        "romanization": "borasaek"
+      },
+      "lt": {
+        "value": "Violetinė"
+      },
+      "lv": {
+        "value": "Violets"
+      },
+      "mn": {
+        "value": "Нил ягаан",
+        "romanization": "Nil yagaan"
+      },
+      "ms": {
+        "value": "Ungu"
+      },
+      "nb": {
+        "value": "Lilla"
+      },
+      "nl": {
+        "value": "Paars"
+      },
+      "pl": {
+        "value": "Fioletowy"
+      },
+      "pt-BR": {
+        "value": "Roxo"
+      },
+      "pt-PT": {
+        "value": "Roxo"
+      },
+      "ro": {
+        "value": "Mov"
+      },
+      "ru": {
+        "value": "Фиолетовый",
+        "romanization": "Fioletovyy"
+      },
+      "sk": {
+        "value": "Fialová"
+      },
+      "sl": {
+        "value": "Vijolična"
+      },
+      "sq": {
+        "value": "Vjollcë"
+      },
+      "sv": {
+        "value": "Lila"
+      },
+      "sw": {
+        "value": "Zambarau"
+      },
+      "th": {
+        "value": "ม่วง",
+        "romanization": "muang"
+      },
+      "tr": {
+        "value": "Mor"
+      },
+      "uk": {
+        "value": "Фіолетовий",
+        "romanization": "Fioletovyy"
+      },
+      "ur": {
+        "value": "جامنی",
+        "romanization": "jāmnī"
+      },
+      "uz": {
+        "value": "Binafsha"
+      },
+      "vi": {
+        "value": "Tím"
+      },
+      "zh": {
+        "value": "紫色",
+        "romanization": "zǐsè"
+      }
+    },
+    "gray": {
+      "with_image": true,
+      "ar": {
+        "value": "رمادي",
+        "romanization": "ramadi"
+      },
+      "az": {
+        "value": "Boz"
+      },
+      "be": {
+        "value": "Шэры"
+      },
+      "bg": {
+        "value": "Сив",
+        "romanization": "Siv"
+      },
+      "bn": {
+        "value": "ধূসর",
+        "romanization": "dhusor"
+      },
+      "ca": {
+        "value": "Gris"
+      },
+      "cs": {
+        "value": "Šedá"
+      },
+      "da": {
+        "value": "Grå"
+      },
+      "de": {
+        "value": "Grau"
+      },
+      "el": {
+        "value": "Γκρι",
+        "romanization": "Gri"
+      },
+      "en": {
+        "value": "Gray"
+      },
+      "es": {
+        "value": "Gris"
+      },
+      "fa": {
+        "value": "خاکستری",
+        "romanization": "khakestari"
+      },
+      "fi": {
+        "value": "Harmaa"
+      },
+      "fil": {
+        "value": "Kulay-abo"
+      },
+      "fr": {
+        "value": "Gris"
+      },
+      "ga": {
+        "value": "Liath"
+      },
+      "ha": {
+        "value": "Launin toka"
+      },
+      "he": {
+        "value": "אפור",
+        "romanization": "afor"
+      },
+      "hi": {
+        "value": "स्लेटी",
+        "romanization": "sleṭī"
+      },
+      "hu": {
+        "value": "Szürke"
+      },
+      "hr": {
+        "value": "Siva"
+      },
+      "id": {
+        "value": "Abu-abu"
+      },
+      "is": {
+        "value": "Grár"
+      },
+      "it": {
+        "value": "Grigio"
+      },
+      "ja": {
+        "value": "灰色",
+        "hiragana": "はいいろ",
+        "katakana": "ハイイロ",
+        "kanji": "灰色",
+        "romanization": "haiiro"
+      },
+      "ko": {
+        "value": "회색",
+        "romanization": "hoesaek"
+      },
+      "lt": {
+        "value": "Pilka"
+      },
+      "lv": {
+        "value": "Pelēks"
+      },
+      "mn": {
+        "value": "Саарал",
+        "romanization": "Saaral"
+      },
+      "ms": {
+        "value": "Kelabu"
+      },
+      "nb": {
+        "value": "Grå"
+      },
+      "nl": {
+        "value": "Grijs"
+      },
+      "pl": {
+        "value": "Szary"
+      },
+      "pt-BR": {
+        "value": "Cinza"
+      },
+      "pt-PT": {
+        "value": "Cinzento"
+      },
+      "ro": {
+        "value": "Gri"
+      },
+      "ru": {
+        "value": "Серый",
+        "romanization": "Seryy"
+      },
+      "sk": {
+        "value": "Sivá"
+      },
+      "sl": {
+        "value": "Siva"
+      },
+      "sq": {
+        "value": "Gri"
+      },
+      "sv": {
+        "value": "Grå"
+      },
+      "sw": {
+        "value": "Kijivu"
+      },
+      "th": {
+        "value": "เทา",
+        "romanization": "thao"
+      },
+      "tr": {
+        "value": "Gri"
+      },
+      "uk": {
+        "value": "Сірий",
+        "romanization": "Siryy"
+      },
+      "ur": {
+        "value": "سرمئی",
+        "romanization": "surmaī"
+      },
+      "uz": {
+        "value": "Kulrang"
+      },
+      "vi": {
+        "value": "Xám"
+      },
+      "zh": {
+        "value": "灰色",
+        "romanization": "huīsè"
+      }
+    },
+    "beige": {
+      "ar": {
+        "value": "بيج",
+        "romanization": "bij"
+      },
+      "az": {
+        "value": "Bej"
+      },
+      "be": {
+        "value": "Бэжавы"
+      },
+      "bg": {
+        "value": "Бежов",
+        "romanization": "Bezhov"
+      },
+      "bn": {
+        "value": "বেজ",
+        "romanization": "bej"
+      },
+      "ca": {
+        "value": "Beix"
+      },
+      "cs": {
+        "value": "Béžová"
+      },
+      "da": {
+        "value": "Beige"
+      },
+      "de": {
+        "value": "Beige"
+      },
+      "el": {
+        "value": "Μπεζ",
+        "romanization": "Bez"
+      },
+      "en": {
+        "value": "Beige"
+      },
+      "es": {
+        "value": "Beige"
+      },
+      "fa": {
+        "value": "بژ",
+        "romanization": "bezh"
+      },
+      "fi": {
+        "value": "Beige"
+      },
+      "fil": {
+        "value": "Beis"
+      },
+      "fr": {
+        "value": "Beige"
+      },
+      "ga": {
+        "value": "Béige"
+      },
+      "ha": {
+        "value": "Beji"
+      },
+      "he": {
+        "value": "בז׳",
+        "romanization": "bezh"
+      },
+      "hi": {
+        "value": "बेज",
+        "romanization": "bej"
+      },
+      "hu": {
+        "value": "Bézs"
+      },
+      "hr": {
+        "value": "Bež"
+      },
+      "id": {
+        "value": "Krem"
+      },
+      "is": {
+        "value": "Drapplitaður"
+      },
+      "it": {
+        "value": "Beige"
+      },
+      "ja": {
+        "value": "ベージュ",
+        "hiragana": "べーじゅ",
+        "katakana": "ベージュ",
+        "romanization": "bēju"
+      },
+      "ko": {
+        "value": "베이지색",
+        "romanization": "beijisaek"
+      },
+      "lt": {
+        "value": "Smėlio spalva"
+      },
+      "lv": {
+        "value": "Bēšs"
+      },
+      "mn": {
+        "value": "Шаргал",
+        "romanization": "Shargal"
+      },
+      "ms": {
+        "value": "Bej"
+      },
+      "nb": {
+        "value": "Beige"
+      },
+      "nl": {
+        "value": "Beige"
+      },
+      "pl": {
+        "value": "Beżowy"
+      },
+      "pt-BR": {
+        "value": "Bege"
+      },
+      "pt-PT": {
+        "value": "Bege"
+      },
+      "ro": {
+        "value": "Bej"
+      },
+      "ru": {
+        "value": "Бежевый",
+        "romanization": "Bezhevyy"
+      },
+      "sk": {
+        "value": "Béžová"
+      },
+      "sl": {
+        "value": "Bež"
+      },
+      "sq": {
+        "value": "Bezhë"
+      },
+      "sv": {
+        "value": "Beige"
+      },
+      "sw": {
+        "value": "Beji"
+      },
+      "th": {
+        "value": "เบจ",
+        "romanization": "bet"
+      },
+      "tr": {
+        "value": "Bej"
+      },
+      "uk": {
+        "value": "Бежевий",
+        "romanization": "Bezhevyy"
+      },
+      "ur": {
+        "value": "بیج",
+        "romanization": "bej"
+      },
+      "uz": {
+        "value": "Bej"
+      },
+      "vi": {
+        "value": "Màu be"
+      },
+      "zh": {
+        "value": "米色",
+        "romanization": "mǐsè"
+      }
+    },
+    "navy_blue": {
+      "ar": {
+        "value": "أزرق داكن",
+        "romanization": "azraq dakin"
+      },
+      "az": {
+        "value": "Lacivərd"
+      },
+      "be": {
+        "value": "Цёмна-сіні"
+      },
+      "bg": {
+        "value": "Тъмносин",
+        "romanization": "Tamnosin"
+      },
+      "bn": {
+        "value": "নেভি ব্লু",
+        "romanization": "nebhi blu"
+      },
+      "ca": {
+        "value": "Blau marí"
+      },
+      "cs": {
+        "value": "Námořnická modrá"
+      },
+      "da": {
+        "value": "Marineblå"
+      },
+      "de": {
+        "value": "Marineblau"
+      },
+      "el": {
+        "value": "Μπλε μαρέν",
+        "romanization": "Ble maren"
+      },
+      "en": {
+        "value": "Navy blue"
+      },
+      "es": {
+        "value": "Azul marino"
+      },
+      "fa": {
+        "value": "سرمه‌ای",
+        "romanization": "sorme'i"
+      },
+      "fi": {
+        "value": "Laivastonsininen"
+      },
+      "fil": {
+        "value": "Navy blue"
+      },
+      "fr": {
+        "value": "Bleu marine"
+      },
+      "ga": {
+        "value": "Dúghorm"
+      },
+      "ha": {
+        "value": "Shuɗin teku"
+      },
+      "he": {
+        "value": "כחול כהה",
+        "romanization": "kakhol kehe"
+      },
+      "hi": {
+        "value": "गहरा नीला",
+        "romanization": "gahrā nīlā"
+      },
+      "hu": {
+        "value": "Tengerészkék"
+      },
+      "hr": {
+        "value": "Tamnoplava"
+      },
+      "id": {
+        "value": "Biru tua"
+      },
+      "is": {
+        "value": "Dökkblár"
+      },
+      "it": {
+        "value": "Blu marino"
+      },
+      "ja": {
+        "value": "紺色",
+        "hiragana": "こんいろ",
+        "katakana": "コンイロ",
+        "kanji": "紺色",
+        "romanization": "kon'iro"
+      },
+      "ko": {
+        "value": "남색",
+        "romanization": "namsaek"
+      },
+      "lt": {
+        "value": "Tamsiai mėlyna"
+      },
+      "lv": {
+        "value": "Tumši zils"
+      },
+      "mn": {
+        "value": "Хар хөх",
+        "romanization": "Khar khökh"
+      },
+      "ms": {
+        "value": "Biru tua"
+      },
+      "nb": {
+        "value": "Marineblå"
+      },
+      "nl": {
+        "value": "Marineblauw"
+      },
+      "pl": {
+        "value": "Granatowy"
+      },
+      "pt-BR": {
+        "value": "Azul-marinho"
+      },
+      "pt-PT": {
+        "value": "Azul-marinho"
+      },
+      "ro": {
+        "value": "Bleumarin"
+      },
+      "ru": {
+        "value": "Тёмно-синий",
+        "romanization": "Tëmno-siniy"
+      },
+      "sk": {
+        "value": "Námornícka modrá"
+      },
+      "sl": {
+        "value": "Mornarsko modra"
+      },
+      "sq": {
+        "value": "Blu marine"
+      },
+      "sv": {
+        "value": "Marinblå"
+      },
+      "sw": {
+        "value": "Bluu ya jeshi"
+      },
+      "th": {
+        "value": "น้ำเงินเข้ม",
+        "romanization": "nam ngoen khem"
+      },
+      "tr": {
+        "value": "Lacivert"
+      },
+      "uk": {
+        "value": "Темно-синій",
+        "romanization": "Temno-syniy"
+      },
+      "ur": {
+        "value": "گہرا نیلا",
+        "romanization": "gahrā nīlā"
+      },
+      "uz": {
+        "value": "To‘q ko‘k"
+      },
+      "vi": {
+        "value": "Xanh hải quân"
+      },
+      "zh": {
+        "value": "深蓝色",
+        "romanization": "shēnlánsè"
+      }
+    },
+    "turquoise": {
+      "ar": {
+        "value": "فيروزي",
+        "romanization": "fayruzi"
+      },
+      "az": {
+        "value": "Firuzəyi"
+      },
+      "be": {
+        "value": "Бірузовы"
+      },
+      "bg": {
+        "value": "Тюркоазен",
+        "romanization": "Tyurkoazen"
+      },
+      "bn": {
+        "value": "ফিরোজা",
+        "romanization": "phiroja"
+      },
+      "ca": {
+        "value": "Turquesa"
+      },
+      "cs": {
+        "value": "Tyrkysová"
+      },
+      "da": {
+        "value": "Turkis"
+      },
+      "de": {
+        "value": "Türkis"
+      },
+      "el": {
+        "value": "Τιρκουάζ",
+        "romanization": "Tirkouaz"
+      },
+      "en": {
+        "value": "Turquoise"
+      },
+      "es": {
+        "value": "Turquesa"
+      },
+      "fa": {
+        "value": "فیروزه‌ای",
+        "romanization": "firuze'i"
+      },
+      "fi": {
+        "value": "Turkoosi"
+      },
+      "fil": {
+        "value": "Turkesa"
+      },
+      "fr": {
+        "value": "Turquoise"
+      },
+      "ga": {
+        "value": "Turcaidghorm"
+      },
+      "ha": {
+        "value": "Turkuwa"
+      },
+      "he": {
+        "value": "טורקיז",
+        "romanization": "turkiz"
+      },
+      "hi": {
+        "value": "फ़िरोज़ी",
+        "romanization": "firozī"
+      },
+      "hu": {
+        "value": "Türkiz"
+      },
+      "hr": {
+        "value": "Tirkizna"
+      },
+      "id": {
+        "value": "Toska"
+      },
+      "is": {
+        "value": "Túrkís"
+      },
+      "it": {
+        "value": "Turchese"
+      },
+      "ja": {
+        "value": "ターコイズ",
+        "hiragana": "たーこいず",
+        "katakana": "ターコイズ",
+        "romanization": "tākoizu"
+      },
+      "ko": {
+        "value": "청록색",
+        "romanization": "cheongnoksaek"
+      },
+      "lt": {
+        "value": "Turkio spalva"
+      },
+      "lv": {
+        "value": "Tirkīzs"
+      },
+      "mn": {
+        "value": "Оюу",
+        "romanization": "Oyuu"
+      },
+      "ms": {
+        "value": "Biru firus"
+      },
+      "nb": {
+        "value": "Turkis"
+      },
+      "nl": {
+        "value": "Turquoise"
+      },
+      "pl": {
+        "value": "Turkusowy"
+      },
+      "pt-BR": {
+        "value": "Turquesa"
+      },
+      "pt-PT": {
+        "value": "Turquesa"
+      },
+      "ro": {
+        "value": "Turcoaz"
+      },
+      "ru": {
+        "value": "Бирюзовый",
+        "romanization": "Biryuzovyy"
+      },
+      "sk": {
+        "value": "Tyrkysová"
+      },
+      "sl": {
+        "value": "Turkizna"
+      },
+      "sq": {
+        "value": "Turkiz"
+      },
+      "sv": {
+        "value": "Turkos"
+      },
+      "sw": {
+        "value": "Samawati kali"
+      },
+      "th": {
+        "value": "เทอร์คอยซ์",
+        "romanization": "thoekhoi"
+      },
+      "tr": {
+        "value": "Turkuaz"
+      },
+      "uk": {
+        "value": "Бірюзовий",
+        "romanization": "Biryuzovyy"
+      },
+      "ur": {
+        "value": "فیروزی",
+        "romanization": "fīrozī"
+      },
+      "uz": {
+        "value": "Firuza"
+      },
+      "vi": {
+        "value": "Xanh ngọc lam"
+      },
+      "zh": {
+        "value": "青绿色",
+        "romanization": "qīnglǜsè"
+      }
+    },
+    "golden": {
+      "ar": {
+        "value": "ذهبي",
+        "romanization": "dhahabi"
+      },
+      "az": {
+        "value": "Qızılı"
+      },
+      "be": {
+        "value": "Залацісты"
+      },
+      "bg": {
+        "value": "Златист",
+        "romanization": "Zlatist"
+      },
+      "bn": {
+        "value": "সোনালি",
+        "romanization": "sonali"
+      },
+      "ca": {
+        "value": "Daurat"
+      },
+      "cs": {
+        "value": "Zlatá"
+      },
+      "da": {
+        "value": "Gylden"
+      },
+      "de": {
+        "value": "Golden"
+      },
+      "el": {
+        "value": "Χρυσαφί",
+        "romanization": "Chrysafi"
+      },
+      "en": {
+        "value": "Golden"
+      },
+      "es": {
+        "value": "Dorado"
+      },
+      "fa": {
+        "value": "طلایی",
+        "romanization": "talayi"
+      },
+      "fi": {
+        "value": "Kultainen"
+      },
+      "fil": {
+        "value": "Ginintuan"
+      },
+      "fr": {
+        "value": "Doré"
+      },
+      "ga": {
+        "value": "Órbhuí"
+      },
+      "ha": {
+        "value": "Zinariya"
+      },
+      "he": {
+        "value": "זהוב",
+        "romanization": "zahov"
+      },
+      "hi": {
+        "value": "सुनहरा",
+        "romanization": "sunahrā"
+      },
+      "hu": {
+        "value": "Arany"
+      },
+      "hr": {
+        "value": "Zlatna"
+      },
+      "id": {
+        "value": "Keemasan"
+      },
+      "is": {
+        "value": "Gylltur"
+      },
+      "it": {
+        "value": "Dorato"
+      },
+      "ja": {
+        "value": "金色",
+        "hiragana": "きんいろ",
+        "katakana": "キンイロ",
+        "kanji": "金色",
+        "romanization": "kin'iro"
+      },
+      "ko": {
+        "value": "금색",
+        "romanization": "geumsaek"
+      },
+      "lt": {
+        "value": "Auksinė"
+      },
+      "lv": {
+        "value": "Zeltains"
+      },
+      "mn": {
+        "value": "Алтан",
+        "romanization": "Altan"
+      },
+      "ms": {
+        "value": "Keemasan"
+      },
+      "nb": {
+        "value": "Gylden"
+      },
+      "nl": {
+        "value": "Goudkleurig"
+      },
+      "pl": {
+        "value": "Złoty"
+      },
+      "pt-BR": {
+        "value": "Dourado"
+      },
+      "pt-PT": {
+        "value": "Dourado"
+      },
+      "ro": {
+        "value": "Auriu"
+      },
+      "ru": {
+        "value": "Золотой",
+        "romanization": "Zolotoy"
+      },
+      "sk": {
+        "value": "Zlatá"
+      },
+      "sl": {
+        "value": "Zlata"
+      },
+      "sq": {
+        "value": "E artë"
+      },
+      "sv": {
+        "value": "Gyllene"
+      },
+      "sw": {
+        "value": "Dhahabu"
+      },
+      "th": {
+        "value": "ทอง",
+        "romanization": "thong"
+      },
+      "tr": {
+        "value": "Altın rengi"
+      },
+      "uk": {
+        "value": "Золотий",
+        "romanization": "Zolotyy"
+      },
+      "ur": {
+        "value": "سنہری",
+        "romanization": "sunahrī"
+      },
+      "uz": {
+        "value": "Oltin"
+      },
+      "vi": {
+        "value": "Màu vàng kim"
+      },
+      "zh": {
+        "value": "金色",
+        "romanization": "jīnsè"
+      }
+    },
+    "silver": {
+      "ar": {
+        "value": "فضي",
+        "romanization": "fiddi"
+      },
+      "az": {
+        "value": "Gümüşü"
+      },
+      "be": {
+        "value": "Серабрысты"
+      },
+      "bg": {
+        "value": "Сребрист",
+        "romanization": "Srebrist"
+      },
+      "bn": {
+        "value": "রুপালি",
+        "romanization": "rupali"
+      },
+      "ca": {
+        "value": "Platejat"
+      },
+      "cs": {
+        "value": "Stříbrná"
+      },
+      "da": {
+        "value": "Sølvfarvet"
+      },
+      "de": {
+        "value": "Silbern"
+      },
+      "el": {
+        "value": "Ασημί",
+        "romanization": "Asimi"
+      },
+      "en": {
+        "value": "Silver"
+      },
+      "es": {
+        "value": "Plateado"
+      },
+      "fa": {
+        "value": "نقره‌ای",
+        "romanization": "noghre'i"
+      },
+      "fi": {
+        "value": "Hopeanvärinen"
+      },
+      "fil": {
+        "value": "Pilak"
+      },
+      "fr": {
+        "value": "Argenté"
+      },
+      "ga": {
+        "value": "Airgead"
+      },
+      "ha": {
+        "value": "Azurfa"
+      },
+      "he": {
+        "value": "כסוף",
+        "romanization": "kasuf"
+      },
+      "hi": {
+        "value": "चाँदी",
+        "romanization": "chāndī"
+      },
+      "hu": {
+        "value": "Ezüst"
+      },
+      "hr": {
+        "value": "Srebrna"
+      },
+      "id": {
+        "value": "Keperakan"
+      },
+      "is": {
+        "value": "Silfraður"
+      },
+      "it": {
+        "value": "Argentato"
+      },
+      "ja": {
+        "value": "銀色",
+        "hiragana": "ぎんいろ",
+        "katakana": "ギンイロ",
+        "kanji": "銀色",
+        "romanization": "gin'iro"
+      },
+      "ko": {
+        "value": "은색",
+        "romanization": "eunsaek"
+      },
+      "lt": {
+        "value": "Sidabrinė"
+      },
+      "lv": {
+        "value": "Sudrabains"
+      },
+      "mn": {
+        "value": "Мөнгөлөг",
+        "romanization": "Möngölög"
+      },
+      "ms": {
+        "value": "Perak"
+      },
+      "nb": {
+        "value": "Sølv"
+      },
+      "nl": {
+        "value": "Zilverkleurig"
+      },
+      "pl": {
+        "value": "Srebrny"
+      },
+      "pt-BR": {
+        "value": "Prata"
+      },
+      "pt-PT": {
+        "value": "Prateado"
+      },
+      "ro": {
+        "value": "Argintiu"
+      },
+      "ru": {
+        "value": "Серебряный",
+        "romanization": "Serebryanyy"
+      },
+      "sk": {
+        "value": "Strieborná"
+      },
+      "sl": {
+        "value": "Srebrna"
+      },
+      "sq": {
+        "value": "E argjendtë"
+      },
+      "sv": {
+        "value": "Silverfärgad"
+      },
+      "sw": {
+        "value": "Fedha"
+      },
+      "th": {
+        "value": "เงิน",
+        "romanization": "ngoen"
+      },
+      "tr": {
+        "value": "Gümüş rengi"
+      },
+      "uk": {
+        "value": "Срібний",
+        "romanization": "Sribnyy"
+      },
+      "ur": {
+        "value": "چاندی",
+        "romanization": "chāndī"
+      },
+      "uz": {
+        "value": "Kumush"
+      },
+      "vi": {
+        "value": "Màu bạc"
+      },
+      "zh": {
+        "value": "银色",
+        "romanization": "yínsè"
+      }
+    }
+  }
+}

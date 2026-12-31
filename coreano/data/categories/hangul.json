@@ -1,0 +1,260 @@
+{
+  "consonants": {
+    "gk": {
+      "ko": {
+        "value": "ㄱ",
+        "romanization": "giyeok (g/k)"
+      }
+    },
+    "n": {
+      "ko": {
+        "value": "ㄴ",
+        "romanization": "nieun (n)"
+      }
+    },
+    "dt": {
+      "ko": {
+        "value": "ㄷ",
+        "romanization": "digeut (d/t)"
+      }
+    },
+    "rl": {
+      "ko": {
+        "value": "ㄹ",
+        "romanization": "rieul (r/l)"
+      }
+    },
+    "m": {
+      "ko": {
+        "value": "ㅁ",
+        "romanization": "mieum (m)"
+      }
+    },
+    "bp": {
+      "ko": {
+        "value": "ㅂ",
+        "romanization": "bieup (b/p)",
+        "similar": "p"
+      }
+    },
+    "s": {
+      "ko": {
+        "value": "ㅅ",
+        "romanization": "siot (s)"
+      }
+    },
+    "ng": {
+      "ko": {
+        "value": "ㅇ",
+        "romanization": "ieung (ng)"
+      }
+    },
+    "kk": {
+      "ko": {
+        "value": "ㄲ",
+        "romanization": "ssanggiyeok (kk)"
+      }
+    },
+    "tt": {
+      "ko": {
+        "value": "ㄸ",
+        "romanization": "ssangdigeut (tt)"
+      }
+    },
+    "pp": {
+      "ko": {
+        "value": "ㅃ",
+        "romanization": "ssangbieub (pp)"
+      }
+    },
+    "ss": {
+      "ko": {
+        "value": "ㅆ",
+        "romanization": "ssangsiot (ss)"
+      }
+    },
+    "k": {
+      "ko": {
+        "value": "ㅋ",
+        "romanization": "kieuk (k)"
+      }
+    },
+    "t": {
+      "ko": {
+        "value": "ㅌ",
+        "romanization": "tieut (t)",
+        "similar": "ch"
+      }
+    },
+    "p": {
+      "ko": {
+        "value": "ㅍ",
+        "romanization": "pieup (p)",
+        "similar": "bp"
+      }
+    },
+    "j": {
+      "ko": {
+        "value": "ㅈ",
+        "romanization": "jieut (j)"
+      }
+    },
+    "jj": {
+      "ko": {
+        "value": "ㅉ",
+        "romanization": "ssangjieut (jj)"
+      }
+    },
+    "ch": {
+      "ko": {
+        "value": "ㅊ",
+        "romanization": "chieut (ch)",
+        "similar": "t"
+      }
+    },
+    "h": {
+      "ko": {
+        "value": "ㅎ",
+        "romanization": "hieut (h)"
+      }
+    }
+  },
+  "vowels": {
+    "a": {
+      "ko": {
+        "value": "ㅏ",
+        "romanization": "a"
+      }
+    },
+    "eo": {
+      "ko": {
+        "value": "ㅓ",
+        "romanization": "eo",
+        "similar": "o"
+      }
+    },
+    "o": {
+      "ko": {
+        "value": "ㅗ",
+        "romanization": "o",
+        "similar": "eo"
+      }
+    },
+    "u": {
+      "ko": {
+        "value": "ㅜ",
+        "romanization": "u",
+        "similar": "eu"
+      }
+    },
+    "eu": {
+      "ko": {
+        "value": "ㅡ",
+        "romanization": "eu",
+        "similar": "u"
+      }
+    },
+    "i": {
+      "ko": {
+        "value": "ㅣ",
+        "romanization": "i"
+      }
+    },
+    "ya": {
+      "ko": {
+        "value": "ㅑ",
+        "romanization": "ya"
+      }
+    },
+    "yeo": {
+      "ko": {
+        "value": "ㅕ",
+        "romanization": "yeo"
+      }
+    },
+    "yo": {
+      "ko": {
+        "value": "ㅛ",
+        "romanization": "yo"
+      }
+    },
+    "yu": {
+      "ko": {
+        "value": "ㅠ",
+        "romanization": "yu"
+      }
+    },
+    "ae": {
+      "ko": {
+        "value": "ㅐ",
+        "romanization": "ae",
+        "similar": "e"
+      }
+    },
+    "yae": {
+      "ko": {
+        "value": "ㅒ",
+        "romanization": "yae",
+        "similar": "ye"
+      }
+    },
+    "e": {
+      "ko": {
+        "value": "ㅔ",
+        "romanization": "e",
+        "similar": "ae"
+      }
+    },
+    "ye": {
+      "ko": {
+        "value": "ㅖ",
+        "romanization": "ye",
+        "similar": "yae"
+      }
+    },
+    "wa": {
+      "ko": {
+        "value": "ㅘ",
+        "romanization": "wa"
+      }
+    },
+    "wae": {
+      "ko": {
+        "value": "ㅙ",
+        "romanization": "wae",
+        "similar": "we"
+      }
+    },
+    "oe": {
+      "ko": {
+        "value": "ㅚ",
+        "romanization": "oe"
+      }
+    },
+    "wi": {
+      "ko": {
+        "value": "ㅟ",
+        "romanization": "wi"
+      }
+    },
+    "we": {
+      "ko": {
+        "value": "ㅞ",
+        "romanization": "we",
+        "similar": "wae"
+      }
+    },
+    "wo": {
+      "ko": {
+        "value": "ㅝ",
+        "romanization": "wo"
+      }
+    },
+    "ui": {
+      "ko": {
+        "value": "ㅢ",
+        "romanization": "ui"
+      }
+    }
+  }
+}

@@ -1,0 +1,2193 @@
+{
+  "default": {
+    "car": {
+      "with_image": true,
+      "ar": {
+        "value": "سيارة",
+        "romanization": "sayyara"
+      },
+      "az": {
+        "value": "Maşın"
+      },
+      "be": {
+        "value": "Аўтамабіль"
+      },
+      "bg": {
+        "value": "Кола",
+        "romanization": "Kola"
+      },
+      "bn": {
+        "value": "গাড়ি",
+        "romanization": "gaṛi"
+      },
+      "ca": {
+        "value": "Cotxe",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Auto"
+      },
+      "da": {
+        "value": "Bil",
+        "article": "en"
+      },
+      "de": {
+        "value": "Auto",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αυτοκίνητο",
+        "article": "το",
+        "romanization": "Aftokinito"
+      },
+      "en": {
+        "value": "Car"
+      },
+      "es": {
+        "value": "Coche",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ماشین",
+        "romanization": "mashin"
+      },
+      "fi": {
+        "value": "Auto"
+      },
+      "fil": {
+        "value": "Kotse"
+      },
+      "fr": {
+        "value": "Voiture",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Gluaisteán"
+      },
+      "ha": {
+        "value": "Mota"
+      },
+      "he": {
+        "value": "מכונית",
+        "romanization": "mekhonit"
+      },
+      "hi": {
+        "value": "गाड़ी",
+        "romanization": "gāṛī"
+      },
+      "hu": {
+        "value": "Autó"
+      },
+      "hr": {
+        "value": "Auto"
+      },
+      "id": {
+        "value": "Mobil"
+      },
+      "is": {
+        "value": "Bíll"
+      },
+      "it": {
+        "value": "Auto",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "車",
+        "hiragana": "くるま",
+        "katakana": "クルマ",
+        "kanji": "車",
+        "romanization": "kuruma"
+      },
+      "ko": {
+        "value": "자동차",
+        "romanization": "jadongcha"
+      },
+      "lt": {
+        "value": "Automobilis"
+      },
+      "lv": {
+        "value": "Automašīna"
+      },
+      "mn": {
+        "value": "Машин",
+        "romanization": "Mashin"
+      },
+      "ms": {
+        "value": "Kereta"
+      },
+      "nb": {
+        "value": "Bil",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Auto",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Samochód"
+      },
+      "pt-BR": {
+        "value": "Carro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Carro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Mașină"
+      },
+      "ru": {
+        "value": "Машина",
+        "romanization": "Mashina"
+      },
+      "sk": {
+        "value": "Auto"
+      },
+      "sl": {
+        "value": "Avto"
+      },
+      "sq": {
+        "value": "Makinë"
+      },
+      "sv": {
+        "value": "Bil",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Gari"
+      },
+      "th": {
+        "value": "รถ",
+        "romanization": "rot"
+      },
+      "tr": {
+        "value": "Araba"
+      },
+      "uk": {
+        "value": "Автомобіль",
+        "romanization": "Avtomobil"
+      },
+      "ur": {
+        "value": "کار",
+        "romanization": "kār"
+      },
+      "uz": {
+        "value": "Mashina"
+      },
+      "vi": {
+        "value": "Ô tô"
+      },
+      "zh": {
+        "value": "汽车",
+        "romanization": "qìchē"
+      }
+    },
+    "bus": {
+      "with_image": true,
+      "ar": {
+        "value": "حافلة",
+        "romanization": "hafila"
+      },
+      "az": {
+        "value": "Avtobus"
+      },
+      "be": {
+        "value": "Аўтобус"
+      },
+      "bg": {
+        "value": "Автобус",
+        "romanization": "Avtobus"
+      },
+      "bn": {
+        "value": "বাস",
+        "romanization": "bas"
+      },
+      "ca": {
+        "value": "Autobús",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Autobus"
+      },
+      "da": {
+        "value": "Bus",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bus",
+        "article": "der"
+      },
+      "el": {
+        "value": "Λεωφορείο",
+        "article": "το",
+        "romanization": "Leoforeio"
+      },
+      "en": {
+        "value": "Bus"
+      },
+      "es": {
+        "value": "Autobús",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اتوبوس",
+        "romanization": "otobus"
+      },
+      "fi": {
+        "value": "Bussi"
+      },
+      "fil": {
+        "value": "Bus"
+      },
+      "fr": {
+        "value": "Bus",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bus"
+      },
+      "ha": {
+        "value": "Bas"
+      },
+      "he": {
+        "value": "אוטובוס",
+        "romanization": "otobus"
+      },
+      "hi": {
+        "value": "बस",
+        "romanization": "bas"
+      },
+      "hu": {
+        "value": "Busz"
+      },
+      "hr": {
+        "value": "Autobus"
+      },
+      "id": {
+        "value": "Bus"
+      },
+      "is": {
+        "value": "Strætó"
+      },
+      "it": {
+        "value": "Autobus",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "バス",
+        "hiragana": "ばす",
+        "katakana": "バス",
+        "romanization": "basu"
+      },
+      "ko": {
+        "value": "버스",
+        "romanization": "beoseu"
+      },
+      "lt": {
+        "value": "Autobusas"
+      },
+      "lv": {
+        "value": "Autobuss"
+      },
+      "mn": {
+        "value": "Автобус",
+        "romanization": "Avtobus"
+      },
+      "ms": {
+        "value": "Bas"
+      },
+      "nb": {
+        "value": "Buss",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bus",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Autobus"
+      },
+      "pt-BR": {
+        "value": "Ônibus",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Autocarro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Autobuz"
+      },
+      "ru": {
+        "value": "Автобус",
+        "romanization": "Avtobus"
+      },
+      "sk": {
+        "value": "Autobus"
+      },
+      "sl": {
+        "value": "Avtobus"
+      },
+      "sq": {
+        "value": "Autobus"
+      },
+      "sv": {
+        "value": "Buss",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Basi"
+      },
+      "th": {
+        "value": "รถบัส",
+        "romanization": "rot bat"
+      },
+      "tr": {
+        "value": "Otobüs"
+      },
+      "uk": {
+        "value": "Автобус",
+        "romanization": "Avtobus"
+      },
+      "ur": {
+        "value": "بس",
+        "romanization": "bas"
+      },
+      "uz": {
+        "value": "Avtobus"
+      },
+      "vi": {
+        "value": "Xe buýt"
+      },
+      "zh": {
+        "value": "公共汽车",
+        "romanization": "gōnggòng qìchē"
+      }
+    },
+    "train": {
+      "ar": {
+        "value": "قطار",
+        "romanization": "qitar"
+      },
+      "az": {
+        "value": "Qatar"
+      },
+      "be": {
+        "value": "Цягнік"
+      },
+      "bg": {
+        "value": "Влак",
+        "romanization": "Vlak"
+      },
+      "bn": {
+        "value": "ট্রেন",
+        "romanization": "ṭren"
+      },
+      "ca": {
+        "value": "Tren",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Vlak"
+      },
+      "da": {
+        "value": "Tog",
+        "article": "et"
+      },
+      "de": {
+        "value": "Zug",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τρένο",
+        "article": "το",
+        "romanization": "Treno"
+      },
+      "en": {
+        "value": "Train"
+      },
+      "es": {
+        "value": "Tren",
+        "article": "el"
+      },
+      "fa": {
+        "value": "قطار",
+        "romanization": "ghatar"
+      },
+      "fi": {
+        "value": "Juna"
+      },
+      "fil": {
+        "value": "Tren"
+      },
+      "fr": {
+        "value": "Train",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Traein"
+      },
+      "ha": {
+        "value": "Jirgin ƙasa"
+      },
+      "he": {
+        "value": "רכבת",
+        "romanization": "rakevet"
+      },
+      "hi": {
+        "value": "रेल गाड़ी",
+        "romanization": "rel gāṛī"
+      },
+      "hu": {
+        "value": "Vonat"
+      },
+      "hr": {
+        "value": "Vlak"
+      },
+      "id": {
+        "value": "Kereta"
+      },
+      "is": {
+        "value": "Lest"
+      },
+      "it": {
+        "value": "Treno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "電車",
+        "hiragana": "でんしゃ",
+        "katakana": "デンシャ",
+        "kanji": "電車",
+        "romanization": "densha"
+      },
+      "ko": {
+        "value": "기차",
+        "romanization": "gicha"
+      },
+      "lt": {
+        "value": "Traukinys"
+      },
+      "lv": {
+        "value": "Vilciens"
+      },
+      "mn": {
+        "value": "Галт тэрэг",
+        "romanization": "Galt tereg"
+      },
+      "ms": {
+        "value": "Kereta api"
+      },
+      "nb": {
+        "value": "Tog",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Trein",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pociąg"
+      },
+      "pt-BR": {
+        "value": "Trem",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Comboio",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tren"
+      },
+      "ru": {
+        "value": "Поезд",
+        "romanization": "Poyezd"
+      },
+      "sk": {
+        "value": "Vlak"
+      },
+      "sl": {
+        "value": "Vlak"
+      },
+      "sq": {
+        "value": "Tren"
+      },
+      "sv": {
+        "value": "Tåg",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Treni"
+      },
+      "th": {
+        "value": "รถไฟ",
+        "romanization": "rotfai"
+      },
+      "tr": {
+        "value": "Tren"
+      },
+      "uk": {
+        "value": "Поїзд",
+        "romanization": "Poyizd"
+      },
+      "ur": {
+        "value": "ٹرین",
+        "romanization": "ṭren"
+      },
+      "uz": {
+        "value": "Poyezd"
+      },
+      "vi": {
+        "value": "Tàu hỏa"
+      },
+      "zh": {
+        "value": "火车",
+        "romanization": "huǒchē"
+      }
+    },
+    "airplane": {
+      "with_image": true,
+      "ar": {
+        "value": "طائرة",
+        "romanization": "ta'ira"
+      },
+      "az": {
+        "value": "Təyyarə"
+      },
+      "be": {
+        "value": "Самалёт"
+      },
+      "bg": {
+        "value": "Самолет",
+        "romanization": "Samolet"
+      },
+      "bn": {
+        "value": "বিমান",
+        "romanization": "biman"
+      },
+      "ca": {
+        "value": "Avió",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Letadlo"
+      },
+      "da": {
+        "value": "Fly",
+        "article": "et"
+      },
+      "de": {
+        "value": "Flugzeug",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αεροπλάνο",
+        "article": "το",
+        "romanization": "Aeroplano"
+      },
+      "en": {
+        "value": "Airplane"
+      },
+      "es": {
+        "value": "Avión",
+        "article": "el"
+      },
+      "fa": {
+        "value": "هواپیما",
+        "romanization": "havapeyma"
+      },
+      "fi": {
+        "value": "Lentokone"
+      },
+      "fil": {
+        "value": "Eroplano"
+      },
+      "fr": {
+        "value": "Avion",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Eitleán"
+      },
+      "ha": {
+        "value": "Jirgin sama"
+      },
+      "he": {
+        "value": "מטוס",
+        "romanization": "matos"
+      },
+      "hi": {
+        "value": "हवाई जहाज़",
+        "romanization": "havāī jahāz"
+      },
+      "hu": {
+        "value": "Repülőgép"
+      },
+      "hr": {
+        "value": "Avion"
+      },
+      "id": {
+        "value": "Pesawat terbang"
+      },
+      "is": {
+        "value": "Flugvél"
+      },
+      "it": {
+        "value": "Aereo",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "飛行機",
+        "hiragana": "ひこうき",
+        "katakana": "ヒコウキ",
+        "kanji": "飛行機",
+        "romanization": "hikōki"
+      },
+      "ko": {
+        "value": "비행기",
+        "romanization": "bihaenggi"
+      },
+      "lt": {
+        "value": "Lėktuvas"
+      },
+      "lv": {
+        "value": "Lidmašīna"
+      },
+      "mn": {
+        "value": "Онгоц",
+        "romanization": "Ongots"
+      },
+      "ms": {
+        "value": "Kapal terbang"
+      },
+      "nb": {
+        "value": "Fly",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Vliegtuig",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Samolot"
+      },
+      "pt-BR": {
+        "value": "Avião",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Avião",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Avion"
+      },
+      "ru": {
+        "value": "Самолёт",
+        "romanization": "Samolët"
+      },
+      "sk": {
+        "value": "Lietadlo"
+      },
+      "sl": {
+        "value": "Letalo"
+      },
+      "sq": {
+        "value": "Aeroplan"
+      },
+      "sv": {
+        "value": "Flygplan",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Ndege"
+      },
+      "th": {
+        "value": "เครื่องบิน",
+        "romanization": "khrueang bin"
+      },
+      "tr": {
+        "value": "Uçak"
+      },
+      "uk": {
+        "value": "Літак",
+        "romanization": "Litak"
+      },
+      "ur": {
+        "value": "ہوائی جہاز",
+        "romanization": "hawāī jahāz"
+      },
+      "uz": {
+        "value": "Samolyot"
+      },
+      "vi": {
+        "value": "Máy bay"
+      },
+      "zh": {
+        "value": "飞机",
+        "romanization": "fēijī"
+      }
+    },
+    "bicycle": {
+      "with_image": true,
+      "ar": {
+        "value": "دراجة",
+        "romanization": "darraja"
+      },
+      "az": {
+        "value": "Velosiped"
+      },
+      "be": {
+        "value": "Ровар"
+      },
+      "bg": {
+        "value": "Велосипед",
+        "romanization": "Velosiped"
+      },
+      "bn": {
+        "value": "সাইকেল",
+        "romanization": "saikel"
+      },
+      "ca": {
+        "value": "Bicicleta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Jízdní kolo"
+      },
+      "da": {
+        "value": "Cykel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Fahrrad",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ποδήλατο",
+        "article": "το",
+        "romanization": "Podilato"
+      },
+      "en": {
+        "value": "Bicycle"
+      },
+      "es": {
+        "value": "Bicicleta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دوچرخه",
+        "romanization": "docharkheh"
+      },
+      "fi": {
+        "value": "Polkupyörä"
+      },
+      "fil": {
+        "value": "Bisikleta"
+      },
+      "fr": {
+        "value": "Vélo",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Rothar"
+      },
+      "ha": {
+        "value": "Keke"
+      },
+      "he": {
+        "value": "אופניים",
+        "romanization": "ofanayim"
+      },
+      "hi": {
+        "value": "साइकिल",
+        "romanization": "sāikil"
+      },
+      "hu": {
+        "value": "Kerékpár"
+      },
+      "hr": {
+        "value": "Bicikl"
+      },
+      "id": {
+        "value": "Sepeda"
+      },
+      "is": {
+        "value": "Reiðhjól"
+      },
+      "it": {
+        "value": "Bicicletta",
+        "article": "la"
+      },
+      "ja": {
+        "value": "自転車",
+        "hiragana": "じてんしゃ",
+        "katakana": "ジテンシャ",
+        "kanji": "自転車",
+        "romanization": "jitensha"
+      },
+      "ko": {
+        "value": "자전거",
+        "romanization": "jajeongeo"
+      },
+      "lt": {
+        "value": "Dviratis"
+      },
+      "lv": {
+        "value": "Velosipēds"
+      },
+      "mn": {
+        "value": "Унадаг дугуй",
+        "romanization": "Unadag duguy"
+      },
+      "ms": {
+        "value": "Basikal"
+      },
+      "nb": {
+        "value": "Sykkel",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Fiets",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Rower"
+      },
+      "pt-BR": {
+        "value": "Bicicleta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bicicleta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bicicletă"
+      },
+      "ru": {
+        "value": "Велосипед",
+        "romanization": "Velosiped"
+      },
+      "sk": {
+        "value": "Bicykel"
+      },
+      "sl": {
+        "value": "Kolo"
+      },
+      "sq": {
+        "value": "Biçikletë"
+      },
+      "sv": {
+        "value": "Cykel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Baiskeli"
+      },
+      "th": {
+        "value": "จักรยาน",
+        "romanization": "chakkrayan"
+      },
+      "tr": {
+        "value": "Bisiklet"
+      },
+      "uk": {
+        "value": "Велосипед",
+        "romanization": "Velosyped"
+      },
+      "ur": {
+        "value": "سائیکل",
+        "romanization": "sāikil"
+      },
+      "uz": {
+        "value": "Velosiped"
+      },
+      "vi": {
+        "value": "Xe đạp"
+      },
+      "zh": {
+        "value": "自行车",
+        "romanization": "zìxíngchē"
+      }
+    },
+    "motorcycle": {
+      "with_image": true,
+      "ar": {
+        "value": "دراجة نارية",
+        "romanization": "darraja nariyya"
+      },
+      "az": {
+        "value": "Motosiklet"
+      },
+      "be": {
+        "value": "Матацыкл"
+      },
+      "bg": {
+        "value": "Мотоциклет",
+        "romanization": "Mototsiklet"
+      },
+      "bn": {
+        "value": "মোটরসাইকেল",
+        "romanization": "moṭorsaikel"
+      },
+      "ca": {
+        "value": "Moto",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Motocykl"
+      },
+      "da": {
+        "value": "Motorcykel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Motorrad",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μοτοσικλέτα",
+        "article": "η",
+        "romanization": "Motosikleta"
+      },
+      "en": {
+        "value": "Motorcycle"
+      },
+      "es": {
+        "value": "Motocicleta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "موتورسیکلت",
+        "romanization": "motorsiklet"
+      },
+      "fi": {
+        "value": "Moottoripyörä"
+      },
+      "fil": {
+        "value": "Motorsiklo"
+      },
+      "fr": {
+        "value": "Moto",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Gluaisrothar"
+      },
+      "ha": {
+        "value": "Babur"
+      },
+      "he": {
+        "value": "אופנוע",
+        "romanization": "ofano'a"
+      },
+      "hi": {
+        "value": "मोटरसाइकिल",
+        "romanization": "moṭarsāikil"
+      },
+      "hu": {
+        "value": "Motor"
+      },
+      "hr": {
+        "value": "Motocikl"
+      },
+      "id": {
+        "value": "Sepeda motor"
+      },
+      "is": {
+        "value": "Mótorhjól"
+      },
+      "it": {
+        "value": "Motocicletta",
+        "article": "la"
+      },
+      "ja": {
+        "value": "オートバイ",
+        "hiragana": "おーとばい",
+        "katakana": "オートバイ",
+        "romanization": "ōtobai"
+      },
+      "ko": {
+        "value": "오토바이",
+        "romanization": "otobai"
+      },
+      "lt": {
+        "value": "Motociklas"
+      },
+      "lv": {
+        "value": "Motocikls"
+      },
+      "mn": {
+        "value": "Мотоцикл",
+        "romanization": "Mototsikl"
+      },
+      "ms": {
+        "value": "Motosikal"
+      },
+      "nb": {
+        "value": "Motorsykkel",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Motorfiets",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Motocykl"
+      },
+      "pt-BR": {
+        "value": "Motocicleta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Mota",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Motocicletă"
+      },
+      "ru": {
+        "value": "Мотоцикл",
+        "romanization": "Mototsikl"
+      },
+      "sk": {
+        "value": "Motorka"
+      },
+      "sl": {
+        "value": "Motorno kolo"
+      },
+      "sq": {
+        "value": "Motoçikletë"
+      },
+      "sv": {
+        "value": "Motorcykel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Pikipiki"
+      },
+      "th": {
+        "value": "จักรยานยนต์",
+        "romanization": "chakkrayan yon"
+      },
+      "tr": {
+        "value": "Motosiklet"
+      },
+      "uk": {
+        "value": "Мотоцикл",
+        "romanization": "Mototsykl"
+      },
+      "ur": {
+        "value": "موٹر سائیکل",
+        "romanization": "moṭar sāikil"
+      },
+      "uz": {
+        "value": "Mototsikl"
+      },
+      "vi": {
+        "value": "Xe máy"
+      },
+      "zh": {
+        "value": "摩托车",
+        "romanization": "mótuōchē"
+      }
+    },
+    "taxi": {
+      "with_image": true,
+      "ar": {
+        "value": "سيارة أجرة",
+        "romanization": "sayyarat ujra"
+      },
+      "az": {
+        "value": "Taksi"
+      },
+      "be": {
+        "value": "Таксі"
+      },
+      "bg": {
+        "value": "Такси",
+        "romanization": "Taksi"
+      },
+      "bn": {
+        "value": "ট্যাক্সি",
+        "romanization": "ṭaksi"
+      },
+      "ca": {
+        "value": "Taxi",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Taxi"
+      },
+      "da": {
+        "value": "Taxa",
+        "article": "en"
+      },
+      "de": {
+        "value": "Taxi",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ταξί",
+        "article": "το",
+        "romanization": "Taxi"
+      },
+      "en": {
+        "value": "Taxi"
+      },
+      "es": {
+        "value": "Taxi",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تاکسی",
+        "romanization": "taksi"
+      },
+      "fi": {
+        "value": "Taksi"
+      },
+      "fil": {
+        "value": "Taksi"
+      },
+      "fr": {
+        "value": "Taxi",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tacsaí"
+      },
+      "ha": {
+        "value": "Taksi"
+      },
+      "he": {
+        "value": "מונית",
+        "romanization": "monit"
+      },
+      "hi": {
+        "value": "टैक्सी",
+        "romanization": "ṭaiksī"
+      },
+      "hu": {
+        "value": "Taxi"
+      },
+      "hr": {
+        "value": "Taksi"
+      },
+      "id": {
+        "value": "Taksi"
+      },
+      "is": {
+        "value": "Leigubíll"
+      },
+      "it": {
+        "value": "Taxi",
+        "article": "il"
+      },
+      "ja": {
+        "value": "タクシー",
+        "hiragana": "たくしー",
+        "katakana": "タクシー",
+        "romanization": "takushī"
+      },
+      "ko": {
+        "value": "택시",
+        "romanization": "taeksi"
+      },
+      "lt": {
+        "value": "Taksi"
+      },
+      "lv": {
+        "value": "Taksometrs"
+      },
+      "mn": {
+        "value": "Такси",
+        "romanization": "Taksi"
+      },
+      "ms": {
+        "value": "Teksi"
+      },
+      "nb": {
+        "value": "Taxi",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Taxi",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Taksówka"
+      },
+      "pt-BR": {
+        "value": "Táxi",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Táxi",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Taxi"
+      },
+      "ru": {
+        "value": "Такси",
+        "romanization": "Taksi"
+      },
+      "sk": {
+        "value": "Taxi"
+      },
+      "sl": {
+        "value": "Taksi"
+      },
+      "sq": {
+        "value": "Taksi"
+      },
+      "sv": {
+        "value": "Taxi",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Teksi"
+      },
+      "th": {
+        "value": "แท็กซี่",
+        "romanization": "thaeksi"
+      },
+      "tr": {
+        "value": "Taksi"
+      },
+      "uk": {
+        "value": "Таксі",
+        "romanization": "Taksi"
+      },
+      "ur": {
+        "value": "ٹیکسی",
+        "romanization": "ṭaiksī"
+      },
+      "uz": {
+        "value": "Taksi"
+      },
+      "vi": {
+        "value": "Xe taxi"
+      },
+      "zh": {
+        "value": "出租车",
+        "romanization": "chūzūchē"
+      }
+    },
+    "subway": {
+      "ar": {
+        "value": "قطار أنفاق",
+        "romanization": "qitar anfaq"
+      },
+      "az": {
+        "value": "Metro"
+      },
+      "be": {
+        "value": "Метро"
+      },
+      "bg": {
+        "value": "Метро",
+        "romanization": "Metro"
+      },
+      "bn": {
+        "value": "মেট্রো",
+        "romanization": "meṭro"
+      },
+      "ca": {
+        "value": "Metro",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Metro"
+      },
+      "da": {
+        "value": "Metro",
+        "article": "en"
+      },
+      "de": {
+        "value": "U-Bahn",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μετρό",
+        "article": "το",
+        "romanization": "Metro"
+      },
+      "en": {
+        "value": "Subway"
+      },
+      "es": {
+        "value": "Metro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مترو",
+        "romanization": "metro"
+      },
+      "fi": {
+        "value": "Metro"
+      },
+      "fil": {
+        "value": "Subway"
+      },
+      "fr": {
+        "value": "Métro",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Meitreo"
+      },
+      "ha": {
+        "value": "Jirgin ƙasa na ƙarƙashin ƙasa"
+      },
+      "he": {
+        "value": "רכבת תחתית",
+        "romanization": "rakevet takhtit"
+      },
+      "hi": {
+        "value": "मेट्रो",
+        "romanization": "meṭro"
+      },
+      "hu": {
+        "value": "Metró"
+      },
+      "hr": {
+        "value": "Podzemna željeznica"
+      },
+      "id": {
+        "value": "Kereta bawah tanah"
+      },
+      "is": {
+        "value": "Neðanjarðarlest"
+      },
+      "it": {
+        "value": "Metropolitana",
+        "article": "la"
+      },
+      "ja": {
+        "value": "地下鉄",
+        "hiragana": "ちかてつ",
+        "katakana": "チカテツ",
+        "kanji": "地下鉄",
+        "romanization": "chikatetsu"
+      },
+      "ko": {
+        "value": "지하철",
+        "romanization": "jihacheol"
+      },
+      "lt": {
+        "value": "Metro"
+      },
+      "lv": {
+        "value": "Metro"
+      },
+      "mn": {
+        "value": "Метро",
+        "romanization": "Metro"
+      },
+      "ms": {
+        "value": "Kereta api bawah tanah"
+      },
+      "nb": {
+        "value": "T-bane",
+        "article": "en",
+        "word_with_article": "T-bane"
+      },
+      "nl": {
+        "value": "Metro",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Metro"
+      },
+      "pt-BR": {
+        "value": "Metrô",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Metro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Metrou"
+      },
+      "ru": {
+        "value": "Метро",
+        "romanization": "Metro"
+      },
+      "sk": {
+        "value": "Metro"
+      },
+      "sl": {
+        "value": "Metro"
+      },
+      "sq": {
+        "value": "Metro"
+      },
+      "sv": {
+        "value": "Tunnelbana",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Treni ya chini ya ardhi"
+      },
+      "th": {
+        "value": "รถไฟใต้ดิน",
+        "romanization": "rotfai taidin"
+      },
+      "tr": {
+        "value": "Metro"
+      },
+      "uk": {
+        "value": "Метро",
+        "romanization": "Metro"
+      },
+      "ur": {
+        "value": "میٹرو",
+        "romanization": "meṭro"
+      },
+      "uz": {
+        "value": "Metro"
+      },
+      "vi": {
+        "value": "Tàu điện ngầm"
+      },
+      "zh": {
+        "value": "地铁",
+        "romanization": "dìtiě"
+      }
+    },
+    "boat": {
+      "with_image": true,
+      "ar": {
+        "value": "قارب",
+        "romanization": "qarib"
+      },
+      "az": {
+        "value": "Qayıq"
+      },
+      "be": {
+        "value": "Лодка"
+      },
+      "bg": {
+        "value": "Лодка",
+        "romanization": "Lodka"
+      },
+      "bn": {
+        "value": "নৌকা",
+        "romanization": "nouka"
+      },
+      "ca": {
+        "value": "Barca",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Loďka"
+      },
+      "da": {
+        "value": "Båd",
+        "article": "en"
+      },
+      "de": {
+        "value": "Boot",
+        "article": "das"
+      },
+      "el": {
+        "value": "Βάρκα",
+        "article": "η",
+        "romanization": "Varka"
+      },
+      "en": {
+        "value": "Boat"
+      },
+      "es": {
+        "value": "Barca",
+        "article": "la"
+      },
+      "fa": {
+        "value": "قایق",
+        "romanization": "ghayegh"
+      },
+      "fi": {
+        "value": "Vene"
+      },
+      "fil": {
+        "value": "Bangka"
+      },
+      "fr": {
+        "value": "Bateau",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bád"
+      },
+      "ha": {
+        "value": "Kwale-kwale"
+      },
+      "he": {
+        "value": "סירה",
+        "romanization": "sira"
+      },
+      "hi": {
+        "value": "नाव",
+        "romanization": "nāv"
+      },
+      "hu": {
+        "value": "Csónak"
+      },
+      "hr": {
+        "value": "Čamac"
+      },
+      "id": {
+        "value": "Perahu"
+      },
+      "is": {
+        "value": "Bátur"
+      },
+      "it": {
+        "value": "Barca",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ボート",
+        "hiragana": "ぼーと",
+        "katakana": "ボート",
+        "romanization": "bōto"
+      },
+      "ko": {
+        "value": "보트",
+        "romanization": "boteu"
+      },
+      "lt": {
+        "value": "Valtis"
+      },
+      "lv": {
+        "value": "Laiva"
+      },
+      "mn": {
+        "value": "Завь",
+        "romanization": "Zavi"
+      },
+      "ms": {
+        "value": "Bot"
+      },
+      "nb": {
+        "value": "Båt",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Boot",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Łódź"
+      },
+      "pt-BR": {
+        "value": "Barco",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Barco",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Barcă"
+      },
+      "ru": {
+        "value": "Лодка",
+        "romanization": "Lodka"
+      },
+      "sk": {
+        "value": "Čln"
+      },
+      "sl": {
+        "value": "Čoln"
+      },
+      "sq": {
+        "value": "Varkë"
+      },
+      "sv": {
+        "value": "Båt",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mashua"
+      },
+      "th": {
+        "value": "เรือ",
+        "romanization": "ruea"
+      },
+      "tr": {
+        "value": "Tekne"
+      },
+      "uk": {
+        "value": "Човен",
+        "romanization": "Choven"
+      },
+      "ur": {
+        "value": "کشتی",
+        "romanization": "kashtī"
+      },
+      "uz": {
+        "value": "Qayiq"
+      },
+      "vi": {
+        "value": "Thuyền"
+      },
+      "zh": {
+        "value": "小船",
+        "romanization": "xiǎochuán"
+      }
+    },
+    "ship": {
+      "with_image": true,
+      "ar": {
+        "value": "سفينة",
+        "romanization": "safina"
+      },
+      "az": {
+        "value": "Gəmi"
+      },
+      "be": {
+        "value": "Карабль"
+      },
+      "bg": {
+        "value": "Кораб",
+        "romanization": "Korab"
+      },
+      "bn": {
+        "value": "জাহাজ",
+        "romanization": "jahaj"
+      },
+      "ca": {
+        "value": "Vaixell",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Loď"
+      },
+      "da": {
+        "value": "Skib",
+        "article": "et"
+      },
+      "de": {
+        "value": "Schiff",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πλοίο",
+        "article": "το",
+        "romanization": "Ploio"
+      },
+      "en": {
+        "value": "Ship"
+      },
+      "es": {
+        "value": "Barco",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کشتی",
+        "romanization": "keshti"
+      },
+      "fi": {
+        "value": "Laiva"
+      },
+      "fil": {
+        "value": "Barko"
+      },
+      "fr": {
+        "value": "Navire",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Long"
+      },
+      "ha": {
+        "value": "Jirgin ruwa"
+      },
+      "he": {
+        "value": "אונייה",
+        "romanization": "oniya"
+      },
+      "hi": {
+        "value": "जहाज़",
+        "romanization": "jahāz"
+      },
+      "hu": {
+        "value": "Hajó"
+      },
+      "hr": {
+        "value": "Brod"
+      },
+      "id": {
+        "value": "Kapal"
+      },
+      "is": {
+        "value": "Skip"
+      },
+      "it": {
+        "value": "Nave",
+        "article": "la"
+      },
+      "ja": {
+        "value": "船",
+        "hiragana": "ふね",
+        "katakana": "フネ",
+        "kanji": "船",
+        "romanization": "fune"
+      },
+      "ko": {
+        "value": "배",
+        "romanization": "bae"
+      },
+      "lt": {
+        "value": "Laivas"
+      },
+      "lv": {
+        "value": "Kuģis"
+      },
+      "mn": {
+        "value": "Усан онгоц",
+        "romanization": "Usan ongots"
+      },
+      "ms": {
+        "value": "Kapal"
+      },
+      "nb": {
+        "value": "Skip",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Schip",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Statek"
+      },
+      "pt-BR": {
+        "value": "Navio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Navio",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Vapor"
+      },
+      "ru": {
+        "value": "Корабль",
+        "romanization": "Korabl"
+      },
+      "sk": {
+        "value": "Loď"
+      },
+      "sl": {
+        "value": "Ladja"
+      },
+      "sq": {
+        "value": "Anije"
+      },
+      "sv": {
+        "value": "Skepp",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Meli"
+      },
+      "th": {
+        "value": "เรือใหญ่",
+        "romanization": "ruea yai"
+      },
+      "tr": {
+        "value": "Gemi"
+      },
+      "uk": {
+        "value": "Корабель",
+        "romanization": "Korabel"
+      },
+      "ur": {
+        "value": "جہاز",
+        "romanization": "jahāz"
+      },
+      "uz": {
+        "value": "Kema"
+      },
+      "vi": {
+        "value": "Tàu"
+      },
+      "zh": {
+        "value": "轮船",
+        "romanization": "lúnchuán"
+      }
+    },
+    "truck": {
+      "with_image": true,
+      "ar": {
+        "value": "شاحنة",
+        "romanization": "shahina"
+      },
+      "az": {
+        "value": "Yük maşını"
+      },
+      "be": {
+        "value": "Грузавік"
+      },
+      "bg": {
+        "value": "Камион",
+        "romanization": "Kamion"
+      },
+      "bn": {
+        "value": "ট্রাক",
+        "romanization": "ṭrak"
+      },
+      "ca": {
+        "value": "Camió",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Nákladní vůz"
+      },
+      "da": {
+        "value": "Lastbil",
+        "article": "en"
+      },
+      "de": {
+        "value": "LKW",
+        "article": "der"
+      },
+      "el": {
+        "value": "Φορτηγό",
+        "article": "το",
+        "romanization": "Fortigo"
+      },
+      "en": {
+        "value": "Truck"
+      },
+      "es": {
+        "value": "Camión",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کامیون",
+        "romanization": "kamiyon"
+      },
+      "fi": {
+        "value": "Kuorma-auto"
+      },
+      "fil": {
+        "value": "Trak"
+      },
+      "fr": {
+        "value": "Camion",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Trucail"
+      },
+      "ha": {
+        "value": "Babbar mota"
+      },
+      "he": {
+        "value": "משאית",
+        "romanization": "masa'it"
+      },
+      "hi": {
+        "value": "ट्रक",
+        "romanization": "ṭrak"
+      },
+      "hu": {
+        "value": "Teherautó"
+      },
+      "hr": {
+        "value": "Kamion"
+      },
+      "id": {
+        "value": "Truk"
+      },
+      "is": {
+        "value": "Vörubíll"
+      },
+      "it": {
+        "value": "Camion",
+        "article": "il"
+      },
+      "ja": {
+        "value": "トラック",
+        "hiragana": "とらっく",
+        "katakana": "トラック",
+        "romanization": "torakku"
+      },
+      "ko": {
+        "value": "트럭",
+        "romanization": "teureok"
+      },
+      "lt": {
+        "value": "Sunkvežimis"
+      },
+      "lv": {
+        "value": "Kravas automašīna"
+      },
+      "mn": {
+        "value": "Ачааны машин",
+        "romanization": "Achaany mashin"
+      },
+      "ms": {
+        "value": "Trak"
+      },
+      "nb": {
+        "value": "Lastebil",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vrachtwagen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ciężarówka"
+      },
+      "pt-BR": {
+        "value": "Caminhão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Camião",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Camion"
+      },
+      "ru": {
+        "value": "Грузовик",
+        "romanization": "Gruzovik"
+      },
+      "sk": {
+        "value": "Kamión"
+      },
+      "sl": {
+        "value": "Tovornjak"
+      },
+      "sq": {
+        "value": "Kamion"
+      },
+      "sv": {
+        "value": "Lastbil",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Lori"
+      },
+      "th": {
+        "value": "รถบรรทุก",
+        "romanization": "rot banthuk"
+      },
+      "tr": {
+        "value": "Kamyon"
+      },
+      "uk": {
+        "value": "Вантажівка",
+        "romanization": "Vantazhivka"
+      },
+      "ur": {
+        "value": "ٹرک",
+        "romanization": "ṭrak"
+      },
+      "uz": {
+        "value": "Yuk mashinasi"
+      },
+      "vi": {
+        "value": "Xe tải"
+      },
+      "zh": {
+        "value": "卡车",
+        "romanization": "kǎchē"
+      }
+    },
+    "helicopter": {
+      "with_image": true,
+      "ar": {
+        "value": "هليكوبتر",
+        "romanization": "hilikubtir"
+      },
+      "az": {
+        "value": "Helikopter"
+      },
+      "be": {
+        "value": "Верталёт"
+      },
+      "bg": {
+        "value": "Хеликоптер",
+        "romanization": "Helikopter"
+      },
+      "bn": {
+        "value": "হেলিকপ্টার",
+        "romanization": "helikopṭar"
+      },
+      "ca": {
+        "value": "Helicòpter",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Vrtulník"
+      },
+      "da": {
+        "value": "Helikopter",
+        "article": "en"
+      },
+      "de": {
+        "value": "Hubschrauber",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ελικόπτερο",
+        "article": "το",
+        "romanization": "Elikoptero"
+      },
+      "en": {
+        "value": "Helicopter"
+      },
+      "es": {
+        "value": "Helicóptero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "هلیکوپتر",
+        "romanization": "helikopter"
+      },
+      "fi": {
+        "value": "Helikopteri"
+      },
+      "fil": {
+        "value": "Helikopter"
+      },
+      "fr": {
+        "value": "Hélicoptère",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Héileacaptar"
+      },
+      "ha": {
+        "value": "Jirgi mai saukar ungulu"
+      },
+      "he": {
+        "value": "מסוק",
+        "romanization": "masok"
+      },
+      "hi": {
+        "value": "हेलीकॉप्टर",
+        "romanization": "helīkopṭar"
+      },
+      "hu": {
+        "value": "Helikopter"
+      },
+      "hr": {
+        "value": "Helikopter"
+      },
+      "id": {
+        "value": "Helikopter"
+      },
+      "is": {
+        "value": "Þyrla"
+      },
+      "it": {
+        "value": "Elicottero",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ヘリコプター",
+        "hiragana": "へりこぷたー",
+        "katakana": "ヘリコプター",
+        "romanization": "herikoputā"
+      },
+      "ko": {
+        "value": "헬리콥터",
+        "romanization": "hellikopteo"
+      },
+      "lt": {
+        "value": "Sraigtasparnis"
+      },
+      "lv": {
+        "value": "Helikopters"
+      },
+      "mn": {
+        "value": "Нисдэг тэрэг",
+        "romanization": "Nisdeg tereg"
+      },
+      "ms": {
+        "value": "Helikopter"
+      },
+      "nb": {
+        "value": "Helikopter",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Helikopter",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Śmigłowiec"
+      },
+      "pt-BR": {
+        "value": "Helicóptero",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Helicóptero",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Elicopter"
+      },
+      "ru": {
+        "value": "Вертолёт",
+        "romanization": "Vertolët"
+      },
+      "sk": {
+        "value": "Vrtuľník"
+      },
+      "sl": {
+        "value": "Helikopter"
+      },
+      "sq": {
+        "value": "Helikopter"
+      },
+      "sv": {
+        "value": "Helikopter",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Helikopta"
+      },
+      "th": {
+        "value": "เฮลิคอปเตอร์",
+        "romanization": "helikhoptoe"
+      },
+      "tr": {
+        "value": "Helikopter"
+      },
+      "uk": {
+        "value": "Вертоліт",
+        "romanization": "Vertolit"
+      },
+      "ur": {
+        "value": "ہیلی کاپٹر",
+        "romanization": "helī kāpṭar"
+      },
+      "uz": {
+        "value": "Vertolyot"
+      },
+      "vi": {
+        "value": "Trực thăng"
+      },
+      "zh": {
+        "value": "直升机",
+        "romanization": "zhíshēngjī"
+      }
+    }
+  }
+}

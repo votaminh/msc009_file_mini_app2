@@ -1,0 +1,2558 @@
+{
+  "default": {
+    "water": {
+      "with_image": true,
+      "ar": {
+        "value": "ماء",
+        "romanization": "ma'"
+      },
+      "az": {
+        "value": "Su"
+      },
+      "be": {
+        "value": "Вада"
+      },
+      "bg": {
+        "value": "Вода",
+        "romanization": "Voda"
+      },
+      "bn": {
+        "value": "পানি",
+        "romanization": "pani"
+      },
+      "ca": {
+        "value": "Aigua",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Voda"
+      },
+      "da": {
+        "value": "Vand",
+        "article": "et"
+      },
+      "de": {
+        "value": "Wasser",
+        "article": "das"
+      },
+      "el": {
+        "value": "Νερό",
+        "article": "το",
+        "romanization": "Nero"
+      },
+      "en": {
+        "value": "Water"
+      },
+      "es": {
+        "value": "Agua",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آب",
+        "romanization": "ab"
+      },
+      "fi": {
+        "value": "Vesi"
+      },
+      "fil": {
+        "value": "Tubig"
+      },
+      "fr": {
+        "value": "Eau",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Uisce"
+      },
+      "ha": {
+        "value": "Ruwa"
+      },
+      "he": {
+        "value": "מים",
+        "romanization": "mayim"
+      },
+      "hi": {
+        "value": "पानी",
+        "romanization": "pānī"
+      },
+      "hu": {
+        "value": "Víz"
+      },
+      "hr": {
+        "value": "Voda"
+      },
+      "id": {
+        "value": "Air"
+      },
+      "is": {
+        "value": "Vatn"
+      },
+      "it": {
+        "value": "Acqua",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "水",
+        "hiragana": "みず",
+        "katakana": "ミズ",
+        "kanji": "水",
+        "romanization": "mizu"
+      },
+      "ko": {
+        "value": "물",
+        "romanization": "mul"
+      },
+      "lt": {
+        "value": "Vanduo"
+      },
+      "lv": {
+        "value": "Ūdens"
+      },
+      "mn": {
+        "value": "Ус",
+        "romanization": "Us"
+      },
+      "ms": {
+        "value": "Air"
+      },
+      "nb": {
+        "value": "Vann",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Water",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Woda"
+      },
+      "pt-BR": {
+        "value": "Água",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Água",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Apă"
+      },
+      "ru": {
+        "value": "Вода",
+        "romanization": "Voda"
+      },
+      "sk": {
+        "value": "Voda"
+      },
+      "sl": {
+        "value": "Voda"
+      },
+      "sq": {
+        "value": "Ujë"
+      },
+      "sv": {
+        "value": "Vatten",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Maji"
+      },
+      "th": {
+        "value": "น้ำ",
+        "romanization": "nam"
+      },
+      "tr": {
+        "value": "Su"
+      },
+      "uk": {
+        "value": "Вода",
+        "romanization": "Voda"
+      },
+      "ur": {
+        "value": "پانی",
+        "romanization": "pānī"
+      },
+      "uz": {
+        "value": "Suv"
+      },
+      "vi": {
+        "value": "Nước"
+      },
+      "zh": {
+        "value": "水",
+        "romanization": "shuǐ"
+      }
+    },
+    "tea": {
+      "with_image": true,
+      "ar": {
+        "value": "شاي",
+        "romanization": "shay"
+      },
+      "az": {
+        "value": "Çay"
+      },
+      "be": {
+        "value": "Гарбата"
+      },
+      "bg": {
+        "value": "Чай",
+        "romanization": "Chay"
+      },
+      "bn": {
+        "value": "চা",
+        "romanization": "cha"
+      },
+      "ca": {
+        "value": "Te",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Čaj"
+      },
+      "da": {
+        "value": "Te",
+        "article": "en"
+      },
+      "de": {
+        "value": "Tee",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τσάι",
+        "article": "το",
+        "romanization": "Tsai"
+      },
+      "en": {
+        "value": "Tea"
+      },
+      "es": {
+        "value": "Té",
+        "article": "el"
+      },
+      "fa": {
+        "value": "چای",
+        "romanization": "chay"
+      },
+      "fi": {
+        "value": "Tee"
+      },
+      "fil": {
+        "value": "Tsaa"
+      },
+      "fr": {
+        "value": "Thé",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tae"
+      },
+      "ha": {
+        "value": "Shayi"
+      },
+      "he": {
+        "value": "תה",
+        "romanization": "te"
+      },
+      "hi": {
+        "value": "चाय",
+        "romanization": "chāy"
+      },
+      "hu": {
+        "value": "Tea"
+      },
+      "hr": {
+        "value": "Čaj"
+      },
+      "id": {
+        "value": "Teh"
+      },
+      "is": {
+        "value": "Te"
+      },
+      "it": {
+        "value": "Tè",
+        "article": "il"
+      },
+      "ja": {
+        "value": "お茶",
+        "hiragana": "おちゃ",
+        "katakana": "オチャ",
+        "kanji": "お茶",
+        "romanization": "ocha"
+      },
+      "ko": {
+        "value": "차",
+        "romanization": "cha"
+      },
+      "lt": {
+        "value": "Arbata"
+      },
+      "lv": {
+        "value": "Tēja"
+      },
+      "mn": {
+        "value": "Цай",
+        "romanization": "Tsay"
+      },
+      "ms": {
+        "value": "Teh"
+      },
+      "nb": {
+        "value": "Te",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Thee",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Herbata"
+      },
+      "pt-BR": {
+        "value": "Chá",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Chá",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ceai"
+      },
+      "ru": {
+        "value": "Чай",
+        "romanization": "Chay"
+      },
+      "sk": {
+        "value": "Čaj"
+      },
+      "sl": {
+        "value": "Čaj"
+      },
+      "sq": {
+        "value": "Çaj"
+      },
+      "sv": {
+        "value": "Te",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Chai"
+      },
+      "th": {
+        "value": "ชา",
+        "romanization": "cha"
+      },
+      "tr": {
+        "value": "Çay"
+      },
+      "uk": {
+        "value": "Чай",
+        "romanization": "Chay"
+      },
+      "ur": {
+        "value": "چائے",
+        "romanization": "chāy"
+      },
+      "uz": {
+        "value": "Choy"
+      },
+      "vi": {
+        "value": "Trà"
+      },
+      "zh": {
+        "value": "茶",
+        "romanization": "chá"
+      }
+    },
+    "coffee": {
+      "with_image": true,
+      "ar": {
+        "value": "قهوة",
+        "romanization": "qahwa"
+      },
+      "az": {
+        "value": "Qəhvə"
+      },
+      "be": {
+        "value": "Кава"
+      },
+      "bg": {
+        "value": "Кафе",
+        "romanization": "Kafe"
+      },
+      "bn": {
+        "value": "কফি",
+        "romanization": "kophi"
+      },
+      "ca": {
+        "value": "Cafè",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Káva"
+      },
+      "da": {
+        "value": "Kaffe",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kaffee",
+        "article": "der"
+      },
+      "el": {
+        "value": "Καφές",
+        "article": "ο",
+        "romanization": "Kafes"
+      },
+      "en": {
+        "value": "Coffee"
+      },
+      "es": {
+        "value": "Café",
+        "article": "el"
+      },
+      "fa": {
+        "value": "قهوه",
+        "romanization": "ghahveh"
+      },
+      "fi": {
+        "value": "Kahvi"
+      },
+      "fil": {
+        "value": "Kape"
+      },
+      "fr": {
+        "value": "Café",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Caife"
+      },
+      "ha": {
+        "value": "Kofi"
+      },
+      "he": {
+        "value": "קפה",
+        "romanization": "kafe"
+      },
+      "hi": {
+        "value": "कॉफ़ी",
+        "romanization": "kofī"
+      },
+      "hu": {
+        "value": "Kávé"
+      },
+      "hr": {
+        "value": "Kava"
+      },
+      "id": {
+        "value": "Kopi"
+      },
+      "is": {
+        "value": "Kaffi"
+      },
+      "it": {
+        "value": "Caffè",
+        "article": "il"
+      },
+      "ja": {
+        "value": "コーヒー",
+        "hiragana": "こーひー",
+        "katakana": "コーヒー",
+        "romanization": "kōhī"
+      },
+      "ko": {
+        "value": "커피",
+        "romanization": "keopi"
+      },
+      "lt": {
+        "value": "Kava"
+      },
+      "lv": {
+        "value": "Kafija"
+      },
+      "mn": {
+        "value": "Кофе",
+        "romanization": "Kofe"
+      },
+      "ms": {
+        "value": "Kopi"
+      },
+      "nb": {
+        "value": "Kaffe",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Koffie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kawa"
+      },
+      "pt-BR": {
+        "value": "Café",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Café",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cafea"
+      },
+      "ru": {
+        "value": "Кофе",
+        "romanization": "Kofe"
+      },
+      "sk": {
+        "value": "Káva"
+      },
+      "sl": {
+        "value": "Kava"
+      },
+      "sq": {
+        "value": "Kafe"
+      },
+      "sv": {
+        "value": "Kaffe",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kahawa"
+      },
+      "th": {
+        "value": "กาแฟ",
+        "romanization": "kafae"
+      },
+      "tr": {
+        "value": "Kahve"
+      },
+      "uk": {
+        "value": "Кава",
+        "romanization": "Kava"
+      },
+      "ur": {
+        "value": "کافی",
+        "romanization": "kāfī"
+      },
+      "uz": {
+        "value": "Qahva"
+      },
+      "vi": {
+        "value": "Cà phê"
+      },
+      "zh": {
+        "value": "咖啡",
+        "romanization": "kāfēi"
+      }
+    },
+    "milk": {
+      "with_image": true,
+      "ar": {
+        "value": "حليب",
+        "romanization": "halib"
+      },
+      "az": {
+        "value": "Süd"
+      },
+      "be": {
+        "value": "Малако"
+      },
+      "bg": {
+        "value": "Мляко",
+        "romanization": "Mlyako"
+      },
+      "bn": {
+        "value": "দুধ",
+        "romanization": "dudh"
+      },
+      "ca": {
+        "value": "Llet",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Mléko"
+      },
+      "da": {
+        "value": "Mælk",
+        "article": "en"
+      },
+      "de": {
+        "value": "Milch",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γάλα",
+        "article": "το",
+        "romanization": "Gala"
+      },
+      "en": {
+        "value": "Milk"
+      },
+      "es": {
+        "value": "Leche",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شیر",
+        "romanization": "shir"
+      },
+      "fi": {
+        "value": "Maito"
+      },
+      "fil": {
+        "value": "Gatas"
+      },
+      "fr": {
+        "value": "Lait",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bainne"
+      },
+      "ha": {
+        "value": "Madara"
+      },
+      "he": {
+        "value": "חלב",
+        "romanization": "khalav"
+      },
+      "hi": {
+        "value": "दूध",
+        "romanization": "dūdh"
+      },
+      "hu": {
+        "value": "Tej"
+      },
+      "hr": {
+        "value": "Mlijeko"
+      },
+      "id": {
+        "value": "Susu"
+      },
+      "is": {
+        "value": "Mjólk"
+      },
+      "it": {
+        "value": "Latte",
+        "article": "il"
+      },
+      "ja": {
+        "value": "牛乳",
+        "hiragana": "ぎゅうにゅう",
+        "katakana": "ギュウニュウ",
+        "kanji": "牛乳",
+        "romanization": "gyūnyū"
+      },
+      "ko": {
+        "value": "우유",
+        "romanization": "uyu"
+      },
+      "lt": {
+        "value": "Pienas"
+      },
+      "lv": {
+        "value": "Piens"
+      },
+      "mn": {
+        "value": "Сүү",
+        "romanization": "Süü"
+      },
+      "ms": {
+        "value": "Susu"
+      },
+      "nb": {
+        "value": "Melk",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Melk",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Mleko"
+      },
+      "pt-BR": {
+        "value": "Leite",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Leite",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Lapte"
+      },
+      "ru": {
+        "value": "Молоко",
+        "romanization": "Moloko"
+      },
+      "sk": {
+        "value": "Mlieko"
+      },
+      "sl": {
+        "value": "Mleko"
+      },
+      "sq": {
+        "value": "Qumësht"
+      },
+      "sv": {
+        "value": "Mjölk",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Maziwa"
+      },
+      "th": {
+        "value": "นม",
+        "romanization": "nom"
+      },
+      "tr": {
+        "value": "Süt"
+      },
+      "uk": {
+        "value": "Молоко",
+        "romanization": "Moloko"
+      },
+      "ur": {
+        "value": "دودھ",
+        "romanization": "dūdh"
+      },
+      "uz": {
+        "value": "Sut"
+      },
+      "vi": {
+        "value": "Sữa"
+      },
+      "zh": {
+        "value": "牛奶",
+        "romanization": "niúnǎi"
+      }
+    },
+    "juice": {
+      "with_image": true,
+      "ar": {
+        "value": "عصير",
+        "romanization": "asir"
+      },
+      "az": {
+        "value": "Meyvə suyu"
+      },
+      "be": {
+        "value": "Сок"
+      },
+      "bg": {
+        "value": "Сок",
+        "romanization": "Sok"
+      },
+      "bn": {
+        "value": "জুস",
+        "romanization": "jus"
+      },
+      "ca": {
+        "value": "Suc",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Džus"
+      },
+      "da": {
+        "value": "Juice",
+        "article": "en"
+      },
+      "de": {
+        "value": "Saft",
+        "article": "der"
+      },
+      "el": {
+        "value": "Χυμός",
+        "article": "ο",
+        "romanization": "Chymos"
+      },
+      "en": {
+        "value": "Juice"
+      },
+      "es": {
+        "value": "Zumo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آبمیوه",
+        "romanization": "abmiveh"
+      },
+      "fi": {
+        "value": "Mehu"
+      },
+      "fil": {
+        "value": "Juice"
+      },
+      "fr": {
+        "value": "Jus de fruit",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Sú"
+      },
+      "ha": {
+        "value": "Ruwan ’ya’yan itace"
+      },
+      "he": {
+        "value": "מיץ",
+        "romanization": "mits"
+      },
+      "hi": {
+        "value": "जूस",
+        "romanization": "jūs"
+      },
+      "hu": {
+        "value": "Gyümölcslé"
+      },
+      "hr": {
+        "value": "Sok"
+      },
+      "id": {
+        "value": "Jus"
+      },
+      "is": {
+        "value": "Safi"
+      },
+      "it": {
+        "value": "Succo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ジュース",
+        "hiragana": "じゅーす",
+        "katakana": "ジュース",
+        "romanization": "jūsu"
+      },
+      "ko": {
+        "value": "주스",
+        "romanization": "juseu"
+      },
+      "lt": {
+        "value": "Sultys"
+      },
+      "lv": {
+        "value": "Sula"
+      },
+      "mn": {
+        "value": "Шүүс",
+        "romanization": "Shüüs"
+      },
+      "ms": {
+        "value": "Jus"
+      },
+      "nb": {
+        "value": "Juice",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Sap",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Sok"
+      },
+      "pt-BR": {
+        "value": "Suco",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Sumo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Suc"
+      },
+      "ru": {
+        "value": "Сок",
+        "romanization": "Sok"
+      },
+      "sk": {
+        "value": "Džús"
+      },
+      "sl": {
+        "value": "Sok"
+      },
+      "sq": {
+        "value": "Lëng"
+      },
+      "sv": {
+        "value": "Juice",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Juisi"
+      },
+      "th": {
+        "value": "น้ำผลไม้",
+        "romanization": "nam phonlamai"
+      },
+      "tr": {
+        "value": "Meyve suyu"
+      },
+      "uk": {
+        "value": "Сік",
+        "romanization": "Sik"
+      },
+      "ur": {
+        "value": "جوس",
+        "romanization": "jūs"
+      },
+      "uz": {
+        "value": "Sharbat"
+      },
+      "vi": {
+        "value": "Nước hoa quả"
+      },
+      "zh": {
+        "value": "果汁",
+        "romanization": "guǒzhī"
+      }
+    },
+    "soda": {
+      "with_image": true,
+      "ar": {
+        "value": "مشروب غازي",
+        "romanization": "mashrub ghazi"
+      },
+      "az": {
+        "value": "Qazlı içki"
+      },
+      "be": {
+        "value": "Газіроўка"
+      },
+      "bg": {
+        "value": "Газирана напитка",
+        "romanization": "Gazirana napitka"
+      },
+      "bn": {
+        "value": "সোডা",
+        "romanization": "soḍa"
+      },
+      "ca": {
+        "value": "Refresc",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Limonáda"
+      },
+      "da": {
+        "value": "Sodavand",
+        "article": "en"
+      },
+      "de": {
+        "value": "Softdrink",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αναψυκτικό",
+        "article": "το",
+        "romanization": "Anapsyktiko"
+      },
+      "en": {
+        "value": "Soda"
+      },
+      "es": {
+        "value": "Refresco",
+        "article": "el"
+      },
+      "fa": {
+        "value": "نوشابه",
+        "romanization": "nushabeh"
+      },
+      "fi": {
+        "value": "Virvoitusjuoma"
+      },
+      "fil": {
+        "value": "Softdrinks"
+      },
+      "fr": {
+        "value": "Soda",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Deoch bhog"
+      },
+      "ha": {
+        "value": "Lemun kwalba"
+      },
+      "he": {
+        "value": "משקה מוגז",
+        "romanization": "mashke mugaz"
+      },
+      "hi": {
+        "value": "सोडा",
+        "romanization": "soḍā"
+      },
+      "hu": {
+        "value": "Üdítő"
+      },
+      "hr": {
+        "value": "Gazirani sok"
+      },
+      "id": {
+        "value": "Soda"
+      },
+      "is": {
+        "value": "Gos"
+      },
+      "it": {
+        "value": "Bibita gassata",
+        "article": "la"
+      },
+      "ja": {
+        "value": "炭酸飲料",
+        "hiragana": "たんさんいんりょう",
+        "katakana": "タンサンインリョウ",
+        "kanji": "炭酸飲料",
+        "romanization": "tansan'inryō"
+      },
+      "ko": {
+        "value": "탄산음료",
+        "romanization": "tansaneumnyo"
+      },
+      "lt": {
+        "value": "Gazuotas gėrimas"
+      },
+      "lv": {
+        "value": "Limonāde"
+      },
+      "mn": {
+        "value": "Хийжүүлсэн ундаа",
+        "romanization": "Khiyjüülsen undaa"
+      },
+      "ms": {
+        "value": "Air soda"
+      },
+      "nb": {
+        "value": "Brus",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Frisdrank",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Napój gazowany"
+      },
+      "pt-BR": {
+        "value": "Refrigerante",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Refrigerante",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Suc acidulat"
+      },
+      "ru": {
+        "value": "Газированный напиток",
+        "romanization": "Gazirovannyy napitok"
+      },
+      "sk": {
+        "value": "Sýtený nápoj"
+      },
+      "sl": {
+        "value": "Gazirana pijača"
+      },
+      "sq": {
+        "value": "Pije e gazuar"
+      },
+      "sv": {
+        "value": "Läsk",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Soda"
+      },
+      "th": {
+        "value": "น้ำอัดลม",
+        "romanization": "nam atlom"
+      },
+      "tr": {
+        "value": "Gazoz"
+      },
+      "uk": {
+        "value": "Газований напій",
+        "romanization": "Hazovanyy napiy"
+      },
+      "ur": {
+        "value": "سوڈا",
+        "romanization": "soḍā"
+      },
+      "uz": {
+        "value": "Gazlangan ichimlik"
+      },
+      "vi": {
+        "value": "Nước ngọt"
+      },
+      "zh": {
+        "value": "汽水",
+        "romanization": "qìshuǐ"
+      }
+    },
+    "beer": {
+      "with_image": true,
+      "ar": {
+        "value": "جعة",
+        "romanization": "ji'a"
+      },
+      "az": {
+        "value": "Pivə"
+      },
+      "be": {
+        "value": "Піва"
+      },
+      "bg": {
+        "value": "Бира",
+        "romanization": "Bira"
+      },
+      "bn": {
+        "value": "বিয়ার",
+        "romanization": "biyar"
+      },
+      "ca": {
+        "value": "Cervesa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Pivo"
+      },
+      "da": {
+        "value": "Øl",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bier",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μπίρα",
+        "article": "η",
+        "romanization": "Bira"
+      },
+      "en": {
+        "value": "Beer"
+      },
+      "es": {
+        "value": "Cerveza",
+        "article": "la"
+      },
+      "fa": {
+        "value": "آبجو",
+        "romanization": "abjo"
+      },
+      "fi": {
+        "value": "Olut"
+      },
+      "fil": {
+        "value": "Serbesa"
+      },
+      "fr": {
+        "value": "Bière",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Beoir"
+      },
+      "ha": {
+        "value": "Bira"
+      },
+      "he": {
+        "value": "בירה",
+        "romanization": "bira"
+      },
+      "hi": {
+        "value": "बीयर",
+        "romanization": "bīyar"
+      },
+      "hu": {
+        "value": "Sör"
+      },
+      "hr": {
+        "value": "Pivo"
+      },
+      "id": {
+        "value": "Bir"
+      },
+      "is": {
+        "value": "Bjór"
+      },
+      "it": {
+        "value": "Birra",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ビール",
+        "hiragana": "びーる",
+        "katakana": "ビール",
+        "romanization": "bīru"
+      },
+      "ko": {
+        "value": "맥주",
+        "romanization": "maekju"
+      },
+      "lt": {
+        "value": "Alus"
+      },
+      "lv": {
+        "value": "Alus"
+      },
+      "mn": {
+        "value": "Шар айраг",
+        "romanization": "Shar ayrag"
+      },
+      "ms": {
+        "value": "Bir"
+      },
+      "nb": {
+        "value": "Øl",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bier",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Piwo"
+      },
+      "pt-BR": {
+        "value": "Cerveja",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cerveja",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bere"
+      },
+      "ru": {
+        "value": "Пиво",
+        "romanization": "Pivo"
+      },
+      "sk": {
+        "value": "Pivo"
+      },
+      "sl": {
+        "value": "Pivo"
+      },
+      "sq": {
+        "value": "Birrë"
+      },
+      "sv": {
+        "value": "Öl",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bia"
+      },
+      "th": {
+        "value": "เบียร์",
+        "romanization": "bia"
+      },
+      "tr": {
+        "value": "Bira"
+      },
+      "uk": {
+        "value": "Пиво",
+        "romanization": "Pyvo"
+      },
+      "ur": {
+        "value": "بیئر",
+        "romanization": "bīyar"
+      },
+      "uz": {
+        "value": "Pivo"
+      },
+      "vi": {
+        "value": "Bia"
+      },
+      "zh": {
+        "value": "啤酒",
+        "romanization": "píjiǔ"
+      }
+    },
+    "wine": {
+      "with_image": true,
+      "ar": {
+        "value": "نبيذ",
+        "romanization": "nabidh"
+      },
+      "az": {
+        "value": "Şərab"
+      },
+      "be": {
+        "value": "Віно"
+      },
+      "bg": {
+        "value": "Вино",
+        "romanization": "Vino"
+      },
+      "bn": {
+        "value": "ওয়াইন",
+        "romanization": "oyain"
+      },
+      "ca": {
+        "value": "Vi",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Víno"
+      },
+      "da": {
+        "value": "Vin",
+        "article": "en"
+      },
+      "de": {
+        "value": "Wein",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κρασί",
+        "article": "το",
+        "romanization": "Krasi"
+      },
+      "en": {
+        "value": "Wine"
+      },
+      "es": {
+        "value": "Vino",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شراب",
+        "romanization": "sharab"
+      },
+      "fi": {
+        "value": "Viini"
+      },
+      "fil": {
+        "value": "Wine"
+      },
+      "fr": {
+        "value": "Vin",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Fíon"
+      },
+      "ha": {
+        "value": "Giya"
+      },
+      "he": {
+        "value": "יין",
+        "romanization": "yayin"
+      },
+      "hi": {
+        "value": "वाइन",
+        "romanization": "vāin"
+      },
+      "hu": {
+        "value": "Bor"
+      },
+      "hr": {
+        "value": "Vino"
+      },
+      "id": {
+        "value": "Anggur"
+      },
+      "is": {
+        "value": "Vín"
+      },
+      "it": {
+        "value": "Vino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ワイン",
+        "hiragana": "わいん",
+        "katakana": "ワイン",
+        "romanization": "wain"
+      },
+      "ko": {
+        "value": "와인",
+        "romanization": "wain"
+      },
+      "lt": {
+        "value": "Vynas"
+      },
+      "lv": {
+        "value": "Vīns"
+      },
+      "mn": {
+        "value": "Дарс",
+        "romanization": "Dars"
+      },
+      "ms": {
+        "value": "Wain"
+      },
+      "nb": {
+        "value": "Vin",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Wijn",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wino"
+      },
+      "pt-BR": {
+        "value": "Vinho",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Vinho",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Vin"
+      },
+      "ru": {
+        "value": "Вино",
+        "romanization": "Vino"
+      },
+      "sk": {
+        "value": "Víno"
+      },
+      "sl": {
+        "value": "Vino"
+      },
+      "sq": {
+        "value": "Verë"
+      },
+      "sv": {
+        "value": "Vin",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Divai"
+      },
+      "th": {
+        "value": "ไวน์",
+        "romanization": "wai"
+      },
+      "tr": {
+        "value": "Şarap"
+      },
+      "uk": {
+        "value": "Вино",
+        "romanization": "Vyno"
+      },
+      "ur": {
+        "value": "شراب",
+        "romanization": "sharāb"
+      },
+      "uz": {
+        "value": "Vino"
+      },
+      "vi": {
+        "value": "Rượu vang"
+      },
+      "zh": {
+        "value": "葡萄酒",
+        "romanization": "pútáojiǔ"
+      }
+    },
+    "lemonade": {
+      "with_image": true,
+      "ar": {
+        "value": "ليموناضة",
+        "romanization": "limunada"
+      },
+      "az": {
+        "value": "Limonad"
+      },
+      "be": {
+        "value": "Ліманад"
+      },
+      "bg": {
+        "value": "Лимонада",
+        "romanization": "Limonada"
+      },
+      "bn": {
+        "value": "লেবুর শরবত",
+        "romanization": "lebur shorbot"
+      },
+      "ca": {
+        "value": "Llimonada",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Citronáda"
+      },
+      "da": {
+        "value": "Lemonade",
+        "article": "en"
+      },
+      "de": {
+        "value": "Limonade",
+        "article": "die"
+      },
+      "el": {
+        "value": "Λεμονάδα",
+        "article": "η",
+        "romanization": "Lemonada"
+      },
+      "en": {
+        "value": "Lemonade"
+      },
+      "es": {
+        "value": "Limonada",
+        "article": "la"
+      },
+      "fa": {
+        "value": "لیموناد",
+        "romanization": "limunad"
+      },
+      "fi": {
+        "value": "Limonadi"
+      },
+      "fil": {
+        "value": "Limonada"
+      },
+      "fr": {
+        "value": "Citronnade",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Líomanáid"
+      },
+      "ha": {
+        "value": "Lemun tsami"
+      },
+      "he": {
+        "value": "לימונדה",
+        "romanization": "limonada"
+      },
+      "hi": {
+        "value": "नींबू पानी",
+        "romanization": "nīmbū pānī"
+      },
+      "hu": {
+        "value": "Limonádé"
+      },
+      "hr": {
+        "value": "Limunada"
+      },
+      "id": {
+        "value": "Limun"
+      },
+      "is": {
+        "value": "Límonaði"
+      },
+      "it": {
+        "value": "Limonata",
+        "article": "la"
+      },
+      "ja": {
+        "value": "レモネード",
+        "hiragana": "れもねーど",
+        "katakana": "レモネード",
+        "romanization": "remonēdo"
+      },
+      "ko": {
+        "value": "레모네이드",
+        "romanization": "remoneideu"
+      },
+      "lt": {
+        "value": "Citrinų limonadas"
+      },
+      "lv": {
+        "value": "Citronu limonāde"
+      },
+      "mn": {
+        "value": "Лимонад",
+        "romanization": "Limonad"
+      },
+      "ms": {
+        "value": "Air limau"
+      },
+      "nb": {
+        "value": "Limonade",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Citroenlimonade",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lemoniada"
+      },
+      "pt-BR": {
+        "value": "Limonada",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Limonada",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Limonadă"
+      },
+      "ru": {
+        "value": "Лимонад",
+        "romanization": "Limonad"
+      },
+      "sk": {
+        "value": "Citronáda"
+      },
+      "sl": {
+        "value": "Limonada"
+      },
+      "sq": {
+        "value": "Limonadë"
+      },
+      "sv": {
+        "value": "Lemonad",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Limonedi"
+      },
+      "th": {
+        "value": "เลมอนเนด",
+        "romanization": "lemonnet"
+      },
+      "tr": {
+        "value": "Limonata"
+      },
+      "uk": {
+        "value": "Лимонад",
+        "romanization": "Lymonad"
+      },
+      "ur": {
+        "value": "لیمونیڈ",
+        "romanization": "lemoneḍ"
+      },
+      "uz": {
+        "value": "Limonad"
+      },
+      "vi": {
+        "value": "Nước chanh"
+      },
+      "zh": {
+        "value": "柠檬水",
+        "romanization": "níngméngshuǐ"
+      }
+    },
+    "hot_chocolate": {
+      "with_image": true,
+      "ar": {
+        "value": "شوكولاتة ساخنة",
+        "romanization": "shukulata sakhina"
+      },
+      "az": {
+        "value": "İsti şokolad"
+      },
+      "be": {
+        "value": "Гарачы шакалад"
+      },
+      "bg": {
+        "value": "Топъл шоколад",
+        "romanization": "Topal shokolad"
+      },
+      "bn": {
+        "value": "হট চকোলেট",
+        "romanization": "hoṭ chokoleṭ"
+      },
+      "ca": {
+        "value": "Xocolata calenta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Horká čokoláda"
+      },
+      "da": {
+        "value": "Varm kakao",
+        "article": "en"
+      },
+      "de": {
+        "value": "Heiße Schokolade",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ζεστή σοκολάτα",
+        "article": "η",
+        "romanization": "Zesti sokolata"
+      },
+      "en": {
+        "value": "Hot chocolate"
+      },
+      "es": {
+        "value": "Chocolate caliente",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شکلات داغ",
+        "romanization": "shokolat-e dagh"
+      },
+      "fi": {
+        "value": "Kuuma kaakao"
+      },
+      "fil": {
+        "value": "Mainit na tsokolate"
+      },
+      "fr": {
+        "value": "Chocolat chaud",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Seacláid te"
+      },
+      "ha": {
+        "value": "Shokolad mai zafi"
+      },
+      "he": {
+        "value": "שוקו חם",
+        "romanization": "shoko kham"
+      },
+      "hi": {
+        "value": "गर्म चॉकलेट",
+        "romanization": "garm chokleṭ"
+      },
+      "hu": {
+        "value": "Forró csokoládé"
+      },
+      "hr": {
+        "value": "Vruća čokolada"
+      },
+      "id": {
+        "value": "Cokelat panas"
+      },
+      "is": {
+        "value": "Heitt súkkulaði"
+      },
+      "it": {
+        "value": "Cioccolata calda",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ココア",
+        "hiragana": "ここあ",
+        "katakana": "ココア",
+        "romanization": "kokoa"
+      },
+      "ko": {
+        "value": "핫초코",
+        "romanization": "hatchoko"
+      },
+      "lt": {
+        "value": "Karštas šokoladas"
+      },
+      "lv": {
+        "value": "Karstā šokolāde"
+      },
+      "mn": {
+        "value": "Халуун шоколад",
+        "romanization": "Khaluun shokolad"
+      },
+      "ms": {
+        "value": "Coklat panas"
+      },
+      "nb": {
+        "value": "Varm sjokolade",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Warme chocolademelk",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Gorąca czekolada"
+      },
+      "pt-BR": {
+        "value": "Chocolate quente",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Chocolate quente",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ciocolată caldă"
+      },
+      "ru": {
+        "value": "Горячий шоколад",
+        "romanization": "Goryachiy shokolad"
+      },
+      "sk": {
+        "value": "Horúca čokoláda"
+      },
+      "sl": {
+        "value": "Vroča čokolada"
+      },
+      "sq": {
+        "value": "Çokollatë e nxehtë"
+      },
+      "sv": {
+        "value": "Varm choklad",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chokoleti moto"
+      },
+      "th": {
+        "value": "ช็อกโกแลตร้อน",
+        "romanization": "chokkolaet ron"
+      },
+      "tr": {
+        "value": "Sıcak çikolata"
+      },
+      "uk": {
+        "value": "Гарячий шоколад",
+        "romanization": "Haryachyy shokolad"
+      },
+      "ur": {
+        "value": "ہاٹ چاکلیٹ",
+        "romanization": "hāṭ chākleṭ"
+      },
+      "uz": {
+        "value": "Issiq shokolad"
+      },
+      "vi": {
+        "value": "Sô cô la nóng"
+      },
+      "zh": {
+        "value": "热可可",
+        "romanization": "rè kěkě"
+      }
+    },
+    "coconut_water": {
+      "with_image": true,
+      "ar": {
+        "value": "ماء جوز الهند",
+        "romanization": "ma' jawz al-hind"
+      },
+      "az": {
+        "value": "Hindistancevizi suyu"
+      },
+      "be": {
+        "value": "Какосавая вада"
+      },
+      "bg": {
+        "value": "Кокосова вода",
+        "romanization": "Kokosova voda"
+      },
+      "bn": {
+        "value": "ডাবের পানি",
+        "romanization": "ḍaber pani"
+      },
+      "ca": {
+        "value": "Aigua de coco",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Kokosová voda"
+      },
+      "da": {
+        "value": "Kokosvand",
+        "article": "et"
+      },
+      "de": {
+        "value": "Kokoswasser",
+        "article": "das"
+      },
+      "el": {
+        "value": "Νερό καρύδας",
+        "article": "το",
+        "romanization": "Nero karydas"
+      },
+      "en": {
+        "value": "Coconut water"
+      },
+      "es": {
+        "value": "Agua de coco",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آب نارگیل",
+        "romanization": "ab-e nargil"
+      },
+      "fi": {
+        "value": "Kookosvesi"
+      },
+      "fil": {
+        "value": "Tubig ng buko"
+      },
+      "fr": {
+        "value": "Eau de coco",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Uisce cnó cócó"
+      },
+      "ha": {
+        "value": "Ruwan kwakwa"
+      },
+      "he": {
+        "value": "מי קוקוס",
+        "romanization": "mei kokos"
+      },
+      "hi": {
+        "value": "नारियल पानी",
+        "romanization": "nāriyal pānī"
+      },
+      "hu": {
+        "value": "Kókuszvíz"
+      },
+      "hr": {
+        "value": "Kokosova voda"
+      },
+      "id": {
+        "value": "Air kelapa"
+      },
+      "is": {
+        "value": "Kókosvatn"
+      },
+      "it": {
+        "value": "Acqua di cocco",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ココナッツウォーター",
+        "hiragana": "ここなっつうぉーたー",
+        "katakana": "ココナッツウォーター",
+        "romanization": "kokonattsuwōtā"
+      },
+      "ko": {
+        "value": "코코넛 워터",
+        "romanization": "kokoneot woteo"
+      },
+      "lt": {
+        "value": "Kokosų vanduo"
+      },
+      "lv": {
+        "value": "Kokosriekstu ūdens"
+      },
+      "mn": {
+        "value": "Наргил модны ус",
+        "romanization": "Nargil modny us"
+      },
+      "ms": {
+        "value": "Air kelapa"
+      },
+      "nb": {
+        "value": "Kokosvann",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Kokoswater",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Woda kokosowa"
+      },
+      "pt-BR": {
+        "value": "Água de coco",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Água de coco",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Apă de cocos"
+      },
+      "ru": {
+        "value": "Кокосовая вода",
+        "romanization": "Kokosovaya voda"
+      },
+      "sk": {
+        "value": "Kokosová voda"
+      },
+      "sl": {
+        "value": "Kokosova voda"
+      },
+      "sq": {
+        "value": "Ujë kokosi"
+      },
+      "sv": {
+        "value": "Kokosvatten",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Maji ya nazi"
+      },
+      "th": {
+        "value": "น้ำมะพร้าว",
+        "romanization": "nam maphrao"
+      },
+      "tr": {
+        "value": "Hindistancevizi suyu"
+      },
+      "uk": {
+        "value": "Кокосова вода",
+        "romanization": "Kokosova voda"
+      },
+      "ur": {
+        "value": "ناریل پانی",
+        "romanization": "nāriyal pānī"
+      },
+      "uz": {
+        "value": "Kokos suvi"
+      },
+      "vi": {
+        "value": "Nước dừa"
+      },
+      "zh": {
+        "value": "椰子水",
+        "romanization": "yēzi shuǐ"
+      }
+    },
+    "milkshake": {
+      "with_image": true,
+      "ar": {
+        "value": "مخفوق الحليب",
+        "romanization": "makhfuq al-halib"
+      },
+      "az": {
+        "value": "Milkşeyk"
+      },
+      "be": {
+        "value": "Малочны кактэйль"
+      },
+      "bg": {
+        "value": "Млечен шейк",
+        "romanization": "Mlechen sheyk"
+      },
+      "bn": {
+        "value": "মিল্কশেক",
+        "romanization": "milkshek"
+      },
+      "ca": {
+        "value": "Batut",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Mléčný koktejl"
+      },
+      "da": {
+        "value": "Milkshake",
+        "article": "en"
+      },
+      "de": {
+        "value": "Milchshake",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μιλκσέικ",
+        "article": "το",
+        "romanization": "Milkseik"
+      },
+      "en": {
+        "value": "Milkshake"
+      },
+      "es": {
+        "value": "Batido",
+        "article": "el"
+      },
+      "fa": {
+        "value": "میلک شیک",
+        "romanization": "milk shik"
+      },
+      "fi": {
+        "value": "Pirtelö"
+      },
+      "fil": {
+        "value": "Milkshake"
+      },
+      "fr": {
+        "value": "Milk-shake",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Creathán bainne"
+      },
+      "ha": {
+        "value": "Milkshake"
+      },
+      "he": {
+        "value": "מילקשייק",
+        "romanization": "milksheik"
+      },
+      "hi": {
+        "value": "मिल्कशेक",
+        "romanization": "milkshek"
+      },
+      "hu": {
+        "value": "Tejes turmix"
+      },
+      "hr": {
+        "value": "Milkshake"
+      },
+      "id": {
+        "value": "Milkshake"
+      },
+      "is": {
+        "value": "Mjólkurhristingur"
+      },
+      "it": {
+        "value": "Frappè",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ミルクシェイク",
+        "hiragana": "みるくしぇいく",
+        "katakana": "ミルクシェイク",
+        "romanization": "mirukusheiku"
+      },
+      "ko": {
+        "value": "밀크셰이크",
+        "romanization": "milkeusyeikeu"
+      },
+      "lt": {
+        "value": "Pieno kokteilis"
+      },
+      "lv": {
+        "value": "Piena kokteilis"
+      },
+      "mn": {
+        "value": "Милкшейк",
+        "romanization": "Milksheyk"
+      },
+      "ms": {
+        "value": "Susu kocak"
+      },
+      "nb": {
+        "value": "Milkshake",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Milkshake",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Koktajl mleczny"
+      },
+      "pt-BR": {
+        "value": "Milkshake",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Batido",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Milkshake"
+      },
+      "ru": {
+        "value": "Молочный коктейль",
+        "romanization": "Molochnyy kokteyl"
+      },
+      "sk": {
+        "value": "Mliečny koktail"
+      },
+      "sl": {
+        "value": "Mlečni napitek"
+      },
+      "sq": {
+        "value": "Milkshake"
+      },
+      "sv": {
+        "value": "Milkshake",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Shake ya maziwa"
+      },
+      "th": {
+        "value": "มิลค์เชค",
+        "romanization": "minchek"
+      },
+      "tr": {
+        "value": "Milkshake"
+      },
+      "uk": {
+        "value": "Молочний коктейль",
+        "romanization": "Molochnyy kokteyl"
+      },
+      "ur": {
+        "value": "ملک شیک",
+        "romanization": "milk shek"
+      },
+      "uz": {
+        "value": "Sutli kokteyl"
+      },
+      "vi": {
+        "value": "Sữa lắc"
+      },
+      "zh": {
+        "value": "奶昔",
+        "romanization": "nǎixī"
+      }
+    },
+    "sparkling_water": {
+      "with_image": true,
+      "ar": {
+        "value": "ماء فوار",
+        "romanization": "ma' fawwar"
+      },
+      "az": {
+        "value": "Qazlı su"
+      },
+      "be": {
+        "value": "Газаваная вада"
+      },
+      "bg": {
+        "value": "Газирана вода",
+        "romanization": "Gazirana voda"
+      },
+      "bn": {
+        "value": "স্পার্কলিং ওয়াটার",
+        "romanization": "sparkling oyaṭar"
+      },
+      "ca": {
+        "value": "Aigua amb gas",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Perlivá voda"
+      },
+      "da": {
+        "value": "Danskvand",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sprudelwasser",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ανθρακούχο νερό",
+        "article": "το",
+        "romanization": "Anthrakoucho nero"
+      },
+      "en": {
+        "value": "Sparkling water"
+      },
+      "es": {
+        "value": "Agua con gas",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آب گازدار",
+        "romanization": "ab-e gazdar"
+      },
+      "fi": {
+        "value": "Kivennäisvesi"
+      },
+      "fil": {
+        "value": "Tubig na may gas"
+      },
+      "fr": {
+        "value": "Eau pétillante",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Uisce súilíneach"
+      },
+      "ha": {
+        "value": "Ruwa mai kumfa"
+      },
+      "he": {
+        "value": "מים מוגזים",
+        "romanization": "mayim mugazim"
+      },
+      "hi": {
+        "value": "स्पार्कलिंग वॉटर",
+        "romanization": "spārkling voṭar"
+      },
+      "hu": {
+        "value": "Szénsavas víz"
+      },
+      "hr": {
+        "value": "Gazirana voda"
+      },
+      "id": {
+        "value": "Air soda"
+      },
+      "is": {
+        "value": "Kolsýrt vatn"
+      },
+      "it": {
+        "value": "Acqua frizzante",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "炭酸水",
+        "hiragana": "たんさんすい",
+        "katakana": "タンサンスイ",
+        "kanji": "炭酸水",
+        "romanization": "tansansui"
+      },
+      "ko": {
+        "value": "탄산수",
+        "romanization": "tansansu"
+      },
+      "lt": {
+        "value": "Gazuotas vanduo"
+      },
+      "lv": {
+        "value": "Gāzēts ūdens"
+      },
+      "mn": {
+        "value": "Хийжүүлсэн ус",
+        "romanization": "Khiyjüülsen us"
+      },
+      "ms": {
+        "value": "Air berkarbonat"
+      },
+      "nb": {
+        "value": "Kullsyret vann",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Bruisend water",
+        "article": "het",
+        "word_with_article": "bruisende water"
+      },
+      "pl": {
+        "value": "Woda gazowana"
+      },
+      "pt-BR": {
+        "value": "Água com gás",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Água com gás",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Apă carbogazoasă"
+      },
+      "ru": {
+        "value": "Газированная вода",
+        "romanization": "Gazirovannaya voda"
+      },
+      "sk": {
+        "value": "Perlivá voda"
+      },
+      "sl": {
+        "value": "Gazirana voda"
+      },
+      "sq": {
+        "value": "Ujë me gaz"
+      },
+      "sv": {
+        "value": "Kolsyrat vatten",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Maji yenye gesi"
+      },
+      "th": {
+        "value": "โซดา",
+        "romanization": "soda"
+      },
+      "tr": {
+        "value": "Maden suyu"
+      },
+      "uk": {
+        "value": "Газована вода",
+        "romanization": "Hazovana voda"
+      },
+      "ur": {
+        "value": "اسپارکلنگ پانی",
+        "romanization": "ispārkling pānī"
+      },
+      "uz": {
+        "value": "Gazlangan suv"
+      },
+      "vi": {
+        "value": "Nước có ga"
+      },
+      "zh": {
+        "value": "气泡水",
+        "romanization": "qìpàoshuǐ"
+      }
+    },
+    "energetic_drink": {
+      "with_image": true,
+      "ar": {
+        "value": "مشروب الطاقة",
+        "romanization": "mashrub at-taqa"
+      },
+      "az": {
+        "value": "Enerji içkisi"
+      },
+      "be": {
+        "value": "Энергетычны напой"
+      },
+      "bg": {
+        "value": "Енергийна напитка",
+        "romanization": "Energiyna napitka"
+      },
+      "bn": {
+        "value": "এনার্জি ড্রিংক",
+        "romanization": "enarji ḍringk"
+      },
+      "ca": {
+        "value": "Beguda energètica",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Energetický nápoj"
+      },
+      "da": {
+        "value": "Energidrik",
+        "article": "en"
+      },
+      "de": {
+        "value": "Energiegetränk",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ενεργειακό ποτό",
+        "article": "το",
+        "romanization": "Energeiako poto"
+      },
+      "en": {
+        "value": "Energy drink"
+      },
+      "es": {
+        "value": "Bebida energética",
+        "article": "la"
+      },
+      "fa": {
+        "value": "نوشیدنی انرژی‌زا",
+        "romanization": "nushidani-ye enerzhi za"
+      },
+      "fi": {
+        "value": "Energiajuoma"
+      },
+      "fil": {
+        "value": "Inuming pampalakas"
+      },
+      "fr": {
+        "value": "Boisson énergisante",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Deoch fuinnimh"
+      },
+      "ha": {
+        "value": "Abin sha mai ƙarfi"
+      },
+      "he": {
+        "value": "משקה אנרגיה",
+        "romanization": "mashke energiya"
+      },
+      "hi": {
+        "value": "एनर्जी ड्रिंक",
+        "romanization": "enarjī ḍrink"
+      },
+      "hu": {
+        "value": "Energiaital"
+      },
+      "hr": {
+        "value": "Energetsko piće"
+      },
+      "id": {
+        "value": "Minuman berenergi"
+      },
+      "is": {
+        "value": "Orkudrykkur"
+      },
+      "it": {
+        "value": "Bevanda energetica",
+        "article": "la"
+      },
+      "ja": {
+        "value": "エナジードリンク",
+        "hiragana": "えなじーどりんく",
+        "katakana": "エナジードリンク",
+        "romanization": "enajīdorinku"
+      },
+      "ko": {
+        "value": "에너지 드링크",
+        "romanization": "eneoji deuringkeu"
+      },
+      "lt": {
+        "value": "Energetinis gėrimas"
+      },
+      "lv": {
+        "value": "Enerģijas dzēriens"
+      },
+      "mn": {
+        "value": "Эрч хүчийн ундаа",
+        "romanization": "Erch khüchiyn undaa"
+      },
+      "ms": {
+        "value": "Minuman tenaga"
+      },
+      "nb": {
+        "value": "Energidrikk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Energiedrank",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Napój energetyczny"
+      },
+      "pt-BR": {
+        "value": "Bebida energética",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bebida energética",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Băutură energizantă"
+      },
+      "ru": {
+        "value": "Энергетический напиток",
+        "romanization": "Energeticheskiy napitok"
+      },
+      "sk": {
+        "value": "Energetický nápoj"
+      },
+      "sl": {
+        "value": "Energijska pijača"
+      },
+      "sq": {
+        "value": "Pije energjike"
+      },
+      "sv": {
+        "value": "Energidryck",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kinywaji cha nishati"
+      },
+      "th": {
+        "value": "เครื่องดื่มชูกำลัง",
+        "romanization": "khrueang duem chu kamlang"
+      },
+      "tr": {
+        "value": "Enerji içeceği"
+      },
+      "uk": {
+        "value": "Енергетичний напій",
+        "romanization": "Enerhetychnyy napiy"
+      },
+      "ur": {
+        "value": "انرجی ڈرنک",
+        "romanization": "enarjī ḍrink"
+      },
+      "uz": {
+        "value": "Energetik ichimlik"
+      },
+      "vi": {
+        "value": "Nước tăng lực"
+      },
+      "zh": {
+        "value": "能量饮料",
+        "romanization": "néngliàng yǐnliào"
+      }
+    }
+  }
+}

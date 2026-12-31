@@ -1,0 +1,3619 @@
+{
+  "default": {
+    "breakfast": {
+      "with_image": true,
+      "ar": {
+        "value": "فطور",
+        "romanization": "futur"
+      },
+      "az": {
+        "value": "Səhər yeməyi"
+      },
+      "be": {
+        "value": "Сняданак"
+      },
+      "bg": {
+        "value": "Закуска",
+        "romanization": "Zakuska"
+      },
+      "bn": {
+        "value": "সকালের নাস্তা",
+        "romanization": "sokaler nasta"
+      },
+      "ca": {
+        "value": "Esmorzar",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Snídaně"
+      },
+      "da": {
+        "value": "Morgenmad"
+      },
+      "de": {
+        "value": "Frühstück",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πρωινό",
+        "article": "το",
+        "romanization": "Proino"
+      },
+      "en": {
+        "value": "Breakfast"
+      },
+      "es": {
+        "value": "Desayuno",
+        "article": "el"
+      },
+      "fa": {
+        "value": "صبحانه",
+        "romanization": "sobhaneh"
+      },
+      "fi": {
+        "value": "Aamiainen"
+      },
+      "fil": {
+        "value": "Almusal"
+      },
+      "fr": {
+        "value": "Petit-déjeuner",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bricfeasta"
+      },
+      "ha": {
+        "value": "Karin kumallo"
+      },
+      "he": {
+        "value": "ארוחת בוקר",
+        "romanization": "arukhat boker"
+      },
+      "hi": {
+        "value": "सुबह का नाश्ता",
+        "romanization": "subah kā nāshtā"
+      },
+      "hu": {
+        "value": "Reggeli"
+      },
+      "hr": {
+        "value": "Doručak"
+      },
+      "id": {
+        "value": "Sarapan"
+      },
+      "is": {
+        "value": "Morgunmatur"
+      },
+      "it": {
+        "value": "Colazione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "朝ごはん",
+        "hiragana": "あさごはん",
+        "katakana": "アサゴハン",
+        "kanji": "朝ごはん",
+        "romanization": "asagohan"
+      },
+      "ko": {
+        "value": "아침밥",
+        "romanization": "achimbap"
+      },
+      "lt": {
+        "value": "Pusryčiai"
+      },
+      "lv": {
+        "value": "Brokastis"
+      },
+      "mn": {
+        "value": "Өглөөний цай",
+        "romanization": "Öglööniy tsay"
+      },
+      "ms": {
+        "value": "Sarapan"
+      },
+      "nb": {
+        "value": "Frokost"
+      },
+      "nl": {
+        "value": "Ontbijt",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Śniadanie"
+      },
+      "pt-BR": {
+        "value": "Café da manhã",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pequeno-almoço",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Mic dejun"
+      },
+      "ru": {
+        "value": "Завтрак",
+        "romanization": "Zavtrak"
+      },
+      "sk": {
+        "value": "Raňajky"
+      },
+      "sl": {
+        "value": "Zajtrk"
+      },
+      "sq": {
+        "value": "Mëngjes"
+      },
+      "sv": {
+        "value": "Frukost",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kifungua kinywa"
+      },
+      "th": {
+        "value": "อาหารเช้า",
+        "romanization": "ahan chao"
+      },
+      "tr": {
+        "value": "Kahvaltı"
+      },
+      "uk": {
+        "value": "Сніданок",
+        "romanization": "Snidanok"
+      },
+      "ur": {
+        "value": "ناشتہ",
+        "romanization": "nāshta"
+      },
+      "uz": {
+        "value": "Nonushta"
+      },
+      "vi": {
+        "value": "Bữa sáng"
+      },
+      "zh": {
+        "value": "早餐",
+        "romanization": "zǎocān"
+      }
+    },
+    "lunch": {
+      "ar": {
+        "value": "غداء",
+        "romanization": "ghada'"
+      },
+      "az": {
+        "value": "Nahar"
+      },
+      "be": {
+        "value": "Абед"
+      },
+      "bg": {
+        "value": "Обяд",
+        "romanization": "Obyad"
+      },
+      "bn": {
+        "value": "দুপুরের খাবার",
+        "romanization": "dupurer khabar"
+      },
+      "ca": {
+        "value": "Dinar",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Oběd"
+      },
+      "da": {
+        "value": "Frokost"
+      },
+      "de": {
+        "value": "Mittagessen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μεσημεριανό",
+        "article": "το",
+        "romanization": "Mesimeriano"
+      },
+      "en": {
+        "value": "Lunch"
+      },
+      "es": {
+        "value": "Comida",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ناهار",
+        "romanization": "nahar"
+      },
+      "fi": {
+        "value": "Lounas"
+      },
+      "fil": {
+        "value": "Tanghalian"
+      },
+      "fr": {
+        "value": "Déjeuner",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Lón"
+      },
+      "ha": {
+        "value": "Abincin rana"
+      },
+      "he": {
+        "value": "ארוחת צהריים",
+        "romanization": "arukhat tsohorayim"
+      },
+      "hi": {
+        "value": "दोपहर का भोजन",
+        "romanization": "dopahar kā bhojan"
+      },
+      "hu": {
+        "value": "Ebéd"
+      },
+      "hr": {
+        "value": "Ručak"
+      },
+      "id": {
+        "value": "Makan siang"
+      },
+      "is": {
+        "value": "Hádegismatur"
+      },
+      "it": {
+        "value": "Pranzo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "昼ごはん",
+        "hiragana": "ひるごはん",
+        "katakana": "ヒルゴハン",
+        "kanji": "昼ごはん",
+        "romanization": "hirugohan"
+      },
+      "ko": {
+        "value": "점심밥",
+        "romanization": "jeomsimbap"
+      },
+      "lt": {
+        "value": "Pietūs"
+      },
+      "lv": {
+        "value": "Pusdienas"
+      },
+      "mn": {
+        "value": "Өдрийн хоол",
+        "romanization": "Ödriyn khool"
+      },
+      "ms": {
+        "value": "Makan tengah hari"
+      },
+      "nb": {
+        "value": "Lunsj"
+      },
+      "nl": {
+        "value": "Lunch",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Obiad"
+      },
+      "pt-BR": {
+        "value": "Almoço",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Almoço",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Prânz"
+      },
+      "ru": {
+        "value": "Обед",
+        "romanization": "Obed"
+      },
+      "sk": {
+        "value": "Obed"
+      },
+      "sl": {
+        "value": "Kosilo"
+      },
+      "sq": {
+        "value": "Drekë"
+      },
+      "sv": {
+        "value": "Lunch",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chakula cha mchana"
+      },
+      "th": {
+        "value": "อาหารกลางวัน",
+        "romanization": "ahan klang wan"
+      },
+      "tr": {
+        "value": "Öğle yemeği"
+      },
+      "uk": {
+        "value": "Обід",
+        "romanization": "Obid"
+      },
+      "ur": {
+        "value": "دوپہر کا کھانا",
+        "romanization": "dopahar kā khānā"
+      },
+      "uz": {
+        "value": "Tushlik"
+      },
+      "vi": {
+        "value": "Bữa trưa"
+      },
+      "zh": {
+        "value": "午餐",
+        "romanization": "wǔcān"
+      }
+    },
+    "dinner": {
+      "ar": {
+        "value": "عشاء",
+        "romanization": "asha'"
+      },
+      "az": {
+        "value": "Şam yeməyi"
+      },
+      "be": {
+        "value": "Вячэра"
+      },
+      "bg": {
+        "value": "Вечеря",
+        "romanization": "Vecherya"
+      },
+      "bn": {
+        "value": "রাতের খাবার",
+        "romanization": "rater khabar"
+      },
+      "ca": {
+        "value": "Sopar",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Večeře"
+      },
+      "da": {
+        "value": "Aftensmad"
+      },
+      "de": {
+        "value": "Abendessen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Δείπνο",
+        "article": "το",
+        "romanization": "Deipno"
+      },
+      "en": {
+        "value": "Dinner"
+      },
+      "es": {
+        "value": "Cena",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شام",
+        "romanization": "sham"
+      },
+      "fi": {
+        "value": "Päivällinen"
+      },
+      "fil": {
+        "value": "Hapunan"
+      },
+      "fr": {
+        "value": "Dîner",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Dinnéar"
+      },
+      "ha": {
+        "value": "Abincin dare"
+      },
+      "he": {
+        "value": "ארוחת ערב",
+        "romanization": "arukhat erev"
+      },
+      "hi": {
+        "value": "रात का खाना",
+        "romanization": "rāt kā khānā"
+      },
+      "hu": {
+        "value": "Vacsora"
+      },
+      "hr": {
+        "value": "Večera"
+      },
+      "id": {
+        "value": "Makan malam"
+      },
+      "is": {
+        "value": "Kvöldmatur"
+      },
+      "it": {
+        "value": "Cena",
+        "article": "la"
+      },
+      "ja": {
+        "value": "晩ごはん",
+        "hiragana": "ばんごはん",
+        "katakana": "バンゴハン",
+        "kanji": "晩ごはん",
+        "romanization": "bangohan"
+      },
+      "ko": {
+        "value": "저녁밥",
+        "romanization": "jeonyeokbap"
+      },
+      "lt": {
+        "value": "Vakarienė"
+      },
+      "lv": {
+        "value": "Vakariņas"
+      },
+      "mn": {
+        "value": "Оройн хоол",
+        "romanization": "Oroyn khool"
+      },
+      "ms": {
+        "value": "Makan malam"
+      },
+      "nb": {
+        "value": "Middag"
+      },
+      "nl": {
+        "value": "Avondeten",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kolacja"
+      },
+      "pt-BR": {
+        "value": "Jantar",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Jantar",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cină"
+      },
+      "ru": {
+        "value": "Ужин",
+        "romanization": "Uzhin"
+      },
+      "sk": {
+        "value": "Večera"
+      },
+      "sl": {
+        "value": "Večerja"
+      },
+      "sq": {
+        "value": "Darkë"
+      },
+      "sv": {
+        "value": "Middag",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chakula cha jioni"
+      },
+      "th": {
+        "value": "อาหารค่ำ",
+        "romanization": "ahan kham"
+      },
+      "tr": {
+        "value": "Akşam yemeği"
+      },
+      "uk": {
+        "value": "Вечеря",
+        "romanization": "Vecherya"
+      },
+      "ur": {
+        "value": "رات کا کھانا",
+        "romanization": "rāt kā khānā"
+      },
+      "uz": {
+        "value": "Kechki ovqat"
+      },
+      "vi": {
+        "value": "Bữa tối"
+      },
+      "zh": {
+        "value": "晚餐",
+        "romanization": "wǎncān"
+      }
+    },
+    "oatmeal": {
+      "ar": {
+        "value": "عصيدة الشوفان",
+        "romanization": "asidat ash-shufan"
+      },
+      "az": {
+        "value": "Yulaf sıyığı"
+      },
+      "be": {
+        "value": "Аўсянка"
+      },
+      "bg": {
+        "value": "Овесена каша",
+        "romanization": "Ovesena kasha"
+      },
+      "bn": {
+        "value": "ওটমিল",
+        "romanization": "oṭmil"
+      },
+      "ca": {
+        "value": "Farinetes",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Ovesná kaše"
+      },
+      "da": {
+        "value": "Havregrød"
+      },
+      "de": {
+        "value": "Haferbrei",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κουάκερ",
+        "article": "το",
+        "romanization": "Kouaker"
+      },
+      "en": {
+        "value": "Oatmeal"
+      },
+      "es": {
+        "value": "Gachas de avena",
+        "article": "las"
+      },
+      "fa": {
+        "value": "بلغور جو دوسر",
+        "romanization": "bolghur-e jo dosar"
+      },
+      "fi": {
+        "value": "Kaurapuuro"
+      },
+      "fil": {
+        "value": "Oatmeal"
+      },
+      "fr": {
+        "value": "Bouillie d’avoine",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Min choirce"
+      },
+      "ha": {
+        "value": "Koko na oti"
+      },
+      "he": {
+        "value": "דייסת שיבולת שועל",
+        "romanization": "daysat shibolet shu'al"
+      },
+      "hi": {
+        "value": "ओटमील",
+        "romanization": "oṭmīl"
+      },
+      "hu": {
+        "value": "Zabkása"
+      },
+      "hr": {
+        "value": "Zobena kaša"
+      },
+      "id": {
+        "value": "Bubur havermut"
+      },
+      "is": {
+        "value": "Hafragrautur"
+      },
+      "it": {
+        "value": "Porridge d’avena",
+        "article": "il"
+      },
+      "ja": {
+        "value": "オートミール",
+        "hiragana": "おーとみーる",
+        "katakana": "オートミール",
+        "romanization": "ōtomīru"
+      },
+      "ko": {
+        "value": "오트밀",
+        "romanization": "oteumil"
+      },
+      "lt": {
+        "value": "Avižinė košė"
+      },
+      "lv": {
+        "value": "Auzu putra"
+      },
+      "mn": {
+        "value": "Овъёосны будаа",
+        "romanization": "Ovyoosny budaa"
+      },
+      "ms": {
+        "value": "Oat"
+      },
+      "nb": {
+        "value": "Havregrøt"
+      },
+      "nl": {
+        "value": "Havermoutpap",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Owsianka"
+      },
+      "pt-BR": {
+        "value": "Mingau de aveia",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Aveia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Terci de ovăz"
+      },
+      "ru": {
+        "value": "Овсянка",
+        "romanization": "Ovsyanka"
+      },
+      "sk": {
+        "value": "Ovsená kaša"
+      },
+      "sl": {
+        "value": "Ovsena kaša"
+      },
+      "sq": {
+        "value": "Qull tërshëre"
+      },
+      "sv": {
+        "value": "Havregrynsgröt"
+      },
+      "sw": {
+        "value": "Uji wa oti"
+      },
+      "th": {
+        "value": "ข้าวโอ๊ต",
+        "romanization": "khao ot"
+      },
+      "tr": {
+        "value": "Yulaf lapası"
+      },
+      "uk": {
+        "value": "Вівсянка",
+        "romanization": "Vivsyanka"
+      },
+      "ur": {
+        "value": "جئی کا دلیہ",
+        "romanization": "jaī kā daliya"
+      },
+      "uz": {
+        "value": "Suli bo‘tqasi"
+      },
+      "vi": {
+        "value": "Cháo yến mạch"
+      },
+      "zh": {
+        "value": "燕麦粥",
+        "romanization": "yànmàizhōu"
+      }
+    },
+    "salad": {
+      "with_image": true,
+      "ar": {
+        "value": "سلطة",
+        "romanization": "salata"
+      },
+      "az": {
+        "value": "Salat"
+      },
+      "be": {
+        "value": "Салата"
+      },
+      "bg": {
+        "value": "Салата",
+        "romanization": "Salata"
+      },
+      "bn": {
+        "value": "সালাদ",
+        "romanization": "salad"
+      },
+      "ca": {
+        "value": "Amanida",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Salát"
+      },
+      "da": {
+        "value": "Salat",
+        "article": "en"
+      },
+      "de": {
+        "value": "Salat",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σαλάτα",
+        "article": "η",
+        "romanization": "Salata"
+      },
+      "en": {
+        "value": "Salad"
+      },
+      "es": {
+        "value": "Ensalada",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سالاد",
+        "romanization": "salad"
+      },
+      "fi": {
+        "value": "Salaatti"
+      },
+      "fil": {
+        "value": "Ensalada"
+      },
+      "fr": {
+        "value": "Salade",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Sailéad"
+      },
+      "ha": {
+        "value": "Salati"
+      },
+      "he": {
+        "value": "סלט",
+        "romanization": "salat"
+      },
+      "hi": {
+        "value": "सलाद",
+        "romanization": "salād"
+      },
+      "hu": {
+        "value": "Saláta"
+      },
+      "hr": {
+        "value": "Salata"
+      },
+      "id": {
+        "value": "Salad"
+      },
+      "is": {
+        "value": "Salat"
+      },
+      "it": {
+        "value": "Insalata",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "サラダ",
+        "hiragana": "さらだ",
+        "katakana": "サラダ",
+        "romanization": "sarada"
+      },
+      "ko": {
+        "value": "샐러드",
+        "romanization": "saelleodeu"
+      },
+      "lt": {
+        "value": "Salotos"
+      },
+      "lv": {
+        "value": "Salāti"
+      },
+      "mn": {
+        "value": "Салат",
+        "romanization": "Salat"
+      },
+      "ms": {
+        "value": "Salad"
+      },
+      "nb": {
+        "value": "Salat",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Salade",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sałatka"
+      },
+      "pt-BR": {
+        "value": "Salada",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Salada",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Salată"
+      },
+      "ru": {
+        "value": "Салат",
+        "romanization": "Salat"
+      },
+      "sk": {
+        "value": "Šalát"
+      },
+      "sl": {
+        "value": "Solata"
+      },
+      "sq": {
+        "value": "Sallatë"
+      },
+      "sv": {
+        "value": "Sallad",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Saladi"
+      },
+      "th": {
+        "value": "สลัด",
+        "romanization": "salat"
+      },
+      "tr": {
+        "value": "Salata"
+      },
+      "uk": {
+        "value": "Салат",
+        "romanization": "Salat"
+      },
+      "ur": {
+        "value": "سلاد",
+        "romanization": "salād"
+      },
+      "uz": {
+        "value": "Salat"
+      },
+      "vi": {
+        "value": "Salad"
+      },
+      "zh": {
+        "value": "沙拉",
+        "romanization": "shālā"
+      }
+    },
+    "bean": {
+      "with_image": true,
+      "ar": {
+        "value": "فاصولياء",
+        "romanization": "fasuliya'"
+      },
+      "az": {
+        "value": "Lobya"
+      },
+      "be": {
+        "value": "Фасоля"
+      },
+      "bg": {
+        "value": "Боб",
+        "romanization": "Bob"
+      },
+      "bn": {
+        "value": "শিম",
+        "romanization": "shim"
+      },
+      "ca": {
+        "value": "Mongeta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Fazole"
+      },
+      "da": {
+        "value": "Bønne",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bohne",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φασόλι",
+        "article": "το",
+        "romanization": "Fasoli"
+      },
+      "en": {
+        "value": "Bean"
+      },
+      "es": {
+        "value": "Alubia",
+        "article": "la"
+      },
+      "fa": {
+        "value": "لوبیا",
+        "romanization": "lubiya"
+      },
+      "fi": {
+        "value": "Papu"
+      },
+      "fil": {
+        "value": "Beans"
+      },
+      "fr": {
+        "value": "Haricot",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Pónaire"
+      },
+      "ha": {
+        "value": "Wake"
+      },
+      "he": {
+        "value": "שעועית",
+        "romanization": "she'u'it"
+      },
+      "hi": {
+        "value": "सेम",
+        "romanization": "sem"
+      },
+      "hu": {
+        "value": "Bab"
+      },
+      "hr": {
+        "value": "Grah"
+      },
+      "id": {
+        "value": "Kacang"
+      },
+      "is": {
+        "value": "Baun"
+      },
+      "it": {
+        "value": "Fagioli",
+        "article": "i"
+      },
+      "ja": {
+        "value": "豆",
+        "hiragana": "まめ",
+        "katakana": "マメ",
+        "kanji": "豆",
+        "romanization": "mame"
+      },
+      "ko": {
+        "value": "콩",
+        "romanization": "kong"
+      },
+      "lt": {
+        "value": "Pupelė"
+      },
+      "lv": {
+        "value": "Pupiņa"
+      },
+      "mn": {
+        "value": "Буурцаг",
+        "romanization": "Buurtsag"
+      },
+      "ms": {
+        "value": "Kacang"
+      },
+      "nb": {
+        "value": "Bønne",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Boon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Fasola"
+      },
+      "pt-BR": {
+        "value": "Feijão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Feijão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Fasole"
+      },
+      "ru": {
+        "value": "Фасоль",
+        "romanization": "Fasol"
+      },
+      "sk": {
+        "value": "Fazuľa"
+      },
+      "sl": {
+        "value": "Fižol"
+      },
+      "sq": {
+        "value": "Fasule"
+      },
+      "sv": {
+        "value": "Böna",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Maharagwe"
+      },
+      "th": {
+        "value": "ถั่ว",
+        "romanization": "thua"
+      },
+      "tr": {
+        "value": "Fasulye"
+      },
+      "uk": {
+        "value": "Квасоля",
+        "romanization": "Kvasolya"
+      },
+      "ur": {
+        "value": "پھلیاں",
+        "romanization": "phaliyān"
+      },
+      "uz": {
+        "value": "Loviya"
+      },
+      "vi": {
+        "value": "Đậu"
+      },
+      "zh": {
+        "value": "豆子",
+        "romanization": "dòuzi"
+      }
+    },
+    "mashed_potatoes": {
+      "with_image": true,
+      "ar": {
+        "value": "بطاطس مهروسة",
+        "romanization": "batatis mahrusa"
+      },
+      "az": {
+        "value": "Kartof püresi"
+      },
+      "be": {
+        "value": "Бульбяное пюрэ"
+      },
+      "bg": {
+        "value": "Картофено пюре",
+        "romanization": "Kartofeno pyure"
+      },
+      "bn": {
+        "value": "ম্যাশড পটেটো",
+        "romanization": "mashḍ poṭeṭo"
+      },
+      "ca": {
+        "value": "Puré de patates",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bramborová kaše"
+      },
+      "da": {
+        "value": "Kartoffelmos"
+      },
+      "de": {
+        "value": "Kartoffelpüree",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πουρές πατάτας",
+        "article": "ο",
+        "romanization": "Poures patatas"
+      },
+      "en": {
+        "value": "Mashed potatoes"
+      },
+      "es": {
+        "value": "Puré de patatas",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پوره سیب‌زمینی",
+        "romanization": "pureh-ye sibzamini"
+      },
+      "fi": {
+        "value": "Perunamuusi"
+      },
+      "fil": {
+        "value": "Mashed potatoes"
+      },
+      "fr": {
+        "value": "Purée de pommes de terre",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Prátaí brúite"
+      },
+      "ha": {
+        "value": "Dankalin turawa mai niƙa"
+      },
+      "he": {
+        "value": "פירה",
+        "romanization": "pire"
+      },
+      "hi": {
+        "value": "मसले हुए आलू",
+        "romanization": "masle hue ālū"
+      },
+      "hu": {
+        "value": "Krumplipüré"
+      },
+      "hr": {
+        "value": "Pire krumpir"
+      },
+      "id": {
+        "value": "Kentang tumbuk"
+      },
+      "is": {
+        "value": "Kartöflumús"
+      },
+      "it": {
+        "value": "Purè di patate",
+        "article": "il"
+      },
+      "ja": {
+        "value": "マッシュポテト",
+        "hiragana": "まっしゅぽてと",
+        "katakana": "マッシュポテト",
+        "romanization": "masshupoteto"
+      },
+      "ko": {
+        "value": "으깬 감자",
+        "romanization": "eukkaen gamja"
+      },
+      "lt": {
+        "value": "Bulvių košė"
+      },
+      "lv": {
+        "value": "Kartupeļu biezenis"
+      },
+      "mn": {
+        "value": "Нухсан төмс",
+        "romanization": "Nukhsan töms"
+      },
+      "ms": {
+        "value": "Kentang lenyek"
+      },
+      "nb": {
+        "value": "Potetmos"
+      },
+      "nl": {
+        "value": "Aardappelpuree",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Tłuczone ziemniaki"
+      },
+      "pt-BR": {
+        "value": "Purê de batata",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Puré de batata",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Piure de cartofi"
+      },
+      "ru": {
+        "value": "Картофельное пюре",
+        "romanization": "Kartofelnoye pyure"
+      },
+      "sk": {
+        "value": "Zemiaková kaša"
+      },
+      "sl": {
+        "value": "Pire krompir"
+      },
+      "sq": {
+        "value": "Pure patatesh"
+      },
+      "sv": {
+        "value": "Potatismos"
+      },
+      "sw": {
+        "value": "Viazi vilivyopondwa"
+      },
+      "th": {
+        "value": "มันฝรั่งบด",
+        "romanization": "man farang bot"
+      },
+      "tr": {
+        "value": "Patates püresi"
+      },
+      "uk": {
+        "value": "Картопляне пюре",
+        "romanization": "Kartoplyane pyure"
+      },
+      "ur": {
+        "value": "آلو کی پیوری",
+        "romanization": "ālū kī pyūrī"
+      },
+      "uz": {
+        "value": "Kartoshka pyuresi"
+      },
+      "vi": {
+        "value": "Khoai tây nghiền"
+      },
+      "zh": {
+        "value": "土豆泥",
+        "romanization": "tǔdòuní"
+      }
+    },
+    "quinoa": {
+      "ar": {
+        "value": "كينوا",
+        "romanization": "kinwa"
+      },
+      "az": {
+        "value": "Kinoa"
+      },
+      "be": {
+        "value": "Кінва"
+      },
+      "bg": {
+        "value": "Киноа",
+        "romanization": "Kinoa"
+      },
+      "bn": {
+        "value": "কুইনোয়া",
+        "romanization": "kuinoya"
+      },
+      "ca": {
+        "value": "Quinoa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Quinoa"
+      },
+      "da": {
+        "value": "Quinoa"
+      },
+      "de": {
+        "value": "Quinoa",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κινόα",
+        "article": "η",
+        "romanization": "Kinoa"
+      },
+      "en": {
+        "value": "Quinoa"
+      },
+      "es": {
+        "value": "Quinoa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کینوا",
+        "romanization": "kinoa"
+      },
+      "fi": {
+        "value": "Kvinoa"
+      },
+      "fil": {
+        "value": "Quinoa"
+      },
+      "fr": {
+        "value": "Quinoa",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Quinoa"
+      },
+      "ha": {
+        "value": "Quinoa"
+      },
+      "he": {
+        "value": "קינואה",
+        "romanization": "kinoa"
+      },
+      "hi": {
+        "value": "क्विनोआ",
+        "romanization": "kvinoā"
+      },
+      "hu": {
+        "value": "Quinoa"
+      },
+      "hr": {
+        "value": "Kvinoja"
+      },
+      "id": {
+        "value": "Kinoa"
+      },
+      "is": {
+        "value": "Kínóa"
+      },
+      "it": {
+        "value": "Quinoa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "キヌア",
+        "hiragana": "きぬあ",
+        "katakana": "キヌア",
+        "romanization": "kinua"
+      },
+      "ko": {
+        "value": "퀴노아",
+        "romanization": "kwinoa"
+      },
+      "lt": {
+        "value": "Bolivinė balanda"
+      },
+      "lv": {
+        "value": "Kvinoja"
+      },
+      "mn": {
+        "value": "Киноа",
+        "romanization": "Kinoa"
+      },
+      "ms": {
+        "value": "Quinoa"
+      },
+      "nb": {
+        "value": "Quinoa"
+      },
+      "nl": {
+        "value": "Quinoa",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Quinoa"
+      },
+      "pt-BR": {
+        "value": "Quinoa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Quinoa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Quinoa"
+      },
+      "ru": {
+        "value": "Киноа",
+        "romanization": "Kinoa"
+      },
+      "sk": {
+        "value": "Quinoa"
+      },
+      "sl": {
+        "value": "Kvinoja"
+      },
+      "sq": {
+        "value": "Kinua"
+      },
+      "sv": {
+        "value": "Quinoa"
+      },
+      "sw": {
+        "value": "Quinoa"
+      },
+      "th": {
+        "value": "คินัว",
+        "romanization": "khinua"
+      },
+      "tr": {
+        "value": "Kinoa"
+      },
+      "uk": {
+        "value": "Кіноа",
+        "romanization": "Kinoa"
+      },
+      "ur": {
+        "value": "کینوا",
+        "romanization": "kīnwā"
+      },
+      "uz": {
+        "value": "Kinoa"
+      },
+      "vi": {
+        "value": "Diêm mạch"
+      },
+      "zh": {
+        "value": "藜麦",
+        "romanization": "límài"
+      }
+    },
+    "rice": {
+      "with_image": true,
+      "ar": {
+        "value": "أرز",
+        "romanization": "aruzz"
+      },
+      "az": {
+        "value": "Düyü"
+      },
+      "be": {
+        "value": "Рыс"
+      },
+      "bg": {
+        "value": "Ориз",
+        "romanization": "Oriz"
+      },
+      "bn": {
+        "value": "ভাত",
+        "romanization": "bhat"
+      },
+      "ca": {
+        "value": "Arròs",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Rýže"
+      },
+      "da": {
+        "value": "Ris"
+      },
+      "de": {
+        "value": "Reis",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ρύζι",
+        "article": "το",
+        "romanization": "Ryzi"
+      },
+      "en": {
+        "value": "Rice"
+      },
+      "es": {
+        "value": "Arroz",
+        "article": "el"
+      },
+      "fa": {
+        "value": "برنج",
+        "romanization": "berenj"
+      },
+      "fi": {
+        "value": "Riisi"
+      },
+      "fil": {
+        "value": "Kanin"
+      },
+      "fr": {
+        "value": "Riz",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Rís"
+      },
+      "ha": {
+        "value": "Shinkafa"
+      },
+      "he": {
+        "value": "אורז",
+        "romanization": "orez"
+      },
+      "hi": {
+        "value": "चावल",
+        "romanization": "chāval"
+      },
+      "hu": {
+        "value": "Rizs"
+      },
+      "hr": {
+        "value": "Riža"
+      },
+      "id": {
+        "value": "Nasi"
+      },
+      "is": {
+        "value": "Hrísgrjón"
+      },
+      "it": {
+        "value": "Riso",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ご飯",
+        "hiragana": "ごはん",
+        "katakana": "ゴハン",
+        "kanji": "ご飯",
+        "romanization": "gohan"
+      },
+      "ko": {
+        "value": "밥",
+        "romanization": "bap"
+      },
+      "lt": {
+        "value": "Ryžiai"
+      },
+      "lv": {
+        "value": "Rīsi"
+      },
+      "mn": {
+        "value": "Будаа",
+        "romanization": "Budaa"
+      },
+      "ms": {
+        "value": "Nasi"
+      },
+      "nb": {
+        "value": "Ris"
+      },
+      "nl": {
+        "value": "Rijst",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ryż"
+      },
+      "pt-BR": {
+        "value": "Arroz",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Arroz",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Orez"
+      },
+      "ru": {
+        "value": "Рис",
+        "romanization": "Ris"
+      },
+      "sk": {
+        "value": "Ryža"
+      },
+      "sl": {
+        "value": "Riž"
+      },
+      "sq": {
+        "value": "Oriz"
+      },
+      "sv": {
+        "value": "Ris"
+      },
+      "sw": {
+        "value": "Wali"
+      },
+      "th": {
+        "value": "ข้าว",
+        "romanization": "khao"
+      },
+      "tr": {
+        "value": "Pilav"
+      },
+      "uk": {
+        "value": "Рис",
+        "romanization": "Rys"
+      },
+      "ur": {
+        "value": "چاول",
+        "romanization": "chāwal"
+      },
+      "uz": {
+        "value": "Guruch"
+      },
+      "vi": {
+        "value": "Cơm"
+      },
+      "zh": {
+        "value": "米饭",
+        "romanization": "mǐfàn"
+      }
+    },
+    "risotto": {
+      "ar": {
+        "value": "ريزوتو",
+        "romanization": "rizutu"
+      },
+      "az": {
+        "value": "Risotto"
+      },
+      "be": {
+        "value": "Рызота"
+      },
+      "bg": {
+        "value": "Ризото",
+        "romanization": "Rizoto"
+      },
+      "bn": {
+        "value": "রিসোটো",
+        "romanization": "risoṭo"
+      },
+      "ca": {
+        "value": "Risotto",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Rizoto"
+      },
+      "da": {
+        "value": "Risotto",
+        "article": "en"
+      },
+      "de": {
+        "value": "Risotto",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ριζότο",
+        "article": "το",
+        "romanization": "Rizoto"
+      },
+      "en": {
+        "value": "Risotto"
+      },
+      "es": {
+        "value": "Risotto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ریزوتو",
+        "romanization": "rizoto"
+      },
+      "fi": {
+        "value": "Risotto"
+      },
+      "fil": {
+        "value": "Risotto"
+      },
+      "fr": {
+        "value": "Risotto",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Risotto"
+      },
+      "ha": {
+        "value": "Risotto"
+      },
+      "he": {
+        "value": "ריזוטו",
+        "romanization": "rizoto"
+      },
+      "hi": {
+        "value": "रिसोट्टो",
+        "romanization": "risoṭṭo"
+      },
+      "hu": {
+        "value": "Rizottó"
+      },
+      "hr": {
+        "value": "Rižoto"
+      },
+      "id": {
+        "value": "Risotto"
+      },
+      "is": {
+        "value": "Risotto"
+      },
+      "it": {
+        "value": "Risotto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "リゾット",
+        "hiragana": "りぞっと",
+        "katakana": "リゾット",
+        "romanization": "rizotto"
+      },
+      "ko": {
+        "value": "리소토",
+        "romanization": "risoto"
+      },
+      "lt": {
+        "value": "Rizotas"
+      },
+      "lv": {
+        "value": "Risoto"
+      },
+      "mn": {
+        "value": "Ризотто",
+        "romanization": "Rizotto"
+      },
+      "ms": {
+        "value": "Risotto"
+      },
+      "nb": {
+        "value": "Risotto",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Risotto",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Risotto"
+      },
+      "pt-BR": {
+        "value": "Risoto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Risotto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Risotto"
+      },
+      "ru": {
+        "value": "Ризотто",
+        "romanization": "Rizotto"
+      },
+      "sk": {
+        "value": "Rizoto"
+      },
+      "sl": {
+        "value": "Rižota"
+      },
+      "sq": {
+        "value": "Rizoto"
+      },
+      "sv": {
+        "value": "Risotto",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Risotto"
+      },
+      "th": {
+        "value": "ริซอตโต้",
+        "romanization": "risotto"
+      },
+      "tr": {
+        "value": "Risotto"
+      },
+      "uk": {
+        "value": "Різотто",
+        "romanization": "Rizotto"
+      },
+      "ur": {
+        "value": "ریزوٹو",
+        "romanization": "rizoṭo"
+      },
+      "uz": {
+        "value": "Rizotto"
+      },
+      "vi": {
+        "value": "Risotto"
+      },
+      "zh": {
+        "value": "烩饭",
+        "romanization": "huìfàn"
+      }
+    },
+    "soup": {
+      "with_image": true,
+      "ar": {
+        "value": "حساء",
+        "romanization": "hasa'"
+      },
+      "az": {
+        "value": "Şorba"
+      },
+      "be": {
+        "value": "Суп"
+      },
+      "bg": {
+        "value": "Супа",
+        "romanization": "Supa"
+      },
+      "bn": {
+        "value": "স্যুপ",
+        "romanization": "sup"
+      },
+      "ca": {
+        "value": "Sopa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Polévka"
+      },
+      "da": {
+        "value": "Suppe",
+        "article": "en"
+      },
+      "de": {
+        "value": "Suppe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σούπα",
+        "article": "η",
+        "romanization": "Soupa"
+      },
+      "en": {
+        "value": "Soup"
+      },
+      "es": {
+        "value": "Sopa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سوپ",
+        "romanization": "sup"
+      },
+      "fi": {
+        "value": "Keitto"
+      },
+      "fil": {
+        "value": "Sopas"
+      },
+      "fr": {
+        "value": "Soupe",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Anraith"
+      },
+      "ha": {
+        "value": "Miya"
+      },
+      "he": {
+        "value": "מרק",
+        "romanization": "marak"
+      },
+      "hi": {
+        "value": "सूप",
+        "romanization": "sūp"
+      },
+      "hu": {
+        "value": "Leves"
+      },
+      "hr": {
+        "value": "Juha"
+      },
+      "id": {
+        "value": "Sup"
+      },
+      "is": {
+        "value": "Súpa"
+      },
+      "it": {
+        "value": "Zuppa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "スープ",
+        "hiragana": "すーぷ",
+        "katakana": "スープ",
+        "romanization": "sūpu"
+      },
+      "ko": {
+        "value": "국",
+        "romanization": "guk"
+      },
+      "lt": {
+        "value": "Sriuba"
+      },
+      "lv": {
+        "value": "Zupa"
+      },
+      "mn": {
+        "value": "Шөл",
+        "romanization": "Shöl"
+      },
+      "ms": {
+        "value": "Sup"
+      },
+      "nb": {
+        "value": "Suppe",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Soep",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zupa"
+      },
+      "pt-BR": {
+        "value": "Sopa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Sopa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Supă"
+      },
+      "ru": {
+        "value": "Суп",
+        "romanization": "Sup"
+      },
+      "sk": {
+        "value": "Polievka"
+      },
+      "sl": {
+        "value": "Juha"
+      },
+      "sq": {
+        "value": "Supë"
+      },
+      "sv": {
+        "value": "Soppa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Supu"
+      },
+      "th": {
+        "value": "ซุป",
+        "romanization": "sup"
+      },
+      "tr": {
+        "value": "Çorba"
+      },
+      "uk": {
+        "value": "Суп",
+        "romanization": "Sup"
+      },
+      "ur": {
+        "value": "سوپ",
+        "romanization": "sūp"
+      },
+      "uz": {
+        "value": "Sho‘rva"
+      },
+      "vi": {
+        "value": "Canh"
+      },
+      "zh": {
+        "value": "汤",
+        "romanization": "tāng"
+      }
+    },
+    "sushi": {
+      "with_image": true,
+      "ar": {
+        "value": "سوشي",
+        "romanization": "sushi"
+      },
+      "az": {
+        "value": "Suşi"
+      },
+      "be": {
+        "value": "Сушы"
+      },
+      "bg": {
+        "value": "Суши",
+        "romanization": "Sushi"
+      },
+      "bn": {
+        "value": "সুশি",
+        "romanization": "sushi"
+      },
+      "ca": {
+        "value": "Sushi",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sushi"
+      },
+      "da": {
+        "value": "Sushi"
+      },
+      "de": {
+        "value": "Sushi",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σούσι",
+        "article": "το",
+        "romanization": "Sousi"
+      },
+      "en": {
+        "value": "Sushi"
+      },
+      "es": {
+        "value": "Sushi",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سوشی",
+        "romanization": "sushi"
+      },
+      "fi": {
+        "value": "Sushi"
+      },
+      "fil": {
+        "value": "Sushi"
+      },
+      "fr": {
+        "value": "Sushi",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Sushi"
+      },
+      "ha": {
+        "value": "Sushi"
+      },
+      "he": {
+        "value": "סושי",
+        "romanization": "sushi"
+      },
+      "hi": {
+        "value": "सुशी",
+        "romanization": "sushī"
+      },
+      "hu": {
+        "value": "Sushi"
+      },
+      "hr": {
+        "value": "Sushi"
+      },
+      "id": {
+        "value": "Sushi"
+      },
+      "is": {
+        "value": "Sushi"
+      },
+      "it": {
+        "value": "Sushi",
+        "article": "il"
+      },
+      "ja": {
+        "value": "寿司",
+        "hiragana": "すし",
+        "katakana": "スシ",
+        "kanji": "寿司",
+        "romanization": "sushi"
+      },
+      "ko": {
+        "value": "초밥",
+        "romanization": "chobap"
+      },
+      "lt": {
+        "value": "Sušis"
+      },
+      "lv": {
+        "value": "Suši"
+      },
+      "mn": {
+        "value": "Суши",
+        "romanization": "Sushi"
+      },
+      "ms": {
+        "value": "Sushi"
+      },
+      "nb": {
+        "value": "Sushi"
+      },
+      "nl": {
+        "value": "Sushi",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sushi"
+      },
+      "pt-BR": {
+        "value": "Sushi",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Sushi",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sushi"
+      },
+      "ru": {
+        "value": "Суши",
+        "romanization": "Sushi"
+      },
+      "sk": {
+        "value": "Sushi"
+      },
+      "sl": {
+        "value": "Suši"
+      },
+      "sq": {
+        "value": "Sushi"
+      },
+      "sv": {
+        "value": "Sushi"
+      },
+      "sw": {
+        "value": "Sushi"
+      },
+      "th": {
+        "value": "ซูชิ",
+        "romanization": "suchi"
+      },
+      "tr": {
+        "value": "Suşi"
+      },
+      "uk": {
+        "value": "Суші",
+        "romanization": "Sushi"
+      },
+      "ur": {
+        "value": "سوشی",
+        "romanization": "sushī"
+      },
+      "uz": {
+        "value": "Sushi"
+      },
+      "vi": {
+        "value": "Sushi"
+      },
+      "zh": {
+        "value": "寿司",
+        "romanization": "shòusī"
+      }
+    },
+    "tofu": {
+      "with_image": true,
+      "ar": {
+        "value": "توفو",
+        "romanization": "tufu"
+      },
+      "az": {
+        "value": "Tofu"
+      },
+      "be": {
+        "value": "Тофу"
+      },
+      "bg": {
+        "value": "Тофу",
+        "romanization": "Tofu"
+      },
+      "bn": {
+        "value": "টফু",
+        "romanization": "ṭophu"
+      },
+      "ca": {
+        "value": "Tofu",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Tofu"
+      },
+      "da": {
+        "value": "Tofu"
+      },
+      "de": {
+        "value": "Tofu",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τόφου",
+        "article": "το",
+        "romanization": "Tofou"
+      },
+      "en": {
+        "value": "Tofu"
+      },
+      "es": {
+        "value": "Tofu",
+        "article": "el"
+      },
+      "fa": {
+        "value": "توفو",
+        "romanization": "tofu"
+      },
+      "fi": {
+        "value": "Tofu"
+      },
+      "fil": {
+        "value": "Tokwa"
+      },
+      "fr": {
+        "value": "Tofu",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tofu"
+      },
+      "ha": {
+        "value": "Tofu"
+      },
+      "he": {
+        "value": "טופו",
+        "romanization": "tofu"
+      },
+      "hi": {
+        "value": "टोफ़ू",
+        "romanization": "ṭofū"
+      },
+      "hu": {
+        "value": "Tofu"
+      },
+      "hr": {
+        "value": "Tofu"
+      },
+      "id": {
+        "value": "Tahu"
+      },
+      "is": {
+        "value": "Tófú"
+      },
+      "it": {
+        "value": "Tofu",
+        "article": "il"
+      },
+      "ja": {
+        "value": "豆腐",
+        "hiragana": "とうふ",
+        "katakana": "トウフ",
+        "kanji": "豆腐",
+        "romanization": "tōfu"
+      },
+      "ko": {
+        "value": "두부",
+        "romanization": "dubu"
+      },
+      "lt": {
+        "value": "Tofu"
+      },
+      "lv": {
+        "value": "Tofu"
+      },
+      "mn": {
+        "value": "Дүпү",
+        "romanization": "Düpü"
+      },
+      "ms": {
+        "value": "Tauhu"
+      },
+      "nb": {
+        "value": "Tofu"
+      },
+      "nl": {
+        "value": "Tofu",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Tofu"
+      },
+      "pt-BR": {
+        "value": "Tofu",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Tofu",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tofu"
+      },
+      "ru": {
+        "value": "Тофу",
+        "romanization": "Tofu"
+      },
+      "sk": {
+        "value": "Tofu"
+      },
+      "sl": {
+        "value": "Tofu"
+      },
+      "sq": {
+        "value": "Tofu"
+      },
+      "sv": {
+        "value": "Tofu"
+      },
+      "sw": {
+        "value": "Tofu"
+      },
+      "th": {
+        "value": "เต้าหู้",
+        "romanization": "taohu"
+      },
+      "tr": {
+        "value": "Tofu"
+      },
+      "uk": {
+        "value": "Тофу",
+        "romanization": "Tofu"
+      },
+      "ur": {
+        "value": "ٹوفو",
+        "romanization": "ṭofū"
+      },
+      "uz": {
+        "value": "Tofu"
+      },
+      "vi": {
+        "value": "Đậu phụ"
+      },
+      "zh": {
+        "value": "豆腐",
+        "romanization": "dòufu"
+      }
+    },
+    "snack": {
+      "with_image": true,
+      "ar": {
+        "value": "وجبة خفيفة",
+        "romanization": "wajba khafifa"
+      },
+      "az": {
+        "value": "Qəlyanaltı"
+      },
+      "be": {
+        "value": "Закуска"
+      },
+      "bg": {
+        "value": "Лека закуска",
+        "romanization": "Leka zakuska"
+      },
+      "bn": {
+        "value": "নাস্তা",
+        "romanization": "nasta"
+      },
+      "ca": {
+        "value": "Piscolabis",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Svačina"
+      },
+      "da": {
+        "value": "Snack",
+        "article": "en"
+      },
+      "de": {
+        "value": "Snack",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κολατσιό",
+        "article": "το",
+        "romanization": "Kolatsio"
+      },
+      "en": {
+        "value": "Snack"
+      },
+      "es": {
+        "value": "Merienda",
+        "article": "la"
+      },
+      "fa": {
+        "value": "میان‌وعده",
+        "romanization": "miyan-va'deh"
+      },
+      "fi": {
+        "value": "Välipala"
+      },
+      "fil": {
+        "value": "Meryenda"
+      },
+      "fr": {
+        "value": "En-cas",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Sneaic"
+      },
+      "ha": {
+        "value": "Abincin ciye-ciye"
+      },
+      "he": {
+        "value": "נשנוש",
+        "romanization": "nishnush"
+      },
+      "hi": {
+        "value": "नाश्ता",
+        "romanization": "nāshtā"
+      },
+      "hu": {
+        "value": "Uzsonna"
+      },
+      "hr": {
+        "value": "Užina"
+      },
+      "id": {
+        "value": "Camilan"
+      },
+      "is": {
+        "value": "Snarl"
+      },
+      "it": {
+        "value": "Spuntino",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "おやつ",
+        "hiragana": "おやつ",
+        "katakana": "オヤツ",
+        "kanji": "お八つ",
+        "romanization": "oyatsu"
+      },
+      "ko": {
+        "value": "간식",
+        "romanization": "gansik"
+      },
+      "lt": {
+        "value": "Užkandis"
+      },
+      "lv": {
+        "value": "Uzkoda"
+      },
+      "mn": {
+        "value": "Хөнгөн зууш",
+        "romanization": "Khöngön zuush"
+      },
+      "ms": {
+        "value": "Snek"
+      },
+      "nb": {
+        "value": "Matbit",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Snack",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przekąska"
+      },
+      "pt-BR": {
+        "value": "Lanche",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Lanche",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Gustare"
+      },
+      "ru": {
+        "value": "Перекус",
+        "romanization": "Perekus"
+      },
+      "sk": {
+        "value": "Občerstvenie"
+      },
+      "sl": {
+        "value": "Prigrizek"
+      },
+      "sq": {
+        "value": "Ushqim i lehtë"
+      },
+      "sv": {
+        "value": "Mellanmål",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Vitafunio"
+      },
+      "th": {
+        "value": "อาหารทานเล่น",
+        "romanization": "ahan than len"
+      },
+      "tr": {
+        "value": "Atıştırmalık"
+      },
+      "uk": {
+        "value": "Перекус",
+        "romanization": "Perekus"
+      },
+      "ur": {
+        "value": "سنیک",
+        "romanization": "snaik"
+      },
+      "uz": {
+        "value": "Gazak"
+      },
+      "vi": {
+        "value": "Đồ ăn vặt"
+      },
+      "zh": {
+        "value": "零食",
+        "romanization": "língshí"
+      }
+    }
+  },
+  "snacks": {
+    "french_fries": {
+      "with_image": true,
+      "ar": {
+        "value": "بطاطس مقلية",
+        "romanization": "batatis maqliyya"
+      },
+      "az": {
+        "value": "Kartof qızartması"
+      },
+      "be": {
+        "value": "Бульба фры"
+      },
+      "bg": {
+        "value": "Пържени картофи",
+        "romanization": "Parzheni kartofi"
+      },
+      "bn": {
+        "value": "ফ্রেঞ্চ ফ্রাই",
+        "romanization": "phrench phrai"
+      },
+      "ca": {
+        "value": "Patates fregides",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Hranolky"
+      },
+      "da": {
+        "value": "Pommes frites"
+      },
+      "de": {
+        "value": "Pommes frites",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πατάτες τηγανητές",
+        "article": "οι",
+        "romanization": "Patates tiganites"
+      },
+      "en": {
+        "value": "French fries"
+      },
+      "es": {
+        "value": "Patatas fritas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "سیب‌زمینی سرخ‌کرده",
+        "romanization": "sibzamini-ye sorkh-kardeh"
+      },
+      "fi": {
+        "value": "Ranskanperunat"
+      },
+      "fil": {
+        "value": "French fries"
+      },
+      "fr": {
+        "value": "Frites",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Sceallóga"
+      },
+      "ha": {
+        "value": "Dankalin turawa mai soyawa"
+      },
+      "he": {
+        "value": "צ׳יפס",
+        "romanization": "chips"
+      },
+      "hi": {
+        "value": "फ़्रेंच फ़्राइज़",
+        "romanization": "french frāiz"
+      },
+      "hu": {
+        "value": "Sült krumpli"
+      },
+      "hr": {
+        "value": "Pomfrit"
+      },
+      "id": {
+        "value": "Kentang goreng"
+      },
+      "is": {
+        "value": "Franskar kartöflur"
+      },
+      "it": {
+        "value": "Patatine fritte",
+        "article": "le"
+      },
+      "ja": {
+        "value": "フライドポテト",
+        "hiragana": "ふらいどぽてと",
+        "katakana": "フライドポテト",
+        "romanization": "furaidopoteto"
+      },
+      "ko": {
+        "value": "감자 튀김",
+        "romanization": "gamja twigim"
+      },
+      "lt": {
+        "value": "Bulvytės fri"
+      },
+      "lv": {
+        "value": "Frī kartupeļi"
+      },
+      "mn": {
+        "value": "Шарсан төмс",
+        "romanization": "Sharsan töms"
+      },
+      "ms": {
+        "value": "Kentang goreng"
+      },
+      "nb": {
+        "value": "Pommes frites"
+      },
+      "nl": {
+        "value": "Patat",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Frytki"
+      },
+      "pt-BR": {
+        "value": "Batatas fritas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Batatas fritas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Cartofi prăjiți"
+      },
+      "ru": {
+        "value": "Картофель фри",
+        "romanization": "Kartofel fri"
+      },
+      "sk": {
+        "value": "Hranolky"
+      },
+      "sl": {
+        "value": "Pomfrit"
+      },
+      "sq": {
+        "value": "Patate të skuqura"
+      },
+      "sv": {
+        "value": "Pommes frites"
+      },
+      "sw": {
+        "value": "Chipsi"
+      },
+      "th": {
+        "value": "เฟรนช์ฟราย",
+        "romanization": "fren frai"
+      },
+      "tr": {
+        "value": "Patates kızartması"
+      },
+      "uk": {
+        "value": "Картопля фрі",
+        "romanization": "Kartoplya fri"
+      },
+      "ur": {
+        "value": "چپس",
+        "romanization": "chips"
+      },
+      "uz": {
+        "value": "Kartoshka fri"
+      },
+      "vi": {
+        "value": "Khoai tây chiên"
+      },
+      "zh": {
+        "value": "炸薯条",
+        "romanization": "zháshǔtiáo"
+      }
+    },
+    "cereal_bar": {
+      "with_image": true,
+      "ar": {
+        "value": "لوح حبوب",
+        "romanization": "lawh hubub"
+      },
+      "az": {
+        "value": "Taxıl çubuğu"
+      },
+      "be": {
+        "value": "Батончык-мюслі"
+      },
+      "bg": {
+        "value": "Зърнен бар",
+        "romanization": "Zarnen bar"
+      },
+      "bn": {
+        "value": "সিরিয়াল বার",
+        "romanization": "siriyal bar"
+      },
+      "ca": {
+        "value": "Barreta de cereals",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Cereální tyčinka"
+      },
+      "da": {
+        "value": "Müslibar",
+        "article": "en"
+      },
+      "de": {
+        "value": "Müsliriegel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μπάρα δημητριακών",
+        "article": "η",
+        "romanization": "Bara dimitriakon"
+      },
+      "en": {
+        "value": "Cereal bar"
+      },
+      "es": {
+        "value": "Barrita de cereales",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شکلات جو",
+        "romanization": "shokolat-e jo"
+      },
+      "fi": {
+        "value": "Myslipatukka"
+      },
+      "fil": {
+        "value": "Cereal bar"
+      },
+      "fr": {
+        "value": "Barre de céréales",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Barra gránaigh"
+      },
+      "ha": {
+        "value": "Sandar hatsi"
+      },
+      "he": {
+        "value": "חטיף דגנים",
+        "romanization": "khatif dganim"
+      },
+      "hi": {
+        "value": "सीरियल बार",
+        "romanization": "sīriyal bār"
+      },
+      "hu": {
+        "value": "Müzliszelet"
+      },
+      "hr": {
+        "value": "Žitna pločica"
+      },
+      "id": {
+        "value": "Sereal batangan"
+      },
+      "is": {
+        "value": "Múslístöng"
+      },
+      "it": {
+        "value": "Barretta di cereali",
+        "article": "la"
+      },
+      "ja": {
+        "value": "シリアルバー",
+        "hiragana": "しりあるばー",
+        "katakana": "シリアルバー",
+        "romanization": "shiriarubā"
+      },
+      "ko": {
+        "value": "시리얼 바",
+        "romanization": "sirieol ba"
+      },
+      "lt": {
+        "value": "Dribsnių batonėlis"
+      },
+      "lv": {
+        "value": "Graudaugu batoniņš"
+      },
+      "mn": {
+        "value": "Үр тарианы баар",
+        "romanization": "Ür tariany baar"
+      },
+      "ms": {
+        "value": "Bar bijirin"
+      },
+      "nb": {
+        "value": "Müslibar",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Mueslireep",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Baton zbożowy"
+      },
+      "pt-BR": {
+        "value": "Barra de cereal",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Barra de cereais",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Baton de cereale"
+      },
+      "ru": {
+        "value": "Зерновой батончик",
+        "romanization": "Zernovoy batonchik"
+      },
+      "sk": {
+        "value": "Cereálna tyčinka"
+      },
+      "sl": {
+        "value": "Žitna ploščica"
+      },
+      "sq": {
+        "value": "Shufër drithërash"
+      },
+      "sv": {
+        "value": "Müslibar",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Baa ya nafaka"
+      },
+      "th": {
+        "value": "ธัญพืชแท่ง",
+        "romanization": "thanyaphuet thaeng"
+      },
+      "tr": {
+        "value": "Tahıl barı"
+      },
+      "uk": {
+        "value": "Батончик мюслі",
+        "romanization": "Batonchyk myusli"
+      },
+      "ur": {
+        "value": "اناج بار",
+        "romanization": "anāj bār"
+      },
+      "uz": {
+        "value": "Suli batonchasi"
+      },
+      "vi": {
+        "value": "Thanh ngũ cốc"
+      },
+      "zh": {
+        "value": "谷物棒",
+        "romanization": "gǔwù bàng"
+      }
+    },
+    "hot_dog": {
+      "with_image": true,
+      "ar": {
+        "value": "هوت دوغ",
+        "romanization": "hut dugh"
+      },
+      "az": {
+        "value": "Hot-doq"
+      },
+      "be": {
+        "value": "Хот-дог"
+      },
+      "bg": {
+        "value": "Хотдог",
+        "romanization": "Hotdog"
+      },
+      "bn": {
+        "value": "হট ডগ",
+        "romanization": "hoṭ ḍog"
+      },
+      "ca": {
+        "value": "Frankfurt",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Párek v rohlíku"
+      },
+      "da": {
+        "value": "Hotdog",
+        "article": "en"
+      },
+      "de": {
+        "value": "Hotdog",
+        "article": "der"
+      },
+      "el": {
+        "value": "Χοτ ντογκ",
+        "article": "το",
+        "romanization": "Chot dog"
+      },
+      "en": {
+        "value": "Hot dog"
+      },
+      "es": {
+        "value": "Perrito caliente",
+        "article": "el"
+      },
+      "fa": {
+        "value": "هات داگ",
+        "romanization": "hat dag"
+      },
+      "fi": {
+        "value": "Hot dog"
+      },
+      "fil": {
+        "value": "Hotdog"
+      },
+      "fr": {
+        "value": "Hot-dog",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Madra te"
+      },
+      "ha": {
+        "value": "Hot dog"
+      },
+      "he": {
+        "value": "נקניקייה בלחמנייה",
+        "romanization": "naknikiya belakhmaniya"
+      },
+      "hi": {
+        "value": "हॉट डॉग",
+        "romanization": "hoṭ ḍog"
+      },
+      "hu": {
+        "value": "Hot dog"
+      },
+      "hr": {
+        "value": "Hot dog"
+      },
+      "id": {
+        "value": "Hot dog"
+      },
+      "is": {
+        "value": "Pylsa"
+      },
+      "it": {
+        "value": "Hot dog",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ホットドッグ",
+        "hiragana": "ほっとどっぐ",
+        "katakana": "ホットドッグ",
+        "romanization": "hottodoggu"
+      },
+      "ko": {
+        "value": "핫도그",
+        "romanization": "hatdogeu"
+      },
+      "lt": {
+        "value": "Dešrainis"
+      },
+      "lv": {
+        "value": "Hotdogs"
+      },
+      "mn": {
+        "value": "Хот дог",
+        "romanization": "Khot dog"
+      },
+      "ms": {
+        "value": "Hot dog"
+      },
+      "nb": {
+        "value": "Pølse i brød",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Hotdog",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Hot dog"
+      },
+      "pt-BR": {
+        "value": "Cachorro-quente",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cachorro-quente",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Hot dog"
+      },
+      "ru": {
+        "value": "Хот-дог",
+        "romanization": "Khot-dog"
+      },
+      "sk": {
+        "value": "Párok v rožku"
+      },
+      "sl": {
+        "value": "Hot dog"
+      },
+      "sq": {
+        "value": "Hot dog"
+      },
+      "sv": {
+        "value": "Varmkorv",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Hotdog"
+      },
+      "th": {
+        "value": "ฮอตดอก",
+        "romanization": "hotdok"
+      },
+      "tr": {
+        "value": "Sosisli sandviç"
+      },
+      "uk": {
+        "value": "Хот-дог",
+        "romanization": "Khot-doh"
+      },
+      "ur": {
+        "value": "ہاٹ ڈاگ",
+        "romanization": "hāṭ ḍāg"
+      },
+      "uz": {
+        "value": "Hot-dog"
+      },
+      "vi": {
+        "value": "Bánh mì kẹp xúc xích"
+      },
+      "zh": {
+        "value": "热狗",
+        "romanization": "règǒu"
+      }
+    },
+    "sandwich": {
+      "with_image": true,
+      "ar": {
+        "value": "ساندويتش",
+        "romanization": "sandwitsh"
+      },
+      "az": {
+        "value": "Sendviç"
+      },
+      "be": {
+        "value": "Бутэрброд"
+      },
+      "bg": {
+        "value": "Сандвич",
+        "romanization": "Sandvich"
+      },
+      "bn": {
+        "value": "স্যান্ডউইচ",
+        "romanization": "sanḍuich"
+      },
+      "ca": {
+        "value": "Entrepà",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Sendvič"
+      },
+      "da": {
+        "value": "Sandwich",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sandwich",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σάντουιτς",
+        "article": "το",
+        "romanization": "Sandouits"
+      },
+      "en": {
+        "value": "Sandwich"
+      },
+      "es": {
+        "value": "Sándwich",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ساندویچ",
+        "romanization": "sandvich"
+      },
+      "fi": {
+        "value": "Voileipä"
+      },
+      "fil": {
+        "value": "Sandwich"
+      },
+      "fr": {
+        "value": "Sandwich",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ceapaire"
+      },
+      "ha": {
+        "value": "Sandwich"
+      },
+      "he": {
+        "value": "כריך",
+        "romanization": "karikh"
+      },
+      "hi": {
+        "value": "सैंडविच",
+        "romanization": "sainḍvich"
+      },
+      "hu": {
+        "value": "Szendvics"
+      },
+      "hr": {
+        "value": "Sendvič"
+      },
+      "id": {
+        "value": "Sandwich"
+      },
+      "is": {
+        "value": "Samloka"
+      },
+      "it": {
+        "value": "Panino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "サンドイッチ",
+        "hiragana": "さんどいっち",
+        "katakana": "サンドイッチ",
+        "romanization": "sandoitchi"
+      },
+      "ko": {
+        "value": "샌드위치",
+        "romanization": "saendeuwichi"
+      },
+      "lt": {
+        "value": "Sumuštinis"
+      },
+      "lv": {
+        "value": "Sviestmaize"
+      },
+      "mn": {
+        "value": "Сэндвич",
+        "romanization": "Sendvich"
+      },
+      "ms": {
+        "value": "Sandwic"
+      },
+      "nb": {
+        "value": "Sandwich",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Broodje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kanapka"
+      },
+      "pt-BR": {
+        "value": "Sanduíche",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Sandes",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sendviș"
+      },
+      "ru": {
+        "value": "Сэндвич",
+        "romanization": "Sendvich"
+      },
+      "sk": {
+        "value": "Sendvič"
+      },
+      "sl": {
+        "value": "Sendvič"
+      },
+      "sq": {
+        "value": "Sanduiç"
+      },
+      "sv": {
+        "value": "Smörgås",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sandwichi"
+      },
+      "th": {
+        "value": "แซนด์วิช",
+        "romanization": "saenwit"
+      },
+      "tr": {
+        "value": "Sandviç"
+      },
+      "uk": {
+        "value": "Сендвіч",
+        "romanization": "Sendvich"
+      },
+      "ur": {
+        "value": "سینڈوچ",
+        "romanization": "sainḍwich"
+      },
+      "uz": {
+        "value": "Sendvich"
+      },
+      "vi": {
+        "value": "Bánh mì sandwich"
+      },
+      "zh": {
+        "value": "三明治",
+        "romanization": "sānmíngzhì"
+      }
+    },
+    "popcorn": {
+      "with_image": true,
+      "ar": {
+        "value": "فشار",
+        "romanization": "fushar"
+      },
+      "az": {
+        "value": "Popkorn"
+      },
+      "be": {
+        "value": "Папкорн"
+      },
+      "bg": {
+        "value": "Пуканки",
+        "romanization": "Pukanki"
+      },
+      "bn": {
+        "value": "পপকর্ন",
+        "romanization": "popkorn"
+      },
+      "ca": {
+        "value": "Crispetes",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Popcorn"
+      },
+      "da": {
+        "value": "Popcorn"
+      },
+      "de": {
+        "value": "Popcorn",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ποπ κορν",
+        "article": "το",
+        "romanization": "Pop korn"
+      },
+      "en": {
+        "value": "Popcorn"
+      },
+      "es": {
+        "value": "Palomitas de maíz",
+        "article": "las"
+      },
+      "fa": {
+        "value": "پاپ‌کورن",
+        "romanization": "pap-korn"
+      },
+      "fi": {
+        "value": "Popcorn"
+      },
+      "fil": {
+        "value": "Popcorn"
+      },
+      "fr": {
+        "value": "Pop-corn",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Popcorn"
+      },
+      "ha": {
+        "value": "Guguru"
+      },
+      "he": {
+        "value": "פופקורן",
+        "romanization": "popkorn"
+      },
+      "hi": {
+        "value": "पॉपकॉर्न",
+        "romanization": "popkorn"
+      },
+      "hu": {
+        "value": "Pattogatott kukorica"
+      },
+      "hr": {
+        "value": "Kokice"
+      },
+      "id": {
+        "value": "Berondong jagung"
+      },
+      "is": {
+        "value": "Poppkorn"
+      },
+      "it": {
+        "value": "Popcorn",
+        "article": "i"
+      },
+      "ja": {
+        "value": "ポップコーン",
+        "hiragana": "ぽっぷこーん",
+        "katakana": "ポップコーン",
+        "romanization": "poppukōn"
+      },
+      "ko": {
+        "value": "팝콘",
+        "romanization": "papkon"
+      },
+      "lt": {
+        "value": "Spragėsiai"
+      },
+      "lv": {
+        "value": "Popkorns"
+      },
+      "mn": {
+        "value": "Попкорн",
+        "romanization": "Popkorn"
+      },
+      "ms": {
+        "value": "Popcorn"
+      },
+      "nb": {
+        "value": "Popcorn"
+      },
+      "nl": {
+        "value": "Popcorn",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Popcorn"
+      },
+      "pt-BR": {
+        "value": "Pipoca",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pipocas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Floricele"
+      },
+      "ru": {
+        "value": "Попкорн",
+        "romanization": "Popkorn"
+      },
+      "sk": {
+        "value": "Popcorn"
+      },
+      "sl": {
+        "value": "Pokovka"
+      },
+      "sq": {
+        "value": "Kokoshka"
+      },
+      "sv": {
+        "value": "Popcorn"
+      },
+      "sw": {
+        "value": "Bisi"
+      },
+      "th": {
+        "value": "ป๊อปคอร์น",
+        "romanization": "popkhon"
+      },
+      "tr": {
+        "value": "Patlamış mısır"
+      },
+      "uk": {
+        "value": "Попкорн",
+        "romanization": "Popkorn"
+      },
+      "ur": {
+        "value": "پاپ کارن",
+        "romanization": "pāp kārn"
+      },
+      "uz": {
+        "value": "Popkorn"
+      },
+      "vi": {
+        "value": "Bỏng ngô"
+      },
+      "zh": {
+        "value": "爆米花",
+        "romanization": "bàomǐhuā"
+      }
+    },
+    "pizza": {
+      "with_image": true,
+      "ar": {
+        "value": "بيتزا",
+        "romanization": "bitza"
+      },
+      "az": {
+        "value": "Pizza"
+      },
+      "be": {
+        "value": "Піцца"
+      },
+      "bg": {
+        "value": "Пица",
+        "romanization": "Pitsa"
+      },
+      "bn": {
+        "value": "পিৎজা",
+        "romanization": "pitja"
+      },
+      "ca": {
+        "value": "Pizza",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Pizza"
+      },
+      "da": {
+        "value": "Pizza",
+        "article": "en"
+      },
+      "de": {
+        "value": "Pizza",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πίτσα",
+        "article": "η",
+        "romanization": "Pitsa"
+      },
+      "en": {
+        "value": "Pizza"
+      },
+      "es": {
+        "value": "Pizza",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پیتزا",
+        "romanization": "pitza"
+      },
+      "fi": {
+        "value": "Pitsa"
+      },
+      "fil": {
+        "value": "Pizza"
+      },
+      "fr": {
+        "value": "Pizza",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Píotsa"
+      },
+      "ha": {
+        "value": "Pizza"
+      },
+      "he": {
+        "value": "פיצה",
+        "romanization": "pitsa"
+      },
+      "hi": {
+        "value": "पिज़्ज़ा",
+        "romanization": "pizzā"
+      },
+      "hu": {
+        "value": "Pizza"
+      },
+      "hr": {
+        "value": "Pizza"
+      },
+      "id": {
+        "value": "Pizza"
+      },
+      "is": {
+        "value": "Pítsa"
+      },
+      "it": {
+        "value": "Pizza",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ピザ",
+        "hiragana": "ぴざ",
+        "katakana": "ピザ",
+        "romanization": "piza"
+      },
+      "ko": {
+        "value": "피자",
+        "romanization": "pija"
+      },
+      "lt": {
+        "value": "Pica"
+      },
+      "lv": {
+        "value": "Pica"
+      },
+      "mn": {
+        "value": "Пицца",
+        "romanization": "Pitstsa"
+      },
+      "ms": {
+        "value": "Piza"
+      },
+      "nb": {
+        "value": "Pizza",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Pizza",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pizza"
+      },
+      "pt-BR": {
+        "value": "Pizza",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pizza",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pizza"
+      },
+      "ru": {
+        "value": "Пицца",
+        "romanization": "Pitstsa"
+      },
+      "sk": {
+        "value": "Pizza"
+      },
+      "sl": {
+        "value": "Pica"
+      },
+      "sq": {
+        "value": "Picë"
+      },
+      "sv": {
+        "value": "Pizza",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Pizza"
+      },
+      "th": {
+        "value": "พิซซ่า",
+        "romanization": "phitsa"
+      },
+      "tr": {
+        "value": "Pizza"
+      },
+      "uk": {
+        "value": "Піца",
+        "romanization": "Pitsa"
+      },
+      "ur": {
+        "value": "پیزا",
+        "romanization": "pīzā"
+      },
+      "uz": {
+        "value": "Pitsa"
+      },
+      "vi": {
+        "value": "Pizza"
+      },
+      "zh": {
+        "value": "比萨",
+        "romanization": "bǐsà"
+      }
+    }
+  }
+}

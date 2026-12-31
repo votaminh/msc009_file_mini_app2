@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(-40.12 -68.52) scale(1.159)">
+    <path d="M256 470V330" stroke="#2fa06a" stroke-linecap="round" stroke-width="14"/>
+    <path d="m256 400c-40-40-90-40-120-10 40 30 90 30 120 10zm0 30c40-40 90-40 120-10-40 30-90 30-120 10z" fill="#2fa06a"/>
+    <g fill="#fbfaf6">
+      <ellipse transform="rotate(0 256 222)" cx="256" cy="142" rx="28" ry="58"/>
+      <ellipse transform="rotate(36 256 222)" cx="256" cy="142" rx="28" ry="58"/>
+      <ellipse transform="rotate(72 256 222)" cx="256" cy="142" rx="28" ry="58"/>
+      <ellipse transform="rotate(108 256 222)" cx="256" cy="142" rx="28" ry="58"/>
+      <ellipse transform="rotate(144 256 222)" cx="256" cy="142" rx="28" ry="58"/>
+      <ellipse transform="rotate(180 256 222)" cx="256" cy="142" rx="28" ry="58"/>
+      <ellipse transform="rotate(216 256 222)" cx="256" cy="142" rx="28" ry="58"/>
+      <ellipse transform="rotate(252 256 222)" cx="256" cy="142" rx="28" ry="58"/>
+      <ellipse transform="rotate(-72 256 222)" cx="256" cy="142" rx="28" ry="58"/>
+      <ellipse transform="rotate(-36 256 222)" cx="256" cy="142" rx="28" ry="58"/>
+    </g>
+    <circle cx="256" cy="222" r="40" fill="#f2b632"/>
+  </g>
+</svg>

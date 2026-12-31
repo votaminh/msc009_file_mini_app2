@@ -1,0 +1,2071 @@
+{
+  "default": {
+    "head": {
+      "with_image": true,
+      "ar": {
+        "value": "رأس",
+        "romanization": "ra's"
+      },
+      "az": {
+        "value": "Baş"
+      },
+      "be": {
+        "value": "Галава"
+      },
+      "bg": {
+        "value": "Глава",
+        "romanization": "Glava"
+      },
+      "bn": {
+        "value": "মাথা",
+        "romanization": "matha"
+      },
+      "ca": {
+        "value": "Cap",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Hlava"
+      },
+      "da": {
+        "value": "Hoved",
+        "article": "et"
+      },
+      "de": {
+        "value": "Kopf",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κεφάλι",
+        "article": "το",
+        "romanization": "Kefali"
+      },
+      "en": {
+        "value": "Head"
+      },
+      "es": {
+        "value": "Cabeza",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سر",
+        "romanization": "sar"
+      },
+      "fi": {
+        "value": "Pää"
+      },
+      "fil": {
+        "value": "Ulo"
+      },
+      "fr": {
+        "value": "Tête",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Ceann"
+      },
+      "ha": {
+        "value": "Kai"
+      },
+      "he": {
+        "value": "ראש",
+        "romanization": "rosh"
+      },
+      "hi": {
+        "value": "सिर",
+        "romanization": "sir"
+      },
+      "hu": {
+        "value": "Fej"
+      },
+      "hr": {
+        "value": "Glava"
+      },
+      "id": {
+        "value": "Kepala"
+      },
+      "is": {
+        "value": "Höfuð"
+      },
+      "it": {
+        "value": "Testa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "頭",
+        "hiragana": "あたま",
+        "katakana": "アタマ",
+        "kanji": "頭",
+        "romanization": "atama"
+      },
+      "ko": {
+        "value": "머리",
+        "romanization": "meori"
+      },
+      "lt": {
+        "value": "Galva"
+      },
+      "lv": {
+        "value": "Galva"
+      },
+      "mn": {
+        "value": "Толгой",
+        "romanization": "Tolgoy"
+      },
+      "ms": {
+        "value": "Kepala"
+      },
+      "nb": {
+        "value": "Hode",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Hoofd",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Głowa"
+      },
+      "pt-BR": {
+        "value": "Cabeça",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cabeça",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cap"
+      },
+      "ru": {
+        "value": "Голова",
+        "romanization": "Golova"
+      },
+      "sk": {
+        "value": "Hlava"
+      },
+      "sl": {
+        "value": "Glava"
+      },
+      "sq": {
+        "value": "Kokë"
+      },
+      "sv": {
+        "value": "Huvud",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kichwa"
+      },
+      "th": {
+        "value": "ศีรษะ",
+        "romanization": "sisa"
+      },
+      "tr": {
+        "value": "Baş"
+      },
+      "uk": {
+        "value": "Голова",
+        "romanization": "Holova"
+      },
+      "ur": {
+        "value": "سر",
+        "romanization": "sar"
+      },
+      "uz": {
+        "value": "Bosh"
+      },
+      "vi": {
+        "value": "Đầu"
+      },
+      "zh": {
+        "value": "头",
+        "romanization": "tóu"
+      }
+    },
+    "neck": {
+      "with_image": true,
+      "ar": {
+        "value": "رقبة",
+        "romanization": "raqaba"
+      },
+      "az": {
+        "value": "Boyun"
+      },
+      "be": {
+        "value": "Шыя"
+      },
+      "bg": {
+        "value": "Врат",
+        "romanization": "Vrat"
+      },
+      "bn": {
+        "value": "ঘাড়",
+        "romanization": "ghaṛ"
+      },
+      "ca": {
+        "value": "Coll",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Krk"
+      },
+      "da": {
+        "value": "Hals",
+        "article": "en"
+      },
+      "de": {
+        "value": "Hals",
+        "article": "der"
+      },
+      "el": {
+        "value": "Λαιμός",
+        "article": "ο",
+        "romanization": "Laimos"
+      },
+      "en": {
+        "value": "Neck"
+      },
+      "es": {
+        "value": "Cuello",
+        "article": "el"
+      },
+      "fa": {
+        "value": "گردن",
+        "romanization": "gardan"
+      },
+      "fi": {
+        "value": "Kaula"
+      },
+      "fil": {
+        "value": "Leeg"
+      },
+      "fr": {
+        "value": "Cou",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Muineál"
+      },
+      "ha": {
+        "value": "Wuya"
+      },
+      "he": {
+        "value": "צוואר",
+        "romanization": "tsavar"
+      },
+      "hi": {
+        "value": "गर्दन",
+        "romanization": "gardan"
+      },
+      "hu": {
+        "value": "Nyak"
+      },
+      "hr": {
+        "value": "Vrat"
+      },
+      "id": {
+        "value": "Leher"
+      },
+      "is": {
+        "value": "Háls"
+      },
+      "it": {
+        "value": "Collo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "首",
+        "hiragana": "くび",
+        "katakana": "クビ",
+        "kanji": "首",
+        "romanization": "kubi"
+      },
+      "ko": {
+        "value": "목",
+        "romanization": "mok"
+      },
+      "lt": {
+        "value": "Kaklas"
+      },
+      "lv": {
+        "value": "Kakls"
+      },
+      "mn": {
+        "value": "Хүзүү",
+        "romanization": "Khüzüü"
+      },
+      "ms": {
+        "value": "Leher"
+      },
+      "nb": {
+        "value": "Hals",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Hals",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Szyja"
+      },
+      "pt-BR": {
+        "value": "Pescoço",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pescoço",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Gât"
+      },
+      "ru": {
+        "value": "Шея",
+        "romanization": "Sheya"
+      },
+      "sk": {
+        "value": "Krk"
+      },
+      "sl": {
+        "value": "Vrat"
+      },
+      "sq": {
+        "value": "Qafë"
+      },
+      "sv": {
+        "value": "Hals",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Shingo"
+      },
+      "th": {
+        "value": "คอ",
+        "romanization": "kho"
+      },
+      "tr": {
+        "value": "Boyun"
+      },
+      "uk": {
+        "value": "Шия",
+        "romanization": "Shyya"
+      },
+      "ur": {
+        "value": "گردن",
+        "romanization": "gardan"
+      },
+      "uz": {
+        "value": "Bo‘yin"
+      },
+      "vi": {
+        "value": "Cổ"
+      },
+      "zh": {
+        "value": "脖子",
+        "romanization": "bózi"
+      }
+    },
+    "shoulder": {
+      "with_image": true,
+      "ar": {
+        "value": "كتف",
+        "romanization": "katif"
+      },
+      "az": {
+        "value": "Çiyin"
+      },
+      "be": {
+        "value": "Плячо"
+      },
+      "bg": {
+        "value": "Рамо",
+        "romanization": "Ramo"
+      },
+      "bn": {
+        "value": "কাঁধ",
+        "romanization": "kandh"
+      },
+      "ca": {
+        "value": "Espatlla",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Rameno"
+      },
+      "da": {
+        "value": "Skulder",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schulter",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ώμος",
+        "article": "ο",
+        "romanization": "Omos"
+      },
+      "en": {
+        "value": "Shoulder"
+      },
+      "es": {
+        "value": "Hombro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شانه",
+        "romanization": "shaneh"
+      },
+      "fi": {
+        "value": "Olkapää"
+      },
+      "fil": {
+        "value": "Balikat"
+      },
+      "fr": {
+        "value": "Épaule",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Gualainn"
+      },
+      "ha": {
+        "value": "Kafada"
+      },
+      "he": {
+        "value": "כתף",
+        "romanization": "katef"
+      },
+      "hi": {
+        "value": "कंधा",
+        "romanization": "kandhā"
+      },
+      "hu": {
+        "value": "Váll"
+      },
+      "hr": {
+        "value": "Rame"
+      },
+      "id": {
+        "value": "Pundak"
+      },
+      "is": {
+        "value": "Öxl"
+      },
+      "it": {
+        "value": "Spalla",
+        "article": "la"
+      },
+      "ja": {
+        "value": "肩",
+        "hiragana": "かた",
+        "katakana": "カタ",
+        "kanji": "肩",
+        "romanization": "kata"
+      },
+      "ko": {
+        "value": "어깨",
+        "romanization": "eokkae"
+      },
+      "lt": {
+        "value": "Petys"
+      },
+      "lv": {
+        "value": "Plecs"
+      },
+      "mn": {
+        "value": "Мөр",
+        "romanization": "Mör"
+      },
+      "ms": {
+        "value": "Bahu"
+      },
+      "nb": {
+        "value": "Skulder",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Schouder",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Bark"
+      },
+      "pt-BR": {
+        "value": "Ombro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ombro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Umăr"
+      },
+      "ru": {
+        "value": "Плечо",
+        "romanization": "Plecho"
+      },
+      "sk": {
+        "value": "Rameno"
+      },
+      "sl": {
+        "value": "Rama"
+      },
+      "sq": {
+        "value": "Sup"
+      },
+      "sv": {
+        "value": "Axel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bega"
+      },
+      "th": {
+        "value": "ไหล่",
+        "romanization": "lai"
+      },
+      "tr": {
+        "value": "Omuz"
+      },
+      "uk": {
+        "value": "Плече",
+        "romanization": "Pleche"
+      },
+      "ur": {
+        "value": "کندھا",
+        "romanization": "kandhā"
+      },
+      "uz": {
+        "value": "Yelka"
+      },
+      "vi": {
+        "value": "Vai"
+      },
+      "zh": {
+        "value": "肩膀",
+        "romanization": "jiānbǎng"
+      }
+    },
+    "arms": {
+      "with_image": true,
+      "ar": {
+        "value": "أذرع",
+        "romanization": "adhru'"
+      },
+      "az": {
+        "value": "Qollar"
+      },
+      "be": {
+        "value": "Рукі"
+      },
+      "bg": {
+        "value": "Ръце",
+        "romanization": "Ratse"
+      },
+      "bn": {
+        "value": "বাহু",
+        "romanization": "bahu"
+      },
+      "ca": {
+        "value": "Braços",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Paže"
+      },
+      "da": {
+        "value": "Arme"
+      },
+      "de": {
+        "value": "Arme",
+        "article": "die"
+      },
+      "el": {
+        "value": "Χέρια",
+        "article": "τα",
+        "romanization": "Cheria"
+      },
+      "en": {
+        "value": "Arms"
+      },
+      "es": {
+        "value": "Brazos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "بازوها",
+        "romanization": "bazuha"
+      },
+      "fi": {
+        "value": "Käsivarret"
+      },
+      "fil": {
+        "value": "Braso"
+      },
+      "fr": {
+        "value": "Bras",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Géaga"
+      },
+      "ha": {
+        "value": "Hannaye"
+      },
+      "he": {
+        "value": "זרועות",
+        "romanization": "zero'ot"
+      },
+      "hi": {
+        "value": "बाँहें",
+        "romanization": "bānhen"
+      },
+      "hu": {
+        "value": "Karok"
+      },
+      "hr": {
+        "value": "Ruke"
+      },
+      "id": {
+        "value": "Lengan"
+      },
+      "is": {
+        "value": "Handleggir"
+      },
+      "it": {
+        "value": "Braccia",
+        "article": "le"
+      },
+      "ja": {
+        "value": "腕",
+        "hiragana": "うで",
+        "katakana": "ウデ",
+        "kanji": "腕",
+        "romanization": "ude"
+      },
+      "ko": {
+        "value": "팔",
+        "romanization": "pal"
+      },
+      "lt": {
+        "value": "Rankos"
+      },
+      "lv": {
+        "value": "Rokas"
+      },
+      "mn": {
+        "value": "Гар",
+        "description": "бүх гар / мөрнөөс доош",
+        "romanization": "Gar"
+      },
+      "ms": {
+        "value": "Lengan"
+      },
+      "nb": {
+        "value": "Armer"
+      },
+      "nl": {
+        "value": "Armen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ramiona"
+      },
+      "pt-BR": {
+        "value": "Braços",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Braços",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Brațe"
+      },
+      "ru": {
+        "value": "Руки",
+        "romanization": "Ruki"
+      },
+      "sk": {
+        "value": "Ruky"
+      },
+      "sl": {
+        "value": "Roke"
+      },
+      "sq": {
+        "value": "Krahë"
+      },
+      "sv": {
+        "value": "Armar"
+      },
+      "sw": {
+        "value": "Mikono"
+      },
+      "th": {
+        "value": "แขน",
+        "romanization": "khaen"
+      },
+      "tr": {
+        "value": "Kol"
+      },
+      "uk": {
+        "value": "Руки",
+        "romanization": "Ruky"
+      },
+      "ur": {
+        "value": "بازو",
+        "romanization": "bāzū"
+      },
+      "uz": {
+        "value": "Qo‘llar"
+      },
+      "vi": {
+        "value": "Tay"
+      },
+      "zh": {
+        "value": "手臂",
+        "romanization": "shǒubì"
+      }
+    },
+    "hand": {
+      "with_image": true,
+      "ar": {
+        "value": "يد",
+        "romanization": "yad"
+      },
+      "az": {
+        "value": "Əl"
+      },
+      "be": {
+        "value": "Рука"
+      },
+      "bg": {
+        "value": "Ръка",
+        "romanization": "Raka"
+      },
+      "bn": {
+        "value": "হাত",
+        "romanization": "hat"
+      },
+      "ca": {
+        "value": "Mà",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Ruka"
+      },
+      "da": {
+        "value": "Hånd",
+        "article": "en"
+      },
+      "de": {
+        "value": "Hand",
+        "article": "die"
+      },
+      "el": {
+        "value": "Χέρι",
+        "article": "το",
+        "romanization": "Cheri"
+      },
+      "en": {
+        "value": "Hand"
+      },
+      "es": {
+        "value": "Mano",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دست",
+        "romanization": "dast"
+      },
+      "fi": {
+        "value": "Käsi"
+      },
+      "fil": {
+        "value": "Kamay"
+      },
+      "fr": {
+        "value": "Main",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Lámh"
+      },
+      "ha": {
+        "value": "Hannu"
+      },
+      "he": {
+        "value": "יד",
+        "romanization": "yad"
+      },
+      "hi": {
+        "value": "हाथ",
+        "romanization": "hāth"
+      },
+      "hu": {
+        "value": "Kéz"
+      },
+      "hr": {
+        "value": "Šaka"
+      },
+      "id": {
+        "value": "Tangan"
+      },
+      "is": {
+        "value": "Hönd"
+      },
+      "it": {
+        "value": "Mano",
+        "article": "la"
+      },
+      "ja": {
+        "value": "手",
+        "hiragana": "て",
+        "katakana": "テ",
+        "kanji": "手",
+        "romanization": "te"
+      },
+      "ko": {
+        "value": "손",
+        "romanization": "son"
+      },
+      "lt": {
+        "value": "Plaštaka"
+      },
+      "lv": {
+        "value": "Plauksta"
+      },
+      "mn": {
+        "value": "Гар",
+        "description": "бугуйнаас хуруу хүртэлх хэсэг",
+        "romanization": "Gar"
+      },
+      "ms": {
+        "value": "Tangan"
+      },
+      "nb": {
+        "value": "Hånd",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Hand",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ręka"
+      },
+      "pt-BR": {
+        "value": "Mão",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Mão",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Mână"
+      },
+      "ru": {
+        "value": "Рука",
+        "romanization": "Ruka"
+      },
+      "sk": {
+        "value": "Ruka"
+      },
+      "sl": {
+        "value": "Roka"
+      },
+      "sq": {
+        "value": "Dorë"
+      },
+      "sv": {
+        "value": "Hand",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mkono"
+      },
+      "th": {
+        "value": "มือ",
+        "romanization": "mue"
+      },
+      "tr": {
+        "value": "El"
+      },
+      "uk": {
+        "value": "Рука",
+        "romanization": "Ruka"
+      },
+      "ur": {
+        "value": "ہاتھ",
+        "romanization": "hāth"
+      },
+      "uz": {
+        "value": "Qo‘l"
+      },
+      "vi": {
+        "value": "Bàn tay"
+      },
+      "zh": {
+        "value": "手",
+        "romanization": "shǒu"
+      }
+    },
+    "finger": {
+      "with_image": true,
+      "ar": {
+        "value": "إصبع",
+        "romanization": "isba'"
+      },
+      "az": {
+        "value": "Barmaq"
+      },
+      "be": {
+        "value": "Палец"
+      },
+      "bg": {
+        "value": "Пръст",
+        "romanization": "Prast"
+      },
+      "bn": {
+        "value": "আঙুল",
+        "romanization": "angul"
+      },
+      "ca": {
+        "value": "Dit",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Prst"
+      },
+      "da": {
+        "value": "Finger",
+        "article": "en"
+      },
+      "de": {
+        "value": "Finger",
+        "article": "der"
+      },
+      "el": {
+        "value": "Δάχτυλο",
+        "article": "το",
+        "romanization": "Dachtylo"
+      },
+      "en": {
+        "value": "Finger"
+      },
+      "es": {
+        "value": "Dedo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "انگشت",
+        "romanization": "angosht"
+      },
+      "fi": {
+        "value": "Sormi"
+      },
+      "fil": {
+        "value": "Daliri"
+      },
+      "fr": {
+        "value": "Doigt",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Méar"
+      },
+      "ha": {
+        "value": "Yatsa"
+      },
+      "he": {
+        "value": "אצבע",
+        "romanization": "etsba"
+      },
+      "hi": {
+        "value": "उँगली",
+        "romanization": "ungalī"
+      },
+      "hu": {
+        "value": "Ujj"
+      },
+      "hr": {
+        "value": "Prst"
+      },
+      "id": {
+        "value": "Jari"
+      },
+      "is": {
+        "value": "Fingur"
+      },
+      "it": {
+        "value": "Dito",
+        "article": "il"
+      },
+      "ja": {
+        "value": "指",
+        "hiragana": "ゆび",
+        "katakana": "ユビ",
+        "kanji": "指",
+        "romanization": "yubi"
+      },
+      "ko": {
+        "value": "손가락",
+        "romanization": "songarak"
+      },
+      "lt": {
+        "value": "Pirštas"
+      },
+      "lv": {
+        "value": "Pirksts"
+      },
+      "mn": {
+        "value": "Хуруу",
+        "romanization": "Khuruu"
+      },
+      "ms": {
+        "value": "Jari"
+      },
+      "nb": {
+        "value": "Finger",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vinger",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Palec"
+      },
+      "pt-BR": {
+        "value": "Dedo da mão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Dedo da mão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Deget"
+      },
+      "ru": {
+        "value": "Палец",
+        "romanization": "Palets"
+      },
+      "sk": {
+        "value": "Prst"
+      },
+      "sl": {
+        "value": "Prst"
+      },
+      "sq": {
+        "value": "Gisht"
+      },
+      "sv": {
+        "value": "Finger",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kidole"
+      },
+      "th": {
+        "value": "นิ้วมือ",
+        "romanization": "niomue"
+      },
+      "tr": {
+        "value": "Parmak"
+      },
+      "uk": {
+        "value": "Палець",
+        "romanization": "Palets"
+      },
+      "ur": {
+        "value": "انگلی",
+        "romanization": "unglī"
+      },
+      "uz": {
+        "value": "Barmoq"
+      },
+      "vi": {
+        "value": "Ngón tay"
+      },
+      "zh": {
+        "value": "手指",
+        "romanization": "shǒuzhǐ"
+      }
+    },
+    "back": {
+      "with_image": true,
+      "ar": {
+        "value": "ظهر",
+        "romanization": "zahr"
+      },
+      "az": {
+        "value": "Kürək"
+      },
+      "be": {
+        "value": "Спіна"
+      },
+      "bg": {
+        "value": "Гръб",
+        "romanization": "Grab"
+      },
+      "bn": {
+        "value": "পিঠ",
+        "romanization": "piṭh"
+      },
+      "ca": {
+        "value": "Esquena",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Záda"
+      },
+      "da": {
+        "value": "Ryg",
+        "article": "en"
+      },
+      "de": {
+        "value": "Rücken",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πλάτη",
+        "article": "η",
+        "romanization": "Plati"
+      },
+      "en": {
+        "value": "Back"
+      },
+      "es": {
+        "value": "Espalda",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پشت",
+        "romanization": "posht"
+      },
+      "fi": {
+        "value": "Selkä"
+      },
+      "fil": {
+        "value": "Likod"
+      },
+      "fr": {
+        "value": "Dos",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Droim"
+      },
+      "ha": {
+        "value": "Baya"
+      },
+      "he": {
+        "value": "גב",
+        "romanization": "gav"
+      },
+      "hi": {
+        "value": "पीठ",
+        "romanization": "pīṭh"
+      },
+      "hu": {
+        "value": "Hát"
+      },
+      "hr": {
+        "value": "Leđa"
+      },
+      "id": {
+        "value": "Punggung"
+      },
+      "is": {
+        "value": "Bak"
+      },
+      "it": {
+        "value": "Schiena",
+        "article": "la"
+      },
+      "ja": {
+        "value": "背中",
+        "hiragana": "せなか",
+        "katakana": "セナカ",
+        "kanji": "背中",
+        "romanization": "senaka"
+      },
+      "ko": {
+        "value": "등",
+        "romanization": "deung"
+      },
+      "lt": {
+        "value": "Nugara"
+      },
+      "lv": {
+        "value": "Mugura"
+      },
+      "mn": {
+        "value": "Нуруу",
+        "romanization": "Nuruu"
+      },
+      "ms": {
+        "value": "Belakang"
+      },
+      "nb": {
+        "value": "Rygg",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Rug",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Plecy"
+      },
+      "pt-BR": {
+        "value": "Costas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Costas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Spate"
+      },
+      "ru": {
+        "value": "Спина",
+        "romanization": "Spina"
+      },
+      "sk": {
+        "value": "Chrbát"
+      },
+      "sl": {
+        "value": "Hrbet"
+      },
+      "sq": {
+        "value": "Shpinë"
+      },
+      "sv": {
+        "value": "Rygg",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mgongo"
+      },
+      "th": {
+        "value": "หลัง",
+        "romanization": "lang"
+      },
+      "tr": {
+        "value": "Sırt"
+      },
+      "uk": {
+        "value": "Спина",
+        "romanization": "Spyna"
+      },
+      "ur": {
+        "value": "پیٹھ",
+        "romanization": "pīṭh"
+      },
+      "uz": {
+        "value": "Orqa"
+      },
+      "vi": {
+        "value": "Lưng"
+      },
+      "zh": {
+        "value": "背部",
+        "romanization": "bèibù"
+      }
+    },
+    "leg": {
+      "with_image": true,
+      "ar": {
+        "value": "ساق",
+        "romanization": "saq"
+      },
+      "az": {
+        "value": "Qıç"
+      },
+      "be": {
+        "value": "Нага"
+      },
+      "bg": {
+        "value": "Крак",
+        "romanization": "Krak"
+      },
+      "bn": {
+        "value": "পা",
+        "romanization": "pa"
+      },
+      "ca": {
+        "value": "Cama",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Noha"
+      },
+      "da": {
+        "value": "Ben",
+        "article": "et"
+      },
+      "de": {
+        "value": "Bein",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πόδι",
+        "article": "το",
+        "romanization": "Podi"
+      },
+      "en": {
+        "value": "Leg"
+      },
+      "es": {
+        "value": "Pierna",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ساق پا",
+        "romanization": "sagh-e pa"
+      },
+      "fi": {
+        "value": "Jalka",
+        "description": "koko raaja"
+      },
+      "fil": {
+        "value": "Binti"
+      },
+      "fr": {
+        "value": "Jambe",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cos"
+      },
+      "ha": {
+        "value": "Ƙafa"
+      },
+      "he": {
+        "value": "רגל",
+        "romanization": "regel"
+      },
+      "hi": {
+        "value": "टाँग",
+        "romanization": "ṭāng"
+      },
+      "hu": {
+        "value": "Láb"
+      },
+      "hr": {
+        "value": "Noga"
+      },
+      "id": {
+        "value": "Tungkai"
+      },
+      "is": {
+        "value": "Fótleggur"
+      },
+      "it": {
+        "value": "Gamba",
+        "article": "la"
+      },
+      "ja": {
+        "value": "脚",
+        "hiragana": "あし",
+        "katakana": "アシ",
+        "kanji": "脚",
+        "romanization": "ashi"
+      },
+      "ko": {
+        "value": "다리",
+        "romanization": "dari"
+      },
+      "lt": {
+        "value": "Koja"
+      },
+      "lv": {
+        "value": "Kāja"
+      },
+      "mn": {
+        "value": "Хөл",
+        "romanization": "Khöl"
+      },
+      "ms": {
+        "value": "Kaki",
+        "description": "anggota bawah dari pangkal paha hingga buku lali"
+      },
+      "nb": {
+        "value": "Ben",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Been",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Noga"
+      },
+      "pt-BR": {
+        "value": "Perna",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Perna",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Picior"
+      },
+      "ru": {
+        "value": "Нога",
+        "romanization": "Noga"
+      },
+      "sk": {
+        "value": "Noha"
+      },
+      "sl": {
+        "value": "Noga"
+      },
+      "sq": {
+        "value": "Këmbë",
+        "description": "Gjymtyra nga ijet te shputa"
+      },
+      "sv": {
+        "value": "Ben",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mguu",
+        "description": "Mguu mzima"
+      },
+      "th": {
+        "value": "ขา",
+        "romanization": "kha"
+      },
+      "tr": {
+        "value": "Bacak"
+      },
+      "uk": {
+        "value": "Нога",
+        "romanization": "Noha"
+      },
+      "ur": {
+        "value": "ٹانگ",
+        "romanization": "ṭāng"
+      },
+      "uz": {
+        "value": "Oyoq"
+      },
+      "vi": {
+        "value": "Chân"
+      },
+      "zh": {
+        "value": "腿",
+        "romanization": "tuǐ"
+      },
+      "not_applicable_to": [
+        "fi",
+        "ms",
+        "sq",
+        "sw"
+      ]
+    },
+    "knee": {
+      "with_image": true,
+      "ar": {
+        "value": "ركبة",
+        "romanization": "rukba"
+      },
+      "az": {
+        "value": "Diz"
+      },
+      "be": {
+        "value": "Калена"
+      },
+      "bg": {
+        "value": "Коляно",
+        "romanization": "Kolyano"
+      },
+      "bn": {
+        "value": "হাঁটু",
+        "romanization": "hanṭu"
+      },
+      "ca": {
+        "value": "Genoll",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Koleno"
+      },
+      "da": {
+        "value": "Knæ",
+        "article": "et"
+      },
+      "de": {
+        "value": "Knie",
+        "article": "das"
+      },
+      "el": {
+        "value": "Γόνατο",
+        "article": "το",
+        "romanization": "Gonato"
+      },
+      "en": {
+        "value": "Knee"
+      },
+      "es": {
+        "value": "Rodilla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "زانو",
+        "romanization": "zanu"
+      },
+      "fi": {
+        "value": "Polvi"
+      },
+      "fil": {
+        "value": "Tuhod"
+      },
+      "fr": {
+        "value": "Genou",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Glúin"
+      },
+      "ha": {
+        "value": "Gwiwa"
+      },
+      "he": {
+        "value": "ברך",
+        "romanization": "berekh"
+      },
+      "hi": {
+        "value": "घुटना",
+        "romanization": "ghuṭnā"
+      },
+      "hu": {
+        "value": "Térd"
+      },
+      "hr": {
+        "value": "Koljeno"
+      },
+      "id": {
+        "value": "Lutut"
+      },
+      "is": {
+        "value": "Hné"
+      },
+      "it": {
+        "value": "Ginocchio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "膝",
+        "hiragana": "ひざ",
+        "katakana": "ヒザ",
+        "kanji": "膝",
+        "romanization": "hiza"
+      },
+      "ko": {
+        "value": "무릎",
+        "romanization": "mureup"
+      },
+      "lt": {
+        "value": "Kelis"
+      },
+      "lv": {
+        "value": "Celis"
+      },
+      "mn": {
+        "value": "Өвдөг",
+        "romanization": "Övdög"
+      },
+      "ms": {
+        "value": "Lutut"
+      },
+      "nb": {
+        "value": "Kne",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Knie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kolano"
+      },
+      "pt-BR": {
+        "value": "Joelho",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Joelho",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Genunchi"
+      },
+      "ru": {
+        "value": "Колено",
+        "romanization": "Koleno"
+      },
+      "sk": {
+        "value": "Koleno"
+      },
+      "sl": {
+        "value": "Koleno"
+      },
+      "sq": {
+        "value": "Gju"
+      },
+      "sv": {
+        "value": "Knä",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Goti"
+      },
+      "th": {
+        "value": "เข่า",
+        "romanization": "khao"
+      },
+      "tr": {
+        "value": "Diz"
+      },
+      "uk": {
+        "value": "Коліно",
+        "romanization": "Kolino"
+      },
+      "ur": {
+        "value": "گھٹنا",
+        "romanization": "ghuṭnā"
+      },
+      "uz": {
+        "value": "Tizza"
+      },
+      "vi": {
+        "value": "Đầu gối"
+      },
+      "zh": {
+        "value": "膝盖",
+        "romanization": "xīgài"
+      }
+    },
+    "foot": {
+      "with_image": true,
+      "ar": {
+        "value": "قدم",
+        "romanization": "qadam"
+      },
+      "az": {
+        "value": "Ayaq"
+      },
+      "be": {
+        "value": "Ступня"
+      },
+      "bg": {
+        "value": "Стъпало",
+        "romanization": "Stapalo"
+      },
+      "bn": {
+        "value": "পায়ের পাতা",
+        "romanization": "payer pata"
+      },
+      "ca": {
+        "value": "Peu",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Chodidlo"
+      },
+      "da": {
+        "value": "Fod",
+        "article": "en"
+      },
+      "de": {
+        "value": "Fuß",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πατούσα",
+        "article": "η",
+        "romanization": "Patousa"
+      },
+      "en": {
+        "value": "Foot"
+      },
+      "es": {
+        "value": "Pie",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پا",
+        "romanization": "pa"
+      },
+      "fi": {
+        "value": "Jalka",
+        "description": "jalan alaosa"
+      },
+      "fil": {
+        "value": "Paa"
+      },
+      "fr": {
+        "value": "Pied",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Troigh"
+      },
+      "ha": {
+        "value": "Ƙafar ƙasa"
+      },
+      "he": {
+        "value": "כף רגל",
+        "romanization": "kaf regel"
+      },
+      "hi": {
+        "value": "पैर",
+        "romanization": "pair"
+      },
+      "hu": {
+        "value": "Lábfej"
+      },
+      "hr": {
+        "value": "Stopalo"
+      },
+      "id": {
+        "value": "Kaki"
+      },
+      "is": {
+        "value": "Fótur"
+      },
+      "it": {
+        "value": "Piede",
+        "article": "il"
+      },
+      "ja": {
+        "value": "足",
+        "hiragana": "あし",
+        "katakana": "アシ",
+        "kanji": "足",
+        "romanization": "ashi"
+      },
+      "ko": {
+        "value": "발",
+        "romanization": "bal"
+      },
+      "lt": {
+        "value": "Pėda"
+      },
+      "lv": {
+        "value": "Pēda"
+      },
+      "mn": {
+        "value": "Тавхай",
+        "romanization": "Tavkhay"
+      },
+      "ms": {
+        "value": "Kaki",
+        "description": "hujung anggota bawah, di bawah buku lali"
+      },
+      "nb": {
+        "value": "Fot",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Voet",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Stopa"
+      },
+      "pt-BR": {
+        "value": "Pé",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pé",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Laba piciorului"
+      },
+      "ru": {
+        "value": "Ступня",
+        "romanization": "Stupnya"
+      },
+      "sk": {
+        "value": "Chodidlo"
+      },
+      "sl": {
+        "value": "Stopalo"
+      },
+      "sq": {
+        "value": "Këmbë",
+        "description": "Pjesa fundore, mbi të cilën ecim"
+      },
+      "sv": {
+        "value": "Fot",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mguu",
+        "description": "Kuanzia kifundo cha mguu"
+      },
+      "th": {
+        "value": "เท้า",
+        "romanization": "thao"
+      },
+      "tr": {
+        "value": "Ayak"
+      },
+      "uk": {
+        "value": "Ступня",
+        "romanization": "Stupnya"
+      },
+      "ur": {
+        "value": "پاؤں",
+        "romanization": "pāon"
+      },
+      "uz": {
+        "value": "Oyoq panjasi"
+      },
+      "vi": {
+        "value": "Bàn chân"
+      },
+      "zh": {
+        "value": "脚",
+        "romanization": "jiǎo"
+      },
+      "not_applicable_to": [
+        "fi",
+        "ms",
+        "sq",
+        "sw"
+      ]
+    },
+    "foot_leg": {
+      "ar": {
+        "value": "قدم/ساق",
+        "romanization": "qadam/saq"
+      },
+      "az": {
+        "value": "Ayaq/Qıç"
+      },
+      "be": {
+        "value": "Ступня/Нага"
+      },
+      "bg": {
+        "value": "Стъпало/Крак",
+        "romanization": "Stapalo/Krak"
+      },
+      "bn": {
+        "value": "পায়ের পাতা/পা",
+        "romanization": "payer pata/pa"
+      },
+      "ca": {
+        "value": "Peu/Cama"
+      },
+      "cs": {
+        "value": "Chodidlo/Noha"
+      },
+      "da": {
+        "value": "Fod/Ben"
+      },
+      "de": {
+        "value": "Fuß/Bein"
+      },
+      "el": {
+        "value": "Πατούσα/Πόδι",
+        "romanization": "Patousa/Podi"
+      },
+      "en": {
+        "value": "Foot/Leg"
+      },
+      "es": {
+        "value": "Pie/Pierna"
+      },
+      "fa": {
+        "value": "پا/ساق پا",
+        "romanization": "pa/sagh-e pa"
+      },
+      "fi": {
+        "value": "Jalka"
+      },
+      "fil": {
+        "value": "Paa/Binti"
+      },
+      "fr": {
+        "value": "Pied/Jambe"
+      },
+      "ga": {
+        "value": "Troigh/Cos"
+      },
+      "ha": {
+        "value": "Ƙafar ƙasa/Ƙafa"
+      },
+      "he": {
+        "value": "כף רגל/רגל",
+        "romanization": "kaf regel/regel"
+      },
+      "hi": {
+        "value": "पैर/टाँग",
+        "romanization": "pair/ṭāng"
+      },
+      "hu": {
+        "value": "Lábfej/Láb"
+      },
+      "hr": {
+        "value": "Stopalo/Noga"
+      },
+      "id": {
+        "value": "Kaki/Tungkai"
+      },
+      "is": {
+        "value": "Fótur/Fótleggur"
+      },
+      "it": {
+        "value": "Piede/Gamba"
+      },
+      "ja": {
+        "value": "足/脚",
+        "hiragana": "あし",
+        "katakana": "アシ",
+        "kanji": "足/脚",
+        "romanization": "ashi"
+      },
+      "ko": {
+        "value": "발/다리",
+        "romanization": "bal/dari"
+      },
+      "lt": {
+        "value": "Pėda/Koja"
+      },
+      "lv": {
+        "value": "Pēda/Kāja"
+      },
+      "mn": {
+        "value": "Тавхай/Хөл",
+        "romanization": "Tavkhay/Khöl"
+      },
+      "ms": {
+        "value": "Kaki"
+      },
+      "nb": {
+        "value": "Fot/Ben"
+      },
+      "nl": {
+        "value": "Voet/Been"
+      },
+      "pl": {
+        "value": "Stopa/Noga"
+      },
+      "pt-BR": {
+        "value": "Pé/Perna"
+      },
+      "pt-PT": {
+        "value": "Pé/Perna"
+      },
+      "ro": {
+        "value": "Laba piciorului/Picior"
+      },
+      "ru": {
+        "value": "Ступня/Нога",
+        "romanization": "Stupnya/Noga"
+      },
+      "sk": {
+        "value": "Chodidlo/Noha"
+      },
+      "sl": {
+        "value": "Stopalo/Noga"
+      },
+      "sq": {
+        "value": "Këmbë"
+      },
+      "sv": {
+        "value": "Fot/Ben"
+      },
+      "sw": {
+        "value": "Mguu"
+      },
+      "th": {
+        "value": "เท้า/ขา",
+        "romanization": "thao/kha"
+      },
+      "tr": {
+        "value": "Ayak/Bacak"
+      },
+      "uk": {
+        "value": "Ступня/Нога",
+        "romanization": "Stupnya/Noha"
+      },
+      "ur": {
+        "value": "پاؤں/ٹانگ",
+        "romanization": "pāon/ṭāng"
+      },
+      "uz": {
+        "value": "Oyoq panjasi/Oyoq"
+      },
+      "vi": {
+        "value": "Bàn chân/Chân"
+      },
+      "zh": {
+        "value": "脚/腿",
+        "romanization": "jiǎo/tuǐ"
+      },
+      "not_applicable_to": [
+        "ar",
+        "az",
+        "be",
+        "bg",
+        "bn",
+        "ca",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fa",
+        "fil",
+        "fr",
+        "ga",
+        "ha",
+        "he",
+        "hi",
+        "hu",
+        "hr",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "ko",
+        "lt",
+        "lv",
+        "mn",
+        "nb",
+        "nl",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sv",
+        "th",
+        "tr",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "zh"
+      ]
+    }
+  }
+}

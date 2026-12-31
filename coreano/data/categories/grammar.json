@@ -1,0 +1,2383 @@
+{
+  "default": {
+    "who": {
+      "ar": {
+        "value": "من",
+        "romanization": "man"
+      },
+      "az": {
+        "value": "Kim"
+      },
+      "be": {
+        "value": "Хто"
+      },
+      "bg": {
+        "value": "Кой",
+        "romanization": "Koy"
+      },
+      "bn": {
+        "value": "কে",
+        "romanization": "ke"
+      },
+      "ca": {
+        "value": "Qui"
+      },
+      "cs": {
+        "value": "Kdo"
+      },
+      "da": {
+        "value": "Hvem"
+      },
+      "de": {
+        "value": "Wer"
+      },
+      "el": {
+        "value": "Ποιος",
+        "romanization": "Poios"
+      },
+      "en": {
+        "value": "Who"
+      },
+      "es": {
+        "value": "Quién"
+      },
+      "fa": {
+        "value": "چه کسی",
+        "romanization": "che kasi"
+      },
+      "fi": {
+        "value": "Kuka"
+      },
+      "fil": {
+        "value": "Sino"
+      },
+      "fr": {
+        "value": "Qui"
+      },
+      "ga": {
+        "value": "Cé"
+      },
+      "ha": {
+        "value": "Wa"
+      },
+      "he": {
+        "value": "מי",
+        "romanization": "mi"
+      },
+      "hi": {
+        "value": "कौन",
+        "romanization": "kaun"
+      },
+      "hu": {
+        "value": "Ki"
+      },
+      "hr": {
+        "value": "Tko"
+      },
+      "id": {
+        "value": "Siapa"
+      },
+      "is": {
+        "value": "Hver"
+      },
+      "it": {
+        "value": "Chi"
+      },
+      "ja": {
+        "value": "誰",
+        "hiragana": "だれ",
+        "katakana": "ダレ",
+        "kanji": "誰",
+        "romanization": "dare"
+      },
+      "ko": {
+        "value": "누구",
+        "romanization": "nugu"
+      },
+      "lt": {
+        "value": "Kas"
+      },
+      "lv": {
+        "value": "Kas",
+        "description": "par personu"
+      },
+      "mn": {
+        "value": "Хэн",
+        "romanization": "Khen"
+      },
+      "ms": {
+        "value": "Siapa"
+      },
+      "nb": {
+        "value": "Hvem"
+      },
+      "nl": {
+        "value": "Wie"
+      },
+      "pl": {
+        "value": "Kto"
+      },
+      "pt-BR": {
+        "value": "Quem"
+      },
+      "pt-PT": {
+        "value": "Quem"
+      },
+      "ro": {
+        "value": "Cine"
+      },
+      "ru": {
+        "value": "Кто",
+        "romanization": "Kto"
+      },
+      "sk": {
+        "value": "Kto"
+      },
+      "sl": {
+        "value": "Kdo"
+      },
+      "sq": {
+        "value": "Kush"
+      },
+      "sv": {
+        "value": "Vem"
+      },
+      "sw": {
+        "value": "Nani"
+      },
+      "th": {
+        "value": "ใคร",
+        "romanization": "khrai"
+      },
+      "tr": {
+        "value": "Kim"
+      },
+      "uk": {
+        "value": "Хто",
+        "romanization": "Khto"
+      },
+      "ur": {
+        "value": "کون",
+        "romanization": "kaun"
+      },
+      "uz": {
+        "value": "Kim"
+      },
+      "vi": {
+        "value": "Ai"
+      },
+      "zh": {
+        "value": "谁",
+        "romanization": "shéi"
+      },
+      "not_applicable_to": [
+        "lt",
+        "lv"
+      ]
+    },
+    "what": {
+      "ar": {
+        "value": "ماذا",
+        "romanization": "madha"
+      },
+      "az": {
+        "value": "Nə"
+      },
+      "be": {
+        "value": "Што"
+      },
+      "bg": {
+        "value": "Какво",
+        "romanization": "Kakvo"
+      },
+      "bn": {
+        "value": "কী",
+        "romanization": "ki"
+      },
+      "ca": {
+        "value": "Què"
+      },
+      "cs": {
+        "value": "Co"
+      },
+      "da": {
+        "value": "Hvad"
+      },
+      "de": {
+        "value": "Was"
+      },
+      "el": {
+        "value": "Τι",
+        "romanization": "Ti"
+      },
+      "en": {
+        "value": "What"
+      },
+      "es": {
+        "value": "Qué"
+      },
+      "fa": {
+        "value": "چه",
+        "romanization": "che"
+      },
+      "fi": {
+        "value": "Mikä"
+      },
+      "fil": {
+        "value": "Ano"
+      },
+      "fr": {
+        "value": "Quoi"
+      },
+      "ga": {
+        "value": "Céard"
+      },
+      "ha": {
+        "value": "Menene"
+      },
+      "he": {
+        "value": "מה",
+        "romanization": "ma"
+      },
+      "hi": {
+        "value": "क्या",
+        "romanization": "kyā"
+      },
+      "hu": {
+        "value": "Mi"
+      },
+      "hr": {
+        "value": "Što"
+      },
+      "id": {
+        "value": "Apa"
+      },
+      "is": {
+        "value": "Hvað"
+      },
+      "it": {
+        "value": "Che cosa"
+      },
+      "ja": {
+        "value": "何",
+        "hiragana": "なに",
+        "katakana": "ナニ",
+        "kanji": "何",
+        "romanization": "nani"
+      },
+      "ko": {
+        "value": "무엇",
+        "romanization": "mueot"
+      },
+      "lt": {
+        "value": "Kas",
+        "description": "apie daiktą ar dalyką"
+      },
+      "lv": {
+        "value": "Kas",
+        "description": "par lietu vai parādību"
+      },
+      "mn": {
+        "value": "Юу",
+        "romanization": "Yuu"
+      },
+      "ms": {
+        "value": "Apa"
+      },
+      "nb": {
+        "value": "Hva"
+      },
+      "nl": {
+        "value": "Wat"
+      },
+      "pl": {
+        "value": "Co"
+      },
+      "pt-BR": {
+        "value": "O que"
+      },
+      "pt-PT": {
+        "value": "O que"
+      },
+      "ro": {
+        "value": "Ce"
+      },
+      "ru": {
+        "value": "Что",
+        "romanization": "Chto"
+      },
+      "sk": {
+        "value": "Čo"
+      },
+      "sl": {
+        "value": "Kaj"
+      },
+      "sq": {
+        "value": "Çfarë"
+      },
+      "sv": {
+        "value": "Vad"
+      },
+      "sw": {
+        "value": "Nini"
+      },
+      "th": {
+        "value": "อะไร",
+        "romanization": "arai"
+      },
+      "tr": {
+        "value": "Ne"
+      },
+      "uk": {
+        "value": "Що",
+        "romanization": "Shcho"
+      },
+      "ur": {
+        "value": "کیا",
+        "romanization": "kyā"
+      },
+      "uz": {
+        "value": "Nima"
+      },
+      "vi": {
+        "value": "Cái gì"
+      },
+      "zh": {
+        "value": "什么",
+        "romanization": "shénme"
+      }
+    },
+    "when": {
+      "ar": {
+        "value": "متى",
+        "romanization": "mata"
+      },
+      "az": {
+        "value": "Nə vaxt"
+      },
+      "be": {
+        "value": "Калі"
+      },
+      "bg": {
+        "value": "Кога",
+        "romanization": "Koga"
+      },
+      "bn": {
+        "value": "কখন",
+        "romanization": "kokhon"
+      },
+      "ca": {
+        "value": "Quan"
+      },
+      "cs": {
+        "value": "Kdy"
+      },
+      "da": {
+        "value": "Hvornår"
+      },
+      "de": {
+        "value": "Wann"
+      },
+      "el": {
+        "value": "Πότε",
+        "romanization": "Pote"
+      },
+      "en": {
+        "value": "When"
+      },
+      "es": {
+        "value": "Cuándo"
+      },
+      "fa": {
+        "value": "چه زمانی",
+        "romanization": "che zamani"
+      },
+      "fi": {
+        "value": "Milloin"
+      },
+      "fil": {
+        "value": "Kailan"
+      },
+      "fr": {
+        "value": "Quand"
+      },
+      "ga": {
+        "value": "Cathain"
+      },
+      "ha": {
+        "value": "Yaushe"
+      },
+      "he": {
+        "value": "מתי",
+        "romanization": "matai"
+      },
+      "hi": {
+        "value": "कब",
+        "romanization": "kab"
+      },
+      "hu": {
+        "value": "Mikor"
+      },
+      "hr": {
+        "value": "Kada"
+      },
+      "id": {
+        "value": "Kapan"
+      },
+      "is": {
+        "value": "Hvenær"
+      },
+      "it": {
+        "value": "Quando"
+      },
+      "ja": {
+        "value": "いつ",
+        "hiragana": "いつ",
+        "katakana": "イツ",
+        "romanization": "itsu"
+      },
+      "ko": {
+        "value": "언제",
+        "romanization": "eonje"
+      },
+      "lt": {
+        "value": "Kada"
+      },
+      "lv": {
+        "value": "Kad"
+      },
+      "mn": {
+        "value": "Хэзээ",
+        "romanization": "Khezee"
+      },
+      "ms": {
+        "value": "Bila"
+      },
+      "nb": {
+        "value": "Når"
+      },
+      "nl": {
+        "value": "Wanneer"
+      },
+      "pl": {
+        "value": "Kiedy"
+      },
+      "pt-BR": {
+        "value": "Quando"
+      },
+      "pt-PT": {
+        "value": "Quando"
+      },
+      "ro": {
+        "value": "Când"
+      },
+      "ru": {
+        "value": "Когда",
+        "romanization": "Kogda"
+      },
+      "sk": {
+        "value": "Kedy"
+      },
+      "sl": {
+        "value": "Kdaj"
+      },
+      "sq": {
+        "value": "Kur"
+      },
+      "sv": {
+        "value": "När"
+      },
+      "sw": {
+        "value": "Lini"
+      },
+      "th": {
+        "value": "เมื่อไร",
+        "romanization": "muea rai"
+      },
+      "tr": {
+        "value": "Ne zaman"
+      },
+      "uk": {
+        "value": "Коли",
+        "romanization": "Koly"
+      },
+      "ur": {
+        "value": "کب",
+        "romanization": "kab"
+      },
+      "uz": {
+        "value": "Qachon"
+      },
+      "vi": {
+        "value": "Khi nào"
+      },
+      "zh": {
+        "value": "什么时候",
+        "romanization": "shénme shíhòu"
+      }
+    },
+    "where": {
+      "ar": {
+        "value": "أين",
+        "romanization": "ayna"
+      },
+      "az": {
+        "value": "Harada"
+      },
+      "be": {
+        "value": "Дзе"
+      },
+      "bg": {
+        "value": "Къде",
+        "romanization": "Kade"
+      },
+      "bn": {
+        "value": "কোথায়",
+        "romanization": "kothay"
+      },
+      "ca": {
+        "value": "On"
+      },
+      "cs": {
+        "value": "Kde"
+      },
+      "da": {
+        "value": "Hvor"
+      },
+      "de": {
+        "value": "Wo"
+      },
+      "el": {
+        "value": "Πού",
+        "romanization": "Pou"
+      },
+      "en": {
+        "value": "Where"
+      },
+      "es": {
+        "value": "Dónde"
+      },
+      "fa": {
+        "value": "کجا",
+        "romanization": "koja"
+      },
+      "fi": {
+        "value": "Missä"
+      },
+      "fil": {
+        "value": "Saan"
+      },
+      "fr": {
+        "value": "Où"
+      },
+      "ga": {
+        "value": "Cá háit"
+      },
+      "ha": {
+        "value": "Ina"
+      },
+      "he": {
+        "value": "איפה",
+        "romanization": "eifo"
+      },
+      "hi": {
+        "value": "कहाँ",
+        "romanization": "kahān"
+      },
+      "hu": {
+        "value": "Hol"
+      },
+      "hr": {
+        "value": "Gdje"
+      },
+      "id": {
+        "value": "Di mana"
+      },
+      "is": {
+        "value": "Hvar"
+      },
+      "it": {
+        "value": "Dove"
+      },
+      "ja": {
+        "value": "どこ",
+        "hiragana": "どこ",
+        "katakana": "ドコ",
+        "romanization": "doko"
+      },
+      "ko": {
+        "value": "어디",
+        "romanization": "eodi"
+      },
+      "lt": {
+        "value": "Kur"
+      },
+      "lv": {
+        "value": "Kur"
+      },
+      "mn": {
+        "value": "Хаана",
+        "romanization": "Khaana"
+      },
+      "ms": {
+        "value": "Di mana"
+      },
+      "nb": {
+        "value": "Hvor"
+      },
+      "nl": {
+        "value": "Waar"
+      },
+      "pl": {
+        "value": "Gdzie"
+      },
+      "pt-BR": {
+        "value": "Onde"
+      },
+      "pt-PT": {
+        "value": "Onde"
+      },
+      "ro": {
+        "value": "Unde"
+      },
+      "ru": {
+        "value": "Где",
+        "romanization": "Gde"
+      },
+      "sk": {
+        "value": "Kde"
+      },
+      "sl": {
+        "value": "Kje"
+      },
+      "sq": {
+        "value": "Ku"
+      },
+      "sv": {
+        "value": "Var"
+      },
+      "sw": {
+        "value": "Wapi"
+      },
+      "th": {
+        "value": "ที่ไหน",
+        "romanization": "thi nai"
+      },
+      "tr": {
+        "value": "Nerede"
+      },
+      "uk": {
+        "value": "Де",
+        "romanization": "De"
+      },
+      "ur": {
+        "value": "کہاں",
+        "romanization": "kahān"
+      },
+      "uz": {
+        "value": "Qayerda"
+      },
+      "vi": {
+        "value": "Ở đâu"
+      },
+      "zh": {
+        "value": "哪儿",
+        "romanization": "nǎr"
+      }
+    },
+    "why": {
+      "ar": {
+        "value": "لماذا",
+        "romanization": "limadha"
+      },
+      "az": {
+        "value": "Niyə"
+      },
+      "be": {
+        "value": "Чаму"
+      },
+      "bg": {
+        "value": "Защо",
+        "romanization": "Zashto"
+      },
+      "bn": {
+        "value": "কেন",
+        "romanization": "keno"
+      },
+      "ca": {
+        "value": "Per què"
+      },
+      "cs": {
+        "value": "Proč"
+      },
+      "da": {
+        "value": "Hvorfor"
+      },
+      "de": {
+        "value": "Warum"
+      },
+      "el": {
+        "value": "Γιατί",
+        "romanization": "Giati"
+      },
+      "en": {
+        "value": "Why"
+      },
+      "es": {
+        "value": "Por qué"
+      },
+      "fa": {
+        "value": "چرا",
+        "romanization": "chera"
+      },
+      "fi": {
+        "value": "Miksi"
+      },
+      "fil": {
+        "value": "Bakit"
+      },
+      "fr": {
+        "value": "Pourquoi"
+      },
+      "ga": {
+        "value": "Cén fáth"
+      },
+      "ha": {
+        "value": "Me yasa"
+      },
+      "he": {
+        "value": "למה",
+        "romanization": "lama"
+      },
+      "hi": {
+        "value": "क्यों",
+        "romanization": "kyon"
+      },
+      "hu": {
+        "value": "Miért"
+      },
+      "hr": {
+        "value": "Zašto"
+      },
+      "id": {
+        "value": "Mengapa"
+      },
+      "is": {
+        "value": "Af hverju"
+      },
+      "it": {
+        "value": "Perché"
+      },
+      "ja": {
+        "value": "なぜ",
+        "hiragana": "なぜ",
+        "katakana": "ナゼ",
+        "kanji": "何故",
+        "romanization": "naze"
+      },
+      "ko": {
+        "value": "왜",
+        "romanization": "wae"
+      },
+      "lt": {
+        "value": "Kodėl"
+      },
+      "lv": {
+        "value": "Kāpēc"
+      },
+      "mn": {
+        "value": "Яагаад",
+        "romanization": "Yaagaad"
+      },
+      "ms": {
+        "value": "Mengapa"
+      },
+      "nb": {
+        "value": "Hvorfor"
+      },
+      "nl": {
+        "value": "Waarom"
+      },
+      "pl": {
+        "value": "Dlaczego"
+      },
+      "pt-BR": {
+        "value": "Por que"
+      },
+      "pt-PT": {
+        "value": "Porquê"
+      },
+      "ro": {
+        "value": "De ce"
+      },
+      "ru": {
+        "value": "Почему",
+        "romanization": "Pochemu"
+      },
+      "sk": {
+        "value": "Prečo"
+      },
+      "sl": {
+        "value": "Zakaj"
+      },
+      "sq": {
+        "value": "Pse"
+      },
+      "sv": {
+        "value": "Varför"
+      },
+      "sw": {
+        "value": "Kwa nini"
+      },
+      "th": {
+        "value": "ทำไม",
+        "romanization": "tham mai"
+      },
+      "tr": {
+        "value": "Neden"
+      },
+      "uk": {
+        "value": "Чому",
+        "romanization": "Chomu"
+      },
+      "ur": {
+        "value": "کیوں",
+        "romanization": "kyon"
+      },
+      "uz": {
+        "value": "Nega"
+      },
+      "vi": {
+        "value": "Tại sao"
+      },
+      "zh": {
+        "value": "为什么",
+        "romanization": "wèishénme"
+      }
+    },
+    "how": {
+      "ar": {
+        "value": "كيف",
+        "romanization": "kayf"
+      },
+      "az": {
+        "value": "Necə"
+      },
+      "be": {
+        "value": "Як"
+      },
+      "bg": {
+        "value": "Как",
+        "romanization": "Kak"
+      },
+      "bn": {
+        "value": "কীভাবে",
+        "romanization": "kibhabe"
+      },
+      "ca": {
+        "value": "Com"
+      },
+      "cs": {
+        "value": "Jak"
+      },
+      "da": {
+        "value": "Hvordan"
+      },
+      "de": {
+        "value": "Wie"
+      },
+      "el": {
+        "value": "Πώς",
+        "romanization": "Pos"
+      },
+      "en": {
+        "value": "How"
+      },
+      "es": {
+        "value": "Cómo"
+      },
+      "fa": {
+        "value": "چگونه",
+        "romanization": "cheguneh"
+      },
+      "fi": {
+        "value": "Kuinka"
+      },
+      "fil": {
+        "value": "Paano"
+      },
+      "fr": {
+        "value": "Comment"
+      },
+      "ga": {
+        "value": "Conas"
+      },
+      "ha": {
+        "value": "Yaya"
+      },
+      "he": {
+        "value": "איך",
+        "romanization": "eikh"
+      },
+      "hi": {
+        "value": "कैसे",
+        "romanization": "kaise"
+      },
+      "hu": {
+        "value": "Hogyan"
+      },
+      "hr": {
+        "value": "Kako"
+      },
+      "id": {
+        "value": "Bagaimana"
+      },
+      "is": {
+        "value": "Hvernig"
+      },
+      "it": {
+        "value": "Come"
+      },
+      "ja": {
+        "value": "どのように",
+        "hiragana": "どのように",
+        "katakana": "ドノヨウニ",
+        "romanization": "dono yō ni"
+      },
+      "ko": {
+        "value": "어떻게",
+        "romanization": "eotteoke"
+      },
+      "lt": {
+        "value": "Kaip"
+      },
+      "lv": {
+        "value": "Kā"
+      },
+      "mn": {
+        "value": "Яаж",
+        "romanization": "Yaaj"
+      },
+      "ms": {
+        "value": "Bagaimana"
+      },
+      "nb": {
+        "value": "Hvordan"
+      },
+      "nl": {
+        "value": "Hoe"
+      },
+      "pl": {
+        "value": "Jak"
+      },
+      "pt-BR": {
+        "value": "Como"
+      },
+      "pt-PT": {
+        "value": "Como"
+      },
+      "ro": {
+        "value": "Cum"
+      },
+      "ru": {
+        "value": "Как",
+        "romanization": "Kak"
+      },
+      "sk": {
+        "value": "Ako"
+      },
+      "sl": {
+        "value": "Kako"
+      },
+      "sq": {
+        "value": "Si"
+      },
+      "sv": {
+        "value": "Hur"
+      },
+      "sw": {
+        "value": "Vipi"
+      },
+      "th": {
+        "value": "อย่างไร",
+        "romanization": "yang rai"
+      },
+      "tr": {
+        "value": "Nasıl"
+      },
+      "uk": {
+        "value": "Як",
+        "romanization": "Yak"
+      },
+      "ur": {
+        "value": "کیسے",
+        "romanization": "kaise"
+      },
+      "uz": {
+        "value": "Qanday"
+      },
+      "vi": {
+        "value": "Thế nào"
+      },
+      "zh": {
+        "value": "如何",
+        "romanization": "rúhé"
+      }
+    },
+    "which": {
+      "ar": {
+        "value": "أي",
+        "romanization": "ayy"
+      },
+      "az": {
+        "value": "Hansı"
+      },
+      "be": {
+        "value": "Які"
+      },
+      "bg": {
+        "value": "Кое",
+        "romanization": "Koe"
+      },
+      "bn": {
+        "value": "কোনটি",
+        "romanization": "konṭi"
+      },
+      "ca": {
+        "value": "Quin"
+      },
+      "cs": {
+        "value": "Který"
+      },
+      "da": {
+        "value": "Hvilken"
+      },
+      "de": {
+        "value": "Welcher"
+      },
+      "el": {
+        "value": "Ποιο",
+        "romanization": "Poio"
+      },
+      "en": {
+        "value": "Which"
+      },
+      "es": {
+        "value": "Cuál"
+      },
+      "fa": {
+        "value": "کدام",
+        "romanization": "kodam"
+      },
+      "fi": {
+        "value": "Kumpi"
+      },
+      "fil": {
+        "value": "Alin"
+      },
+      "fr": {
+        "value": "Quel"
+      },
+      "ga": {
+        "value": "Cén"
+      },
+      "ha": {
+        "value": "Wanne"
+      },
+      "he": {
+        "value": "איזה",
+        "romanization": "eize"
+      },
+      "hi": {
+        "value": "कौन सा",
+        "romanization": "kaun sā"
+      },
+      "hu": {
+        "value": "Melyik"
+      },
+      "hr": {
+        "value": "Koji"
+      },
+      "id": {
+        "value": "Mana"
+      },
+      "is": {
+        "value": "Hvaða"
+      },
+      "it": {
+        "value": "Quale"
+      },
+      "ja": {
+        "value": "どれ",
+        "hiragana": "どれ",
+        "katakana": "ドレ",
+        "romanization": "dore"
+      },
+      "ko": {
+        "value": "어느",
+        "romanization": "eoneu"
+      },
+      "lt": {
+        "value": "Kuris"
+      },
+      "lv": {
+        "value": "Kurš"
+      },
+      "mn": {
+        "value": "Аль",
+        "romanization": "Ali"
+      },
+      "ms": {
+        "value": "Yang mana"
+      },
+      "nb": {
+        "value": "Hvilken"
+      },
+      "nl": {
+        "value": "Welke"
+      },
+      "pl": {
+        "value": "Który"
+      },
+      "pt-BR": {
+        "value": "Qual"
+      },
+      "pt-PT": {
+        "value": "Qual"
+      },
+      "ro": {
+        "value": "Care"
+      },
+      "ru": {
+        "value": "Какой",
+        "romanization": "Kakoy"
+      },
+      "sk": {
+        "value": "Ktorý"
+      },
+      "sl": {
+        "value": "Kateri"
+      },
+      "sq": {
+        "value": "Cili"
+      },
+      "sv": {
+        "value": "Vilken"
+      },
+      "sw": {
+        "value": "Gani"
+      },
+      "th": {
+        "value": "อันไหน",
+        "romanization": "an nai"
+      },
+      "tr": {
+        "value": "Hangi"
+      },
+      "uk": {
+        "value": "Який",
+        "romanization": "Yakyy"
+      },
+      "ur": {
+        "value": "کون سا",
+        "romanization": "kaun sā"
+      },
+      "uz": {
+        "value": "Qaysi"
+      },
+      "vi": {
+        "value": "Nào"
+      },
+      "zh": {
+        "value": "哪个",
+        "romanization": "nǎge"
+      }
+    },
+    "how_much": {
+      "ar": {
+        "value": "كم",
+        "romanization": "kam"
+      },
+      "az": {
+        "value": "Nə qədər"
+      },
+      "be": {
+        "value": "Колькі"
+      },
+      "bg": {
+        "value": "Колко",
+        "romanization": "Kolko"
+      },
+      "bn": {
+        "value": "কত",
+        "romanization": "kot"
+      },
+      "ca": {
+        "value": "Quant"
+      },
+      "cs": {
+        "value": "Kolik"
+      },
+      "da": {
+        "value": "Hvor meget"
+      },
+      "de": {
+        "value": "Wie viel"
+      },
+      "el": {
+        "value": "Πόσο",
+        "romanization": "Poso"
+      },
+      "en": {
+        "value": "How much"
+      },
+      "es": {
+        "value": "Cuánto"
+      },
+      "fa": {
+        "value": "چه مقدار",
+        "romanization": "che meghdar"
+      },
+      "fi": {
+        "value": "Kuinka paljon"
+      },
+      "fil": {
+        "value": "Magkano"
+      },
+      "fr": {
+        "value": "Combien"
+      },
+      "ga": {
+        "value": "Cé mhéad"
+      },
+      "ha": {
+        "value": "Nawa"
+      },
+      "he": {
+        "value": "כמה",
+        "romanization": "kama"
+      },
+      "hi": {
+        "value": "कितना",
+        "romanization": "kitnā"
+      },
+      "hu": {
+        "value": "Mennyi"
+      },
+      "hr": {
+        "value": "Koliko"
+      },
+      "id": {
+        "value": "Berapa banyak"
+      },
+      "is": {
+        "value": "Hversu mikið"
+      },
+      "it": {
+        "value": "Quanto"
+      },
+      "ja": {
+        "value": "いくら",
+        "hiragana": "いくら",
+        "katakana": "イクラ",
+        "romanization": "ikura"
+      },
+      "ko": {
+        "value": "얼마",
+        "romanization": "eolma"
+      },
+      "lt": {
+        "value": "Kiek"
+      },
+      "lv": {
+        "value": "Cik daudz"
+      },
+      "mn": {
+        "value": "Хэр их",
+        "romanization": "Kher ikh"
+      },
+      "ms": {
+        "value": "Berapa"
+      },
+      "nb": {
+        "value": "Hvor mye"
+      },
+      "nl": {
+        "value": "Hoeveel"
+      },
+      "pl": {
+        "value": "Jak dużo"
+      },
+      "pt-BR": {
+        "value": "Quanto"
+      },
+      "pt-PT": {
+        "value": "Quanto"
+      },
+      "ro": {
+        "value": "Cât"
+      },
+      "ru": {
+        "value": "Сколько",
+        "romanization": "Skolko"
+      },
+      "sk": {
+        "value": "Koľko"
+      },
+      "sl": {
+        "value": "Koliko"
+      },
+      "sq": {
+        "value": "Sa"
+      },
+      "sv": {
+        "value": "Hur mycket"
+      },
+      "sw": {
+        "value": "Kiasi gani"
+      },
+      "th": {
+        "value": "เท่าใด",
+        "romanization": "thao dai"
+      },
+      "tr": {
+        "value": "Ne kadar"
+      },
+      "uk": {
+        "value": "Скільки",
+        "romanization": "Skilky"
+      },
+      "ur": {
+        "value": "کتنا",
+        "romanization": "kitnā"
+      },
+      "uz": {
+        "value": "Qancha"
+      },
+      "vi": {
+        "value": "Bao nhiêu"
+      },
+      "zh": {
+        "value": "多少",
+        "romanization": "duōshǎo"
+      }
+    },
+    "and": {
+      "ar": {
+        "value": "و",
+        "romanization": "wa"
+      },
+      "az": {
+        "value": "Və"
+      },
+      "be": {
+        "value": "І"
+      },
+      "bg": {
+        "value": "И",
+        "romanization": "I"
+      },
+      "bn": {
+        "value": "এবং",
+        "romanization": "ebong"
+      },
+      "ca": {
+        "value": "I"
+      },
+      "cs": {
+        "value": "A"
+      },
+      "da": {
+        "value": "Og"
+      },
+      "de": {
+        "value": "Und"
+      },
+      "el": {
+        "value": "Και",
+        "romanization": "Kai"
+      },
+      "en": {
+        "value": "And"
+      },
+      "es": {
+        "value": "Y"
+      },
+      "fa": {
+        "value": "و",
+        "romanization": "va"
+      },
+      "fi": {
+        "value": "Ja"
+      },
+      "fil": {
+        "value": "At"
+      },
+      "fr": {
+        "value": "Et"
+      },
+      "ga": {
+        "value": "Agus"
+      },
+      "ha": {
+        "value": "Da"
+      },
+      "he": {
+        "value": "וגם",
+        "romanization": "vegam"
+      },
+      "hi": {
+        "value": "और",
+        "romanization": "aur"
+      },
+      "hu": {
+        "value": "És"
+      },
+      "hr": {
+        "value": "I"
+      },
+      "id": {
+        "value": "Dan"
+      },
+      "is": {
+        "value": "Og"
+      },
+      "it": {
+        "value": "E"
+      },
+      "ja": {
+        "value": "そして",
+        "hiragana": "そして",
+        "katakana": "ソシテ",
+        "romanization": "soshite"
+      },
+      "ko": {
+        "value": "그리고",
+        "romanization": "geurigo"
+      },
+      "lt": {
+        "value": "Ir"
+      },
+      "lv": {
+        "value": "Un"
+      },
+      "mn": {
+        "value": "Болон",
+        "romanization": "Bolon"
+      },
+      "ms": {
+        "value": "Dan"
+      },
+      "nb": {
+        "value": "Og"
+      },
+      "nl": {
+        "value": "En"
+      },
+      "pl": {
+        "value": "I"
+      },
+      "pt-BR": {
+        "value": "E"
+      },
+      "pt-PT": {
+        "value": "E"
+      },
+      "ro": {
+        "value": "Și"
+      },
+      "ru": {
+        "value": "И",
+        "romanization": "I"
+      },
+      "sk": {
+        "value": "A"
+      },
+      "sl": {
+        "value": "In"
+      },
+      "sq": {
+        "value": "Dhe"
+      },
+      "sv": {
+        "value": "Och"
+      },
+      "sw": {
+        "value": "Na"
+      },
+      "th": {
+        "value": "และ",
+        "romanization": "lae"
+      },
+      "tr": {
+        "value": "Ve"
+      },
+      "uk": {
+        "value": "І",
+        "romanization": "I"
+      },
+      "ur": {
+        "value": "اور",
+        "romanization": "aur"
+      },
+      "uz": {
+        "value": "Va"
+      },
+      "vi": {
+        "value": "Và"
+      },
+      "zh": {
+        "value": "和",
+        "romanization": "hé"
+      }
+    },
+    "or": {
+      "ar": {
+        "value": "أو",
+        "romanization": "aw"
+      },
+      "az": {
+        "value": "Və ya"
+      },
+      "be": {
+        "value": "Альбо"
+      },
+      "bg": {
+        "value": "Или",
+        "romanization": "Ili"
+      },
+      "bn": {
+        "value": "অথবা",
+        "romanization": "othoba"
+      },
+      "ca": {
+        "value": "O"
+      },
+      "cs": {
+        "value": "Nebo"
+      },
+      "da": {
+        "value": "Eller"
+      },
+      "de": {
+        "value": "Oder"
+      },
+      "el": {
+        "value": "Ή",
+        "romanization": "I"
+      },
+      "en": {
+        "value": "Or"
+      },
+      "es": {
+        "value": "O"
+      },
+      "fa": {
+        "value": "یا",
+        "romanization": "ya"
+      },
+      "fi": {
+        "value": "Tai"
+      },
+      "fil": {
+        "value": "O"
+      },
+      "fr": {
+        "value": "Ou"
+      },
+      "ga": {
+        "value": "Nó"
+      },
+      "ha": {
+        "value": "Ko"
+      },
+      "he": {
+        "value": "או",
+        "romanization": "o"
+      },
+      "hi": {
+        "value": "या",
+        "romanization": "yā"
+      },
+      "hu": {
+        "value": "Vagy"
+      },
+      "hr": {
+        "value": "Ili"
+      },
+      "id": {
+        "value": "Atau"
+      },
+      "is": {
+        "value": "Eða"
+      },
+      "it": {
+        "value": "O"
+      },
+      "ja": {
+        "value": "または",
+        "hiragana": "または",
+        "katakana": "マタハ",
+        "kanji": "又は",
+        "romanization": "mata wa"
+      },
+      "ko": {
+        "value": "또는",
+        "romanization": "ttoneun"
+      },
+      "lt": {
+        "value": "Arba"
+      },
+      "lv": {
+        "value": "Vai"
+      },
+      "mn": {
+        "value": "Эсвэл",
+        "romanization": "Esvel"
+      },
+      "ms": {
+        "value": "Atau"
+      },
+      "nb": {
+        "value": "Eller"
+      },
+      "nl": {
+        "value": "Of"
+      },
+      "pl": {
+        "value": "Lub"
+      },
+      "pt-BR": {
+        "value": "Ou"
+      },
+      "pt-PT": {
+        "value": "Ou"
+      },
+      "ro": {
+        "value": "Sau"
+      },
+      "ru": {
+        "value": "Или",
+        "romanization": "Ili"
+      },
+      "sk": {
+        "value": "Alebo"
+      },
+      "sl": {
+        "value": "Ali"
+      },
+      "sq": {
+        "value": "Ose"
+      },
+      "sv": {
+        "value": "Eller"
+      },
+      "sw": {
+        "value": "Au"
+      },
+      "th": {
+        "value": "หรือ",
+        "romanization": "rue"
+      },
+      "tr": {
+        "value": "Veya"
+      },
+      "uk": {
+        "value": "Або",
+        "romanization": "Abo"
+      },
+      "ur": {
+        "value": "یا",
+        "romanization": "yā"
+      },
+      "uz": {
+        "value": "Yoki"
+      },
+      "vi": {
+        "value": "Hoặc"
+      },
+      "zh": {
+        "value": "或者",
+        "romanization": "huòzhě"
+      }
+    },
+    "very": {
+      "ar": {
+        "value": "جدا",
+        "romanization": "jiddan"
+      },
+      "az": {
+        "value": "Çox"
+      },
+      "be": {
+        "value": "Вельмі"
+      },
+      "bg": {
+        "value": "Много",
+        "romanization": "Mnogo"
+      },
+      "bn": {
+        "value": "খুব",
+        "romanization": "khub"
+      },
+      "ca": {
+        "value": "Molt"
+      },
+      "cs": {
+        "value": "Velmi"
+      },
+      "da": {
+        "value": "Meget"
+      },
+      "de": {
+        "value": "Sehr"
+      },
+      "el": {
+        "value": "Πολύ",
+        "romanization": "Poly"
+      },
+      "en": {
+        "value": "Very"
+      },
+      "es": {
+        "value": "Muy"
+      },
+      "fa": {
+        "value": "خیلی",
+        "romanization": "kheili"
+      },
+      "fi": {
+        "value": "Erittäin"
+      },
+      "fil": {
+        "value": "Sobrang"
+      },
+      "fr": {
+        "value": "Très"
+      },
+      "ga": {
+        "value": "An-"
+      },
+      "ha": {
+        "value": "Sosai"
+      },
+      "he": {
+        "value": "מאוד",
+        "romanization": "me'od"
+      },
+      "hi": {
+        "value": "बहुत",
+        "romanization": "bahut"
+      },
+      "hu": {
+        "value": "Nagyon"
+      },
+      "hr": {
+        "value": "Vrlo"
+      },
+      "id": {
+        "value": "Sangat"
+      },
+      "is": {
+        "value": "Mjög"
+      },
+      "it": {
+        "value": "Molto"
+      },
+      "ja": {
+        "value": "とても",
+        "hiragana": "とても",
+        "katakana": "トテモ",
+        "romanization": "totemo"
+      },
+      "ko": {
+        "value": "매우",
+        "romanization": "maeu"
+      },
+      "lt": {
+        "value": "Labai"
+      },
+      "lv": {
+        "value": "Ļoti"
+      },
+      "mn": {
+        "value": "Маш",
+        "romanization": "Mash"
+      },
+      "ms": {
+        "value": "Sangat"
+      },
+      "nb": {
+        "value": "Veldig"
+      },
+      "nl": {
+        "value": "Heel"
+      },
+      "pl": {
+        "value": "Bardzo"
+      },
+      "pt-BR": {
+        "value": "Muito"
+      },
+      "pt-PT": {
+        "value": "Muito"
+      },
+      "ro": {
+        "value": "Foarte"
+      },
+      "ru": {
+        "value": "Очень",
+        "romanization": "Ochen"
+      },
+      "sk": {
+        "value": "Veľmi"
+      },
+      "sl": {
+        "value": "Zelo"
+      },
+      "sq": {
+        "value": "Shumë"
+      },
+      "sv": {
+        "value": "Mycket"
+      },
+      "sw": {
+        "value": "Sana"
+      },
+      "th": {
+        "value": "มาก",
+        "romanization": "mak"
+      },
+      "tr": {
+        "value": "Çok"
+      },
+      "uk": {
+        "value": "Дуже",
+        "romanization": "Duzhe"
+      },
+      "ur": {
+        "value": "بہت",
+        "romanization": "bahut"
+      },
+      "uz": {
+        "value": "Juda"
+      },
+      "vi": {
+        "value": "Rất"
+      },
+      "zh": {
+        "value": "非常",
+        "romanization": "fēicháng"
+      }
+    },
+    "more": {
+      "ar": {
+        "value": "أكثر",
+        "romanization": "akthar"
+      },
+      "az": {
+        "value": "Daha çox"
+      },
+      "be": {
+        "value": "Больш"
+      },
+      "bg": {
+        "value": "Повече",
+        "romanization": "Poveche"
+      },
+      "bn": {
+        "value": "আরও",
+        "romanization": "aro"
+      },
+      "ca": {
+        "value": "Més"
+      },
+      "cs": {
+        "value": "Více"
+      },
+      "da": {
+        "value": "Mere"
+      },
+      "de": {
+        "value": "Mehr"
+      },
+      "el": {
+        "value": "Περισσότερο",
+        "romanization": "Perissotero"
+      },
+      "en": {
+        "value": "More"
+      },
+      "es": {
+        "value": "Más"
+      },
+      "fa": {
+        "value": "بیشتر",
+        "romanization": "bishtar"
+      },
+      "fi": {
+        "value": "Enemmän"
+      },
+      "fil": {
+        "value": "Mas marami"
+      },
+      "fr": {
+        "value": "Plus"
+      },
+      "ga": {
+        "value": "Níos mó"
+      },
+      "ha": {
+        "value": "Fiye"
+      },
+      "he": {
+        "value": "יותר",
+        "romanization": "yoter"
+      },
+      "hi": {
+        "value": "अधिक",
+        "romanization": "adhik"
+      },
+      "hu": {
+        "value": "Több"
+      },
+      "hr": {
+        "value": "Više"
+      },
+      "id": {
+        "value": "Lebih"
+      },
+      "is": {
+        "value": "Meira"
+      },
+      "it": {
+        "value": "Più"
+      },
+      "ja": {
+        "value": "もっと",
+        "hiragana": "もっと",
+        "katakana": "モット",
+        "romanization": "motto"
+      },
+      "ko": {
+        "value": "더",
+        "romanization": "deo"
+      },
+      "lt": {
+        "value": "Daugiau"
+      },
+      "lv": {
+        "value": "Vairāk"
+      },
+      "mn": {
+        "value": "Илүү",
+        "romanization": "Ilüü"
+      },
+      "ms": {
+        "value": "Lebih"
+      },
+      "nb": {
+        "value": "Mer"
+      },
+      "nl": {
+        "value": "Meer"
+      },
+      "pl": {
+        "value": "Więcej"
+      },
+      "pt-BR": {
+        "value": "Mais"
+      },
+      "pt-PT": {
+        "value": "Mais"
+      },
+      "ro": {
+        "value": "Mai mult"
+      },
+      "ru": {
+        "value": "Больше",
+        "romanization": "Bolshe"
+      },
+      "sk": {
+        "value": "Viac"
+      },
+      "sl": {
+        "value": "Več"
+      },
+      "sq": {
+        "value": "Më shumë"
+      },
+      "sv": {
+        "value": "Mer"
+      },
+      "sw": {
+        "value": "Zaidi"
+      },
+      "th": {
+        "value": "มากกว่า",
+        "romanization": "mak kwa"
+      },
+      "tr": {
+        "value": "Daha fazla"
+      },
+      "uk": {
+        "value": "Більше",
+        "romanization": "Bilshe"
+      },
+      "ur": {
+        "value": "زیادہ",
+        "romanization": "ziyāda"
+      },
+      "uz": {
+        "value": "Ko‘proq"
+      },
+      "vi": {
+        "value": "Hơn"
+      },
+      "zh": {
+        "value": "更多",
+        "romanization": "gèng duō"
+      }
+    },
+    "less": {
+      "ar": {
+        "value": "أقل",
+        "romanization": "aqall"
+      },
+      "az": {
+        "value": "Daha az"
+      },
+      "be": {
+        "value": "Менш"
+      },
+      "bg": {
+        "value": "По-малко",
+        "romanization": "Po-malko"
+      },
+      "bn": {
+        "value": "কম",
+        "romanization": "kom"
+      },
+      "ca": {
+        "value": "Menys"
+      },
+      "cs": {
+        "value": "Méně"
+      },
+      "da": {
+        "value": "Mindre"
+      },
+      "de": {
+        "value": "Weniger"
+      },
+      "el": {
+        "value": "Λιγότερο",
+        "romanization": "Ligotero"
+      },
+      "en": {
+        "value": "Less"
+      },
+      "es": {
+        "value": "Menos"
+      },
+      "fa": {
+        "value": "کمتر",
+        "romanization": "kamtar"
+      },
+      "fi": {
+        "value": "Vähemmän"
+      },
+      "fil": {
+        "value": "Mas kaunti"
+      },
+      "fr": {
+        "value": "Moins"
+      },
+      "ga": {
+        "value": "Níos lú"
+      },
+      "ha": {
+        "value": "Ƙasa da"
+      },
+      "he": {
+        "value": "פחות",
+        "romanization": "pakhot"
+      },
+      "hi": {
+        "value": "कम",
+        "romanization": "kam"
+      },
+      "hu": {
+        "value": "Kevesebb"
+      },
+      "hr": {
+        "value": "Manje"
+      },
+      "id": {
+        "value": "Kurang"
+      },
+      "is": {
+        "value": "Minna"
+      },
+      "it": {
+        "value": "Meno"
+      },
+      "ja": {
+        "value": "より少なく",
+        "hiragana": "よりすくなく",
+        "katakana": "ヨリスクナク",
+        "kanji": "より少なく",
+        "romanization": "yori sukunaku"
+      },
+      "ko": {
+        "value": "덜",
+        "romanization": "deol"
+      },
+      "lt": {
+        "value": "Mažiau"
+      },
+      "lv": {
+        "value": "Mazāk"
+      },
+      "mn": {
+        "value": "Бага",
+        "romanization": "Baga"
+      },
+      "ms": {
+        "value": "Kurang"
+      },
+      "nb": {
+        "value": "Mindre"
+      },
+      "nl": {
+        "value": "Minder"
+      },
+      "pl": {
+        "value": "Mniej"
+      },
+      "pt-BR": {
+        "value": "Menos"
+      },
+      "pt-PT": {
+        "value": "Menos"
+      },
+      "ro": {
+        "value": "Mai puțin"
+      },
+      "ru": {
+        "value": "Меньше",
+        "romanization": "Menshe"
+      },
+      "sk": {
+        "value": "Menej"
+      },
+      "sl": {
+        "value": "Manj"
+      },
+      "sq": {
+        "value": "Më pak"
+      },
+      "sv": {
+        "value": "Mindre"
+      },
+      "sw": {
+        "value": "Pungufu"
+      },
+      "th": {
+        "value": "น้อยกว่า",
+        "romanization": "noi kwa"
+      },
+      "tr": {
+        "value": "Daha az"
+      },
+      "uk": {
+        "value": "Менше",
+        "romanization": "Menshe"
+      },
+      "ur": {
+        "value": "کم",
+        "romanization": "kam"
+      },
+      "uz": {
+        "value": "Kamroq"
+      },
+      "vi": {
+        "value": "Ít hơn"
+      },
+      "zh": {
+        "value": "更少",
+        "romanization": "gèng shǎo"
+      }
+    },
+    "all": {
+      "ar": {
+        "value": "كل",
+        "romanization": "kull"
+      },
+      "az": {
+        "value": "Hamısı"
+      },
+      "be": {
+        "value": "Усё"
+      },
+      "bg": {
+        "value": "Всички",
+        "romanization": "Vsichki"
+      },
+      "bn": {
+        "value": "সব",
+        "romanization": "sob"
+      },
+      "ca": {
+        "value": "Tot"
+      },
+      "cs": {
+        "value": "Vše"
+      },
+      "da": {
+        "value": "Alt"
+      },
+      "de": {
+        "value": "Alles"
+      },
+      "el": {
+        "value": "Όλα",
+        "romanization": "Ola"
+      },
+      "en": {
+        "value": "All"
+      },
+      "es": {
+        "value": "Todo"
+      },
+      "fa": {
+        "value": "همه",
+        "romanization": "hameh"
+      },
+      "fi": {
+        "value": "Kaikki"
+      },
+      "fil": {
+        "value": "Lahat"
+      },
+      "fr": {
+        "value": "Tout"
+      },
+      "ga": {
+        "value": "Gach rud"
+      },
+      "ha": {
+        "value": "Duka"
+      },
+      "he": {
+        "value": "הכל",
+        "romanization": "hakol"
+      },
+      "hi": {
+        "value": "सभी",
+        "romanization": "sabhī"
+      },
+      "hu": {
+        "value": "Minden"
+      },
+      "hr": {
+        "value": "Sve"
+      },
+      "id": {
+        "value": "Semua"
+      },
+      "is": {
+        "value": "Allt"
+      },
+      "it": {
+        "value": "Tutto"
+      },
+      "ja": {
+        "value": "全て",
+        "hiragana": "すべて",
+        "katakana": "スベテ",
+        "kanji": "全て",
+        "romanization": "subete"
+      },
+      "ko": {
+        "value": "전부",
+        "romanization": "jeonbu"
+      },
+      "lt": {
+        "value": "Viskas"
+      },
+      "lv": {
+        "value": "Viss"
+      },
+      "mn": {
+        "value": "Бүгд",
+        "romanization": "Bügd"
+      },
+      "ms": {
+        "value": "Semua"
+      },
+      "nb": {
+        "value": "Alt"
+      },
+      "nl": {
+        "value": "Alles"
+      },
+      "pl": {
+        "value": "Wszystko"
+      },
+      "pt-BR": {
+        "value": "Tudo"
+      },
+      "pt-PT": {
+        "value": "Tudo"
+      },
+      "ro": {
+        "value": "Tot"
+      },
+      "ru": {
+        "value": "Всё",
+        "romanization": "Vsë"
+      },
+      "sk": {
+        "value": "Všetko"
+      },
+      "sl": {
+        "value": "Vse"
+      },
+      "sq": {
+        "value": "Gjithçka"
+      },
+      "sv": {
+        "value": "Allt"
+      },
+      "sw": {
+        "value": "Yote"
+      },
+      "th": {
+        "value": "ทั้งหมด",
+        "romanization": "thang mot"
+      },
+      "tr": {
+        "value": "Her şey"
+      },
+      "uk": {
+        "value": "Все",
+        "romanization": "Vse"
+      },
+      "ur": {
+        "value": "سب",
+        "romanization": "sab"
+      },
+      "uz": {
+        "value": "Hamma"
+      },
+      "vi": {
+        "value": "Tất cả"
+      },
+      "zh": {
+        "value": "全部",
+        "romanization": "quánbù"
+      }
+    }
+  }
+}

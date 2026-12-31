@@ -1,0 +1,2185 @@
+{
+  "default": {
+    "working_hours": {
+      "ar": {
+        "value": "ساعات العمل",
+        "romanization": "sa'at al-'amal"
+      },
+      "az": {
+        "value": "İş saatları"
+      },
+      "be": {
+        "value": "Час працы"
+      },
+      "bg": {
+        "value": "Работно време",
+        "romanization": "Rabotno vreme"
+      },
+      "bn": {
+        "value": "কর্মঘণ্টা",
+        "romanization": "kormoghonṭa"
+      },
+      "ca": {
+        "value": "Horari laboral",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Pracovní doba"
+      },
+      "da": {
+        "value": "Arbejdstid"
+      },
+      "de": {
+        "value": "Arbeitszeiten",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ώρες εργασίας",
+        "article": "οι",
+        "romanization": "Ores ergasias"
+      },
+      "en": {
+        "value": "Working hours"
+      },
+      "es": {
+        "value": "Horario laboral",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ساعات کاری",
+        "romanization": "sa'at-e kari"
+      },
+      "fi": {
+        "value": "Työaika"
+      },
+      "fil": {
+        "value": "Oras ng trabaho"
+      },
+      "fr": {
+        "value": "Heures de travail",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Uaireanta oibre"
+      },
+      "ha": {
+        "value": "Lokutan aiki"
+      },
+      "he": {
+        "value": "שעות עבודה",
+        "romanization": "sha'ot avoda"
+      },
+      "hi": {
+        "value": "काम के घंटे",
+        "romanization": "kām ke ghanṭe"
+      },
+      "hu": {
+        "value": "Munkaidő"
+      },
+      "hr": {
+        "value": "Radno vrijeme"
+      },
+      "id": {
+        "value": "Jam kerja"
+      },
+      "is": {
+        "value": "Vinnutími"
+      },
+      "it": {
+        "value": "Orario di lavoro",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "労働時間",
+        "hiragana": "ろうどうじかん",
+        "katakana": "ロウドウジカン",
+        "kanji": "労働時間",
+        "romanization": "rōdōjikan"
+      },
+      "ko": {
+        "value": "근무 시간",
+        "romanization": "geunmu sigan"
+      },
+      "lt": {
+        "value": "Darbo valandos"
+      },
+      "lv": {
+        "value": "Darba laiks"
+      },
+      "mn": {
+        "value": "Ажлын цаг",
+        "romanization": "Ajlyn tsag"
+      },
+      "ms": {
+        "value": "Jam bekerja"
+      },
+      "nb": {
+        "value": "Arbeidstimer"
+      },
+      "nl": {
+        "value": "Werktijden",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Godziny pracy"
+      },
+      "pt-BR": {
+        "value": "Jornada de trabalho",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Horário de trabalho",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Program de lucru"
+      },
+      "ru": {
+        "value": "Рабочее время",
+        "romanization": "Rabocheye vremya"
+      },
+      "sk": {
+        "value": "Pracovný čas"
+      },
+      "sl": {
+        "value": "Delovni čas"
+      },
+      "sq": {
+        "value": "Orari i punës"
+      },
+      "sv": {
+        "value": "Arbetstid",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Saa za kazi"
+      },
+      "th": {
+        "value": "เวลาทำการ",
+        "romanization": "wela tham kan"
+      },
+      "tr": {
+        "value": "Çalışma saatleri"
+      },
+      "uk": {
+        "value": "Робочий час",
+        "romanization": "Robochyy chas"
+      },
+      "ur": {
+        "value": "کام کے اوقات",
+        "romanization": "kām ke auqāt"
+      },
+      "uz": {
+        "value": "Ish soatlari"
+      },
+      "vi": {
+        "value": "Giờ làm việc"
+      },
+      "zh": {
+        "value": "工作时间",
+        "romanization": "gōngzuò shíjiān"
+      }
+    },
+    "deadline": {
+      "ar": {
+        "value": "موعد نهائي",
+        "romanization": "maw'id niha'i"
+      },
+      "az": {
+        "value": "Son tarix"
+      },
+      "be": {
+        "value": "Апошні тэрмін"
+      },
+      "bg": {
+        "value": "Краен срок",
+        "romanization": "Kraen srok"
+      },
+      "bn": {
+        "value": "শেষ তারিখ",
+        "romanization": "shesh tarikh"
+      },
+      "ca": {
+        "value": "Termini límit",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Uzávěrka"
+      },
+      "da": {
+        "value": "Deadline",
+        "article": "en"
+      },
+      "de": {
+        "value": "Frist",
+        "article": "die"
+      },
+      "el": {
+        "value": "Προθεσμία",
+        "article": "η",
+        "romanization": "Prothesmia"
+      },
+      "en": {
+        "value": "Deadline"
+      },
+      "es": {
+        "value": "Fecha límite",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مهلت",
+        "romanization": "mohlat"
+      },
+      "fi": {
+        "value": "Määräaika"
+      },
+      "fil": {
+        "value": "Deadline"
+      },
+      "fr": {
+        "value": "Date limite",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Spriocdháta"
+      },
+      "ha": {
+        "value": "Ƙarshen lokaci"
+      },
+      "he": {
+        "value": "מועד אחרון",
+        "romanization": "mo'ed akharon"
+      },
+      "hi": {
+        "value": "अंतिम समय सीमा",
+        "romanization": "antim samay sīmā"
+      },
+      "hu": {
+        "value": "Határidő"
+      },
+      "hr": {
+        "value": "Rok"
+      },
+      "id": {
+        "value": "Tenggat waktu"
+      },
+      "is": {
+        "value": "Lokafrestur"
+      },
+      "it": {
+        "value": "Scadenza",
+        "article": "la"
+      },
+      "ja": {
+        "value": "締切",
+        "hiragana": "しめきり",
+        "katakana": "シメキリ",
+        "kanji": "締切",
+        "romanization": "shimekiri"
+      },
+      "ko": {
+        "value": "마감",
+        "romanization": "magam"
+      },
+      "lt": {
+        "value": "Terminas"
+      },
+      "lv": {
+        "value": "Termiņš"
+      },
+      "mn": {
+        "value": "Эцсийн хугацаа",
+        "romanization": "Etssiyn khugatsaa"
+      },
+      "ms": {
+        "value": "Tarikh akhir"
+      },
+      "nb": {
+        "value": "Frist",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Deadline",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Termin"
+      },
+      "pt-BR": {
+        "value": "Prazo final",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Prazo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Termen limită"
+      },
+      "ru": {
+        "value": "Крайний срок",
+        "romanization": "Krayniy srok"
+      },
+      "sk": {
+        "value": "Termín"
+      },
+      "sl": {
+        "value": "Rok"
+      },
+      "sq": {
+        "value": "Afati përfundimtar"
+      },
+      "sv": {
+        "value": "Deadline",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Muda wa mwisho"
+      },
+      "th": {
+        "value": "กำหนดส่ง",
+        "romanization": "kamnot song"
+      },
+      "tr": {
+        "value": "Son tarih"
+      },
+      "uk": {
+        "value": "Крайній термін",
+        "romanization": "Krayniy termin"
+      },
+      "ur": {
+        "value": "ڈیڈ لائن",
+        "romanization": "ḍeḍ lāin"
+      },
+      "uz": {
+        "value": "Muddat"
+      },
+      "vi": {
+        "value": "Hạn chót"
+      },
+      "zh": {
+        "value": "最后期限",
+        "romanization": "zuìhòu qīxiàn"
+      }
+    },
+    "profit": {
+      "ar": {
+        "value": "ربح",
+        "romanization": "ribh"
+      },
+      "az": {
+        "value": "Mənfəət"
+      },
+      "be": {
+        "value": "Прыбытак"
+      },
+      "bg": {
+        "value": "Печалба",
+        "romanization": "Pechalba"
+      },
+      "bn": {
+        "value": "লাভ",
+        "romanization": "labh"
+      },
+      "ca": {
+        "value": "Benefici",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Zisk"
+      },
+      "da": {
+        "value": "Fortjeneste",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gewinn",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κέρδος",
+        "article": "το",
+        "romanization": "Kerdos"
+      },
+      "en": {
+        "value": "Profit"
+      },
+      "es": {
+        "value": "Beneficio",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سود",
+        "romanization": "sud"
+      },
+      "fi": {
+        "value": "Voitto"
+      },
+      "fil": {
+        "value": "Tubo"
+      },
+      "fr": {
+        "value": "Profit",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Brabús"
+      },
+      "ha": {
+        "value": "Riba"
+      },
+      "he": {
+        "value": "רווח",
+        "romanization": "revakh"
+      },
+      "hi": {
+        "value": "लाभ",
+        "romanization": "lābh"
+      },
+      "hu": {
+        "value": "Nyereség"
+      },
+      "hr": {
+        "value": "Dobit"
+      },
+      "id": {
+        "value": "Laba"
+      },
+      "is": {
+        "value": "Hagnaður"
+      },
+      "it": {
+        "value": "Profitto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "利益",
+        "hiragana": "りえき",
+        "katakana": "リエキ",
+        "kanji": "利益",
+        "romanization": "rieki"
+      },
+      "ko": {
+        "value": "이익",
+        "romanization": "iik"
+      },
+      "lt": {
+        "value": "Pelnas"
+      },
+      "lv": {
+        "value": "Peļņa"
+      },
+      "mn": {
+        "value": "Ашиг",
+        "romanization": "Ashig"
+      },
+      "ms": {
+        "value": "Untung"
+      },
+      "nb": {
+        "value": "Overskudd",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Winst",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zysk"
+      },
+      "pt-BR": {
+        "value": "Lucro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Lucro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Profit"
+      },
+      "ru": {
+        "value": "Прибыль",
+        "romanization": "Pribyl"
+      },
+      "sk": {
+        "value": "Zisk"
+      },
+      "sl": {
+        "value": "Dobiček"
+      },
+      "sq": {
+        "value": "Fitim"
+      },
+      "sv": {
+        "value": "Vinst",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Faida"
+      },
+      "th": {
+        "value": "กำไร",
+        "romanization": "kamrai"
+      },
+      "tr": {
+        "value": "Kâr"
+      },
+      "uk": {
+        "value": "Прибуток",
+        "romanization": "Prybutok"
+      },
+      "ur": {
+        "value": "منافع",
+        "romanization": "munāfa"
+      },
+      "uz": {
+        "value": "Foyda"
+      },
+      "vi": {
+        "value": "Lợi nhuận"
+      },
+      "zh": {
+        "value": "利润",
+        "romanization": "lìrùn"
+      }
+    },
+    "expense": {
+      "ar": {
+        "value": "نفقة",
+        "romanization": "nafaqa"
+      },
+      "az": {
+        "value": "Xərc"
+      },
+      "be": {
+        "value": "Выдаткі"
+      },
+      "bg": {
+        "value": "Разход",
+        "romanization": "Razhod"
+      },
+      "bn": {
+        "value": "খরচ",
+        "romanization": "khoroch"
+      },
+      "ca": {
+        "value": "Despesa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Výdaj"
+      },
+      "da": {
+        "value": "Udgift",
+        "article": "en"
+      },
+      "de": {
+        "value": "Ausgabe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Δαπάνη",
+        "article": "η",
+        "romanization": "Dapani"
+      },
+      "en": {
+        "value": "Expense"
+      },
+      "es": {
+        "value": "Gasto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "هزینه",
+        "romanization": "hazineh"
+      },
+      "fi": {
+        "value": "Kulu"
+      },
+      "fil": {
+        "value": "Gastos"
+      },
+      "fr": {
+        "value": "Dépense",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Costas"
+      },
+      "ha": {
+        "value": "Kudin kashewa"
+      },
+      "he": {
+        "value": "הוצאה",
+        "romanization": "hotsa'a"
+      },
+      "hi": {
+        "value": "व्यय",
+        "romanization": "vyay"
+      },
+      "hu": {
+        "value": "Költség"
+      },
+      "hr": {
+        "value": "Trošak"
+      },
+      "id": {
+        "value": "Pengeluaran"
+      },
+      "is": {
+        "value": "Kostnaður"
+      },
+      "it": {
+        "value": "Spesa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "費用",
+        "hiragana": "ひよう",
+        "katakana": "ヒヨウ",
+        "kanji": "費用",
+        "romanization": "hiyō"
+      },
+      "ko": {
+        "value": "비용",
+        "romanization": "biyong"
+      },
+      "lt": {
+        "value": "Išlaidos"
+      },
+      "lv": {
+        "value": "Izdevumi"
+      },
+      "mn": {
+        "value": "Зардал",
+        "romanization": "Zardal"
+      },
+      "ms": {
+        "value": "Perbelanjaan"
+      },
+      "nb": {
+        "value": "Kostnad",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Uitgave",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Koszt"
+      },
+      "pt-BR": {
+        "value": "Despesa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Despesa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cheltuială"
+      },
+      "ru": {
+        "value": "Расход",
+        "romanization": "Raskhod"
+      },
+      "sk": {
+        "value": "Výdavok"
+      },
+      "sl": {
+        "value": "Strošek"
+      },
+      "sq": {
+        "value": "Shpenzim"
+      },
+      "sv": {
+        "value": "Utgift",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Gharama"
+      },
+      "th": {
+        "value": "ค่าใช้จ่าย",
+        "romanization": "kha chai chai"
+      },
+      "tr": {
+        "value": "Masraf"
+      },
+      "uk": {
+        "value": "Витрати",
+        "romanization": "Vytraty"
+      },
+      "ur": {
+        "value": "اخراجات",
+        "romanization": "akhrājāt"
+      },
+      "uz": {
+        "value": "Xarajat"
+      },
+      "vi": {
+        "value": "Chi phí"
+      },
+      "zh": {
+        "value": "费用",
+        "romanization": "fèiyòng"
+      }
+    },
+    "refund": {
+      "ar": {
+        "value": "استرداد",
+        "romanization": "istirdad"
+      },
+      "az": {
+        "value": "Pul qaytarma"
+      },
+      "be": {
+        "value": "Зварот сродкаў"
+      },
+      "bg": {
+        "value": "Възстановяване на сума",
+        "romanization": "Vazstanovyavane na suma"
+      },
+      "bn": {
+        "value": "রিফান্ড",
+        "romanization": "riphanḍ"
+      },
+      "ca": {
+        "value": "Reemborsament",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Vrácení peněz"
+      },
+      "da": {
+        "value": "Refusion",
+        "article": "en"
+      },
+      "de": {
+        "value": "Erstattung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Επιστροφή χρημάτων",
+        "article": "η",
+        "romanization": "Epistrofi chrimaton"
+      },
+      "en": {
+        "value": "Refund"
+      },
+      "es": {
+        "value": "Reembolso",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بازپرداخت",
+        "romanization": "bazpardakht"
+      },
+      "fi": {
+        "value": "Palautus"
+      },
+      "fil": {
+        "value": "Refund"
+      },
+      "fr": {
+        "value": "Remboursement",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Aisíocaíocht"
+      },
+      "ha": {
+        "value": "Maida kudi"
+      },
+      "he": {
+        "value": "החזר כספי",
+        "romanization": "hekhzer kaspi"
+      },
+      "hi": {
+        "value": "रिफ़ंड",
+        "romanization": "rifanḍ"
+      },
+      "hu": {
+        "value": "Visszatérítés"
+      },
+      "hr": {
+        "value": "Povrat novca"
+      },
+      "id": {
+        "value": "Pengembalian dana"
+      },
+      "is": {
+        "value": "Endurgreiðsla"
+      },
+      "it": {
+        "value": "Rimborso",
+        "article": "il"
+      },
+      "ja": {
+        "value": "返金",
+        "hiragana": "へんきん",
+        "katakana": "ヘンキン",
+        "kanji": "返金",
+        "romanization": "henkin"
+      },
+      "ko": {
+        "value": "환불",
+        "romanization": "hwanbul"
+      },
+      "lt": {
+        "value": "Pinigų grąžinimas"
+      },
+      "lv": {
+        "value": "Atmaksa"
+      },
+      "mn": {
+        "value": "Буцаан олголт",
+        "romanization": "Butsaan olgolt"
+      },
+      "ms": {
+        "value": "Bayaran balik"
+      },
+      "nb": {
+        "value": "Tilbakebetaling",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Terugbetaling",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zwrot"
+      },
+      "pt-BR": {
+        "value": "Reembolso",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Reembolso",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Rambursare"
+      },
+      "ru": {
+        "value": "Возврат денег",
+        "romanization": "Vozvrat deneg"
+      },
+      "sk": {
+        "value": "Vrátenie peňazí"
+      },
+      "sl": {
+        "value": "Povračilo"
+      },
+      "sq": {
+        "value": "Rimbursim"
+      },
+      "sv": {
+        "value": "Återbetalning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Marejesho"
+      },
+      "th": {
+        "value": "การคืนเงิน",
+        "romanization": "kan khuen ngoen"
+      },
+      "tr": {
+        "value": "Para iadesi"
+      },
+      "uk": {
+        "value": "Повернення коштів",
+        "romanization": "Povernennya koshtiv"
+      },
+      "ur": {
+        "value": "ریفنڈ",
+        "romanization": "refanḍ"
+      },
+      "uz": {
+        "value": "Pulni qaytarish"
+      },
+      "vi": {
+        "value": "Hoàn tiền"
+      },
+      "zh": {
+        "value": "退款",
+        "romanization": "tuìkuǎn"
+      }
+    },
+    "promotion": {
+      "ar": {
+        "value": "ترقية",
+        "romanization": "tarqiya"
+      },
+      "az": {
+        "value": "Vəzifə yüksəlişi"
+      },
+      "be": {
+        "value": "Прасоўванне па службе"
+      },
+      "bg": {
+        "value": "Повишение",
+        "romanization": "Povishenie"
+      },
+      "bn": {
+        "value": "পদোন্নতি",
+        "romanization": "podonnoti"
+      },
+      "ca": {
+        "value": "Ascens",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Povýšení"
+      },
+      "da": {
+        "value": "Forfremmelse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Beförderung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Προαγωγή",
+        "article": "η",
+        "romanization": "Proagogi"
+      },
+      "en": {
+        "value": "Promotion"
+      },
+      "es": {
+        "value": "Ascenso",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ترفیع",
+        "romanization": "tarfi'"
+      },
+      "fi": {
+        "value": "Ylennys"
+      },
+      "fil": {
+        "value": "Promosyon"
+      },
+      "fr": {
+        "value": "Promotion",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Ardú céime"
+      },
+      "ha": {
+        "value": "Karin girma"
+      },
+      "he": {
+        "value": "קידום",
+        "romanization": "kidum"
+      },
+      "hi": {
+        "value": "पदोन्नति",
+        "romanization": "padonnati"
+      },
+      "hu": {
+        "value": "Előléptetés"
+      },
+      "hr": {
+        "value": "Promaknuće"
+      },
+      "id": {
+        "value": "Promosi"
+      },
+      "is": {
+        "value": "Stöðuhækkun"
+      },
+      "it": {
+        "value": "Promozione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "昇進",
+        "hiragana": "しょうしん",
+        "katakana": "ショウシン",
+        "kanji": "昇進",
+        "romanization": "shōshin"
+      },
+      "ko": {
+        "value": "승진",
+        "romanization": "seungjin"
+      },
+      "lt": {
+        "value": "Paaukštinimas"
+      },
+      "lv": {
+        "value": "Paaugstinājums"
+      },
+      "mn": {
+        "value": "Албан тушаал ахих",
+        "romanization": "Alban tushaal akhikh"
+      },
+      "ms": {
+        "value": "Kenaikan pangkat"
+      },
+      "nb": {
+        "value": "Forfremmelse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Promotie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Awans"
+      },
+      "pt-BR": {
+        "value": "Promoção",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Promoção",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Promovare"
+      },
+      "ru": {
+        "value": "Повышение",
+        "romanization": "Povysheniye"
+      },
+      "sk": {
+        "value": "Povýšenie"
+      },
+      "sl": {
+        "value": "Napredovanje"
+      },
+      "sq": {
+        "value": "Promovim"
+      },
+      "sv": {
+        "value": "Befordran",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kupandishwa cheo"
+      },
+      "th": {
+        "value": "การเลื่อนตำแหน่ง",
+        "romanization": "kan luean tamnaeng"
+      },
+      "tr": {
+        "value": "Terfi"
+      },
+      "uk": {
+        "value": "Підвищення",
+        "romanization": "Pidvyshchennya"
+      },
+      "ur": {
+        "value": "پروموشن",
+        "romanization": "promoshan"
+      },
+      "uz": {
+        "value": "Ko‘tarilish"
+      },
+      "vi": {
+        "value": "Thăng chức"
+      },
+      "zh": {
+        "value": "晋升",
+        "romanization": "jìnshēng"
+      }
+    },
+    "presentation": {
+      "ar": {
+        "value": "عرض",
+        "romanization": "ard"
+      },
+      "az": {
+        "value": "Təqdimat"
+      },
+      "be": {
+        "value": "Прэзентацыя"
+      },
+      "bg": {
+        "value": "Презентация",
+        "romanization": "Prezentatsiya"
+      },
+      "bn": {
+        "value": "প্রেজেন্টেশন",
+        "romanization": "prejenṭeshon"
+      },
+      "ca": {
+        "value": "Presentació",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Prezentace"
+      },
+      "da": {
+        "value": "Præsentation",
+        "article": "en"
+      },
+      "de": {
+        "value": "Präsentation",
+        "article": "die"
+      },
+      "el": {
+        "value": "Παρουσίαση",
+        "article": "η",
+        "romanization": "Parousiasi"
+      },
+      "en": {
+        "value": "Presentation"
+      },
+      "es": {
+        "value": "Presentación",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ارائه",
+        "romanization": "era'e"
+      },
+      "fi": {
+        "value": "Esitelmä"
+      },
+      "fil": {
+        "value": "Presentasyon"
+      },
+      "fr": {
+        "value": "Présentation",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cur i láthair"
+      },
+      "ha": {
+        "value": "Gabatarwa"
+      },
+      "he": {
+        "value": "מצגת",
+        "romanization": "matseget"
+      },
+      "hi": {
+        "value": "प्रस्तुति",
+        "romanization": "prastuti"
+      },
+      "hu": {
+        "value": "Prezentáció"
+      },
+      "hr": {
+        "value": "Prezentacija"
+      },
+      "id": {
+        "value": "Presentasi"
+      },
+      "is": {
+        "value": "Kynning"
+      },
+      "it": {
+        "value": "Presentazione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "プレゼンテーション",
+        "hiragana": "ぷれぜんてーしょん",
+        "katakana": "プレゼンテーション",
+        "romanization": "purezentēshon"
+      },
+      "ko": {
+        "value": "발표",
+        "romanization": "balpyo"
+      },
+      "lt": {
+        "value": "Pristatymas"
+      },
+      "lv": {
+        "value": "Prezentācija"
+      },
+      "mn": {
+        "value": "Танилцуулга",
+        "romanization": "Taniltsuulga"
+      },
+      "ms": {
+        "value": "Pembentangan"
+      },
+      "nb": {
+        "value": "Presentasjon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Presentatie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Prezentacja"
+      },
+      "pt-BR": {
+        "value": "Apresentação",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Apresentação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Prezentare"
+      },
+      "ru": {
+        "value": "Презентация",
+        "romanization": "Prezentatsiya"
+      },
+      "sk": {
+        "value": "Prezentácia"
+      },
+      "sl": {
+        "value": "Predstavitev"
+      },
+      "sq": {
+        "value": "Prezantim"
+      },
+      "sv": {
+        "value": "Presentation",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Uwasilishaji"
+      },
+      "th": {
+        "value": "การนำเสนอ",
+        "romanization": "kan nam sanoe"
+      },
+      "tr": {
+        "value": "Sunum"
+      },
+      "uk": {
+        "value": "Презентація",
+        "romanization": "Prezentatsiya"
+      },
+      "ur": {
+        "value": "پریزینٹیشن",
+        "romanization": "prezenṭeshan"
+      },
+      "uz": {
+        "value": "Taqdimot"
+      },
+      "vi": {
+        "value": "Bài thuyết trình"
+      },
+      "zh": {
+        "value": "演讲",
+        "romanization": "yǎnjiǎng"
+      }
+    },
+    "department": {
+      "ar": {
+        "value": "قسم",
+        "romanization": "qism"
+      },
+      "az": {
+        "value": "Şöbə"
+      },
+      "be": {
+        "value": "Аддзел"
+      },
+      "bg": {
+        "value": "Отдел",
+        "romanization": "Otdel"
+      },
+      "bn": {
+        "value": "বিভাগ",
+        "romanization": "bibhag"
+      },
+      "ca": {
+        "value": "Departament",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Oddělení"
+      },
+      "da": {
+        "value": "Afdeling",
+        "article": "en"
+      },
+      "de": {
+        "value": "Abteilung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τμήμα",
+        "article": "το",
+        "romanization": "Tmima"
+      },
+      "en": {
+        "value": "Department"
+      },
+      "es": {
+        "value": "Departamento",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بخش",
+        "romanization": "bakhsh"
+      },
+      "fi": {
+        "value": "Osasto"
+      },
+      "fil": {
+        "value": "Departamento"
+      },
+      "fr": {
+        "value": "Service",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Roinn"
+      },
+      "ha": {
+        "value": "Sashe"
+      },
+      "he": {
+        "value": "מחלקה",
+        "romanization": "makhlaka"
+      },
+      "hi": {
+        "value": "विभाग",
+        "romanization": "vibhāg"
+      },
+      "hu": {
+        "value": "Osztály"
+      },
+      "hr": {
+        "value": "Odjel"
+      },
+      "id": {
+        "value": "Bagian"
+      },
+      "is": {
+        "value": "Deild"
+      },
+      "it": {
+        "value": "Reparto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "部署",
+        "hiragana": "ぶしょ",
+        "katakana": "ブショ",
+        "kanji": "部署",
+        "romanization": "busho"
+      },
+      "ko": {
+        "value": "부서",
+        "romanization": "buseo"
+      },
+      "lt": {
+        "value": "Skyrius"
+      },
+      "lv": {
+        "value": "Nodaļa"
+      },
+      "mn": {
+        "value": "Хэлтэс",
+        "romanization": "Kheltes"
+      },
+      "ms": {
+        "value": "Jabatan"
+      },
+      "nb": {
+        "value": "Avdeling",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Afdeling",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Dział"
+      },
+      "pt-BR": {
+        "value": "Departamento",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Departamento",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Departament"
+      },
+      "ru": {
+        "value": "Отдел",
+        "romanization": "Otdel"
+      },
+      "sk": {
+        "value": "Oddelenie"
+      },
+      "sl": {
+        "value": "Oddelek"
+      },
+      "sq": {
+        "value": "Departament"
+      },
+      "sv": {
+        "value": "Avdelning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Idara"
+      },
+      "th": {
+        "value": "แผนก",
+        "romanization": "phanaek"
+      },
+      "tr": {
+        "value": "Departman"
+      },
+      "uk": {
+        "value": "Відділ",
+        "romanization": "Viddil"
+      },
+      "ur": {
+        "value": "محکمہ",
+        "romanization": "mahkamā"
+      },
+      "uz": {
+        "value": "Bo‘lim"
+      },
+      "vi": {
+        "value": "Phòng ban"
+      },
+      "zh": {
+        "value": "部门",
+        "romanization": "bùmén"
+      }
+    },
+    "branch": {
+      "ar": {
+        "value": "فرع",
+        "romanization": "far'"
+      },
+      "az": {
+        "value": "Filial"
+      },
+      "be": {
+        "value": "Філіял"
+      },
+      "bg": {
+        "value": "Клон",
+        "romanization": "Klon"
+      },
+      "bn": {
+        "value": "শাখা",
+        "romanization": "shakha"
+      },
+      "ca": {
+        "value": "Sucursal",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Pobočka"
+      },
+      "da": {
+        "value": "Filial",
+        "article": "en"
+      },
+      "de": {
+        "value": "Filiale",
+        "article": "die"
+      },
+      "el": {
+        "value": "Υποκατάστημα",
+        "article": "το",
+        "romanization": "Ypokatastima"
+      },
+      "en": {
+        "value": "Branch"
+      },
+      "es": {
+        "value": "Sucursal",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شعبه",
+        "romanization": "sho'beh"
+      },
+      "fi": {
+        "value": "Sivukonttori"
+      },
+      "fil": {
+        "value": "Sangay"
+      },
+      "fr": {
+        "value": "Succursale",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Brainse"
+      },
+      "ha": {
+        "value": "Reshe"
+      },
+      "he": {
+        "value": "סניף",
+        "romanization": "snif"
+      },
+      "hi": {
+        "value": "शाखा",
+        "romanization": "shākhā"
+      },
+      "hu": {
+        "value": "Fióktelep"
+      },
+      "hr": {
+        "value": "Podružnica"
+      },
+      "id": {
+        "value": "Cabang"
+      },
+      "is": {
+        "value": "Útibú"
+      },
+      "it": {
+        "value": "Filiale",
+        "article": "la"
+      },
+      "ja": {
+        "value": "支店",
+        "hiragana": "してん",
+        "katakana": "シテン",
+        "kanji": "支店",
+        "romanization": "shiten"
+      },
+      "ko": {
+        "value": "지점",
+        "romanization": "jijeom"
+      },
+      "lt": {
+        "value": "Filialas"
+      },
+      "lv": {
+        "value": "Filiāle"
+      },
+      "mn": {
+        "value": "Салбар",
+        "romanization": "Salbar"
+      },
+      "ms": {
+        "value": "Cawangan"
+      },
+      "nb": {
+        "value": "Filial",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Filiaal",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Oddział"
+      },
+      "pt-BR": {
+        "value": "Filial",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Filial",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sucursală"
+      },
+      "ru": {
+        "value": "Отделение",
+        "romanization": "Otdeleniye"
+      },
+      "sk": {
+        "value": "Pobočka"
+      },
+      "sl": {
+        "value": "Podružnica"
+      },
+      "sq": {
+        "value": "Degë"
+      },
+      "sv": {
+        "value": "Filial",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tawi"
+      },
+      "th": {
+        "value": "สาขา",
+        "romanization": "sakha"
+      },
+      "tr": {
+        "value": "Şube"
+      },
+      "uk": {
+        "value": "Відділення",
+        "romanization": "Viddilennya"
+      },
+      "ur": {
+        "value": "شاخ",
+        "romanization": "shākh"
+      },
+      "uz": {
+        "value": "Filial"
+      },
+      "vi": {
+        "value": "Chi nhánh"
+      },
+      "zh": {
+        "value": "分公司",
+        "romanization": "fēngōngsī"
+      }
+    },
+    "head_office": {
+      "ar": {
+        "value": "مقر رئيسي",
+        "romanization": "maqarr ra'isi"
+      },
+      "az": {
+        "value": "Baş ofis"
+      },
+      "be": {
+        "value": "Галоўны офіс"
+      },
+      "bg": {
+        "value": "Централен офис",
+        "romanization": "Tsentralen ofis"
+      },
+      "bn": {
+        "value": "মূল অফিস",
+        "romanization": "mul ophis"
+      },
+      "ca": {
+        "value": "Seu central",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Ústředí"
+      },
+      "da": {
+        "value": "Hovedkontor",
+        "article": "et"
+      },
+      "de": {
+        "value": "Zentrale",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κεντρικά γραφεία",
+        "article": "τα",
+        "romanization": "Kendrika grafeia"
+      },
+      "en": {
+        "value": "Head office"
+      },
+      "es": {
+        "value": "Oficina central",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دفتر مرکزی",
+        "romanization": "daftar-e markazi"
+      },
+      "fi": {
+        "value": "Pääkonttori"
+      },
+      "fil": {
+        "value": "Punong tanggapan"
+      },
+      "fr": {
+        "value": "Siège social",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ceannoifig"
+      },
+      "ha": {
+        "value": "Babban ofis"
+      },
+      "he": {
+        "value": "מטה",
+        "romanization": "mate"
+      },
+      "hi": {
+        "value": "मुख्य कार्यालय",
+        "romanization": "mukhya kāryālay"
+      },
+      "hu": {
+        "value": "Központi iroda"
+      },
+      "hr": {
+        "value": "Glavni ured"
+      },
+      "id": {
+        "value": "Kantor pusat"
+      },
+      "is": {
+        "value": "Höfuðstöðvar"
+      },
+      "it": {
+        "value": "Sede centrale",
+        "article": "la"
+      },
+      "ja": {
+        "value": "本社",
+        "hiragana": "ほんしゃ",
+        "katakana": "ホンシャ",
+        "kanji": "本社",
+        "romanization": "honsha"
+      },
+      "ko": {
+        "value": "본사",
+        "romanization": "bonsa"
+      },
+      "lt": {
+        "value": "Pagrindinė būstinė"
+      },
+      "lv": {
+        "value": "Galvenais birojs"
+      },
+      "mn": {
+        "value": "Төв оффис",
+        "romanization": "Töv offis"
+      },
+      "ms": {
+        "value": "Ibu pejabat"
+      },
+      "nb": {
+        "value": "Hovedkontor",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Hoofdkantoor",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Centrala"
+      },
+      "pt-BR": {
+        "value": "Matriz",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Sede",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sediu central"
+      },
+      "ru": {
+        "value": "Головной офис",
+        "romanization": "Golovnoy ofis"
+      },
+      "sk": {
+        "value": "Ústredie"
+      },
+      "sl": {
+        "value": "Sedež podjetja"
+      },
+      "sq": {
+        "value": "Zyrë qendrore"
+      },
+      "sv": {
+        "value": "Huvudkontor",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Makao makuu"
+      },
+      "th": {
+        "value": "สำนักงานใหญ่",
+        "romanization": "samnakngan yai"
+      },
+      "tr": {
+        "value": "Şirket merkezi"
+      },
+      "uk": {
+        "value": "Головний офіс",
+        "romanization": "Holovnyy ofis"
+      },
+      "ur": {
+        "value": "ہیڈ آفس",
+        "romanization": "heḍ āfis"
+      },
+      "uz": {
+        "value": "Bosh ofis"
+      },
+      "vi": {
+        "value": "Trụ sở chính"
+      },
+      "zh": {
+        "value": "总公司",
+        "romanization": "zǒnggōngsī"
+      }
+    },
+    "minimum_wage": {
+      "ar": {
+        "value": "حد أدنى للأجور",
+        "romanization": "hadd adna lil-ujur"
+      },
+      "az": {
+        "value": "Minimum əmək haqqı"
+      },
+      "be": {
+        "value": "Мінімальны заробак"
+      },
+      "bg": {
+        "value": "Минимална заплата",
+        "romanization": "Minimalna zaplata"
+      },
+      "bn": {
+        "value": "ন্যূনতম বেতন",
+        "romanization": "nunotom beton"
+      },
+      "ca": {
+        "value": "Salari mínim",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Minimální mzda"
+      },
+      "da": {
+        "value": "Mindsteløn",
+        "article": "en"
+      },
+      "de": {
+        "value": "Mindestlohn",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κατώτατος μισθός",
+        "article": "ο",
+        "romanization": "Katotatos misthos"
+      },
+      "en": {
+        "value": "Minimum wage"
+      },
+      "es": {
+        "value": "Salario mínimo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "حداقل دستمزد",
+        "romanization": "hadd-e aghal-e dastmozd"
+      },
+      "fi": {
+        "value": "Minimipalkka"
+      },
+      "fil": {
+        "value": "Pinakamababang sahod"
+      },
+      "fr": {
+        "value": "Salaire minimum",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Íosphá"
+      },
+      "ha": {
+        "value": "Mafi ƙarancin albashi"
+      },
+      "he": {
+        "value": "שכר מינימום",
+        "romanization": "skhar minimum"
+      },
+      "hi": {
+        "value": "न्यूनतम मज़दूरी",
+        "romanization": "nyūntam mazdūrī"
+      },
+      "hu": {
+        "value": "Minimálbér"
+      },
+      "hr": {
+        "value": "Minimalna plaća"
+      },
+      "id": {
+        "value": "Upah minimum"
+      },
+      "is": {
+        "value": "Lágmarkslaun"
+      },
+      "it": {
+        "value": "Salario minimo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "最低賃金",
+        "hiragana": "さいていちんぎん",
+        "katakana": "サイテイチンギン",
+        "kanji": "最低賃金",
+        "romanization": "saiteichingin"
+      },
+      "ko": {
+        "value": "최저 임금",
+        "romanization": "choejeo imgeum"
+      },
+      "lt": {
+        "value": "Minimalus atlyginimas"
+      },
+      "lv": {
+        "value": "Minimālā alga"
+      },
+      "mn": {
+        "value": "Хөдөлмөрийн хөлсний доод хэмжээ",
+        "romanization": "Khödölmöriyn khölsniy dood khemjee"
+      },
+      "ms": {
+        "value": "Gaji minimum"
+      },
+      "nb": {
+        "value": "Minstelønn",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Minimumloon",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Płaca minimalna"
+      },
+      "pt-BR": {
+        "value": "Salário mínimo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Salário mínimo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Salariu minim"
+      },
+      "ru": {
+        "value": "Минимальная зарплата",
+        "romanization": "Minimalnaya zarplata"
+      },
+      "sk": {
+        "value": "Minimálna mzda"
+      },
+      "sl": {
+        "value": "Minimalna plača"
+      },
+      "sq": {
+        "value": "Paga minimale"
+      },
+      "sv": {
+        "value": "Minimilön",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mshahara wa chini"
+      },
+      "th": {
+        "value": "ค่าจ้างขั้นต่ำ",
+        "romanization": "kha chang khan tam"
+      },
+      "tr": {
+        "value": "Asgari ücret"
+      },
+      "uk": {
+        "value": "Мінімальна зарплата",
+        "romanization": "Minimalna zarplata"
+      },
+      "ur": {
+        "value": "کم سے کم تنخواہ",
+        "romanization": "kam se kam tankhwāh"
+      },
+      "uz": {
+        "value": "Minimal ish haqi"
+      },
+      "vi": {
+        "value": "Lương tối thiểu"
+      },
+      "zh": {
+        "value": "最低工资",
+        "romanization": "zuìdī gōngzī"
+      }
+    },
+    "entrepreneur": {
+      "ar": {
+        "value": "رائد أعمال",
+        "romanization": "ra'id a'mal"
+      },
+      "az": {
+        "value": "Sahibkar"
+      },
+      "be": {
+        "value": "Прадпрымальнік"
+      },
+      "bg": {
+        "value": "Предприемач",
+        "romanization": "Predpriemach"
+      },
+      "bn": {
+        "value": "উদ্যোক্তা",
+        "romanization": "uddokta"
+      },
+      "ca": {
+        "value": "Emprenedor",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Podnikatel"
+      },
+      "da": {
+        "value": "Iværksætter",
+        "article": "en"
+      },
+      "de": {
+        "value": "Unternehmer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Επιχειρηματίας",
+        "article": "ο",
+        "romanization": "Epicheirimatias"
+      },
+      "en": {
+        "value": "Entrepreneur"
+      },
+      "es": {
+        "value": "Emprendedor",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کارآفرین",
+        "romanization": "karafarin"
+      },
+      "fi": {
+        "value": "Yrittäjä"
+      },
+      "fil": {
+        "value": "Negosyante"
+      },
+      "fr": {
+        "value": "Entrepreneur",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Fiontraí"
+      },
+      "ha": {
+        "value": "Mai kasuwanci"
+      },
+      "he": {
+        "value": "יזם",
+        "romanization": "yazam"
+      },
+      "hi": {
+        "value": "उद्यमी",
+        "romanization": "udyamī"
+      },
+      "hu": {
+        "value": "Vállalkozó"
+      },
+      "hr": {
+        "value": "Poduzetnik"
+      },
+      "id": {
+        "value": "Pengusaha"
+      },
+      "is": {
+        "value": "Frumkvöðull"
+      },
+      "it": {
+        "value": "Imprenditore",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "起業家",
+        "hiragana": "きぎょうか",
+        "katakana": "キギョウカ",
+        "kanji": "起業家",
+        "romanization": "kigyōka"
+      },
+      "ko": {
+        "value": "기업가",
+        "romanization": "gieopga"
+      },
+      "lt": {
+        "value": "Verslininkas"
+      },
+      "lv": {
+        "value": "Uzņēmējs"
+      },
+      "mn": {
+        "value": "Бизнес эрхлэгч",
+        "romanization": "Biznes erkhlegch"
+      },
+      "ms": {
+        "value": "Usahawan"
+      },
+      "nb": {
+        "value": "Entreprenør",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Ondernemer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przedsiębiorca"
+      },
+      "pt-BR": {
+        "value": "Empreendedor",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Empreendedor",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Antreprenor"
+      },
+      "ru": {
+        "value": "Предприниматель",
+        "romanization": "Predprinimatel"
+      },
+      "sk": {
+        "value": "Podnikateľ"
+      },
+      "sl": {
+        "value": "Podjetnik"
+      },
+      "sq": {
+        "value": "Sipërmarrës"
+      },
+      "sv": {
+        "value": "Entreprenör",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mjasiriamali"
+      },
+      "th": {
+        "value": "ผู้ประกอบการ",
+        "romanization": "phu prakop kan"
+      },
+      "tr": {
+        "value": "Girişimci"
+      },
+      "uk": {
+        "value": "Підприємець",
+        "romanization": "Pidpryyemets"
+      },
+      "ur": {
+        "value": "کاروباری",
+        "romanization": "kārobārī"
+      },
+      "uz": {
+        "value": "Tadbirkor"
+      },
+      "vi": {
+        "value": "Doanh nhân"
+      },
+      "zh": {
+        "value": "企业家",
+        "romanization": "qǐyèjiā"
+      }
+    }
+  }
+}

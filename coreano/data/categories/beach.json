@@ -1,0 +1,3641 @@
+{
+  "default": {
+    "sunscreen": {
+      "with_image": true,
+      "ar": {
+        "value": "واقي شمس",
+        "romanization": "waqi shams"
+      },
+      "az": {
+        "value": "Günəş kremi"
+      },
+      "be": {
+        "value": "Сонцаахоўны крэм"
+      },
+      "bg": {
+        "value": "Слънцезащитен крем",
+        "romanization": "Slantsezashtiten krem"
+      },
+      "bn": {
+        "value": "সানস্ক্রিন",
+        "romanization": "sanskrin"
+      },
+      "ca": {
+        "value": "Protector solar",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Opalovací krém"
+      },
+      "da": {
+        "value": "Solcreme",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sonnencreme",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αντηλιακό",
+        "article": "το",
+        "romanization": "Andiliako"
+      },
+      "en": {
+        "value": "Sunscreen"
+      },
+      "es": {
+        "value": "Protector solar",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کرم ضدآفتاب",
+        "romanization": "kerem-e zed-e aftab"
+      },
+      "fi": {
+        "value": "Aurinkovoide"
+      },
+      "fil": {
+        "value": "Sunblock"
+      },
+      "fr": {
+        "value": "Crème solaire",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Uachtar gréine"
+      },
+      "ha": {
+        "value": "Man kariyar rana"
+      },
+      "he": {
+        "value": "קרם הגנה",
+        "romanization": "krem hagana"
+      },
+      "hi": {
+        "value": "सनस्क्रीन",
+        "romanization": "sanaskrīn"
+      },
+      "hu": {
+        "value": "Naptej"
+      },
+      "hr": {
+        "value": "Krema za sunčanje"
+      },
+      "id": {
+        "value": "Tabir surya"
+      },
+      "is": {
+        "value": "Sólarvörn"
+      },
+      "it": {
+        "value": "Crema solare",
+        "article": "la"
+      },
+      "ja": {
+        "value": "日焼け止め",
+        "hiragana": "ひやけどめ",
+        "katakana": "ヒヤケドメ",
+        "kanji": "日焼け止め",
+        "romanization": "hiyakedome"
+      },
+      "ko": {
+        "value": "선크림",
+        "romanization": "seonkeurim"
+      },
+      "lt": {
+        "value": "Apsauginis kremas nuo saulės"
+      },
+      "lv": {
+        "value": "Saules aizsargkrēms"
+      },
+      "mn": {
+        "value": "Нарнаас хамгаалах тос",
+        "romanization": "Narnaas khamgaalakh tos"
+      },
+      "ms": {
+        "value": "Pelindung matahari"
+      },
+      "nb": {
+        "value": "Solkrem",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Zonnebrandcrème",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Krem przeciwsłoneczny"
+      },
+      "pt-BR": {
+        "value": "Protetor solar",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Protetor solar",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cremă de protecție solară"
+      },
+      "ru": {
+        "value": "Солнцезащитный крем",
+        "romanization": "Solntsezashchitnyy krem"
+      },
+      "sk": {
+        "value": "Opaľovací krém"
+      },
+      "sl": {
+        "value": "Krema za sončenje"
+      },
+      "sq": {
+        "value": "Krem kundër diellit"
+      },
+      "sv": {
+        "value": "Solkräm",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kinga ya jua"
+      },
+      "th": {
+        "value": "ครีมกันแดด",
+        "romanization": "khrim kan daet"
+      },
+      "tr": {
+        "value": "Güneş kremi"
+      },
+      "uk": {
+        "value": "Сонцезахисний крем",
+        "romanization": "Sontsezakhysnyy krem"
+      },
+      "ur": {
+        "value": "سن اسکرین",
+        "romanization": "san iskrīn"
+      },
+      "uz": {
+        "value": "Quyoshdan himoya kremi"
+      },
+      "vi": {
+        "value": "Kem chống nắng"
+      },
+      "zh": {
+        "value": "防晒霜",
+        "romanization": "fángshàishuāng"
+      }
+    },
+    "sunglasses": {
+      "with_image": true,
+      "ar": {
+        "value": "نظارات شمسية",
+        "romanization": "nazzarat shamsiya"
+      },
+      "az": {
+        "value": "Günəş eynəyi"
+      },
+      "be": {
+        "value": "Сонцаахоўныя акуляры"
+      },
+      "bg": {
+        "value": "Слънчеви очила",
+        "romanization": "Slanchevi ochila"
+      },
+      "bn": {
+        "value": "সানগ্লাস",
+        "romanization": "sanglas"
+      },
+      "ca": {
+        "value": "Ulleres de sol",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Sluneční brýle"
+      },
+      "da": {
+        "value": "Solbriller"
+      },
+      "de": {
+        "value": "Sonnenbrille",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γυαλιά ηλίου",
+        "article": "τα",
+        "romanization": "Gyalia iliou"
+      },
+      "en": {
+        "value": "Sunglasses"
+      },
+      "es": {
+        "value": "Gafas de sol",
+        "article": "las"
+      },
+      "fa": {
+        "value": "عینک آفتابی",
+        "romanization": "eynak-e aftabi"
+      },
+      "fi": {
+        "value": "Aurinkolasit"
+      },
+      "fil": {
+        "value": "Shades"
+      },
+      "fr": {
+        "value": "Lunettes de soleil",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Spéaclaí gréine"
+      },
+      "ha": {
+        "value": "Gilashin rana"
+      },
+      "he": {
+        "value": "משקפי שמש",
+        "romanization": "mishkefei shemesh"
+      },
+      "hi": {
+        "value": "धूप का चश्मा",
+        "romanization": "dhūp kā chashmā"
+      },
+      "hu": {
+        "value": "Napszemüveg"
+      },
+      "hr": {
+        "value": "Sunčane naočale"
+      },
+      "id": {
+        "value": "Kacamata hitam"
+      },
+      "is": {
+        "value": "Sólgleraugu"
+      },
+      "it": {
+        "value": "Occhiali da sole",
+        "article": "gli"
+      },
+      "ja": {
+        "value": "サングラス",
+        "hiragana": "さんぐらす",
+        "katakana": "サングラス",
+        "romanization": "sangurasu"
+      },
+      "ko": {
+        "value": "선글라스",
+        "romanization": "seongeullaseu"
+      },
+      "lt": {
+        "value": "Akiniai nuo saulės"
+      },
+      "lv": {
+        "value": "Saulesbrilles"
+      },
+      "mn": {
+        "value": "Нарны шил",
+        "romanization": "Narny shil"
+      },
+      "ms": {
+        "value": "Cermin mata hitam"
+      },
+      "nb": {
+        "value": "Solbriller"
+      },
+      "nl": {
+        "value": "Zonnebril",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Okulary przeciwsłoneczne"
+      },
+      "pt-BR": {
+        "value": "Óculos de sol",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Óculos de sol",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Ochelari de soare"
+      },
+      "ru": {
+        "value": "Солнечные очки",
+        "romanization": "Solnechnyye ochki"
+      },
+      "sk": {
+        "value": "Slnečné okuliare"
+      },
+      "sl": {
+        "value": "Sončna očala"
+      },
+      "sq": {
+        "value": "Syze dielli"
+      },
+      "sv": {
+        "value": "Solglasögon"
+      },
+      "sw": {
+        "value": "Miwani ya jua"
+      },
+      "th": {
+        "value": "แว่นกันแดด",
+        "romanization": "waen kan daet"
+      },
+      "tr": {
+        "value": "Güneş gözlüğü"
+      },
+      "uk": {
+        "value": "Сонцезахисні окуляри",
+        "romanization": "Sontsezakhysni okulyary"
+      },
+      "ur": {
+        "value": "دھوپ کے چشمے",
+        "romanization": "dhūp ke chashme"
+      },
+      "uz": {
+        "value": "Quyosh ko‘zoynagi"
+      },
+      "vi": {
+        "value": "Kính râm"
+      },
+      "zh": {
+        "value": "太阳镜",
+        "romanization": "tàiyángjìng"
+      }
+    },
+    "beach_towel": {
+      "with_image": true,
+      "ar": {
+        "value": "منشفة الشاطئ",
+        "romanization": "manshafat ash-shati'"
+      },
+      "az": {
+        "value": "Çimərlik dəsmalı"
+      },
+      "be": {
+        "value": "Пляжны ручнік"
+      },
+      "bg": {
+        "value": "Плажна кърпа",
+        "romanization": "Plazhna karpa"
+      },
+      "bn": {
+        "value": "বিচ তোয়ালে",
+        "romanization": "bich toyale"
+      },
+      "ca": {
+        "value": "Tovallola de platja",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Plážový ručník"
+      },
+      "da": {
+        "value": "Strandhåndklæde",
+        "article": "et"
+      },
+      "de": {
+        "value": "Strandtuch",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πετσέτα παραλίας",
+        "article": "η",
+        "romanization": "Petseta paralias"
+      },
+      "en": {
+        "value": "Beach towel"
+      },
+      "es": {
+        "value": "Toalla de playa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "حوله ساحلی",
+        "romanization": "holeh-ye saheli"
+      },
+      "fi": {
+        "value": "Rantapyyhe"
+      },
+      "fil": {
+        "value": "Tuwalyang pang-beach"
+      },
+      "fr": {
+        "value": "Serviette de plage",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Tuáille trá"
+      },
+      "ha": {
+        "value": "Tawul ɗin bakin teku"
+      },
+      "he": {
+        "value": "מגבת חוף",
+        "romanization": "magevet khof"
+      },
+      "hi": {
+        "value": "समुद्र तट का तौलिया",
+        "romanization": "samudra taṭ kā tauliyā"
+      },
+      "hu": {
+        "value": "Strandtörölköző"
+      },
+      "hr": {
+        "value": "Ručnik za plažu"
+      },
+      "id": {
+        "value": "Handuk pantai"
+      },
+      "is": {
+        "value": "Strandhandklæði"
+      },
+      "it": {
+        "value": "Telo mare",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ビーチタオル",
+        "hiragana": "びーちたおる",
+        "katakana": "ビーチタオル",
+        "romanization": "bīchitaoru"
+      },
+      "ko": {
+        "value": "비치 타월",
+        "romanization": "bichi tawol"
+      },
+      "lt": {
+        "value": "Paplūdimio rankšluostis"
+      },
+      "lv": {
+        "value": "Pludmales dvielis"
+      },
+      "mn": {
+        "value": "Далайн эргийн алчуур",
+        "romanization": "Dalayn ergiyn alchuur"
+      },
+      "ms": {
+        "value": "Tuala pantai"
+      },
+      "nb": {
+        "value": "Strandhåndkle",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Strandlaken",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Ręcznik plażowy"
+      },
+      "pt-BR": {
+        "value": "Toalha de praia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Toalha de praia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Prosop de plajă"
+      },
+      "ru": {
+        "value": "Пляжное полотенце",
+        "romanization": "Plyazhnoye polotentse"
+      },
+      "sk": {
+        "value": "Plážový uterák"
+      },
+      "sl": {
+        "value": "Brisača za plažo"
+      },
+      "sq": {
+        "value": "Peshqir plazhi"
+      },
+      "sv": {
+        "value": "Strandhandduk",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Taulo la ufukweni"
+      },
+      "th": {
+        "value": "ผ้าปูชายหาด",
+        "romanization": "pha pu chai hat"
+      },
+      "tr": {
+        "value": "Plaj havlusu"
+      },
+      "uk": {
+        "value": "Пляжний рушник",
+        "romanization": "Plyazhnyy rushnyk"
+      },
+      "ur": {
+        "value": "بیچ تولیہ",
+        "romanization": "bīch tauliyā"
+      },
+      "uz": {
+        "value": "Plyaj sochiq"
+      },
+      "vi": {
+        "value": "Khăn tắm biển"
+      },
+      "zh": {
+        "value": "沙滩巾",
+        "romanization": "shātān jīn"
+      }
+    },
+    "beach_umbrella": {
+      "with_image": true,
+      "ar": {
+        "value": "مظلة",
+        "romanization": "mizalla"
+      },
+      "az": {
+        "value": "Günəş çətiri"
+      },
+      "be": {
+        "value": "Пляжны парасон"
+      },
+      "bg": {
+        "value": "Плажен чадър",
+        "romanization": "Plazhen chadar"
+      },
+      "bn": {
+        "value": "বিচ ছাতা",
+        "romanization": "bich chhata"
+      },
+      "ca": {
+        "value": "Para-sol de platja",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Plážový slunečník"
+      },
+      "da": {
+        "value": "Strandparasol",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sonnenschirm",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ομπρέλα παραλίας",
+        "article": "η",
+        "romanization": "Ombrela paralias"
+      },
+      "en": {
+        "value": "Beach umbrella"
+      },
+      "es": {
+        "value": "Sombrilla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "چتر ساحلی",
+        "romanization": "chatr-e saheli"
+      },
+      "fi": {
+        "value": "Aurinkovarjo"
+      },
+      "fil": {
+        "value": "Payong pang-beach"
+      },
+      "fr": {
+        "value": "Parasol",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Scáth trá"
+      },
+      "ha": {
+        "value": "Laima"
+      },
+      "he": {
+        "value": "שמשייה",
+        "romanization": "shimshiya"
+      },
+      "hi": {
+        "value": "बीच छाता",
+        "romanization": "bīch chhātā"
+      },
+      "hu": {
+        "value": "Strandernyő"
+      },
+      "hr": {
+        "value": "Suncobran"
+      },
+      "id": {
+        "value": "Payung pantai"
+      },
+      "is": {
+        "value": "Sólhlíf"
+      },
+      "it": {
+        "value": "Ombrellone",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ビーチパラソル",
+        "hiragana": "びーちぱらそる",
+        "katakana": "ビーチパラソル",
+        "romanization": "bīchiparasoru"
+      },
+      "ko": {
+        "value": "비치 파라솔",
+        "romanization": "bichi parasol"
+      },
+      "lt": {
+        "value": "Paplūdimio skėtis"
+      },
+      "lv": {
+        "value": "Saulessargs"
+      },
+      "mn": {
+        "value": "Нарны шүхэр",
+        "romanization": "Narny shükher"
+      },
+      "ms": {
+        "value": "Payung pantai"
+      },
+      "nb": {
+        "value": "Parasoll",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Parasol",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Parasol plażowy"
+      },
+      "pt-BR": {
+        "value": "Guarda-sol",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Guarda-sol",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Umbrelă de plajă"
+      },
+      "ru": {
+        "value": "Пляжный зонт",
+        "romanization": "Plyazhnyy zont"
+      },
+      "sk": {
+        "value": "Plážový slnečník"
+      },
+      "sl": {
+        "value": "Senčnik"
+      },
+      "sq": {
+        "value": "Çadër plazhi"
+      },
+      "sv": {
+        "value": "Strandparasoll",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mwavuli wa ufukweni"
+      },
+      "th": {
+        "value": "ร่มชายหาด",
+        "romanization": "rom chai hat"
+      },
+      "tr": {
+        "value": "Plaj şemsiyesi"
+      },
+      "uk": {
+        "value": "Парасолька від сонця",
+        "romanization": "Parasolka vid sontsya"
+      },
+      "ur": {
+        "value": "بیچ چھتری",
+        "romanization": "bīch chhatrī"
+      },
+      "uz": {
+        "value": "Plyaj soyaboni"
+      },
+      "vi": {
+        "value": "Ô che nắng biển"
+      },
+      "zh": {
+        "value": "遮阳伞",
+        "romanization": "zhēyángsǎn"
+      }
+    },
+    "beach_chair": {
+      "with_image": true,
+      "ar": {
+        "value": "كرسي الشاطئ",
+        "romanization": "kursi ash-shati'"
+      },
+      "az": {
+        "value": "Çimərlik kreslosu"
+      },
+      "be": {
+        "value": "Пляжнае крэсла"
+      },
+      "bg": {
+        "value": "Плажен стол",
+        "romanization": "Plazhen stol"
+      },
+      "bn": {
+        "value": "বিচ চেয়ার",
+        "romanization": "bich cheyar"
+      },
+      "ca": {
+        "value": "Cadira de platja",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Plážové křeslo"
+      },
+      "da": {
+        "value": "Strandstol",
+        "article": "en"
+      },
+      "de": {
+        "value": "Liegestuhl",
+        "article": "der"
+      },
+      "el": {
+        "value": "Καρέκλα παραλίας",
+        "article": "η",
+        "romanization": "Karekla paralias"
+      },
+      "en": {
+        "value": "Beach chair"
+      },
+      "es": {
+        "value": "Silla de playa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "صندلی ساحلی",
+        "romanization": "sandali-ye saheli"
+      },
+      "fi": {
+        "value": "Rantatuoli"
+      },
+      "fil": {
+        "value": "Upuang pang-beach"
+      },
+      "fr": {
+        "value": "Chaise de plage",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cathaoir trá"
+      },
+      "ha": {
+        "value": "Kujera ta bakin teku"
+      },
+      "he": {
+        "value": "כיסא חוף",
+        "romanization": "kise khof"
+      },
+      "hi": {
+        "value": "बीच कुर्सी",
+        "romanization": "bīch kursī"
+      },
+      "hu": {
+        "value": "Strandszék"
+      },
+      "hr": {
+        "value": "Ležaljka"
+      },
+      "id": {
+        "value": "Kursi pantai"
+      },
+      "is": {
+        "value": "Strandstóll"
+      },
+      "it": {
+        "value": "Sedia a sdraio",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ビーチチェア",
+        "hiragana": "びーちちぇあ",
+        "katakana": "ビーチチェア",
+        "romanization": "bīchichea"
+      },
+      "ko": {
+        "value": "비치 체어",
+        "romanization": "bichi cheeo"
+      },
+      "lt": {
+        "value": "Paplūdimio kėdė"
+      },
+      "lv": {
+        "value": "Pludmales krēsls"
+      },
+      "mn": {
+        "value": "Далайн эргийн сандал",
+        "romanization": "Dalayn ergiyn sandal"
+      },
+      "ms": {
+        "value": "Kerusi pantai"
+      },
+      "nb": {
+        "value": "Strandstol",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Strandstoel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Leżak"
+      },
+      "pt-BR": {
+        "value": "Cadeira de praia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cadeira de praia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Șezlong"
+      },
+      "ru": {
+        "value": "Пляжный шезлонг",
+        "romanization": "Plyazhnyy shezlong"
+      },
+      "sk": {
+        "value": "Plážové kreslo"
+      },
+      "sl": {
+        "value": "Ležalnik"
+      },
+      "sq": {
+        "value": "Karrige plazhi"
+      },
+      "sv": {
+        "value": "Solstol",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiti cha ufukweni"
+      },
+      "th": {
+        "value": "เก้าอี้ชายหาด",
+        "romanization": "kao-i chai hat"
+      },
+      "tr": {
+        "value": "Plaj sandalyesi"
+      },
+      "uk": {
+        "value": "Пляжний шезлонг",
+        "romanization": "Plyazhnyy shezlonh"
+      },
+      "ur": {
+        "value": "بیچ چیئر",
+        "romanization": "bīch cheyar"
+      },
+      "uz": {
+        "value": "Plyaj stuli"
+      },
+      "vi": {
+        "value": "Ghế bãi biển"
+      },
+      "zh": {
+        "value": "沙滩椅",
+        "romanization": "shātānyǐ"
+      }
+    },
+    "beach_ball": {
+      "with_image": true,
+      "ar": {
+        "value": "كرة الشاطئ",
+        "romanization": "kurat ash-shati'"
+      },
+      "az": {
+        "value": "Çimərlik topu"
+      },
+      "be": {
+        "value": "Пляжны мяч"
+      },
+      "bg": {
+        "value": "Плажна топка",
+        "romanization": "Plazhna topka"
+      },
+      "bn": {
+        "value": "বিচ বল",
+        "romanization": "bich bol"
+      },
+      "ca": {
+        "value": "Pilota de platja",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Plážový míč"
+      },
+      "da": {
+        "value": "Badebold",
+        "article": "en"
+      },
+      "de": {
+        "value": "Wasserball",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μπάλα παραλίας",
+        "article": "η",
+        "romanization": "Bala paralias"
+      },
+      "en": {
+        "value": "Beach ball"
+      },
+      "es": {
+        "value": "Pelota de playa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "توپ ساحلی",
+        "romanization": "tup-e saheli"
+      },
+      "fi": {
+        "value": "Rantapallo"
+      },
+      "fil": {
+        "value": "Bolang pang-beach"
+      },
+      "fr": {
+        "value": "Ballon de plage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Liathróid trá"
+      },
+      "ha": {
+        "value": "Ƙwallon bakin teku"
+      },
+      "he": {
+        "value": "כדור חוף",
+        "romanization": "kadur khof"
+      },
+      "hi": {
+        "value": "बीच बॉल",
+        "romanization": "bīch bol"
+      },
+      "hu": {
+        "value": "Strandlabda"
+      },
+      "hr": {
+        "value": "Lopta za plažu"
+      },
+      "id": {
+        "value": "Bola pantai"
+      },
+      "is": {
+        "value": "Strandbolti"
+      },
+      "it": {
+        "value": "Pallone da spiaggia",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ビーチボール",
+        "hiragana": "びーちぼーる",
+        "katakana": "ビーチボール",
+        "romanization": "bīchibōru"
+      },
+      "ko": {
+        "value": "비치볼",
+        "romanization": "bichibol"
+      },
+      "lt": {
+        "value": "Paplūdimio kamuolys"
+      },
+      "lv": {
+        "value": "Pludmales bumba"
+      },
+      "mn": {
+        "value": "Далайн эргийн бөмбөг",
+        "romanization": "Dalayn ergiyn bömbög"
+      },
+      "ms": {
+        "value": "Bola pantai"
+      },
+      "nb": {
+        "value": "Badeball",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Strandbal",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Piłka plażowa"
+      },
+      "pt-BR": {
+        "value": "Bola de praia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bola de praia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Minge de plajă"
+      },
+      "ru": {
+        "value": "Пляжный мяч",
+        "romanization": "Plyazhnyy myach"
+      },
+      "sk": {
+        "value": "Plážová lopta"
+      },
+      "sl": {
+        "value": "Žoga za plažo"
+      },
+      "sq": {
+        "value": "Top plazhi"
+      },
+      "sv": {
+        "value": "Badboll",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mpira wa ufukweni"
+      },
+      "th": {
+        "value": "ลูกบอลชายหาด",
+        "romanization": "luk bon chai hat"
+      },
+      "tr": {
+        "value": "Plaj topu"
+      },
+      "uk": {
+        "value": "Пляжний м’яч",
+        "romanization": "Plyazhnyy myach"
+      },
+      "ur": {
+        "value": "بیچ بال",
+        "romanization": "bīch bāl"
+      },
+      "uz": {
+        "value": "Plyaj to‘pi"
+      },
+      "vi": {
+        "value": "Bóng bãi biển"
+      },
+      "zh": {
+        "value": "沙滩球",
+        "romanization": "shātān qiú"
+      }
+    },
+    "cooler": {
+      "with_image": true,
+      "ar": {
+        "value": "مبرد",
+        "romanization": "mubarrid"
+      },
+      "az": {
+        "value": "Soyuducu qutu"
+      },
+      "be": {
+        "value": "Сумка-халадзільнік"
+      },
+      "bg": {
+        "value": "Хладилна чанта",
+        "romanization": "Hladilna chanta"
+      },
+      "bn": {
+        "value": "কুলার",
+        "romanization": "kular"
+      },
+      "ca": {
+        "value": "Nevera portàtil",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Chladicí box"
+      },
+      "da": {
+        "value": "Køleboks",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kühlbox",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φορητό ψυγείο",
+        "article": "το",
+        "romanization": "Forito psygeio"
+      },
+      "en": {
+        "value": "Cooler"
+      },
+      "es": {
+        "value": "Nevera portátil",
+        "article": "la"
+      },
+      "fa": {
+        "value": "یخدان",
+        "romanization": "yakhdan"
+      },
+      "fi": {
+        "value": "Kylmälaukku"
+      },
+      "fil": {
+        "value": "Palamigan"
+      },
+      "fr": {
+        "value": "Glacière",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Fuaraitheoir"
+      },
+      "ha": {
+        "value": "Mai sanyaya"
+      },
+      "he": {
+        "value": "צידנית",
+        "romanization": "tsidanit"
+      },
+      "hi": {
+        "value": "आइस बॉक्स",
+        "romanization": "āis boks"
+      },
+      "hu": {
+        "value": "Hűtőtáska"
+      },
+      "hr": {
+        "value": "Prijenosni hladnjak"
+      },
+      "id": {
+        "value": "Kotak pendingin"
+      },
+      "is": {
+        "value": "Kælibox"
+      },
+      "it": {
+        "value": "Frigo portatile",
+        "article": "il"
+      },
+      "ja": {
+        "value": "クーラーボックス",
+        "hiragana": "くーらーぼっくす",
+        "katakana": "クーラーボックス",
+        "romanization": "kūrābokkusu"
+      },
+      "ko": {
+        "value": "아이스박스",
+        "romanization": "aiseubakseu"
+      },
+      "lt": {
+        "value": "Šaltkrepšis"
+      },
+      "lv": {
+        "value": "Aukstuma kaste"
+      },
+      "mn": {
+        "value": "Хөргөгч хайрцаг",
+        "romanization": "Khörgögch khayrtsag"
+      },
+      "ms": {
+        "value": "Bekas penyejuk"
+      },
+      "nb": {
+        "value": "Kjøleboks",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Koelbox",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lodówka turystyczna"
+      },
+      "pt-BR": {
+        "value": "Cooler",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Geleira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cutie frigorifică"
+      },
+      "ru": {
+        "value": "Сумка-холодильник",
+        "romanization": "Sumka-kholodilnik"
+      },
+      "sk": {
+        "value": "Chladiaci box"
+      },
+      "sl": {
+        "value": "Hladilna torba"
+      },
+      "sq": {
+        "value": "Kuti ftohëse"
+      },
+      "sv": {
+        "value": "Kylväska",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chombo cha baridi"
+      },
+      "th": {
+        "value": "ถังเก็บความเย็น",
+        "romanization": "thang kep khwam yen"
+      },
+      "tr": {
+        "value": "Buzluk"
+      },
+      "uk": {
+        "value": "Термосумка",
+        "romanization": "Termosumka"
+      },
+      "ur": {
+        "value": "کولر",
+        "romanization": "kūlar"
+      },
+      "uz": {
+        "value": "Sovutgich"
+      },
+      "vi": {
+        "value": "Thùng giữ lạnh"
+      },
+      "zh": {
+        "value": "保温箱",
+        "romanization": "bǎowēnxiāng"
+      }
+    },
+    "shell": {
+      "ar": {
+        "value": "صدفة",
+        "romanization": "sadafa"
+      },
+      "az": {
+        "value": "Dəniz qabığı"
+      },
+      "be": {
+        "value": "Ракавіна"
+      },
+      "bg": {
+        "value": "Раковина",
+        "romanization": "Rakovina"
+      },
+      "bn": {
+        "value": "ঝিনুক",
+        "romanization": "jhinuk"
+      },
+      "ca": {
+        "value": "Petxina",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Mušle"
+      },
+      "da": {
+        "value": "Muslingeskal",
+        "article": "en"
+      },
+      "de": {
+        "value": "Muschel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κοχύλι",
+        "article": "το",
+        "romanization": "Kochyli"
+      },
+      "en": {
+        "value": "Shell"
+      },
+      "es": {
+        "value": "Concha",
+        "article": "la"
+      },
+      "fa": {
+        "value": "صدف",
+        "romanization": "sadaf"
+      },
+      "fi": {
+        "value": "Simpukka"
+      },
+      "fil": {
+        "value": "Kabibe"
+      },
+      "fr": {
+        "value": "Coquillage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Sliogán"
+      },
+      "ha": {
+        "value": "Ƙwarya"
+      },
+      "he": {
+        "value": "קונכייה",
+        "romanization": "konkhiya"
+      },
+      "hi": {
+        "value": "सीपी",
+        "romanization": "sīpī"
+      },
+      "hu": {
+        "value": "Kagyló"
+      },
+      "hr": {
+        "value": "Školjka"
+      },
+      "id": {
+        "value": "Kerang"
+      },
+      "is": {
+        "value": "Skel"
+      },
+      "it": {
+        "value": "Conchiglia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "貝殻",
+        "hiragana": "かいがら",
+        "katakana": "カイガラ",
+        "kanji": "貝殻",
+        "romanization": "kaigara"
+      },
+      "ko": {
+        "value": "조개껍데기",
+        "romanization": "jogaekkeopdegi"
+      },
+      "lt": {
+        "value": "Kriauklė"
+      },
+      "lv": {
+        "value": "Gliemežvāks"
+      },
+      "mn": {
+        "value": "Дун",
+        "romanization": "Dun"
+      },
+      "ms": {
+        "value": "Kekerang"
+      },
+      "nb": {
+        "value": "Skjell",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Schelp",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Muszla"
+      },
+      "pt-BR": {
+        "value": "Concha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Concha",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Scoică"
+      },
+      "ru": {
+        "value": "Ракушка",
+        "romanization": "Rakushka"
+      },
+      "sk": {
+        "value": "Mušľa"
+      },
+      "sl": {
+        "value": "Školjka"
+      },
+      "sq": {
+        "value": "Guaskë"
+      },
+      "sv": {
+        "value": "Snäcka",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ganda"
+      },
+      "th": {
+        "value": "เปลือกหอย",
+        "romanization": "plueak hoi"
+      },
+      "tr": {
+        "value": "Deniz kabuğu"
+      },
+      "uk": {
+        "value": "Мушля",
+        "romanization": "Mushlya"
+      },
+      "ur": {
+        "value": "صدف",
+        "romanization": "sadaf"
+      },
+      "uz": {
+        "value": "Dengiz qobig‘i"
+      },
+      "vi": {
+        "value": "Vỏ sò"
+      },
+      "zh": {
+        "value": "贝壳",
+        "romanization": "bèiké"
+      }
+    },
+    "sandcastle": {
+      "with_image": true,
+      "ar": {
+        "value": "قلعة رمال",
+        "romanization": "qal'at rimal"
+      },
+      "az": {
+        "value": "Qum qalası"
+      },
+      "be": {
+        "value": "Пясочны замак"
+      },
+      "bg": {
+        "value": "Пясъчен замък",
+        "romanization": "Pyasachen zamak"
+      },
+      "bn": {
+        "value": "বালির দুর্গ",
+        "romanization": "balir durgo"
+      },
+      "ca": {
+        "value": "Castell de sorra",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Hrad z písku"
+      },
+      "da": {
+        "value": "Sandslot",
+        "article": "et"
+      },
+      "de": {
+        "value": "Sandburg",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κάστρο από άμμο",
+        "article": "το",
+        "romanization": "Kastro apo ammo"
+      },
+      "en": {
+        "value": "Sandcastle"
+      },
+      "es": {
+        "value": "Castillo de arena",
+        "article": "el"
+      },
+      "fa": {
+        "value": "قلعه شنی",
+        "romanization": "ghal'eh-ye sheni"
+      },
+      "fi": {
+        "value": "Hiekkalinna"
+      },
+      "fil": {
+        "value": "Kastilyong buhangin"
+      },
+      "fr": {
+        "value": "Château de sable",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Caisleán gainimh"
+      },
+      "ha": {
+        "value": "Gidan yashi"
+      },
+      "he": {
+        "value": "ארמון חול",
+        "romanization": "armon khol"
+      },
+      "hi": {
+        "value": "रेत का किला",
+        "romanization": "ret kā kilā"
+      },
+      "hu": {
+        "value": "Homokvár"
+      },
+      "hr": {
+        "value": "Dvorac od pijeska"
+      },
+      "id": {
+        "value": "Istana pasir"
+      },
+      "is": {
+        "value": "Sandkastali"
+      },
+      "it": {
+        "value": "Castello di sabbia",
+        "article": "il"
+      },
+      "ja": {
+        "value": "砂の城",
+        "hiragana": "すなのしろ",
+        "katakana": "スナノシロ",
+        "kanji": "砂の城",
+        "romanization": "suna no shiro"
+      },
+      "ko": {
+        "value": "모래성",
+        "romanization": "moraeseong"
+      },
+      "lt": {
+        "value": "Smėlio pilis"
+      },
+      "lv": {
+        "value": "Smilšu pils"
+      },
+      "mn": {
+        "value": "Элсэн цайз",
+        "romanization": "Elsen tsayz"
+      },
+      "ms": {
+        "value": "Istana pasir"
+      },
+      "nb": {
+        "value": "Sandslott",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Zandkasteel",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Zamek z piasku"
+      },
+      "pt-BR": {
+        "value": "Castelo de areia",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Castelo de areia",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Castel de nisip"
+      },
+      "ru": {
+        "value": "Замок из песка",
+        "romanization": "Zamok iz peska"
+      },
+      "sk": {
+        "value": "Hrad z piesku"
+      },
+      "sl": {
+        "value": "Grad iz peska"
+      },
+      "sq": {
+        "value": "Kështjellë rëre"
+      },
+      "sv": {
+        "value": "Sandslott",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Ngome ya mchanga"
+      },
+      "th": {
+        "value": "ปราสาททราย",
+        "romanization": "prasat sai"
+      },
+      "tr": {
+        "value": "Kumdan kale"
+      },
+      "uk": {
+        "value": "Замок з піску",
+        "romanization": "Zamok z pisku"
+      },
+      "ur": {
+        "value": "ریت کا قلعہ",
+        "romanization": "ret kā qila"
+      },
+      "uz": {
+        "value": "Qum qal’asi"
+      },
+      "vi": {
+        "value": "Lâu đài cát"
+      },
+      "zh": {
+        "value": "沙堡",
+        "romanization": "shābǎo"
+      }
+    },
+    "kite": {
+      "with_image": true,
+      "ar": {
+        "value": "طائرة ورقية",
+        "romanization": "ta'ira waraqiya"
+      },
+      "az": {
+        "value": "Çərpələng"
+      },
+      "be": {
+        "value": "Паветраны змей"
+      },
+      "bg": {
+        "value": "Хвърчило",
+        "romanization": "Hvarchilo"
+      },
+      "bn": {
+        "value": "ঘুড়ি",
+        "romanization": "ghuṛi"
+      },
+      "ca": {
+        "value": "Estel",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Drak"
+      },
+      "da": {
+        "value": "Drage",
+        "article": "en"
+      },
+      "de": {
+        "value": "Drachen",
+        "article": "der"
+      },
+      "el": {
+        "value": "Χαρταετός",
+        "article": "ο",
+        "romanization": "Chartaetos"
+      },
+      "en": {
+        "value": "Kite"
+      },
+      "es": {
+        "value": "Cometa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بادبادک",
+        "romanization": "badbadak"
+      },
+      "fi": {
+        "value": "Leija"
+      },
+      "fil": {
+        "value": "Saranggola"
+      },
+      "fr": {
+        "value": "Cerf-volant",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Eitleog"
+      },
+      "ha": {
+        "value": "Kiti"
+      },
+      "he": {
+        "value": "עפיפון",
+        "romanization": "afifon"
+      },
+      "hi": {
+        "value": "पतंग",
+        "romanization": "patang"
+      },
+      "hu": {
+        "value": "Papírsárkány"
+      },
+      "hr": {
+        "value": "Zmaj"
+      },
+      "id": {
+        "value": "Layang-layang"
+      },
+      "is": {
+        "value": "Flugdreki"
+      },
+      "it": {
+        "value": "Aquilone",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "凧",
+        "hiragana": "たこ",
+        "katakana": "タコ",
+        "kanji": "凧",
+        "romanization": "tako"
+      },
+      "ko": {
+        "value": "연",
+        "romanization": "yeon"
+      },
+      "lt": {
+        "value": "Aitvaras"
+      },
+      "lv": {
+        "value": "Pūķis"
+      },
+      "mn": {
+        "value": "Цаасан шувуу",
+        "romanization": "Tsaasan shuvuu"
+      },
+      "ms": {
+        "value": "Layang-layang"
+      },
+      "nb": {
+        "value": "Drage",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vlieger",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Latawiec"
+      },
+      "pt-BR": {
+        "value": "Pipa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Papagaio de papel",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Zmeu"
+      },
+      "ru": {
+        "value": "Воздушный змей",
+        "romanization": "Vozdushnyy zmey"
+      },
+      "sk": {
+        "value": "Šarkan"
+      },
+      "sl": {
+        "value": "Zmaj"
+      },
+      "sq": {
+        "value": "Balonë"
+      },
+      "sv": {
+        "value": "Drake",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kitepepeo"
+      },
+      "th": {
+        "value": "ว่าว",
+        "romanization": "wao"
+      },
+      "tr": {
+        "value": "Uçurtma"
+      },
+      "uk": {
+        "value": "Повітряний змій",
+        "romanization": "Povitryanyy zmiy"
+      },
+      "ur": {
+        "value": "پتنگ",
+        "romanization": "patang"
+      },
+      "uz": {
+        "value": "Uchurtma"
+      },
+      "vi": {
+        "value": "Diều"
+      },
+      "zh": {
+        "value": "风筝",
+        "romanization": "fēngzheng"
+      }
+    },
+    "frisbee": {
+      "ar": {
+        "value": "فريسبي",
+        "romanization": "frisbi"
+      },
+      "az": {
+        "value": "Frizbi"
+      },
+      "be": {
+        "value": "Лятаючая талерка"
+      },
+      "bg": {
+        "value": "Фризби",
+        "romanization": "Frizbi"
+      },
+      "bn": {
+        "value": "ফ্রিসবি",
+        "romanization": "phrisbi"
+      },
+      "ca": {
+        "value": "Frisbee",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Frisbee"
+      },
+      "da": {
+        "value": "Frisbee",
+        "article": "en"
+      },
+      "de": {
+        "value": "Frisbee",
+        "article": "das"
+      },
+      "el": {
+        "value": "Φρίσμπι",
+        "article": "το",
+        "romanization": "Frisbi"
+      },
+      "en": {
+        "value": "Frisbee"
+      },
+      "es": {
+        "value": "Frisbee",
+        "article": "el"
+      },
+      "fa": {
+        "value": "فریزبی",
+        "romanization": "frizbi"
+      },
+      "fi": {
+        "value": "Frisbee"
+      },
+      "fil": {
+        "value": "Frisbee"
+      },
+      "fr": {
+        "value": "Frisbee",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Friosbaí"
+      },
+      "ha": {
+        "value": "Frisbee"
+      },
+      "he": {
+        "value": "פריזבי",
+        "romanization": "frizbi"
+      },
+      "hi": {
+        "value": "फ़्रिस्बी",
+        "romanization": "frisbī"
+      },
+      "hu": {
+        "value": "Frizbi"
+      },
+      "hr": {
+        "value": "Frizbi"
+      },
+      "id": {
+        "value": "Frisbee"
+      },
+      "is": {
+        "value": "Svifdiskur"
+      },
+      "it": {
+        "value": "Frisbee",
+        "article": "il"
+      },
+      "ja": {
+        "value": "フリスビー",
+        "hiragana": "ふりすびー",
+        "katakana": "フリスビー",
+        "romanization": "furisubī"
+      },
+      "ko": {
+        "value": "프리스비",
+        "romanization": "peuriseubi"
+      },
+      "lt": {
+        "value": "Frizbis"
+      },
+      "lv": {
+        "value": "Frisbijs"
+      },
+      "mn": {
+        "value": "Фрисби",
+        "romanization": "Frisbi"
+      },
+      "ms": {
+        "value": "Frisbee"
+      },
+      "nb": {
+        "value": "Frisbee",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Frisbee",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Frisbee"
+      },
+      "pt-BR": {
+        "value": "Frisbee",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Frisbee",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Frisbee"
+      },
+      "ru": {
+        "value": "Фрисби",
+        "romanization": "Frisbi"
+      },
+      "sk": {
+        "value": "Frisbee"
+      },
+      "sl": {
+        "value": "Frizbi"
+      },
+      "sq": {
+        "value": "Frisbee"
+      },
+      "sv": {
+        "value": "Frisbee",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Frisbii"
+      },
+      "th": {
+        "value": "จานร่อน",
+        "romanization": "chan ron"
+      },
+      "tr": {
+        "value": "Frizbi"
+      },
+      "uk": {
+        "value": "Фрісбі",
+        "romanization": "Frisbi"
+      },
+      "ur": {
+        "value": "فرزبی",
+        "romanization": "frizbī"
+      },
+      "uz": {
+        "value": "Frisbi"
+      },
+      "vi": {
+        "value": "Đĩa bay"
+      },
+      "zh": {
+        "value": "飞盘",
+        "romanization": "fēipán"
+      }
+    },
+    "lifeguard": {
+      "with_image": true,
+      "ar": {
+        "value": "سباح منقذ",
+        "romanization": "sabbah munqidh"
+      },
+      "az": {
+        "value": "Xilasedici"
+      },
+      "be": {
+        "value": "Выратавальнік"
+      },
+      "bg": {
+        "value": "Спасител",
+        "romanization": "Spasitel"
+      },
+      "bn": {
+        "value": "লাইফগার্ড",
+        "romanization": "laiphogarḍ"
+      },
+      "ca": {
+        "value": "Socorrista",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Plavčík"
+      },
+      "da": {
+        "value": "Livredder",
+        "article": "en"
+      },
+      "de": {
+        "value": "Rettungsschwimmer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ναυαγοσώστης",
+        "article": "ο",
+        "romanization": "Navagosostis"
+      },
+      "en": {
+        "value": "Lifeguard"
+      },
+      "es": {
+        "value": "Socorrista",
+        "article": "el"
+      },
+      "fa": {
+        "value": "نجات غریق",
+        "romanization": "nejat-e gharigh"
+      },
+      "fi": {
+        "value": "Rantapelastaja"
+      },
+      "fil": {
+        "value": "Lifeguard"
+      },
+      "fr": {
+        "value": "Maître-nageur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Garda tarrthála"
+      },
+      "ha": {
+        "value": "Mai ceton rai"
+      },
+      "he": {
+        "value": "מציל",
+        "romanization": "matsil"
+      },
+      "hi": {
+        "value": "जीवनरक्षक",
+        "romanization": "jīvanrakshak"
+      },
+      "hu": {
+        "value": "Vízimentő"
+      },
+      "hr": {
+        "value": "Spasilac"
+      },
+      "id": {
+        "value": "Penjaga pantai"
+      },
+      "is": {
+        "value": "Strandvörður"
+      },
+      "it": {
+        "value": "Bagnino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ライフガード",
+        "hiragana": "らいふがーど",
+        "katakana": "ライフガード",
+        "romanization": "raifugādo"
+      },
+      "ko": {
+        "value": "인명 구조원",
+        "romanization": "inmyeong gujowon"
+      },
+      "lt": {
+        "value": "Gelbėtojas"
+      },
+      "lv": {
+        "value": "Glābējs"
+      },
+      "mn": {
+        "value": "Аврагч",
+        "romanization": "Avragch"
+      },
+      "ms": {
+        "value": "Penyelamat"
+      },
+      "nb": {
+        "value": "Badevakt",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Strandwacht",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ratownik"
+      },
+      "pt-BR": {
+        "value": "Salva-vidas",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Nadador-salvador",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Salvamar"
+      },
+      "ru": {
+        "value": "Спасатель",
+        "romanization": "Spasatel"
+      },
+      "sk": {
+        "value": "Plavčík"
+      },
+      "sl": {
+        "value": "Reševalec iz vode"
+      },
+      "sq": {
+        "value": "Roje plazhi"
+      },
+      "sv": {
+        "value": "Badvakt",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mlinzi wa uokoaji"
+      },
+      "th": {
+        "value": "ไลฟ์การ์ด",
+        "romanization": "laikat"
+      },
+      "tr": {
+        "value": "Cankurtaran"
+      },
+      "uk": {
+        "value": "Рятувальник",
+        "romanization": "Ryatuvalnyk"
+      },
+      "ur": {
+        "value": "لائف گارڈ",
+        "romanization": "lāif gārḍ"
+      },
+      "uz": {
+        "value": "Qutqaruvchi"
+      },
+      "vi": {
+        "value": "Nhân viên cứu hộ"
+      },
+      "zh": {
+        "value": "救生员",
+        "romanization": "jiùshēngyuán"
+      }
+    },
+    "lifeguard_chair": {
+      "with_image": true,
+      "ar": {
+        "value": "برج الإنقاذ",
+        "romanization": "burj al-inqadh"
+      },
+      "az": {
+        "value": "Xilasedici kürsüsü"
+      },
+      "be": {
+        "value": "Крэсла выратавальніка"
+      },
+      "bg": {
+        "value": "Стол на спасителя",
+        "romanization": "Stol na spasitelya"
+      },
+      "bn": {
+        "value": "লাইফগার্ডের চেয়ার",
+        "romanization": "laiphogarḍer cheyar"
+      },
+      "ca": {
+        "value": "Cadira de socorrista",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Věž plavčíka"
+      },
+      "da": {
+        "value": "Livredderstol",
+        "article": "en"
+      },
+      "de": {
+        "value": "Rettungsschwimmerturm",
+        "article": "der"
+      },
+      "el": {
+        "value": "Καρέκλα ναυαγοσώστη",
+        "article": "η",
+        "romanization": "Karekla navagososti"
+      },
+      "en": {
+        "value": "Lifeguard chair"
+      },
+      "es": {
+        "value": "Silla de socorrista",
+        "article": "la"
+      },
+      "fa": {
+        "value": "صندلی نجات غریق",
+        "romanization": "sandali-ye nejat-e gharigh"
+      },
+      "fi": {
+        "value": "Rantapelastajan torni"
+      },
+      "fil": {
+        "value": "Upuan ng lifeguard"
+      },
+      "fr": {
+        "value": "Tour de sauvetage",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cathaoir garda tarrthála"
+      },
+      "ha": {
+        "value": "Kujerar mai ceton rai"
+      },
+      "he": {
+        "value": "כיסא מציל",
+        "romanization": "kise matsil"
+      },
+      "hi": {
+        "value": "जीवनरक्षक कुर्सी",
+        "romanization": "jīvanrakshak kursī"
+      },
+      "hu": {
+        "value": "Vízimentőszék"
+      },
+      "hr": {
+        "value": "Spasilačka stolica"
+      },
+      "id": {
+        "value": "Kursi penjaga pantai"
+      },
+      "is": {
+        "value": "Björgunarstóll"
+      },
+      "it": {
+        "value": "Torretta del bagnino",
+        "article": "la"
+      },
+      "ja": {
+        "value": "監視台",
+        "hiragana": "かんしだい",
+        "katakana": "カンシダイ",
+        "kanji": "監視台",
+        "romanization": "kanshidai"
+      },
+      "ko": {
+        "value": "인명 구조원 의자",
+        "romanization": "inmyeong gujowon uija"
+      },
+      "lt": {
+        "value": "Gelbėtojo kėdė"
+      },
+      "lv": {
+        "value": "Glābēja krēsls"
+      },
+      "mn": {
+        "value": "Аврагчийн сандал",
+        "romanization": "Avragchiyn sandal"
+      },
+      "ms": {
+        "value": "Kerusi penyelamat"
+      },
+      "nb": {
+        "value": "Badevakttårn",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Reddingstoren",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wieża ratownika"
+      },
+      "pt-BR": {
+        "value": "Cadeira de salva-vidas",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cadeira de nadador-salvador",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Scaun de salvamar"
+      },
+      "ru": {
+        "value": "Кресло спасателя",
+        "romanization": "Kreslo spasatelya"
+      },
+      "sk": {
+        "value": "Stolička pre plavčíka"
+      },
+      "sl": {
+        "value": "Stol reševalca iz vode"
+      },
+      "sq": {
+        "value": "Karrige roje plazhi"
+      },
+      "sv": {
+        "value": "Badvaktsstol",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiti cha mlinzi"
+      },
+      "th": {
+        "value": "เก้าอี้ไลฟ์การ์ด",
+        "romanization": "kao-i laikat"
+      },
+      "tr": {
+        "value": "Cankurtaran kulesi"
+      },
+      "uk": {
+        "value": "Вишка рятувальника",
+        "romanization": "Vyshka ryatuvalnyka"
+      },
+      "ur": {
+        "value": "لائف گارڈ کی کرسی",
+        "romanization": "lāif gārḍ kī kursī"
+      },
+      "uz": {
+        "value": "Qutqaruvchi stuli"
+      },
+      "vi": {
+        "value": "Ghế cứu hộ"
+      },
+      "zh": {
+        "value": "救生员塔",
+        "romanization": "jiùshēngyuán tǎ"
+      }
+    },
+    "pool_float": {
+      "with_image": true,
+      "ar": {
+        "value": "عوامة السباحة",
+        "romanization": "awwamat as-sibaha"
+      },
+      "az": {
+        "value": "Hovuz döşəyi"
+      },
+      "be": {
+        "value": "Надзіманы матрац-востраў"
+      },
+      "bg": {
+        "value": "Надуваем дюшек",
+        "romanization": "Naduvaem dyushek"
+      },
+      "bn": {
+        "value": "পুল ফ্লোট",
+        "romanization": "pul phloṭ"
+      },
+      "ca": {
+        "value": "Flotador de piscina",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Nafukovací kruh"
+      },
+      "da": {
+        "value": "Badering",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schwimmring",
+        "article": "der"
+      },
+      "el": {
+        "value": "Στρώμα θαλάσσης",
+        "article": "το",
+        "romanization": "Stroma thalassis"
+      },
+      "en": {
+        "value": "Pool float"
+      },
+      "es": {
+        "value": "Flotador",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شناور استخر",
+        "romanization": "shenavar-e estakhr"
+      },
+      "fi": {
+        "value": "Kelluke"
+      },
+      "fil": {
+        "value": "Salbabida"
+      },
+      "fr": {
+        "value": "Bouée",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Snámhán linn snámha"
+      },
+      "ha": {
+        "value": "Kwale-kwalen ruwa"
+      },
+      "he": {
+        "value": "מזרן ים",
+        "romanization": "mizran yam"
+      },
+      "hi": {
+        "value": "पूल फ़्लोट",
+        "romanization": "pūl floṭ"
+      },
+      "hu": {
+        "value": "Úszógumi"
+      },
+      "hr": {
+        "value": "Kolut za plivanje"
+      },
+      "id": {
+        "value": "Pelampung"
+      },
+      "is": {
+        "value": "Flothólkur"
+      },
+      "it": {
+        "value": "Salvagente",
+        "article": "il"
+      },
+      "ja": {
+        "value": "浮き輪",
+        "hiragana": "うきわ",
+        "katakana": "ウキワ",
+        "kanji": "浮き輪",
+        "romanization": "ukiwa"
+      },
+      "ko": {
+        "value": "튜브",
+        "romanization": "tyubeu"
+      },
+      "lt": {
+        "value": "Plaukimo ratas"
+      },
+      "lv": {
+        "value": "Peldriņķis"
+      },
+      "mn": {
+        "value": "Хөвөгч",
+        "romanization": "Khövögch"
+      },
+      "ms": {
+        "value": "Pelampung kolam"
+      },
+      "nb": {
+        "value": "Badering",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Zwemband",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Dmuchane koło"
+      },
+      "pt-BR": {
+        "value": "Boia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Boia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Colac gonflabil"
+      },
+      "ru": {
+        "value": "Надувной круг",
+        "romanization": "Naduvnoy krug"
+      },
+      "sk": {
+        "value": "Plávacie koleso"
+      },
+      "sl": {
+        "value": "Napihljiv obroč"
+      },
+      "sq": {
+        "value": "Rreth fryrës"
+      },
+      "sv": {
+        "value": "Badring",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Boya la kuogelea"
+      },
+      "th": {
+        "value": "ห่วงยาง",
+        "romanization": "huang yang"
+      },
+      "tr": {
+        "value": "Deniz simidi"
+      },
+      "uk": {
+        "value": "Надувний круг",
+        "romanization": "Naduvnyy kruh"
+      },
+      "ur": {
+        "value": "پول فلوٹ",
+        "romanization": "pūl floṭ"
+      },
+      "uz": {
+        "value": "Havo matrasi"
+      },
+      "vi": {
+        "value": "Phao bơi"
+      },
+      "zh": {
+        "value": "浮排",
+        "romanization": "fúpái"
+      }
+    },
+    "swimming_board": {
+      "with_image": true,
+      "ar": {
+        "value": "لوح سباحة",
+        "romanization": "lawh sibaha"
+      },
+      "az": {
+        "value": "Üzmə taxtası"
+      },
+      "be": {
+        "value": "Плавальная дошка"
+      },
+      "bg": {
+        "value": "Плувна дъска",
+        "romanization": "Pluvna daska"
+      },
+      "bn": {
+        "value": "কিকবোর্ড",
+        "romanization": "kikborḍ"
+      },
+      "ca": {
+        "value": "Taula de natació",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Plavecká deska"
+      },
+      "da": {
+        "value": "Svømmebræt",
+        "article": "et"
+      },
+      "de": {
+        "value": "Schwimmbrett",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σανίδα κολύμβησης",
+        "article": "η",
+        "romanization": "Sanida kolymvisis"
+      },
+      "en": {
+        "value": "Kickboard"
+      },
+      "es": {
+        "value": "Tabla de natación",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تخته شنا",
+        "romanization": "takhteh-ye shena"
+      },
+      "fi": {
+        "value": "Uimalauta"
+      },
+      "fil": {
+        "value": "Kickboard"
+      },
+      "fr": {
+        "value": "Planche de natation",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Clár snámha"
+      },
+      "ha": {
+        "value": "Allon iyo"
+      },
+      "he": {
+        "value": "קרש שחייה",
+        "romanization": "keresh skhiya"
+      },
+      "hi": {
+        "value": "किकबोर्ड",
+        "romanization": "kikborḍ"
+      },
+      "hu": {
+        "value": "Úszódeszka"
+      },
+      "hr": {
+        "value": "Plivačka daska"
+      },
+      "id": {
+        "value": "Papan renang"
+      },
+      "is": {
+        "value": "Sundbretti"
+      },
+      "it": {
+        "value": "Tavoletta da nuoto",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ビート板",
+        "hiragana": "びーとばん",
+        "katakana": "ビートバン",
+        "kanji": "ビート板",
+        "romanization": "bītoban"
+      },
+      "ko": {
+        "value": "킥판",
+        "romanization": "kikpan"
+      },
+      "lt": {
+        "value": "Plaukimo lenta"
+      },
+      "lv": {
+        "value": "Peldēšanas dēlis"
+      },
+      "mn": {
+        "value": "Сэлэлтийн самбар",
+        "romanization": "Seleltiyn sambar"
+      },
+      "ms": {
+        "value": "Papan renang"
+      },
+      "nb": {
+        "value": "Svømmebrett",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Zwemplank",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Deska do pływania"
+      },
+      "pt-BR": {
+        "value": "Prancha de natação",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Prancha de natação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Placă de înot"
+      },
+      "ru": {
+        "value": "Доска для плавания",
+        "romanization": "Doska dlya plavaniya"
+      },
+      "sk": {
+        "value": "Plávacia doska"
+      },
+      "sl": {
+        "value": "Plavalna deska"
+      },
+      "sq": {
+        "value": "Dërrasë noti"
+      },
+      "sv": {
+        "value": "Simbräda",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ubao wa kuogelea"
+      },
+      "th": {
+        "value": "แผ่นโฟมว่ายน้ำ",
+        "romanization": "phaen fom wai nam"
+      },
+      "tr": {
+        "value": "Yüzme tahtası"
+      },
+      "uk": {
+        "value": "Дошка для плавання",
+        "romanization": "Doshka dlya plavannya"
+      },
+      "ur": {
+        "value": "تیراکی کا بورڈ",
+        "romanization": "tairākī kā borḍ"
+      },
+      "uz": {
+        "value": "Suzish taxtasi"
+      },
+      "vi": {
+        "value": "Ván bơi"
+      },
+      "zh": {
+        "value": "浮板",
+        "romanization": "fúbǎn"
+      }
+    },
+    "swim_fins": {
+      "with_image": true,
+      "ar": {
+        "value": "زعانف",
+        "romanization": "za'anif"
+      },
+      "az": {
+        "value": "Üzgəc paletləri"
+      },
+      "be": {
+        "value": "Ласты для плавання"
+      },
+      "bg": {
+        "value": "Плавници",
+        "romanization": "Plavnitsi"
+      },
+      "bn": {
+        "value": "সুইম ফিন্স",
+        "romanization": "suim phins"
+      },
+      "ca": {
+        "value": "Aletes",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Plavecké ploutve"
+      },
+      "da": {
+        "value": "Svømmefødder"
+      },
+      "de": {
+        "value": "Schwimmflossen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βατραχοπέδιλα",
+        "article": "τα",
+        "romanization": "Vatrachopedila"
+      },
+      "en": {
+        "value": "Swim fins"
+      },
+      "es": {
+        "value": "Aletas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "باله شنا",
+        "romanization": "baleh-ye shena"
+      },
+      "fi": {
+        "value": "Uimaräpylät"
+      },
+      "fil": {
+        "value": "Flippers"
+      },
+      "fr": {
+        "value": "Palmes",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Lapaí snámha"
+      },
+      "ha": {
+        "value": "Finfinan iyo"
+      },
+      "he": {
+        "value": "סנפירי שחייה",
+        "romanization": "snapirei skhiya"
+      },
+      "hi": {
+        "value": "तैराकी फ़िन",
+        "romanization": "tairākī fin"
+      },
+      "hu": {
+        "value": "Békatalp"
+      },
+      "hr": {
+        "value": "Peraje"
+      },
+      "id": {
+        "value": "Kaki katak"
+      },
+      "is": {
+        "value": "Froskalappir"
+      },
+      "it": {
+        "value": "Pinne",
+        "article": "le"
+      },
+      "ja": {
+        "value": "フィン",
+        "hiragana": "ふぃん",
+        "katakana": "フィン",
+        "romanization": "fin"
+      },
+      "ko": {
+        "value": "오리발",
+        "romanization": "oribal"
+      },
+      "lt": {
+        "value": "Plaukimo pelekai"
+      },
+      "lv": {
+        "value": "Pleznas"
+      },
+      "mn": {
+        "value": "Усанд сэлэх сэрвээ",
+        "romanization": "Usand selekh servee"
+      },
+      "ms": {
+        "value": "Sirip renang"
+      },
+      "nb": {
+        "value": "Svømmeføtter"
+      },
+      "nl": {
+        "value": "Zwemvliezen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Płetwy"
+      },
+      "pt-BR": {
+        "value": "Pés de pato",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Barbatanas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Labe de înot"
+      },
+      "ru": {
+        "value": "Ласты",
+        "romanization": "Lasty"
+      },
+      "sk": {
+        "value": "Plávacie plutvy"
+      },
+      "sl": {
+        "value": "Plavuti"
+      },
+      "sq": {
+        "value": "Pendë noti"
+      },
+      "sv": {
+        "value": "Simfenor"
+      },
+      "sw": {
+        "value": "Mapezi ya kuogelea"
+      },
+      "th": {
+        "value": "ตีนกบ",
+        "romanization": "tinkop"
+      },
+      "tr": {
+        "value": "Palet"
+      },
+      "uk": {
+        "value": "Ласти",
+        "romanization": "Lasty"
+      },
+      "ur": {
+        "value": "تیراکی کے فن",
+        "romanization": "tairākī ke fin"
+      },
+      "uz": {
+        "value": "Suzish panjalari"
+      },
+      "vi": {
+        "value": "Vây bơi"
+      },
+      "zh": {
+        "value": "脚蹼",
+        "romanization": "jiǎopǔ"
+      }
+    },
+    "diving_goggles": {
+      "with_image": true,
+      "ar": {
+        "value": "نظارات الغوص",
+        "romanization": "nazzarat al-ghaws"
+      },
+      "az": {
+        "value": "Dalğıc eynəyi"
+      },
+      "be": {
+        "value": "Акуляры для дайвінга"
+      },
+      "bg": {
+        "value": "Маска за гмуркане",
+        "romanization": "Maska za gmurkane"
+      },
+      "bn": {
+        "value": "ডাইভিং গগলস",
+        "romanization": "ḍaibhing gogls"
+      },
+      "ca": {
+        "value": "Ulleres de busseig",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Potápěčské brýle"
+      },
+      "da": {
+        "value": "Dykkerbriller"
+      },
+      "de": {
+        "value": "Taucherbrille",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γυαλιά κατάδυσης",
+        "article": "τα",
+        "romanization": "Gyalia katadysis"
+      },
+      "en": {
+        "value": "Diving goggles"
+      },
+      "es": {
+        "value": "Gafas de buceo",
+        "article": "las"
+      },
+      "fa": {
+        "value": "عینک غواصی",
+        "romanization": "eynak-e ghavasi"
+      },
+      "fi": {
+        "value": "Sukelluslasit"
+      },
+      "fil": {
+        "value": "Goggles"
+      },
+      "fr": {
+        "value": "Lunettes de plongée",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Gloiní cosanta tumadóireachta"
+      },
+      "ha": {
+        "value": "Gilashin nutsewa"
+      },
+      "he": {
+        "value": "משקפי צלילה",
+        "romanization": "mishkefei tslila"
+      },
+      "hi": {
+        "value": "गोताखोरी का चश्मा",
+        "romanization": "gotākhorī kā chashmā"
+      },
+      "hu": {
+        "value": "Búvárszemüveg"
+      },
+      "hr": {
+        "value": "Ronilačke naočale"
+      },
+      "id": {
+        "value": "Kacamata selam"
+      },
+      "is": {
+        "value": "Köfunargleraugu"
+      },
+      "it": {
+        "value": "Occhialini da sub",
+        "article": "gli"
+      },
+      "ja": {
+        "value": "水中メガネ",
+        "hiragana": "すいちゅうめがね",
+        "katakana": "スイチュウメガネ",
+        "kanji": "水中眼鏡",
+        "romanization": "suichūmegane"
+      },
+      "ko": {
+        "value": "물안경",
+        "romanization": "murangyeong"
+      },
+      "lt": {
+        "value": "Nardymo akiniai"
+      },
+      "lv": {
+        "value": "Niršanas brilles"
+      },
+      "mn": {
+        "value": "Усанд шумбах шил",
+        "romanization": "Usand shumbakh shil"
+      },
+      "ms": {
+        "value": "Gogal selam"
+      },
+      "nb": {
+        "value": "Dykkerbriller"
+      },
+      "nl": {
+        "value": "Duikbril",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Gogle do nurkowania"
+      },
+      "pt-BR": {
+        "value": "Óculos de mergulho",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Óculos de mergulho",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Ochelari de scufundare"
+      },
+      "ru": {
+        "value": "Очки для дайвинга",
+        "romanization": "Ochki dlya dayvinga"
+      },
+      "sk": {
+        "value": "Potápačské okuliare"
+      },
+      "sl": {
+        "value": "Potapljaška očala"
+      },
+      "sq": {
+        "value": "Syze zhytjeje"
+      },
+      "sv": {
+        "value": "Dykglasögon"
+      },
+      "sw": {
+        "value": "Miwani ya kupiga mbizi"
+      },
+      "th": {
+        "value": "แว่นตาดำน้ำ",
+        "romanization": "waen ta dam nam"
+      },
+      "tr": {
+        "value": "Dalış gözlükleri"
+      },
+      "uk": {
+        "value": "Окуляри для дайвінгу",
+        "romanization": "Okulyary dlya dayvinhu"
+      },
+      "ur": {
+        "value": "ڈائیونگ گوگلز",
+        "romanization": "ḍāiving gogalz"
+      },
+      "uz": {
+        "value": "Suv osti ko‘zoynagi"
+      },
+      "vi": {
+        "value": "Kính lặn"
+      },
+      "zh": {
+        "value": "潜水镜",
+        "romanization": "qiánshuǐjìng"
+      }
+    },
+    "diving_suit": {
+      "ar": {
+        "value": "بدلة غوص",
+        "romanization": "badlat ghaws"
+      },
+      "az": {
+        "value": "Dalğıc kostyumu"
+      },
+      "be": {
+        "value": "Касцюм для дайвінга"
+      },
+      "bg": {
+        "value": "Водолазен костюм",
+        "romanization": "Vodolazen kostyum"
+      },
+      "bn": {
+        "value": "ডাইভিং স্যুট",
+        "romanization": "ḍaibhing suṭ"
+      },
+      "ca": {
+        "value": "Vestit de busseig",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Potápěčský oblek"
+      },
+      "da": {
+        "value": "Dykkerdragt",
+        "article": "en"
+      },
+      "de": {
+        "value": "Taucheranzug",
+        "article": "der"
+      },
+      "el": {
+        "value": "Στολή κατάδυσης",
+        "article": "η",
+        "romanization": "Stoli katadysis"
+      },
+      "en": {
+        "value": "Diving suit"
+      },
+      "es": {
+        "value": "Traje de neopreno",
+        "article": "el"
+      },
+      "fa": {
+        "value": "لباس غواصی",
+        "romanization": "lebas-e ghavasi"
+      },
+      "fi": {
+        "value": "Sukelluspuku"
+      },
+      "fil": {
+        "value": "Kasuotan sa pagsisid"
+      },
+      "fr": {
+        "value": "Combinaison de plongée",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Culaith thumadóireachta"
+      },
+      "ha": {
+        "value": "Tufafin nutsewa"
+      },
+      "he": {
+        "value": "חליפת צלילה",
+        "romanization": "khalifat tslila"
+      },
+      "hi": {
+        "value": "गोताखोरी की पोशाक",
+        "romanization": "gotākhorī kī poshāk"
+      },
+      "hu": {
+        "value": "Búvárruha"
+      },
+      "hr": {
+        "value": "Ronilačko odijelo"
+      },
+      "id": {
+        "value": "Pakaian selam"
+      },
+      "is": {
+        "value": "Kafarabúningur"
+      },
+      "it": {
+        "value": "Muta",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ウェットスーツ",
+        "hiragana": "うぇっとすーつ",
+        "katakana": "ウェットスーツ",
+        "romanization": "wettosūtsu"
+      },
+      "ko": {
+        "value": "잠수복",
+        "romanization": "jamsubok"
+      },
+      "lt": {
+        "value": "Nardymo kostiumas"
+      },
+      "lv": {
+        "value": "Niršanas tērps"
+      },
+      "mn": {
+        "value": "Усанд шумбах хувцас",
+        "romanization": "Usand shumbakh khuvtsas"
+      },
+      "ms": {
+        "value": "Pakaian selam"
+      },
+      "nb": {
+        "value": "Dykkerdrakt",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Duikpak",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Strój do nurkowania"
+      },
+      "pt-BR": {
+        "value": "Roupa de mergulho",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Fato de mergulho",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Costum de scufundare"
+      },
+      "ru": {
+        "value": "Гидрокостюм",
+        "romanization": "Gidrokostyum"
+      },
+      "sk": {
+        "value": "Potápačský oblek"
+      },
+      "sl": {
+        "value": "Potapljaška obleka"
+      },
+      "sq": {
+        "value": "Kostum zhytjeje"
+      },
+      "sv": {
+        "value": "Dykdräkt",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Suti ya kupiga mbizi"
+      },
+      "th": {
+        "value": "ชุดดำน้ำ",
+        "romanization": "chut dam nam"
+      },
+      "tr": {
+        "value": "Dalış kıyafeti"
+      },
+      "uk": {
+        "value": "Гідрокостюм",
+        "romanization": "Hidrokostyum"
+      },
+      "ur": {
+        "value": "ڈائیونگ سوٹ",
+        "romanization": "ḍāiving sūṭ"
+      },
+      "uz": {
+        "value": "Suv osti kostyumi"
+      },
+      "vi": {
+        "value": "Bộ đồ lặn"
+      },
+      "zh": {
+        "value": "潜水服",
+        "romanization": "qiánshuǐfú"
+      }
+    },
+    "binoculars": {
+      "with_image": true,
+      "ar": {
+        "value": "منظار",
+        "romanization": "minzar"
+      },
+      "az": {
+        "value": "Dürbün"
+      },
+      "be": {
+        "value": "Бінокль"
+      },
+      "bg": {
+        "value": "Бинокъл",
+        "romanization": "Binokal"
+      },
+      "bn": {
+        "value": "দূরবীন",
+        "romanization": "durbin"
+      },
+      "ca": {
+        "value": "Prismàtics",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Dalekohled"
+      },
+      "da": {
+        "value": "Kikkert",
+        "article": "en"
+      },
+      "de": {
+        "value": "Fernglas",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κιάλια",
+        "article": "τα",
+        "romanization": "Kialia"
+      },
+      "en": {
+        "value": "Binoculars"
+      },
+      "es": {
+        "value": "Prismáticos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "دوربین شکاری",
+        "romanization": "durbin-e shekari"
+      },
+      "fi": {
+        "value": "Kiikarit"
+      },
+      "fil": {
+        "value": "Binokular"
+      },
+      "fr": {
+        "value": "Jumelles",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Déshúiligh"
+      },
+      "ha": {
+        "value": "Gilashin duba nesa"
+      },
+      "he": {
+        "value": "משקפת",
+        "romanization": "mashkefet"
+      },
+      "hi": {
+        "value": "दूरबीन",
+        "romanization": "dūrbīn"
+      },
+      "hu": {
+        "value": "Látcső"
+      },
+      "hr": {
+        "value": "Dvogled"
+      },
+      "id": {
+        "value": "Teropong"
+      },
+      "is": {
+        "value": "Kíkir"
+      },
+      "it": {
+        "value": "Binocolo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "双眼鏡",
+        "hiragana": "そうがんきょう",
+        "katakana": "ソウガンキョウ",
+        "kanji": "双眼鏡",
+        "romanization": "sōgankyō"
+      },
+      "ko": {
+        "value": "쌍안경",
+        "romanization": "ssangangyeong"
+      },
+      "lt": {
+        "value": "Žiūronai"
+      },
+      "lv": {
+        "value": "Binoklis"
+      },
+      "mn": {
+        "value": "Дуран",
+        "romanization": "Duran"
+      },
+      "ms": {
+        "value": "Teropong"
+      },
+      "nb": {
+        "value": "Kikkert",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Verrekijker",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lornetka"
+      },
+      "pt-BR": {
+        "value": "Binóculos",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Binóculos",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Binoclu"
+      },
+      "ru": {
+        "value": "Бинокль",
+        "romanization": "Binokl"
+      },
+      "sk": {
+        "value": "Ďalekohľad"
+      },
+      "sl": {
+        "value": "Daljnogled"
+      },
+      "sq": {
+        "value": "Dylbi"
+      },
+      "sv": {
+        "value": "Kikare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Darubini"
+      },
+      "th": {
+        "value": "กล้องส่องทางไกล",
+        "romanization": "klong song thang klai"
+      },
+      "tr": {
+        "value": "Dürbün"
+      },
+      "uk": {
+        "value": "Бінокль",
+        "romanization": "Binokl"
+      },
+      "ur": {
+        "value": "دوربین",
+        "romanization": "dūrbīn"
+      },
+      "uz": {
+        "value": "Durbin"
+      },
+      "vi": {
+        "value": "Ống nhòm"
+      },
+      "zh": {
+        "value": "双筒望远镜",
+        "romanization": "shuāngtǒng wàngyuǎnjìng"
+      }
+    },
+    "surfboard": {
+      "with_image": true,
+      "ar": {
+        "value": "لوح ركوب الأمواج",
+        "romanization": "lawh rukub al-amwaj"
+      },
+      "az": {
+        "value": "Sörf taxtası"
+      },
+      "be": {
+        "value": "Дошка для серфінгу"
+      },
+      "bg": {
+        "value": "Дъска за сърф",
+        "romanization": "Daska za sarf"
+      },
+      "bn": {
+        "value": "সার্ফবোর্ড",
+        "romanization": "sarphoborḍ"
+      },
+      "ca": {
+        "value": "Taula de surf",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Surfovací prkno"
+      },
+      "da": {
+        "value": "Surfbræt",
+        "article": "et"
+      },
+      "de": {
+        "value": "Surfbrett",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σανίδα σερφ",
+        "article": "η",
+        "romanization": "Sanida serf"
+      },
+      "en": {
+        "value": "Surfboard"
+      },
+      "es": {
+        "value": "Tabla de surf",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تخته موج‌سواری",
+        "romanization": "takhteh-ye mowj-savari"
+      },
+      "fi": {
+        "value": "Surffilauta"
+      },
+      "fil": {
+        "value": "Surfboard"
+      },
+      "fr": {
+        "value": "Planche de surf",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Clár surfála"
+      },
+      "ha": {
+        "value": "Allon hawan igiyar ruwa"
+      },
+      "he": {
+        "value": "גלשן",
+        "romanization": "galshan"
+      },
+      "hi": {
+        "value": "सर्फ़बोर्ड",
+        "romanization": "sarfborḍ"
+      },
+      "hu": {
+        "value": "Szörfdeszka"
+      },
+      "hr": {
+        "value": "Daska za surfanje"
+      },
+      "id": {
+        "value": "Papan selancar"
+      },
+      "is": {
+        "value": "Brimbretti"
+      },
+      "it": {
+        "value": "Tavola da surf",
+        "article": "la"
+      },
+      "ja": {
+        "value": "サーフボード",
+        "hiragana": "さーふぼーど",
+        "katakana": "サーフボード",
+        "romanization": "sāfubōdo"
+      },
+      "ko": {
+        "value": "서핑보드",
+        "romanization": "seopingbodeu"
+      },
+      "lt": {
+        "value": "Banglentė"
+      },
+      "lv": {
+        "value": "Sērfošanas dēlis"
+      },
+      "mn": {
+        "value": "Серфингийн хавтан",
+        "romanization": "Serfingiyn khavtan"
+      },
+      "ms": {
+        "value": "Papan selancar"
+      },
+      "nb": {
+        "value": "Surfebrett",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Surfplank",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Deska surfingowa"
+      },
+      "pt-BR": {
+        "value": "Prancha de surfe",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Prancha de surf",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Placă de surf"
+      },
+      "ru": {
+        "value": "Доска для сёрфинга",
+        "romanization": "Doska dlya sërfinga"
+      },
+      "sk": {
+        "value": "Surfovacia doska"
+      },
+      "sl": {
+        "value": "Deska za surfanje"
+      },
+      "sq": {
+        "value": "Dërrasë sërfi"
+      },
+      "sv": {
+        "value": "Surfingbräda",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ubao wa kuteleza mawimbi"
+      },
+      "th": {
+        "value": "กระดานโต้คลื่น",
+        "romanization": "kradan to khluen"
+      },
+      "tr": {
+        "value": "Sörf tahtası"
+      },
+      "uk": {
+        "value": "Дошка для серфінгу",
+        "romanization": "Doshka dlya serfinhu"
+      },
+      "ur": {
+        "value": "سرف بورڈ",
+        "romanization": "sarf borḍ"
+      },
+      "uz": {
+        "value": "Serf taxtasi"
+      },
+      "vi": {
+        "value": "Ván lướt sóng"
+      },
+      "zh": {
+        "value": "冲浪板",
+        "romanization": "chōnglàngbǎn"
+      }
+    }
+  }
+}

@@ -1,0 +1,1798 @@
+{
+  "default": {
+    "produce": {
+      "ar": {
+        "value": "فواكه وخضروات",
+        "romanization": "fawakih wa khudrawat"
+      },
+      "az": {
+        "value": "Meyvə-tərəvəz bölməsi"
+      },
+      "be": {
+        "value": "Садавіна і гародніна"
+      },
+      "bg": {
+        "value": "Плодове и зеленчуци",
+        "romanization": "Plodove i zelenchutsi"
+      },
+      "bn": {
+        "value": "ফল ও শাকসবজি",
+        "romanization": "phol o shaksobji"
+      },
+      "ca": {
+        "value": "Fruites i verdures",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Ovoce a zelenina"
+      },
+      "da": {
+        "value": "Frugt og grønt"
+      },
+      "de": {
+        "value": "Obst und Gemüse",
+        "article": "das"
+      },
+      "el": {
+        "value": "Οπωρολαχανικά",
+        "article": "τα",
+        "romanization": "Oporolachanika"
+      },
+      "en": {
+        "value": "Produce"
+      },
+      "es": {
+        "value": "Frutas y verduras",
+        "article": "las"
+      },
+      "fa": {
+        "value": "میوه و سبزیجات",
+        "romanization": "miveh va sabzijat"
+      },
+      "fi": {
+        "value": "Hedelmät ja vihannekset"
+      },
+      "fil": {
+        "value": "Prutas at gulay"
+      },
+      "fr": {
+        "value": "Fruits et légumes",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Glasraí agus torthaí"
+      },
+      "ha": {
+        "value": "Kayan lambu"
+      },
+      "he": {
+        "value": "פירות וירקות",
+        "romanization": "perot virakot"
+      },
+      "hi": {
+        "value": "फल और सब्ज़ियाँ",
+        "romanization": "phal aur sabziyān"
+      },
+      "hu": {
+        "value": "Zöldségek és gyümölcsök"
+      },
+      "hr": {
+        "value": "Voće i povrće"
+      },
+      "id": {
+        "value": "Buah dan sayur"
+      },
+      "is": {
+        "value": "Grænmeti og ávextir"
+      },
+      "it": {
+        "value": "Frutta e verdura",
+        "article": "la"
+      },
+      "ja": {
+        "value": "青果",
+        "hiragana": "せいか",
+        "katakana": "セイカ",
+        "kanji": "青果",
+        "romanization": "seika"
+      },
+      "ko": {
+        "value": "과일과 채소",
+        "romanization": "gwailgwa chaeso"
+      },
+      "lt": {
+        "value": "Vaisiai ir daržovės"
+      },
+      "lv": {
+        "value": "Augļi un dārzeņi"
+      },
+      "mn": {
+        "value": "Жимс ногоо",
+        "romanization": "Jims nogoo"
+      },
+      "ms": {
+        "value": "Sayuran dan buah-buahan"
+      },
+      "nb": {
+        "value": "Frukt og grønnsaker"
+      },
+      "nl": {
+        "value": "Groenten en fruit",
+        "article": "de",
+        "word_with_article": "groenten en het fruit"
+      },
+      "pl": {
+        "value": "Owoce i warzywa"
+      },
+      "pt-BR": {
+        "value": "Hortifrúti",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Frutas e legumes",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Legume și fructe"
+      },
+      "ru": {
+        "value": "Фрукты и овощи",
+        "romanization": "Frukty i ovoshchi"
+      },
+      "sk": {
+        "value": "Ovocie a zelenina"
+      },
+      "sl": {
+        "value": "Sadje in zelenjava"
+      },
+      "sq": {
+        "value": "Perime dhe fruta"
+      },
+      "sv": {
+        "value": "Frukt och grönt"
+      },
+      "sw": {
+        "value": "Matunda na mboga"
+      },
+      "th": {
+        "value": "ผลผลิตการเกษตร",
+        "romanization": "phon phalit kan kaset"
+      },
+      "tr": {
+        "value": "Meyve ve sebze"
+      },
+      "uk": {
+        "value": "Фрукти та овочі",
+        "romanization": "Frukty ta ovochi"
+      },
+      "ur": {
+        "value": "تازہ پھل و سبزیاں",
+        "romanization": "tāza phal-o-sabziyān"
+      },
+      "uz": {
+        "value": "Sabzavot va mevalar"
+      },
+      "vi": {
+        "value": "Nông sản"
+      },
+      "zh": {
+        "value": "果蔬",
+        "romanization": "guǒshū"
+      }
+    },
+    "bakery": {
+      "ar": {
+        "value": "مخبز",
+        "romanization": "makhbaz"
+      },
+      "az": {
+        "value": "Çörəkxana"
+      },
+      "be": {
+        "value": "Выпечка"
+      },
+      "bg": {
+        "value": "Пекарна",
+        "romanization": "Pekarna"
+      },
+      "bn": {
+        "value": "বেকারি",
+        "romanization": "bekari"
+      },
+      "ca": {
+        "value": "Fleca",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Pekárna"
+      },
+      "da": {
+        "value": "Bageri",
+        "article": "et"
+      },
+      "de": {
+        "value": "Bäckerei",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αρτοποιείο",
+        "article": "το",
+        "romanization": "Artopoieio"
+      },
+      "en": {
+        "value": "Bakery"
+      },
+      "es": {
+        "value": "Panadería",
+        "article": "la"
+      },
+      "fa": {
+        "value": "نانوایی",
+        "romanization": "nanvayi"
+      },
+      "fi": {
+        "value": "Leipomo"
+      },
+      "fil": {
+        "value": "Panaderya"
+      },
+      "fr": {
+        "value": "Boulangerie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Bácús"
+      },
+      "ha": {
+        "value": "Gidan burodi"
+      },
+      "he": {
+        "value": "מאפייה",
+        "romanization": "ma'afiya"
+      },
+      "hi": {
+        "value": "बेकरी",
+        "romanization": "bekrī"
+      },
+      "hu": {
+        "value": "Pékség"
+      },
+      "hr": {
+        "value": "Pekara"
+      },
+      "id": {
+        "value": "Toko roti"
+      },
+      "is": {
+        "value": "Bakarí"
+      },
+      "it": {
+        "value": "Panificio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ベーカリー",
+        "hiragana": "べーかりー",
+        "katakana": "ベーカリー",
+        "romanization": "bēkarī"
+      },
+      "ko": {
+        "value": "빵집",
+        "romanization": "ppangjip"
+      },
+      "lt": {
+        "value": "Kepykla"
+      },
+      "lv": {
+        "value": "Maiznīca"
+      },
+      "mn": {
+        "value": "Талх нарийн боов",
+        "romanization": "Talkh nariyn boov"
+      },
+      "ms": {
+        "value": "Kedai roti"
+      },
+      "nb": {
+        "value": "Bakeri",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Bakkerij",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Piekarnia"
+      },
+      "pt-BR": {
+        "value": "Padaria",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Padaria",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Brutărie"
+      },
+      "ru": {
+        "value": "Выпечка",
+        "romanization": "Vypechka"
+      },
+      "sk": {
+        "value": "Pekáreň"
+      },
+      "sl": {
+        "value": "Pekarna"
+      },
+      "sq": {
+        "value": "Furrë buke"
+      },
+      "sv": {
+        "value": "Bageri",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Duka la mkate"
+      },
+      "th": {
+        "value": "เบเกอรี่",
+        "romanization": "bekoeri"
+      },
+      "tr": {
+        "value": "Fırın"
+      },
+      "uk": {
+        "value": "Пекарня",
+        "romanization": "Pekarnya"
+      },
+      "ur": {
+        "value": "بیکری",
+        "romanization": "bekrī"
+      },
+      "uz": {
+        "value": "Nonvoyxona"
+      },
+      "vi": {
+        "value": "Cửa hàng bánh mì"
+      },
+      "zh": {
+        "value": "面包店",
+        "romanization": "miànbāodiàn"
+      }
+    },
+    "beverage": {
+      "ar": {
+        "value": "مشروبات",
+        "romanization": "mashrubat"
+      },
+      "az": {
+        "value": "İçkilər"
+      },
+      "be": {
+        "value": "Напоі"
+      },
+      "bg": {
+        "value": "Напитки",
+        "romanization": "Napitki"
+      },
+      "bn": {
+        "value": "পানীয়",
+        "romanization": "paniyo"
+      },
+      "ca": {
+        "value": "Beguda",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Nápoje"
+      },
+      "da": {
+        "value": "Drikkevarer"
+      },
+      "de": {
+        "value": "Getränke",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ποτά",
+        "article": "τα",
+        "romanization": "Pota"
+      },
+      "en": {
+        "value": "Beverages"
+      },
+      "es": {
+        "value": "Bebidas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "نوشیدنی",
+        "romanization": "nushidani"
+      },
+      "fi": {
+        "value": "Juomat"
+      },
+      "fil": {
+        "value": "Inumin"
+      },
+      "fr": {
+        "value": "Boissons",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Deoch"
+      },
+      "ha": {
+        "value": "Abin sha"
+      },
+      "he": {
+        "value": "משקאות",
+        "romanization": "mashka'ot"
+      },
+      "hi": {
+        "value": "पेय",
+        "romanization": "pey"
+      },
+      "hu": {
+        "value": "Italok"
+      },
+      "hr": {
+        "value": "Pića"
+      },
+      "id": {
+        "value": "Minuman"
+      },
+      "is": {
+        "value": "Drykkir"
+      },
+      "it": {
+        "value": "Bevande",
+        "article": "le"
+      },
+      "ja": {
+        "value": "飲み物",
+        "hiragana": "のみもの",
+        "katakana": "ノミモノ",
+        "kanji": "飲み物",
+        "romanization": "nomimono"
+      },
+      "ko": {
+        "value": "음료",
+        "romanization": "eumnyo"
+      },
+      "lt": {
+        "value": "Gėrimai"
+      },
+      "lv": {
+        "value": "Dzērieni"
+      },
+      "mn": {
+        "value": "Ундаа",
+        "romanization": "Undaa"
+      },
+      "ms": {
+        "value": "Minuman"
+      },
+      "nb": {
+        "value": "Drikker"
+      },
+      "nl": {
+        "value": "Dranken",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Napoje"
+      },
+      "pt-BR": {
+        "value": "Bebidas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Bebidas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Băuturi"
+      },
+      "ru": {
+        "value": "Напитки",
+        "romanization": "Napitki"
+      },
+      "sk": {
+        "value": "Nápoje"
+      },
+      "sl": {
+        "value": "Pijače"
+      },
+      "sq": {
+        "value": "Pije"
+      },
+      "sv": {
+        "value": "Drycker"
+      },
+      "sw": {
+        "value": "Vinywaji"
+      },
+      "th": {
+        "value": "เครื่องดื่ม",
+        "romanization": "khrueang duem"
+      },
+      "tr": {
+        "value": "İçecekler"
+      },
+      "uk": {
+        "value": "Напої",
+        "romanization": "Napoyi"
+      },
+      "ur": {
+        "value": "مشروبات",
+        "romanization": "mashrūbāt"
+      },
+      "uz": {
+        "value": "Ichimlik"
+      },
+      "vi": {
+        "value": "Đồ uống"
+      },
+      "zh": {
+        "value": "饮料",
+        "romanization": "yǐnliào"
+      }
+    },
+    "dairy_products": {
+      "ar": {
+        "value": "منتجات الألبان",
+        "romanization": "muntajat al-alban"
+      },
+      "az": {
+        "value": "Süd məhsulları"
+      },
+      "be": {
+        "value": "Малочныя прадукты"
+      },
+      "bg": {
+        "value": "Млечни продукти",
+        "romanization": "Mlechni produkti"
+      },
+      "bn": {
+        "value": "দুগ্ধজাত পণ্য",
+        "romanization": "dugdhojat ponno"
+      },
+      "ca": {
+        "value": "Productes lactis",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Mléčné výrobky"
+      },
+      "da": {
+        "value": "Mejeriprodukter"
+      },
+      "de": {
+        "value": "Milchprodukte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γαλακτοκομικά",
+        "article": "τα",
+        "romanization": "Galaktokomika"
+      },
+      "en": {
+        "value": "Dairy products"
+      },
+      "es": {
+        "value": "Productos lácteos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "محصولات لبنی",
+        "romanization": "mahsulat-e labani"
+      },
+      "fi": {
+        "value": "Maitotuotteet"
+      },
+      "fil": {
+        "value": "Produktong gatas"
+      },
+      "fr": {
+        "value": "Produits laitiers",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Táirgí déiríochta"
+      },
+      "ha": {
+        "value": "Kayan madara"
+      },
+      "he": {
+        "value": "מוצרי חלב",
+        "romanization": "mutsrei khalav"
+      },
+      "hi": {
+        "value": "दुग्ध उत्पाद",
+        "romanization": "dugdh utpād"
+      },
+      "hu": {
+        "value": "Tejtermékek"
+      },
+      "hr": {
+        "value": "Mliječni proizvodi"
+      },
+      "id": {
+        "value": "Produk susu"
+      },
+      "is": {
+        "value": "Mjólkurvörur"
+      },
+      "it": {
+        "value": "Latticini",
+        "article": "i"
+      },
+      "ja": {
+        "value": "乳製品",
+        "hiragana": "にゅうせいひん",
+        "katakana": "ニュウセイヒン",
+        "kanji": "乳製品",
+        "romanization": "nyūseihin"
+      },
+      "ko": {
+        "value": "유제품",
+        "romanization": "yujepum"
+      },
+      "lt": {
+        "value": "Pieno produktai"
+      },
+      "lv": {
+        "value": "Piena produkti"
+      },
+      "mn": {
+        "value": "Сүүн бүтээгдэхүүн",
+        "romanization": "Süün büteegdekhüün"
+      },
+      "ms": {
+        "value": "Produk tenusu"
+      },
+      "nb": {
+        "value": "Meieriprodukter"
+      },
+      "nl": {
+        "value": "Zuivelproducten",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Nabiał"
+      },
+      "pt-BR": {
+        "value": "Produtos lácteos",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Lacticínios",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Produse lactate"
+      },
+      "ru": {
+        "value": "Молочные продукты",
+        "romanization": "Molochnyye produkty"
+      },
+      "sk": {
+        "value": "Mliečne výrobky"
+      },
+      "sl": {
+        "value": "Mlečni izdelki"
+      },
+      "sq": {
+        "value": "Produkte bulmeti"
+      },
+      "sv": {
+        "value": "Mejerivaror"
+      },
+      "sw": {
+        "value": "Bidhaa za maziwa"
+      },
+      "th": {
+        "value": "ผลิตภัณฑ์จากนม",
+        "romanization": "phalitphan chak nom"
+      },
+      "tr": {
+        "value": "Süt ürünleri"
+      },
+      "uk": {
+        "value": "Молочні продукти",
+        "romanization": "Molochni produkty"
+      },
+      "ur": {
+        "value": "ڈیری مصنوعات",
+        "romanization": "ḍerī masnū'āt"
+      },
+      "uz": {
+        "value": "Sut mahsulotlari"
+      },
+      "vi": {
+        "value": "Sản phẩm từ sữa"
+      },
+      "zh": {
+        "value": "乳制品",
+        "romanization": "rǔzhìpǐn"
+      }
+    },
+    "frozen_food": {
+      "ar": {
+        "value": "مجمد",
+        "romanization": "mujammad"
+      },
+      "az": {
+        "value": "Dondurulmuş qidalar"
+      },
+      "be": {
+        "value": "Замарожаная ежа"
+      },
+      "bg": {
+        "value": "Замразени храни",
+        "romanization": "Zamrazeni hrani"
+      },
+      "bn": {
+        "value": "হিমায়িত খাবার",
+        "romanization": "himayito khabar"
+      },
+      "ca": {
+        "value": "Aliments congelats",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Mražené potraviny"
+      },
+      "da": {
+        "value": "Frostvarer"
+      },
+      "de": {
+        "value": "Tiefkühlkost",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κατεψυγμένα τρόφιμα",
+        "article": "τα",
+        "romanization": "Katepsygmena trofima"
+      },
+      "en": {
+        "value": "Frozen food"
+      },
+      "es": {
+        "value": "Congelados",
+        "article": "los"
+      },
+      "fa": {
+        "value": "غذای منجمد",
+        "romanization": "ghaza-ye monjamed"
+      },
+      "fi": {
+        "value": "Pakasteet"
+      },
+      "fil": {
+        "value": "Frozen na pagkain"
+      },
+      "fr": {
+        "value": "Surgelés",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Bia reoite"
+      },
+      "ha": {
+        "value": "Abincin daskarewa"
+      },
+      "he": {
+        "value": "מזון קפוא",
+        "romanization": "mazon kafu"
+      },
+      "hi": {
+        "value": "फ़्रोज़न फ़ूड",
+        "romanization": "frozan fūḍ"
+      },
+      "hu": {
+        "value": "Fagyasztott ételek"
+      },
+      "hr": {
+        "value": "Smrznuta hrana"
+      },
+      "id": {
+        "value": "Makanan beku"
+      },
+      "is": {
+        "value": "Frosinn matur"
+      },
+      "it": {
+        "value": "Surgelati",
+        "article": "i"
+      },
+      "ja": {
+        "value": "冷凍食品",
+        "hiragana": "れいとうしょくひん",
+        "katakana": "レイトウショクヒン",
+        "kanji": "冷凍食品",
+        "romanization": "reitōshokuhin"
+      },
+      "ko": {
+        "value": "냉동 식품",
+        "romanization": "naengdong sikpum"
+      },
+      "lt": {
+        "value": "Šaldyti produktai"
+      },
+      "lv": {
+        "value": "Saldēta pārtika"
+      },
+      "mn": {
+        "value": "Хөлдөөсөн хүнс",
+        "romanization": "Khöldöösön khüns"
+      },
+      "ms": {
+        "value": "Makanan beku"
+      },
+      "nb": {
+        "value": "Frysevarer"
+      },
+      "nl": {
+        "value": "Diepvries",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Mrożonki"
+      },
+      "pt-BR": {
+        "value": "Congelados",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Congelados",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Alimente congelate"
+      },
+      "ru": {
+        "value": "Замороженная еда",
+        "romanization": "Zamorozhennaya yeda"
+      },
+      "sk": {
+        "value": "Mrazené potraviny"
+      },
+      "sl": {
+        "value": "Zamrznjena hrana"
+      },
+      "sq": {
+        "value": "Ushqim i ngrirë"
+      },
+      "sv": {
+        "value": "Frysta livsmedel"
+      },
+      "sw": {
+        "value": "Chakula kilichogandishwa"
+      },
+      "th": {
+        "value": "อาหารแช่แข็ง",
+        "romanization": "ahan chae khaeng"
+      },
+      "tr": {
+        "value": "Dondurulmuş gıda"
+      },
+      "uk": {
+        "value": "Заморожені продукти",
+        "romanization": "Zamorozheni produkty"
+      },
+      "ur": {
+        "value": "منجمد خوراک",
+        "romanization": "munjamid khurāk"
+      },
+      "uz": {
+        "value": "Muzlatilgan oziq-ovqat"
+      },
+      "vi": {
+        "value": "Đồ đông lạnh"
+      },
+      "zh": {
+        "value": "冷冻食品",
+        "romanization": "lěngdòng shípǐn"
+      }
+    },
+    "canned_goods": {
+      "ar": {
+        "value": "أغذية معلبة",
+        "romanization": "aghdhiya mu'allaba"
+      },
+      "az": {
+        "value": "Konservlər"
+      },
+      "be": {
+        "value": "Кансервы"
+      },
+      "bg": {
+        "value": "Консерви",
+        "romanization": "Konservi"
+      },
+      "bn": {
+        "value": "টিনজাত পণ্য",
+        "romanization": "ṭinjat ponno"
+      },
+      "ca": {
+        "value": "Conserves",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Konzervy"
+      },
+      "da": {
+        "value": "Konserves"
+      },
+      "de": {
+        "value": "Konserven",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κονσέρβες",
+        "article": "οι",
+        "romanization": "Konserves"
+      },
+      "en": {
+        "value": "Canned goods"
+      },
+      "es": {
+        "value": "Conservas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "محصولات کنسروی",
+        "romanization": "mahsulat-e konservi"
+      },
+      "fi": {
+        "value": "Säilykkeet"
+      },
+      "fil": {
+        "value": "De-lata"
+      },
+      "fr": {
+        "value": "Conserves",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Earraí stánaithe"
+      },
+      "ha": {
+        "value": "Kayan gwangwani"
+      },
+      "he": {
+        "value": "שימורים",
+        "romanization": "shimurim"
+      },
+      "hi": {
+        "value": "डिब्बा बंद भोजन",
+        "romanization": "ḍibbā band bhojan"
+      },
+      "hu": {
+        "value": "Konzerváruk"
+      },
+      "hr": {
+        "value": "Konzervirana hrana"
+      },
+      "id": {
+        "value": "Makanan kaleng"
+      },
+      "is": {
+        "value": "Niðursoðnar vörur"
+      },
+      "it": {
+        "value": "Cibo in scatola",
+        "article": "il"
+      },
+      "ja": {
+        "value": "缶詰",
+        "hiragana": "かんづめ",
+        "katakana": "カンヅメ",
+        "kanji": "缶詰",
+        "romanization": "kanzume"
+      },
+      "ko": {
+        "value": "통조림",
+        "romanization": "tongjorim"
+      },
+      "lt": {
+        "value": "Konservai"
+      },
+      "lv": {
+        "value": "Konservi"
+      },
+      "mn": {
+        "value": "Лаазалсан бүтээгдэхүүн",
+        "romanization": "Laazalsan büteegdekhüün"
+      },
+      "ms": {
+        "value": "Barangan dalam tin"
+      },
+      "nb": {
+        "value": "Hermetikk"
+      },
+      "nl": {
+        "value": "Conserven",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Żywność w puszkach"
+      },
+      "pt-BR": {
+        "value": "Enlatados",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Conservas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Conserve"
+      },
+      "ru": {
+        "value": "Консервы",
+        "romanization": "Konservy"
+      },
+      "sk": {
+        "value": "Konzervy"
+      },
+      "sl": {
+        "value": "Konzervirana hrana"
+      },
+      "sq": {
+        "value": "Konserva"
+      },
+      "sv": {
+        "value": "Konserver"
+      },
+      "sw": {
+        "value": "Bidhaa za makopo"
+      },
+      "th": {
+        "value": "อาหารกระป๋อง",
+        "romanization": "ahan krapong"
+      },
+      "tr": {
+        "value": "Konserve yiyecek"
+      },
+      "uk": {
+        "value": "Консерви",
+        "romanization": "Konservy"
+      },
+      "ur": {
+        "value": "ڈبہ بند اشیاء",
+        "romanization": "ḍabba band ashyā"
+      },
+      "uz": {
+        "value": "Konservalar"
+      },
+      "vi": {
+        "value": "Đồ hộp"
+      },
+      "zh": {
+        "value": "罐头食品",
+        "romanization": "guàntou shípǐn"
+      }
+    },
+    "snacks": {
+      "ar": {
+        "value": "وجبات خفيفة",
+        "romanization": "wajabat khafifa"
+      },
+      "az": {
+        "value": "Qəlyanaltılar"
+      },
+      "be": {
+        "value": "Закускі"
+      },
+      "bg": {
+        "value": "Закуски",
+        "romanization": "Zakuski"
+      },
+      "bn": {
+        "value": "স্ন্যাকস",
+        "romanization": "snaks"
+      },
+      "ca": {
+        "value": "Aperitius",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Pochutiny"
+      },
+      "da": {
+        "value": "Snacks"
+      },
+      "de": {
+        "value": "Snacks",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σνακ",
+        "article": "τα",
+        "romanization": "Snak"
+      },
+      "en": {
+        "value": "Snacks"
+      },
+      "es": {
+        "value": "Aperitivos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "تنقلات",
+        "romanization": "tanagholat"
+      },
+      "fi": {
+        "value": "Välipalat"
+      },
+      "fil": {
+        "value": "Meryenda"
+      },
+      "fr": {
+        "value": "Snacks",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Sneaiceanna"
+      },
+      "ha": {
+        "value": "Abun ciye-ciye"
+      },
+      "he": {
+        "value": "חטיפים",
+        "romanization": "khatifim"
+      },
+      "hi": {
+        "value": "स्नैक्स",
+        "romanization": "snaiks"
+      },
+      "hu": {
+        "value": "Rágcsálnivalók"
+      },
+      "hr": {
+        "value": "Grickalice"
+      },
+      "id": {
+        "value": "Makanan ringan"
+      },
+      "is": {
+        "value": "Snakk"
+      },
+      "it": {
+        "value": "Spuntini",
+        "article": "gli"
+      },
+      "ja": {
+        "value": "スナック菓子",
+        "hiragana": "すなっくがし",
+        "katakana": "スナックガシ",
+        "kanji": "スナック菓子",
+        "romanization": "sunakkugashi"
+      },
+      "ko": {
+        "value": "간식",
+        "romanization": "gansik"
+      },
+      "lt": {
+        "value": "Užkandžiai"
+      },
+      "lv": {
+        "value": "Uzkodas"
+      },
+      "mn": {
+        "value": "Зууш",
+        "romanization": "Zuush"
+      },
+      "ms": {
+        "value": "Snek"
+      },
+      "nb": {
+        "value": "Snacks"
+      },
+      "nl": {
+        "value": "Snacks",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przekąski"
+      },
+      "pt-BR": {
+        "value": "Lanches",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Snacks",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Gustări"
+      },
+      "ru": {
+        "value": "Закуски",
+        "romanization": "Zakuski"
+      },
+      "sk": {
+        "value": "Pochutiny"
+      },
+      "sl": {
+        "value": "Prigrizki"
+      },
+      "sq": {
+        "value": "Ushqime të lehta"
+      },
+      "sv": {
+        "value": "Snacks"
+      },
+      "sw": {
+        "value": "Vitafunio"
+      },
+      "th": {
+        "value": "ขนมขบเคี้ยว",
+        "romanization": "khanom khop khiao"
+      },
+      "tr": {
+        "value": "Atıştırmalıklar"
+      },
+      "uk": {
+        "value": "Снеки",
+        "romanization": "Sneky"
+      },
+      "ur": {
+        "value": "سنیکس",
+        "romanization": "snaiks"
+      },
+      "uz": {
+        "value": "Gazaklar"
+      },
+      "vi": {
+        "value": "Đồ ăn vặt"
+      },
+      "zh": {
+        "value": "零食",
+        "romanization": "língshí"
+      }
+    },
+    "sweets_and_chocolates": {
+      "ar": {
+        "value": "حلويات وشوكولاتة",
+        "romanization": "halawiyat wa shukulata"
+      },
+      "az": {
+        "value": "Şirniyyat və şokoladlar"
+      },
+      "be": {
+        "value": "Прысмакі і шакалад"
+      },
+      "bg": {
+        "value": "Сладости и шоколади",
+        "romanization": "Sladosti i shokoladi"
+      },
+      "bn": {
+        "value": "মিষ্টি এবং চকোলেট",
+        "romanization": "mishṭi ebong chokoleṭ"
+      },
+      "ca": {
+        "value": "Dolços i xocolates",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Sladkosti a čokoláda"
+      },
+      "da": {
+        "value": "Slik og chokolade"
+      },
+      "de": {
+        "value": "Süßigkeiten und Schokoladen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γλυκά και σοκολάτες",
+        "article": "τα",
+        "romanization": "Glyka kai sokolates"
+      },
+      "en": {
+        "value": "Sweets and chocolates"
+      },
+      "es": {
+        "value": "Dulces y chocolates",
+        "article": "los"
+      },
+      "fa": {
+        "value": "شیرینی و شکلات",
+        "romanization": "shirini va shokolat"
+      },
+      "fi": {
+        "value": "Makeiset ja suklaat"
+      },
+      "fil": {
+        "value": "Matatamis at tsokolate"
+      },
+      "fr": {
+        "value": "Bonbons et chocolats",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Milseáin agus seacláidí"
+      },
+      "ha": {
+        "value": "Abubuwan zaki da cakulan"
+      },
+      "he": {
+        "value": "ממתקים ושוקולדים",
+        "romanization": "mamtakim veshokoladim"
+      },
+      "hi": {
+        "value": "मिठाई और चॉकलेट",
+        "romanization": "miṭhāī aur chokleṭ"
+      },
+      "hu": {
+        "value": "Édességek és csokoládék"
+      },
+      "hr": {
+        "value": "Slatkiši i čokolade"
+      },
+      "id": {
+        "value": "Permen dan cokelat"
+      },
+      "is": {
+        "value": "Sælgæti og súkkulaði"
+      },
+      "it": {
+        "value": "Dolci e cioccolatini",
+        "article": "i"
+      },
+      "ja": {
+        "value": "お菓子・チョコレート",
+        "hiragana": "おかし・ちょこれーと",
+        "katakana": "オカシ・チョコレート",
+        "kanji": "お菓子・チョコレート",
+        "romanization": "okashi chokorēto"
+      },
+      "ko": {
+        "value": "사탕과 초콜릿",
+        "romanization": "satanggwa chokollit"
+      },
+      "lt": {
+        "value": "Saldainiai ir šokoladas"
+      },
+      "lv": {
+        "value": "Saldumi un šokolāde"
+      },
+      "mn": {
+        "value": "Амттан, шоколад",
+        "romanization": "Amttan, shokolad"
+      },
+      "ms": {
+        "value": "Gula-gula dan coklat"
+      },
+      "nb": {
+        "value": "Søtsaker og sjokolade"
+      },
+      "nl": {
+        "value": "Snoep en chocolade",
+        "article": "het",
+        "word_with_article": "snoep en de chocolade"
+      },
+      "pl": {
+        "value": "Słodycze i czekolady"
+      },
+      "pt-BR": {
+        "value": "Doces e chocolates",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Doces e chocolates",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Dulciuri și ciocolată"
+      },
+      "ru": {
+        "value": "Конфеты и шоколад",
+        "romanization": "Konfety i shokolad"
+      },
+      "sk": {
+        "value": "Sladkosti a čokolády"
+      },
+      "sl": {
+        "value": "Sladkarije in čokolade"
+      },
+      "sq": {
+        "value": "Ëmbëlsira dhe çokollata"
+      },
+      "sv": {
+        "value": "Godis och choklad"
+      },
+      "sw": {
+        "value": "Pipi na chokoleti"
+      },
+      "th": {
+        "value": "ขนมหวานและช็อกโกแลต",
+        "romanization": "khanom wan lae chokkolaet"
+      },
+      "tr": {
+        "value": "Şekerler ve çikolatalar"
+      },
+      "uk": {
+        "value": "Солодощі та шоколад",
+        "romanization": "Solodoshchi ta shokolad"
+      },
+      "ur": {
+        "value": "میٹھائیاں اور چاکلیٹ",
+        "romanization": "mīṭhāiyān aur chākleṭ"
+      },
+      "uz": {
+        "value": "Shirinliklar va shokoladlar"
+      },
+      "vi": {
+        "value": "Kẹo và sô cô la"
+      },
+      "zh": {
+        "value": "糖果和巧克力",
+        "romanization": "tángguǒ hé qiǎokèlì"
+      }
+    },
+    "household_items": {
+      "ar": {
+        "value": "مستلزمات منزلية",
+        "romanization": "mustalzamat manziliyya"
+      },
+      "az": {
+        "value": "Məişət malları"
+      },
+      "be": {
+        "value": "Бытавыя прадметы"
+      },
+      "bg": {
+        "value": "Домакински артикули",
+        "romanization": "Domakinski artikuli"
+      },
+      "bn": {
+        "value": "ঘরোয়া পণ্য",
+        "romanization": "ghoroya ponno"
+      },
+      "ca": {
+        "value": "Articles per a la llar",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Čisticí prostředky"
+      },
+      "da": {
+        "value": "Rengøringsmidler"
+      },
+      "de": {
+        "value": "Reinigungsmittel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Είδη οικιακής χρήσης",
+        "article": "τα",
+        "romanization": "Eidi oikiakis chrisis"
+      },
+      "en": {
+        "value": "Cleaning products"
+      },
+      "es": {
+        "value": "Productos de limpieza",
+        "article": "los"
+      },
+      "fa": {
+        "value": "وسایل خانه",
+        "romanization": "vasayel-e khaneh"
+      },
+      "fi": {
+        "value": "Puhdistusaineet"
+      },
+      "fil": {
+        "value": "Gamit sa bahay"
+      },
+      "fr": {
+        "value": "Produits ménagers",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Earraí tí"
+      },
+      "ha": {
+        "value": "Kayan gida"
+      },
+      "he": {
+        "value": "מוצרים לבית",
+        "romanization": "mutsarim labayit"
+      },
+      "hi": {
+        "value": "घरेलू सामान",
+        "romanization": "gharelū sāmān"
+      },
+      "hu": {
+        "value": "Tisztítószerek"
+      },
+      "hr": {
+        "value": "Sredstva za čišćenje"
+      },
+      "id": {
+        "value": "Kebutuhan rumah tangga"
+      },
+      "is": {
+        "value": "Hreinlætisvörur"
+      },
+      "it": {
+        "value": "Prodotti per la pulizia",
+        "article": "i"
+      },
+      "ja": {
+        "value": "掃除用品",
+        "hiragana": "そうじようひん",
+        "katakana": "ソウジヨウヒン",
+        "kanji": "掃除用品",
+        "romanization": "sōjiyōhin"
+      },
+      "ko": {
+        "value": "생활용품",
+        "romanization": "saenghwallyongpum"
+      },
+      "lt": {
+        "value": "Valymo priemonės"
+      },
+      "lv": {
+        "value": "Tīrīšanas līdzekļi"
+      },
+      "mn": {
+        "value": "Цэвэрлэгээний бүтээгдэхүүн",
+        "romanization": "Tseverlegeeniy büteegdekhüün"
+      },
+      "ms": {
+        "value": "Barangan rumah"
+      },
+      "nb": {
+        "value": "Rengjøringsmidler"
+      },
+      "nl": {
+        "value": "Schoonmaakmiddelen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Artykuły gospodarstwa domowego"
+      },
+      "pt-BR": {
+        "value": "Produtos de limpeza",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Produtos de limpeza",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Produse de curățenie"
+      },
+      "ru": {
+        "value": "Хозяйственные товары",
+        "romanization": "Khozyaystvennyye tovary"
+      },
+      "sk": {
+        "value": "Čistiace prostriedky"
+      },
+      "sl": {
+        "value": "Čistila"
+      },
+      "sq": {
+        "value": "Produkte pastrimi"
+      },
+      "sv": {
+        "value": "Rengöringsmedel"
+      },
+      "sw": {
+        "value": "Vifaa vya nyumbani"
+      },
+      "th": {
+        "value": "ของใช้ในบ้าน",
+        "romanization": "khong chai nai ban"
+      },
+      "tr": {
+        "value": "Temizlik ürünleri"
+      },
+      "uk": {
+        "value": "Господарські товари",
+        "romanization": "Hospodarski tovary"
+      },
+      "ur": {
+        "value": "گھریلو اشیاء",
+        "romanization": "gharelū ashyā"
+      },
+      "uz": {
+        "value": "Uy-ro‘zg‘or buyumlari"
+      },
+      "vi": {
+        "value": "Vật dụng trong nhà"
+      },
+      "zh": {
+        "value": "家居用品",
+        "romanization": "jiājū yòngpǐn"
+      }
+    },
+    "organic_products": {
+      "ar": {
+        "value": "منتجات عضوية",
+        "romanization": "muntajat udwiya"
+      },
+      "az": {
+        "value": "Üzvi məhsullar"
+      },
+      "be": {
+        "value": "Арганічныя прадукты"
+      },
+      "bg": {
+        "value": "Био продукти",
+        "romanization": "Bio produkti"
+      },
+      "bn": {
+        "value": "জৈব পণ্য",
+        "romanization": "joibo ponno"
+      },
+      "ca": {
+        "value": "Productes ecològics",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Biopotraviny"
+      },
+      "da": {
+        "value": "Økologiske produkter"
+      },
+      "de": {
+        "value": "Bioprodukte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βιολογικά προϊόντα",
+        "article": "τα",
+        "romanization": "Viologika proionda"
+      },
+      "en": {
+        "value": "Organic products"
+      },
+      "es": {
+        "value": "Productos ecológicos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "محصولات ارگانیک",
+        "romanization": "mahsulat-e organik"
+      },
+      "fi": {
+        "value": "Luomutuotteet"
+      },
+      "fil": {
+        "value": "Organic na produkto"
+      },
+      "fr": {
+        "value": "Produits biologiques",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Táirgí orgánacha"
+      },
+      "ha": {
+        "value": "Kayayyakin halitta"
+      },
+      "he": {
+        "value": "מוצרים אורגניים",
+        "romanization": "mutsarim organiyim"
+      },
+      "hi": {
+        "value": "जैविक उत्पाद",
+        "romanization": "jaivik utpād"
+      },
+      "hu": {
+        "value": "Biotermékek"
+      },
+      "hr": {
+        "value": "Ekološki proizvodi"
+      },
+      "id": {
+        "value": "Produk organik"
+      },
+      "is": {
+        "value": "Lífrænar vörur"
+      },
+      "it": {
+        "value": "Prodotti biologici",
+        "article": "i"
+      },
+      "ja": {
+        "value": "オーガニック食品",
+        "hiragana": "おーがにっくしょくひん",
+        "katakana": "オーガニックショクヒン",
+        "kanji": "オーガニック食品",
+        "romanization": "ōganikkushokuhin"
+      },
+      "ko": {
+        "value": "유기농 제품",
+        "romanization": "yuginong jepum"
+      },
+      "lt": {
+        "value": "Ekologiški produktai"
+      },
+      "lv": {
+        "value": "Bioloģiskie produkti"
+      },
+      "mn": {
+        "value": "Органик бүтээгдэхүүн",
+        "romanization": "Organik büteegdekhüün"
+      },
+      "ms": {
+        "value": "Produk organik"
+      },
+      "nb": {
+        "value": "Økologiske produkter"
+      },
+      "nl": {
+        "value": "Biologische producten",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Produkty ekologiczne"
+      },
+      "pt-BR": {
+        "value": "Produtos orgânicos",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Produtos biológicos",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Produse bio"
+      },
+      "ru": {
+        "value": "Органические продукты",
+        "romanization": "Organicheskiye produkty"
+      },
+      "sk": {
+        "value": "Bio produkty"
+      },
+      "sl": {
+        "value": "Ekološki izdelki"
+      },
+      "sq": {
+        "value": "Produkte organike"
+      },
+      "sv": {
+        "value": "Ekologiska produkter"
+      },
+      "sw": {
+        "value": "Bidhaa za asili"
+      },
+      "th": {
+        "value": "ผลิตภัณฑ์ออร์แกนิค",
+        "romanization": "phalitphan okaenik"
+      },
+      "tr": {
+        "value": "Organik ürünler"
+      },
+      "uk": {
+        "value": "Органічні продукти",
+        "romanization": "Orhanichni produkty"
+      },
+      "ur": {
+        "value": "نامیاتی مصنوعات",
+        "romanization": "nāmiyātī masnū'āt"
+      },
+      "uz": {
+        "value": "Organik mahsulotlar"
+      },
+      "vi": {
+        "value": "Sản phẩm hữu cơ"
+      },
+      "zh": {
+        "value": "有机产品",
+        "romanization": "yǒujī chǎnpǐn"
+      }
+    }
+  }
+}

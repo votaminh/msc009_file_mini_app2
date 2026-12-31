@@ -1,0 +1,1830 @@
+{
+  "default": {
+    "book": {
+      "with_image": true,
+      "ar": {
+        "value": "كتاب",
+        "romanization": "kitab"
+      },
+      "az": {
+        "value": "Kitab"
+      },
+      "be": {
+        "value": "Кніга"
+      },
+      "bg": {
+        "value": "Книга",
+        "romanization": "Kniga"
+      },
+      "bn": {
+        "value": "বই",
+        "romanization": "boi"
+      },
+      "ca": {
+        "value": "Llibre",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kniha"
+      },
+      "da": {
+        "value": "Bog",
+        "article": "en"
+      },
+      "de": {
+        "value": "Buch",
+        "article": "das"
+      },
+      "el": {
+        "value": "Βιβλίο",
+        "article": "το",
+        "romanization": "Vivlio"
+      },
+      "en": {
+        "value": "Book"
+      },
+      "es": {
+        "value": "Libro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کتاب",
+        "romanization": "ketab"
+      },
+      "fi": {
+        "value": "Kirja"
+      },
+      "fil": {
+        "value": "Aklat"
+      },
+      "fr": {
+        "value": "Livre",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Leabhar"
+      },
+      "ha": {
+        "value": "Littafi"
+      },
+      "he": {
+        "value": "ספר",
+        "romanization": "sefer"
+      },
+      "hi": {
+        "value": "किताब",
+        "romanization": "kitāb"
+      },
+      "hu": {
+        "value": "Könyv"
+      },
+      "hr": {
+        "value": "Knjiga"
+      },
+      "id": {
+        "value": "Buku"
+      },
+      "is": {
+        "value": "Bók"
+      },
+      "it": {
+        "value": "Libro",
+        "article": "il"
+      },
+      "ja": {
+        "value": "本",
+        "hiragana": "ほん",
+        "katakana": "ホン",
+        "kanji": "本",
+        "romanization": "hon"
+      },
+      "ko": {
+        "value": "책",
+        "romanization": "chaek"
+      },
+      "lt": {
+        "value": "Knyga"
+      },
+      "lv": {
+        "value": "Grāmata"
+      },
+      "mn": {
+        "value": "Ном",
+        "romanization": "Nom"
+      },
+      "ms": {
+        "value": "Buku"
+      },
+      "nb": {
+        "value": "Bok",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Boek",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Książka"
+      },
+      "pt-BR": {
+        "value": "Livro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Livro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Carte"
+      },
+      "ru": {
+        "value": "Книга",
+        "romanization": "Kniga"
+      },
+      "sk": {
+        "value": "Kniha"
+      },
+      "sl": {
+        "value": "Knjiga"
+      },
+      "sq": {
+        "value": "Libër"
+      },
+      "sv": {
+        "value": "Bok",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kitabu"
+      },
+      "th": {
+        "value": "หนังสือ",
+        "romanization": "nang sue"
+      },
+      "tr": {
+        "value": "Kitap"
+      },
+      "uk": {
+        "value": "Книга",
+        "romanization": "Knyha"
+      },
+      "ur": {
+        "value": "کتاب",
+        "romanization": "kitāb"
+      },
+      "uz": {
+        "value": "Kitob"
+      },
+      "vi": {
+        "value": "Sách"
+      },
+      "zh": {
+        "value": "书",
+        "romanization": "shū"
+      }
+    },
+    "pen": {
+      "with_image": true,
+      "ar": {
+        "value": "قلم",
+        "romanization": "qalam"
+      },
+      "az": {
+        "value": "Qələm"
+      },
+      "be": {
+        "value": "Ручка"
+      },
+      "bg": {
+        "value": "Химикалка",
+        "romanization": "Himikalka"
+      },
+      "bn": {
+        "value": "কলম",
+        "romanization": "kolom"
+      },
+      "ca": {
+        "value": "Bolígraf",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Pero"
+      },
+      "da": {
+        "value": "Pen",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kugelschreiber",
+        "article": "der"
+      },
+      "el": {
+        "value": "Στιλό",
+        "article": "το",
+        "romanization": "Stilo"
+      },
+      "en": {
+        "value": "Pen"
+      },
+      "es": {
+        "value": "Bolígrafo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "خودکار",
+        "romanization": "khodkar"
+      },
+      "fi": {
+        "value": "Kynä"
+      },
+      "fil": {
+        "value": "Bolpen"
+      },
+      "fr": {
+        "value": "Stylo",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Peann"
+      },
+      "ha": {
+        "value": "Alkalami"
+      },
+      "he": {
+        "value": "עט",
+        "romanization": "et"
+      },
+      "hi": {
+        "value": "कलम",
+        "romanization": "kalam"
+      },
+      "hu": {
+        "value": "Toll"
+      },
+      "hr": {
+        "value": "Kemijska olovka"
+      },
+      "id": {
+        "value": "Pulpen"
+      },
+      "is": {
+        "value": "Penni"
+      },
+      "it": {
+        "value": "Penna",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ペン",
+        "hiragana": "ぺん",
+        "katakana": "ペン",
+        "romanization": "pen"
+      },
+      "ko": {
+        "value": "펜",
+        "romanization": "pen"
+      },
+      "lt": {
+        "value": "Rašiklis"
+      },
+      "lv": {
+        "value": "Pildspalva"
+      },
+      "mn": {
+        "value": "Үзэг",
+        "romanization": "Üzeg"
+      },
+      "ms": {
+        "value": "Pen"
+      },
+      "nb": {
+        "value": "Penn",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Pen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Długopis"
+      },
+      "pt-BR": {
+        "value": "Caneta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Caneta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pix"
+      },
+      "ru": {
+        "value": "Ручка",
+        "romanization": "Ruchka"
+      },
+      "sk": {
+        "value": "Pero"
+      },
+      "sl": {
+        "value": "Kemični svinčnik"
+      },
+      "sq": {
+        "value": "Stilolaps"
+      },
+      "sv": {
+        "value": "Penna",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kalamu"
+      },
+      "th": {
+        "value": "ปากกา",
+        "romanization": "pak ka"
+      },
+      "tr": {
+        "value": "Tükenmez kalem"
+      },
+      "uk": {
+        "value": "Ручка",
+        "romanization": "Ruchka"
+      },
+      "ur": {
+        "value": "قلم",
+        "romanization": "qalam"
+      },
+      "uz": {
+        "value": "Ruchka"
+      },
+      "vi": {
+        "value": "Bút"
+      },
+      "zh": {
+        "value": "圆珠笔",
+        "romanization": "yuánzhūbǐ"
+      }
+    },
+    "pencil": {
+      "with_image": true,
+      "ar": {
+        "value": "قلم رصاص",
+        "romanization": "qalam rasas"
+      },
+      "az": {
+        "value": "Karandaş"
+      },
+      "be": {
+        "value": "Аловак"
+      },
+      "bg": {
+        "value": "Молив",
+        "romanization": "Moliv"
+      },
+      "bn": {
+        "value": "পেন্সিল",
+        "romanization": "pensil"
+      },
+      "ca": {
+        "value": "Llapis",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Tužka"
+      },
+      "da": {
+        "value": "Blyant",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bleistift",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μολύβι",
+        "article": "το",
+        "romanization": "Molyvi"
+      },
+      "en": {
+        "value": "Pencil"
+      },
+      "es": {
+        "value": "Lápiz",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مداد",
+        "romanization": "medad"
+      },
+      "fi": {
+        "value": "Lyijykynä"
+      },
+      "fil": {
+        "value": "Lapis"
+      },
+      "fr": {
+        "value": "Crayon",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Peann luaidhe"
+      },
+      "ha": {
+        "value": "Fensir"
+      },
+      "he": {
+        "value": "עיפרון",
+        "romanization": "iparon"
+      },
+      "hi": {
+        "value": "पेंसिल",
+        "romanization": "pensil"
+      },
+      "hu": {
+        "value": "Ceruza"
+      },
+      "hr": {
+        "value": "Olovka"
+      },
+      "id": {
+        "value": "Pensil"
+      },
+      "is": {
+        "value": "Blýantur"
+      },
+      "it": {
+        "value": "Matita",
+        "article": "la"
+      },
+      "ja": {
+        "value": "鉛筆",
+        "hiragana": "えんぴつ",
+        "katakana": "エンピツ",
+        "kanji": "鉛筆",
+        "romanization": "enpitsu"
+      },
+      "ko": {
+        "value": "연필",
+        "romanization": "yeonpil"
+      },
+      "lt": {
+        "value": "Pieštukas"
+      },
+      "lv": {
+        "value": "Zīmulis"
+      },
+      "mn": {
+        "value": "Харандаа",
+        "romanization": "Kharandaa"
+      },
+      "ms": {
+        "value": "Pensel"
+      },
+      "nb": {
+        "value": "Blyant",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Potlood",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Ołówek"
+      },
+      "pt-BR": {
+        "value": "Lápis",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Lápis",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Creion"
+      },
+      "ru": {
+        "value": "Карандаш",
+        "romanization": "Karandash"
+      },
+      "sk": {
+        "value": "Ceruzka"
+      },
+      "sl": {
+        "value": "Svinčnik"
+      },
+      "sq": {
+        "value": "Laps"
+      },
+      "sv": {
+        "value": "Blyertspenna",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Penseli"
+      },
+      "th": {
+        "value": "ดินสอ",
+        "romanization": "dinso"
+      },
+      "tr": {
+        "value": "Kurşun kalem"
+      },
+      "uk": {
+        "value": "Олівець",
+        "romanization": "Olivets"
+      },
+      "ur": {
+        "value": "پنسل",
+        "romanization": "pensil"
+      },
+      "uz": {
+        "value": "Qalam"
+      },
+      "vi": {
+        "value": "Bút chì"
+      },
+      "zh": {
+        "value": "铅笔",
+        "romanization": "qiānbǐ"
+      }
+    },
+    "notebook": {
+      "with_image": true,
+      "ar": {
+        "value": "دفتر",
+        "romanization": "daftar"
+      },
+      "az": {
+        "value": "Dəftər"
+      },
+      "be": {
+        "value": "Школьны сшытак"
+      },
+      "bg": {
+        "value": "Тетрадка",
+        "romanization": "Tetradka"
+      },
+      "bn": {
+        "value": "খাতা",
+        "romanization": "khata"
+      },
+      "ca": {
+        "value": "Quadern",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sešit"
+      },
+      "da": {
+        "value": "Notesbog",
+        "article": "en"
+      },
+      "de": {
+        "value": "Notizbuch",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σημειωματάριο",
+        "article": "το",
+        "romanization": "Simeiomatario"
+      },
+      "en": {
+        "value": "Notebook"
+      },
+      "es": {
+        "value": "Cuaderno",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دفتر",
+        "romanization": "daftar"
+      },
+      "fi": {
+        "value": "Vihko"
+      },
+      "fil": {
+        "value": "Kuwaderno"
+      },
+      "fr": {
+        "value": "Cahier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Leabhar nótaí"
+      },
+      "ha": {
+        "value": "Littafin rubutu"
+      },
+      "he": {
+        "value": "מחברת",
+        "romanization": "makhberet"
+      },
+      "hi": {
+        "value": "नोटबुक",
+        "romanization": "noṭbuk"
+      },
+      "hu": {
+        "value": "Füzet"
+      },
+      "hr": {
+        "value": "Bilježnica"
+      },
+      "id": {
+        "value": "Buku catatan"
+      },
+      "is": {
+        "value": "Minnisbók"
+      },
+      "it": {
+        "value": "Quaderno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ノート",
+        "hiragana": "のーと",
+        "katakana": "ノート",
+        "romanization": "nōto"
+      },
+      "ko": {
+        "value": "공책",
+        "romanization": "gongchaek"
+      },
+      "lt": {
+        "value": "Sąsiuvinis"
+      },
+      "lv": {
+        "value": "Burtnīca"
+      },
+      "mn": {
+        "value": "Дэвтэр",
+        "romanization": "Devter"
+      },
+      "ms": {
+        "value": "Buku nota"
+      },
+      "nb": {
+        "value": "Notatbok",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Schrift",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Zeszyt"
+      },
+      "pt-BR": {
+        "value": "Caderno",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Caderno",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Caiet"
+      },
+      "ru": {
+        "value": "Тетрадь",
+        "romanization": "Tetrad"
+      },
+      "sk": {
+        "value": "Zošit"
+      },
+      "sl": {
+        "value": "Zvezek"
+      },
+      "sq": {
+        "value": "Fletore"
+      },
+      "sv": {
+        "value": "Anteckningsbok",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Daftari"
+      },
+      "th": {
+        "value": "สมุดบันทึก",
+        "romanization": "samut banthuek"
+      },
+      "tr": {
+        "value": "Defter"
+      },
+      "uk": {
+        "value": "Зошит",
+        "romanization": "Zoshyt"
+      },
+      "ur": {
+        "value": "نوٹ بک",
+        "romanization": "noṭ buk"
+      },
+      "uz": {
+        "value": "Daftar"
+      },
+      "vi": {
+        "value": "Sổ tay"
+      },
+      "zh": {
+        "value": "笔记本",
+        "romanization": "bǐjìběn"
+      }
+    },
+    "backpack": {
+      "with_image": true,
+      "ar": {
+        "value": "حقيبة ظهر",
+        "romanization": "haqibat zahr"
+      },
+      "az": {
+        "value": "Arxa çantası"
+      },
+      "be": {
+        "value": "Заплечнік"
+      },
+      "bg": {
+        "value": "Раница",
+        "romanization": "Ranitsa"
+      },
+      "bn": {
+        "value": "ব্যাকপ্যাক",
+        "romanization": "bakpak"
+      },
+      "ca": {
+        "value": "Motxilla",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Batoh"
+      },
+      "da": {
+        "value": "Rygsæk",
+        "article": "en"
+      },
+      "de": {
+        "value": "Rucksack",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σακίδιο πλάτης",
+        "article": "το",
+        "romanization": "Sakidio platis"
+      },
+      "en": {
+        "value": "Backpack"
+      },
+      "es": {
+        "value": "Mochila",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کوله‌پشتی",
+        "romanization": "kule-poshti"
+      },
+      "fi": {
+        "value": "Reppu"
+      },
+      "fil": {
+        "value": "Backpack"
+      },
+      "fr": {
+        "value": "Sac à dos",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Mála droma"
+      },
+      "ha": {
+        "value": "Jakar baya"
+      },
+      "he": {
+        "value": "תיק גב",
+        "romanization": "tik gav"
+      },
+      "hi": {
+        "value": "बैकपैक",
+        "romanization": "baikpaik"
+      },
+      "hu": {
+        "value": "Hátizsák"
+      },
+      "hr": {
+        "value": "Ruksak"
+      },
+      "id": {
+        "value": "Ransel"
+      },
+      "is": {
+        "value": "Bakpoki"
+      },
+      "it": {
+        "value": "Zaino",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "リュックサック",
+        "hiragana": "りゅっくさっく",
+        "katakana": "リュックサック",
+        "romanization": "ryukkusakku"
+      },
+      "ko": {
+        "value": "배낭",
+        "romanization": "baenang"
+      },
+      "lt": {
+        "value": "Kuprinė"
+      },
+      "lv": {
+        "value": "Mugursoma"
+      },
+      "mn": {
+        "value": "Үүргэвч",
+        "romanization": "Üürgevch"
+      },
+      "ms": {
+        "value": "Beg galas"
+      },
+      "nb": {
+        "value": "Ryggsekk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Rugzak",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Plecak"
+      },
+      "pt-BR": {
+        "value": "Mochila",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Mochila",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Rucsac"
+      },
+      "ru": {
+        "value": "Рюкзак",
+        "romanization": "Ryukzak"
+      },
+      "sk": {
+        "value": "Batoh"
+      },
+      "sl": {
+        "value": "Nahrbtnik"
+      },
+      "sq": {
+        "value": "Çantë shpine"
+      },
+      "sv": {
+        "value": "Ryggsäck",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mkoba"
+      },
+      "th": {
+        "value": "กระเป๋าเป้",
+        "romanization": "krapao pe"
+      },
+      "tr": {
+        "value": "Sırt çantası"
+      },
+      "uk": {
+        "value": "Рюкзак",
+        "romanization": "Ryukzak"
+      },
+      "ur": {
+        "value": "بیگ پیک",
+        "romanization": "baig paik"
+      },
+      "uz": {
+        "value": "Ryukzak"
+      },
+      "vi": {
+        "value": "Ba lô"
+      },
+      "zh": {
+        "value": "背包",
+        "romanization": "bèibāo"
+      }
+    },
+    "eraser": {
+      "with_image": true,
+      "ar": {
+        "value": "ممحاة",
+        "romanization": "mimha"
+      },
+      "az": {
+        "value": "Pozan"
+      },
+      "be": {
+        "value": "Гумка"
+      },
+      "bg": {
+        "value": "Гума",
+        "romanization": "Guma"
+      },
+      "bn": {
+        "value": "ইরেজার",
+        "romanization": "irejar"
+      },
+      "ca": {
+        "value": "Goma d’esborrar",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Guma"
+      },
+      "da": {
+        "value": "Viskelæder",
+        "article": "et"
+      },
+      "de": {
+        "value": "Radiergummi",
+        "article": "der"
+      },
+      "el": {
+        "value": "Γόμα",
+        "article": "η",
+        "romanization": "Goma"
+      },
+      "en": {
+        "value": "Eraser"
+      },
+      "es": {
+        "value": "Goma de borrar",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پاک‌کن",
+        "romanization": "pak-kon"
+      },
+      "fi": {
+        "value": "Pyyhekumi"
+      },
+      "fil": {
+        "value": "Pambura"
+      },
+      "fr": {
+        "value": "Gomme",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Scriosán"
+      },
+      "ha": {
+        "value": "Goge"
+      },
+      "he": {
+        "value": "מחק",
+        "romanization": "makhak"
+      },
+      "hi": {
+        "value": "इरेज़र",
+        "romanization": "irezar"
+      },
+      "hu": {
+        "value": "Radír"
+      },
+      "hr": {
+        "value": "Gumica"
+      },
+      "id": {
+        "value": "Penghapus"
+      },
+      "is": {
+        "value": "Strokleður"
+      },
+      "it": {
+        "value": "Gomma",
+        "article": "la"
+      },
+      "ja": {
+        "value": "消しゴム",
+        "hiragana": "けしごむ",
+        "katakana": "ケシゴム",
+        "kanji": "消しゴム",
+        "romanization": "keshigomu"
+      },
+      "ko": {
+        "value": "지우개",
+        "romanization": "jiugae"
+      },
+      "lt": {
+        "value": "Trintukas"
+      },
+      "lv": {
+        "value": "Dzēšgumija"
+      },
+      "mn": {
+        "value": "Баллуур",
+        "romanization": "Balluur"
+      },
+      "ms": {
+        "value": "Pemadam"
+      },
+      "nb": {
+        "value": "Viskelær",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Gum",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Gumka"
+      },
+      "pt-BR": {
+        "value": "Borracha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Borracha",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Radieră"
+      },
+      "ru": {
+        "value": "Ластик",
+        "romanization": "Lastik"
+      },
+      "sk": {
+        "value": "Gumka"
+      },
+      "sl": {
+        "value": "Radirka"
+      },
+      "sq": {
+        "value": "Gomë"
+      },
+      "sv": {
+        "value": "Suddgummi",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kifutio"
+      },
+      "th": {
+        "value": "ยางลบ",
+        "romanization": "yang lop"
+      },
+      "tr": {
+        "value": "Silgi"
+      },
+      "uk": {
+        "value": "Гумка",
+        "romanization": "Humka"
+      },
+      "ur": {
+        "value": "ربر",
+        "romanization": "rabar"
+      },
+      "uz": {
+        "value": "O‘chirg‘ich"
+      },
+      "vi": {
+        "value": "Tẩy"
+      },
+      "zh": {
+        "value": "橡皮",
+        "romanization": "xiàngpí"
+      }
+    },
+    "ruler": {
+      "with_image": true,
+      "ar": {
+        "value": "مسطرة",
+        "romanization": "mistara"
+      },
+      "az": {
+        "value": "Xətkeş"
+      },
+      "be": {
+        "value": "Лінейка"
+      },
+      "bg": {
+        "value": "Линийка",
+        "romanization": "Liniyka"
+      },
+      "bn": {
+        "value": "স্কেল",
+        "romanization": "skel"
+      },
+      "ca": {
+        "value": "Regle",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Pravítko"
+      },
+      "da": {
+        "value": "Lineal",
+        "article": "en"
+      },
+      "de": {
+        "value": "Lineal",
+        "article": "das"
+      },
+      "el": {
+        "value": "Χάρακας",
+        "article": "ο",
+        "romanization": "Charakas"
+      },
+      "en": {
+        "value": "Ruler"
+      },
+      "es": {
+        "value": "Regla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "خط‌کش",
+        "romanization": "khat-kesh"
+      },
+      "fi": {
+        "value": "Viivoitin"
+      },
+      "fil": {
+        "value": "Ruler"
+      },
+      "fr": {
+        "value": "Règle",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Rialóir"
+      },
+      "ha": {
+        "value": "Ma’aunin layi"
+      },
+      "he": {
+        "value": "סרגל",
+        "romanization": "sargel"
+      },
+      "hi": {
+        "value": "स्केल",
+        "romanization": "skel"
+      },
+      "hu": {
+        "value": "Vonalzó"
+      },
+      "hr": {
+        "value": "Ravnalo"
+      },
+      "id": {
+        "value": "Penggaris"
+      },
+      "is": {
+        "value": "Reglustika"
+      },
+      "it": {
+        "value": "Righello",
+        "article": "il"
+      },
+      "ja": {
+        "value": "定規",
+        "hiragana": "じょうぎ",
+        "katakana": "ジョウギ",
+        "kanji": "定規",
+        "romanization": "jōgi"
+      },
+      "ko": {
+        "value": "자",
+        "romanization": "ja"
+      },
+      "lt": {
+        "value": "Liniuotė"
+      },
+      "lv": {
+        "value": "Lineāls"
+      },
+      "mn": {
+        "value": "Шугам",
+        "romanization": "Shugam"
+      },
+      "ms": {
+        "value": "Pembaris"
+      },
+      "nb": {
+        "value": "Linjal",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Liniaal",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Linijka"
+      },
+      "pt-BR": {
+        "value": "Régua",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Régua",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Riglă"
+      },
+      "ru": {
+        "value": "Линейка",
+        "romanization": "Lineyka"
+      },
+      "sk": {
+        "value": "Pravítko"
+      },
+      "sl": {
+        "value": "Ravnilo"
+      },
+      "sq": {
+        "value": "Vizore"
+      },
+      "sv": {
+        "value": "Linjal",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Rula"
+      },
+      "th": {
+        "value": "ไม้บรรทัด",
+        "romanization": "mai banthat"
+      },
+      "tr": {
+        "value": "Cetvel"
+      },
+      "uk": {
+        "value": "Лінійка",
+        "romanization": "Liniyka"
+      },
+      "ur": {
+        "value": "فٹا",
+        "romanization": "fuṭṭā"
+      },
+      "uz": {
+        "value": "Chizg‘ich"
+      },
+      "vi": {
+        "value": "Thước kẻ"
+      },
+      "zh": {
+        "value": "尺子",
+        "romanization": "chǐzi"
+      }
+    },
+    "scissors": {
+      "with_image": true,
+      "ar": {
+        "value": "مقص",
+        "romanization": "miqass"
+      },
+      "az": {
+        "value": "Qayçı"
+      },
+      "be": {
+        "value": "Нажніцы"
+      },
+      "bg": {
+        "value": "Ножица",
+        "romanization": "Nozhitsa"
+      },
+      "bn": {
+        "value": "কাঁচি",
+        "romanization": "kanchi"
+      },
+      "ca": {
+        "value": "Tisores",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Nůžky"
+      },
+      "da": {
+        "value": "Saks",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schere",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ψαλίδι",
+        "article": "το",
+        "romanization": "Psalidi"
+      },
+      "en": {
+        "value": "Scissors"
+      },
+      "es": {
+        "value": "Tijeras",
+        "article": "las"
+      },
+      "fa": {
+        "value": "قیچی",
+        "romanization": "gheychi"
+      },
+      "fi": {
+        "value": "Sakset"
+      },
+      "fil": {
+        "value": "Gunting"
+      },
+      "fr": {
+        "value": "Ciseaux",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Siosúr"
+      },
+      "ha": {
+        "value": "Almakashi"
+      },
+      "he": {
+        "value": "מספריים",
+        "romanization": "misparayim"
+      },
+      "hi": {
+        "value": "कैंची",
+        "romanization": "kainchī"
+      },
+      "hu": {
+        "value": "Olló"
+      },
+      "hr": {
+        "value": "Škare"
+      },
+      "id": {
+        "value": "Gunting"
+      },
+      "is": {
+        "value": "Skæri"
+      },
+      "it": {
+        "value": "Forbici",
+        "article": "le"
+      },
+      "ja": {
+        "value": "はさみ",
+        "hiragana": "はさみ",
+        "katakana": "ハサミ",
+        "kanji": "鋏",
+        "romanization": "hasami"
+      },
+      "ko": {
+        "value": "가위",
+        "romanization": "gawi"
+      },
+      "lt": {
+        "value": "Žirklės"
+      },
+      "lv": {
+        "value": "Šķēres"
+      },
+      "mn": {
+        "value": "Хайч",
+        "romanization": "Khaych"
+      },
+      "ms": {
+        "value": "Gunting"
+      },
+      "nb": {
+        "value": "Saks",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Schaar",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Nożyczki"
+      },
+      "pt-BR": {
+        "value": "Tesoura",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Tesoura",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Foarfecă"
+      },
+      "ru": {
+        "value": "Ножницы",
+        "romanization": "Nozhnitsy"
+      },
+      "sk": {
+        "value": "Nožnice"
+      },
+      "sl": {
+        "value": "Škarje"
+      },
+      "sq": {
+        "value": "Gërshërë"
+      },
+      "sv": {
+        "value": "Sax",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mkasi"
+      },
+      "th": {
+        "value": "กรรไกร",
+        "romanization": "kankrai"
+      },
+      "tr": {
+        "value": "Makas"
+      },
+      "uk": {
+        "value": "Ножиці",
+        "romanization": "Nozhytsi"
+      },
+      "ur": {
+        "value": "قینچی",
+        "romanization": "qainchī"
+      },
+      "uz": {
+        "value": "Qaychi"
+      },
+      "vi": {
+        "value": "Kéo"
+      },
+      "zh": {
+        "value": "剪刀",
+        "romanization": "jiǎndāo"
+      }
+    },
+    "computer": {
+      "with_image": true,
+      "ar": {
+        "value": "كمبيوتر",
+        "romanization": "kumbyutar"
+      },
+      "az": {
+        "value": "Kompüter"
+      },
+      "be": {
+        "value": "Камп’ютэр"
+      },
+      "bg": {
+        "value": "Компютър",
+        "romanization": "Kompyutar"
+      },
+      "bn": {
+        "value": "কম্পিউটার",
+        "romanization": "kompiuṭar"
+      },
+      "ca": {
+        "value": "Ordinador",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Počítač"
+      },
+      "da": {
+        "value": "Computer",
+        "article": "en"
+      },
+      "de": {
+        "value": "Computer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Υπολογιστής",
+        "article": "ο",
+        "romanization": "Ypologistis"
+      },
+      "en": {
+        "value": "Computer"
+      },
+      "es": {
+        "value": "Ordenador",
+        "article": "el"
+      },
+      "fa": {
+        "value": "رایانه",
+        "romanization": "rayaneh"
+      },
+      "fi": {
+        "value": "Tietokone"
+      },
+      "fil": {
+        "value": "Kompyuter"
+      },
+      "fr": {
+        "value": "Ordinateur",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ríomhaire"
+      },
+      "ha": {
+        "value": "Kwamfuta"
+      },
+      "he": {
+        "value": "מחשב",
+        "romanization": "makhshev"
+      },
+      "hi": {
+        "value": "कंप्यूटर",
+        "romanization": "kampyūṭar"
+      },
+      "hu": {
+        "value": "Számítógép"
+      },
+      "hr": {
+        "value": "Računalo"
+      },
+      "id": {
+        "value": "Komputer"
+      },
+      "is": {
+        "value": "Tölva"
+      },
+      "it": {
+        "value": "Computer",
+        "article": "il"
+      },
+      "ja": {
+        "value": "コンピューター",
+        "hiragana": "こんぴゅーたー",
+        "katakana": "コンピューター",
+        "romanization": "konpyūtā"
+      },
+      "ko": {
+        "value": "컴퓨터",
+        "romanization": "keompyuteo"
+      },
+      "lt": {
+        "value": "Kompiuteris"
+      },
+      "lv": {
+        "value": "Dators"
+      },
+      "mn": {
+        "value": "Компьютер",
+        "romanization": "Kompiyuter"
+      },
+      "ms": {
+        "value": "Komputer"
+      },
+      "nb": {
+        "value": "Datamaskin",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Computer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Komputer"
+      },
+      "pt-BR": {
+        "value": "Computador",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Computador",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Computer"
+      },
+      "ru": {
+        "value": "Компьютер",
+        "romanization": "Kompyuter"
+      },
+      "sk": {
+        "value": "Počítač"
+      },
+      "sl": {
+        "value": "Računalnik"
+      },
+      "sq": {
+        "value": "Kompjuter"
+      },
+      "sv": {
+        "value": "Dator",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kompyuta"
+      },
+      "th": {
+        "value": "คอมพิวเตอร์",
+        "romanization": "khomphiutoe"
+      },
+      "tr": {
+        "value": "Bilgisayar"
+      },
+      "uk": {
+        "value": "Комп’ютер",
+        "romanization": "Kompyuter"
+      },
+      "ur": {
+        "value": "کمپیوٹر",
+        "romanization": "kampyūṭar"
+      },
+      "uz": {
+        "value": "Kompyuter"
+      },
+      "vi": {
+        "value": "Máy tính"
+      },
+      "zh": {
+        "value": "电脑",
+        "romanization": "diànnǎo"
+      }
+    },
+    "desk": {
+      "with_image": true,
+      "ar": {
+        "value": "مكتب",
+        "romanization": "maktab"
+      },
+      "az": {
+        "value": "İş masası"
+      },
+      "be": {
+        "value": "Працоўны стол"
+      },
+      "bg": {
+        "value": "Бюро",
+        "romanization": "Byuro"
+      },
+      "bn": {
+        "value": "লেখার টেবিল",
+        "romanization": "lekhar ṭebil"
+      },
+      "ca": {
+        "value": "Escriptori",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Psací stůl"
+      },
+      "da": {
+        "value": "Skrivebord",
+        "article": "et"
+      },
+      "de": {
+        "value": "Schreibtisch",
+        "article": "der"
+      },
+      "el": {
+        "value": "Γραφείο",
+        "article": "το",
+        "romanization": "Grafeio"
+      },
+      "en": {
+        "value": "Desk"
+      },
+      "es": {
+        "value": "Escritorio",
+        "article": "el"
+      },
+      "fa": {
+        "value": "میز تحریر",
+        "romanization": "miz-e tahrir"
+      },
+      "fi": {
+        "value": "Työpöytä"
+      },
+      "fil": {
+        "value": "Mesa"
+      },
+      "fr": {
+        "value": "Bureau",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Deasc"
+      },
+      "ha": {
+        "value": "Tebur"
+      },
+      "he": {
+        "value": "שולחן כתיבה",
+        "romanization": "shulkhan ktiva"
+      },
+      "hi": {
+        "value": "मेज़",
+        "romanization": "mez"
+      },
+      "hu": {
+        "value": "Íróasztal"
+      },
+      "hr": {
+        "value": "Radni stol"
+      },
+      "id": {
+        "value": "Meja tulis"
+      },
+      "is": {
+        "value": "Skrifborð"
+      },
+      "it": {
+        "value": "Scrivania",
+        "article": "la"
+      },
+      "ja": {
+        "value": "机",
+        "hiragana": "つくえ",
+        "katakana": "ツクエ",
+        "kanji": "机",
+        "romanization": "tsukue"
+      },
+      "ko": {
+        "value": "책상",
+        "romanization": "chaeksang"
+      },
+      "lt": {
+        "value": "Rašomasis stalas"
+      },
+      "lv": {
+        "value": "Rakstāmgalds"
+      },
+      "mn": {
+        "value": "Бичгийн ширээ",
+        "romanization": "Bichgiyn shiree"
+      },
+      "ms": {
+        "value": "Meja"
+      },
+      "nb": {
+        "value": "Skrivebord",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Bureau",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Biurko"
+      },
+      "pt-BR": {
+        "value": "Escrivaninha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Secretária",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Birou"
+      },
+      "ru": {
+        "value": "Письменный стол",
+        "romanization": "Pismennyy stol"
+      },
+      "sk": {
+        "value": "Pracovný stôl"
+      },
+      "sl": {
+        "value": "Pisalna miza"
+      },
+      "sq": {
+        "value": "Tavolinë pune"
+      },
+      "sv": {
+        "value": "Skrivbord",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Dawati"
+      },
+      "th": {
+        "value": "โต๊ะทำงาน",
+        "romanization": "to thamngan"
+      },
+      "tr": {
+        "value": "Çalışma masası"
+      },
+      "uk": {
+        "value": "Письмовий стіл",
+        "romanization": "Pysmovyy stil"
+      },
+      "ur": {
+        "value": "میز",
+        "romanization": "mez"
+      },
+      "uz": {
+        "value": "Stol"
+      },
+      "vi": {
+        "value": "Bàn"
+      },
+      "zh": {
+        "value": "书桌",
+        "romanization": "shūzhuō"
+      }
+    }
+  }
+}

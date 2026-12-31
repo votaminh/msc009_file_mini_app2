@@ -1,0 +1,1829 @@
+{
+  "default": {
+    "birthday": {
+      "ar": {
+        "value": "عيد ميلاد",
+        "romanization": "id milad"
+      },
+      "az": {
+        "value": "Ad günü"
+      },
+      "be": {
+        "value": "Дзень нараджэння"
+      },
+      "bg": {
+        "value": "Рожден ден",
+        "romanization": "Rozhden den"
+      },
+      "bn": {
+        "value": "জন্মদিন",
+        "romanization": "jonmodin"
+      },
+      "ca": {
+        "value": "Aniversari",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Narozeniny"
+      },
+      "da": {
+        "value": "Fødselsdag",
+        "article": "en"
+      },
+      "de": {
+        "value": "Geburtstag",
+        "article": "der"
+      },
+      "el": {
+        "value": "Γενέθλια",
+        "article": "τα",
+        "romanization": "Genethlia"
+      },
+      "en": {
+        "value": "Birthday"
+      },
+      "es": {
+        "value": "Cumpleaños",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تولد",
+        "romanization": "tavallod"
+      },
+      "fi": {
+        "value": "Syntymäpäivä"
+      },
+      "fil": {
+        "value": "Kaarawan"
+      },
+      "fr": {
+        "value": "Anniversaire",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Breithlá"
+      },
+      "ha": {
+        "value": "Ranar haihuwa"
+      },
+      "he": {
+        "value": "יום הולדת",
+        "romanization": "yom huledet"
+      },
+      "hi": {
+        "value": "जन्मदिन",
+        "romanization": "janmadin"
+      },
+      "hu": {
+        "value": "Születésnap"
+      },
+      "hr": {
+        "value": "Rođendan"
+      },
+      "id": {
+        "value": "Ulang tahun"
+      },
+      "is": {
+        "value": "Afmæli"
+      },
+      "it": {
+        "value": "Compleanno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "誕生日",
+        "hiragana": "たんじょうび",
+        "katakana": "タンジョウビ",
+        "kanji": "誕生日",
+        "romanization": "tanjōbi"
+      },
+      "ko": {
+        "value": "생일",
+        "romanization": "saengil"
+      },
+      "lt": {
+        "value": "Gimtadienis"
+      },
+      "lv": {
+        "value": "Dzimšanas diena"
+      },
+      "mn": {
+        "value": "Төрсөн өдөр",
+        "romanization": "Törsön ödör"
+      },
+      "ms": {
+        "value": "Hari lahir"
+      },
+      "nb": {
+        "value": "Bursdag",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Verjaardag",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Urodziny"
+      },
+      "pt-BR": {
+        "value": "Aniversário",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Aniversário",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Zi de naștere"
+      },
+      "ru": {
+        "value": "День рождения",
+        "romanization": "Den rozhdeniya"
+      },
+      "sk": {
+        "value": "Narodeniny"
+      },
+      "sl": {
+        "value": "Rojstni dan"
+      },
+      "sq": {
+        "value": "Ditëlindje"
+      },
+      "sv": {
+        "value": "Födelsedag",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Siku ya kuzaliwa"
+      },
+      "th": {
+        "value": "วันเกิด",
+        "romanization": "wan koet"
+      },
+      "tr": {
+        "value": "Doğum günü"
+      },
+      "uk": {
+        "value": "День народження",
+        "romanization": "Den narodzhennya"
+      },
+      "ur": {
+        "value": "سالگرہ",
+        "romanization": "sālgirah"
+      },
+      "uz": {
+        "value": "Tug‘ilgan kun"
+      },
+      "vi": {
+        "value": "Sinh nhật"
+      },
+      "zh": {
+        "value": "生日",
+        "romanization": "shēngrì"
+      }
+    },
+    "baptism": {
+      "ar": {
+        "value": "معمودية",
+        "romanization": "ma'mudiyya"
+      },
+      "az": {
+        "value": "Vəftiz"
+      },
+      "be": {
+        "value": "Хрышчэнне"
+      },
+      "bg": {
+        "value": "Кръщение",
+        "romanization": "Krashtenie"
+      },
+      "bn": {
+        "value": "বাপ্তিস্ম",
+        "romanization": "baptismo"
+      },
+      "ca": {
+        "value": "Bateig",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Křest"
+      },
+      "da": {
+        "value": "Dåb",
+        "article": "en"
+      },
+      "de": {
+        "value": "Taufe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βάπτιση",
+        "article": "η",
+        "romanization": "Vaptisi"
+      },
+      "en": {
+        "value": "Baptism"
+      },
+      "es": {
+        "value": "Bautizo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تعمید",
+        "romanization": "ta'mid"
+      },
+      "fi": {
+        "value": "Kaste"
+      },
+      "fil": {
+        "value": "Binyag"
+      },
+      "fr": {
+        "value": "Baptême",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Baisteadh"
+      },
+      "ha": {
+        "value": "Baftisma"
+      },
+      "he": {
+        "value": "טבילה",
+        "romanization": "tvila"
+      },
+      "hi": {
+        "value": "बपतिस्मा",
+        "romanization": "baptismā"
+      },
+      "hu": {
+        "value": "Keresztelő"
+      },
+      "hr": {
+        "value": "Krštenje"
+      },
+      "id": {
+        "value": "Pembaptisan"
+      },
+      "is": {
+        "value": "Skírn"
+      },
+      "it": {
+        "value": "Battesimo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "洗礼",
+        "hiragana": "せんれい",
+        "katakana": "センレイ",
+        "kanji": "洗礼",
+        "romanization": "senrei"
+      },
+      "ko": {
+        "value": "세례",
+        "romanization": "serye"
+      },
+      "lt": {
+        "value": "Krikštas"
+      },
+      "lv": {
+        "value": "Kristības"
+      },
+      "mn": {
+        "value": "Баптисм",
+        "romanization": "Baptism"
+      },
+      "ms": {
+        "value": "Pembaptisan"
+      },
+      "nb": {
+        "value": "Dåp",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Doop",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Chrzest"
+      },
+      "pt-BR": {
+        "value": "Batizado",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Batizado",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Botez"
+      },
+      "ru": {
+        "value": "Крещение",
+        "romanization": "Kreshcheniye"
+      },
+      "sk": {
+        "value": "Krst"
+      },
+      "sl": {
+        "value": "Krst"
+      },
+      "sq": {
+        "value": "Pagëzim"
+      },
+      "sv": {
+        "value": "Dop",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Ubatizo"
+      },
+      "th": {
+        "value": "พิธีบัพติศมา",
+        "romanization": "phithi baptisama"
+      },
+      "tr": {
+        "value": "Vaftiz"
+      },
+      "uk": {
+        "value": "Хрещення",
+        "romanization": "Khreshchennya"
+      },
+      "ur": {
+        "value": "بپتسمہ",
+        "romanization": "baptisma"
+      },
+      "uz": {
+        "value": "Suvga cho‘mdirish marosimi"
+      },
+      "vi": {
+        "value": "Lễ rửa tội"
+      },
+      "zh": {
+        "value": "洗礼",
+        "romanization": "xǐlǐ"
+      }
+    },
+    "bar_mitzvah": {
+      "ar": {
+        "value": "بار ميتسفا",
+        "romanization": "bar mitsfa"
+      },
+      "az": {
+        "value": "Bar mitsva"
+      },
+      "be": {
+        "value": "Бар-міцва"
+      },
+      "bg": {
+        "value": "Бар мицва",
+        "romanization": "Bar mitsva"
+      },
+      "bn": {
+        "value": "বার মিৎসভা",
+        "romanization": "bar mitsobha"
+      },
+      "ca": {
+        "value": "Bar mitsvà",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bar micva"
+      },
+      "da": {
+        "value": "Bar mitzvah",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bar Mizwa",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μπαρ Μιτζβά",
+        "article": "το",
+        "word_with_article": "μπαρ μιτζβά",
+        "romanization": "Bar Mitzva"
+      },
+      "en": {
+        "value": "Bar mitzvah"
+      },
+      "es": {
+        "value": "Bar mitzvá",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بار میتسوا",
+        "romanization": "bar mitsva"
+      },
+      "fi": {
+        "value": "Bar mitzvah"
+      },
+      "fil": {
+        "value": "Bar mitzvah"
+      },
+      "fr": {
+        "value": "Bar-mitsva",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Bar mitzvah"
+      },
+      "ha": {
+        "value": "Bar mitzba"
+      },
+      "he": {
+        "value": "בר מצווה",
+        "romanization": "bar mitsva"
+      },
+      "hi": {
+        "value": "बार मिट्ज़वाह",
+        "romanization": "bār miṭzvāh"
+      },
+      "hu": {
+        "value": "Bar micva"
+      },
+      "hr": {
+        "value": "Bar-mizva"
+      },
+      "id": {
+        "value": "Bar Mitzvah"
+      },
+      "is": {
+        "value": "Bar mitsva"
+      },
+      "it": {
+        "value": "Bar Mitzvah",
+        "article": "il",
+        "word_with_article": "bar mitzvah"
+      },
+      "ja": {
+        "value": "バル・ミツワー",
+        "hiragana": "ばる・みつわー",
+        "katakana": "バル・ミツワー",
+        "romanization": "baru mitsuwā"
+      },
+      "ko": {
+        "value": "바르 미츠바",
+        "romanization": "bareu micheuba"
+      },
+      "lt": {
+        "value": "Bar micva"
+      },
+      "lv": {
+        "value": "Bar micva"
+      },
+      "mn": {
+        "value": "Бар мицва",
+        "romanization": "Bar mitsva"
+      },
+      "ms": {
+        "value": "Bar Mitzvah"
+      },
+      "nb": {
+        "value": "Bar mitzvah",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bar mitswa",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Bar micwa"
+      },
+      "pt-BR": {
+        "value": "Bar mitzvah",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Bar mitzvah",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Bar mitzvah"
+      },
+      "ru": {
+        "value": "Бар-мицва",
+        "romanization": "Bar-mitsva"
+      },
+      "sk": {
+        "value": "Bar micva"
+      },
+      "sl": {
+        "value": "Bar micva"
+      },
+      "sq": {
+        "value": "Bar micva"
+      },
+      "sv": {
+        "value": "Bar mitsva",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bar mitzvah"
+      },
+      "th": {
+        "value": "บาร์มิทซ์วาห์",
+        "romanization": "ba mitwa"
+      },
+      "tr": {
+        "value": "Bar mitzva"
+      },
+      "uk": {
+        "value": "Бар-міцва",
+        "romanization": "Bar-mitsva"
+      },
+      "ur": {
+        "value": "بار مٹزواہ",
+        "romanization": "bār miṭzvāh"
+      },
+      "uz": {
+        "value": "Bar mitsva"
+      },
+      "vi": {
+        "value": "Lễ Bar Mitzvah"
+      },
+      "zh": {
+        "value": "受诫礼",
+        "romanization": "shòujièlǐ"
+      }
+    },
+    "graduation": {
+      "with_image": true,
+      "ar": {
+        "value": "تخرج",
+        "romanization": "takharruj"
+      },
+      "az": {
+        "value": "Diplom təqdimatı"
+      },
+      "be": {
+        "value": "Выпускны"
+      },
+      "bg": {
+        "value": "Дипломиране",
+        "romanization": "Diplomirane"
+      },
+      "bn": {
+        "value": "সমাবর্তন",
+        "romanization": "somaborton"
+      },
+      "ca": {
+        "value": "Graduació",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Promoce"
+      },
+      "da": {
+        "value": "Dimission",
+        "article": "en"
+      },
+      "de": {
+        "value": "Abschlussfeier",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αποφοίτηση",
+        "article": "η",
+        "romanization": "Apofoitisi"
+      },
+      "en": {
+        "value": "Graduation"
+      },
+      "es": {
+        "value": "Graduación",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فارغ‌التحصیلی",
+        "romanization": "faregholtahsili"
+      },
+      "fi": {
+        "value": "Valmistujaiset"
+      },
+      "fil": {
+        "value": "Pagtatapos"
+      },
+      "fr": {
+        "value": "Remise de diplôme",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Céimniú"
+      },
+      "ha": {
+        "value": "Kammala karatu"
+      },
+      "he": {
+        "value": "סיום לימודים",
+        "romanization": "siyum limudim"
+      },
+      "hi": {
+        "value": "दीक्षांत समारोह",
+        "romanization": "dīkshānt samāroh"
+      },
+      "hu": {
+        "value": "Diplomaosztó"
+      },
+      "hr": {
+        "value": "Diplomiranje"
+      },
+      "id": {
+        "value": "Wisuda"
+      },
+      "is": {
+        "value": "Útskrift"
+      },
+      "it": {
+        "value": "Laurea",
+        "article": "la"
+      },
+      "ja": {
+        "value": "卒業式",
+        "hiragana": "そつぎょうしき",
+        "katakana": "ソツギョウシキ",
+        "kanji": "卒業式",
+        "romanization": "sotsugyōshiki"
+      },
+      "ko": {
+        "value": "졸업식",
+        "romanization": "joreopsik"
+      },
+      "lt": {
+        "value": "Diplomų įteikimas"
+      },
+      "lv": {
+        "value": "Izlaidums"
+      },
+      "mn": {
+        "value": "Төгсөлт",
+        "romanization": "Tögsölt"
+      },
+      "ms": {
+        "value": "Majlis konvokesyen"
+      },
+      "nb": {
+        "value": "Avgangsseremoni",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Diploma-uitreiking",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ukończenie szkoły"
+      },
+      "pt-BR": {
+        "value": "Formatura",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Graduação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Absolvire"
+      },
+      "ru": {
+        "value": "Выпускной",
+        "romanization": "Vypusknoy"
+      },
+      "sk": {
+        "value": "Promócia"
+      },
+      "sl": {
+        "value": "Diplomiranje"
+      },
+      "sq": {
+        "value": "Diplomim"
+      },
+      "sv": {
+        "value": "Examen",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mahafali"
+      },
+      "th": {
+        "value": "พิธีสำเร็จการศึกษา",
+        "romanization": "phithi samret kan sueksa"
+      },
+      "tr": {
+        "value": "Mezuniyet"
+      },
+      "uk": {
+        "value": "Випускний",
+        "romanization": "Vypusknyy"
+      },
+      "ur": {
+        "value": "گریجویشن",
+        "romanization": "grejueshan"
+      },
+      "uz": {
+        "value": "Bitiruv marosimi"
+      },
+      "vi": {
+        "value": "Lễ tốt nghiệp"
+      },
+      "zh": {
+        "value": "毕业典礼",
+        "romanization": "bìyè diǎnlǐ"
+      }
+    },
+    "engagement": {
+      "with_image": true,
+      "ar": {
+        "value": "خطوبة",
+        "romanization": "khutuba"
+      },
+      "az": {
+        "value": "Nişan"
+      },
+      "be": {
+        "value": "Заручыны"
+      },
+      "bg": {
+        "value": "Годеж",
+        "romanization": "Godezh"
+      },
+      "bn": {
+        "value": "বাগদান",
+        "romanization": "bagdan"
+      },
+      "ca": {
+        "value": "Compromís",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Zásnuby"
+      },
+      "da": {
+        "value": "Forlovelse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Verlobung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αρραβώνας",
+        "article": "ο",
+        "romanization": "Arravonas"
+      },
+      "en": {
+        "value": "Engagement"
+      },
+      "es": {
+        "value": "Compromiso",
+        "article": "el"
+      },
+      "fa": {
+        "value": "نامزدی",
+        "romanization": "namzadi"
+      },
+      "fi": {
+        "value": "Kihlaus"
+      },
+      "fil": {
+        "value": "Engagement"
+      },
+      "fr": {
+        "value": "Fiançailles",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Gealltanas pósta"
+      },
+      "ha": {
+        "value": "Alkawari"
+      },
+      "he": {
+        "value": "אירוסין",
+        "romanization": "erusin"
+      },
+      "hi": {
+        "value": "सगाई",
+        "romanization": "sagāī"
+      },
+      "hu": {
+        "value": "Eljegyzés"
+      },
+      "hr": {
+        "value": "Zaruke"
+      },
+      "id": {
+        "value": "Pertunangan"
+      },
+      "is": {
+        "value": "Trúlofun"
+      },
+      "it": {
+        "value": "Fidanzamento",
+        "article": "il"
+      },
+      "ja": {
+        "value": "婚約",
+        "hiragana": "こんやく",
+        "katakana": "コンヤク",
+        "kanji": "婚約",
+        "romanization": "kon'yaku"
+      },
+      "ko": {
+        "value": "약혼",
+        "romanization": "yakon"
+      },
+      "lt": {
+        "value": "Sužadėtuvės"
+      },
+      "lv": {
+        "value": "Saderināšanās"
+      },
+      "mn": {
+        "value": "Сүй тавих",
+        "romanization": "Süy tavikh"
+      },
+      "ms": {
+        "value": "Pertunangan"
+      },
+      "nb": {
+        "value": "Forlovelse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Verloving",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zaręczyny"
+      },
+      "pt-BR": {
+        "value": "Noivado",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Noivado",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Logodnă"
+      },
+      "ru": {
+        "value": "Помолвка",
+        "romanization": "Pomolvka"
+      },
+      "sk": {
+        "value": "Zásnuby"
+      },
+      "sl": {
+        "value": "Zaroka"
+      },
+      "sq": {
+        "value": "Fejesë"
+      },
+      "sv": {
+        "value": "Förlovning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Uchumba"
+      },
+      "th": {
+        "value": "การหมั้น",
+        "romanization": "kan man"
+      },
+      "tr": {
+        "value": "Nişan"
+      },
+      "uk": {
+        "value": "Заручини",
+        "romanization": "Zaruchyny"
+      },
+      "ur": {
+        "value": "منگنی",
+        "romanization": "mangnī"
+      },
+      "uz": {
+        "value": "Unashtiruv"
+      },
+      "vi": {
+        "value": "Lễ đính hôn"
+      },
+      "zh": {
+        "value": "订婚",
+        "romanization": "dìnghūn"
+      }
+    },
+    "wedding": {
+      "with_image": true,
+      "ar": {
+        "value": "زفاف",
+        "romanization": "zifaf"
+      },
+      "az": {
+        "value": "Toy"
+      },
+      "be": {
+        "value": "Вяселле"
+      },
+      "bg": {
+        "value": "Сватба",
+        "romanization": "Svatba"
+      },
+      "bn": {
+        "value": "বিবাহ",
+        "romanization": "bibaho"
+      },
+      "ca": {
+        "value": "Casament",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Svatba"
+      },
+      "da": {
+        "value": "Bryllup",
+        "article": "et"
+      },
+      "de": {
+        "value": "Hochzeit",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γάμος",
+        "article": "ο",
+        "romanization": "Gamos"
+      },
+      "en": {
+        "value": "Wedding"
+      },
+      "es": {
+        "value": "Boda",
+        "article": "la"
+      },
+      "fa": {
+        "value": "عروسی",
+        "romanization": "arusi"
+      },
+      "fi": {
+        "value": "Häät"
+      },
+      "fil": {
+        "value": "Kasal"
+      },
+      "fr": {
+        "value": "Mariage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Pósadh"
+      },
+      "ha": {
+        "value": "Aure"
+      },
+      "he": {
+        "value": "חתונה",
+        "romanization": "khatuna"
+      },
+      "hi": {
+        "value": "शादी",
+        "romanization": "shādī"
+      },
+      "hu": {
+        "value": "Esküvő"
+      },
+      "hr": {
+        "value": "Vjenčanje"
+      },
+      "id": {
+        "value": "Pernikahan"
+      },
+      "is": {
+        "value": "Brúðkaup"
+      },
+      "it": {
+        "value": "Matrimonio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "結婚式",
+        "hiragana": "けっこんしき",
+        "katakana": "ケッコンシキ",
+        "kanji": "結婚式",
+        "romanization": "kekkonshiki"
+      },
+      "ko": {
+        "value": "결혼식",
+        "romanization": "gyeolhonsik"
+      },
+      "lt": {
+        "value": "Vestuvės"
+      },
+      "lv": {
+        "value": "Kāzas"
+      },
+      "mn": {
+        "value": "Хурим",
+        "romanization": "Khurim"
+      },
+      "ms": {
+        "value": "Perkahwinan"
+      },
+      "nb": {
+        "value": "Bryllup",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Bruiloft",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ślub"
+      },
+      "pt-BR": {
+        "value": "Casamento",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Casamento",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Nuntă"
+      },
+      "ru": {
+        "value": "Свадьба",
+        "romanization": "Svadba"
+      },
+      "sk": {
+        "value": "Svadba"
+      },
+      "sl": {
+        "value": "Poroka"
+      },
+      "sq": {
+        "value": "Dasmë"
+      },
+      "sv": {
+        "value": "Bröllop",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Harusi"
+      },
+      "th": {
+        "value": "งานแต่งงาน",
+        "romanization": "ngan taeng ngan"
+      },
+      "tr": {
+        "value": "Düğün"
+      },
+      "uk": {
+        "value": "Весілля",
+        "romanization": "Vesillya"
+      },
+      "ur": {
+        "value": "شادی",
+        "romanization": "shādī"
+      },
+      "uz": {
+        "value": "To‘y"
+      },
+      "vi": {
+        "value": "Đám cưới"
+      },
+      "zh": {
+        "value": "婚礼",
+        "romanization": "hūnlǐ"
+      }
+    },
+    "wedding_anniversary": {
+      "ar": {
+        "value": "ذكرى الزواج",
+        "romanization": "dhikra az-zawaj"
+      },
+      "az": {
+        "value": "Toy ildönümü"
+      },
+      "be": {
+        "value": "Гадавіна вяселля"
+      },
+      "bg": {
+        "value": "Годишнина от сватбата",
+        "romanization": "Godishnina ot svatbata"
+      },
+      "bn": {
+        "value": "বিবাহবার্ষিকী",
+        "romanization": "bibahobarshiki"
+      },
+      "ca": {
+        "value": "Aniversari de casament",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Výročí svatby"
+      },
+      "da": {
+        "value": "Bryllupsdag",
+        "article": "en"
+      },
+      "de": {
+        "value": "Hochzeitstag",
+        "article": "der"
+      },
+      "el": {
+        "value": "Επέτειος γάμου",
+        "article": "η",
+        "romanization": "Epeteios gamou"
+      },
+      "en": {
+        "value": "Wedding anniversary"
+      },
+      "es": {
+        "value": "Aniversario de bodas",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سالگرد ازدواج",
+        "romanization": "salgard-e ezdevaj"
+      },
+      "fi": {
+        "value": "Hääpäivä"
+      },
+      "fil": {
+        "value": "Anibersaryo ng kasal"
+      },
+      "fr": {
+        "value": "Anniversaire de mariage",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Cothrom lae bainise"
+      },
+      "ha": {
+        "value": "Shekarar aure"
+      },
+      "he": {
+        "value": "יום נישואין",
+        "romanization": "yom nisu'in"
+      },
+      "hi": {
+        "value": "शादी की सालगिरह",
+        "romanization": "shādī kī sālgirah"
+      },
+      "hu": {
+        "value": "Házassági évforduló"
+      },
+      "hr": {
+        "value": "Godišnjica braka"
+      },
+      "id": {
+        "value": "Ulang tahun pernikahan"
+      },
+      "is": {
+        "value": "Brúðkaupsafmæli"
+      },
+      "it": {
+        "value": "Anniversario di matrimonio",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "結婚記念日",
+        "hiragana": "けっこんきねんび",
+        "katakana": "ケッコンキネンビ",
+        "kanji": "結婚記念日",
+        "romanization": "kekkonkinenbi"
+      },
+      "ko": {
+        "value": "결혼기념일",
+        "romanization": "gyeolhonginyeomil"
+      },
+      "lt": {
+        "value": "Vestuvių metinės"
+      },
+      "lv": {
+        "value": "Kāzu gadadiena"
+      },
+      "mn": {
+        "value": "Хуримын ой",
+        "romanization": "Khurimyn oy"
+      },
+      "ms": {
+        "value": "Ulang tahun perkahwinan"
+      },
+      "nb": {
+        "value": "Bryllupsdag",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Huwelijksverjaardag",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Rocznica ślubu"
+      },
+      "pt-BR": {
+        "value": "Aniversário de casamento",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Aniversário de casamento",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Aniversarea căsătoriei"
+      },
+      "ru": {
+        "value": "Годовщина свадьбы",
+        "romanization": "Godovshchina svadby"
+      },
+      "sk": {
+        "value": "Výročie svadby"
+      },
+      "sl": {
+        "value": "Obletnica poroke"
+      },
+      "sq": {
+        "value": "Përvjetor martese"
+      },
+      "sv": {
+        "value": "Bröllopsdag",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Maadhimisho ya ndoa"
+      },
+      "th": {
+        "value": "วันครบรอบแต่งงาน",
+        "romanization": "wan khrop rop taeng ngan"
+      },
+      "tr": {
+        "value": "Evlilik yıldönümü"
+      },
+      "uk": {
+        "value": "Річниця весілля",
+        "romanization": "Richnytsya vesillya"
+      },
+      "ur": {
+        "value": "شادی کی سالگرہ",
+        "romanization": "shādī kī sālgirah"
+      },
+      "uz": {
+        "value": "To‘y yilligi"
+      },
+      "vi": {
+        "value": "Kỷ niệm ngày cưới"
+      },
+      "zh": {
+        "value": "结婚纪念日",
+        "romanization": "jiéhūn jìniànrì"
+      }
+    },
+    "vow_renewal": {
+      "ar": {
+        "value": "تجديد عهود الزواج",
+        "romanization": "tajdid uhud az-zawaj"
+      },
+      "az": {
+        "value": "Əhd yenilənməsi"
+      },
+      "be": {
+        "value": "Аднаўленне шлюбных абяцанняў"
+      },
+      "bg": {
+        "value": "Подновяване на брачните обети",
+        "romanization": "Podnovyavane na brachnite obeti"
+      },
+      "bn": {
+        "value": "শপথ নবায়ন",
+        "romanization": "shopoth nobayon"
+      },
+      "ca": {
+        "value": "Renovació de vots",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Obnovení slibů"
+      },
+      "da": {
+        "value": "Fornyelse af løfter",
+        "article": "en"
+      },
+      "de": {
+        "value": "Erneuerung des Ehegelübdes",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ανανέωση όρκων",
+        "article": "η",
+        "romanization": "Ananeosi orkon"
+      },
+      "en": {
+        "value": "Vow renewal"
+      },
+      "es": {
+        "value": "Renovación de votos",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تجدید عهد",
+        "romanization": "tajdid-e ahd"
+      },
+      "fi": {
+        "value": "Valojen uusiminen"
+      },
+      "fil": {
+        "value": "Pagpapanibago ng pangako"
+      },
+      "fr": {
+        "value": "Renouvellement des vœux",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Athnuachan móid"
+      },
+      "ha": {
+        "value": "Sabunta alkawari"
+      },
+      "he": {
+        "value": "חידוש נדרים",
+        "romanization": "khidush nedarim"
+      },
+      "hi": {
+        "value": "वचन नवीकरण",
+        "romanization": "vachan navīkaraṇ"
+      },
+      "hu": {
+        "value": "Fogadalom megújítása"
+      },
+      "hr": {
+        "value": "Obnova zavjeta"
+      },
+      "id": {
+        "value": "Pembaruan janji nikah"
+      },
+      "is": {
+        "value": "Endurnýjun heita"
+      },
+      "it": {
+        "value": "Rinnovo delle promesse",
+        "article": "il"
+      },
+      "ja": {
+        "value": "誓いの更新",
+        "hiragana": "ちかいのこうしん",
+        "katakana": "チカイノコウシン",
+        "kanji": "誓いの更新",
+        "romanization": "chikai no kōshin"
+      },
+      "ko": {
+        "value": "리마인드 웨딩",
+        "romanization": "rimaindeu weding"
+      },
+      "lt": {
+        "value": "Įžadų atnaujinimas"
+      },
+      "lv": {
+        "value": "Solījumu atjaunošana"
+      },
+      "mn": {
+        "value": "Тангараг сэргээх ёслол",
+        "romanization": "Tangarag sergeekh yoslol"
+      },
+      "ms": {
+        "value": "Pembaharuan ikrar"
+      },
+      "nb": {
+        "value": "Fornyelse av løfter",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Hernieuwing van geloften",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Odnowienie ślubów"
+      },
+      "pt-BR": {
+        "value": "Renovação de votos",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Renovação de votos",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Reînnoirea jurămintelor"
+      },
+      "ru": {
+        "value": "Обновление обетов",
+        "romanization": "Obnovleniye obetov"
+      },
+      "sk": {
+        "value": "Obnovenie sľubov"
+      },
+      "sl": {
+        "value": "Obnova zaobljub"
+      },
+      "sq": {
+        "value": "Rinovim betimesh"
+      },
+      "sv": {
+        "value": "Förnyelse av löften",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Upyaji wa viapo"
+      },
+      "th": {
+        "value": "พิธีรื้อฟื้นคำปฏิญาณรัก",
+        "romanization": "phithi ruefuen kham patiyan rak"
+      },
+      "tr": {
+        "value": "Yemin tazeleme"
+      },
+      "uk": {
+        "value": "Поновлення обітниць",
+        "romanization": "Ponovlennya obitnyts"
+      },
+      "ur": {
+        "value": "عہد کی تجدید",
+        "romanization": "ahd kī tajdīd"
+      },
+      "uz": {
+        "value": "Qasamyodni yangilash"
+      },
+      "vi": {
+        "value": "Lễ tái thệ hôn nhân"
+      },
+      "zh": {
+        "value": "重温誓言",
+        "romanization": "chóngwēn shìyán"
+      }
+    },
+    "retirement": {
+      "ar": {
+        "value": "تقاعد",
+        "romanization": "taqa'ud"
+      },
+      "az": {
+        "value": "Təqaüdə çıxma"
+      },
+      "be": {
+        "value": "Выхад на пенсію"
+      },
+      "bg": {
+        "value": "Пенсиониране",
+        "romanization": "Pensionirane"
+      },
+      "bn": {
+        "value": "অবসর গ্রহণ",
+        "romanization": "obosor grohon"
+      },
+      "ca": {
+        "value": "Jubilació",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Odchod do důchodu"
+      },
+      "da": {
+        "value": "Pensionering",
+        "article": "en"
+      },
+      "de": {
+        "value": "Ruhestand",
+        "article": "der"
+      },
+      "el": {
+        "value": "Συνταξιοδότηση",
+        "article": "η",
+        "romanization": "Syndaxiodotisi"
+      },
+      "en": {
+        "value": "Retirement"
+      },
+      "es": {
+        "value": "Jubilación",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بازنشستگی",
+        "romanization": "bazneshastegi"
+      },
+      "fi": {
+        "value": "Eläkkeelle siirtyminen"
+      },
+      "fil": {
+        "value": "Pagreretiro"
+      },
+      "fr": {
+        "value": "Retraite",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Scor"
+      },
+      "ha": {
+        "value": "Ritaya"
+      },
+      "he": {
+        "value": "פרישה",
+        "romanization": "prisha"
+      },
+      "hi": {
+        "value": "सेवानिवृत्ति",
+        "romanization": "sevānivritti"
+      },
+      "hu": {
+        "value": "Nyugdíjba vonulás"
+      },
+      "hr": {
+        "value": "Umirovljenje"
+      },
+      "id": {
+        "value": "Pensiun"
+      },
+      "is": {
+        "value": "Starfslok"
+      },
+      "it": {
+        "value": "Pensionamento",
+        "article": "il"
+      },
+      "ja": {
+        "value": "定年退職",
+        "hiragana": "ていねんたいしょく",
+        "katakana": "テイネンタイショク",
+        "kanji": "定年退職",
+        "romanization": "teinentaishoku"
+      },
+      "ko": {
+        "value": "은퇴",
+        "romanization": "euntoe"
+      },
+      "lt": {
+        "value": "Išėjimas į pensiją"
+      },
+      "lv": {
+        "value": "Pensionēšanās"
+      },
+      "mn": {
+        "value": "Тэтгэвэрт гарах",
+        "romanization": "Tetgevert garakh"
+      },
+      "ms": {
+        "value": "Persaraan"
+      },
+      "nb": {
+        "value": "Pensjonering",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Pensionering",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przejście na emeryturę"
+      },
+      "pt-BR": {
+        "value": "Aposentadoria",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Reforma",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pensionare"
+      },
+      "ru": {
+        "value": "Выход на пенсию",
+        "romanization": "Vykhod na pensiyu"
+      },
+      "sk": {
+        "value": "Odchod do dôchodku"
+      },
+      "sl": {
+        "value": "Upokojitev"
+      },
+      "sq": {
+        "value": "Dalje në pension"
+      },
+      "sv": {
+        "value": "Pensionering",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kustaafu"
+      },
+      "th": {
+        "value": "การเกษียณอายุ",
+        "romanization": "kan kasian ayu"
+      },
+      "tr": {
+        "value": "Emeklilik"
+      },
+      "uk": {
+        "value": "Вихід на пенсію",
+        "romanization": "Vykhid na pensiyu"
+      },
+      "ur": {
+        "value": "ریٹائرمنٹ",
+        "romanization": "reṭāyarmanṭ"
+      },
+      "uz": {
+        "value": "Nafaqaga chiqish"
+      },
+      "vi": {
+        "value": "Nghỉ hưu"
+      },
+      "zh": {
+        "value": "退休",
+        "romanization": "tuìxiū"
+      }
+    },
+    "funeral": {
+      "with_image": true,
+      "ar": {
+        "value": "جنازة",
+        "romanization": "janaza"
+      },
+      "az": {
+        "value": "Dəfn"
+      },
+      "be": {
+        "value": "Пахаванне"
+      },
+      "bg": {
+        "value": "Погребение",
+        "romanization": "Pogrebenie"
+      },
+      "bn": {
+        "value": "শেষকৃত্য",
+        "romanization": "sheshkritto"
+      },
+      "ca": {
+        "value": "Funeral",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Pohřeb"
+      },
+      "da": {
+        "value": "Begravelse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Beerdigung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κηδεία",
+        "article": "η",
+        "romanization": "Kideia"
+      },
+      "en": {
+        "value": "Funeral"
+      },
+      "es": {
+        "value": "Funeral",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تشییع جنازه",
+        "romanization": "tashyi'-e jenazeh"
+      },
+      "fi": {
+        "value": "Hautajaiset"
+      },
+      "fil": {
+        "value": "Libing"
+      },
+      "fr": {
+        "value": "Funérailles",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Sochraid"
+      },
+      "ha": {
+        "value": "Jana’iza"
+      },
+      "he": {
+        "value": "לוויה",
+        "romanization": "levaya"
+      },
+      "hi": {
+        "value": "अंतिम संस्कार",
+        "romanization": "antim sanskār"
+      },
+      "hu": {
+        "value": "Temetés"
+      },
+      "hr": {
+        "value": "Pogreb"
+      },
+      "id": {
+        "value": "Pemakaman"
+      },
+      "is": {
+        "value": "Jarðarför"
+      },
+      "it": {
+        "value": "Funerale",
+        "article": "il"
+      },
+      "ja": {
+        "value": "葬式",
+        "hiragana": "そうしき",
+        "katakana": "ソウシキ",
+        "kanji": "葬式",
+        "romanization": "sōshiki"
+      },
+      "ko": {
+        "value": "장례식",
+        "romanization": "jangnyesik"
+      },
+      "lt": {
+        "value": "Laidotuvės"
+      },
+      "lv": {
+        "value": "Bēres"
+      },
+      "mn": {
+        "value": "Оршуулга",
+        "romanization": "Orshuulga"
+      },
+      "ms": {
+        "value": "Pengebumian"
+      },
+      "nb": {
+        "value": "Begravelse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Begrafenis",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pogrzeb"
+      },
+      "pt-BR": {
+        "value": "Funeral",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Funeral",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Înmormântare"
+      },
+      "ru": {
+        "value": "Похороны",
+        "romanization": "Pokhorony"
+      },
+      "sk": {
+        "value": "Pohreb"
+      },
+      "sl": {
+        "value": "Pogreb"
+      },
+      "sq": {
+        "value": "Varrim"
+      },
+      "sv": {
+        "value": "Begravning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mazishi"
+      },
+      "th": {
+        "value": "งานศพ",
+        "romanization": "ngan sop"
+      },
+      "tr": {
+        "value": "Cenaze"
+      },
+      "uk": {
+        "value": "Похорон",
+        "romanization": "Pokhoron"
+      },
+      "ur": {
+        "value": "جنازہ",
+        "romanization": "janāza"
+      },
+      "uz": {
+        "value": "Dafn marosimi"
+      },
+      "vi": {
+        "value": "Đám tang"
+      },
+      "zh": {
+        "value": "葬礼",
+        "romanization": "zànglǐ"
+      }
+    }
+  }
+}

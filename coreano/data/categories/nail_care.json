@@ -1,0 +1,1459 @@
+{
+  "default": {
+    "manicure": {
+      "with_image": true,
+      "ar": {
+        "value": "مانيكير",
+        "romanization": "manikir"
+      },
+      "az": {
+        "value": "Manikür"
+      },
+      "be": {
+        "value": "Манікюр"
+      },
+      "bg": {
+        "value": "Маникюр",
+        "romanization": "Manikyur"
+      },
+      "bn": {
+        "value": "ম্যানিকিউর",
+        "romanization": "manikiur"
+      },
+      "ca": {
+        "value": "Manicura",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Manikúra"
+      },
+      "da": {
+        "value": "Manicure",
+        "article": "en"
+      },
+      "de": {
+        "value": "Maniküre",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μανικιούρ",
+        "article": "το",
+        "romanization": "Manikiour"
+      },
+      "en": {
+        "value": "Manicure"
+      },
+      "es": {
+        "value": "Manicura",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مانیکور",
+        "romanization": "manikur"
+      },
+      "fi": {
+        "value": "Manikyyri"
+      },
+      "fil": {
+        "value": "Manikyur"
+      },
+      "fr": {
+        "value": "Manucure",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Lámh-mhaisiú"
+      },
+      "ha": {
+        "value": "Manikyur"
+      },
+      "he": {
+        "value": "מניקור",
+        "romanization": "manikur"
+      },
+      "hi": {
+        "value": "मैनीक्योर",
+        "romanization": "mainīkyor"
+      },
+      "hu": {
+        "value": "Manikűr"
+      },
+      "hr": {
+        "value": "Manikura"
+      },
+      "id": {
+        "value": "Manikur"
+      },
+      "is": {
+        "value": "Handsnyrting"
+      },
+      "it": {
+        "value": "Manicure",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ネイルケア",
+        "hiragana": "ねいるけあ",
+        "katakana": "ネイルケア",
+        "romanization": "neirukea"
+      },
+      "ko": {
+        "value": "네일 케어",
+        "romanization": "neil keeo"
+      },
+      "lt": {
+        "value": "Manikiūras"
+      },
+      "lv": {
+        "value": "Manikīrs"
+      },
+      "mn": {
+        "value": "Маникюр",
+        "romanization": "Manikyur"
+      },
+      "ms": {
+        "value": "Manikur"
+      },
+      "nb": {
+        "value": "Manikyr",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Manicure",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Manicure"
+      },
+      "pt-BR": {
+        "value": "Manicure",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Manicura",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Manichiură"
+      },
+      "ru": {
+        "value": "Маникюр",
+        "romanization": "Manikyur"
+      },
+      "sk": {
+        "value": "Manikúra"
+      },
+      "sl": {
+        "value": "Manikura"
+      },
+      "sq": {
+        "value": "Manikyr"
+      },
+      "sv": {
+        "value": "Manikyr",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Manikyu"
+      },
+      "th": {
+        "value": "ทำเล็บมือ",
+        "romanization": "tham lep mue"
+      },
+      "tr": {
+        "value": "Manikür"
+      },
+      "uk": {
+        "value": "Манікюр",
+        "romanization": "Manikyur"
+      },
+      "ur": {
+        "value": "مینیکیور",
+        "romanization": "menīkyor"
+      },
+      "uz": {
+        "value": "Manikyur"
+      },
+      "vi": {
+        "value": "Làm móng tay"
+      },
+      "zh": {
+        "value": "美甲",
+        "romanization": "měijiǎ"
+      }
+    },
+    "pedicure": {
+      "with_image": true,
+      "ar": {
+        "value": "باديكير",
+        "romanization": "badikir"
+      },
+      "az": {
+        "value": "Pedikür"
+      },
+      "be": {
+        "value": "Педыкюр"
+      },
+      "bg": {
+        "value": "Педикюр",
+        "romanization": "Pedikyur"
+      },
+      "bn": {
+        "value": "পেডিকিউর",
+        "romanization": "peḍikiur"
+      },
+      "ca": {
+        "value": "Pedicura",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Pedikúra"
+      },
+      "da": {
+        "value": "Pedicure",
+        "article": "en"
+      },
+      "de": {
+        "value": "Pediküre",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πεντικιούρ",
+        "article": "το",
+        "romanization": "Pedikiour"
+      },
+      "en": {
+        "value": "Pedicure"
+      },
+      "es": {
+        "value": "Pedicura",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پدیکور",
+        "romanization": "pedikur"
+      },
+      "fi": {
+        "value": "Pedikyyri"
+      },
+      "fil": {
+        "value": "Pedikyur"
+      },
+      "fr": {
+        "value": "Pédicure",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cosmhaisiú"
+      },
+      "ha": {
+        "value": "Pedikyur"
+      },
+      "he": {
+        "value": "פדיקור",
+        "romanization": "pedikur"
+      },
+      "hi": {
+        "value": "पेडीक्योर",
+        "romanization": "peḍīkyor"
+      },
+      "hu": {
+        "value": "Pedikűr"
+      },
+      "hr": {
+        "value": "Pedikura"
+      },
+      "id": {
+        "value": "Pedikur"
+      },
+      "is": {
+        "value": "Fótsnyrting"
+      },
+      "it": {
+        "value": "Pedicure",
+        "article": "la"
+      },
+      "ja": {
+        "value": "フットケア",
+        "hiragana": "ふっとけあ",
+        "katakana": "フットケア",
+        "romanization": "futtokea"
+      },
+      "ko": {
+        "value": "페디큐어",
+        "romanization": "pedikyueo"
+      },
+      "lt": {
+        "value": "Pedikiūras"
+      },
+      "lv": {
+        "value": "Pedikīrs"
+      },
+      "mn": {
+        "value": "Педикюр",
+        "romanization": "Pedikyur"
+      },
+      "ms": {
+        "value": "Pedikur"
+      },
+      "nb": {
+        "value": "Pedikyr",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Pedicure",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pedicure"
+      },
+      "pt-BR": {
+        "value": "Pedicure",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pedicura",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pedichiură"
+      },
+      "ru": {
+        "value": "Педикюр",
+        "romanization": "Pedikyur"
+      },
+      "sk": {
+        "value": "Pedikúra"
+      },
+      "sl": {
+        "value": "Pedikura"
+      },
+      "sq": {
+        "value": "Pedikyr"
+      },
+      "sv": {
+        "value": "Pedikyr",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Pedikyu"
+      },
+      "th": {
+        "value": "ทำเล็บเท้า",
+        "romanization": "tham lep thao"
+      },
+      "tr": {
+        "value": "Pedikür"
+      },
+      "uk": {
+        "value": "Педикюр",
+        "romanization": "Pedykyur"
+      },
+      "ur": {
+        "value": "پیڈی کیور",
+        "romanization": "peḍī kyor"
+      },
+      "uz": {
+        "value": "Pedikyur"
+      },
+      "vi": {
+        "value": "Làm móng chân"
+      },
+      "zh": {
+        "value": "修脚",
+        "romanization": "xiūjiǎo"
+      }
+    },
+    "nail_polish": {
+      "with_image": true,
+      "ar": {
+        "value": "طلاء الأظافر",
+        "romanization": "tila' al-azafir"
+      },
+      "az": {
+        "value": "Dırnaq lakı"
+      },
+      "be": {
+        "value": "Лак для пазногцяў"
+      },
+      "bg": {
+        "value": "Лак за нокти",
+        "romanization": "Lak za nokti"
+      },
+      "bn": {
+        "value": "নেইল পলিশ",
+        "romanization": "neil polish"
+      },
+      "ca": {
+        "value": "Esmalt d’ungles",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Lak na nehty"
+      },
+      "da": {
+        "value": "Neglelak",
+        "article": "en"
+      },
+      "de": {
+        "value": "Nagellack",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μανό",
+        "article": "το",
+        "romanization": "Mano"
+      },
+      "en": {
+        "value": "Nail polish"
+      },
+      "es": {
+        "value": "Esmalte de uñas",
+        "article": "el"
+      },
+      "fa": {
+        "value": "لاک ناخن",
+        "romanization": "lak-e nakhon"
+      },
+      "fi": {
+        "value": "Kynsilakka"
+      },
+      "fil": {
+        "value": "Nail polish"
+      },
+      "fr": {
+        "value": "Vernis à ongles",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Snas ingne"
+      },
+      "ha": {
+        "value": "Manne farce"
+      },
+      "he": {
+        "value": "לק",
+        "romanization": "lak"
+      },
+      "hi": {
+        "value": "नेल पॉलिश",
+        "romanization": "nel polish"
+      },
+      "hu": {
+        "value": "Körömlakk"
+      },
+      "hr": {
+        "value": "Lak za nokte"
+      },
+      "id": {
+        "value": "Kuteks"
+      },
+      "is": {
+        "value": "Naglalakk"
+      },
+      "it": {
+        "value": "Smalto per unghie",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "マニキュア",
+        "hiragana": "まにきゅあ",
+        "katakana": "マニキュア",
+        "romanization": "manikyua"
+      },
+      "ko": {
+        "value": "매니큐어",
+        "romanization": "maenikyueo"
+      },
+      "lt": {
+        "value": "Nagų lakas"
+      },
+      "lv": {
+        "value": "Nagu laka"
+      },
+      "mn": {
+        "value": "Хумсны будаг",
+        "romanization": "Khumsny budag"
+      },
+      "ms": {
+        "value": "Pengilat kuku"
+      },
+      "nb": {
+        "value": "Neglelakk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Nagellak",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lakier do paznokci"
+      },
+      "pt-BR": {
+        "value": "Esmalte",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Verniz",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ojă"
+      },
+      "ru": {
+        "value": "Лак для ногтей",
+        "romanization": "Lak dlya nogtey"
+      },
+      "sk": {
+        "value": "Lak na nechty"
+      },
+      "sl": {
+        "value": "Lak za nohte"
+      },
+      "sq": {
+        "value": "Llak për thonj"
+      },
+      "sv": {
+        "value": "Nagellack",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Rangi ya kucha"
+      },
+      "th": {
+        "value": "ยาทาเล็บ",
+        "romanization": "ya tha lep"
+      },
+      "tr": {
+        "value": "Oje"
+      },
+      "uk": {
+        "value": "Лак для нігтів",
+        "romanization": "Lak dlya nihtiv"
+      },
+      "ur": {
+        "value": "نیل پالش",
+        "romanization": "nel pālish"
+      },
+      "uz": {
+        "value": "Tirnoq bo‘yog‘i"
+      },
+      "vi": {
+        "value": "Sơn móng tay"
+      },
+      "zh": {
+        "value": "指甲油",
+        "romanization": "zhǐjiǎyóu"
+      }
+    },
+    "nail_polish_remover": {
+      "ar": {
+        "value": "مزيل طلاء الأظافر",
+        "romanization": "muzil tila' al-azafir"
+      },
+      "az": {
+        "value": "Dırnaq lakı təmizləyicisi"
+      },
+      "be": {
+        "value": "Здымальнік лаку для пазногцяў"
+      },
+      "bg": {
+        "value": "Лакочистител",
+        "romanization": "Lakochistitel"
+      },
+      "bn": {
+        "value": "নেইল পলিশ রিমুভার",
+        "romanization": "neil polish rimubhar"
+      },
+      "ca": {
+        "value": "Dissolvent d’ungles",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Odlakovač"
+      },
+      "da": {
+        "value": "Neglelakfjerner",
+        "article": "en"
+      },
+      "de": {
+        "value": "Nagellackentferner",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ασετόν",
+        "article": "το",
+        "romanization": "Aseton"
+      },
+      "en": {
+        "value": "Nail polish remover"
+      },
+      "es": {
+        "value": "Quitaesmalte",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پاک‌کننده لاک ناخن",
+        "romanization": "pak-konandeh-ye lak-e nakhon"
+      },
+      "fi": {
+        "value": "Kynsilakanpoistoaine"
+      },
+      "fil": {
+        "value": "Acetone"
+      },
+      "fr": {
+        "value": "Dissolvant",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Baintóir vearnais ingne"
+      },
+      "ha": {
+        "value": "Maganin goge fentin ƙusa"
+      },
+      "he": {
+        "value": "מסיר לק",
+        "romanization": "mesir lak"
+      },
+      "hi": {
+        "value": "नेल पॉलिश रिमूवर",
+        "romanization": "nel polish rimūvar"
+      },
+      "hu": {
+        "value": "Körömlakklemosó"
+      },
+      "hr": {
+        "value": "Skidač laka za nokte"
+      },
+      "id": {
+        "value": "Pembersih kuteks"
+      },
+      "is": {
+        "value": "Naglalakkseyðir"
+      },
+      "it": {
+        "value": "Levasmalto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "除光液",
+        "hiragana": "じょこうえき",
+        "katakana": "ジョコウエキ",
+        "kanji": "除光液",
+        "romanization": "jokōeki"
+      },
+      "ko": {
+        "value": "네일 리무버",
+        "romanization": "neil rimubeo"
+      },
+      "lt": {
+        "value": "Nagų lako valiklis"
+      },
+      "lv": {
+        "value": "Nagu lakas noņēmējs"
+      },
+      "mn": {
+        "value": "Хумсны будаг арилгагч",
+        "romanization": "Khumsny budag arilgagch"
+      },
+      "ms": {
+        "value": "Pembersih cat kuku"
+      },
+      "nb": {
+        "value": "Neglelakkfjerner",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Nagellakremover",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zmywacz do paznokci"
+      },
+      "pt-BR": {
+        "value": "Removedor de esmalte",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Removedor de verniz",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Dizolvant pentru ojă"
+      },
+      "ru": {
+        "value": "Жидкость для снятия лака",
+        "romanization": "Zhidkost dlya snyatiya laka"
+      },
+      "sk": {
+        "value": "Odstraňovač laku na nechty"
+      },
+      "sl": {
+        "value": "Odstranjevalec laka"
+      },
+      "sq": {
+        "value": "Heqës i llakut të thonjve"
+      },
+      "sv": {
+        "value": "Nagellackborttagare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiondoa rangi ya kucha"
+      },
+      "th": {
+        "value": "น้ำยาล้างเล็บ",
+        "romanization": "nam ya lang lep"
+      },
+      "tr": {
+        "value": "Aseton"
+      },
+      "uk": {
+        "value": "Засіб для зняття лаку",
+        "romanization": "Zasib dlya znyattya laku"
+      },
+      "ur": {
+        "value": "نیل پالش ریموور",
+        "romanization": "nel pālish rimūvar"
+      },
+      "uz": {
+        "value": "Lak tozalagich"
+      },
+      "vi": {
+        "value": "Nước tẩy sơn móng tay"
+      },
+      "zh": {
+        "value": "洗甲水",
+        "romanization": "xǐjiǎshuǐ"
+      }
+    },
+    "nail_clippers": {
+      "with_image": true,
+      "ar": {
+        "value": "مقص أظافر",
+        "romanization": "miqass azafir"
+      },
+      "az": {
+        "value": "Dırnaq kəsən"
+      },
+      "be": {
+        "value": "Кусачкі для пазногцяў"
+      },
+      "bg": {
+        "value": "Нокторезка",
+        "romanization": "Noktorezka"
+      },
+      "bn": {
+        "value": "নেইল ক্লিপার",
+        "romanization": "neil klipar"
+      },
+      "ca": {
+        "value": "Tallaungles",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kleštičky na nehty"
+      },
+      "da": {
+        "value": "Negleklipper",
+        "article": "en"
+      },
+      "de": {
+        "value": "Nagelknipser",
+        "article": "der"
+      },
+      "el": {
+        "value": "Νυχοκόπτης",
+        "article": "ο",
+        "romanization": "Nychokoptis"
+      },
+      "en": {
+        "value": "Nail clippers"
+      },
+      "es": {
+        "value": "Cortauñas",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ناخن‌گیر",
+        "romanization": "nakhon-gir"
+      },
+      "fi": {
+        "value": "Kynsileikkuri"
+      },
+      "fil": {
+        "value": "Nail cutter"
+      },
+      "fr": {
+        "value": "Coupe-ongles",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bearrthóir ingne"
+      },
+      "ha": {
+        "value": "Abun yanke farce"
+      },
+      "he": {
+        "value": "קוצץ ציפורניים",
+        "romanization": "kotsets tsipornayim"
+      },
+      "hi": {
+        "value": "नाखून कतरनी",
+        "romanization": "nākhūn katarnī"
+      },
+      "hu": {
+        "value": "Körömcsipesz"
+      },
+      "hr": {
+        "value": "Grickalica za nokte"
+      },
+      "id": {
+        "value": "Gunting kuku"
+      },
+      "is": {
+        "value": "Naglaklippur"
+      },
+      "it": {
+        "value": "Tagliaunghie",
+        "article": "il"
+      },
+      "ja": {
+        "value": "爪切り",
+        "hiragana": "つめきり",
+        "katakana": "ツメキリ",
+        "kanji": "爪切り",
+        "romanization": "tsumekiri"
+      },
+      "ko": {
+        "value": "손톱깎이",
+        "romanization": "sontopkkakki"
+      },
+      "lt": {
+        "value": "Nagų kirpimo žnyplės"
+      },
+      "lv": {
+        "value": "Nagu knaiblītes"
+      },
+      "mn": {
+        "value": "Хумсны хайч",
+        "romanization": "Khumsny khaych"
+      },
+      "ms": {
+        "value": "Pemotong kuku"
+      },
+      "nb": {
+        "value": "Negleklipper",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Nagelknipper",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Obcinacz do paznokci"
+      },
+      "pt-BR": {
+        "value": "Cortador de unha",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Corta-unhas",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Unghieră"
+      },
+      "ru": {
+        "value": "Кусачки для ногтей",
+        "romanization": "Kusachki dlya nogtey"
+      },
+      "sk": {
+        "value": "Klieštiky na nechty"
+      },
+      "sl": {
+        "value": "Ščipalec za nohte"
+      },
+      "sq": {
+        "value": "Prerëse thonjsh"
+      },
+      "sv": {
+        "value": "Nagelklippare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kikata kucha"
+      },
+      "th": {
+        "value": "กรรไกรตัดเล็บ",
+        "romanization": "kankrai tat lep"
+      },
+      "tr": {
+        "value": "Tırnak makası"
+      },
+      "uk": {
+        "value": "Кусачки для нігтів",
+        "romanization": "Kusachky dlya nihtiv"
+      },
+      "ur": {
+        "value": "ناخن کاٹنے والا",
+        "romanization": "nākhun kāṭne wālā"
+      },
+      "uz": {
+        "value": "Tirnoq qaychisi"
+      },
+      "vi": {
+        "value": "Bấm móng tay"
+      },
+      "zh": {
+        "value": "指甲刀",
+        "romanization": "zhǐjiǎdāo"
+      }
+    },
+    "false_nails": {
+      "ar": {
+        "value": "أظافر صناعية",
+        "romanization": "azafir sina'iyya"
+      },
+      "az": {
+        "value": "Süni dırnaqlar"
+      },
+      "be": {
+        "value": "Накладныя пазногці"
+      },
+      "bg": {
+        "value": "Изкуствени нокти",
+        "romanization": "Izkustveni nokti"
+      },
+      "bn": {
+        "value": "কৃত্রিম নখ",
+        "romanization": "kritrim nokh"
+      },
+      "ca": {
+        "value": "Ungles postisses",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Umělé nehty"
+      },
+      "da": {
+        "value": "Kunstige negle"
+      },
+      "de": {
+        "value": "Künstliche Nägel",
+        "article": "die",
+        "word_with_article": "künstlichen Nägel"
+      },
+      "el": {
+        "value": "Τεχνητά νύχια",
+        "article": "τα",
+        "romanization": "Technita nychia"
+      },
+      "en": {
+        "value": "False nails"
+      },
+      "es": {
+        "value": "Uñas postizas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "ناخن مصنوعی",
+        "romanization": "nakhon-e masnu'i"
+      },
+      "fi": {
+        "value": "Tekokynnet"
+      },
+      "fil": {
+        "value": "Pekeng kuko"
+      },
+      "fr": {
+        "value": "Faux ongles",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Ingne bréige"
+      },
+      "ha": {
+        "value": "Ƙusoshin ƙarya"
+      },
+      "he": {
+        "value": "ציפורניים מלאכותיות",
+        "romanization": "tsipornayim melakhutiyot"
+      },
+      "hi": {
+        "value": "कृत्रिम नाखून",
+        "romanization": "kritrim nākhūn"
+      },
+      "hu": {
+        "value": "Műköröm"
+      },
+      "hr": {
+        "value": "Umjetni nokti"
+      },
+      "id": {
+        "value": "Kuku palsu"
+      },
+      "is": {
+        "value": "Gervineglur"
+      },
+      "it": {
+        "value": "Unghie finte",
+        "article": "le"
+      },
+      "ja": {
+        "value": "つけ爪",
+        "hiragana": "つけづめ",
+        "katakana": "ツケヅメ",
+        "kanji": "つけ爪",
+        "romanization": "tsukezume"
+      },
+      "ko": {
+        "value": "인조 손톱",
+        "romanization": "injo sontop"
+      },
+      "lt": {
+        "value": "Dirbtiniai nagai"
+      },
+      "lv": {
+        "value": "Mākslīgie nagi"
+      },
+      "mn": {
+        "value": "Хиймэл хумс",
+        "romanization": "Khiymel khums"
+      },
+      "ms": {
+        "value": "Kuku palsu"
+      },
+      "nb": {
+        "value": "Kunstige negler"
+      },
+      "nl": {
+        "value": "Kunstnagels",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sztuczne paznokcie"
+      },
+      "pt-BR": {
+        "value": "Unhas postiças",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Unhas postiças",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Unghii false"
+      },
+      "ru": {
+        "value": "Накладные ногти",
+        "romanization": "Nakladnyye nogti"
+      },
+      "sk": {
+        "value": "Umelé nechty"
+      },
+      "sl": {
+        "value": "Umetni nohti"
+      },
+      "sq": {
+        "value": "Thonj artificialë"
+      },
+      "sv": {
+        "value": "Lösnaglar"
+      },
+      "sw": {
+        "value": "Kucha bandia"
+      },
+      "th": {
+        "value": "เล็บปลอม",
+        "romanization": "lep plom"
+      },
+      "tr": {
+        "value": "Takma tırnak"
+      },
+      "uk": {
+        "value": "Накладні нігті",
+        "romanization": "Nakladni nihti"
+      },
+      "ur": {
+        "value": "مصنوعی ناخن",
+        "romanization": "masnū'ī nākhun"
+      },
+      "uz": {
+        "value": "Sun’iy tirnoqlar"
+      },
+      "vi": {
+        "value": "Móng giả"
+      },
+      "zh": {
+        "value": "假指甲",
+        "romanization": "jiǎ zhǐjiǎ"
+      }
+    },
+    "nail_file": {
+      "with_image": true,
+      "ar": {
+        "value": "مبرد أظافر",
+        "romanization": "mibrad azafir"
+      },
+      "az": {
+        "value": "Dırnaq pilkası"
+      },
+      "be": {
+        "value": "Пілачка для пазногцяў"
+      },
+      "bg": {
+        "value": "Пилка за нокти",
+        "romanization": "Pilka za nokti"
+      },
+      "bn": {
+        "value": "নেইল ফাইল",
+        "romanization": "neil phail"
+      },
+      "ca": {
+        "value": "Lima d’ungles",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Pilník na nehty"
+      },
+      "da": {
+        "value": "Neglefil",
+        "article": "en"
+      },
+      "de": {
+        "value": "Nagelfeile",
+        "article": "die"
+      },
+      "el": {
+        "value": "Λίμα νυχιών",
+        "article": "η",
+        "romanization": "Lima nychion"
+      },
+      "en": {
+        "value": "Nail file"
+      },
+      "es": {
+        "value": "Lima de uñas",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سوهان ناخن",
+        "romanization": "suhan-e nakhon"
+      },
+      "fi": {
+        "value": "Kynsiviila"
+      },
+      "fil": {
+        "value": "Liha ng kuko"
+      },
+      "fr": {
+        "value": "Lime à ongles",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Líomhán ingne"
+      },
+      "ha": {
+        "value": "Lifa na farce"
+      },
+      "he": {
+        "value": "פצירה",
+        "romanization": "ptsira"
+      },
+      "hi": {
+        "value": "नाखून घिसनी",
+        "romanization": "nākhūn ghisnī"
+      },
+      "hu": {
+        "value": "Körömreszelő"
+      },
+      "hr": {
+        "value": "Turpija za nokte"
+      },
+      "id": {
+        "value": "Kikir kuku"
+      },
+      "is": {
+        "value": "Naglaþjöl"
+      },
+      "it": {
+        "value": "Lima per unghie",
+        "article": "la"
+      },
+      "ja": {
+        "value": "爪やすり",
+        "hiragana": "つめやすり",
+        "katakana": "ツメヤスリ",
+        "kanji": "爪やすり",
+        "romanization": "tsumeyasuri"
+      },
+      "ko": {
+        "value": "손톱줄",
+        "romanization": "sontopjul"
+      },
+      "lt": {
+        "value": "Nagų dildė"
+      },
+      "lv": {
+        "value": "Nagu vīle"
+      },
+      "mn": {
+        "value": "Хумсны хуурай",
+        "romanization": "Khumsny khuuray"
+      },
+      "ms": {
+        "value": "Kikir kuku"
+      },
+      "nb": {
+        "value": "Neglefil",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Nagelvijl",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pilnik do paznokci"
+      },
+      "pt-BR": {
+        "value": "Lixa de unha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Lima de unhas",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pilă de unghii"
+      },
+      "ru": {
+        "value": "Пилочка для ногтей",
+        "romanization": "Pilochka dlya nogtey"
+      },
+      "sk": {
+        "value": "Pilník na nechty"
+      },
+      "sl": {
+        "value": "Pila za nohte"
+      },
+      "sq": {
+        "value": "Limë thonjsh"
+      },
+      "sv": {
+        "value": "Nagelfil",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tupa ya kucha"
+      },
+      "th": {
+        "value": "ตะไบเล็บ",
+        "romanization": "tabai lep"
+      },
+      "tr": {
+        "value": "Tırnak törpüsü"
+      },
+      "uk": {
+        "value": "Пилка для нігтів",
+        "romanization": "Pylka dlya nihtiv"
+      },
+      "ur": {
+        "value": "نیل فائل",
+        "romanization": "nel fāil"
+      },
+      "uz": {
+        "value": "Tirnoq egovi"
+      },
+      "vi": {
+        "value": "Giũa móng tay"
+      },
+      "zh": {
+        "value": "指甲锉",
+        "romanization": "zhǐjiǎ cuò"
+      }
+    },
+    "base_coat": {
+      "ar": {
+        "value": "طبقة أساس للأظافر",
+        "romanization": "tabaqat asas lil-azafir"
+      },
+      "az": {
+        "value": "Dırnaq bazası"
+      },
+      "be": {
+        "value": "Базавы лак"
+      },
+      "bg": {
+        "value": "Базово покритие за нокти",
+        "romanization": "Bazovo pokritie za nokti"
+      },
+      "bn": {
+        "value": "বেস কোট",
+        "romanization": "bes koṭ"
+      },
+      "ca": {
+        "value": "Capa base per a les ungles",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Podkladový lak na nehty"
+      },
+      "da": {
+        "value": "Underlak",
+        "article": "en"
+      },
+      "de": {
+        "value": "Unterlack",
+        "article": "der"
+      },
+      "el": {
+        "value": "Βάση για νύχια",
+        "article": "η",
+        "romanization": "Vasi gia nychia"
+      },
+      "en": {
+        "value": "Base coat"
+      },
+      "es": {
+        "value": "Capa base",
+        "article": "la"
+      },
+      "fa": {
+        "value": "لاک پایه",
+        "romanization": "lak-e payeh"
+      },
+      "fi": {
+        "value": "Aluslakka"
+      },
+      "fil": {
+        "value": "Base coat"
+      },
+      "fr": {
+        "value": "Base",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cóta bonn"
+      },
+      "ha": {
+        "value": "Fentin tushe na ƙusa"
+      },
+      "he": {
+        "value": "בסיס לציפורניים",
+        "romanization": "basis letsipornayim"
+      },
+      "hi": {
+        "value": "बेस कोट",
+        "romanization": "bes koṭ"
+      },
+      "hu": {
+        "value": "Alaplakk"
+      },
+      "hr": {
+        "value": "Bazni lak za nokte"
+      },
+      "id": {
+        "value": "Lapisan dasar"
+      },
+      "is": {
+        "value": "Undirlakk"
+      },
+      "it": {
+        "value": "Base per unghie",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ベースコート",
+        "hiragana": "べーすこーと",
+        "katakana": "ベースコート",
+        "romanization": "bēsukōto"
+      },
+      "ko": {
+        "value": "베이스 코트",
+        "romanization": "beiseu koteu"
+      },
+      "lt": {
+        "value": "Bazinis lakas"
+      },
+      "lv": {
+        "value": "Pamatkārta"
+      },
+      "mn": {
+        "value": "Хумсны суурь будаг",
+        "romanization": "Khumsny suuri budag"
+      },
+      "ms": {
+        "value": "Lapisan asas kuku"
+      },
+      "nb": {
+        "value": "Underlakk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Basislaag",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Baza pod lakier"
+      },
+      "pt-BR": {
+        "value": "Base para unhas",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Base para unhas",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bază pentru unghii"
+      },
+      "ru": {
+        "value": "База",
+        "romanization": "Baza"
+      },
+      "sk": {
+        "value": "Podkladový lak na nechty"
+      },
+      "sl": {
+        "value": "Temeljni lak za nohte"
+      },
+      "sq": {
+        "value": "Shtresë bazë"
+      },
+      "sv": {
+        "value": "Underlack",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Msingi wa rangi ya kucha"
+      },
+      "th": {
+        "value": "น้ำยารองพื้นเล็บ",
+        "romanization": "nam ya rong phuen lep"
+      },
+      "tr": {
+        "value": "Baz oje"
+      },
+      "uk": {
+        "value": "Базове покриття",
+        "romanization": "Bazove pokryttya"
+      },
+      "ur": {
+        "value": "بیس کوٹ",
+        "romanization": "bes koṭ"
+      },
+      "uz": {
+        "value": "Asosiy qoplama"
+      },
+      "vi": {
+        "value": "Lớp sơn lót móng"
+      },
+      "zh": {
+        "value": "底油",
+        "romanization": "dǐyóu"
+      }
+    }
+  }
+}

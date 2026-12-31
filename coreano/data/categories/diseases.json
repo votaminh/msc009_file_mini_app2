@@ -1,0 +1,2368 @@
+{
+  "default": {
+    "flu": {
+      "ar": {
+        "value": "إنفلونزا",
+        "romanization": "influwanza"
+      },
+      "az": {
+        "value": "Qrip"
+      },
+      "be": {
+        "value": "Грып"
+      },
+      "bg": {
+        "value": "Грип",
+        "romanization": "Grip"
+      },
+      "bn": {
+        "value": "ফ্লু",
+        "romanization": "phlu"
+      },
+      "ca": {
+        "value": "Grip",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Chřipka"
+      },
+      "da": {
+        "value": "Influenza",
+        "article": "en"
+      },
+      "de": {
+        "value": "Grippe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γρίπη",
+        "article": "η",
+        "romanization": "Gripi"
+      },
+      "en": {
+        "value": "Flu"
+      },
+      "es": {
+        "value": "Gripe",
+        "article": "la"
+      },
+      "fa": {
+        "value": "آنفلوانزا",
+        "romanization": "anfluanza"
+      },
+      "fi": {
+        "value": "Influenssa"
+      },
+      "fil": {
+        "value": "Trangkaso"
+      },
+      "fr": {
+        "value": "Grippe",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Fliú"
+      },
+      "ha": {
+        "value": "Mura"
+      },
+      "he": {
+        "value": "שפעת",
+        "romanization": "shapa'at"
+      },
+      "hi": {
+        "value": "फ़्लू",
+        "romanization": "flū"
+      },
+      "hu": {
+        "value": "Influenza"
+      },
+      "hr": {
+        "value": "Gripa"
+      },
+      "id": {
+        "value": "Flu"
+      },
+      "is": {
+        "value": "Flensa"
+      },
+      "it": {
+        "value": "Influenza",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "インフルエンザ",
+        "hiragana": "いんふるえんざ",
+        "katakana": "インフルエンザ",
+        "romanization": "infuruenza"
+      },
+      "ko": {
+        "value": "독감",
+        "romanization": "dokgam"
+      },
+      "lt": {
+        "value": "Gripas"
+      },
+      "lv": {
+        "value": "Gripa"
+      },
+      "mn": {
+        "value": "Томуу",
+        "romanization": "Tomuu"
+      },
+      "ms": {
+        "value": "Influenza"
+      },
+      "nb": {
+        "value": "Influensa",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Griep",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Grypa"
+      },
+      "pt-BR": {
+        "value": "Gripe",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Gripe",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Gripă"
+      },
+      "ru": {
+        "value": "Грипп",
+        "romanization": "Gripp"
+      },
+      "sk": {
+        "value": "Chrípka"
+      },
+      "sl": {
+        "value": "Gripa"
+      },
+      "sq": {
+        "value": "Grip"
+      },
+      "sv": {
+        "value": "Influensa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Homa ya mafua"
+      },
+      "th": {
+        "value": "ไข้หวัดใหญ่",
+        "romanization": "khai wat yai"
+      },
+      "tr": {
+        "value": "Grip"
+      },
+      "uk": {
+        "value": "Грип",
+        "romanization": "Hryp"
+      },
+      "ur": {
+        "value": "فلو",
+        "romanization": "flū"
+      },
+      "uz": {
+        "value": "Grip"
+      },
+      "vi": {
+        "value": "Cảm cúm"
+      },
+      "zh": {
+        "value": "流感",
+        "romanization": "liúgǎn"
+      }
+    },
+    "cold": {
+      "ar": {
+        "value": "برد",
+        "romanization": "bard"
+      },
+      "az": {
+        "value": "Soyuqdəymə"
+      },
+      "be": {
+        "value": "Прастуда"
+      },
+      "bg": {
+        "value": "Настинка",
+        "romanization": "Nastinka"
+      },
+      "bn": {
+        "value": "সর্দি",
+        "romanization": "sordi"
+      },
+      "ca": {
+        "value": "Refredat",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Nachlazení"
+      },
+      "da": {
+        "value": "Forkølelse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Erkältung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κρύωμα",
+        "article": "το",
+        "romanization": "Kryoma"
+      },
+      "en": {
+        "value": "Cold"
+      },
+      "es": {
+        "value": "Resfriado",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سرماخوردگی",
+        "romanization": "sarmakhordegi"
+      },
+      "fi": {
+        "value": "Flunssa"
+      },
+      "fil": {
+        "value": "Sipon"
+      },
+      "fr": {
+        "value": "Rhume",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Slaghdán"
+      },
+      "ha": {
+        "value": "Ciwon sanyi"
+      },
+      "he": {
+        "value": "הצטננות",
+        "romanization": "hitstanenut"
+      },
+      "hi": {
+        "value": "सर्दी-ज़ुकाम",
+        "romanization": "sardī-zukām"
+      },
+      "hu": {
+        "value": "Megfázás"
+      },
+      "hr": {
+        "value": "Prehlada"
+      },
+      "id": {
+        "value": "Pilek"
+      },
+      "is": {
+        "value": "Kvef"
+      },
+      "it": {
+        "value": "Raffreddore",
+        "article": "il"
+      },
+      "ja": {
+        "value": "風邪",
+        "hiragana": "かぜ",
+        "katakana": "カゼ",
+        "kanji": "風邪",
+        "romanization": "kaze"
+      },
+      "ko": {
+        "value": "감기",
+        "romanization": "gamgi"
+      },
+      "lt": {
+        "value": "Peršalimas"
+      },
+      "lv": {
+        "value": "Saaukstēšanās"
+      },
+      "mn": {
+        "value": "Ханиад",
+        "romanization": "Khaniad"
+      },
+      "ms": {
+        "value": "Selesema"
+      },
+      "nb": {
+        "value": "Forkjølelse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Verkoudheid",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przeziębienie"
+      },
+      "pt-BR": {
+        "value": "Resfriado",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Constipação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Răceală"
+      },
+      "ru": {
+        "value": "Простуда",
+        "romanization": "Prostuda"
+      },
+      "sk": {
+        "value": "Prechladnutie"
+      },
+      "sl": {
+        "value": "Prehlad"
+      },
+      "sq": {
+        "value": "Ftohje"
+      },
+      "sv": {
+        "value": "Förkylning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mafua"
+      },
+      "th": {
+        "value": "หวัด",
+        "romanization": "wat"
+      },
+      "tr": {
+        "value": "Soğuk algınlığı"
+      },
+      "uk": {
+        "value": "Застуда",
+        "romanization": "Zastuda"
+      },
+      "ur": {
+        "value": "نزلہ زکام",
+        "romanization": "nazla zukām"
+      },
+      "uz": {
+        "value": "Shamollash"
+      },
+      "vi": {
+        "value": "Cảm lạnh"
+      },
+      "zh": {
+        "value": "感冒",
+        "romanization": "gǎnmào"
+      }
+    },
+    "allergy": {
+      "ar": {
+        "value": "حساسية",
+        "romanization": "hassasiya"
+      },
+      "az": {
+        "value": "Allergiya"
+      },
+      "be": {
+        "value": "Алергія"
+      },
+      "bg": {
+        "value": "Алергия",
+        "romanization": "Alergiya"
+      },
+      "bn": {
+        "value": "অ্যালার্জি",
+        "romanization": "alarji"
+      },
+      "ca": {
+        "value": "Al·lèrgia",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Alergie"
+      },
+      "da": {
+        "value": "Allergi",
+        "article": "en"
+      },
+      "de": {
+        "value": "Allergie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αλλεργία",
+        "article": "η",
+        "romanization": "Allergia"
+      },
+      "en": {
+        "value": "Allergy"
+      },
+      "es": {
+        "value": "Alergia",
+        "article": "la"
+      },
+      "fa": {
+        "value": "حساسیت",
+        "romanization": "hasasiyat"
+      },
+      "fi": {
+        "value": "Allergia"
+      },
+      "fil": {
+        "value": "Alerhiya"
+      },
+      "fr": {
+        "value": "Allergie",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ailléirge"
+      },
+      "ha": {
+        "value": "Rashin lafiyar jiki"
+      },
+      "he": {
+        "value": "אלרגיה",
+        "romanization": "alergiya"
+      },
+      "hi": {
+        "value": "एलर्जी",
+        "romanization": "elarjī"
+      },
+      "hu": {
+        "value": "Allergia"
+      },
+      "hr": {
+        "value": "Alergija"
+      },
+      "id": {
+        "value": "Alergi"
+      },
+      "is": {
+        "value": "Ofnæmi"
+      },
+      "it": {
+        "value": "Allergia",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "アレルギー",
+        "hiragana": "あれるぎー",
+        "katakana": "アレルギー",
+        "romanization": "arerugī"
+      },
+      "ko": {
+        "value": "알레르기",
+        "romanization": "allereugi"
+      },
+      "lt": {
+        "value": "Alergija"
+      },
+      "lv": {
+        "value": "Alerģija"
+      },
+      "mn": {
+        "value": "Харшил",
+        "romanization": "Kharshil"
+      },
+      "ms": {
+        "value": "Alergi"
+      },
+      "nb": {
+        "value": "Allergi",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Allergie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Alergia"
+      },
+      "pt-BR": {
+        "value": "Alergia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Alergia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Alergie"
+      },
+      "ru": {
+        "value": "Аллергия",
+        "romanization": "Allergiya"
+      },
+      "sk": {
+        "value": "Alergia"
+      },
+      "sl": {
+        "value": "Alergija"
+      },
+      "sq": {
+        "value": "Alergji"
+      },
+      "sv": {
+        "value": "Allergi",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Alerji"
+      },
+      "th": {
+        "value": "ภูมิแพ้",
+        "romanization": "phumi phae"
+      },
+      "tr": {
+        "value": "Alerji"
+      },
+      "uk": {
+        "value": "Алергія",
+        "romanization": "Alerhiya"
+      },
+      "ur": {
+        "value": "الرجی",
+        "romanization": "elarjī"
+      },
+      "uz": {
+        "value": "Allergiya"
+      },
+      "vi": {
+        "value": "Dị ứng"
+      },
+      "zh": {
+        "value": "过敏",
+        "romanization": "guòmǐn"
+      }
+    },
+    "cancer": {
+      "ar": {
+        "value": "سرطان",
+        "romanization": "saratan"
+      },
+      "az": {
+        "value": "Xərçəng"
+      },
+      "be": {
+        "value": "Рак"
+      },
+      "bg": {
+        "value": "Рак",
+        "romanization": "Rak"
+      },
+      "bn": {
+        "value": "ক্যান্সার",
+        "romanization": "kansar"
+      },
+      "ca": {
+        "value": "Càncer",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Rakovina"
+      },
+      "da": {
+        "value": "Kræft",
+        "article": "en"
+      },
+      "de": {
+        "value": "Krebs",
+        "article": "der"
+      },
+      "el": {
+        "value": "Καρκίνος",
+        "article": "ο",
+        "romanization": "Karkinos"
+      },
+      "en": {
+        "value": "Cancer"
+      },
+      "es": {
+        "value": "Cáncer",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سرطان",
+        "romanization": "saratan"
+      },
+      "fi": {
+        "value": "Syöpä"
+      },
+      "fil": {
+        "value": "Kanser"
+      },
+      "fr": {
+        "value": "Cancer",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ailse"
+      },
+      "ha": {
+        "value": "Ciwon daji"
+      },
+      "he": {
+        "value": "סרטן",
+        "romanization": "sartan"
+      },
+      "hi": {
+        "value": "कैंसर",
+        "romanization": "kainsar"
+      },
+      "hu": {
+        "value": "Rák"
+      },
+      "hr": {
+        "value": "Rak"
+      },
+      "id": {
+        "value": "Kanker"
+      },
+      "is": {
+        "value": "Krabbamein"
+      },
+      "it": {
+        "value": "Cancro",
+        "article": "il"
+      },
+      "ja": {
+        "value": "がん",
+        "hiragana": "がん",
+        "katakana": "ガン",
+        "kanji": "癌",
+        "romanization": "gan"
+      },
+      "ko": {
+        "value": "암",
+        "romanization": "am"
+      },
+      "lt": {
+        "value": "Vėžys"
+      },
+      "lv": {
+        "value": "Vēzis"
+      },
+      "mn": {
+        "value": "Хорт хавдар",
+        "romanization": "Khort khavdar"
+      },
+      "ms": {
+        "value": "Kanser"
+      },
+      "nb": {
+        "value": "Kreft",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kanker",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Rak"
+      },
+      "pt-BR": {
+        "value": "Câncer",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cancro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cancer"
+      },
+      "ru": {
+        "value": "Рак",
+        "romanization": "Rak"
+      },
+      "sk": {
+        "value": "Rakovina"
+      },
+      "sl": {
+        "value": "Rak"
+      },
+      "sq": {
+        "value": "Kancer"
+      },
+      "sv": {
+        "value": "Cancer",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Saratani"
+      },
+      "th": {
+        "value": "มะเร็ง",
+        "romanization": "mareng"
+      },
+      "tr": {
+        "value": "Kanser"
+      },
+      "uk": {
+        "value": "Рак",
+        "romanization": "Rak"
+      },
+      "ur": {
+        "value": "کینسر",
+        "romanization": "kainsar"
+      },
+      "uz": {
+        "value": "Saraton"
+      },
+      "vi": {
+        "value": "Ung thư"
+      },
+      "zh": {
+        "value": "癌症",
+        "romanization": "áizhèng"
+      }
+    },
+    "diabetes": {
+      "ar": {
+        "value": "داء السكري",
+        "romanization": "da' as-sukkari"
+      },
+      "az": {
+        "value": "Diabet"
+      },
+      "be": {
+        "value": "Дыябет"
+      },
+      "bg": {
+        "value": "Диабет",
+        "romanization": "Diabet"
+      },
+      "bn": {
+        "value": "ডায়াবেটিস",
+        "romanization": "ḍayabeṭis"
+      },
+      "ca": {
+        "value": "Diabetis",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Cukrovka"
+      },
+      "da": {
+        "value": "Diabetes",
+        "article": "en"
+      },
+      "de": {
+        "value": "Diabetes",
+        "article": "der"
+      },
+      "el": {
+        "value": "Διαβήτης",
+        "article": "ο",
+        "romanization": "Diavitis"
+      },
+      "en": {
+        "value": "Diabetes"
+      },
+      "es": {
+        "value": "Diabetes",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دیابت",
+        "romanization": "diyabet"
+      },
+      "fi": {
+        "value": "Diabetes"
+      },
+      "fil": {
+        "value": "Diabetes"
+      },
+      "fr": {
+        "value": "Diabète",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Diaibéiteas"
+      },
+      "ha": {
+        "value": "Ciwo sukari"
+      },
+      "he": {
+        "value": "סוכרת",
+        "romanization": "sukeret"
+      },
+      "hi": {
+        "value": "मधुमेह",
+        "romanization": "madhumeh"
+      },
+      "hu": {
+        "value": "Cukorbetegség"
+      },
+      "hr": {
+        "value": "Dijabetes"
+      },
+      "id": {
+        "value": "Diabetes"
+      },
+      "is": {
+        "value": "Sykursýki"
+      },
+      "it": {
+        "value": "Diabete",
+        "article": "il"
+      },
+      "ja": {
+        "value": "糖尿病",
+        "hiragana": "とうにょうびょう",
+        "katakana": "トウニョウビョウ",
+        "kanji": "糖尿病",
+        "romanization": "tōnyōbyō"
+      },
+      "ko": {
+        "value": "당뇨병",
+        "romanization": "dangnyobyeong"
+      },
+      "lt": {
+        "value": "Diabetas"
+      },
+      "lv": {
+        "value": "Diabēts"
+      },
+      "mn": {
+        "value": "Чихрийн шижин",
+        "romanization": "Chikhriyn shijin"
+      },
+      "ms": {
+        "value": "Penyakit kencing manis"
+      },
+      "nb": {
+        "value": "Diabetes",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Diabetes",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Cukrzyca"
+      },
+      "pt-BR": {
+        "value": "Diabetes",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Diabetes",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Diabet"
+      },
+      "ru": {
+        "value": "Диабет",
+        "romanization": "Diabet"
+      },
+      "sk": {
+        "value": "Cukrovka"
+      },
+      "sl": {
+        "value": "Sladkorna bolezen"
+      },
+      "sq": {
+        "value": "Diabet"
+      },
+      "sv": {
+        "value": "Diabetes",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kisukari"
+      },
+      "th": {
+        "value": "เบาหวาน",
+        "romanization": "bao wan"
+      },
+      "tr": {
+        "value": "Diyabet"
+      },
+      "uk": {
+        "value": "Цукровий діабет",
+        "romanization": "Tsukrovyy diabet"
+      },
+      "ur": {
+        "value": "ذیابیطس",
+        "romanization": "ziyābītas"
+      },
+      "uz": {
+        "value": "Qandli diabet"
+      },
+      "vi": {
+        "value": "Tiểu đường"
+      },
+      "zh": {
+        "value": "糖尿病",
+        "romanization": "tángniàobìng"
+      }
+    },
+    "asthma": {
+      "ar": {
+        "value": "ربو",
+        "romanization": "rabw"
+      },
+      "az": {
+        "value": "Astma"
+      },
+      "be": {
+        "value": "Астма"
+      },
+      "bg": {
+        "value": "Астма",
+        "romanization": "Astma"
+      },
+      "bn": {
+        "value": "হাঁপানি",
+        "romanization": "hanpani"
+      },
+      "ca": {
+        "value": "Asma",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Astma"
+      },
+      "da": {
+        "value": "Astma",
+        "article": "en"
+      },
+      "de": {
+        "value": "Asthma",
+        "article": "das"
+      },
+      "el": {
+        "value": "Άσθμα",
+        "article": "το",
+        "romanization": "Asthma"
+      },
+      "en": {
+        "value": "Asthma"
+      },
+      "es": {
+        "value": "Asma",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آسم",
+        "romanization": "asm"
+      },
+      "fi": {
+        "value": "Astma"
+      },
+      "fil": {
+        "value": "Hika"
+      },
+      "fr": {
+        "value": "Asthme",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Asma"
+      },
+      "ha": {
+        "value": "Asma"
+      },
+      "he": {
+        "value": "אסטמה",
+        "romanization": "astma"
+      },
+      "hi": {
+        "value": "दमा",
+        "romanization": "damā"
+      },
+      "hu": {
+        "value": "Asztma"
+      },
+      "hr": {
+        "value": "Astma"
+      },
+      "id": {
+        "value": "Asma"
+      },
+      "is": {
+        "value": "Astmi"
+      },
+      "it": {
+        "value": "Asma",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "喘息",
+        "hiragana": "ぜんそく",
+        "katakana": "ゼンソク",
+        "kanji": "喘息",
+        "romanization": "zensoku"
+      },
+      "ko": {
+        "value": "천식",
+        "romanization": "cheonsik"
+      },
+      "lt": {
+        "value": "Astma"
+      },
+      "lv": {
+        "value": "Astma"
+      },
+      "mn": {
+        "value": "Багтраа",
+        "romanization": "Bagtraa"
+      },
+      "ms": {
+        "value": "Asma"
+      },
+      "nb": {
+        "value": "Astma",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Astma",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Astma"
+      },
+      "pt-BR": {
+        "value": "Asma",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Asma",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Astm"
+      },
+      "ru": {
+        "value": "Астма",
+        "romanization": "Astma"
+      },
+      "sk": {
+        "value": "Astma"
+      },
+      "sl": {
+        "value": "Astma"
+      },
+      "sq": {
+        "value": "Astmë"
+      },
+      "sv": {
+        "value": "Astma",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Pumu"
+      },
+      "th": {
+        "value": "หอบหืด",
+        "romanization": "hophuet"
+      },
+      "tr": {
+        "value": "Astım"
+      },
+      "uk": {
+        "value": "Астма",
+        "romanization": "Astma"
+      },
+      "ur": {
+        "value": "دمہ",
+        "romanization": "damā"
+      },
+      "uz": {
+        "value": "Astma"
+      },
+      "vi": {
+        "value": "Hen suyễn"
+      },
+      "zh": {
+        "value": "哮喘",
+        "romanization": "xiāochuǎn"
+      }
+    },
+    "depression": {
+      "ar": {
+        "value": "اكتئاب",
+        "romanization": "ikti'ab"
+      },
+      "az": {
+        "value": "Depressiya"
+      },
+      "be": {
+        "value": "Дэпрэсія"
+      },
+      "bg": {
+        "value": "Депресия",
+        "romanization": "Depresiya"
+      },
+      "bn": {
+        "value": "ডিপ্রেশন",
+        "romanization": "ḍipreshon"
+      },
+      "ca": {
+        "value": "Depressió",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Deprese"
+      },
+      "da": {
+        "value": "Depression",
+        "article": "en"
+      },
+      "de": {
+        "value": "Depression",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κατάθλιψη",
+        "article": "η",
+        "romanization": "Katathlipsi"
+      },
+      "en": {
+        "value": "Depression"
+      },
+      "es": {
+        "value": "Depresión",
+        "article": "la"
+      },
+      "fa": {
+        "value": "افسردگی",
+        "romanization": "afsordegi"
+      },
+      "fi": {
+        "value": "Masennus"
+      },
+      "fil": {
+        "value": "Depresyon"
+      },
+      "fr": {
+        "value": "Dépression",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Dúlagar"
+      },
+      "ha": {
+        "value": "Baƙin ciki mai tsanani"
+      },
+      "he": {
+        "value": "דיכאון",
+        "romanization": "dikaon"
+      },
+      "hi": {
+        "value": "अवसाद",
+        "romanization": "avasād"
+      },
+      "hu": {
+        "value": "Depresszió"
+      },
+      "hr": {
+        "value": "Depresija"
+      },
+      "id": {
+        "value": "Depresi"
+      },
+      "is": {
+        "value": "Þunglyndi"
+      },
+      "it": {
+        "value": "Depressione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "うつ病",
+        "hiragana": "うつびょう",
+        "katakana": "ウツビョウ",
+        "kanji": "鬱病",
+        "romanization": "utsubyō"
+      },
+      "ko": {
+        "value": "우울증",
+        "romanization": "uuljeung"
+      },
+      "lt": {
+        "value": "Depresija"
+      },
+      "lv": {
+        "value": "Depresija"
+      },
+      "mn": {
+        "value": "Сэтгэл гутрал",
+        "romanization": "Setgel gutral"
+      },
+      "ms": {
+        "value": "Kemurungan"
+      },
+      "nb": {
+        "value": "Depresjon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Depressie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Depresja"
+      },
+      "pt-BR": {
+        "value": "Depressão",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Depressão",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Depresie"
+      },
+      "ru": {
+        "value": "Депрессия",
+        "romanization": "Depressiya"
+      },
+      "sk": {
+        "value": "Depresia"
+      },
+      "sl": {
+        "value": "Depresija"
+      },
+      "sq": {
+        "value": "Depresion"
+      },
+      "sv": {
+        "value": "Depression",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Unyogovu"
+      },
+      "th": {
+        "value": "โรคซึมเศร้า",
+        "romanization": "rok suemsao"
+      },
+      "tr": {
+        "value": "Depresyon"
+      },
+      "uk": {
+        "value": "Депресія",
+        "romanization": "Depresiya"
+      },
+      "ur": {
+        "value": "ڈپریشن",
+        "romanization": "ḍipreshan"
+      },
+      "uz": {
+        "value": "Depressiya"
+      },
+      "vi": {
+        "value": "Trầm cảm"
+      },
+      "zh": {
+        "value": "抑郁症",
+        "romanization": "yìyùzhèng"
+      }
+    },
+    "infection": {
+      "ar": {
+        "value": "عدوى",
+        "romanization": "adwa"
+      },
+      "az": {
+        "value": "İnfeksiya"
+      },
+      "be": {
+        "value": "Інфекцыя"
+      },
+      "bg": {
+        "value": "Инфекция",
+        "romanization": "Infektsiya"
+      },
+      "bn": {
+        "value": "ইনফেকশন",
+        "romanization": "inphekshon"
+      },
+      "ca": {
+        "value": "Infecció",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Infekce"
+      },
+      "da": {
+        "value": "Infektion",
+        "article": "en"
+      },
+      "de": {
+        "value": "Infektion",
+        "article": "die"
+      },
+      "el": {
+        "value": "Λοίμωξη",
+        "article": "η",
+        "romanization": "Loimoxi"
+      },
+      "en": {
+        "value": "Infection"
+      },
+      "es": {
+        "value": "Infección",
+        "article": "la"
+      },
+      "fa": {
+        "value": "عفونت",
+        "romanization": "ofunat"
+      },
+      "fi": {
+        "value": "Infektio"
+      },
+      "fil": {
+        "value": "Impeksyon"
+      },
+      "fr": {
+        "value": "Infection",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ionfhabhtú"
+      },
+      "ha": {
+        "value": "Kamuwa da cuta"
+      },
+      "he": {
+        "value": "זיהום",
+        "romanization": "zihum"
+      },
+      "hi": {
+        "value": "संक्रमण",
+        "romanization": "sankramaṇ"
+      },
+      "hu": {
+        "value": "Fertőzés"
+      },
+      "hr": {
+        "value": "Infekcija"
+      },
+      "id": {
+        "value": "Infeksi"
+      },
+      "is": {
+        "value": "Sýking"
+      },
+      "it": {
+        "value": "Infezione",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "感染",
+        "hiragana": "かんせん",
+        "katakana": "カンセン",
+        "kanji": "感染",
+        "romanization": "kansen"
+      },
+      "ko": {
+        "value": "감염",
+        "romanization": "gamyeom"
+      },
+      "lt": {
+        "value": "Infekcija"
+      },
+      "lv": {
+        "value": "Infekcija"
+      },
+      "mn": {
+        "value": "Халдвар",
+        "romanization": "Khaldvar"
+      },
+      "ms": {
+        "value": "Jangkitan"
+      },
+      "nb": {
+        "value": "Infeksjon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Infectie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Infekcja"
+      },
+      "pt-BR": {
+        "value": "Infecção",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Infeção",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Infecție"
+      },
+      "ru": {
+        "value": "Инфекция",
+        "romanization": "Infektsiya"
+      },
+      "sk": {
+        "value": "Infekcia"
+      },
+      "sl": {
+        "value": "Okužba"
+      },
+      "sq": {
+        "value": "Infeksion"
+      },
+      "sv": {
+        "value": "Infektion",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Maambukizi"
+      },
+      "th": {
+        "value": "การติดเชื้อ",
+        "romanization": "kan tit chuea"
+      },
+      "tr": {
+        "value": "Enfeksiyon"
+      },
+      "uk": {
+        "value": "Інфекція",
+        "romanization": "Infektsiya"
+      },
+      "ur": {
+        "value": "انفیکشن",
+        "romanization": "infekshan"
+      },
+      "uz": {
+        "value": "Infeksiya"
+      },
+      "vi": {
+        "value": "Nhiễm trùng"
+      },
+      "zh": {
+        "value": "感染",
+        "romanization": "gǎnrǎn"
+      }
+    },
+    "pneumonia": {
+      "ar": {
+        "value": "التهاب رئوي",
+        "romanization": "iltihab ri'awi"
+      },
+      "az": {
+        "value": "Sətəlcəm"
+      },
+      "be": {
+        "value": "Пнеўманія"
+      },
+      "bg": {
+        "value": "Пневмония",
+        "romanization": "Pnevmoniya"
+      },
+      "bn": {
+        "value": "নিউমোনিয়া",
+        "romanization": "niumoniya"
+      },
+      "ca": {
+        "value": "Pneumònia",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Zápal plic"
+      },
+      "da": {
+        "value": "Lungebetændelse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Lungenentzündung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πνευμονία",
+        "article": "η",
+        "romanization": "Pnevmonia"
+      },
+      "en": {
+        "value": "Pneumonia"
+      },
+      "es": {
+        "value": "Neumonía",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سینه‌پهلو",
+        "romanization": "sineh-pahlu"
+      },
+      "fi": {
+        "value": "Keuhkokuume"
+      },
+      "fil": {
+        "value": "Pulmonya"
+      },
+      "fr": {
+        "value": "Pneumonie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Niúmóine"
+      },
+      "ha": {
+        "value": "Ciwon huhu"
+      },
+      "he": {
+        "value": "דלקת ריאות",
+        "romanization": "daleket re'ot"
+      },
+      "hi": {
+        "value": "न्यूमोनिया",
+        "romanization": "nyūmoniyā"
+      },
+      "hu": {
+        "value": "Tüdőgyulladás"
+      },
+      "hr": {
+        "value": "Upala pluća"
+      },
+      "id": {
+        "value": "Radang paru-paru"
+      },
+      "is": {
+        "value": "Lungnabólga"
+      },
+      "it": {
+        "value": "Polmonite",
+        "article": "la"
+      },
+      "ja": {
+        "value": "肺炎",
+        "hiragana": "はいえん",
+        "katakana": "ハイエン",
+        "kanji": "肺炎",
+        "romanization": "haien"
+      },
+      "ko": {
+        "value": "폐렴",
+        "romanization": "pyeryeom"
+      },
+      "lt": {
+        "value": "Plaučių uždegimas"
+      },
+      "lv": {
+        "value": "Pneimonija"
+      },
+      "mn": {
+        "value": "Уушгины хатгалгаа",
+        "romanization": "Uushginy khatgalgaa"
+      },
+      "ms": {
+        "value": "Radang paru-paru"
+      },
+      "nb": {
+        "value": "Lungebetennelse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Longontsteking",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zapalenie płuc"
+      },
+      "pt-BR": {
+        "value": "Pneumonia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pneumonia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pneumonie"
+      },
+      "ru": {
+        "value": "Пневмония",
+        "romanization": "Pnevmoniya"
+      },
+      "sk": {
+        "value": "Zápal pľúc"
+      },
+      "sl": {
+        "value": "Pljučnica"
+      },
+      "sq": {
+        "value": "Pneumoni"
+      },
+      "sv": {
+        "value": "Lunginflammation",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Nimonia"
+      },
+      "th": {
+        "value": "ปอดบวม",
+        "romanization": "pot buam"
+      },
+      "tr": {
+        "value": "Zatürre"
+      },
+      "uk": {
+        "value": "Пневмонія",
+        "romanization": "Pnevmoniya"
+      },
+      "ur": {
+        "value": "نمونیا",
+        "romanization": "nimoniyā"
+      },
+      "uz": {
+        "value": "Pnevmoniya"
+      },
+      "vi": {
+        "value": "Viêm phổi"
+      },
+      "zh": {
+        "value": "肺炎",
+        "romanization": "fèiyán"
+      }
+    },
+    "food_poisoning": {
+      "ar": {
+        "value": "تسمم غذائي",
+        "romanization": "tasammum ghidha'i"
+      },
+      "az": {
+        "value": "Qida zəhərlənməsi"
+      },
+      "be": {
+        "value": "Харчовае атручэнне"
+      },
+      "bg": {
+        "value": "Хранително отравяне",
+        "romanization": "Hranitelno otravyane"
+      },
+      "bn": {
+        "value": "খাদ্য বিষক্রিয়া",
+        "romanization": "khaddo bishokriya"
+      },
+      "ca": {
+        "value": "Intoxicació alimentària",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Otrava jídlem"
+      },
+      "da": {
+        "value": "Madforgiftning",
+        "article": "en"
+      },
+      "de": {
+        "value": "Lebensmittelvergiftung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τροφική δηλητηρίαση",
+        "article": "η",
+        "romanization": "Trofiki dilitiriasi"
+      },
+      "en": {
+        "value": "Food poisoning"
+      },
+      "es": {
+        "value": "Intoxicación alimentaria",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مسمومیت غذایی",
+        "romanization": "masmumiyat-e ghazayi"
+      },
+      "fi": {
+        "value": "Ruokamyrkytys"
+      },
+      "fil": {
+        "value": "Pagkalason sa pagkain"
+      },
+      "fr": {
+        "value": "Intoxication alimentaire",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Nimhiú bia"
+      },
+      "ha": {
+        "value": "Guba ta abinci"
+      },
+      "he": {
+        "value": "הרעלת מזון",
+        "romanization": "har'alat mazon"
+      },
+      "hi": {
+        "value": "फ़ूड पॉइज़निंग",
+        "romanization": "fūḍ poizning"
+      },
+      "hu": {
+        "value": "Ételmérgezés"
+      },
+      "hr": {
+        "value": "Trovanje hranom"
+      },
+      "id": {
+        "value": "Keracunan makanan"
+      },
+      "is": {
+        "value": "Matareitrun"
+      },
+      "it": {
+        "value": "Intossicazione alimentare",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "食中毒",
+        "hiragana": "しょくちゅうどく",
+        "katakana": "ショクチュウドク",
+        "kanji": "食中毒",
+        "romanization": "shokuchūdoku"
+      },
+      "ko": {
+        "value": "식중독",
+        "romanization": "sikjungdok"
+      },
+      "lt": {
+        "value": "Apsinuodijimas maistu"
+      },
+      "lv": {
+        "value": "Saindēšanās ar pārtiku"
+      },
+      "mn": {
+        "value": "Хоолны хордлого",
+        "romanization": "Khoolny khordlogo"
+      },
+      "ms": {
+        "value": "Keracunan makanan"
+      },
+      "nb": {
+        "value": "Matforgiftning",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Voedselvergiftiging",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zatrucie pokarmowe"
+      },
+      "pt-BR": {
+        "value": "Intoxicação alimentar",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Intoxicação alimentar",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Intoxicație alimentară"
+      },
+      "ru": {
+        "value": "Пищевое отравление",
+        "romanization": "Pishchevoye otravleniye"
+      },
+      "sk": {
+        "value": "Otrava jedlom"
+      },
+      "sl": {
+        "value": "Zastrupitev s hrano"
+      },
+      "sq": {
+        "value": "Helmim ushqimor"
+      },
+      "sv": {
+        "value": "Matförgiftning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sumu ya chakula"
+      },
+      "th": {
+        "value": "อาหารเป็นพิษ",
+        "romanization": "ahan pen phit"
+      },
+      "tr": {
+        "value": "Gıda zehirlenmesi"
+      },
+      "uk": {
+        "value": "Харчове отруєння",
+        "romanization": "Kharchove otruyennya"
+      },
+      "ur": {
+        "value": "فوڈ پوائزننگ",
+        "romanization": "fūḍ poizning"
+      },
+      "uz": {
+        "value": "Oziq-ovqat zaharlanishi"
+      },
+      "vi": {
+        "value": "Ngộ độc thực phẩm"
+      },
+      "zh": {
+        "value": "食物中毒",
+        "romanization": "shíwù zhòngdú"
+      }
+    },
+    "appendicitis": {
+      "ar": {
+        "value": "التهاب الزائدة الدودية",
+        "romanization": "iltihab az-za'ida ad-dudiya"
+      },
+      "az": {
+        "value": "Apendisit"
+      },
+      "be": {
+        "value": "Апендыцыт"
+      },
+      "bg": {
+        "value": "Апендицит",
+        "romanization": "Apenditsit"
+      },
+      "bn": {
+        "value": "অ্যাপেন্ডিসাইটিস",
+        "romanization": "apenḍisaiṭis"
+      },
+      "ca": {
+        "value": "Apendicitis",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Zánět slepého střeva"
+      },
+      "da": {
+        "value": "Blindtarmsbetændelse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Blinddarmentzündung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σκωληκοειδίτιδα",
+        "article": "η",
+        "romanization": "Skolikoeiditida"
+      },
+      "en": {
+        "value": "Appendicitis"
+      },
+      "es": {
+        "value": "Apendicitis",
+        "article": "la"
+      },
+      "fa": {
+        "value": "آپاندیسیت",
+        "romanization": "apandisit"
+      },
+      "fi": {
+        "value": "Umpilisäkkeen tulehdus"
+      },
+      "fil": {
+        "value": "Apendisitis"
+      },
+      "fr": {
+        "value": "Appendicite",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Aipindicíteas"
+      },
+      "ha": {
+        "value": "Apendisaitis"
+      },
+      "he": {
+        "value": "דלקת התוספתן",
+        "romanization": "daleket hatosaftan"
+      },
+      "hi": {
+        "value": "अपेंडिसाइटिस",
+        "romanization": "apenḍisāiṭis"
+      },
+      "hu": {
+        "value": "Vakbélgyulladás"
+      },
+      "hr": {
+        "value": "Upala slijepog crijeva"
+      },
+      "id": {
+        "value": "Radang usus buntu"
+      },
+      "is": {
+        "value": "Botnlangabólga"
+      },
+      "it": {
+        "value": "Appendicite",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "虫垂炎",
+        "hiragana": "ちゅうすいえん",
+        "katakana": "チュウスイエン",
+        "kanji": "虫垂炎",
+        "romanization": "chūsuien"
+      },
+      "ko": {
+        "value": "충수염",
+        "romanization": "chungsuyeom"
+      },
+      "lt": {
+        "value": "Apendicitas"
+      },
+      "lv": {
+        "value": "Apendicīts"
+      },
+      "mn": {
+        "value": "Мухар олгойн үрэвсэл",
+        "romanization": "Mukhar olgoyn ürevsel"
+      },
+      "ms": {
+        "value": "Apendisitis"
+      },
+      "nb": {
+        "value": "Blindtarmbetennelse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Blindedarmontsteking",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zapalenie wyrostka robaczkowego"
+      },
+      "pt-BR": {
+        "value": "Apendicite",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Apendicite",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Apendicită"
+      },
+      "ru": {
+        "value": "Аппендицит",
+        "romanization": "Appenditsit"
+      },
+      "sk": {
+        "value": "Apendicitída"
+      },
+      "sl": {
+        "value": "Vnetje slepiča"
+      },
+      "sq": {
+        "value": "Apendicit"
+      },
+      "sv": {
+        "value": "Blindtarmsinflammation",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Uvimbe wa kidole tumbo"
+      },
+      "th": {
+        "value": "ไส้ติ่งอักเสบ",
+        "romanization": "sai ting aksep"
+      },
+      "tr": {
+        "value": "Apandisit"
+      },
+      "uk": {
+        "value": "Апендицит",
+        "romanization": "Apendytsyt"
+      },
+      "ur": {
+        "value": "اپینڈیسائٹس",
+        "romanization": "apenḍisāiṭis"
+      },
+      "uz": {
+        "value": "Appenditsit"
+      },
+      "vi": {
+        "value": "Viêm ruột thừa"
+      },
+      "zh": {
+        "value": "阑尾炎",
+        "romanization": "lánwěiyán"
+      }
+    },
+    "dermatitis": {
+      "ar": {
+        "value": "التهاب الجلد",
+        "romanization": "iltihab al-jild"
+      },
+      "az": {
+        "value": "Dermatit"
+      },
+      "be": {
+        "value": "Дэрматыт"
+      },
+      "bg": {
+        "value": "Дерматит",
+        "romanization": "Dermatit"
+      },
+      "bn": {
+        "value": "ডার্মাটাইটিস",
+        "romanization": "ḍarmaṭaiṭis"
+      },
+      "ca": {
+        "value": "Dermatitis",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Dermatitida"
+      },
+      "da": {
+        "value": "Eksem",
+        "article": "et"
+      },
+      "de": {
+        "value": "Dermatitis",
+        "article": "die"
+      },
+      "el": {
+        "value": "Δερματίτιδα",
+        "article": "η",
+        "romanization": "Dermatitida"
+      },
+      "en": {
+        "value": "Dermatitis"
+      },
+      "es": {
+        "value": "Dermatitis",
+        "article": "la"
+      },
+      "fa": {
+        "value": "التهاب پوست",
+        "romanization": "eltehab-e pust"
+      },
+      "fi": {
+        "value": "Ihotulehdus"
+      },
+      "fil": {
+        "value": "Dermatitis"
+      },
+      "fr": {
+        "value": "Dermatite",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Deirmitíteas"
+      },
+      "ha": {
+        "value": "Cutar fata"
+      },
+      "he": {
+        "value": "דלקת עור",
+        "romanization": "daleket or"
+      },
+      "hi": {
+        "value": "जिल्द की सूजन",
+        "romanization": "jild kī sūjan"
+      },
+      "hu": {
+        "value": "Bőrgyulladás"
+      },
+      "hr": {
+        "value": "Dermatitis"
+      },
+      "id": {
+        "value": "Radang kulit"
+      },
+      "is": {
+        "value": "Húðbólga"
+      },
+      "it": {
+        "value": "Dermatite",
+        "article": "la"
+      },
+      "ja": {
+        "value": "皮膚炎",
+        "hiragana": "ひふえん",
+        "katakana": "ヒフエン",
+        "kanji": "皮膚炎",
+        "romanization": "hifuen"
+      },
+      "ko": {
+        "value": "피부염",
+        "romanization": "pibuyeom"
+      },
+      "lt": {
+        "value": "Dermatitas"
+      },
+      "lv": {
+        "value": "Dermatīts"
+      },
+      "mn": {
+        "value": "Арьсны үрэвсэл",
+        "romanization": "Arisny ürevsel"
+      },
+      "ms": {
+        "value": "Dermatitis"
+      },
+      "nb": {
+        "value": "Dermatitt",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Dermatitis",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zapalenie skóry"
+      },
+      "pt-BR": {
+        "value": "Dermatite",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Dermatite",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Dermatită"
+      },
+      "ru": {
+        "value": "Дерматит",
+        "romanization": "Dermatit"
+      },
+      "sk": {
+        "value": "Dermatitída"
+      },
+      "sl": {
+        "value": "Dermatitis"
+      },
+      "sq": {
+        "value": "Dermatit"
+      },
+      "sv": {
+        "value": "Dermatit",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Uvimbe wa ngozi"
+      },
+      "th": {
+        "value": "ผิวหนังอักเสบ",
+        "romanization": "phio nang aksep"
+      },
+      "tr": {
+        "value": "Dermatit"
+      },
+      "uk": {
+        "value": "Дерматит",
+        "romanization": "Dermatyt"
+      },
+      "ur": {
+        "value": "جلدی بیماری",
+        "romanization": "jildī bīmārī"
+      },
+      "uz": {
+        "value": "Dermatit"
+      },
+      "vi": {
+        "value": "Viêm da"
+      },
+      "zh": {
+        "value": "皮炎",
+        "romanization": "píyán"
+      }
+    },
+    "aneurism": {
+      "ar": {
+        "value": "تمدد الأوعية الدموية",
+        "romanization": "tamaddud al-aw'iya ad-damawiya"
+      },
+      "az": {
+        "value": "Anevrizma"
+      },
+      "be": {
+        "value": "Анеўрызма"
+      },
+      "bg": {
+        "value": "Аневризма",
+        "romanization": "Anevrizma"
+      },
+      "bn": {
+        "value": "অ্যানিউরিজম",
+        "romanization": "aniurijom"
+      },
+      "ca": {
+        "value": "Aneurisma",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Aneurysma"
+      },
+      "da": {
+        "value": "Aneurisme",
+        "article": "en"
+      },
+      "de": {
+        "value": "Aneurysma",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ανεύρυσμα",
+        "article": "το",
+        "romanization": "Anevrysma"
+      },
+      "en": {
+        "value": "Aneurysm"
+      },
+      "es": {
+        "value": "Aneurisma",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آنوریسم",
+        "romanization": "anurism"
+      },
+      "fi": {
+        "value": "Aneurysma"
+      },
+      "fil": {
+        "value": "Aneurisma"
+      },
+      "fr": {
+        "value": "Anévrisme",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ainéaras"
+      },
+      "ha": {
+        "value": "Kumburin jijiya"
+      },
+      "he": {
+        "value": "מפרצת",
+        "romanization": "mifretset"
+      },
+      "hi": {
+        "value": "धमनीविस्फार",
+        "romanization": "dhamnīvisphār"
+      },
+      "hu": {
+        "value": "Aneurizma"
+      },
+      "hr": {
+        "value": "Aneurizma"
+      },
+      "id": {
+        "value": "Aneurisma"
+      },
+      "is": {
+        "value": "Æðagúlpur"
+      },
+      "it": {
+        "value": "Aneurisma",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "動脈瘤",
+        "hiragana": "どうみゃくりゅう",
+        "katakana": "ドウミャクリュウ",
+        "kanji": "動脈瘤",
+        "romanization": "dōmyakuryū"
+      },
+      "ko": {
+        "value": "동맥류",
+        "romanization": "dongmaengnyu"
+      },
+      "lt": {
+        "value": "Aneurizma"
+      },
+      "lv": {
+        "value": "Aneirisma"
+      },
+      "mn": {
+        "value": "Судасны цүлхэн",
+        "romanization": "Sudasny tsülkhen"
+      },
+      "ms": {
+        "value": "Aneurisme"
+      },
+      "nb": {
+        "value": "Aneurisme",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Aneurysma",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Tętniak"
+      },
+      "pt-BR": {
+        "value": "Aneurisma",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Aneurisma",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Anevrism"
+      },
+      "ru": {
+        "value": "Аневризма",
+        "romanization": "Anevrizma"
+      },
+      "sk": {
+        "value": "Aneuryzma"
+      },
+      "sl": {
+        "value": "Anevrizma"
+      },
+      "sq": {
+        "value": "Aneurizëm"
+      },
+      "sv": {
+        "value": "Pulsåderbråck",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Aneurizimu"
+      },
+      "th": {
+        "value": "เส้นเลือดโป่งพอง",
+        "romanization": "sen lueat pong phong"
+      },
+      "tr": {
+        "value": "Anevrizma"
+      },
+      "uk": {
+        "value": "Аневризма",
+        "romanization": "Anevryzma"
+      },
+      "ur": {
+        "value": "انیورزم",
+        "romanization": "enyūrizm"
+      },
+      "uz": {
+        "value": "Anevrizma"
+      },
+      "vi": {
+        "value": "Chứng phình động mạch"
+      },
+      "zh": {
+        "value": "动脉瘤",
+        "romanization": "dòngmàiliú"
+      }
+    }
+  }
+}

@@ -1,0 +1,1814 @@
+{
+  "default": {
+    "game": {
+      "ar": {
+        "value": "لعبة",
+        "romanization": "lu'ba"
+      },
+      "az": {
+        "value": "Oyun"
+      },
+      "be": {
+        "value": "Гульня"
+      },
+      "bg": {
+        "value": "Игра",
+        "romanization": "Igra"
+      },
+      "bn": {
+        "value": "গেম",
+        "romanization": "gem"
+      },
+      "ca": {
+        "value": "Videojoc",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Hra"
+      },
+      "da": {
+        "value": "Spil",
+        "article": "et"
+      },
+      "de": {
+        "value": "Spiel",
+        "article": "das"
+      },
+      "el": {
+        "value": "Παιχνίδι",
+        "article": "το",
+        "romanization": "Paichnidi"
+      },
+      "en": {
+        "value": "Game"
+      },
+      "es": {
+        "value": "Juego",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بازی",
+        "romanization": "bazi"
+      },
+      "fi": {
+        "value": "Peli"
+      },
+      "fil": {
+        "value": "Laro"
+      },
+      "fr": {
+        "value": "Jeu",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cluiche"
+      },
+      "ha": {
+        "value": "Wasa"
+      },
+      "he": {
+        "value": "משחק",
+        "romanization": "miskhak"
+      },
+      "hi": {
+        "value": "गेम",
+        "romanization": "gem"
+      },
+      "hu": {
+        "value": "Játék"
+      },
+      "hr": {
+        "value": "Igra"
+      },
+      "id": {
+        "value": "Game"
+      },
+      "is": {
+        "value": "Leikur"
+      },
+      "it": {
+        "value": "Gioco",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ゲーム",
+        "hiragana": "げーむ",
+        "katakana": "ゲーム",
+        "romanization": "gēmu"
+      },
+      "ko": {
+        "value": "게임",
+        "romanization": "geim"
+      },
+      "lt": {
+        "value": "Žaidimas"
+      },
+      "lv": {
+        "value": "Spēle"
+      },
+      "mn": {
+        "value": "Тоглоом",
+        "romanization": "Togloom"
+      },
+      "ms": {
+        "value": "Permainan"
+      },
+      "nb": {
+        "value": "Spill",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Spel",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Gra"
+      },
+      "pt-BR": {
+        "value": "Jogo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Jogo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Joc"
+      },
+      "ru": {
+        "value": "Игра",
+        "romanization": "Igra"
+      },
+      "sk": {
+        "value": "Hra"
+      },
+      "sl": {
+        "value": "Igra"
+      },
+      "sq": {
+        "value": "Lojë"
+      },
+      "sv": {
+        "value": "Spel",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mchezo"
+      },
+      "th": {
+        "value": "เกม",
+        "romanization": "kem"
+      },
+      "tr": {
+        "value": "Oyun"
+      },
+      "uk": {
+        "value": "Гра",
+        "romanization": "Hra"
+      },
+      "ur": {
+        "value": "گیم",
+        "romanization": "gem"
+      },
+      "uz": {
+        "value": "O‘yin"
+      },
+      "vi": {
+        "value": "Trò chơi"
+      },
+      "zh": {
+        "value": "游戏",
+        "romanization": "yóuxì"
+      }
+    },
+    "console": {
+      "with_image": true,
+      "ar": {
+        "value": "جهاز ألعاب",
+        "romanization": "jihaz al'ab"
+      },
+      "az": {
+        "value": "Konsol"
+      },
+      "be": {
+        "value": "Кансоль"
+      },
+      "bg": {
+        "value": "Конзола",
+        "romanization": "Konzola"
+      },
+      "bn": {
+        "value": "কনসোল",
+        "romanization": "konsol"
+      },
+      "ca": {
+        "value": "Consola",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Konzole"
+      },
+      "da": {
+        "value": "Konsol",
+        "article": "en"
+      },
+      "de": {
+        "value": "Konsole",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κονσόλα",
+        "article": "η",
+        "romanization": "Konsola"
+      },
+      "en": {
+        "value": "Console"
+      },
+      "es": {
+        "value": "Consola",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کنسول بازی",
+        "romanization": "konsol-e bazi"
+      },
+      "fi": {
+        "value": "Konsoli"
+      },
+      "fil": {
+        "value": "Console"
+      },
+      "fr": {
+        "value": "Console",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Consól"
+      },
+      "ha": {
+        "value": "Na’urar wasan bidiyo"
+      },
+      "he": {
+        "value": "קונסולה",
+        "romanization": "konsola"
+      },
+      "hi": {
+        "value": "कंसोल",
+        "romanization": "kansol"
+      },
+      "hu": {
+        "value": "Konzol"
+      },
+      "hr": {
+        "value": "Konzola"
+      },
+      "id": {
+        "value": "Konsol"
+      },
+      "is": {
+        "value": "Leikjatölva"
+      },
+      "it": {
+        "value": "Console",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ゲーム機",
+        "hiragana": "げーむき",
+        "katakana": "ゲームキ",
+        "kanji": "ゲーム機",
+        "romanization": "gēmuki"
+      },
+      "ko": {
+        "value": "콘솔",
+        "romanization": "konsol"
+      },
+      "lt": {
+        "value": "Konsolė"
+      },
+      "lv": {
+        "value": "Spēļu konsole"
+      },
+      "mn": {
+        "value": "Консол",
+        "romanization": "Konsol"
+      },
+      "ms": {
+        "value": "Konsol"
+      },
+      "nb": {
+        "value": "Konsoll",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Console",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Konsola"
+      },
+      "pt-BR": {
+        "value": "Console",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Consola",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Consolă"
+      },
+      "ru": {
+        "value": "Консоль",
+        "romanization": "Konsol"
+      },
+      "sk": {
+        "value": "Konzola"
+      },
+      "sl": {
+        "value": "Konzola"
+      },
+      "sq": {
+        "value": "Konsolë"
+      },
+      "sv": {
+        "value": "Konsol",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Konsoli"
+      },
+      "th": {
+        "value": "คอนโซล",
+        "romanization": "khonson"
+      },
+      "tr": {
+        "value": "Konsol"
+      },
+      "uk": {
+        "value": "Консоль",
+        "romanization": "Konsol"
+      },
+      "ur": {
+        "value": "کنسول",
+        "romanization": "kansol"
+      },
+      "uz": {
+        "value": "Konsol"
+      },
+      "vi": {
+        "value": "Máy chơi game"
+      },
+      "zh": {
+        "value": "游戏机",
+        "romanization": "yóuxìjī"
+      }
+    },
+    "controller": {
+      "with_image": true,
+      "ar": {
+        "value": "وحدة تحكم",
+        "romanization": "wahdat tahakkum"
+      },
+      "az": {
+        "value": "Kontroller"
+      },
+      "be": {
+        "value": "Кантролер"
+      },
+      "bg": {
+        "value": "Контролер",
+        "romanization": "Kontroler"
+      },
+      "bn": {
+        "value": "কন্ট্রোলার",
+        "romanization": "konṭrolar"
+      },
+      "ca": {
+        "value": "Comandament",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Ovladač"
+      },
+      "da": {
+        "value": "Controller",
+        "article": "en"
+      },
+      "de": {
+        "value": "Controller",
+        "article": "der"
+      },
+      "el": {
+        "value": "Χειριστήριο",
+        "article": "το",
+        "romanization": "Cheiristirio"
+      },
+      "en": {
+        "value": "Controller"
+      },
+      "es": {
+        "value": "Mando",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دسته بازی",
+        "romanization": "dasteh bazi"
+      },
+      "fi": {
+        "value": "Ohjain"
+      },
+      "fil": {
+        "value": "Controller"
+      },
+      "fr": {
+        "value": "Manette",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Rialaitheoir"
+      },
+      "ha": {
+        "value": "Na’urar sarrafawa"
+      },
+      "he": {
+        "value": "בקר",
+        "romanization": "bakar"
+      },
+      "hi": {
+        "value": "कंट्रोलर",
+        "romanization": "kanṭrolar"
+      },
+      "hu": {
+        "value": "Kontroller"
+      },
+      "hr": {
+        "value": "Kontroler"
+      },
+      "id": {
+        "value": "Kontroler"
+      },
+      "is": {
+        "value": "Stjórntæki"
+      },
+      "it": {
+        "value": "Controller",
+        "article": "il"
+      },
+      "ja": {
+        "value": "コントローラー",
+        "hiragana": "こんとろーらー",
+        "katakana": "コントローラー",
+        "romanization": "kontorōrā"
+      },
+      "ko": {
+        "value": "컨트롤러",
+        "romanization": "keonteurolleo"
+      },
+      "lt": {
+        "value": "Žaidimų pultelis"
+      },
+      "lv": {
+        "value": "Kontrolieris"
+      },
+      "mn": {
+        "value": "Тоглоомын удирдлага",
+        "romanization": "Togloomyn udirdlaga"
+      },
+      "ms": {
+        "value": "Pengawal"
+      },
+      "nb": {
+        "value": "Kontroller",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Controller",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kontroler"
+      },
+      "pt-BR": {
+        "value": "Controle",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Comando",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Controller"
+      },
+      "ru": {
+        "value": "Контроллер",
+        "romanization": "Kontroller"
+      },
+      "sk": {
+        "value": "Ovládač"
+      },
+      "sl": {
+        "value": "Krmilnik"
+      },
+      "sq": {
+        "value": "Kontrollues"
+      },
+      "sv": {
+        "value": "Handkontroll",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kidhibiti"
+      },
+      "th": {
+        "value": "คอนโทรลเลอร์",
+        "romanization": "khonthronloe"
+      },
+      "tr": {
+        "value": "Oyun kolu"
+      },
+      "uk": {
+        "value": "Контролер",
+        "romanization": "Kontroler"
+      },
+      "ur": {
+        "value": "کنٹرولر",
+        "romanization": "kanṭrolar"
+      },
+      "uz": {
+        "value": "Kontroller"
+      },
+      "vi": {
+        "value": "Tay cầm điều khiển"
+      },
+      "zh": {
+        "value": "手柄",
+        "romanization": "shǒubǐng"
+      }
+    },
+    "joystick": {
+      "with_image": true,
+      "ar": {
+        "value": "عصا تحكم",
+        "romanization": "asa tahakkum"
+      },
+      "az": {
+        "value": "Coystik"
+      },
+      "be": {
+        "value": "Джойсцік"
+      },
+      "bg": {
+        "value": "Джойстик",
+        "romanization": "Dzhoystik"
+      },
+      "bn": {
+        "value": "জয়স্টিক",
+        "romanization": "joysṭik"
+      },
+      "ca": {
+        "value": "Joystick",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Joystick"
+      },
+      "da": {
+        "value": "Joystick",
+        "article": "et"
+      },
+      "de": {
+        "value": "Joystick",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τζόιστικ",
+        "article": "το",
+        "romanization": "Tzoistik"
+      },
+      "en": {
+        "value": "Joystick"
+      },
+      "es": {
+        "value": "Joystick",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جوی‌استیک",
+        "romanization": "joy-estik"
+      },
+      "fi": {
+        "value": "Joystick"
+      },
+      "fil": {
+        "value": "Joystick"
+      },
+      "fr": {
+        "value": "Joystick",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Joystick"
+      },
+      "ha": {
+        "value": "Jansitik"
+      },
+      "he": {
+        "value": "ג׳ויסטיק",
+        "romanization": "joistik"
+      },
+      "hi": {
+        "value": "जॉयस्टिक",
+        "romanization": "joysṭik"
+      },
+      "hu": {
+        "value": "Joystick"
+      },
+      "hr": {
+        "value": "Joystick"
+      },
+      "id": {
+        "value": "Joystick"
+      },
+      "is": {
+        "value": "Stýripinni"
+      },
+      "it": {
+        "value": "Joystick",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ジョイスティック",
+        "hiragana": "じょいすてぃっく",
+        "katakana": "ジョイスティック",
+        "romanization": "joisutikku"
+      },
+      "ko": {
+        "value": "조이스틱",
+        "romanization": "joiseutik"
+      },
+      "lt": {
+        "value": "Vairalazdė"
+      },
+      "lv": {
+        "value": "Džoistiks"
+      },
+      "mn": {
+        "value": "Жойстик",
+        "romanization": "Joystik"
+      },
+      "ms": {
+        "value": "Joystick"
+      },
+      "nb": {
+        "value": "Styrespak",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Joystick",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Joystick"
+      },
+      "pt-BR": {
+        "value": "Joystick",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Joystick",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Joystick"
+      },
+      "ru": {
+        "value": "Джойстик",
+        "romanization": "Dzhoystik"
+      },
+      "sk": {
+        "value": "Joystick"
+      },
+      "sl": {
+        "value": "Krmilna palčka"
+      },
+      "sq": {
+        "value": "Joystick"
+      },
+      "sv": {
+        "value": "Joystick",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Joystick"
+      },
+      "th": {
+        "value": "จอยสติ๊ก",
+        "romanization": "choi satik"
+      },
+      "tr": {
+        "value": "Joystick"
+      },
+      "uk": {
+        "value": "Джойстик",
+        "romanization": "Dzhoystyk"
+      },
+      "ur": {
+        "value": "جوائے اسٹک",
+        "romanization": "joy sṭik"
+      },
+      "uz": {
+        "value": "Joystik"
+      },
+      "vi": {
+        "value": "Cần điều khiển"
+      },
+      "zh": {
+        "value": "操纵杆",
+        "romanization": "cāozònggǎn"
+      }
+    },
+    "level": {
+      "ar": {
+        "value": "مستوى",
+        "romanization": "mustawa"
+      },
+      "az": {
+        "value": "Səviyyə"
+      },
+      "be": {
+        "value": "Узровень"
+      },
+      "bg": {
+        "value": "Ниво",
+        "romanization": "Nivo"
+      },
+      "bn": {
+        "value": "লেভেল",
+        "romanization": "lebhel"
+      },
+      "ca": {
+        "value": "Nivell",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Úroveň"
+      },
+      "da": {
+        "value": "Niveau",
+        "article": "et"
+      },
+      "de": {
+        "value": "Level",
+        "article": "das"
+      },
+      "el": {
+        "value": "Επίπεδο",
+        "article": "το",
+        "romanization": "Epipedo"
+      },
+      "en": {
+        "value": "Level"
+      },
+      "es": {
+        "value": "Nivel",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مرحله",
+        "romanization": "marhaleh"
+      },
+      "fi": {
+        "value": "Taso"
+      },
+      "fil": {
+        "value": "Level"
+      },
+      "fr": {
+        "value": "Niveau",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Leibhéal"
+      },
+      "ha": {
+        "value": "Mataki"
+      },
+      "he": {
+        "value": "שלב",
+        "romanization": "shlav"
+      },
+      "hi": {
+        "value": "स्तर",
+        "romanization": "star"
+      },
+      "hu": {
+        "value": "Szint"
+      },
+      "hr": {
+        "value": "Razina"
+      },
+      "id": {
+        "value": "Level"
+      },
+      "is": {
+        "value": "Borð"
+      },
+      "it": {
+        "value": "Livello",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ステージ",
+        "hiragana": "すてーじ",
+        "katakana": "ステージ",
+        "romanization": "sutēji"
+      },
+      "ko": {
+        "value": "레벨",
+        "romanization": "rebel"
+      },
+      "lt": {
+        "value": "Lygis"
+      },
+      "lv": {
+        "value": "Līmenis"
+      },
+      "mn": {
+        "value": "Түвшин",
+        "romanization": "Tüvshin"
+      },
+      "ms": {
+        "value": "Tahap"
+      },
+      "nb": {
+        "value": "Nivå",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Level",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Poziom"
+      },
+      "pt-BR": {
+        "value": "Nível",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Nível",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Nivel"
+      },
+      "ru": {
+        "value": "Уровень",
+        "romanization": "Uroven"
+      },
+      "sk": {
+        "value": "Úroveň"
+      },
+      "sl": {
+        "value": "Raven"
+      },
+      "sq": {
+        "value": "Nivel"
+      },
+      "sv": {
+        "value": "Nivå",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiwango"
+      },
+      "th": {
+        "value": "เลเวล",
+        "romanization": "lewen"
+      },
+      "tr": {
+        "value": "Bölüm"
+      },
+      "uk": {
+        "value": "Рівень",
+        "romanization": "Riven"
+      },
+      "ur": {
+        "value": "لیول",
+        "romanization": "lewal"
+      },
+      "uz": {
+        "value": "Daraja"
+      },
+      "vi": {
+        "value": "Cấp độ"
+      },
+      "zh": {
+        "value": "关卡",
+        "romanization": "guānqiǎ"
+      }
+    },
+    "player_game": {
+      "ar": {
+        "value": "لاعب",
+        "romanization": "la'ib"
+      },
+      "az": {
+        "value": "Oyunçu"
+      },
+      "be": {
+        "value": "Гулец"
+      },
+      "bg": {
+        "value": "Играч",
+        "romanization": "Igrach"
+      },
+      "bn": {
+        "value": "খেলোয়াড়",
+        "romanization": "kheloyaṛ"
+      },
+      "ca": {
+        "value": "Jugador",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Hráč"
+      },
+      "da": {
+        "value": "Spiller",
+        "article": "en"
+      },
+      "de": {
+        "value": "Spieler",
+        "article": "der"
+      },
+      "el": {
+        "value": "Παίκτης",
+        "article": "ο",
+        "romanization": "Paiktis"
+      },
+      "en": {
+        "value": "Player"
+      },
+      "es": {
+        "value": "Jugador",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بازیکن",
+        "romanization": "bazikon"
+      },
+      "fi": {
+        "value": "Pelaaja"
+      },
+      "fil": {
+        "value": "Manlalaro"
+      },
+      "fr": {
+        "value": "Joueur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Imreoir"
+      },
+      "ha": {
+        "value": "Ɗan wasa"
+      },
+      "he": {
+        "value": "שחקן",
+        "romanization": "sakhkan"
+      },
+      "hi": {
+        "value": "खिलाड़ी",
+        "romanization": "khilāṛī"
+      },
+      "hu": {
+        "value": "Játékos"
+      },
+      "hr": {
+        "value": "Igrač"
+      },
+      "id": {
+        "value": "Pemain"
+      },
+      "is": {
+        "value": "Leikmaður"
+      },
+      "it": {
+        "value": "Giocatore",
+        "article": "il"
+      },
+      "ja": {
+        "value": "プレイヤー",
+        "hiragana": "ぷれいやー",
+        "katakana": "プレイヤー",
+        "romanization": "pureiyā"
+      },
+      "ko": {
+        "value": "플레이어",
+        "romanization": "peulleieo"
+      },
+      "lt": {
+        "value": "Žaidėjas"
+      },
+      "lv": {
+        "value": "Spēlētājs"
+      },
+      "mn": {
+        "value": "Тоглогч",
+        "romanization": "Toglogch"
+      },
+      "ms": {
+        "value": "Pemain"
+      },
+      "nb": {
+        "value": "Spiller",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Speler",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Gracz"
+      },
+      "pt-BR": {
+        "value": "Jogador",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Jogador",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Jucător"
+      },
+      "ru": {
+        "value": "Игрок",
+        "romanization": "Igrok"
+      },
+      "sk": {
+        "value": "Hráč"
+      },
+      "sl": {
+        "value": "Igralec"
+      },
+      "sq": {
+        "value": "Lojtar"
+      },
+      "sv": {
+        "value": "Spelare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mchezaji"
+      },
+      "th": {
+        "value": "ผู้เล่น",
+        "romanization": "phu len"
+      },
+      "tr": {
+        "value": "Oyuncu"
+      },
+      "uk": {
+        "value": "Гравець",
+        "romanization": "Hravets"
+      },
+      "ur": {
+        "value": "کھلاڑی",
+        "romanization": "khilāṛī"
+      },
+      "uz": {
+        "value": "O‘yinchi"
+      },
+      "vi": {
+        "value": "Người chơi"
+      },
+      "zh": {
+        "value": "玩家",
+        "romanization": "wánjiā"
+      }
+    },
+    "score": {
+      "ar": {
+        "value": "نتيجة",
+        "romanization": "natija"
+      },
+      "az": {
+        "value": "Xal"
+      },
+      "be": {
+        "value": "Ачкі"
+      },
+      "bg": {
+        "value": "Резултат",
+        "romanization": "Rezultat"
+      },
+      "bn": {
+        "value": "স্কোর",
+        "romanization": "skor"
+      },
+      "ca": {
+        "value": "Puntuació",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Skóre"
+      },
+      "da": {
+        "value": "Score",
+        "article": "en"
+      },
+      "de": {
+        "value": "Punktestand",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σκορ",
+        "article": "το",
+        "romanization": "Skor"
+      },
+      "en": {
+        "value": "Score"
+      },
+      "es": {
+        "value": "Puntuación",
+        "article": "la"
+      },
+      "fa": {
+        "value": "امتیاز",
+        "romanization": "emtiaz"
+      },
+      "fi": {
+        "value": "Pisteet"
+      },
+      "fil": {
+        "value": "Iskor"
+      },
+      "fr": {
+        "value": "Score",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Scór"
+      },
+      "ha": {
+        "value": "Maki"
+      },
+      "he": {
+        "value": "ניקוד",
+        "romanization": "nikud"
+      },
+      "hi": {
+        "value": "स्कोर",
+        "romanization": "skor"
+      },
+      "hu": {
+        "value": "Pontszám"
+      },
+      "hr": {
+        "value": "Bodovi"
+      },
+      "id": {
+        "value": "Skor"
+      },
+      "is": {
+        "value": "Stigatala"
+      },
+      "it": {
+        "value": "Punteggio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "スコア",
+        "hiragana": "すこあ",
+        "katakana": "スコア",
+        "romanization": "sukoa"
+      },
+      "ko": {
+        "value": "점수",
+        "romanization": "jeomsu"
+      },
+      "lt": {
+        "value": "Taškai"
+      },
+      "lv": {
+        "value": "Punktu skaits"
+      },
+      "mn": {
+        "value": "Оноо",
+        "romanization": "Onoo"
+      },
+      "ms": {
+        "value": "Skor"
+      },
+      "nb": {
+        "value": "Poeng"
+      },
+      "nl": {
+        "value": "Score",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wynik"
+      },
+      "pt-BR": {
+        "value": "Pontuação",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pontuação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Scor"
+      },
+      "ru": {
+        "value": "Счёт",
+        "romanization": "Schët"
+      },
+      "sk": {
+        "value": "Skóre"
+      },
+      "sl": {
+        "value": "Rezultat"
+      },
+      "sq": {
+        "value": "Rezultat"
+      },
+      "sv": {
+        "value": "Poäng"
+      },
+      "sw": {
+        "value": "Alama"
+      },
+      "th": {
+        "value": "คะแนน",
+        "romanization": "khanaen"
+      },
+      "tr": {
+        "value": "Skor"
+      },
+      "uk": {
+        "value": "Рахунок",
+        "romanization": "Rakhunok"
+      },
+      "ur": {
+        "value": "اسکور",
+        "romanization": "skor"
+      },
+      "uz": {
+        "value": "Hisob"
+      },
+      "vi": {
+        "value": "Điểm số"
+      },
+      "zh": {
+        "value": "得分",
+        "romanization": "défēn"
+      }
+    },
+    "quest": {
+      "ar": {
+        "value": "مهمة",
+        "romanization": "muhimma"
+      },
+      "az": {
+        "value": "Tapşırıq"
+      },
+      "be": {
+        "value": "Заданне"
+      },
+      "bg": {
+        "value": "Мисия",
+        "romanization": "Misiya"
+      },
+      "bn": {
+        "value": "মিশন",
+        "romanization": "mishon"
+      },
+      "ca": {
+        "value": "Missió",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Mise"
+      },
+      "da": {
+        "value": "Opgave",
+        "article": "en"
+      },
+      "de": {
+        "value": "Quest",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αποστολή",
+        "article": "η",
+        "romanization": "Apostoli"
+      },
+      "en": {
+        "value": "Quest"
+      },
+      "es": {
+        "value": "Misión",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مأموریت",
+        "romanization": "mamuriyat"
+      },
+      "fi": {
+        "value": "Tehtävä"
+      },
+      "fil": {
+        "value": "Misyon"
+      },
+      "fr": {
+        "value": "Quête",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Misean"
+      },
+      "ha": {
+        "value": "Manufa"
+      },
+      "he": {
+        "value": "משימה",
+        "romanization": "mesima"
+      },
+      "hi": {
+        "value": "मिशन",
+        "romanization": "mishan"
+      },
+      "hu": {
+        "value": "Küldetés"
+      },
+      "hr": {
+        "value": "Zadatak"
+      },
+      "id": {
+        "value": "Misi"
+      },
+      "is": {
+        "value": "Leiðangur"
+      },
+      "it": {
+        "value": "Missione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "クエスト",
+        "hiragana": "くえすと",
+        "katakana": "クエスト",
+        "romanization": "kuesuto"
+      },
+      "ko": {
+        "value": "퀘스트",
+        "romanization": "kweseuteu"
+      },
+      "lt": {
+        "value": "Užduotis"
+      },
+      "lv": {
+        "value": "Uzdevums"
+      },
+      "mn": {
+        "value": "Даалгавар",
+        "romanization": "Daalgavar"
+      },
+      "ms": {
+        "value": "Misi"
+      },
+      "nb": {
+        "value": "Oppdrag",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Missie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zadanie"
+      },
+      "pt-BR": {
+        "value": "Missão",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Missão",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Misiune"
+      },
+      "ru": {
+        "value": "Квест",
+        "romanization": "Kvest"
+      },
+      "sk": {
+        "value": "Úloha"
+      },
+      "sl": {
+        "value": "Naloga"
+      },
+      "sq": {
+        "value": "Mision"
+      },
+      "sv": {
+        "value": "Uppdrag",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Misheni"
+      },
+      "th": {
+        "value": "เควส",
+        "romanization": "khwet"
+      },
+      "tr": {
+        "value": "Görev"
+      },
+      "uk": {
+        "value": "Завдання",
+        "romanization": "Zavdannya"
+      },
+      "ur": {
+        "value": "کوئسٹ",
+        "romanization": "kwesṭ"
+      },
+      "uz": {
+        "value": "Vazifa"
+      },
+      "vi": {
+        "value": "Nhiệm vụ"
+      },
+      "zh": {
+        "value": "任务",
+        "romanization": "rènwù"
+      }
+    },
+    "avatar": {
+      "ar": {
+        "value": "صورة رمزية",
+        "romanization": "sura ramziya"
+      },
+      "az": {
+        "value": "Avatar"
+      },
+      "be": {
+        "value": "Аватар"
+      },
+      "bg": {
+        "value": "Аватар",
+        "romanization": "Avatar"
+      },
+      "bn": {
+        "value": "অ্যাভাটার",
+        "romanization": "abhaṭar"
+      },
+      "ca": {
+        "value": "Avatar",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Avatar"
+      },
+      "da": {
+        "value": "Avatar",
+        "article": "en"
+      },
+      "de": {
+        "value": "Avatar",
+        "article": "der"
+      },
+      "el": {
+        "value": "Άβαταρ",
+        "article": "το",
+        "romanization": "Avatar"
+      },
+      "en": {
+        "value": "Avatar"
+      },
+      "es": {
+        "value": "Avatar",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آواتار",
+        "romanization": "avatar"
+      },
+      "fi": {
+        "value": "Avatar"
+      },
+      "fil": {
+        "value": "Avatar"
+      },
+      "fr": {
+        "value": "Avatar",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Abhatar"
+      },
+      "ha": {
+        "value": "Afata"
+      },
+      "he": {
+        "value": "אווטאר",
+        "romanization": "avatar"
+      },
+      "hi": {
+        "value": "अवतार",
+        "romanization": "avatār"
+      },
+      "hu": {
+        "value": "Avatár"
+      },
+      "hr": {
+        "value": "Avatar"
+      },
+      "id": {
+        "value": "Avatar"
+      },
+      "is": {
+        "value": "Avatar"
+      },
+      "it": {
+        "value": "Avatar",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "アバター",
+        "hiragana": "あばたー",
+        "katakana": "アバター",
+        "romanization": "abatā"
+      },
+      "ko": {
+        "value": "아바타",
+        "romanization": "abata"
+      },
+      "lt": {
+        "value": "Avataras"
+      },
+      "lv": {
+        "value": "Avatārs"
+      },
+      "mn": {
+        "value": "Аватар",
+        "romanization": "Avatar"
+      },
+      "ms": {
+        "value": "Avatar"
+      },
+      "nb": {
+        "value": "Avatar",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Avatar",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Awatar"
+      },
+      "pt-BR": {
+        "value": "Avatar",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Avatar",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Avatar"
+      },
+      "ru": {
+        "value": "Аватар",
+        "romanization": "Avatar"
+      },
+      "sk": {
+        "value": "Avatar"
+      },
+      "sl": {
+        "value": "Avatar"
+      },
+      "sq": {
+        "value": "Avatar"
+      },
+      "sv": {
+        "value": "Avatar",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Avatar"
+      },
+      "th": {
+        "value": "อวตาร",
+        "romanization": "awatan"
+      },
+      "tr": {
+        "value": "Avatar"
+      },
+      "uk": {
+        "value": "Аватар",
+        "romanization": "Avatar"
+      },
+      "ur": {
+        "value": "اوتار",
+        "romanization": "awatār"
+      },
+      "uz": {
+        "value": "Avatar"
+      },
+      "vi": {
+        "value": "Hình đại diện"
+      },
+      "zh": {
+        "value": "头像",
+        "romanization": "tóuxiàng"
+      }
+    },
+    "virtual_reality": {
+      "with_image": true,
+      "ar": {
+        "value": "واقع افتراضي",
+        "romanization": "waqi' iftiradi"
+      },
+      "az": {
+        "value": "Virtual reallıq"
+      },
+      "be": {
+        "value": "Віртуальная рэальнасць"
+      },
+      "bg": {
+        "value": "Виртуална реалност",
+        "romanization": "Virtualna realnost"
+      },
+      "bn": {
+        "value": "ভার্চুয়াল রিয়েলিটি",
+        "romanization": "bharchuyal riyeliṭi"
+      },
+      "ca": {
+        "value": "Realitat virtual",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Virtuální realita"
+      },
+      "da": {
+        "value": "Virtuel virkelighed"
+      },
+      "de": {
+        "value": "Virtuelle Realität",
+        "article": "die"
+      },
+      "el": {
+        "value": "Εικονική πραγματικότητα",
+        "article": "η",
+        "romanization": "Eikoniki pragmatikotita"
+      },
+      "en": {
+        "value": "Virtual reality"
+      },
+      "es": {
+        "value": "Realidad virtual",
+        "article": "la"
+      },
+      "fa": {
+        "value": "واقعیت مجازی",
+        "romanization": "vaghe'iyat-e majazi"
+      },
+      "fi": {
+        "value": "Virtuaalitodellisuus"
+      },
+      "fil": {
+        "value": "Virtual reality"
+      },
+      "fr": {
+        "value": "Réalité virtuelle",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Réaltacht fhíorúil"
+      },
+      "ha": {
+        "value": "Gaskiyar kama-da-wane"
+      },
+      "he": {
+        "value": "מציאות מדומה",
+        "romanization": "metsiut meduma"
+      },
+      "hi": {
+        "value": "वर्चुअल रियलिटी",
+        "romanization": "varchual riyaliṭī"
+      },
+      "hu": {
+        "value": "Virtuális valóság"
+      },
+      "hr": {
+        "value": "Virtualna stvarnost"
+      },
+      "id": {
+        "value": "Realitas virtual"
+      },
+      "is": {
+        "value": "Sýndarveruleiki"
+      },
+      "it": {
+        "value": "Realtà virtuale",
+        "article": "la"
+      },
+      "ja": {
+        "value": "バーチャルリアリティ",
+        "hiragana": "ばーちゃるりありてぃ",
+        "katakana": "バーチャルリアリティ",
+        "romanization": "bācharuriariti"
+      },
+      "ko": {
+        "value": "가상 현실",
+        "romanization": "gasang hyeonsil"
+      },
+      "lt": {
+        "value": "Virtuali realybė"
+      },
+      "lv": {
+        "value": "Virtuālā realitāte"
+      },
+      "mn": {
+        "value": "Виртуал бодит байдал",
+        "romanization": "Virtual bodit baydal"
+      },
+      "ms": {
+        "value": "Realiti maya"
+      },
+      "nb": {
+        "value": "Virtuell virkelighet"
+      },
+      "nl": {
+        "value": "Virtuele realiteit",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wirtualna rzeczywistość"
+      },
+      "pt-BR": {
+        "value": "Realidade virtual",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Realidade virtual",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Realitate virtuală"
+      },
+      "ru": {
+        "value": "Виртуальная реальность",
+        "romanization": "Virtualnaya realnost"
+      },
+      "sk": {
+        "value": "Virtuálna realita"
+      },
+      "sl": {
+        "value": "Navidezna resničnost"
+      },
+      "sq": {
+        "value": "Realitet virtual"
+      },
+      "sv": {
+        "value": "Virtuell verklighet"
+      },
+      "sw": {
+        "value": "Uhalisia pepe"
+      },
+      "th": {
+        "value": "ความจริงเสมือน",
+        "romanization": "khwam ching samuean"
+      },
+      "tr": {
+        "value": "Sanal gerçeklik"
+      },
+      "uk": {
+        "value": "Віртуальна реальність",
+        "romanization": "Virtualna realnist"
+      },
+      "ur": {
+        "value": "ورچوئل ریئلٹی",
+        "romanization": "warchual riyalṭī"
+      },
+      "uz": {
+        "value": "Virtual reallik"
+      },
+      "vi": {
+        "value": "Thực tế ảo"
+      },
+      "zh": {
+        "value": "虚拟现实",
+        "romanization": "xūnǐ xiànshí"
+      }
+    }
+  }
+}

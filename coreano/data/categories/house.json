@@ -1,0 +1,2375 @@
+{
+  "default": {
+    "kitchen": {
+      "with_image": true,
+      "ar": {
+        "value": "مطبخ",
+        "romanization": "matbakh"
+      },
+      "az": {
+        "value": "Mətbəx"
+      },
+      "be": {
+        "value": "Кухня"
+      },
+      "bg": {
+        "value": "Кухня",
+        "romanization": "Kuhnya"
+      },
+      "bn": {
+        "value": "রান্নাঘর",
+        "romanization": "rannaghor"
+      },
+      "ca": {
+        "value": "Cuina",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kuchyně"
+      },
+      "da": {
+        "value": "Køkken",
+        "article": "et"
+      },
+      "de": {
+        "value": "Küche",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κουζίνα",
+        "article": "η",
+        "romanization": "Kouzina"
+      },
+      "en": {
+        "value": "Kitchen"
+      },
+      "es": {
+        "value": "Cocina",
+        "article": "la"
+      },
+      "fa": {
+        "value": "آشپزخانه",
+        "romanization": "ashpazkhaneh"
+      },
+      "fi": {
+        "value": "Keittiö"
+      },
+      "fil": {
+        "value": "Kusina"
+      },
+      "fr": {
+        "value": "Cuisine",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cistin"
+      },
+      "ha": {
+        "value": "Kicin"
+      },
+      "he": {
+        "value": "מטבח",
+        "romanization": "mitbakh"
+      },
+      "hi": {
+        "value": "रसोईघर",
+        "romanization": "rasoīghar"
+      },
+      "hu": {
+        "value": "Konyha"
+      },
+      "hr": {
+        "value": "Kuhinja"
+      },
+      "id": {
+        "value": "Dapur"
+      },
+      "is": {
+        "value": "Eldhús"
+      },
+      "it": {
+        "value": "Cucina",
+        "article": "la"
+      },
+      "ja": {
+        "value": "キッチン",
+        "hiragana": "きっちん",
+        "katakana": "キッチン",
+        "romanization": "kitchin"
+      },
+      "ko": {
+        "value": "부엌",
+        "romanization": "bueok"
+      },
+      "lt": {
+        "value": "Virtuvė"
+      },
+      "lv": {
+        "value": "Virtuve"
+      },
+      "mn": {
+        "value": "Гал тогоо",
+        "romanization": "Gal togoo"
+      },
+      "ms": {
+        "value": "Dapur"
+      },
+      "nb": {
+        "value": "Kjøkken",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Keuken",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kuchnia"
+      },
+      "pt-BR": {
+        "value": "Cozinha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cozinha",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bucătărie"
+      },
+      "ru": {
+        "value": "Кухня",
+        "romanization": "Kukhnya"
+      },
+      "sk": {
+        "value": "Kuchyňa"
+      },
+      "sl": {
+        "value": "Kuhinja"
+      },
+      "sq": {
+        "value": "Kuzhinë"
+      },
+      "sv": {
+        "value": "Kök",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Jikoni"
+      },
+      "th": {
+        "value": "ครัว",
+        "romanization": "khrua"
+      },
+      "tr": {
+        "value": "Mutfak"
+      },
+      "uk": {
+        "value": "Кухня",
+        "romanization": "Kukhnya"
+      },
+      "ur": {
+        "value": "کچن",
+        "romanization": "kichan"
+      },
+      "uz": {
+        "value": "Oshxona"
+      },
+      "vi": {
+        "value": "Bếp"
+      },
+      "zh": {
+        "value": "厨房",
+        "romanization": "chúfáng"
+      }
+    },
+    "bedroom": {
+      "with_image": true,
+      "ar": {
+        "value": "غرفة النوم",
+        "romanization": "ghurfat an-nawm"
+      },
+      "az": {
+        "value": "Yataq otağı"
+      },
+      "be": {
+        "value": "Спальня"
+      },
+      "bg": {
+        "value": "Спалня",
+        "romanization": "Spalnya"
+      },
+      "bn": {
+        "value": "শোবার ঘর",
+        "romanization": "shobar ghor"
+      },
+      "ca": {
+        "value": "Dormitori",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Ložnice"
+      },
+      "da": {
+        "value": "Soveværelse",
+        "article": "et"
+      },
+      "de": {
+        "value": "Schlafzimmer",
+        "article": "das"
+      },
+      "el": {
+        "value": "Υπνοδωμάτιο",
+        "article": "το",
+        "romanization": "Ypnodomatio"
+      },
+      "en": {
+        "value": "Bedroom"
+      },
+      "es": {
+        "value": "Dormitorio",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اتاق خواب",
+        "romanization": "otagh-e khab"
+      },
+      "fi": {
+        "value": "Makuuhuone"
+      },
+      "fil": {
+        "value": "Silid-tulugan"
+      },
+      "fr": {
+        "value": "Chambre",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Seomra leapa"
+      },
+      "ha": {
+        "value": "Dakin kwana"
+      },
+      "he": {
+        "value": "חדר שינה",
+        "romanization": "kheder shena"
+      },
+      "hi": {
+        "value": "सोने का कमरा",
+        "romanization": "sone kā kamrā"
+      },
+      "hu": {
+        "value": "Hálószoba"
+      },
+      "hr": {
+        "value": "Spavaća soba"
+      },
+      "id": {
+        "value": "Kamar tidur"
+      },
+      "is": {
+        "value": "Svefnherbergi"
+      },
+      "it": {
+        "value": "Camera da letto",
+        "article": "la"
+      },
+      "ja": {
+        "value": "寝室",
+        "hiragana": "しんしつ",
+        "katakana": "シンシツ",
+        "kanji": "寝室",
+        "romanization": "shinshitsu"
+      },
+      "ko": {
+        "value": "침실",
+        "romanization": "chimsil"
+      },
+      "lt": {
+        "value": "Miegamasis"
+      },
+      "lv": {
+        "value": "Guļamistaba"
+      },
+      "mn": {
+        "value": "Унтлагын өрөө",
+        "romanization": "Untlagyn öröö"
+      },
+      "ms": {
+        "value": "Bilik tidur"
+      },
+      "nb": {
+        "value": "Soverom",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Slaapkamer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sypialnia"
+      },
+      "pt-BR": {
+        "value": "Quarto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Quarto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Dormitor"
+      },
+      "ru": {
+        "value": "Спальня",
+        "romanization": "Spalnya"
+      },
+      "sk": {
+        "value": "Spálňa"
+      },
+      "sl": {
+        "value": "Spalnica"
+      },
+      "sq": {
+        "value": "Dhomë gjumi"
+      },
+      "sv": {
+        "value": "Sovrum",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Chumba cha kulala"
+      },
+      "th": {
+        "value": "ห้องนอน",
+        "romanization": "hong non"
+      },
+      "tr": {
+        "value": "Yatak odası"
+      },
+      "uk": {
+        "value": "Спальня",
+        "romanization": "Spalnya"
+      },
+      "ur": {
+        "value": "بیڈروم",
+        "romanization": "beḍrūm"
+      },
+      "uz": {
+        "value": "Yotoqxona"
+      },
+      "vi": {
+        "value": "Phòng ngủ"
+      },
+      "zh": {
+        "value": "卧室",
+        "romanization": "wòshì"
+      }
+    },
+    "bathroom": {
+      "with_image": true,
+      "ar": {
+        "value": "حمام",
+        "romanization": "hammam"
+      },
+      "az": {
+        "value": "Hamam otağı"
+      },
+      "be": {
+        "value": "Ванны пакой"
+      },
+      "bg": {
+        "value": "Баня",
+        "romanization": "Banya"
+      },
+      "bn": {
+        "value": "বাথরুম",
+        "romanization": "bathrum"
+      },
+      "ca": {
+        "value": "Bany",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Koupelna"
+      },
+      "da": {
+        "value": "Badeværelse",
+        "article": "et"
+      },
+      "de": {
+        "value": "Badezimmer",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μπάνιο",
+        "article": "το",
+        "romanization": "Banio"
+      },
+      "en": {
+        "value": "Bathroom"
+      },
+      "es": {
+        "value": "Baño",
+        "article": "el"
+      },
+      "fa": {
+        "value": "حمام",
+        "romanization": "hammam"
+      },
+      "fi": {
+        "value": "Kylpyhuone"
+      },
+      "fil": {
+        "value": "Banyo"
+      },
+      "fr": {
+        "value": "Salle de bains",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Seomra folctha"
+      },
+      "ha": {
+        "value": "Bandaki"
+      },
+      "he": {
+        "value": "שירותים",
+        "romanization": "sherutim"
+      },
+      "hi": {
+        "value": "स्नानघर",
+        "romanization": "snānghar"
+      },
+      "hu": {
+        "value": "Fürdőszoba"
+      },
+      "hr": {
+        "value": "Kupaonica"
+      },
+      "id": {
+        "value": "Kamar mandi"
+      },
+      "is": {
+        "value": "Baðherbergi"
+      },
+      "it": {
+        "value": "Bagno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "浴室",
+        "hiragana": "よくしつ",
+        "katakana": "ヨクシツ",
+        "kanji": "浴室",
+        "romanization": "yokushitsu"
+      },
+      "ko": {
+        "value": "화장실",
+        "romanization": "hwajangsil"
+      },
+      "lt": {
+        "value": "Vonios kambarys"
+      },
+      "lv": {
+        "value": "Vannasistaba"
+      },
+      "mn": {
+        "value": "Угаалгын өрөө",
+        "romanization": "Ugaalgyn öröö"
+      },
+      "ms": {
+        "value": "Bilik air"
+      },
+      "nb": {
+        "value": "Baderom",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Badkamer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Łazienka"
+      },
+      "pt-BR": {
+        "value": "Banheiro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Casa de banho",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Baie"
+      },
+      "ru": {
+        "value": "Ванная",
+        "romanization": "Vannaya"
+      },
+      "sk": {
+        "value": "Kúpeľňa"
+      },
+      "sl": {
+        "value": "Kopalnica"
+      },
+      "sq": {
+        "value": "Banjo"
+      },
+      "sv": {
+        "value": "Badrum",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Bafu"
+      },
+      "th": {
+        "value": "ห้องน้ำ",
+        "romanization": "hong nam"
+      },
+      "tr": {
+        "value": "Banyo"
+      },
+      "uk": {
+        "value": "Ванна кімната",
+        "romanization": "Vanna kimnata"
+      },
+      "ur": {
+        "value": "غسل خانہ",
+        "romanization": "ghusal khāna"
+      },
+      "uz": {
+        "value": "Hammom"
+      },
+      "vi": {
+        "value": "Phòng tắm"
+      },
+      "zh": {
+        "value": "浴室",
+        "romanization": "yùshì"
+      }
+    },
+    "living_room": {
+      "with_image": true,
+      "ar": {
+        "value": "غرفة المعيشة",
+        "romanization": "ghurfat al-ma'isha"
+      },
+      "az": {
+        "value": "Qonaq otağı"
+      },
+      "be": {
+        "value": "Гасцёўня"
+      },
+      "bg": {
+        "value": "Хол",
+        "romanization": "Hol"
+      },
+      "bn": {
+        "value": "বসার ঘর",
+        "romanization": "bosar ghor"
+      },
+      "ca": {
+        "value": "Sala d’estar",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Obývací pokoj"
+      },
+      "da": {
+        "value": "Stue",
+        "article": "en"
+      },
+      "de": {
+        "value": "Wohnzimmer",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σαλόνι",
+        "article": "το",
+        "romanization": "Saloni"
+      },
+      "en": {
+        "value": "Living room"
+      },
+      "es": {
+        "value": "Salón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اتاق نشیمن",
+        "romanization": "otagh-e neshiman"
+      },
+      "fi": {
+        "value": "Olohuone"
+      },
+      "fil": {
+        "value": "Sala"
+      },
+      "fr": {
+        "value": "Salon",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Seomra suite"
+      },
+      "ha": {
+        "value": "Falo"
+      },
+      "he": {
+        "value": "סלון",
+        "romanization": "salon"
+      },
+      "hi": {
+        "value": "बैठक कक्ष",
+        "romanization": "baiṭhak kaksh"
+      },
+      "hu": {
+        "value": "Nappali"
+      },
+      "hr": {
+        "value": "Dnevni boravak"
+      },
+      "id": {
+        "value": "Ruang tamu"
+      },
+      "is": {
+        "value": "Stofa"
+      },
+      "it": {
+        "value": "Soggiorno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "リビング",
+        "hiragana": "りびんぐ",
+        "katakana": "リビング",
+        "romanization": "ribingu"
+      },
+      "ko": {
+        "value": "거실",
+        "romanization": "geosil"
+      },
+      "lt": {
+        "value": "Svetainė"
+      },
+      "lv": {
+        "value": "Viesistaba"
+      },
+      "mn": {
+        "value": "Зочны өрөө",
+        "romanization": "Zochny öröö"
+      },
+      "ms": {
+        "value": "Ruang tamu"
+      },
+      "nb": {
+        "value": "Stue",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Woonkamer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Salon"
+      },
+      "pt-BR": {
+        "value": "Sala de estar",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Sala de estar",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cameră de zi"
+      },
+      "ru": {
+        "value": "Гостиная",
+        "romanization": "Gostinaya"
+      },
+      "sk": {
+        "value": "Obývačka"
+      },
+      "sl": {
+        "value": "Dnevna soba"
+      },
+      "sq": {
+        "value": "Dhomë ndenjeje"
+      },
+      "sv": {
+        "value": "Vardagsrum",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Sebule"
+      },
+      "th": {
+        "value": "ห้องนั่งเล่น",
+        "romanization": "hong nang len"
+      },
+      "tr": {
+        "value": "Oturma odası"
+      },
+      "uk": {
+        "value": "Вітальня",
+        "romanization": "Vitalnya"
+      },
+      "ur": {
+        "value": "ڈرائنگ روم",
+        "romanization": "ḍrāing rūm"
+      },
+      "uz": {
+        "value": "Mehmonxona"
+      },
+      "vi": {
+        "value": "Phòng khách"
+      },
+      "zh": {
+        "value": "客厅",
+        "romanization": "kètīng"
+      }
+    },
+    "dining_room": {
+      "with_image": true,
+      "ar": {
+        "value": "غرفة الطعام",
+        "romanization": "ghurfat at-ta'am"
+      },
+      "az": {
+        "value": "Yemək otağı"
+      },
+      "be": {
+        "value": "Сталовая"
+      },
+      "bg": {
+        "value": "Трапезария",
+        "romanization": "Trapezariya"
+      },
+      "bn": {
+        "value": "খাবার ঘর",
+        "romanization": "khabar ghor"
+      },
+      "ca": {
+        "value": "Menjador",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Jídelna"
+      },
+      "da": {
+        "value": "Spisestue",
+        "article": "en"
+      },
+      "de": {
+        "value": "Esszimmer",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τραπεζαρία",
+        "article": "η",
+        "romanization": "Trapezaria"
+      },
+      "en": {
+        "value": "Dining room"
+      },
+      "es": {
+        "value": "Comedor",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اتاق ناهارخوری",
+        "romanization": "otagh-e naharkhori"
+      },
+      "fi": {
+        "value": "Ruokailuhuone"
+      },
+      "fil": {
+        "value": "Silid-kainan"
+      },
+      "fr": {
+        "value": "Salle à manger",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Seomra bia"
+      },
+      "ha": {
+        "value": "Dakin cin abinci"
+      },
+      "he": {
+        "value": "חדר אוכל",
+        "romanization": "kheder okhel"
+      },
+      "hi": {
+        "value": "भोजन कक्ष",
+        "romanization": "bhojan kaksh"
+      },
+      "hu": {
+        "value": "Ebédlő"
+      },
+      "hr": {
+        "value": "Blagovaonica"
+      },
+      "id": {
+        "value": "Ruang makan"
+      },
+      "is": {
+        "value": "Borðstofa"
+      },
+      "it": {
+        "value": "Sala da pranzo",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ダイニングルーム",
+        "hiragana": "だいにんぐるーむ",
+        "katakana": "ダイニングルーム",
+        "romanization": "dainingurūmu"
+      },
+      "ko": {
+        "value": "다이닝룸",
+        "romanization": "dainingnum"
+      },
+      "lt": {
+        "value": "Valgomasis"
+      },
+      "lv": {
+        "value": "Ēdamistaba"
+      },
+      "mn": {
+        "value": "Хоолны өрөө",
+        "romanization": "Khoolny öröö"
+      },
+      "ms": {
+        "value": "Ruang makan"
+      },
+      "nb": {
+        "value": "Spisestue",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Eetkamer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Jadalnia"
+      },
+      "pt-BR": {
+        "value": "Sala de jantar",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Sala de jantar",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sufragerie"
+      },
+      "ru": {
+        "value": "Столовая",
+        "romanization": "Stolovaya"
+      },
+      "sk": {
+        "value": "Jedáleň"
+      },
+      "sl": {
+        "value": "Jedilnica"
+      },
+      "sq": {
+        "value": "Dhomë ngrënieje"
+      },
+      "sv": {
+        "value": "Matsal",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chumba cha kulia"
+      },
+      "th": {
+        "value": "ห้องกินข้าว",
+        "romanization": "hong kin khao"
+      },
+      "tr": {
+        "value": "Yemek odası"
+      },
+      "uk": {
+        "value": "Їдальня",
+        "romanization": "Yidalnya"
+      },
+      "ur": {
+        "value": "کھانے کا کمرہ",
+        "romanization": "khāne kā kamra"
+      },
+      "uz": {
+        "value": "Ovqatlanish xonasi"
+      },
+      "vi": {
+        "value": "Phòng ăn"
+      },
+      "zh": {
+        "value": "饭厅",
+        "romanization": "fàntīng"
+      }
+    },
+    "garage": {
+      "with_image": true,
+      "ar": {
+        "value": "مرآب",
+        "romanization": "mir'ab"
+      },
+      "az": {
+        "value": "Qaraj"
+      },
+      "be": {
+        "value": "Гараж"
+      },
+      "bg": {
+        "value": "Гараж",
+        "romanization": "Garazh"
+      },
+      "bn": {
+        "value": "গ্যারেজ",
+        "romanization": "garej"
+      },
+      "ca": {
+        "value": "Garatge",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Garáž"
+      },
+      "da": {
+        "value": "Garage",
+        "article": "en"
+      },
+      "de": {
+        "value": "Garage",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γκαράζ",
+        "article": "το",
+        "romanization": "Garaz"
+      },
+      "en": {
+        "value": "Garage"
+      },
+      "es": {
+        "value": "Garaje",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پارکینگ",
+        "romanization": "parking"
+      },
+      "fi": {
+        "value": "Autotalli"
+      },
+      "fil": {
+        "value": "Garahe"
+      },
+      "fr": {
+        "value": "Garage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Garáiste"
+      },
+      "ha": {
+        "value": "Gareji"
+      },
+      "he": {
+        "value": "גראז׳",
+        "romanization": "garazh"
+      },
+      "hi": {
+        "value": "गैराज",
+        "romanization": "gairāj"
+      },
+      "hu": {
+        "value": "Garázs"
+      },
+      "hr": {
+        "value": "Garaža"
+      },
+      "id": {
+        "value": "Garasi"
+      },
+      "is": {
+        "value": "Bílskúr"
+      },
+      "it": {
+        "value": "Garage",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ガレージ",
+        "hiragana": "がれーじ",
+        "katakana": "ガレージ",
+        "romanization": "garēji"
+      },
+      "ko": {
+        "value": "차고",
+        "romanization": "chago"
+      },
+      "lt": {
+        "value": "Garažas"
+      },
+      "lv": {
+        "value": "Garāža"
+      },
+      "mn": {
+        "value": "Гарааш",
+        "romanization": "Garaash"
+      },
+      "ms": {
+        "value": "Garaj"
+      },
+      "nb": {
+        "value": "Garasje",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Garage",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Garaż"
+      },
+      "pt-BR": {
+        "value": "Garagem",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Garagem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Garaj"
+      },
+      "ru": {
+        "value": "Гараж",
+        "romanization": "Garazh"
+      },
+      "sk": {
+        "value": "Garáž"
+      },
+      "sl": {
+        "value": "Garaža"
+      },
+      "sq": {
+        "value": "Garazh"
+      },
+      "sv": {
+        "value": "Garage",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Gereji"
+      },
+      "th": {
+        "value": "โรงรถ",
+        "romanization": "rong rot"
+      },
+      "tr": {
+        "value": "Garaj"
+      },
+      "uk": {
+        "value": "Гараж",
+        "romanization": "Harazh"
+      },
+      "ur": {
+        "value": "گیراج",
+        "romanization": "gairāj"
+      },
+      "uz": {
+        "value": "Garaj"
+      },
+      "vi": {
+        "value": "Ga-ra"
+      },
+      "zh": {
+        "value": "车库",
+        "romanization": "chēkù"
+      }
+    },
+    "yard": {
+      "with_image": true,
+      "ar": {
+        "value": "فناء",
+        "romanization": "fina'"
+      },
+      "az": {
+        "value": "Həyət"
+      },
+      "be": {
+        "value": "Двор"
+      },
+      "bg": {
+        "value": "Двор",
+        "romanization": "Dvor"
+      },
+      "bn": {
+        "value": "উঠান",
+        "romanization": "uṭhan"
+      },
+      "ca": {
+        "value": "Pati",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Dvůr"
+      },
+      "da": {
+        "value": "Have",
+        "article": "en"
+      },
+      "de": {
+        "value": "Garten",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αυλή",
+        "article": "η",
+        "romanization": "Avli"
+      },
+      "en": {
+        "value": "Yard"
+      },
+      "es": {
+        "value": "Patio",
+        "article": "el"
+      },
+      "fa": {
+        "value": "حیاط",
+        "romanization": "hayat"
+      },
+      "fi": {
+        "value": "Piha"
+      },
+      "fil": {
+        "value": "Bakuran"
+      },
+      "fr": {
+        "value": "Cour",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Clós"
+      },
+      "ha": {
+        "value": "Farfajiya"
+      },
+      "he": {
+        "value": "חצר",
+        "romanization": "khatser"
+      },
+      "hi": {
+        "value": "आँगन",
+        "romanization": "āngan"
+      },
+      "hu": {
+        "value": "Udvar"
+      },
+      "hr": {
+        "value": "Dvorište"
+      },
+      "id": {
+        "value": "Halaman"
+      },
+      "is": {
+        "value": "Garður"
+      },
+      "it": {
+        "value": "Giardino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "庭",
+        "hiragana": "にわ",
+        "katakana": "ニワ",
+        "kanji": "庭",
+        "romanization": "niwa"
+      },
+      "ko": {
+        "value": "마당",
+        "romanization": "madang"
+      },
+      "lt": {
+        "value": "Kiemas"
+      },
+      "lv": {
+        "value": "Pagalms"
+      },
+      "mn": {
+        "value": "Хашаа",
+        "romanization": "Khashaa"
+      },
+      "ms": {
+        "value": "Laman"
+      },
+      "nb": {
+        "value": "Hage",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Tuin",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Podwórze"
+      },
+      "pt-BR": {
+        "value": "Quintal",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Quintal",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Curte"
+      },
+      "ru": {
+        "value": "Двор",
+        "romanization": "Dvor"
+      },
+      "sk": {
+        "value": "Dvor"
+      },
+      "sl": {
+        "value": "Vrt"
+      },
+      "sq": {
+        "value": "Oborr"
+      },
+      "sv": {
+        "value": "Trädgård",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ua"
+      },
+      "th": {
+        "value": "บริเวณบ้าน",
+        "romanization": "boriwen ban"
+      },
+      "tr": {
+        "value": "Bahçe"
+      },
+      "uk": {
+        "value": "Двір",
+        "romanization": "Dvir"
+      },
+      "ur": {
+        "value": "صحن",
+        "romanization": "sehan"
+      },
+      "uz": {
+        "value": "Hovli"
+      },
+      "vi": {
+        "value": "Sân"
+      },
+      "zh": {
+        "value": "院子",
+        "romanization": "yuànzi"
+      }
+    },
+    "hallway": {
+      "ar": {
+        "value": "ممر",
+        "romanization": "mamarr"
+      },
+      "az": {
+        "value": "Dəhliz"
+      },
+      "be": {
+        "value": "Карыдор"
+      },
+      "bg": {
+        "value": "Коридор",
+        "romanization": "Koridor"
+      },
+      "bn": {
+        "value": "করিডোর",
+        "romanization": "koriḍor"
+      },
+      "ca": {
+        "value": "Passadís",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Chodba"
+      },
+      "da": {
+        "value": "Gang",
+        "article": "en"
+      },
+      "de": {
+        "value": "Flur",
+        "article": "der"
+      },
+      "el": {
+        "value": "Διάδρομος",
+        "article": "ο",
+        "romanization": "Diadromos"
+      },
+      "en": {
+        "value": "Hallway"
+      },
+      "es": {
+        "value": "Pasillo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "راهرو",
+        "romanization": "rahro"
+      },
+      "fi": {
+        "value": "Käytävä"
+      },
+      "fil": {
+        "value": "Pasilyo"
+      },
+      "fr": {
+        "value": "Couloir",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Halla"
+      },
+      "ha": {
+        "value": "Korido"
+      },
+      "he": {
+        "value": "מסדרון",
+        "romanization": "misderon"
+      },
+      "hi": {
+        "value": "गलियारा",
+        "romanization": "galiyārā"
+      },
+      "hu": {
+        "value": "Folyosó"
+      },
+      "hr": {
+        "value": "Hodnik"
+      },
+      "id": {
+        "value": "Lorong"
+      },
+      "is": {
+        "value": "Gangur"
+      },
+      "it": {
+        "value": "Corridoio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "廊下",
+        "hiragana": "ろうか",
+        "katakana": "ロウカ",
+        "kanji": "廊下",
+        "romanization": "rōka"
+      },
+      "ko": {
+        "value": "복도",
+        "romanization": "bokdo"
+      },
+      "lt": {
+        "value": "Koridorius"
+      },
+      "lv": {
+        "value": "Gaitenis"
+      },
+      "mn": {
+        "value": "Коридор",
+        "romanization": "Koridor"
+      },
+      "ms": {
+        "value": "Lorong"
+      },
+      "nb": {
+        "value": "Gang",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Gang",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Korytarz"
+      },
+      "pt-BR": {
+        "value": "Corredor",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Corredor",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Hol"
+      },
+      "ru": {
+        "value": "Коридор",
+        "romanization": "Koridor"
+      },
+      "sk": {
+        "value": "Chodba"
+      },
+      "sl": {
+        "value": "Hodnik"
+      },
+      "sq": {
+        "value": "Korridor"
+      },
+      "sv": {
+        "value": "Korridor",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Korido"
+      },
+      "th": {
+        "value": "โถงทางเดิน",
+        "romanization": "thong thangdoen"
+      },
+      "tr": {
+        "value": "Koridor"
+      },
+      "uk": {
+        "value": "Коридор",
+        "romanization": "Korydor"
+      },
+      "ur": {
+        "value": "راہداری",
+        "romanization": "rāhdārī"
+      },
+      "uz": {
+        "value": "Dahliz"
+      },
+      "vi": {
+        "value": "Hành lang"
+      },
+      "zh": {
+        "value": "走廊",
+        "romanization": "zǒuláng"
+      }
+    },
+    "balcony": {
+      "with_image": true,
+      "ar": {
+        "value": "شرفة",
+        "romanization": "shurfa"
+      },
+      "az": {
+        "value": "Balkon"
+      },
+      "be": {
+        "value": "Балкон"
+      },
+      "bg": {
+        "value": "Балкон",
+        "romanization": "Balkon"
+      },
+      "bn": {
+        "value": "বারান্দা",
+        "romanization": "baranda"
+      },
+      "ca": {
+        "value": "Balcó",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Balkón"
+      },
+      "da": {
+        "value": "Altan",
+        "article": "en"
+      },
+      "de": {
+        "value": "Balkon",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μπαλκόνι",
+        "article": "το",
+        "romanization": "Balkoni"
+      },
+      "en": {
+        "value": "Balcony"
+      },
+      "es": {
+        "value": "Balcón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بالکن",
+        "romanization": "balkon"
+      },
+      "fi": {
+        "value": "Parveke"
+      },
+      "fil": {
+        "value": "Balkonahe"
+      },
+      "fr": {
+        "value": "Balcon",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Balcóin"
+      },
+      "ha": {
+        "value": "Baranda"
+      },
+      "he": {
+        "value": "מרפסת",
+        "romanization": "mirpeset"
+      },
+      "hi": {
+        "value": "बालकनी",
+        "romanization": "bālkanī"
+      },
+      "hu": {
+        "value": "Erkély"
+      },
+      "hr": {
+        "value": "Balkon"
+      },
+      "id": {
+        "value": "Balkon"
+      },
+      "is": {
+        "value": "Svalir"
+      },
+      "it": {
+        "value": "Balcone",
+        "article": "il"
+      },
+      "ja": {
+        "value": "バルコニー",
+        "hiragana": "ばるこにー",
+        "katakana": "バルコニー",
+        "romanization": "barukonī"
+      },
+      "ko": {
+        "value": "발코니",
+        "romanization": "balkoni"
+      },
+      "lt": {
+        "value": "Balkonas"
+      },
+      "lv": {
+        "value": "Balkons"
+      },
+      "mn": {
+        "value": "Тагт",
+        "romanization": "Tagt"
+      },
+      "ms": {
+        "value": "Balkoni"
+      },
+      "nb": {
+        "value": "Balkong",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Balkon",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Balkon"
+      },
+      "pt-BR": {
+        "value": "Varanda",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Varanda",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Balcon"
+      },
+      "ru": {
+        "value": "Балкон",
+        "romanization": "Balkon"
+      },
+      "sk": {
+        "value": "Balkón"
+      },
+      "sl": {
+        "value": "Balkon"
+      },
+      "sq": {
+        "value": "Ballkon"
+      },
+      "sv": {
+        "value": "Balkong",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Roshani"
+      },
+      "th": {
+        "value": "ระเบียง",
+        "romanization": "rabiang"
+      },
+      "tr": {
+        "value": "Balkon"
+      },
+      "uk": {
+        "value": "Балкон",
+        "romanization": "Balkon"
+      },
+      "ur": {
+        "value": "بالکونی",
+        "romanization": "bālkonī"
+      },
+      "uz": {
+        "value": "Balkon"
+      },
+      "vi": {
+        "value": "Ban công"
+      },
+      "zh": {
+        "value": "阳台",
+        "romanization": "yángtái"
+      }
+    },
+    "basement": {
+      "ar": {
+        "value": "قبو",
+        "romanization": "qabu"
+      },
+      "az": {
+        "value": "Zirzəmi"
+      },
+      "be": {
+        "value": "Падвал"
+      },
+      "bg": {
+        "value": "Мазе",
+        "romanization": "Maze"
+      },
+      "bn": {
+        "value": "বেসমেন্ট",
+        "romanization": "besmenṭ"
+      },
+      "ca": {
+        "value": "Soterrani",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sklep"
+      },
+      "da": {
+        "value": "Kælder",
+        "article": "en"
+      },
+      "de": {
+        "value": "Keller",
+        "article": "der"
+      },
+      "el": {
+        "value": "Υπόγειο",
+        "article": "το",
+        "romanization": "Ypogeio"
+      },
+      "en": {
+        "value": "Basement"
+      },
+      "es": {
+        "value": "Sótano",
+        "article": "el"
+      },
+      "fa": {
+        "value": "زیرزمین",
+        "romanization": "zirzamin"
+      },
+      "fi": {
+        "value": "Kellari"
+      },
+      "fil": {
+        "value": "Silong"
+      },
+      "fr": {
+        "value": "Sous-sol",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Íoslach"
+      },
+      "ha": {
+        "value": "Ɗaki ƙarƙashin ƙasa"
+      },
+      "he": {
+        "value": "מרתף",
+        "romanization": "martef"
+      },
+      "hi": {
+        "value": "तलघर",
+        "romanization": "talghar"
+      },
+      "hu": {
+        "value": "Pince"
+      },
+      "hr": {
+        "value": "Podrum"
+      },
+      "id": {
+        "value": "Ruang bawah tanah"
+      },
+      "is": {
+        "value": "Kjallari"
+      },
+      "it": {
+        "value": "Seminterrato",
+        "article": "il"
+      },
+      "ja": {
+        "value": "地下室",
+        "hiragana": "ちかしつ",
+        "katakana": "チカシツ",
+        "kanji": "地下室",
+        "romanization": "chikashitsu"
+      },
+      "ko": {
+        "value": "지하실",
+        "romanization": "jihasil"
+      },
+      "lt": {
+        "value": "Rūsys"
+      },
+      "lv": {
+        "value": "Pagrabs"
+      },
+      "mn": {
+        "value": "Зоорь",
+        "romanization": "Zoori"
+      },
+      "ms": {
+        "value": "Tingkat bawah tanah"
+      },
+      "nb": {
+        "value": "Kjeller",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kelder",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Piwnica"
+      },
+      "pt-BR": {
+        "value": "Porão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cave",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Subsol"
+      },
+      "ru": {
+        "value": "Подвал",
+        "romanization": "Podval"
+      },
+      "sk": {
+        "value": "Suterén"
+      },
+      "sl": {
+        "value": "Klet"
+      },
+      "sq": {
+        "value": "Bodrum"
+      },
+      "sv": {
+        "value": "Källare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chumba cha chini ya ardhi"
+      },
+      "th": {
+        "value": "ห้องใต้ดิน",
+        "romanization": "hong tai din"
+      },
+      "tr": {
+        "value": "Bodrum katı"
+      },
+      "uk": {
+        "value": "Підвал",
+        "romanization": "Pidval"
+      },
+      "ur": {
+        "value": "تہ خانہ",
+        "romanization": "teh khāna"
+      },
+      "uz": {
+        "value": "Yerto‘la"
+      },
+      "vi": {
+        "value": "Tầng hầm"
+      },
+      "zh": {
+        "value": "地下室",
+        "romanization": "dìxiàshì"
+      }
+    },
+    "attic": {
+      "ar": {
+        "value": "علية",
+        "romanization": "illiyya"
+      },
+      "az": {
+        "value": "Çardaq"
+      },
+      "be": {
+        "value": "Гарышча"
+      },
+      "bg": {
+        "value": "Таван",
+        "romanization": "Tavan"
+      },
+      "bn": {
+        "value": "চিলেকোঠা",
+        "romanization": "chilekoṭha"
+      },
+      "ca": {
+        "value": "Golfes",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Půda"
+      },
+      "da": {
+        "value": "Loftsrum",
+        "article": "et"
+      },
+      "de": {
+        "value": "Dachboden",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σοφίτα",
+        "article": "η",
+        "romanization": "Sofita"
+      },
+      "en": {
+        "value": "Attic"
+      },
+      "es": {
+        "value": "Desván",
+        "article": "el"
+      },
+      "fa": {
+        "value": "زیر شیروانی",
+        "romanization": "zir-e shirvani"
+      },
+      "fi": {
+        "value": "Ullakko"
+      },
+      "fil": {
+        "value": "Attic"
+      },
+      "fr": {
+        "value": "Grenier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Áiléar"
+      },
+      "ha": {
+        "value": "Bene na sama"
+      },
+      "he": {
+        "value": "עליית גג",
+        "romanization": "aliyat gag"
+      },
+      "hi": {
+        "value": "अटारी",
+        "romanization": "aṭārī"
+      },
+      "hu": {
+        "value": "Padlás"
+      },
+      "hr": {
+        "value": "Tavan"
+      },
+      "id": {
+        "value": "Loteng"
+      },
+      "is": {
+        "value": "Háaloft"
+      },
+      "it": {
+        "value": "Soffitta",
+        "article": "la"
+      },
+      "ja": {
+        "value": "屋根裏",
+        "hiragana": "やねうら",
+        "katakana": "ヤネウラ",
+        "kanji": "屋根裏",
+        "romanization": "yaneura"
+      },
+      "ko": {
+        "value": "다락",
+        "romanization": "darak"
+      },
+      "lt": {
+        "value": "Palėpė"
+      },
+      "lv": {
+        "value": "Bēniņi"
+      },
+      "mn": {
+        "value": "Дээврийн хөндий",
+        "romanization": "Deevriyn khöndiy"
+      },
+      "ms": {
+        "value": "Loteng"
+      },
+      "nb": {
+        "value": "Loft",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Zolder",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Strych"
+      },
+      "pt-BR": {
+        "value": "Sótão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Sótão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pod"
+      },
+      "ru": {
+        "value": "Чердак",
+        "romanization": "Cherdak"
+      },
+      "sk": {
+        "value": "Podkrovie"
+      },
+      "sl": {
+        "value": "Podstrešje"
+      },
+      "sq": {
+        "value": "Papafingo"
+      },
+      "sv": {
+        "value": "Vind",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Dari"
+      },
+      "th": {
+        "value": "ห้องใต้หลังคา",
+        "romanization": "hong tai langkha"
+      },
+      "tr": {
+        "value": "Çatı katı"
+      },
+      "uk": {
+        "value": "Горище",
+        "romanization": "Horyshche"
+      },
+      "ur": {
+        "value": "بالاخانہ",
+        "romanization": "bālākhāna"
+      },
+      "uz": {
+        "value": "Chordoq"
+      },
+      "vi": {
+        "value": "Gác xép"
+      },
+      "zh": {
+        "value": "阁楼",
+        "romanization": "gélóu"
+      }
+    },
+    "laundry": {
+      "with_image": true,
+      "ar": {
+        "value": "غرفة الغسيل",
+        "romanization": "ghurfat al-ghasil"
+      },
+      "az": {
+        "value": "Camaşırxana"
+      },
+      "be": {
+        "value": "Пральня"
+      },
+      "bg": {
+        "value": "Перално помещение",
+        "romanization": "Peralno pomeshtenie"
+      },
+      "bn": {
+        "value": "লন্ড্রি",
+        "romanization": "lonḍri"
+      },
+      "ca": {
+        "value": "Safareig",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Prádelna"
+      },
+      "da": {
+        "value": "Bryggers",
+        "article": "et"
+      },
+      "de": {
+        "value": "Waschküche",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πλυσταριό",
+        "article": "το",
+        "romanization": "Plystario"
+      },
+      "en": {
+        "value": "Laundry room"
+      },
+      "es": {
+        "value": "Lavadero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اتاق رختشویی",
+        "romanization": "otagh-e rakhtshuyi"
+      },
+      "fi": {
+        "value": "Kodinhoitohuone"
+      },
+      "fil": {
+        "value": "Silid-labahan"
+      },
+      "fr": {
+        "value": "Buanderie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Seomra níocháin"
+      },
+      "ha": {
+        "value": "Dakin wanki"
+      },
+      "he": {
+        "value": "חדר כביסה",
+        "romanization": "kheder kvisa"
+      },
+      "hi": {
+        "value": "धुलाईघर",
+        "romanization": "dhulāīghar"
+      },
+      "hu": {
+        "value": "Mosókonyha"
+      },
+      "hr": {
+        "value": "Praonica rublja"
+      },
+      "id": {
+        "value": "Ruang cuci"
+      },
+      "is": {
+        "value": "Þvottahús"
+      },
+      "it": {
+        "value": "Lavanderia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "洗濯室",
+        "hiragana": "せんたくしつ",
+        "katakana": "センタクシツ",
+        "kanji": "洗濯室",
+        "romanization": "sentakushitsu"
+      },
+      "ko": {
+        "value": "세탁실",
+        "romanization": "setaksil"
+      },
+      "lt": {
+        "value": "Skalbykla"
+      },
+      "lv": {
+        "value": "Veļas telpa"
+      },
+      "mn": {
+        "value": "Хувцас угаалгын өрөө",
+        "romanization": "Khuvtsas ugaalgyn öröö"
+      },
+      "ms": {
+        "value": "Ruang dobi"
+      },
+      "nb": {
+        "value": "Vaskerom",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Wasruimte",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pralnia"
+      },
+      "pt-BR": {
+        "value": "Lavanderia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Lavandaria",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Spălătorie"
+      },
+      "ru": {
+        "value": "Прачечная",
+        "romanization": "Prachechnaya"
+      },
+      "sk": {
+        "value": "Práčovňa"
+      },
+      "sl": {
+        "value": "Pralnica"
+      },
+      "sq": {
+        "value": "Lavanderi"
+      },
+      "sv": {
+        "value": "Tvättstuga",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chumba cha kufulia"
+      },
+      "th": {
+        "value": "ห้องซักผ้า",
+        "romanization": "hong sak pha"
+      },
+      "tr": {
+        "value": "Çamaşır odası"
+      },
+      "uk": {
+        "value": "Пральня",
+        "romanization": "Pralnya"
+      },
+      "ur": {
+        "value": "لانڈری",
+        "romanization": "lānḍrī"
+      },
+      "uz": {
+        "value": "Kir yuvish xonasi"
+      },
+      "vi": {
+        "value": "Phòng giặt"
+      },
+      "zh": {
+        "value": "洗衣房",
+        "romanization": "xǐyīfáng"
+      }
+    },
+    "study_room": {
+      "with_image": true,
+      "ar": {
+        "value": "غرفة الدراسة",
+        "romanization": "ghurfat ad-dirasa"
+      },
+      "az": {
+        "value": "İş otağı"
+      },
+      "be": {
+        "value": "Навучальны пакой"
+      },
+      "bg": {
+        "value": "Кабинет",
+        "romanization": "Kabinet"
+      },
+      "bn": {
+        "value": "অধ্যয়ন কক্ষ",
+        "romanization": "oddhoyon kokkho"
+      },
+      "ca": {
+        "value": "Despatx",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Pracovna"
+      },
+      "da": {
+        "value": "Arbejdsværelse",
+        "article": "et"
+      },
+      "de": {
+        "value": "Arbeitszimmer",
+        "article": "das"
+      },
+      "el": {
+        "value": "Γραφείο",
+        "article": "το",
+        "romanization": "Grafeio"
+      },
+      "en": {
+        "value": "Study room"
+      },
+      "es": {
+        "value": "Despacho",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اتاق مطالعه",
+        "romanization": "otagh-e motale'eh"
+      },
+      "fi": {
+        "value": "Työhuone"
+      },
+      "fil": {
+        "value": "Silid-aralan"
+      },
+      "fr": {
+        "value": "Bureau",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Seomra staidéir"
+      },
+      "ha": {
+        "value": "Dakin karatu"
+      },
+      "he": {
+        "value": "חדר עבודה",
+        "romanization": "kheder avoda"
+      },
+      "hi": {
+        "value": "अध्ययन कक्ष",
+        "romanization": "adhyayan kaksh"
+      },
+      "hu": {
+        "value": "Dolgozószoba"
+      },
+      "hr": {
+        "value": "Radna soba"
+      },
+      "id": {
+        "value": "Ruang belajar"
+      },
+      "is": {
+        "value": "Vinnuherbergi"
+      },
+      "it": {
+        "value": "Studio",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "書斎",
+        "hiragana": "しょさい",
+        "katakana": "ショサイ",
+        "kanji": "書斎",
+        "romanization": "shosai"
+      },
+      "ko": {
+        "value": "서재",
+        "romanization": "seojae"
+      },
+      "lt": {
+        "value": "Darbo kambarys"
+      },
+      "lv": {
+        "value": "Darbistaba"
+      },
+      "mn": {
+        "value": "Ажлын өрөө",
+        "romanization": "Ajlyn öröö"
+      },
+      "ms": {
+        "value": "Bilik belajar"
+      },
+      "nb": {
+        "value": "Arbeidsrom",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Studeerkamer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Gabinet"
+      },
+      "pt-BR": {
+        "value": "Sala de estudos",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Escritório",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cameră de studiu"
+      },
+      "ru": {
+        "value": "Кабинет",
+        "romanization": "Kabinet"
+      },
+      "sk": {
+        "value": "Študovňa"
+      },
+      "sl": {
+        "value": "Delovna soba"
+      },
+      "sq": {
+        "value": "Dhomë studimi"
+      },
+      "sv": {
+        "value": "Arbetsrum",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Chumba cha kusomea"
+      },
+      "th": {
+        "value": "ห้องอ่านหนังสือ",
+        "romanization": "hong an nangsue"
+      },
+      "tr": {
+        "value": "Çalışma odası"
+      },
+      "uk": {
+        "value": "Кабінет",
+        "romanization": "Kabinet"
+      },
+      "ur": {
+        "value": "مطالعہ کا کمرہ",
+        "romanization": "mutāla'a kā kamra"
+      },
+      "uz": {
+        "value": "O‘quv xonasi"
+      },
+      "vi": {
+        "value": "Phòng học"
+      },
+      "zh": {
+        "value": "书房",
+        "romanization": "shūfáng"
+      }
+    }
+  }
+}

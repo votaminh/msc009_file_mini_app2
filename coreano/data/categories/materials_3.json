@@ -1,0 +1,1791 @@
+{
+  "default": {
+    "coal": {
+      "with_image": true,
+      "ar": {
+        "value": "فحم",
+        "romanization": "fahm"
+      },
+      "az": {
+        "value": "Kömür"
+      },
+      "be": {
+        "value": "Вугаль"
+      },
+      "bg": {
+        "value": "Въглища",
+        "romanization": "Vaglishta"
+      },
+      "bn": {
+        "value": "কয়লা",
+        "romanization": "koyla"
+      },
+      "ca": {
+        "value": "Carbó",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Uhlí"
+      },
+      "da": {
+        "value": "Kul"
+      },
+      "de": {
+        "value": "Kohle",
+        "article": "die"
+      },
+      "el": {
+        "value": "Άνθρακας",
+        "article": "ο",
+        "romanization": "Anthrakas"
+      },
+      "en": {
+        "value": "Coal"
+      },
+      "es": {
+        "value": "Carbón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "زغال‌سنگ",
+        "romanization": "zoghal-sang"
+      },
+      "fi": {
+        "value": "Hiili"
+      },
+      "fil": {
+        "value": "Karbon"
+      },
+      "fr": {
+        "value": "Charbon",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Gual"
+      },
+      "ha": {
+        "value": "Gawayi"
+      },
+      "he": {
+        "value": "פחם",
+        "romanization": "pekham"
+      },
+      "hi": {
+        "value": "कोयला",
+        "romanization": "koyalā"
+      },
+      "hu": {
+        "value": "Szén"
+      },
+      "hr": {
+        "value": "Ugljen"
+      },
+      "id": {
+        "value": "Batu bara"
+      },
+      "is": {
+        "value": "Kol"
+      },
+      "it": {
+        "value": "Carbone",
+        "article": "il"
+      },
+      "ja": {
+        "value": "石炭",
+        "hiragana": "せきたん",
+        "katakana": "セキタン",
+        "kanji": "石炭",
+        "romanization": "sekitan"
+      },
+      "ko": {
+        "value": "석탄",
+        "romanization": "seoktan"
+      },
+      "lt": {
+        "value": "Anglis"
+      },
+      "lv": {
+        "value": "Ogles"
+      },
+      "mn": {
+        "value": "Нүүрс",
+        "romanization": "Nüürs"
+      },
+      "ms": {
+        "value": "Arang batu"
+      },
+      "nb": {
+        "value": "Kull"
+      },
+      "nl": {
+        "value": "Steenkool",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Węgiel"
+      },
+      "pt-BR": {
+        "value": "Carvão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Carvão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cărbune"
+      },
+      "ru": {
+        "value": "Уголь",
+        "romanization": "Ugol"
+      },
+      "sk": {
+        "value": "Uhlie"
+      },
+      "sl": {
+        "value": "Premog"
+      },
+      "sq": {
+        "value": "Qymyr"
+      },
+      "sv": {
+        "value": "Kol"
+      },
+      "sw": {
+        "value": "Makaa ya mawe"
+      },
+      "th": {
+        "value": "ถ่านหิน",
+        "romanization": "than hin"
+      },
+      "tr": {
+        "value": "Kömür"
+      },
+      "uk": {
+        "value": "Вугілля",
+        "romanization": "Vuhillya"
+      },
+      "ur": {
+        "value": "کوئلہ",
+        "romanization": "koyla"
+      },
+      "uz": {
+        "value": "Ko‘mir"
+      },
+      "vi": {
+        "value": "Than đá"
+      },
+      "zh": {
+        "value": "煤炭",
+        "romanization": "méitàn"
+      }
+    },
+    "copper": {
+      "ar": {
+        "value": "نحاس",
+        "romanization": "nuhas"
+      },
+      "az": {
+        "value": "Mis"
+      },
+      "be": {
+        "value": "Медзь"
+      },
+      "bg": {
+        "value": "Мед",
+        "romanization": "Med"
+      },
+      "bn": {
+        "value": "তামা",
+        "romanization": "tama"
+      },
+      "ca": {
+        "value": "Coure",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Měď"
+      },
+      "da": {
+        "value": "Kobber"
+      },
+      "de": {
+        "value": "Kupfer",
+        "article": "das"
+      },
+      "el": {
+        "value": "Χαλκός",
+        "article": "ο",
+        "romanization": "Chalkos"
+      },
+      "en": {
+        "value": "Copper"
+      },
+      "es": {
+        "value": "Cobre",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مس",
+        "romanization": "mes"
+      },
+      "fi": {
+        "value": "Kupari"
+      },
+      "fil": {
+        "value": "Tanso"
+      },
+      "fr": {
+        "value": "Cuivre",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Copar"
+      },
+      "ha": {
+        "value": "Jan ƙarfe"
+      },
+      "he": {
+        "value": "נחושת",
+        "romanization": "nekhoshet"
+      },
+      "hi": {
+        "value": "ताँबा",
+        "romanization": "tāmbā"
+      },
+      "hu": {
+        "value": "Réz"
+      },
+      "hr": {
+        "value": "Bakar"
+      },
+      "id": {
+        "value": "Tembaga"
+      },
+      "is": {
+        "value": "Kopar"
+      },
+      "it": {
+        "value": "Rame",
+        "article": "il"
+      },
+      "ja": {
+        "value": "銅",
+        "hiragana": "どう",
+        "katakana": "ドウ",
+        "kanji": "銅",
+        "romanization": "dō"
+      },
+      "ko": {
+        "value": "구리",
+        "romanization": "guri"
+      },
+      "lt": {
+        "value": "Varis"
+      },
+      "lv": {
+        "value": "Varš"
+      },
+      "mn": {
+        "value": "Зэс",
+        "romanization": "Zes"
+      },
+      "ms": {
+        "value": "Tembaga"
+      },
+      "nb": {
+        "value": "Kobber"
+      },
+      "nl": {
+        "value": "Koper",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Miedź"
+      },
+      "pt-BR": {
+        "value": "Cobre",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cobre",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cupru"
+      },
+      "ru": {
+        "value": "Медь",
+        "romanization": "Med"
+      },
+      "sk": {
+        "value": "Meď"
+      },
+      "sl": {
+        "value": "Baker"
+      },
+      "sq": {
+        "value": "Bakër"
+      },
+      "sv": {
+        "value": "Koppar"
+      },
+      "sw": {
+        "value": "Shaba"
+      },
+      "th": {
+        "value": "ทองแดง",
+        "romanization": "thong daeng"
+      },
+      "tr": {
+        "value": "Bakır"
+      },
+      "uk": {
+        "value": "Мідь",
+        "romanization": "Mid"
+      },
+      "ur": {
+        "value": "تانبا",
+        "romanization": "tānbā"
+      },
+      "uz": {
+        "value": "Mis"
+      },
+      "vi": {
+        "value": "Đồng"
+      },
+      "zh": {
+        "value": "铜",
+        "romanization": "tóng"
+      }
+    },
+    "bronze": {
+      "with_image": true,
+      "ar": {
+        "value": "برونز",
+        "romanization": "birunz"
+      },
+      "az": {
+        "value": "Bürünc"
+      },
+      "be": {
+        "value": "Бронза"
+      },
+      "bg": {
+        "value": "Бронз",
+        "romanization": "Bronz"
+      },
+      "bn": {
+        "value": "ব্রোঞ্জ",
+        "romanization": "bronj"
+      },
+      "ca": {
+        "value": "Bronze",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bronz"
+      },
+      "da": {
+        "value": "Bronze"
+      },
+      "de": {
+        "value": "Bronze",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μπρούντζος",
+        "article": "ο",
+        "romanization": "Broundzos"
+      },
+      "en": {
+        "value": "Bronze"
+      },
+      "es": {
+        "value": "Bronce",
+        "article": "el"
+      },
+      "fa": {
+        "value": "برنز",
+        "romanization": "boronz"
+      },
+      "fi": {
+        "value": "Pronssi"
+      },
+      "fil": {
+        "value": "Bronse"
+      },
+      "fr": {
+        "value": "Bronze",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cré-umha"
+      },
+      "ha": {
+        "value": "Tagulla"
+      },
+      "he": {
+        "value": "ברונזה",
+        "romanization": "bronza"
+      },
+      "hi": {
+        "value": "कांस्य",
+        "romanization": "kānsya"
+      },
+      "hu": {
+        "value": "Bronz"
+      },
+      "hr": {
+        "value": "Bronca"
+      },
+      "id": {
+        "value": "Perunggu"
+      },
+      "is": {
+        "value": "Brons"
+      },
+      "it": {
+        "value": "Bronzo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "青銅",
+        "hiragana": "せいどう",
+        "katakana": "セイドウ",
+        "kanji": "青銅",
+        "romanization": "seidō"
+      },
+      "ko": {
+        "value": "청동",
+        "romanization": "cheongdong"
+      },
+      "lt": {
+        "value": "Bronza"
+      },
+      "lv": {
+        "value": "Bronza"
+      },
+      "mn": {
+        "value": "Хүрэл",
+        "romanization": "Khürel"
+      },
+      "ms": {
+        "value": "Gangsa"
+      },
+      "nb": {
+        "value": "Bronse"
+      },
+      "nl": {
+        "value": "Brons",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Brąz"
+      },
+      "pt-BR": {
+        "value": "Bronze",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Bronze",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Bronz"
+      },
+      "ru": {
+        "value": "Бронза",
+        "romanization": "Bronza"
+      },
+      "sk": {
+        "value": "Bronz"
+      },
+      "sl": {
+        "value": "Bron"
+      },
+      "sq": {
+        "value": "Bronz"
+      },
+      "sv": {
+        "value": "Brons"
+      },
+      "sw": {
+        "value": "Bronzi"
+      },
+      "th": {
+        "value": "บรอนซ์",
+        "romanization": "bron"
+      },
+      "tr": {
+        "value": "Bronz"
+      },
+      "uk": {
+        "value": "Бронза",
+        "romanization": "Bronza"
+      },
+      "ur": {
+        "value": "کانسی",
+        "romanization": "kānsī"
+      },
+      "uz": {
+        "value": "Bronza"
+      },
+      "vi": {
+        "value": "Đồng thiếc"
+      },
+      "zh": {
+        "value": "青铜",
+        "romanization": "qīngtóng"
+      }
+    },
+    "platinum": {
+      "ar": {
+        "value": "بلاتين",
+        "romanization": "bilatin"
+      },
+      "az": {
+        "value": "Platin"
+      },
+      "be": {
+        "value": "Платына"
+      },
+      "bg": {
+        "value": "Платина",
+        "romanization": "Platina"
+      },
+      "bn": {
+        "value": "প্লাটিনাম",
+        "romanization": "plaṭinam"
+      },
+      "ca": {
+        "value": "Platí",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Platina"
+      },
+      "da": {
+        "value": "Platin"
+      },
+      "de": {
+        "value": "Platin",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πλατίνα",
+        "article": "η",
+        "romanization": "Platina"
+      },
+      "en": {
+        "value": "Platinum"
+      },
+      "es": {
+        "value": "Platino",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پلاتین",
+        "romanization": "pelatin"
+      },
+      "fi": {
+        "value": "Platina"
+      },
+      "fil": {
+        "value": "Platino"
+      },
+      "fr": {
+        "value": "Platine",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Platanam"
+      },
+      "ha": {
+        "value": "Filatinam"
+      },
+      "he": {
+        "value": "פלטינה",
+        "romanization": "platina"
+      },
+      "hi": {
+        "value": "प्लैटिनम",
+        "romanization": "plaiṭinam"
+      },
+      "hu": {
+        "value": "Platina"
+      },
+      "hr": {
+        "value": "Platina"
+      },
+      "id": {
+        "value": "Platina"
+      },
+      "is": {
+        "value": "Platína"
+      },
+      "it": {
+        "value": "Platino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "プラチナ",
+        "hiragana": "ぷらちな",
+        "katakana": "プラチナ",
+        "romanization": "purachina"
+      },
+      "ko": {
+        "value": "백금",
+        "romanization": "baekgeum"
+      },
+      "lt": {
+        "value": "Platina"
+      },
+      "lv": {
+        "value": "Platīns"
+      },
+      "mn": {
+        "value": "Платин",
+        "romanization": "Platin"
+      },
+      "ms": {
+        "value": "Platina"
+      },
+      "nb": {
+        "value": "Platina"
+      },
+      "nl": {
+        "value": "Platina",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Platyna"
+      },
+      "pt-BR": {
+        "value": "Platina",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Platina",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Platină"
+      },
+      "ru": {
+        "value": "Платина",
+        "romanization": "Platina"
+      },
+      "sk": {
+        "value": "Platina"
+      },
+      "sl": {
+        "value": "Platina"
+      },
+      "sq": {
+        "value": "Platin"
+      },
+      "sv": {
+        "value": "Platina"
+      },
+      "sw": {
+        "value": "Platinamu"
+      },
+      "th": {
+        "value": "แพลทินัม",
+        "romanization": "phlaethinam"
+      },
+      "tr": {
+        "value": "Platin"
+      },
+      "uk": {
+        "value": "Платина",
+        "romanization": "Platyna"
+      },
+      "ur": {
+        "value": "پلاٹینم",
+        "romanization": "plāṭinam"
+      },
+      "uz": {
+        "value": "Platina"
+      },
+      "vi": {
+        "value": "Bạch kim"
+      },
+      "zh": {
+        "value": "铂",
+        "romanization": "bó"
+      }
+    },
+    "titanium": {
+      "ar": {
+        "value": "تيتانيوم",
+        "romanization": "titaniyum"
+      },
+      "az": {
+        "value": "Titan"
+      },
+      "be": {
+        "value": "Тытан"
+      },
+      "bg": {
+        "value": "Титан",
+        "romanization": "Titan"
+      },
+      "bn": {
+        "value": "টাইটানিয়াম",
+        "romanization": "ṭaiṭaniyam"
+      },
+      "ca": {
+        "value": "Titani",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Titan"
+      },
+      "da": {
+        "value": "Titan"
+      },
+      "de": {
+        "value": "Titan",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τιτάνιο",
+        "article": "το",
+        "romanization": "Titanio"
+      },
+      "en": {
+        "value": "Titanium"
+      },
+      "es": {
+        "value": "Titanio",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تیتانیوم",
+        "romanization": "titanyum"
+      },
+      "fi": {
+        "value": "Titaani"
+      },
+      "fil": {
+        "value": "Titanium"
+      },
+      "fr": {
+        "value": "Titane",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tíotáiniam"
+      },
+      "ha": {
+        "value": "Titaniyam"
+      },
+      "he": {
+        "value": "טיטניום",
+        "romanization": "titanyum"
+      },
+      "hi": {
+        "value": "टाइटेनियम",
+        "romanization": "ṭāiṭeniyam"
+      },
+      "hu": {
+        "value": "Titán"
+      },
+      "hr": {
+        "value": "Titanij"
+      },
+      "id": {
+        "value": "Titanium"
+      },
+      "is": {
+        "value": "Títan"
+      },
+      "it": {
+        "value": "Titanio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "チタン",
+        "hiragana": "ちたん",
+        "katakana": "チタン",
+        "romanization": "chitan"
+      },
+      "ko": {
+        "value": "티타늄",
+        "romanization": "titanyum"
+      },
+      "lt": {
+        "value": "Titanas"
+      },
+      "lv": {
+        "value": "Titāns"
+      },
+      "mn": {
+        "value": "Титан",
+        "romanization": "Titan"
+      },
+      "ms": {
+        "value": "Titanium"
+      },
+      "nb": {
+        "value": "Titan"
+      },
+      "nl": {
+        "value": "Titanium",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Tytan"
+      },
+      "pt-BR": {
+        "value": "Titânio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Titânio",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Titan"
+      },
+      "ru": {
+        "value": "Титан",
+        "romanization": "Titan"
+      },
+      "sk": {
+        "value": "Titán"
+      },
+      "sl": {
+        "value": "Titan"
+      },
+      "sq": {
+        "value": "Titan"
+      },
+      "sv": {
+        "value": "Titan"
+      },
+      "sw": {
+        "value": "Titani"
+      },
+      "th": {
+        "value": "ไทเทเนียม",
+        "romanization": "thaitheniam"
+      },
+      "tr": {
+        "value": "Titanyum"
+      },
+      "uk": {
+        "value": "Титан",
+        "romanization": "Tytan"
+      },
+      "ur": {
+        "value": "ٹائٹینیم",
+        "romanization": "ṭāiṭeniyam"
+      },
+      "uz": {
+        "value": "Titan"
+      },
+      "vi": {
+        "value": "Titan"
+      },
+      "zh": {
+        "value": "钛",
+        "romanization": "tài"
+      }
+    },
+    "porcelain": {
+      "ar": {
+        "value": "بورسلين",
+        "romanization": "bursilin"
+      },
+      "az": {
+        "value": "Çini"
+      },
+      "be": {
+        "value": "Фарфор"
+      },
+      "bg": {
+        "value": "Порцелан",
+        "romanization": "Portselan"
+      },
+      "bn": {
+        "value": "চীনামাটি",
+        "romanization": "chinamaṭi"
+      },
+      "ca": {
+        "value": "Porcellana",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Porcelán"
+      },
+      "da": {
+        "value": "Porcelæn"
+      },
+      "de": {
+        "value": "Porzellan",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πορσελάνη",
+        "article": "η",
+        "romanization": "Porselani"
+      },
+      "en": {
+        "value": "Porcelain"
+      },
+      "es": {
+        "value": "Porcelana",
+        "article": "la"
+      },
+      "fa": {
+        "value": "چینی",
+        "romanization": "chini"
+      },
+      "fi": {
+        "value": "Posliini"
+      },
+      "fil": {
+        "value": "Porselana"
+      },
+      "fr": {
+        "value": "Porcelaine",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Poirceallán"
+      },
+      "ha": {
+        "value": "Fasfo ɗin yumbu"
+      },
+      "he": {
+        "value": "פורצלן",
+        "romanization": "portselan"
+      },
+      "hi": {
+        "value": "चीनी मिट्टी",
+        "romanization": "chīnī miṭṭī"
+      },
+      "hu": {
+        "value": "Porcelán"
+      },
+      "hr": {
+        "value": "Porculan"
+      },
+      "id": {
+        "value": "Porselen"
+      },
+      "is": {
+        "value": "Postulín"
+      },
+      "it": {
+        "value": "Porcellana",
+        "article": "la"
+      },
+      "ja": {
+        "value": "磁器",
+        "hiragana": "じき",
+        "katakana": "ジキ",
+        "kanji": "磁器",
+        "romanization": "jiki"
+      },
+      "ko": {
+        "value": "백자",
+        "romanization": "baekja"
+      },
+      "lt": {
+        "value": "Porcelianas"
+      },
+      "lv": {
+        "value": "Porcelāns"
+      },
+      "mn": {
+        "value": "Шаазан",
+        "romanization": "Shaazan"
+      },
+      "ms": {
+        "value": "Porselin"
+      },
+      "nb": {
+        "value": "Porselen"
+      },
+      "nl": {
+        "value": "Porselein",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Porcelana"
+      },
+      "pt-BR": {
+        "value": "Porcelana",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Porcelana",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Porțelan"
+      },
+      "ru": {
+        "value": "Фарфор",
+        "romanization": "Farfor"
+      },
+      "sk": {
+        "value": "Porcelán"
+      },
+      "sl": {
+        "value": "Porcelan"
+      },
+      "sq": {
+        "value": "Porcelan"
+      },
+      "sv": {
+        "value": "Porslin"
+      },
+      "sw": {
+        "value": "Kaure"
+      },
+      "th": {
+        "value": "เครื่องเคลือบดินเผา",
+        "romanization": "khrueang khlueap din phao"
+      },
+      "tr": {
+        "value": "Porselen"
+      },
+      "uk": {
+        "value": "Порцеляна",
+        "romanization": "Portselyana"
+      },
+      "ur": {
+        "value": "چینی مٹی",
+        "romanization": "chīnī miṭṭī"
+      },
+      "uz": {
+        "value": "Chinni"
+      },
+      "vi": {
+        "value": "Sứ"
+      },
+      "zh": {
+        "value": "瓷器",
+        "romanization": "cíqì"
+      }
+    },
+    "polyester": {
+      "ar": {
+        "value": "بوليستر",
+        "romanization": "bulistar"
+      },
+      "az": {
+        "value": "Polyester"
+      },
+      "be": {
+        "value": "Паліэстэр"
+      },
+      "bg": {
+        "value": "Полиестер",
+        "romanization": "Poliester"
+      },
+      "bn": {
+        "value": "পলিয়েস্টার",
+        "romanization": "poliyesṭar"
+      },
+      "ca": {
+        "value": "Polièster",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Polyester"
+      },
+      "da": {
+        "value": "Polyester"
+      },
+      "de": {
+        "value": "Polyester",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πολυεστέρας",
+        "article": "ο",
+        "romanization": "Polyesteras"
+      },
+      "en": {
+        "value": "Polyester"
+      },
+      "es": {
+        "value": "Poliéster",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پلی‌استر",
+        "romanization": "poli-ester"
+      },
+      "fi": {
+        "value": "Polyesteri"
+      },
+      "fil": {
+        "value": "Polyester"
+      },
+      "fr": {
+        "value": "Polyester",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Polaistear"
+      },
+      "ha": {
+        "value": "Foliyesta"
+      },
+      "he": {
+        "value": "פוליאסטר",
+        "romanization": "poliester"
+      },
+      "hi": {
+        "value": "पॉलिएस्टर",
+        "romanization": "poliesṭar"
+      },
+      "hu": {
+        "value": "Poliészter"
+      },
+      "hr": {
+        "value": "Poliester"
+      },
+      "id": {
+        "value": "Poliester"
+      },
+      "is": {
+        "value": "Pólýester"
+      },
+      "it": {
+        "value": "Poliestere",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ポリエステル",
+        "hiragana": "ぽりえすてる",
+        "katakana": "ポリエステル",
+        "romanization": "poriesuteru"
+      },
+      "ko": {
+        "value": "폴리에스터",
+        "romanization": "pollieseuteo"
+      },
+      "lt": {
+        "value": "Poliesteris"
+      },
+      "lv": {
+        "value": "Poliesters"
+      },
+      "mn": {
+        "value": "Полиэстер",
+        "romanization": "Poliester"
+      },
+      "ms": {
+        "value": "Poliester"
+      },
+      "nb": {
+        "value": "Polyester"
+      },
+      "nl": {
+        "value": "Polyester",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Poliester"
+      },
+      "pt-BR": {
+        "value": "Poliéster",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Poliéster",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Poliester"
+      },
+      "ru": {
+        "value": "Полиэстер",
+        "romanization": "Poliester"
+      },
+      "sk": {
+        "value": "Polyester"
+      },
+      "sl": {
+        "value": "Poliester"
+      },
+      "sq": {
+        "value": "Poliester"
+      },
+      "sv": {
+        "value": "Polyester"
+      },
+      "sw": {
+        "value": "Poliesta"
+      },
+      "th": {
+        "value": "โพลีเอสเตอร์",
+        "romanization": "pholiettoe"
+      },
+      "tr": {
+        "value": "Polyester"
+      },
+      "uk": {
+        "value": "Поліестер",
+        "romanization": "Poliester"
+      },
+      "ur": {
+        "value": "پولئیسٹر",
+        "romanization": "poliesṭar"
+      },
+      "uz": {
+        "value": "Poliester"
+      },
+      "vi": {
+        "value": "Polyester"
+      },
+      "zh": {
+        "value": "聚酯纤维",
+        "romanization": "jùzhǐ xiānwéi"
+      }
+    },
+    "foam": {
+      "ar": {
+        "value": "رغوة",
+        "romanization": "raghwa"
+      },
+      "az": {
+        "value": "Köpük"
+      },
+      "be": {
+        "value": "Пенапласт"
+      },
+      "bg": {
+        "value": "Пяна",
+        "romanization": "Pyana"
+      },
+      "bn": {
+        "value": "ফোম",
+        "romanization": "phom"
+      },
+      "ca": {
+        "value": "Escuma",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Pěna"
+      },
+      "da": {
+        "value": "Skumgummi"
+      },
+      "de": {
+        "value": "Schaumstoff",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αφρός",
+        "article": "ο",
+        "romanization": "Afros"
+      },
+      "en": {
+        "value": "Foam"
+      },
+      "es": {
+        "value": "Espuma",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کف",
+        "romanization": "kaf"
+      },
+      "fi": {
+        "value": "Vaahto"
+      },
+      "fil": {
+        "value": "Foam"
+      },
+      "fr": {
+        "value": "Mousse",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cúr"
+      },
+      "ha": {
+        "value": "Kumfa"
+      },
+      "he": {
+        "value": "קצף",
+        "romanization": "ketsef"
+      },
+      "hi": {
+        "value": "फ़ोम",
+        "romanization": "fom"
+      },
+      "hu": {
+        "value": "Habszivacs"
+      },
+      "hr": {
+        "value": "Spužva"
+      },
+      "id": {
+        "value": "Busa"
+      },
+      "is": {
+        "value": "Frauð"
+      },
+      "it": {
+        "value": "Schiuma",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ウレタンフォーム",
+        "hiragana": "うれたんふぉーむ",
+        "katakana": "ウレタンフォーム",
+        "romanization": "uretanfōmu"
+      },
+      "ko": {
+        "value": "발포재",
+        "romanization": "balpojae"
+      },
+      "lt": {
+        "value": "Porolonas"
+      },
+      "lv": {
+        "value": "Porolons"
+      },
+      "mn": {
+        "value": "Хөөс",
+        "romanization": "Khöös"
+      },
+      "ms": {
+        "value": "Buih"
+      },
+      "nb": {
+        "value": "Skum"
+      },
+      "nl": {
+        "value": "Schuim",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Pianka"
+      },
+      "pt-BR": {
+        "value": "Espuma",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Espuma",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Spumă"
+      },
+      "ru": {
+        "value": "Пена",
+        "romanization": "Pena"
+      },
+      "sk": {
+        "value": "Pena"
+      },
+      "sl": {
+        "value": "Pena"
+      },
+      "sq": {
+        "value": "Shkumë"
+      },
+      "sv": {
+        "value": "Skumgummi"
+      },
+      "sw": {
+        "value": "Povu"
+      },
+      "th": {
+        "value": "โฟม",
+        "romanization": "fom"
+      },
+      "tr": {
+        "value": "Köpük"
+      },
+      "uk": {
+        "value": "Піна",
+        "romanization": "Pina"
+      },
+      "ur": {
+        "value": "جھاگ",
+        "romanization": "jhāg"
+      },
+      "uz": {
+        "value": "Ko‘pik"
+      },
+      "vi": {
+        "value": "Bọt"
+      },
+      "zh": {
+        "value": "泡沫",
+        "romanization": "pàomò"
+      }
+    },
+    "styrofoam": {
+      "ar": {
+        "value": "بوليستيرين",
+        "romanization": "bulistirin"
+      },
+      "az": {
+        "value": "Penoplast"
+      },
+      "be": {
+        "value": "Пенаполістырол"
+      },
+      "bg": {
+        "value": "Стиропор",
+        "romanization": "Stiropor"
+      },
+      "bn": {
+        "value": "স্টাইরোফোম",
+        "romanization": "sṭairophom"
+      },
+      "ca": {
+        "value": "Poliestirè",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Polystyren"
+      },
+      "da": {
+        "value": "Flamingo"
+      },
+      "de": {
+        "value": "Styropor",
+        "article": "das"
+      },
+      "el": {
+        "value": "Φελιζόλ",
+        "article": "το",
+        "romanization": "Felizol"
+      },
+      "en": {
+        "value": "Styrofoam"
+      },
+      "es": {
+        "value": "Poliestireno",
+        "article": "el"
+      },
+      "fa": {
+        "value": "یونولیت",
+        "romanization": "yunolit"
+      },
+      "fi": {
+        "value": "Styroksi"
+      },
+      "fil": {
+        "value": "Styrofoam"
+      },
+      "fr": {
+        "value": "Polystyrène",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Styrofoam"
+      },
+      "ha": {
+        "value": "Sitirofom"
+      },
+      "he": {
+        "value": "קלקר",
+        "romanization": "kalkar"
+      },
+      "hi": {
+        "value": "थर्मोकोल",
+        "romanization": "tharmokol"
+      },
+      "hu": {
+        "value": "Hungarocell"
+      },
+      "hr": {
+        "value": "Stiropor"
+      },
+      "id": {
+        "value": "Stirofom"
+      },
+      "is": {
+        "value": "Frauðplast"
+      },
+      "it": {
+        "value": "Polistirolo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "発泡スチロール",
+        "hiragana": "はっぽうすちろーる",
+        "katakana": "ハッポウスチロール",
+        "kanji": "発泡スチロール",
+        "romanization": "happōsuchirōru"
+      },
+      "ko": {
+        "value": "스티로폼",
+        "romanization": "seutiropom"
+      },
+      "lt": {
+        "value": "Putplastis"
+      },
+      "lv": {
+        "value": "Putupolistirols"
+      },
+      "mn": {
+        "value": "Хөөсөнцөр",
+        "romanization": "Khöösöntsör"
+      },
+      "ms": {
+        "value": "Styrofoam"
+      },
+      "nb": {
+        "value": "Isopor"
+      },
+      "nl": {
+        "value": "Piepschuim",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Styropian"
+      },
+      "pt-BR": {
+        "value": "Isopor",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Esferovite",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Polistiren"
+      },
+      "ru": {
+        "value": "Пенопласт",
+        "romanization": "Penoplast"
+      },
+      "sk": {
+        "value": "Polystyrén"
+      },
+      "sl": {
+        "value": "Stiropor"
+      },
+      "sq": {
+        "value": "Stiropor"
+      },
+      "sv": {
+        "value": "Frigolit"
+      },
+      "sw": {
+        "value": "Sterofoamu"
+      },
+      "th": {
+        "value": "สไตโรโฟม",
+        "romanization": "satairofom"
+      },
+      "tr": {
+        "value": "Strafor"
+      },
+      "uk": {
+        "value": "Пінопласт",
+        "romanization": "Pinoplast"
+      },
+      "ur": {
+        "value": "اسٹائروفوم",
+        "romanization": "isṭāirofom"
+      },
+      "uz": {
+        "value": "Penoplast"
+      },
+      "vi": {
+        "value": "Xốp"
+      },
+      "zh": {
+        "value": "泡沫塑料",
+        "romanization": "pàomò sùliào"
+      }
+    },
+    "carbon_fiber": {
+      "ar": {
+        "value": "ألياف كربونية",
+        "romanization": "alyaf karbuniya"
+      },
+      "az": {
+        "value": "Karbon lifi"
+      },
+      "be": {
+        "value": "Вугляроднае валакно"
+      },
+      "bg": {
+        "value": "Въглеродно влакно",
+        "romanization": "Vaglerodno vlakno"
+      },
+      "bn": {
+        "value": "কার্বন ফাইবার",
+        "romanization": "karbon phaibar"
+      },
+      "ca": {
+        "value": "Fibra de carboni",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Uhlíkové vlákno"
+      },
+      "da": {
+        "value": "Kulfiber"
+      },
+      "de": {
+        "value": "Kohlenstofffaser",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ίνα άνθρακα",
+        "article": "η",
+        "romanization": "Ina anthraka"
+      },
+      "en": {
+        "value": "Carbon fiber"
+      },
+      "es": {
+        "value": "Fibra de carbono",
+        "article": "la"
+      },
+      "fa": {
+        "value": "الیاف کربنی",
+        "romanization": "alyaf-e karboni"
+      },
+      "fi": {
+        "value": "Hiilikuitu"
+      },
+      "fil": {
+        "value": "Carbon fiber"
+      },
+      "fr": {
+        "value": "Fibre de carbone",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Snáithín carbóin"
+      },
+      "ha": {
+        "value": "Zaren karbon"
+      },
+      "he": {
+        "value": "סיב פחמן",
+        "romanization": "siv pakhman"
+      },
+      "hi": {
+        "value": "कार्बन फ़ाइबर",
+        "romanization": "kārban fāibar"
+      },
+      "hu": {
+        "value": "Szénszál"
+      },
+      "hr": {
+        "value": "Karbonska vlakna"
+      },
+      "id": {
+        "value": "Serat karbon"
+      },
+      "is": {
+        "value": "Koltrefjar"
+      },
+      "it": {
+        "value": "Fibra di carbonio",
+        "article": "la"
+      },
+      "ja": {
+        "value": "カーボンファイバー",
+        "hiragana": "かーぼんふぁいばー",
+        "katakana": "カーボンファイバー",
+        "romanization": "kābonfaibā"
+      },
+      "ko": {
+        "value": "탄소 섬유",
+        "romanization": "tanso seomyu"
+      },
+      "lt": {
+        "value": "Anglies pluoštas"
+      },
+      "lv": {
+        "value": "Oglekļa šķiedra"
+      },
+      "mn": {
+        "value": "Нүүрстөрөгчийн эслэг",
+        "romanization": "Nüürstörögchiyn esleg"
+      },
+      "ms": {
+        "value": "Serat karbon"
+      },
+      "nb": {
+        "value": "Karbonfiber"
+      },
+      "nl": {
+        "value": "Koolstofvezel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Włókno węglowe"
+      },
+      "pt-BR": {
+        "value": "Fibra de carbono",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Fibra de carbono",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Fibră de carbon"
+      },
+      "ru": {
+        "value": "Углеродное волокно",
+        "romanization": "Uglerodnoye volokno"
+      },
+      "sk": {
+        "value": "Uhlíkové vlákno"
+      },
+      "sl": {
+        "value": "Ogljikova vlakna"
+      },
+      "sq": {
+        "value": "Fibër karboni"
+      },
+      "sv": {
+        "value": "Kolfiber"
+      },
+      "sw": {
+        "value": "Nyuzi za kaboni"
+      },
+      "th": {
+        "value": "คาร์บอนไฟเบอร์",
+        "romanization": "khabon faiboe"
+      },
+      "tr": {
+        "value": "Karbon fiber"
+      },
+      "uk": {
+        "value": "Вуглецеве волокно",
+        "romanization": "Vuhletseve volokno"
+      },
+      "ur": {
+        "value": "کاربن فائبر",
+        "romanization": "kārban fāibar"
+      },
+      "uz": {
+        "value": "Karbon tola"
+      },
+      "vi": {
+        "value": "Sợi carbon"
+      },
+      "zh": {
+        "value": "碳纤维",
+        "romanization": "tànxiānwéi"
+      }
+    }
+  }
+}

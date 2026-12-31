@@ -1,0 +1,2552 @@
+{
+  "default": {
+    "sun": {
+      "with_image": true,
+      "ar": {
+        "value": "شمس",
+        "romanization": "shams"
+      },
+      "az": {
+        "value": "Günəş"
+      },
+      "be": {
+        "value": "Сонца"
+      },
+      "bg": {
+        "value": "Слънце",
+        "romanization": "Slantse"
+      },
+      "bn": {
+        "value": "সূর্য",
+        "romanization": "surjo"
+      },
+      "ca": {
+        "value": "Sol",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Slunce"
+      },
+      "da": {
+        "value": "Sol",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sonne",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ήλιος",
+        "article": "ο",
+        "romanization": "Ilios"
+      },
+      "en": {
+        "value": "Sun"
+      },
+      "es": {
+        "value": "Sol",
+        "article": "el"
+      },
+      "fa": {
+        "value": "خورشید",
+        "romanization": "khorshid"
+      },
+      "fi": {
+        "value": "Aurinko"
+      },
+      "fil": {
+        "value": "Araw"
+      },
+      "fr": {
+        "value": "Soleil",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Grian"
+      },
+      "ha": {
+        "value": "Rana"
+      },
+      "he": {
+        "value": "שמש",
+        "romanization": "shemesh"
+      },
+      "hi": {
+        "value": "सूरज",
+        "romanization": "sūraj"
+      },
+      "hu": {
+        "value": "Nap"
+      },
+      "hr": {
+        "value": "Sunce"
+      },
+      "id": {
+        "value": "Matahari"
+      },
+      "is": {
+        "value": "Sól"
+      },
+      "it": {
+        "value": "Sole",
+        "article": "il"
+      },
+      "ja": {
+        "value": "太陽",
+        "hiragana": "たいよう",
+        "katakana": "タイヨウ",
+        "kanji": "太陽",
+        "romanization": "taiyō"
+      },
+      "ko": {
+        "value": "해",
+        "romanization": "hae"
+      },
+      "lt": {
+        "value": "Saulė"
+      },
+      "lv": {
+        "value": "Saule"
+      },
+      "mn": {
+        "value": "Нар",
+        "romanization": "Nar"
+      },
+      "ms": {
+        "value": "Matahari"
+      },
+      "nb": {
+        "value": "Sol",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Zon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Słońce"
+      },
+      "pt-BR": {
+        "value": "Sol",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Sol",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Soare"
+      },
+      "ru": {
+        "value": "Солнце",
+        "romanization": "Solntse"
+      },
+      "sk": {
+        "value": "Slnko"
+      },
+      "sl": {
+        "value": "Sonce"
+      },
+      "sq": {
+        "value": "Diell"
+      },
+      "sv": {
+        "value": "Sol",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jua"
+      },
+      "th": {
+        "value": "ดวงอาทิตย์",
+        "romanization": "duang athit"
+      },
+      "tr": {
+        "value": "Güneş"
+      },
+      "uk": {
+        "value": "Сонце",
+        "romanization": "Sontse"
+      },
+      "ur": {
+        "value": "سورج",
+        "romanization": "sūraj"
+      },
+      "uz": {
+        "value": "Quyosh"
+      },
+      "vi": {
+        "value": "Mặt trời"
+      },
+      "zh": {
+        "value": "太阳",
+        "romanization": "tàiyáng"
+      }
+    },
+    "moon": {
+      "with_image": true,
+      "ar": {
+        "value": "قمر",
+        "romanization": "qamar"
+      },
+      "az": {
+        "value": "Ay"
+      },
+      "be": {
+        "value": "Месяц"
+      },
+      "bg": {
+        "value": "Луна",
+        "romanization": "Luna"
+      },
+      "bn": {
+        "value": "চাঁদ",
+        "romanization": "chand"
+      },
+      "ca": {
+        "value": "Lluna",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Měsíc"
+      },
+      "da": {
+        "value": "Måne",
+        "article": "en"
+      },
+      "de": {
+        "value": "Mond",
+        "article": "der"
+      },
+      "el": {
+        "value": "Φεγγάρι",
+        "article": "το",
+        "romanization": "Fengari"
+      },
+      "en": {
+        "value": "Moon"
+      },
+      "es": {
+        "value": "Luna",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ماه",
+        "romanization": "mah"
+      },
+      "fi": {
+        "value": "Kuu"
+      },
+      "fil": {
+        "value": "Buwan"
+      },
+      "fr": {
+        "value": "Lune",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Gealach"
+      },
+      "ha": {
+        "value": "Wata"
+      },
+      "he": {
+        "value": "ירח",
+        "romanization": "yareakh"
+      },
+      "hi": {
+        "value": "चंद्रमा",
+        "romanization": "chandramā"
+      },
+      "hu": {
+        "value": "Hold"
+      },
+      "hr": {
+        "value": "Mjesec"
+      },
+      "id": {
+        "value": "Bulan"
+      },
+      "is": {
+        "value": "Tungl"
+      },
+      "it": {
+        "value": "Luna",
+        "article": "la"
+      },
+      "ja": {
+        "value": "月",
+        "hiragana": "つき",
+        "katakana": "ツキ",
+        "kanji": "月",
+        "romanization": "tsuki"
+      },
+      "ko": {
+        "value": "달",
+        "romanization": "dal"
+      },
+      "lt": {
+        "value": "Mėnulis"
+      },
+      "lv": {
+        "value": "Mēness"
+      },
+      "mn": {
+        "value": "Сар",
+        "romanization": "Sar"
+      },
+      "ms": {
+        "value": "Bulan"
+      },
+      "nb": {
+        "value": "Måne",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Maan",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Księżyc"
+      },
+      "pt-BR": {
+        "value": "Lua",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Lua",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Lună"
+      },
+      "ru": {
+        "value": "Луна",
+        "romanization": "Luna"
+      },
+      "sk": {
+        "value": "Mesiac"
+      },
+      "sl": {
+        "value": "Luna"
+      },
+      "sq": {
+        "value": "Hënë"
+      },
+      "sv": {
+        "value": "Måne",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mwezi"
+      },
+      "th": {
+        "value": "ดวงจันทร์",
+        "romanization": "duang chan"
+      },
+      "tr": {
+        "value": "Ay"
+      },
+      "uk": {
+        "value": "Місяць",
+        "romanization": "Misyats"
+      },
+      "ur": {
+        "value": "چاند",
+        "romanization": "chānd"
+      },
+      "uz": {
+        "value": "Oy"
+      },
+      "vi": {
+        "value": "Mặt trăng"
+      },
+      "zh": {
+        "value": "月亮",
+        "romanization": "yuèliàng"
+      }
+    },
+    "star": {
+      "with_image": true,
+      "ar": {
+        "value": "نجمة",
+        "romanization": "najma"
+      },
+      "az": {
+        "value": "Ulduz"
+      },
+      "be": {
+        "value": "Зорка"
+      },
+      "bg": {
+        "value": "Звезда",
+        "romanization": "Zvezda"
+      },
+      "bn": {
+        "value": "তারা",
+        "romanization": "tara"
+      },
+      "ca": {
+        "value": "Estrella",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Hvězda"
+      },
+      "da": {
+        "value": "Stjerne",
+        "article": "en"
+      },
+      "de": {
+        "value": "Stern",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αστέρι",
+        "article": "το",
+        "romanization": "Asteri"
+      },
+      "en": {
+        "value": "Star"
+      },
+      "es": {
+        "value": "Estrella",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ستاره",
+        "romanization": "setare"
+      },
+      "fi": {
+        "value": "Tähti"
+      },
+      "fil": {
+        "value": "Bituin"
+      },
+      "fr": {
+        "value": "Étoile",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Réalta"
+      },
+      "ha": {
+        "value": "Tauraro"
+      },
+      "he": {
+        "value": "כוכב",
+        "romanization": "kokhav"
+      },
+      "hi": {
+        "value": "सितारा",
+        "romanization": "sitārā"
+      },
+      "hu": {
+        "value": "Csillag"
+      },
+      "hr": {
+        "value": "Zvijezda"
+      },
+      "id": {
+        "value": "Bintang"
+      },
+      "is": {
+        "value": "Stjarna"
+      },
+      "it": {
+        "value": "Stella",
+        "article": "la"
+      },
+      "ja": {
+        "value": "星",
+        "hiragana": "ほし",
+        "katakana": "ホシ",
+        "kanji": "星",
+        "romanization": "hoshi"
+      },
+      "ko": {
+        "value": "별",
+        "romanization": "byeol"
+      },
+      "lt": {
+        "value": "Žvaigždė"
+      },
+      "lv": {
+        "value": "Zvaigzne"
+      },
+      "mn": {
+        "value": "Од",
+        "romanization": "Od"
+      },
+      "ms": {
+        "value": "Bintang"
+      },
+      "nb": {
+        "value": "Stjerne",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Ster",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Gwiazda"
+      },
+      "pt-BR": {
+        "value": "Estrela",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Estrela",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Stea"
+      },
+      "ru": {
+        "value": "Звезда",
+        "romanization": "Zvezda"
+      },
+      "sk": {
+        "value": "Hviezda"
+      },
+      "sl": {
+        "value": "Zvezda"
+      },
+      "sq": {
+        "value": "Yll"
+      },
+      "sv": {
+        "value": "Stjärna",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Nyota"
+      },
+      "th": {
+        "value": "ดาว",
+        "romanization": "dao"
+      },
+      "tr": {
+        "value": "Yıldız"
+      },
+      "uk": {
+        "value": "Зірка",
+        "romanization": "Zirka"
+      },
+      "ur": {
+        "value": "ستارہ",
+        "romanization": "sitārā"
+      },
+      "uz": {
+        "value": "Yulduz"
+      },
+      "vi": {
+        "value": "Sao"
+      },
+      "zh": {
+        "value": "星星",
+        "romanization": "xīngxīng"
+      }
+    },
+    "space": {
+      "ar": {
+        "value": "فضاء",
+        "romanization": "fada'"
+      },
+      "az": {
+        "value": "Kosmos"
+      },
+      "be": {
+        "value": "Космас"
+      },
+      "bg": {
+        "value": "Космос",
+        "romanization": "Kosmos"
+      },
+      "bn": {
+        "value": "মহাকাশ",
+        "romanization": "mohakash"
+      },
+      "ca": {
+        "value": "Espai",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Kosmos"
+      },
+      "da": {
+        "value": "Verdensrummet"
+      },
+      "de": {
+        "value": "Weltraum",
+        "article": "der"
+      },
+      "el": {
+        "value": "Διάστημα",
+        "article": "το",
+        "romanization": "Diastima"
+      },
+      "en": {
+        "value": "Space"
+      },
+      "es": {
+        "value": "Espacio",
+        "article": "el"
+      },
+      "fa": {
+        "value": "فضا",
+        "romanization": "faza"
+      },
+      "fi": {
+        "value": "Avaruus"
+      },
+      "fil": {
+        "value": "Kalawakan"
+      },
+      "fr": {
+        "value": "Espace",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Spás"
+      },
+      "ha": {
+        "value": "Sararin samaniya"
+      },
+      "he": {
+        "value": "חלל",
+        "romanization": "khalal"
+      },
+      "hi": {
+        "value": "अंतरिक्ष",
+        "romanization": "antariksh"
+      },
+      "hu": {
+        "value": "Űr"
+      },
+      "hr": {
+        "value": "Svemir"
+      },
+      "id": {
+        "value": "Luar angkasa"
+      },
+      "is": {
+        "value": "Geimur"
+      },
+      "it": {
+        "value": "Spazio",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "宇宙空間",
+        "hiragana": "うちゅうくうかん",
+        "katakana": "ウチュウクウカン",
+        "kanji": "宇宙空間",
+        "romanization": "uchūkūkan"
+      },
+      "ko": {
+        "value": "우주 공간",
+        "romanization": "uju gonggan"
+      },
+      "lt": {
+        "value": "Kosmosas"
+      },
+      "lv": {
+        "value": "Kosmoss"
+      },
+      "mn": {
+        "value": "Сансар",
+        "romanization": "Sansar"
+      },
+      "ms": {
+        "value": "Angkasa"
+      },
+      "nb": {
+        "value": "Verdensrommet"
+      },
+      "nl": {
+        "value": "Ruimte",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kosmos"
+      },
+      "pt-BR": {
+        "value": "Espaço",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Espaço",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Spațiu"
+      },
+      "ru": {
+        "value": "Космос",
+        "romanization": "Kosmos"
+      },
+      "sk": {
+        "value": "Kozmos"
+      },
+      "sl": {
+        "value": "Vesolje"
+      },
+      "sq": {
+        "value": "Hapësirë"
+      },
+      "sv": {
+        "value": "Rymden"
+      },
+      "sw": {
+        "value": "Anga"
+      },
+      "th": {
+        "value": "อวกาศ",
+        "romanization": "awakat"
+      },
+      "tr": {
+        "value": "Uzay"
+      },
+      "uk": {
+        "value": "Космос",
+        "romanization": "Kosmos"
+      },
+      "ur": {
+        "value": "خلا",
+        "romanization": "khalā"
+      },
+      "uz": {
+        "value": "Kosmos"
+      },
+      "vi": {
+        "value": "Không gian"
+      },
+      "zh": {
+        "value": "太空",
+        "romanization": "tàikōng"
+      }
+    },
+    "universe": {
+      "ar": {
+        "value": "كون",
+        "romanization": "kawn"
+      },
+      "az": {
+        "value": "Kainat"
+      },
+      "be": {
+        "value": "Сусвет"
+      },
+      "bg": {
+        "value": "Вселена",
+        "romanization": "Vselena"
+      },
+      "bn": {
+        "value": "মহাবিশ্ব",
+        "romanization": "mohabishbo"
+      },
+      "ca": {
+        "value": "Univers",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Vesmír"
+      },
+      "da": {
+        "value": "Univers",
+        "article": "et"
+      },
+      "de": {
+        "value": "Universum",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σύμπαν",
+        "article": "το",
+        "romanization": "Symban"
+      },
+      "en": {
+        "value": "Universe"
+      },
+      "es": {
+        "value": "Universo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کیهان",
+        "romanization": "keyhan"
+      },
+      "fi": {
+        "value": "Maailmankaikkeus"
+      },
+      "fil": {
+        "value": "Sansinukob"
+      },
+      "fr": {
+        "value": "Univers",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Cruinne"
+      },
+      "ha": {
+        "value": "Sararin samaniya"
+      },
+      "he": {
+        "value": "יקום",
+        "romanization": "yekum"
+      },
+      "hi": {
+        "value": "ब्रह्मांड",
+        "romanization": "brahmānḍ"
+      },
+      "hu": {
+        "value": "Univerzum"
+      },
+      "hr": {
+        "value": "Univerzum"
+      },
+      "id": {
+        "value": "Semesta"
+      },
+      "is": {
+        "value": "Alheimur"
+      },
+      "it": {
+        "value": "Universo",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "宇宙",
+        "hiragana": "うちゅう",
+        "katakana": "ウチュウ",
+        "kanji": "宇宙",
+        "romanization": "uchū"
+      },
+      "ko": {
+        "value": "우주",
+        "romanization": "uju"
+      },
+      "lt": {
+        "value": "Visata"
+      },
+      "lv": {
+        "value": "Visums"
+      },
+      "mn": {
+        "value": "Орчлон ертөнц",
+        "romanization": "Orchlon yertönts"
+      },
+      "ms": {
+        "value": "Alam semesta"
+      },
+      "nb": {
+        "value": "Univers",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Universum",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Wszechświat"
+      },
+      "pt-BR": {
+        "value": "Universo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Universo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Univers"
+      },
+      "ru": {
+        "value": "Вселенная",
+        "romanization": "Vselennaya"
+      },
+      "sk": {
+        "value": "Vesmír"
+      },
+      "sl": {
+        "value": "Univerzum"
+      },
+      "sq": {
+        "value": "Univers"
+      },
+      "sv": {
+        "value": "Universum",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Ulimwengu"
+      },
+      "th": {
+        "value": "เอกภพ",
+        "romanization": "ekkaphop"
+      },
+      "tr": {
+        "value": "Evren"
+      },
+      "uk": {
+        "value": "Всесвіт",
+        "romanization": "Vsesvit"
+      },
+      "ur": {
+        "value": "کائنات",
+        "romanization": "kāināt"
+      },
+      "uz": {
+        "value": "Koinot"
+      },
+      "vi": {
+        "value": "Vũ trụ"
+      },
+      "zh": {
+        "value": "宇宙",
+        "romanization": "yǔzhòu"
+      }
+    },
+    "world": {
+      "ar": {
+        "value": "عالم",
+        "romanization": "alam"
+      },
+      "az": {
+        "value": "Dünya"
+      },
+      "be": {
+        "value": "Свет"
+      },
+      "bg": {
+        "value": "Свят",
+        "romanization": "Svyat"
+      },
+      "bn": {
+        "value": "পৃথিবী",
+        "romanization": "prithibi"
+      },
+      "ca": {
+        "value": "Món",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Svět"
+      },
+      "da": {
+        "value": "Verden",
+        "article": "en"
+      },
+      "de": {
+        "value": "Welt",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κόσμος",
+        "article": "ο",
+        "romanization": "Kosmos"
+      },
+      "en": {
+        "value": "World"
+      },
+      "es": {
+        "value": "Mundo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جهان",
+        "romanization": "jahan"
+      },
+      "fi": {
+        "value": "Maailma"
+      },
+      "fil": {
+        "value": "Mundo"
+      },
+      "fr": {
+        "value": "Monde",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Domhan"
+      },
+      "ha": {
+        "value": "Duniya"
+      },
+      "he": {
+        "value": "עולם",
+        "romanization": "olam"
+      },
+      "hi": {
+        "value": "दुनिया",
+        "romanization": "duniyā"
+      },
+      "hu": {
+        "value": "Világ"
+      },
+      "hr": {
+        "value": "Svijet"
+      },
+      "id": {
+        "value": "Dunia"
+      },
+      "is": {
+        "value": "Heimur"
+      },
+      "it": {
+        "value": "Mondo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "世界",
+        "hiragana": "せかい",
+        "katakana": "セカイ",
+        "kanji": "世界",
+        "romanization": "sekai"
+      },
+      "ko": {
+        "value": "세계",
+        "romanization": "segye"
+      },
+      "lt": {
+        "value": "Pasaulis"
+      },
+      "lv": {
+        "value": "Pasaule"
+      },
+      "mn": {
+        "value": "Дэлхий",
+        "romanization": "Delkhiy"
+      },
+      "ms": {
+        "value": "Dunia"
+      },
+      "nb": {
+        "value": "Verden",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Wereld",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Świat"
+      },
+      "pt-BR": {
+        "value": "Mundo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Mundo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Lume"
+      },
+      "ru": {
+        "value": "Мир",
+        "romanization": "Mir"
+      },
+      "sk": {
+        "value": "Svet"
+      },
+      "sl": {
+        "value": "Svet"
+      },
+      "sq": {
+        "value": "Botë"
+      },
+      "sv": {
+        "value": "Värld",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Dunia"
+      },
+      "th": {
+        "value": "โลก",
+        "romanization": "lok"
+      },
+      "tr": {
+        "value": "Dünya"
+      },
+      "uk": {
+        "value": "Світ",
+        "romanization": "Svit"
+      },
+      "ur": {
+        "value": "دنیا",
+        "romanization": "duniyā"
+      },
+      "uz": {
+        "value": "Dunyo"
+      },
+      "vi": {
+        "value": "Thế giới"
+      },
+      "zh": {
+        "value": "世界",
+        "romanization": "shìjiè"
+      }
+    },
+    "galaxy": {
+      "ar": {
+        "value": "مجرة",
+        "romanization": "majarra"
+      },
+      "az": {
+        "value": "Qalaktika"
+      },
+      "be": {
+        "value": "Галактыка"
+      },
+      "bg": {
+        "value": "Галактика",
+        "romanization": "Galaktika"
+      },
+      "bn": {
+        "value": "ছায়াপথ",
+        "romanization": "chhayapoth"
+      },
+      "ca": {
+        "value": "Galàxia",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Galaxie"
+      },
+      "da": {
+        "value": "Galakse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Galaxie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γαλαξίας",
+        "article": "ο",
+        "romanization": "Galaxias"
+      },
+      "en": {
+        "value": "Galaxy"
+      },
+      "es": {
+        "value": "Galaxia",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کهکشان",
+        "romanization": "kahkeshan"
+      },
+      "fi": {
+        "value": "Galaksi"
+      },
+      "fil": {
+        "value": "Galaksiya"
+      },
+      "fr": {
+        "value": "Galaxie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Réaltra"
+      },
+      "ha": {
+        "value": "Galaksi"
+      },
+      "he": {
+        "value": "גלקסיה",
+        "romanization": "galaksya"
+      },
+      "hi": {
+        "value": "गैलेक्सी",
+        "romanization": "gaileksī"
+      },
+      "hu": {
+        "value": "Galaxis"
+      },
+      "hr": {
+        "value": "Galaksija"
+      },
+      "id": {
+        "value": "Galaksi"
+      },
+      "is": {
+        "value": "Vetrarbraut"
+      },
+      "it": {
+        "value": "Galassia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "銀河",
+        "hiragana": "ぎんが",
+        "katakana": "ギンガ",
+        "kanji": "銀河",
+        "romanization": "ginga"
+      },
+      "ko": {
+        "value": "은하계",
+        "romanization": "eunhagye"
+      },
+      "lt": {
+        "value": "Galaktika"
+      },
+      "lv": {
+        "value": "Galaktika"
+      },
+      "mn": {
+        "value": "Галактик",
+        "romanization": "Galaktik"
+      },
+      "ms": {
+        "value": "Galaksi"
+      },
+      "nb": {
+        "value": "Galakse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Sterrenstelsel",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Galaktyka"
+      },
+      "pt-BR": {
+        "value": "Galáxia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Galáxia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Galaxie"
+      },
+      "ru": {
+        "value": "Галактика",
+        "romanization": "Galaktika"
+      },
+      "sk": {
+        "value": "Galaxia"
+      },
+      "sl": {
+        "value": "Galaksija"
+      },
+      "sq": {
+        "value": "Galaksi"
+      },
+      "sv": {
+        "value": "Galax",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Galaksi"
+      },
+      "th": {
+        "value": "กาแล็กซี",
+        "romanization": "kalaeksi"
+      },
+      "tr": {
+        "value": "Galaksi"
+      },
+      "uk": {
+        "value": "Галактика",
+        "romanization": "Halaktyka"
+      },
+      "ur": {
+        "value": "کہکشاں",
+        "romanization": "kahkashān"
+      },
+      "uz": {
+        "value": "Galaktika"
+      },
+      "vi": {
+        "value": "Thiên hà"
+      },
+      "zh": {
+        "value": "星系",
+        "romanization": "xīngxì"
+      }
+    },
+    "eclipse": {
+      "with_image": true,
+      "ar": {
+        "value": "كسوف",
+        "romanization": "kusuf"
+      },
+      "az": {
+        "value": "Tutulma"
+      },
+      "be": {
+        "value": "Зацьменне"
+      },
+      "bg": {
+        "value": "Затъмнение",
+        "romanization": "Zatamnenie"
+      },
+      "bn": {
+        "value": "গ্রহণ",
+        "romanization": "grohon"
+      },
+      "ca": {
+        "value": "Eclipsi",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Zatmění"
+      },
+      "da": {
+        "value": "Formørkelse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sonnenfinsternis",
+        "article": "die"
+      },
+      "el": {
+        "value": "Έκλειψη",
+        "article": "η",
+        "romanization": "Ekleipsi"
+      },
+      "en": {
+        "value": "Eclipse"
+      },
+      "es": {
+        "value": "Eclipse",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کسوف",
+        "romanization": "kesuf"
+      },
+      "fi": {
+        "value": "Pimennys"
+      },
+      "fil": {
+        "value": "Eklipse"
+      },
+      "fr": {
+        "value": "Éclipse",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Eiclips"
+      },
+      "ha": {
+        "value": "Husufi"
+      },
+      "he": {
+        "value": "ליקוי חמה",
+        "romanization": "likuy khama"
+      },
+      "hi": {
+        "value": "ग्रहण",
+        "romanization": "grahaṇ"
+      },
+      "hu": {
+        "value": "Napfogyatkozás"
+      },
+      "hr": {
+        "value": "Pomrčina"
+      },
+      "id": {
+        "value": "Gerhana"
+      },
+      "is": {
+        "value": "Myrkvi"
+      },
+      "it": {
+        "value": "Eclissi",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "日食",
+        "hiragana": "にっしょく",
+        "katakana": "ニッショク",
+        "kanji": "日食",
+        "romanization": "nisshoku"
+      },
+      "ko": {
+        "value": "일식",
+        "romanization": "ilsik"
+      },
+      "lt": {
+        "value": "Užtemimas"
+      },
+      "lv": {
+        "value": "Aptumsums"
+      },
+      "mn": {
+        "value": "Хиртэлт",
+        "romanization": "Khirtelt"
+      },
+      "ms": {
+        "value": "Eklips"
+      },
+      "nb": {
+        "value": "Formørkelse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Eclips",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zaćmienie"
+      },
+      "pt-BR": {
+        "value": "Eclipse",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Eclipse",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Eclipsă"
+      },
+      "ru": {
+        "value": "Затмение",
+        "romanization": "Zatmeniye"
+      },
+      "sk": {
+        "value": "Zatmenie"
+      },
+      "sl": {
+        "value": "Mrk"
+      },
+      "sq": {
+        "value": "Eklips"
+      },
+      "sv": {
+        "value": "Förmörkelse",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kupatwa"
+      },
+      "th": {
+        "value": "คราส",
+        "romanization": "khrat"
+      },
+      "tr": {
+        "value": "Tutulma"
+      },
+      "uk": {
+        "value": "Затемнення",
+        "romanization": "Zatemnennya"
+      },
+      "ur": {
+        "value": "گرہن",
+        "romanization": "girhan"
+      },
+      "uz": {
+        "value": "Tutulish"
+      },
+      "vi": {
+        "value": "Nhật thực"
+      },
+      "zh": {
+        "value": "日食",
+        "romanization": "rìshí"
+      }
+    },
+    "constellation": {
+      "with_image": true,
+      "ar": {
+        "value": "كوكبة",
+        "romanization": "kawkaba"
+      },
+      "az": {
+        "value": "Bürc"
+      },
+      "be": {
+        "value": "Сузор’е"
+      },
+      "bg": {
+        "value": "Съзвездие",
+        "romanization": "Sazvezdie"
+      },
+      "bn": {
+        "value": "নক্ষত্রপুঞ্জ",
+        "romanization": "nokkhotropunjo"
+      },
+      "ca": {
+        "value": "Constel·lació",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Souhvězdí"
+      },
+      "da": {
+        "value": "Stjernebillede",
+        "article": "et"
+      },
+      "de": {
+        "value": "Sternbild",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αστερισμός",
+        "article": "ο",
+        "romanization": "Asterismos"
+      },
+      "en": {
+        "value": "Constellation"
+      },
+      "es": {
+        "value": "Constelación",
+        "article": "la"
+      },
+      "fa": {
+        "value": "صورت فلکی",
+        "romanization": "surat-e falaki"
+      },
+      "fi": {
+        "value": "Tähdistö"
+      },
+      "fil": {
+        "value": "Konstelasyon"
+      },
+      "fr": {
+        "value": "Constellation",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Réaltbhuíon"
+      },
+      "ha": {
+        "value": "Taurari"
+      },
+      "he": {
+        "value": "קבוצת כוכבים",
+        "romanization": "kvutsat kokhavim"
+      },
+      "hi": {
+        "value": "तारामंडल",
+        "romanization": "tārāmanḍal"
+      },
+      "hu": {
+        "value": "Csillagkép"
+      },
+      "hr": {
+        "value": "Sazviježđe"
+      },
+      "id": {
+        "value": "Rasi bintang"
+      },
+      "is": {
+        "value": "Stjörnumerki"
+      },
+      "it": {
+        "value": "Costellazione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "星座",
+        "hiragana": "せいざ",
+        "katakana": "セイザ",
+        "kanji": "星座",
+        "romanization": "seiza"
+      },
+      "ko": {
+        "value": "별자리",
+        "romanization": "byeoljari"
+      },
+      "lt": {
+        "value": "Žvaigždynas"
+      },
+      "lv": {
+        "value": "Zvaigznājs"
+      },
+      "mn": {
+        "value": "Оддын орд",
+        "romanization": "Oddyn ord"
+      },
+      "ms": {
+        "value": "Buruj"
+      },
+      "nb": {
+        "value": "Konstellasjon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Sterrenbeeld",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Konstelacja"
+      },
+      "pt-BR": {
+        "value": "Constelação",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Constelação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Constelație"
+      },
+      "ru": {
+        "value": "Созвездие",
+        "romanization": "Sozvezdiye"
+      },
+      "sk": {
+        "value": "Súhvezdie"
+      },
+      "sl": {
+        "value": "Ozvezdje"
+      },
+      "sq": {
+        "value": "Yjësi"
+      },
+      "sv": {
+        "value": "Stjärnbild",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kundi la nyota"
+      },
+      "th": {
+        "value": "กลุ่มดาว",
+        "romanization": "klum dao"
+      },
+      "tr": {
+        "value": "Takımyıldız"
+      },
+      "uk": {
+        "value": "Сузір’я",
+        "romanization": "Suzirya"
+      },
+      "ur": {
+        "value": "ستاروں کا جھرمٹ",
+        "romanization": "sitāron kā jhurmaṭ"
+      },
+      "uz": {
+        "value": "Yulduz turkumi"
+      },
+      "vi": {
+        "value": "Chòm sao"
+      },
+      "zh": {
+        "value": "星座",
+        "romanization": "xīngzuò"
+      }
+    },
+    "comet": {
+      "ar": {
+        "value": "مذنب",
+        "romanization": "mudhannab"
+      },
+      "az": {
+        "value": "Kometa"
+      },
+      "be": {
+        "value": "Камета"
+      },
+      "bg": {
+        "value": "Комета",
+        "romanization": "Kometa"
+      },
+      "bn": {
+        "value": "ধূমকেতু",
+        "romanization": "dhumketu"
+      },
+      "ca": {
+        "value": "Cometa",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kometa"
+      },
+      "da": {
+        "value": "Komet",
+        "article": "en"
+      },
+      "de": {
+        "value": "Komet",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κομήτης",
+        "article": "ο",
+        "romanization": "Komitis"
+      },
+      "en": {
+        "value": "Comet"
+      },
+      "es": {
+        "value": "Cometa",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ستاره دنباله‌دار",
+        "romanization": "setareh donbaleh-dar"
+      },
+      "fi": {
+        "value": "Komeetta"
+      },
+      "fil": {
+        "value": "Kometa"
+      },
+      "fr": {
+        "value": "Comète",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cóiméad"
+      },
+      "ha": {
+        "value": "Tauraro mai wutsiya"
+      },
+      "he": {
+        "value": "שביט",
+        "romanization": "shavit"
+      },
+      "hi": {
+        "value": "धूमकेतु",
+        "romanization": "dhūmketu"
+      },
+      "hu": {
+        "value": "Üstökös"
+      },
+      "hr": {
+        "value": "Komet"
+      },
+      "id": {
+        "value": "Komet"
+      },
+      "is": {
+        "value": "Halastjarna"
+      },
+      "it": {
+        "value": "Cometa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "彗星",
+        "hiragana": "すいせい",
+        "katakana": "スイセイ",
+        "kanji": "彗星",
+        "romanization": "suisei"
+      },
+      "ko": {
+        "value": "혜성",
+        "romanization": "hyeseong"
+      },
+      "lt": {
+        "value": "Kometa"
+      },
+      "lv": {
+        "value": "Komēta"
+      },
+      "mn": {
+        "value": "Сүүлт од",
+        "romanization": "Süült od"
+      },
+      "ms": {
+        "value": "Komet"
+      },
+      "nb": {
+        "value": "Komet",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Komeet",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kometa"
+      },
+      "pt-BR": {
+        "value": "Cometa",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cometa",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cometă"
+      },
+      "ru": {
+        "value": "Комета",
+        "romanization": "Kometa"
+      },
+      "sk": {
+        "value": "Kométa"
+      },
+      "sl": {
+        "value": "Komet"
+      },
+      "sq": {
+        "value": "Kometë"
+      },
+      "sv": {
+        "value": "Komet",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Nyota ya mkia"
+      },
+      "th": {
+        "value": "ดาวหาง",
+        "romanization": "dao hang"
+      },
+      "tr": {
+        "value": "Kuyruklu yıldız"
+      },
+      "uk": {
+        "value": "Комета",
+        "romanization": "Kometa"
+      },
+      "ur": {
+        "value": "دمدار ستارہ",
+        "romanization": "dumdār sitārā"
+      },
+      "uz": {
+        "value": "Kometa"
+      },
+      "vi": {
+        "value": "Sao chổi"
+      },
+      "zh": {
+        "value": "彗星",
+        "romanization": "huìxīng"
+      }
+    },
+    "meteor": {
+      "ar": {
+        "value": "نيزك",
+        "romanization": "nayzak"
+      },
+      "az": {
+        "value": "Meteor"
+      },
+      "be": {
+        "value": "Метэор"
+      },
+      "bg": {
+        "value": "Метеор",
+        "romanization": "Meteor"
+      },
+      "bn": {
+        "value": "উল্কা",
+        "romanization": "ulka"
+      },
+      "ca": {
+        "value": "Meteorit",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Meteor"
+      },
+      "da": {
+        "value": "Meteor",
+        "article": "en"
+      },
+      "de": {
+        "value": "Meteor",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μετέωρο",
+        "article": "το",
+        "romanization": "Meteoro"
+      },
+      "en": {
+        "value": "Meteor"
+      },
+      "es": {
+        "value": "Meteoro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شهاب",
+        "romanization": "shahab"
+      },
+      "fi": {
+        "value": "Meteori"
+      },
+      "fil": {
+        "value": "Bulalakaw"
+      },
+      "fr": {
+        "value": "Météore",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Dreige"
+      },
+      "ha": {
+        "value": "Tauraro mai faɗuwa"
+      },
+      "he": {
+        "value": "מטאור",
+        "romanization": "mete'or"
+      },
+      "hi": {
+        "value": "उल्का",
+        "romanization": "ulkā"
+      },
+      "hu": {
+        "value": "Meteor"
+      },
+      "hr": {
+        "value": "Meteor"
+      },
+      "id": {
+        "value": "Meteor"
+      },
+      "is": {
+        "value": "Stjörnuhrap"
+      },
+      "it": {
+        "value": "Meteora",
+        "article": "la"
+      },
+      "ja": {
+        "value": "流星",
+        "hiragana": "りゅうせい",
+        "katakana": "リュウセイ",
+        "kanji": "流星",
+        "romanization": "ryūsei"
+      },
+      "ko": {
+        "value": "유성",
+        "romanization": "yuseong"
+      },
+      "lt": {
+        "value": "Meteoras"
+      },
+      "lv": {
+        "value": "Meteors"
+      },
+      "mn": {
+        "value": "Солир",
+        "romanization": "Solir"
+      },
+      "ms": {
+        "value": "Meteor"
+      },
+      "nb": {
+        "value": "Meteor",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Meteoor",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Meteor"
+      },
+      "pt-BR": {
+        "value": "Meteoro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Meteoro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Meteor"
+      },
+      "ru": {
+        "value": "Метеор",
+        "romanization": "Meteor"
+      },
+      "sk": {
+        "value": "Meteor"
+      },
+      "sl": {
+        "value": "Meteor"
+      },
+      "sq": {
+        "value": "Meteor"
+      },
+      "sv": {
+        "value": "Meteor",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kimondo"
+      },
+      "th": {
+        "value": "สะเก็ดดาว",
+        "romanization": "saket dao"
+      },
+      "tr": {
+        "value": "Göktaşı"
+      },
+      "uk": {
+        "value": "Метеор",
+        "romanization": "Meteor"
+      },
+      "ur": {
+        "value": "شہاب ثاقب",
+        "romanization": "shahāb-e-sāqib"
+      },
+      "uz": {
+        "value": "Meteor"
+      },
+      "vi": {
+        "value": "Sao băng"
+      },
+      "zh": {
+        "value": "流星",
+        "romanization": "liúxīng"
+      }
+    },
+    "asteroid": {
+      "ar": {
+        "value": "كويكب",
+        "romanization": "kuwaykib"
+      },
+      "az": {
+        "value": "Asteroid"
+      },
+      "be": {
+        "value": "Астэроід"
+      },
+      "bg": {
+        "value": "Астероид",
+        "romanization": "Asteroid"
+      },
+      "bn": {
+        "value": "গ্রহাণু",
+        "romanization": "grohanu"
+      },
+      "ca": {
+        "value": "Asteroide",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Asteroid"
+      },
+      "da": {
+        "value": "Asteroide",
+        "article": "en"
+      },
+      "de": {
+        "value": "Asteroid",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αστεροειδής",
+        "article": "ο",
+        "romanization": "Asteroeidis"
+      },
+      "en": {
+        "value": "Asteroid"
+      },
+      "es": {
+        "value": "Asteroide",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سیارک",
+        "romanization": "sayarak"
+      },
+      "fi": {
+        "value": "Asteroidi"
+      },
+      "fil": {
+        "value": "Asteroid"
+      },
+      "fr": {
+        "value": "Astéroïde",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Astaróideach"
+      },
+      "ha": {
+        "value": "Dutsen sararin samaniya"
+      },
+      "he": {
+        "value": "אסטרואיד",
+        "romanization": "asteroid"
+      },
+      "hi": {
+        "value": "क्षुद्रग्रह",
+        "romanization": "kshudragrah"
+      },
+      "hu": {
+        "value": "Aszteroida"
+      },
+      "hr": {
+        "value": "Asteroid"
+      },
+      "id": {
+        "value": "Asteroid"
+      },
+      "is": {
+        "value": "Smástirni"
+      },
+      "it": {
+        "value": "Asteroide",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "小惑星",
+        "hiragana": "しょうわくせい",
+        "katakana": "ショウワクセイ",
+        "kanji": "小惑星",
+        "romanization": "shōwakusei"
+      },
+      "ko": {
+        "value": "소행성",
+        "romanization": "sohaengseong"
+      },
+      "lt": {
+        "value": "Asteroidas"
+      },
+      "lv": {
+        "value": "Asteroīds"
+      },
+      "mn": {
+        "value": "Астероид",
+        "romanization": "Asteroid"
+      },
+      "ms": {
+        "value": "Asteroid"
+      },
+      "nb": {
+        "value": "Asteroide",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Asteroïde",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Asteroida"
+      },
+      "pt-BR": {
+        "value": "Asteroide",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Asteroide",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Asteroid"
+      },
+      "ru": {
+        "value": "Астероид",
+        "romanization": "Asteroid"
+      },
+      "sk": {
+        "value": "Asteroid"
+      },
+      "sl": {
+        "value": "Asteroid"
+      },
+      "sq": {
+        "value": "Asteroid"
+      },
+      "sv": {
+        "value": "Asteroid",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Asteroidi"
+      },
+      "th": {
+        "value": "ดาวเคราะห์น้อย",
+        "romanization": "dao khro noi"
+      },
+      "tr": {
+        "value": "Asteroit"
+      },
+      "uk": {
+        "value": "Астероїд",
+        "romanization": "Asteroyid"
+      },
+      "ur": {
+        "value": "سیارچہ",
+        "romanization": "sayyāracha"
+      },
+      "uz": {
+        "value": "Asteroid"
+      },
+      "vi": {
+        "value": "Tiểu hành tinh"
+      },
+      "zh": {
+        "value": "小行星",
+        "romanization": "xiǎoxíngxīng"
+      }
+    },
+    "satellite": {
+      "ar": {
+        "value": "قمر اصطناعي",
+        "romanization": "qamar istina'i"
+      },
+      "az": {
+        "value": "Peyk"
+      },
+      "be": {
+        "value": "Спадарожнік"
+      },
+      "bg": {
+        "value": "Сателит",
+        "romanization": "Satelit"
+      },
+      "bn": {
+        "value": "উপগ্রহ",
+        "romanization": "upogroho"
+      },
+      "ca": {
+        "value": "Satèl·lit",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Satelit"
+      },
+      "da": {
+        "value": "Satellit",
+        "article": "en"
+      },
+      "de": {
+        "value": "Satellit",
+        "article": "der"
+      },
+      "el": {
+        "value": "Δορυφόρος",
+        "article": "ο",
+        "romanization": "Doryforos"
+      },
+      "en": {
+        "value": "Satellite"
+      },
+      "es": {
+        "value": "Satélite",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ماهواره",
+        "romanization": "mahvareh"
+      },
+      "fi": {
+        "value": "Satelliitti"
+      },
+      "fil": {
+        "value": "Satelayt"
+      },
+      "fr": {
+        "value": "Satellite",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Satailít"
+      },
+      "ha": {
+        "value": "Tauraron dan’adam"
+      },
+      "he": {
+        "value": "לוויין",
+        "romanization": "lavyan"
+      },
+      "hi": {
+        "value": "उपग्रह",
+        "romanization": "upagrah"
+      },
+      "hu": {
+        "value": "Műhold"
+      },
+      "hr": {
+        "value": "Satelit"
+      },
+      "id": {
+        "value": "Satelit"
+      },
+      "is": {
+        "value": "Gervitungl"
+      },
+      "it": {
+        "value": "Satellite",
+        "article": "il"
+      },
+      "ja": {
+        "value": "衛星",
+        "hiragana": "えいせい",
+        "katakana": "エイセイ",
+        "kanji": "衛星",
+        "romanization": "eisei"
+      },
+      "ko": {
+        "value": "위성",
+        "romanization": "wiseong"
+      },
+      "lt": {
+        "value": "Palydovas"
+      },
+      "lv": {
+        "value": "Satelīts"
+      },
+      "mn": {
+        "value": "Хиймэл дагуул",
+        "romanization": "Khiymel daguul"
+      },
+      "ms": {
+        "value": "Satelit"
+      },
+      "nb": {
+        "value": "Satellitt",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Satelliet",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Satelita"
+      },
+      "pt-BR": {
+        "value": "Satélite",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Satélite",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Satelit"
+      },
+      "ru": {
+        "value": "Спутник",
+        "romanization": "Sputnik"
+      },
+      "sk": {
+        "value": "Satelit"
+      },
+      "sl": {
+        "value": "Satelit"
+      },
+      "sq": {
+        "value": "Satelit"
+      },
+      "sv": {
+        "value": "Satellit",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Setilaiti"
+      },
+      "th": {
+        "value": "ดาวเทียม",
+        "romanization": "dao thiam"
+      },
+      "tr": {
+        "value": "Uydu"
+      },
+      "uk": {
+        "value": "Супутник",
+        "romanization": "Suputnyk"
+      },
+      "ur": {
+        "value": "سیٹلائٹ",
+        "romanization": "saiṭlāiṭ"
+      },
+      "uz": {
+        "value": "Sun’iy yo‘ldosh"
+      },
+      "vi": {
+        "value": "Vệ tinh"
+      },
+      "zh": {
+        "value": "卫星",
+        "romanization": "wèixīng"
+      }
+    },
+    "infinite": {
+      "ar": {
+        "value": "لانهائية",
+        "romanization": "la niha'iya"
+      },
+      "az": {
+        "value": "Sonsuz"
+      },
+      "be": {
+        "value": "Бясконцае"
+      },
+      "bg": {
+        "value": "Безкрайност",
+        "romanization": "Bezkraynost"
+      },
+      "bn": {
+        "value": "অসীম",
+        "romanization": "osim"
+      },
+      "ca": {
+        "value": "Infinit",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Nekonečno"
+      },
+      "da": {
+        "value": "Uendelig"
+      },
+      "de": {
+        "value": "Unendlichkeit",
+        "article": "die"
+      },
+      "el": {
+        "value": "Άπειρο",
+        "article": "το",
+        "romanization": "Apeiro"
+      },
+      "en": {
+        "value": "Infinity"
+      },
+      "es": {
+        "value": "Infinito",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بی‌نهایت",
+        "romanization": "bi-nahayat"
+      },
+      "fi": {
+        "value": "Äärettömyys"
+      },
+      "fil": {
+        "value": "Walang hanggan"
+      },
+      "fr": {
+        "value": "Infini",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Éigríochta"
+      },
+      "ha": {
+        "value": "Maras iyaka"
+      },
+      "he": {
+        "value": "אינסופי",
+        "romanization": "einsofi"
+      },
+      "hi": {
+        "value": "अनन्त",
+        "romanization": "anant"
+      },
+      "hu": {
+        "value": "Végtelen"
+      },
+      "hr": {
+        "value": "Beskonačnost"
+      },
+      "id": {
+        "value": "Tak terhingga"
+      },
+      "is": {
+        "value": "Óendanleiki"
+      },
+      "it": {
+        "value": "Infinito",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "無限",
+        "hiragana": "むげん",
+        "katakana": "ムゲン",
+        "kanji": "無限",
+        "romanization": "mugen"
+      },
+      "ko": {
+        "value": "무한",
+        "romanization": "muhan"
+      },
+      "lt": {
+        "value": "Begalybė"
+      },
+      "lv": {
+        "value": "Bezgalība"
+      },
+      "mn": {
+        "value": "Хязгааргүй",
+        "romanization": "Khyazgaargüy"
+      },
+      "ms": {
+        "value": "Tidak terhingga"
+      },
+      "nb": {
+        "value": "Uendelighet",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Oneindigheid",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Nieskończoność"
+      },
+      "pt-BR": {
+        "value": "Infinito",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Infinito",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Infinit"
+      },
+      "ru": {
+        "value": "Бесконечность",
+        "romanization": "Beskonechnost"
+      },
+      "sk": {
+        "value": "Nekonečno"
+      },
+      "sl": {
+        "value": "Neskončnost"
+      },
+      "sq": {
+        "value": "Pafundësi"
+      },
+      "sv": {
+        "value": "Oändlig"
+      },
+      "sw": {
+        "value": "Bila kikomo"
+      },
+      "th": {
+        "value": "อนันต์",
+        "romanization": "anan"
+      },
+      "tr": {
+        "value": "Sonsuzluk"
+      },
+      "uk": {
+        "value": "Нескінченність",
+        "romanization": "Neskinchennist"
+      },
+      "ur": {
+        "value": "لامحدود",
+        "romanization": "lāmahdūd"
+      },
+      "uz": {
+        "value": "Cheksiz"
+      },
+      "vi": {
+        "value": "Vô hạn"
+      },
+      "zh": {
+        "value": "无穷",
+        "romanization": "wúqióng"
+      }
+    }
+  }
+}

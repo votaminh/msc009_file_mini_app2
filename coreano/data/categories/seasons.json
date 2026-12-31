@@ -1,0 +1,1276 @@
+{
+  "default": {
+    "spring": {
+      "with_image": true,
+      "ar": {
+        "value": "ربيع",
+        "romanization": "rabi'"
+      },
+      "az": {
+        "value": "Yaz"
+      },
+      "be": {
+        "value": "Вясна"
+      },
+      "bg": {
+        "value": "Пролет",
+        "romanization": "Prolet"
+      },
+      "bn": {
+        "value": "বসন্ত",
+        "romanization": "bosonto"
+      },
+      "ca": {
+        "value": "Primavera",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Jaro"
+      },
+      "da": {
+        "value": "Forår",
+        "article": "et"
+      },
+      "de": {
+        "value": "Frühling",
+        "article": "der"
+      },
+      "el": {
+        "value": "Άνοιξη",
+        "article": "η",
+        "romanization": "Anoixi"
+      },
+      "en": {
+        "value": "Spring"
+      },
+      "es": {
+        "value": "Primavera",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بهار",
+        "romanization": "bahar"
+      },
+      "fi": {
+        "value": "Kevät"
+      },
+      "fil": {
+        "value": "Tagsibol"
+      },
+      "fr": {
+        "value": "Printemps",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Earrach"
+      },
+      "ha": {
+        "value": "Bazara"
+      },
+      "he": {
+        "value": "אביב",
+        "romanization": "aviv"
+      },
+      "hi": {
+        "value": "वसंत",
+        "romanization": "vasant"
+      },
+      "hu": {
+        "value": "Tavasz"
+      },
+      "hr": {
+        "value": "Proljeće"
+      },
+      "id": {
+        "value": "Musim semi"
+      },
+      "is": {
+        "value": "Vor"
+      },
+      "it": {
+        "value": "Primavera",
+        "article": "la"
+      },
+      "ja": {
+        "value": "春",
+        "hiragana": "はる",
+        "katakana": "ハル",
+        "kanji": "春",
+        "romanization": "haru"
+      },
+      "ko": {
+        "value": "봄",
+        "romanization": "bom"
+      },
+      "lt": {
+        "value": "Pavasaris"
+      },
+      "lv": {
+        "value": "Pavasaris"
+      },
+      "mn": {
+        "value": "Хавар",
+        "romanization": "Khavar"
+      },
+      "ms": {
+        "value": "Musim bunga"
+      },
+      "nb": {
+        "value": "Vår",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Lente",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wiosna"
+      },
+      "pt-BR": {
+        "value": "Primavera",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Primavera",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Primăvară"
+      },
+      "ru": {
+        "value": "Весна",
+        "romanization": "Vesna"
+      },
+      "sk": {
+        "value": "Jar"
+      },
+      "sl": {
+        "value": "Pomlad"
+      },
+      "sq": {
+        "value": "Pranverë"
+      },
+      "sv": {
+        "value": "Vår",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Majira ya kuchipua"
+      },
+      "th": {
+        "value": "ฤดูใบไม้ผลิ",
+        "romanization": "ruedu baimai phli"
+      },
+      "tr": {
+        "value": "İlkbahar"
+      },
+      "uk": {
+        "value": "Весна",
+        "romanization": "Vesna"
+      },
+      "ur": {
+        "value": "بہار",
+        "romanization": "bahār"
+      },
+      "uz": {
+        "value": "Bahor"
+      },
+      "vi": {
+        "value": "Mùa xuân"
+      },
+      "zh": {
+        "value": "春天",
+        "romanization": "chūntiān"
+      }
+    },
+    "summer": {
+      "with_image": true,
+      "ar": {
+        "value": "صيف",
+        "romanization": "sayf"
+      },
+      "az": {
+        "value": "Yay"
+      },
+      "be": {
+        "value": "Лета"
+      },
+      "bg": {
+        "value": "Лято",
+        "romanization": "Lyato"
+      },
+      "bn": {
+        "value": "গ্রীষ্ম",
+        "romanization": "grishmo"
+      },
+      "ca": {
+        "value": "Estiu",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Léto"
+      },
+      "da": {
+        "value": "Sommer",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sommer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Καλοκαίρι",
+        "article": "το",
+        "romanization": "Kalokairi"
+      },
+      "en": {
+        "value": "Summer"
+      },
+      "es": {
+        "value": "Verano",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تابستان",
+        "romanization": "tabestan"
+      },
+      "fi": {
+        "value": "Kesä"
+      },
+      "fil": {
+        "value": "Tag-init"
+      },
+      "fr": {
+        "value": "Été",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Samhradh"
+      },
+      "ha": {
+        "value": "Rani"
+      },
+      "he": {
+        "value": "קיץ",
+        "romanization": "kayits"
+      },
+      "hi": {
+        "value": "गर्मी",
+        "romanization": "garmī"
+      },
+      "hu": {
+        "value": "Nyár"
+      },
+      "hr": {
+        "value": "Ljeto"
+      },
+      "id": {
+        "value": "Musim panas"
+      },
+      "is": {
+        "value": "Sumar"
+      },
+      "it": {
+        "value": "Estate",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "夏",
+        "hiragana": "なつ",
+        "katakana": "ナツ",
+        "kanji": "夏",
+        "romanization": "natsu"
+      },
+      "ko": {
+        "value": "여름",
+        "romanization": "yeoreum"
+      },
+      "lt": {
+        "value": "Vasara"
+      },
+      "lv": {
+        "value": "Vasara"
+      },
+      "mn": {
+        "value": "Зун",
+        "romanization": "Zun"
+      },
+      "ms": {
+        "value": "Musim panas"
+      },
+      "nb": {
+        "value": "Sommer",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Zomer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lato"
+      },
+      "pt-BR": {
+        "value": "Verão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Verão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Vară"
+      },
+      "ru": {
+        "value": "Лето",
+        "romanization": "Leto"
+      },
+      "sk": {
+        "value": "Leto"
+      },
+      "sl": {
+        "value": "Poletje"
+      },
+      "sq": {
+        "value": "Verë"
+      },
+      "sv": {
+        "value": "Sommar",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Majira ya joto"
+      },
+      "th": {
+        "value": "ฤดูร้อน",
+        "romanization": "ruedu ron"
+      },
+      "tr": {
+        "value": "Yaz"
+      },
+      "uk": {
+        "value": "Літо",
+        "romanization": "Lito"
+      },
+      "ur": {
+        "value": "گرما",
+        "romanization": "garmā"
+      },
+      "uz": {
+        "value": "Yoz"
+      },
+      "vi": {
+        "value": "Mùa hè"
+      },
+      "zh": {
+        "value": "夏天",
+        "romanization": "xiàtiān"
+      }
+    },
+    "fall": {
+      "with_image": true,
+      "ar": {
+        "value": "خريف",
+        "romanization": "kharif"
+      },
+      "az": {
+        "value": "Payız"
+      },
+      "be": {
+        "value": "Восень"
+      },
+      "bg": {
+        "value": "Есен",
+        "romanization": "Esen"
+      },
+      "bn": {
+        "value": "শরৎ",
+        "romanization": "shorot"
+      },
+      "ca": {
+        "value": "Tardor",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Podzim"
+      },
+      "da": {
+        "value": "Efterår",
+        "article": "et"
+      },
+      "de": {
+        "value": "Herbst",
+        "article": "der"
+      },
+      "el": {
+        "value": "Φθινόπωρο",
+        "article": "το",
+        "romanization": "Fthinoporo"
+      },
+      "en": {
+        "value": "Fall"
+      },
+      "es": {
+        "value": "Otoño",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پاییز",
+        "romanization": "payiz"
+      },
+      "fi": {
+        "value": "Syksy"
+      },
+      "fil": {
+        "value": "Taglagas"
+      },
+      "fr": {
+        "value": "Automne",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Fómhar"
+      },
+      "ha": {
+        "value": "Kaka"
+      },
+      "he": {
+        "value": "סתיו",
+        "romanization": "stav"
+      },
+      "hi": {
+        "value": "शरद",
+        "romanization": "sharad"
+      },
+      "hu": {
+        "value": "Ősz"
+      },
+      "hr": {
+        "value": "Jesen"
+      },
+      "id": {
+        "value": "Musim gugur"
+      },
+      "is": {
+        "value": "Haust"
+      },
+      "it": {
+        "value": "Autunno",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "秋",
+        "hiragana": "あき",
+        "katakana": "アキ",
+        "kanji": "秋",
+        "romanization": "aki"
+      },
+      "ko": {
+        "value": "가을",
+        "romanization": "gaeul"
+      },
+      "lt": {
+        "value": "Ruduo"
+      },
+      "lv": {
+        "value": "Rudens"
+      },
+      "mn": {
+        "value": "Намар",
+        "romanization": "Namar"
+      },
+      "ms": {
+        "value": "Musim luruh"
+      },
+      "nb": {
+        "value": "Høst",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Herfst",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Jesień"
+      },
+      "pt-BR": {
+        "value": "Outono",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Outono",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Toamnă"
+      },
+      "ru": {
+        "value": "Осень",
+        "romanization": "Osen"
+      },
+      "sk": {
+        "value": "Jeseň"
+      },
+      "sl": {
+        "value": "Jesen"
+      },
+      "sq": {
+        "value": "Vjeshtë"
+      },
+      "sv": {
+        "value": "Höst",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Majira ya kupukutika kwa majani"
+      },
+      "th": {
+        "value": "ฤดูใบไม้ร่วง",
+        "romanization": "ruedu baimai ruang"
+      },
+      "tr": {
+        "value": "Sonbahar"
+      },
+      "uk": {
+        "value": "Осінь",
+        "romanization": "Osin"
+      },
+      "ur": {
+        "value": "خزاں",
+        "romanization": "khizān"
+      },
+      "uz": {
+        "value": "Kuz"
+      },
+      "vi": {
+        "value": "Mùa thu"
+      },
+      "zh": {
+        "value": "秋季",
+        "romanization": "qiūjì"
+      }
+    },
+    "winter": {
+      "with_image": true,
+      "ar": {
+        "value": "شتاء",
+        "romanization": "shita'"
+      },
+      "az": {
+        "value": "Qış"
+      },
+      "be": {
+        "value": "Зіма"
+      },
+      "bg": {
+        "value": "Зима",
+        "romanization": "Zima"
+      },
+      "bn": {
+        "value": "শীত",
+        "romanization": "shit"
+      },
+      "ca": {
+        "value": "Hivern",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Zima"
+      },
+      "da": {
+        "value": "Vinter",
+        "article": "en"
+      },
+      "de": {
+        "value": "Winter",
+        "article": "der"
+      },
+      "el": {
+        "value": "Χειμώνας",
+        "article": "ο",
+        "romanization": "Cheimonas"
+      },
+      "en": {
+        "value": "Winter"
+      },
+      "es": {
+        "value": "Invierno",
+        "article": "el"
+      },
+      "fa": {
+        "value": "زمستان",
+        "romanization": "zemestan"
+      },
+      "fi": {
+        "value": "Talvi"
+      },
+      "fil": {
+        "value": "Taglamig"
+      },
+      "fr": {
+        "value": "Hiver",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Geimhreadh"
+      },
+      "ha": {
+        "value": "Hunturu"
+      },
+      "he": {
+        "value": "חורף",
+        "romanization": "khoref"
+      },
+      "hi": {
+        "value": "सर्दी",
+        "romanization": "sardī"
+      },
+      "hu": {
+        "value": "Tél"
+      },
+      "hr": {
+        "value": "Zima"
+      },
+      "id": {
+        "value": "Musim dingin"
+      },
+      "is": {
+        "value": "Vetur"
+      },
+      "it": {
+        "value": "Inverno",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "冬",
+        "hiragana": "ふゆ",
+        "katakana": "フユ",
+        "kanji": "冬",
+        "romanization": "fuyu"
+      },
+      "ko": {
+        "value": "겨울",
+        "romanization": "gyeoul"
+      },
+      "lt": {
+        "value": "Žiema"
+      },
+      "lv": {
+        "value": "Ziema"
+      },
+      "mn": {
+        "value": "Өвөл",
+        "romanization": "Övöl"
+      },
+      "ms": {
+        "value": "Musim sejuk"
+      },
+      "nb": {
+        "value": "Vinter",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Winter",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zima"
+      },
+      "pt-BR": {
+        "value": "Inverno",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Inverno",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Iarnă"
+      },
+      "ru": {
+        "value": "Зима",
+        "romanization": "Zima"
+      },
+      "sk": {
+        "value": "Zima"
+      },
+      "sl": {
+        "value": "Zima"
+      },
+      "sq": {
+        "value": "Dimër"
+      },
+      "sv": {
+        "value": "Vinter",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Majira ya baridi"
+      },
+      "th": {
+        "value": "ฤดูหนาว",
+        "romanization": "ruedu nao"
+      },
+      "tr": {
+        "value": "Kış"
+      },
+      "uk": {
+        "value": "Зима",
+        "romanization": "Zyma"
+      },
+      "ur": {
+        "value": "سرما",
+        "romanization": "sarmā"
+      },
+      "uz": {
+        "value": "Qish"
+      },
+      "vi": {
+        "value": "Mùa đông"
+      },
+      "zh": {
+        "value": "冬天",
+        "romanization": "dōngtiān"
+      }
+    },
+    "high_season": {
+      "ar": {
+        "value": "ذروة الموسم",
+        "romanization": "dhurwat al-mawsim"
+      },
+      "az": {
+        "value": "Yüksək mövsüm"
+      },
+      "be": {
+        "value": "Высокі сезон"
+      },
+      "bg": {
+        "value": "Висок сезон",
+        "romanization": "Visok sezon"
+      },
+      "bn": {
+        "value": "ভরা মৌসুম",
+        "romanization": "bhora mousum"
+      },
+      "ca": {
+        "value": "Temporada alta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Hlavní sezóna"
+      },
+      "da": {
+        "value": "Højsæson",
+        "article": "en"
+      },
+      "de": {
+        "value": "Hochsaison",
+        "article": "die"
+      },
+      "el": {
+        "value": "Υψηλή σεζόν",
+        "article": "η",
+        "romanization": "Ypsili sezon"
+      },
+      "en": {
+        "value": "High season"
+      },
+      "es": {
+        "value": "Temporada alta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فصل پیک",
+        "romanization": "fasl-e pik"
+      },
+      "fi": {
+        "value": "Huippusesonki"
+      },
+      "fil": {
+        "value": "Peak season"
+      },
+      "fr": {
+        "value": "Haute saison",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Ardshéasúr"
+      },
+      "ha": {
+        "value": "Lokacin yawan bukata"
+      },
+      "he": {
+        "value": "עונת השיא",
+        "romanization": "onat hasi"
+      },
+      "hi": {
+        "value": "हाई सीज़न",
+        "romanization": "hāī sīzan"
+      },
+      "hu": {
+        "value": "Főszezon"
+      },
+      "hr": {
+        "value": "Visoka sezona"
+      },
+      "id": {
+        "value": "Musim ramai"
+      },
+      "is": {
+        "value": "Háannatími"
+      },
+      "it": {
+        "value": "Alta stagione",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ハイシーズン",
+        "hiragana": "はいしーずん",
+        "katakana": "ハイシーズン",
+        "romanization": "haishīzun"
+      },
+      "ko": {
+        "value": "성수기",
+        "romanization": "seongsugi"
+      },
+      "lt": {
+        "value": "Aukštasis sezonas"
+      },
+      "lv": {
+        "value": "Augstā sezona"
+      },
+      "mn": {
+        "value": "Оргил үе",
+        "romanization": "Orgil üye"
+      },
+      "ms": {
+        "value": "Musim puncak"
+      },
+      "nb": {
+        "value": "Høysesong",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Hoogseizoen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Wysoki sezon"
+      },
+      "pt-BR": {
+        "value": "Alta temporada",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Época alta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sezon de vârf"
+      },
+      "ru": {
+        "value": "Высокий сезон",
+        "romanization": "Vysokiy sezon"
+      },
+      "sk": {
+        "value": "Hlavná sezóna"
+      },
+      "sl": {
+        "value": "Visoka sezona"
+      },
+      "sq": {
+        "value": "Sezoni i lartë"
+      },
+      "sv": {
+        "value": "Högsäsong"
+      },
+      "sw": {
+        "value": "Msimu wa juu"
+      },
+      "th": {
+        "value": "ฤดูท่องเที่ยวสูง",
+        "romanization": "ruedu thong thiao sung"
+      },
+      "tr": {
+        "value": "Yüksek sezon"
+      },
+      "uk": {
+        "value": "Високий сезон",
+        "romanization": "Vysokyy sezon"
+      },
+      "ur": {
+        "value": "ہائی سیزن",
+        "romanization": "hāī sīzan"
+      },
+      "uz": {
+        "value": "Yuqori mavsum"
+      },
+      "vi": {
+        "value": "Mùa cao điểm"
+      },
+      "zh": {
+        "value": "旺季",
+        "romanization": "wàngjì"
+      }
+    },
+    "low_season": {
+      "ar": {
+        "value": "موسم منخفض",
+        "romanization": "mawsim munkhafid"
+      },
+      "az": {
+        "value": "Aşağı mövsüm"
+      },
+      "be": {
+        "value": "Нізкі сезон"
+      },
+      "bg": {
+        "value": "Нисък сезон",
+        "romanization": "Nisak sezon"
+      },
+      "bn": {
+        "value": "মন্দা মৌসুম",
+        "romanization": "monda mousum"
+      },
+      "ca": {
+        "value": "Temporada baixa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Vedlejší sezóna"
+      },
+      "da": {
+        "value": "Lavsæson",
+        "article": "en"
+      },
+      "de": {
+        "value": "Nebensaison",
+        "article": "die"
+      },
+      "el": {
+        "value": "Χαμηλή σεζόν",
+        "article": "η",
+        "romanization": "Chamili sezon"
+      },
+      "en": {
+        "value": "Low season"
+      },
+      "es": {
+        "value": "Temporada baja",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فصل کم‌رونق",
+        "romanization": "fasl-e kam-ronagh"
+      },
+      "fi": {
+        "value": "Hiljainen sesonki"
+      },
+      "fil": {
+        "value": "Off season"
+      },
+      "fr": {
+        "value": "Basse saison",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Ísealshéasúr"
+      },
+      "ha": {
+        "value": "Lokacin karancin bukata"
+      },
+      "he": {
+        "value": "עונת שפל",
+        "romanization": "onat shefel"
+      },
+      "hi": {
+        "value": "लो सीज़न",
+        "romanization": "lo sīzan"
+      },
+      "hu": {
+        "value": "Holtszezon"
+      },
+      "hr": {
+        "value": "Niska sezona"
+      },
+      "id": {
+        "value": "Musim sepi"
+      },
+      "is": {
+        "value": "Lágannatími"
+      },
+      "it": {
+        "value": "Bassa stagione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "オフシーズン",
+        "hiragana": "おふしーずん",
+        "katakana": "オフシーズン",
+        "romanization": "ofushīzun"
+      },
+      "ko": {
+        "value": "비수기",
+        "romanization": "bisugi"
+      },
+      "lt": {
+        "value": "Žemasis sezonas"
+      },
+      "lv": {
+        "value": "Zemā sezona"
+      },
+      "mn": {
+        "value": "Идэвхгүй үе",
+        "romanization": "Idevkhgüy üye"
+      },
+      "ms": {
+        "value": "Musim luar puncak"
+      },
+      "nb": {
+        "value": "Lavsesong",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Laagseizoen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Niski sezon"
+      },
+      "pt-BR": {
+        "value": "Baixa temporada",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Época baixa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Extrasezon"
+      },
+      "ru": {
+        "value": "Низкий сезон",
+        "romanization": "Nizkiy sezon"
+      },
+      "sk": {
+        "value": "Mimosezóna"
+      },
+      "sl": {
+        "value": "Nizka sezona"
+      },
+      "sq": {
+        "value": "Sezoni i ulët"
+      },
+      "sv": {
+        "value": "Lågsäsong"
+      },
+      "sw": {
+        "value": "Msimu wa chini"
+      },
+      "th": {
+        "value": "ฤดูท่องเที่ยวต่ำ",
+        "romanization": "ruedu thong thiao tam"
+      },
+      "tr": {
+        "value": "Düşük sezon"
+      },
+      "uk": {
+        "value": "Низький сезон",
+        "romanization": "Nyzkyy sezon"
+      },
+      "ur": {
+        "value": "لو سیزن",
+        "romanization": "lo sīzan"
+      },
+      "uz": {
+        "value": "Past mavsum"
+      },
+      "vi": {
+        "value": "Mùa thấp điểm"
+      },
+      "zh": {
+        "value": "淡季",
+        "romanization": "dànjì"
+      }
+    },
+    "holiday_season": {
+      "ar": {
+        "value": "موسم العطلات",
+        "romanization": "mawsim al-utlat"
+      },
+      "az": {
+        "value": "Tətil mövsümü"
+      },
+      "be": {
+        "value": "Святочны сезон"
+      },
+      "bg": {
+        "value": "Празничен сезон",
+        "romanization": "Praznichen sezon"
+      },
+      "bn": {
+        "value": "ছুটির মৌসুম",
+        "romanization": "chhuṭir mousum"
+      },
+      "ca": {
+        "value": "Temporada de vacances",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Sváteční sezóna"
+      },
+      "da": {
+        "value": "Juletiden"
+      },
+      "de": {
+        "value": "Weihnachtszeit",
+        "article": "die"
+      },
+      "el": {
+        "value": "Εορταστική περίοδος",
+        "article": "η",
+        "romanization": "Eortastiki periodos"
+      },
+      "en": {
+        "value": "Holiday season"
+      },
+      "es": {
+        "value": "Navidades",
+        "article": "las",
+        "word_with_article": "Navidades"
+      },
+      "fa": {
+        "value": "فصل تعطیلات",
+        "romanization": "fasl-e ta'tilat"
+      },
+      "fi": {
+        "value": "Joulunaika"
+      },
+      "fil": {
+        "value": "Panahon ng Pasko"
+      },
+      "fr": {
+        "value": "Fêtes de fin d’année",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Séasúr saoire"
+      },
+      "ha": {
+        "value": "Lokacin hutu"
+      },
+      "he": {
+        "value": "עונת החגים",
+        "romanization": "onat hakhagim"
+      },
+      "hi": {
+        "value": "छुट्टियों का मौसम",
+        "romanization": "chhuṭṭiyon kā mausam"
+      },
+      "hu": {
+        "value": "Év végi ünnepek"
+      },
+      "hr": {
+        "value": "Blagdanska sezona"
+      },
+      "id": {
+        "value": "Musim liburan"
+      },
+      "is": {
+        "value": "Hátíðirnar"
+      },
+      "it": {
+        "value": "Periodo delle feste",
+        "article": "il"
+      },
+      "ja": {
+        "value": "年末年始",
+        "hiragana": "ねんまつねんし",
+        "katakana": "ネンマツネンシ",
+        "kanji": "年末年始",
+        "romanization": "nenmatsunenshi"
+      },
+      "ko": {
+        "value": "연말연시",
+        "romanization": "yeonmallyeonsi"
+      },
+      "lt": {
+        "value": "Šventinis laikotarpis"
+      },
+      "lv": {
+        "value": "Svētku sezona"
+      },
+      "mn": {
+        "value": "Баярын улирал",
+        "romanization": "Bayaryn uliral"
+      },
+      "ms": {
+        "value": "Musim cuti"
+      },
+      "nb": {
+        "value": "Julehøytiden"
+      },
+      "nl": {
+        "value": "Feestdagen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Okres świąteczny"
+      },
+      "pt-BR": {
+        "value": "Festas de fim de ano",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Época de férias",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sezonul sărbătorilor"
+      },
+      "ru": {
+        "value": "Праздничный сезон",
+        "romanization": "Prazdnichnyy sezon"
+      },
+      "sk": {
+        "value": "Sviatočné obdobie"
+      },
+      "sl": {
+        "value": "Praznična sezona"
+      },
+      "sq": {
+        "value": "Sezoni i festave"
+      },
+      "sv": {
+        "value": "Jul och nyår"
+      },
+      "sw": {
+        "value": "Msimu wa Likizo"
+      },
+      "th": {
+        "value": "ฤดูวันหยุด",
+        "romanization": "ruedu wan yut"
+      },
+      "tr": {
+        "value": "Yılbaşı dönemi"
+      },
+      "uk": {
+        "value": "Святковий сезон",
+        "romanization": "Svyatkovyy sezon"
+      },
+      "ur": {
+        "value": "چھٹیوں کا موسم",
+        "romanization": "chhuṭṭiyon kā mausam"
+      },
+      "uz": {
+        "value": "Bayram mavsumi"
+      },
+      "vi": {
+        "value": "Mùa lễ hội"
+      },
+      "zh": {
+        "value": "假日季节",
+        "romanization": "jiàrì jìjié"
+      }
+    }
+  }
+}

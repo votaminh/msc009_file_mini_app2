@@ -1,0 +1,2708 @@
+{
+  "default": {
+    "workout": {
+      "ar": {
+        "value": "تمرين",
+        "romanization": "tamrin"
+      },
+      "az": {
+        "value": "Məşq"
+      },
+      "be": {
+        "value": "Трэніроўка"
+      },
+      "bg": {
+        "value": "Тренировка",
+        "romanization": "Trenirovka"
+      },
+      "bn": {
+        "value": "ওয়ার্কআউট",
+        "romanization": "oyarkauṭ"
+      },
+      "ca": {
+        "value": "Entrenament",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Cvičení"
+      },
+      "da": {
+        "value": "Træning"
+      },
+      "de": {
+        "value": "Training",
+        "article": "das"
+      },
+      "el": {
+        "value": "Γυμναστική",
+        "article": "η",
+        "romanization": "Gymnastiki"
+      },
+      "en": {
+        "value": "Workout"
+      },
+      "es": {
+        "value": "Entrenamiento",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تمرین",
+        "romanization": "tamrin"
+      },
+      "fi": {
+        "value": "Treeni"
+      },
+      "fil": {
+        "value": "Ehersisyo"
+      },
+      "fr": {
+        "value": "Entraînement",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Aclaíocht"
+      },
+      "ha": {
+        "value": "Motsa jiki"
+      },
+      "he": {
+        "value": "אימון גופני",
+        "romanization": "imun gufani"
+      },
+      "hi": {
+        "value": "कसरत",
+        "romanization": "kasarat"
+      },
+      "hu": {
+        "value": "Edzés"
+      },
+      "hr": {
+        "value": "Trening"
+      },
+      "id": {
+        "value": "Latihan"
+      },
+      "is": {
+        "value": "Æfing"
+      },
+      "it": {
+        "value": "Allenamento",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "トレーニング",
+        "hiragana": "とれーにんぐ",
+        "katakana": "トレーニング",
+        "romanization": "torēningu"
+      },
+      "ko": {
+        "value": "운동",
+        "romanization": "undong"
+      },
+      "lt": {
+        "value": "Treniruotė"
+      },
+      "lv": {
+        "value": "Treniņš"
+      },
+      "mn": {
+        "value": "Дасгал",
+        "romanization": "Dasgal"
+      },
+      "ms": {
+        "value": "Senaman"
+      },
+      "nb": {
+        "value": "Treningsøkt",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Training",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Trening"
+      },
+      "pt-BR": {
+        "value": "Treino",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Treino",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Antrenament"
+      },
+      "ru": {
+        "value": "Тренировка",
+        "romanization": "Trenirovka"
+      },
+      "sk": {
+        "value": "Tréning"
+      },
+      "sl": {
+        "value": "Trening"
+      },
+      "sq": {
+        "value": "Stërvitje"
+      },
+      "sv": {
+        "value": "Träningspass",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mazoezi"
+      },
+      "th": {
+        "value": "ออกกำลังกาย",
+        "romanization": "ok kamlang kai"
+      },
+      "tr": {
+        "value": "İdman"
+      },
+      "uk": {
+        "value": "Тренування",
+        "romanization": "Trenuvannya"
+      },
+      "ur": {
+        "value": "ورک آؤٹ",
+        "romanization": "wark āuṭ"
+      },
+      "uz": {
+        "value": "Mashq"
+      },
+      "vi": {
+        "value": "Buổi tập"
+      },
+      "zh": {
+        "value": "锻炼",
+        "romanization": "duànliàn"
+      }
+    },
+    "push_ups": {
+      "with_image": true,
+      "ar": {
+        "value": "تمرين الضغط",
+        "romanization": "tamrin ad-daght"
+      },
+      "az": {
+        "value": "Təkan qaldırma"
+      },
+      "be": {
+        "value": "Адцісканні"
+      },
+      "bg": {
+        "value": "Лицеви опори",
+        "romanization": "Litsevi opori"
+      },
+      "bn": {
+        "value": "পুশ-আপ",
+        "romanization": "push-ap"
+      },
+      "ca": {
+        "value": "Flexions",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Kliky"
+      },
+      "da": {
+        "value": "Armbøjninger"
+      },
+      "de": {
+        "value": "Liegestütze",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κάμψεις",
+        "article": "οι",
+        "romanization": "Kampseis"
+      },
+      "en": {
+        "value": "Push-ups"
+      },
+      "es": {
+        "value": "Flexiones",
+        "article": "las"
+      },
+      "fa": {
+        "value": "شنای سوئدی",
+        "romanization": "shena-ye suedi"
+      },
+      "fi": {
+        "value": "Punnerrukset"
+      },
+      "fil": {
+        "value": "Push-up"
+      },
+      "fr": {
+        "value": "Pompes",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Brúnna aníos"
+      },
+      "ha": {
+        "value": "Daga jiki"
+      },
+      "he": {
+        "value": "שכיבות סמיכה",
+        "romanization": "shkivot smikha"
+      },
+      "hi": {
+        "value": "पुश अप",
+        "romanization": "push ap"
+      },
+      "hu": {
+        "value": "Fekvőtámasz"
+      },
+      "hr": {
+        "value": "Sklekovi"
+      },
+      "id": {
+        "value": "Push-up"
+      },
+      "is": {
+        "value": "Armbeygjur"
+      },
+      "it": {
+        "value": "Flessioni",
+        "article": "le"
+      },
+      "ja": {
+        "value": "腕立て伏せ",
+        "hiragana": "うでたてふせ",
+        "katakana": "ウデタテフセ",
+        "kanji": "腕立て伏せ",
+        "romanization": "udetatefuse"
+      },
+      "ko": {
+        "value": "팔굽혀펴기",
+        "romanization": "palgupyeopyeogi"
+      },
+      "lt": {
+        "value": "Atsispaudimai"
+      },
+      "lv": {
+        "value": "Atspiešanās"
+      },
+      "mn": {
+        "value": "Суниалт",
+        "romanization": "Sunialt"
+      },
+      "ms": {
+        "value": "Tekan tubi"
+      },
+      "nb": {
+        "value": "Armhevinger"
+      },
+      "nl": {
+        "value": "Push-ups",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pompki"
+      },
+      "pt-BR": {
+        "value": "Flexões",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Flexões",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Flotări"
+      },
+      "ru": {
+        "value": "Отжимания",
+        "romanization": "Otzhimaniya"
+      },
+      "sk": {
+        "value": "Kľuky"
+      },
+      "sl": {
+        "value": "Sklece"
+      },
+      "sq": {
+        "value": "Pompa"
+      },
+      "sv": {
+        "value": "Armhävningar"
+      },
+      "sw": {
+        "value": "Kusukuma mwili"
+      },
+      "th": {
+        "value": "วิดพื้น",
+        "romanization": "wit phuen"
+      },
+      "tr": {
+        "value": "Şınav"
+      },
+      "uk": {
+        "value": "Віджимання",
+        "romanization": "Vidzhymannya"
+      },
+      "ur": {
+        "value": "پش اپس",
+        "romanization": "push aps"
+      },
+      "uz": {
+        "value": "Otjimaniya"
+      },
+      "vi": {
+        "value": "Hít đất"
+      },
+      "zh": {
+        "value": "俯卧撑",
+        "romanization": "fǔwòchēng"
+      }
+    },
+    "sit_ups": {
+      "with_image": true,
+      "ar": {
+        "value": "تمارين البطن",
+        "romanization": "tamarin al-batn"
+      },
+      "az": {
+        "value": "Qarın məşqi"
+      },
+      "be": {
+        "value": "Пад'ёмы тулава"
+      },
+      "bg": {
+        "value": "Коремни преси",
+        "romanization": "Koremni presi"
+      },
+      "bn": {
+        "value": "সিট-আপ",
+        "romanization": "siṭ-ap"
+      },
+      "ca": {
+        "value": "Abdominals",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Leh-sedy"
+      },
+      "da": {
+        "value": "Mavebøjninger"
+      },
+      "de": {
+        "value": "Sit-ups",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κοιλιακοί",
+        "article": "οι",
+        "romanization": "Koiliakoi"
+      },
+      "en": {
+        "value": "Sit-ups"
+      },
+      "es": {
+        "value": "Abdominales",
+        "article": "los"
+      },
+      "fa": {
+        "value": "دراز و نشست",
+        "romanization": "deraz o neshast"
+      },
+      "fi": {
+        "value": "Vatsarutistukset"
+      },
+      "fil": {
+        "value": "Sit-up"
+      },
+      "fr": {
+        "value": "Abdominaux",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Suíonna aniar"
+      },
+      "ha": {
+        "value": "Tashin ciki"
+      },
+      "he": {
+        "value": "כפיפות בטן",
+        "romanization": "kfifot beten"
+      },
+      "hi": {
+        "value": "सिट-अप",
+        "romanization": "siṭ-ap"
+      },
+      "hu": {
+        "value": "Felülés"
+      },
+      "hr": {
+        "value": "Trbušnjaci"
+      },
+      "id": {
+        "value": "Sit-up"
+      },
+      "is": {
+        "value": "Magabeygjur"
+      },
+      "it": {
+        "value": "Addominali",
+        "article": "gli"
+      },
+      "ja": {
+        "value": "腹筋運動",
+        "hiragana": "ふっきんうんどう",
+        "katakana": "フッキンウンドウ",
+        "kanji": "腹筋運動",
+        "romanization": "fukkin'undō"
+      },
+      "ko": {
+        "value": "윗몸일으키기",
+        "romanization": "winmomnireukigi"
+      },
+      "lt": {
+        "value": "Atsilenkimai"
+      },
+      "lv": {
+        "value": "Preses vingrinājumi"
+      },
+      "mn": {
+        "value": "Гэдэсний дасгал",
+        "romanization": "Gedesniy dasgal"
+      },
+      "ms": {
+        "value": "Bangkit tubi"
+      },
+      "nb": {
+        "value": "Situps"
+      },
+      "nl": {
+        "value": "Sit-ups",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Brzuszki"
+      },
+      "pt-BR": {
+        "value": "Abdominais",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Abdominais",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Abdomene"
+      },
+      "ru": {
+        "value": "Подъём туловища",
+        "romanization": "Podyëm tulovishcha"
+      },
+      "sk": {
+        "value": "Sed-ľahy"
+      },
+      "sl": {
+        "value": "Trebušnjaki"
+      },
+      "sq": {
+        "value": "Ulje-ngritje"
+      },
+      "sv": {
+        "value": "Situps"
+      },
+      "sw": {
+        "value": "Kukunja tumbo"
+      },
+      "th": {
+        "value": "ซิตอัป",
+        "romanization": "sit-ap"
+      },
+      "tr": {
+        "value": "Mekik"
+      },
+      "uk": {
+        "value": "Скручування",
+        "romanization": "Skruchuvannya"
+      },
+      "ur": {
+        "value": "سِٹ اپس",
+        "romanization": "siṭ aps"
+      },
+      "uz": {
+        "value": "Qorin mashqi"
+      },
+      "vi": {
+        "value": "Gập bụng"
+      },
+      "zh": {
+        "value": "仰卧起坐",
+        "romanization": "yǎngwò qǐzuò"
+      }
+    },
+    "squats": {
+      "with_image": true,
+      "ar": {
+        "value": "قرفصاء",
+        "romanization": "qurfusa'"
+      },
+      "az": {
+        "value": "Çömbəlmə"
+      },
+      "be": {
+        "value": "Прысяданні"
+      },
+      "bg": {
+        "value": "Клякания",
+        "romanization": "Klyakaniya"
+      },
+      "bn": {
+        "value": "স্কোয়াট",
+        "romanization": "skoyaṭ"
+      },
+      "ca": {
+        "value": "Esquats",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Dřepy"
+      },
+      "da": {
+        "value": "Knæbøjninger"
+      },
+      "de": {
+        "value": "Kniebeugen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σκουότ",
+        "article": "το",
+        "romanization": "Skouot"
+      },
+      "en": {
+        "value": "Squats"
+      },
+      "es": {
+        "value": "Sentadillas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "اسکوات",
+        "romanization": "eskovat"
+      },
+      "fi": {
+        "value": "Kyykyt"
+      },
+      "fil": {
+        "value": "Squat"
+      },
+      "fr": {
+        "value": "Squats",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Gróigeadh"
+      },
+      "ha": {
+        "value": "Tsuguno"
+      },
+      "he": {
+        "value": "סקוואטים",
+        "romanization": "skvatim"
+      },
+      "hi": {
+        "value": "स्क्वाट",
+        "romanization": "skvāṭ"
+      },
+      "hu": {
+        "value": "Guggolás"
+      },
+      "hr": {
+        "value": "Čučnjevi"
+      },
+      "id": {
+        "value": "Squat"
+      },
+      "is": {
+        "value": "Hnébeygjur"
+      },
+      "it": {
+        "value": "Squat",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "スクワット",
+        "hiragana": "すくわっと",
+        "katakana": "スクワット",
+        "romanization": "sukuwatto"
+      },
+      "ko": {
+        "value": "스쿼트",
+        "romanization": "seukwoteu"
+      },
+      "lt": {
+        "value": "Pritūpimai"
+      },
+      "lv": {
+        "value": "Pietupieni"
+      },
+      "mn": {
+        "value": "Суулт",
+        "romanization": "Suult"
+      },
+      "ms": {
+        "value": "Senaman cangkung"
+      },
+      "nb": {
+        "value": "Knebøy"
+      },
+      "nl": {
+        "value": "Squats",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przysiady"
+      },
+      "pt-BR": {
+        "value": "Agachamentos",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Agachamentos",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Genuflexiuni"
+      },
+      "ru": {
+        "value": "Приседания",
+        "romanization": "Prisedaniya"
+      },
+      "sk": {
+        "value": "Drepy"
+      },
+      "sl": {
+        "value": "Počepi"
+      },
+      "sq": {
+        "value": "Ulenje"
+      },
+      "sv": {
+        "value": "Knäböj"
+      },
+      "sw": {
+        "value": "Kuchuchumaa"
+      },
+      "th": {
+        "value": "สควอต",
+        "romanization": "sakhwot"
+      },
+      "tr": {
+        "value": "Çömelme"
+      },
+      "uk": {
+        "value": "Присідання",
+        "romanization": "Prysidannya"
+      },
+      "ur": {
+        "value": "اسکواٹس",
+        "romanization": "iskwāṭs"
+      },
+      "uz": {
+        "value": "O‘tirib-turish mashqi"
+      },
+      "vi": {
+        "value": "Squat"
+      },
+      "zh": {
+        "value": "深蹲",
+        "romanization": "shēndūn"
+      }
+    },
+    "stretching": {
+      "with_image": true,
+      "ar": {
+        "value": "تمدد",
+        "romanization": "tamaddud"
+      },
+      "az": {
+        "value": "Gərmə"
+      },
+      "be": {
+        "value": "Расцягванне"
+      },
+      "bg": {
+        "value": "Разтягане",
+        "romanization": "Raztyagane"
+      },
+      "bn": {
+        "value": "স্ট্রেচিং",
+        "romanization": "sṭreching"
+      },
+      "ca": {
+        "value": "Estiraments",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Protahování"
+      },
+      "da": {
+        "value": "Udstrækning"
+      },
+      "de": {
+        "value": "Stretching",
+        "article": "das"
+      },
+      "el": {
+        "value": "Διατάσεις",
+        "article": "οι",
+        "romanization": "Diataseis"
+      },
+      "en": {
+        "value": "Stretching"
+      },
+      "es": {
+        "value": "Estiramientos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "حرکات کششی",
+        "romanization": "harekat-e kesheshi"
+      },
+      "fi": {
+        "value": "Venyttely"
+      },
+      "fil": {
+        "value": "Pag-unat"
+      },
+      "fr": {
+        "value": "Étirements",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Síneadh"
+      },
+      "ha": {
+        "value": "Shimfidawa"
+      },
+      "he": {
+        "value": "מתיחות",
+        "romanization": "metikhot"
+      },
+      "hi": {
+        "value": "स्ट्रेचिंग",
+        "romanization": "sṭreching"
+      },
+      "hu": {
+        "value": "Nyújtás"
+      },
+      "hr": {
+        "value": "Istezanje"
+      },
+      "id": {
+        "value": "Peregangan"
+      },
+      "is": {
+        "value": "Teygjur"
+      },
+      "it": {
+        "value": "Stretching",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "ストレッチ",
+        "hiragana": "すとれっち",
+        "katakana": "ストレッチ",
+        "romanization": "sutoretchi"
+      },
+      "ko": {
+        "value": "스트레칭",
+        "romanization": "seuteureching"
+      },
+      "lt": {
+        "value": "Tempimas"
+      },
+      "lv": {
+        "value": "Stiepšanās"
+      },
+      "mn": {
+        "value": "Сунгалт",
+        "romanization": "Sungalt"
+      },
+      "ms": {
+        "value": "Regangan"
+      },
+      "nb": {
+        "value": "Tøying"
+      },
+      "nl": {
+        "value": "Rekken",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Rozciąganie"
+      },
+      "pt-BR": {
+        "value": "Alongamento",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Alongamentos",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Stretching"
+      },
+      "ru": {
+        "value": "Растяжка",
+        "romanization": "Rastyazhka"
+      },
+      "sk": {
+        "value": "Strečing"
+      },
+      "sl": {
+        "value": "Raztezanje"
+      },
+      "sq": {
+        "value": "Shtrirje"
+      },
+      "sv": {
+        "value": "Stretching"
+      },
+      "sw": {
+        "value": "Kunyoosha"
+      },
+      "th": {
+        "value": "การยืดเหยียดกล้ามเนื้อ",
+        "romanization": "kan yuet yiat klam nuea"
+      },
+      "tr": {
+        "value": "Esneme"
+      },
+      "uk": {
+        "value": "Розтягування",
+        "romanization": "Roztyahuvannya"
+      },
+      "ur": {
+        "value": "اسٹریچنگ",
+        "romanization": "isṭreching"
+      },
+      "uz": {
+        "value": "Cho‘zish"
+      },
+      "vi": {
+        "value": "Giãn cơ"
+      },
+      "zh": {
+        "value": "拉伸",
+        "romanization": "lāshēn"
+      }
+    },
+    "weight_training": {
+      "ar": {
+        "value": "تدريب بالأثقال",
+        "romanization": "tadrib bil-athqal"
+      },
+      "az": {
+        "value": "Ağırlıq məşqi"
+      },
+      "be": {
+        "value": "Сілавая трэніроўка"
+      },
+      "bg": {
+        "value": "Тренировка с тежести",
+        "romanization": "Trenirovka s tezhesti"
+      },
+      "bn": {
+        "value": "ওয়েট ট্রেনিং",
+        "romanization": "oyeṭ ṭrening"
+      },
+      "ca": {
+        "value": "Entrenament de força",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Posilování"
+      },
+      "da": {
+        "value": "Vægttræning"
+      },
+      "de": {
+        "value": "Krafttraining",
+        "article": "das"
+      },
+      "el": {
+        "value": "Προπόνηση με βάρη",
+        "article": "η",
+        "romanization": "Proponisi me vari"
+      },
+      "en": {
+        "value": "Weight training"
+      },
+      "es": {
+        "value": "Musculación",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تمرین با وزنه",
+        "romanization": "tamrin ba vazneh"
+      },
+      "fi": {
+        "value": "Voimaharjoittelu"
+      },
+      "fil": {
+        "value": "Weight training"
+      },
+      "fr": {
+        "value": "Musculation",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Traenáil meáchan"
+      },
+      "ha": {
+        "value": "Horon nauyi"
+      },
+      "he": {
+        "value": "אימון משקולות",
+        "romanization": "imun mishkolot"
+      },
+      "hi": {
+        "value": "वेट ट्रेनिंग",
+        "romanization": "veṭ ṭrening"
+      },
+      "hu": {
+        "value": "Súlyzós edzés"
+      },
+      "hr": {
+        "value": "Trening s utezima"
+      },
+      "id": {
+        "value": "Latihan beban"
+      },
+      "is": {
+        "value": "Styrktarþjálfun"
+      },
+      "it": {
+        "value": "Allenamento con i pesi",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ウェイトトレーニング",
+        "hiragana": "うぇいととれーにんぐ",
+        "katakana": "ウェイトトレーニング",
+        "romanization": "weitotorēningu"
+      },
+      "ko": {
+        "value": "웨이트 트레이닝",
+        "romanization": "weiteu teureining"
+      },
+      "lt": {
+        "value": "Jėgos treniruotė"
+      },
+      "lv": {
+        "value": "Spēka treniņš"
+      },
+      "mn": {
+        "value": "Хүчний дасгал",
+        "romanization": "Khüchniy dasgal"
+      },
+      "ms": {
+        "value": "Latihan berat"
+      },
+      "nb": {
+        "value": "Styrketrening"
+      },
+      "nl": {
+        "value": "Krachttraining",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Trening siłowy"
+      },
+      "pt-BR": {
+        "value": "Musculação",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Musculação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Antrenament cu greutăți"
+      },
+      "ru": {
+        "value": "Силовая тренировка",
+        "romanization": "Silovaya trenirovka"
+      },
+      "sk": {
+        "value": "Silový tréning"
+      },
+      "sl": {
+        "value": "Trening z utežmi"
+      },
+      "sq": {
+        "value": "Stërvitje me pesha"
+      },
+      "sv": {
+        "value": "Styrketräning"
+      },
+      "sw": {
+        "value": "Mazoezi ya uzito"
+      },
+      "th": {
+        "value": "การฝึกโดยใช้น้ำหนัก",
+        "romanization": "kan fuek doi chai nam nak"
+      },
+      "tr": {
+        "value": "Ağırlık antrenmanı"
+      },
+      "uk": {
+        "value": "Силові тренування",
+        "romanization": "Sylovi trenuvannya"
+      },
+      "ur": {
+        "value": "وزنی ٹریننگ",
+        "romanization": "waznī ṭrening"
+      },
+      "uz": {
+        "value": "Vazn mashqlari"
+      },
+      "vi": {
+        "value": "Tập tạ"
+      },
+      "zh": {
+        "value": "力量训练",
+        "romanization": "lìliàng xùnliàn"
+      }
+    },
+    "weightlifting": {
+      "ar": {
+        "value": "رفع الأثقال",
+        "romanization": "raf' al-athqal"
+      },
+      "az": {
+        "value": "Ağırlıq qaldırma"
+      },
+      "be": {
+        "value": "Цяжкая атлетыка"
+      },
+      "bg": {
+        "value": "Вдигане на тежести",
+        "romanization": "Vdigane na tezhesti"
+      },
+      "bn": {
+        "value": "ওয়েটলিফ্টিং",
+        "romanization": "oyeṭliphṭing"
+      },
+      "ca": {
+        "value": "Halterofília",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Vzpírání"
+      },
+      "da": {
+        "value": "Vægtløftning"
+      },
+      "de": {
+        "value": "Gewichtheben",
+        "article": "das"
+      },
+      "el": {
+        "value": "Άρση βαρών",
+        "article": "η",
+        "romanization": "Arsi varon"
+      },
+      "en": {
+        "value": "Weightlifting"
+      },
+      "es": {
+        "value": "Levantamiento de pesas",
+        "article": "el"
+      },
+      "fa": {
+        "value": "وزنه‌برداری",
+        "romanization": "vazneh-bardari"
+      },
+      "fi": {
+        "value": "Painonnosto"
+      },
+      "fil": {
+        "value": "Weightlifting"
+      },
+      "fr": {
+        "value": "Haltérophilie",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Tógáil meáchain"
+      },
+      "ha": {
+        "value": "Daukar nauyi"
+      },
+      "he": {
+        "value": "הרמת משקולות",
+        "romanization": "haramat mishkolot"
+      },
+      "hi": {
+        "value": "भारोत्तोलन",
+        "romanization": "bhārottolan"
+      },
+      "hu": {
+        "value": "Súlyemelés"
+      },
+      "hr": {
+        "value": "Dizanje utega"
+      },
+      "id": {
+        "value": "Angkat besi"
+      },
+      "is": {
+        "value": "Lyftingar"
+      },
+      "it": {
+        "value": "Sollevamento pesi",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ウェイトリフティング",
+        "hiragana": "うぇいとりふてぃんぐ",
+        "katakana": "ウェイトリフティング",
+        "romanization": "weitorifutingu"
+      },
+      "ko": {
+        "value": "역도",
+        "romanization": "yeokdo"
+      },
+      "lt": {
+        "value": "Svarmenų kilnojimas"
+      },
+      "lv": {
+        "value": "Svarcelšana"
+      },
+      "mn": {
+        "value": "Хүндийн өргөлт",
+        "romanization": "Khündiyn örgölt"
+      },
+      "ms": {
+        "value": "Angkat berat"
+      },
+      "nb": {
+        "value": "Vektløfting"
+      },
+      "nl": {
+        "value": "Gewichtheffen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Podnoszenie ciężarów"
+      },
+      "pt-BR": {
+        "value": "Levantamento de peso",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Halterofilismo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ridicare de greutăți"
+      },
+      "ru": {
+        "value": "Тяжёлая атлетика",
+        "romanization": "Tyazhëlaya atletika"
+      },
+      "sk": {
+        "value": "Vzpieranie"
+      },
+      "sl": {
+        "value": "Dvigovanje uteži"
+      },
+      "sq": {
+        "value": "Peshëngritje"
+      },
+      "sv": {
+        "value": "Tyngdlyftning"
+      },
+      "sw": {
+        "value": "Kuinua uzito"
+      },
+      "th": {
+        "value": "ยกน้ำหนัก",
+        "romanization": "yok nam nak"
+      },
+      "tr": {
+        "value": "Ağırlık kaldırma"
+      },
+      "uk": {
+        "value": "Важка атлетика",
+        "romanization": "Vazhka atletyka"
+      },
+      "ur": {
+        "value": "ویٹ لفٹنگ",
+        "romanization": "weṭ lifṭing"
+      },
+      "uz": {
+        "value": "Og‘irlik ko‘tarish"
+      },
+      "vi": {
+        "value": "Nâng tạ"
+      },
+      "zh": {
+        "value": "举重",
+        "romanization": "jǔzhòng"
+      }
+    },
+    "dumbbells": {
+      "with_image": true,
+      "ar": {
+        "value": "أثقال",
+        "romanization": "athqal"
+      },
+      "az": {
+        "value": "Qantellər"
+      },
+      "be": {
+        "value": "Гантэлі"
+      },
+      "bg": {
+        "value": "Дъмбели",
+        "romanization": "Dambeli"
+      },
+      "bn": {
+        "value": "ডাম্বেল",
+        "romanization": "ḍambel"
+      },
+      "ca": {
+        "value": "Peses",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Činky"
+      },
+      "da": {
+        "value": "Håndvægte"
+      },
+      "de": {
+        "value": "Hanteln",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βαράκια",
+        "article": "τα",
+        "romanization": "Varakia"
+      },
+      "en": {
+        "value": "Dumbbells"
+      },
+      "es": {
+        "value": "Mancuernas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "دمبل",
+        "romanization": "dambel"
+      },
+      "fi": {
+        "value": "Käsipainot"
+      },
+      "fil": {
+        "value": "Dumbbells"
+      },
+      "fr": {
+        "value": "Haltères",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Tromáin lúith"
+      },
+      "ha": {
+        "value": "Damfulan nauyi"
+      },
+      "he": {
+        "value": "משקולות יד",
+        "romanization": "mishkolot yad"
+      },
+      "hi": {
+        "value": "डम्बल",
+        "romanization": "ḍambal"
+      },
+      "hu": {
+        "value": "Súlyzók"
+      },
+      "hr": {
+        "value": "Bučice"
+      },
+      "id": {
+        "value": "Dumbel"
+      },
+      "is": {
+        "value": "Handlóðir"
+      },
+      "it": {
+        "value": "Manubri",
+        "article": "i"
+      },
+      "ja": {
+        "value": "ダンベル",
+        "hiragana": "だんべる",
+        "katakana": "ダンベル",
+        "romanization": "danberu"
+      },
+      "ko": {
+        "value": "아령",
+        "romanization": "aryeong"
+      },
+      "lt": {
+        "value": "Hanteliai"
+      },
+      "lv": {
+        "value": "Hanteles"
+      },
+      "mn": {
+        "value": "Гантель",
+        "romanization": "Ganteli"
+      },
+      "ms": {
+        "value": "Dumbel"
+      },
+      "nb": {
+        "value": "Manualer"
+      },
+      "nl": {
+        "value": "Halters",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Hantle"
+      },
+      "pt-BR": {
+        "value": "Halteres",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Halteres",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Gantere"
+      },
+      "ru": {
+        "value": "Гантели",
+        "romanization": "Ganteli"
+      },
+      "sk": {
+        "value": "Činky"
+      },
+      "sl": {
+        "value": "Ročne uteži"
+      },
+      "sq": {
+        "value": "Pesha dore"
+      },
+      "sv": {
+        "value": "Hantlar"
+      },
+      "sw": {
+        "value": "Dumbeli"
+      },
+      "th": {
+        "value": "ดัมเบล",
+        "romanization": "damben"
+      },
+      "tr": {
+        "value": "Dambıl"
+      },
+      "uk": {
+        "value": "Гантелі",
+        "romanization": "Hanteli"
+      },
+      "ur": {
+        "value": "ڈمبلز",
+        "romanization": "ḍambalz"
+      },
+      "uz": {
+        "value": "Gantel"
+      },
+      "vi": {
+        "value": "Tạ"
+      },
+      "zh": {
+        "value": "哑铃",
+        "romanization": "yǎlíng"
+      }
+    },
+    "weight_plate": {
+      "with_image": true,
+      "ar": {
+        "value": "قرص أوزان",
+        "romanization": "qurs awzan"
+      },
+      "az": {
+        "value": "Çəki diski"
+      },
+      "be": {
+        "value": "Блін штангі"
+      },
+      "bg": {
+        "value": "Диск",
+        "romanization": "Disk"
+      },
+      "bn": {
+        "value": "ওয়েট প্লেট",
+        "romanization": "oyeṭ pleṭ"
+      },
+      "ca": {
+        "value": "Disc de pes",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Činkový kotouč"
+      },
+      "da": {
+        "value": "Vægtskive",
+        "article": "en"
+      },
+      "de": {
+        "value": "Hantelscheibe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Δίσκος βαρών",
+        "article": "ο",
+        "romanization": "Diskos varon"
+      },
+      "en": {
+        "value": "Weight plate"
+      },
+      "es": {
+        "value": "Disco de pesas",
+        "article": "el"
+      },
+      "fa": {
+        "value": "صفحه وزنه",
+        "romanization": "safheh-ye vazneh"
+      },
+      "fi": {
+        "value": "Levypaino"
+      },
+      "fil": {
+        "value": "Weight plate"
+      },
+      "fr": {
+        "value": "Disque de musculation",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Pláta meáchan"
+      },
+      "ha": {
+        "value": "Farantin nauyi"
+      },
+      "he": {
+        "value": "משקולת דיסק",
+        "romanization": "mishkolet disk"
+      },
+      "hi": {
+        "value": "वेट प्लेट",
+        "romanization": "veṭ pleṭ"
+      },
+      "hu": {
+        "value": "Súlytárcsa"
+      },
+      "hr": {
+        "value": "Uteg"
+      },
+      "id": {
+        "value": "Piringan beban"
+      },
+      "is": {
+        "value": "Lóðaplata"
+      },
+      "it": {
+        "value": "Disco per bilanciere",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ウェイトプレート",
+        "hiragana": "うぇいとぷれーと",
+        "katakana": "ウェイトプレート",
+        "romanization": "weitopurēto"
+      },
+      "ko": {
+        "value": "원판",
+        "romanization": "wonpan"
+      },
+      "lt": {
+        "value": "Svorio diskas"
+      },
+      "lv": {
+        "value": "Svaru disks"
+      },
+      "mn": {
+        "value": "Жингийн хавтан",
+        "romanization": "Jingiyn khavtan"
+      },
+      "ms": {
+        "value": "Plat berat"
+      },
+      "nb": {
+        "value": "Vektskive",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Halterschijf",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Talerz obciążeniowy"
+      },
+      "pt-BR": {
+        "value": "Anilha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Disco",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Disc de greutate"
+      },
+      "ru": {
+        "value": "Диск для штанги",
+        "romanization": "Disk dlya shtangi"
+      },
+      "sk": {
+        "value": "Závažie"
+      },
+      "sl": {
+        "value": "Utežna plošča"
+      },
+      "sq": {
+        "value": "Pllakë peshe"
+      },
+      "sv": {
+        "value": "Viktskiva",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bamba la uzito"
+      },
+      "th": {
+        "value": "จานน้ำหนัก",
+        "romanization": "chan nam nak"
+      },
+      "tr": {
+        "value": "Ağırlık plakası"
+      },
+      "uk": {
+        "value": "Диск для штанги",
+        "romanization": "Dysk dlya shtanhy"
+      },
+      "ur": {
+        "value": "وزنی پلیٹ",
+        "romanization": "waznī pleṭ"
+      },
+      "uz": {
+        "value": "Vazn plastinasi"
+      },
+      "vi": {
+        "value": "Đĩa tạ"
+      },
+      "zh": {
+        "value": "杠铃片",
+        "romanization": "gànglíngpiàn"
+      }
+    },
+    "treadmill": {
+      "with_image": true,
+      "ar": {
+        "value": "جهاز المشي",
+        "romanization": "jihaz al-mashi"
+      },
+      "az": {
+        "value": "Qaçış trenajoru"
+      },
+      "be": {
+        "value": "Бегавая дарожка"
+      },
+      "bg": {
+        "value": "Бягаща пътека",
+        "romanization": "Byagashta pateka"
+      },
+      "bn": {
+        "value": "ট্রেডমিল",
+        "romanization": "ṭreḍmil"
+      },
+      "ca": {
+        "value": "Cinta de córrer",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Běžecký pás"
+      },
+      "da": {
+        "value": "Løbebånd",
+        "article": "et"
+      },
+      "de": {
+        "value": "Laufband",
+        "article": "das"
+      },
+      "el": {
+        "value": "Διάδρομος",
+        "article": "ο",
+        "romanization": "Diadromos"
+      },
+      "en": {
+        "value": "Treadmill"
+      },
+      "es": {
+        "value": "Cinta de correr",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تردمیل",
+        "romanization": "tredmil"
+      },
+      "fi": {
+        "value": "Juoksumatto"
+      },
+      "fil": {
+        "value": "Treadmill"
+      },
+      "fr": {
+        "value": "Tapis de course",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Meaisín reatha"
+      },
+      "ha": {
+        "value": "Tiren motsa jiki"
+      },
+      "he": {
+        "value": "הליכון",
+        "romanization": "halikhon"
+      },
+      "hi": {
+        "value": "ट्रेडमिल",
+        "romanization": "ṭreḍmil"
+      },
+      "hu": {
+        "value": "Futópad"
+      },
+      "hr": {
+        "value": "Traka za trčanje"
+      },
+      "id": {
+        "value": "Treadmill"
+      },
+      "is": {
+        "value": "Hlaupabretti"
+      },
+      "it": {
+        "value": "Tapis roulant",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ルームランナー",
+        "hiragana": "るーむらんなー",
+        "katakana": "ルームランナー",
+        "romanization": "rūmurannā"
+      },
+      "ko": {
+        "value": "러닝 머신",
+        "romanization": "reoning meosin"
+      },
+      "lt": {
+        "value": "Bėgimo takelis"
+      },
+      "lv": {
+        "value": "Skrejceliņš"
+      },
+      "mn": {
+        "value": "Гүйлтийн зам",
+        "romanization": "Güyltiyn zam"
+      },
+      "ms": {
+        "value": "Mesin larian"
+      },
+      "nb": {
+        "value": "Tredemølle",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Loopband",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Bieżnia"
+      },
+      "pt-BR": {
+        "value": "Esteira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Passadeira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bandă de alergare"
+      },
+      "ru": {
+        "value": "Беговая дорожка",
+        "romanization": "Begovaya dorozhka"
+      },
+      "sk": {
+        "value": "Bežecký pás"
+      },
+      "sl": {
+        "value": "Tekalna steza"
+      },
+      "sq": {
+        "value": "Tapet vrapimi"
+      },
+      "sv": {
+        "value": "Löpband",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mashine ya kukimbia"
+      },
+      "th": {
+        "value": "ลู่วิ่งไฟฟ้า",
+        "romanization": "lu wing fai fa"
+      },
+      "tr": {
+        "value": "Koşu bandı"
+      },
+      "uk": {
+        "value": "Бігова доріжка",
+        "romanization": "Bihova dorizhka"
+      },
+      "ur": {
+        "value": "ٹریڈمل",
+        "romanization": "ṭreḍmil"
+      },
+      "uz": {
+        "value": "Yugurish dastgohi"
+      },
+      "vi": {
+        "value": "Máy chạy bộ"
+      },
+      "zh": {
+        "value": "跑步机",
+        "romanization": "pǎobùjī"
+      }
+    },
+    "exercise_bike": {
+      "with_image": true,
+      "ar": {
+        "value": "دراجة ثابتة",
+        "romanization": "darraja thabita"
+      },
+      "az": {
+        "value": "Velotrenajor"
+      },
+      "be": {
+        "value": "Веласіпед для практыкаванняў"
+      },
+      "bg": {
+        "value": "Велоергометър",
+        "romanization": "Veloergometar"
+      },
+      "bn": {
+        "value": "ব্যায়াম সাইকেল",
+        "romanization": "bayam saikel"
+      },
+      "ca": {
+        "value": "Bicicleta estàtica",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Rotoped"
+      },
+      "da": {
+        "value": "Motionscykel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Heimtrainer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ποδήλατο γυμναστικής",
+        "article": "το",
+        "romanization": "Podilato gymnastikis"
+      },
+      "en": {
+        "value": "Exercise bike"
+      },
+      "es": {
+        "value": "Bicicleta estática",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دوچرخه ثابت",
+        "romanization": "docharkheh-ye sabet"
+      },
+      "fi": {
+        "value": "Kuntopyörä"
+      },
+      "fil": {
+        "value": "Stationary bike"
+      },
+      "fr": {
+        "value": "Vélo d’appartement",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Rothar aclaíochta"
+      },
+      "ha": {
+        "value": "Keken motsa jiki"
+      },
+      "he": {
+        "value": "אופני כושר",
+        "romanization": "ofanei kosher"
+      },
+      "hi": {
+        "value": "एक्सरसाइज़ साइकिल",
+        "romanization": "eksarsāiz sāikil"
+      },
+      "hu": {
+        "value": "Szobakerékpár"
+      },
+      "hr": {
+        "value": "Sobni bicikl"
+      },
+      "id": {
+        "value": "Sepeda statis"
+      },
+      "is": {
+        "value": "Þrekhjól"
+      },
+      "it": {
+        "value": "Cyclette",
+        "article": "la"
+      },
+      "ja": {
+        "value": "エアロバイク",
+        "hiragana": "えあろばいく",
+        "katakana": "エアロバイク",
+        "romanization": "earobaiku"
+      },
+      "ko": {
+        "value": "운동용 자전거",
+        "romanization": "undongnyong jajeongeo"
+      },
+      "lt": {
+        "value": "Dviratis treniruoklis"
+      },
+      "lv": {
+        "value": "Velotrenažieris"
+      },
+      "mn": {
+        "value": "Дасгалын дугуй",
+        "romanization": "Dasgalyn duguy"
+      },
+      "ms": {
+        "value": "Basikal senaman"
+      },
+      "nb": {
+        "value": "Treningssykkel",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Hometrainer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Rower treningowy"
+      },
+      "pt-BR": {
+        "value": "Bicicleta ergométrica",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bicicleta estática",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bicicletă de antrenament"
+      },
+      "ru": {
+        "value": "Велотренажёр",
+        "romanization": "Velotrenazhër"
+      },
+      "sk": {
+        "value": "Rotoped"
+      },
+      "sl": {
+        "value": "Sobno kolo"
+      },
+      "sq": {
+        "value": "Biçikletë stërvitore"
+      },
+      "sv": {
+        "value": "Motionscykel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Baiskeli ya mazoezi"
+      },
+      "th": {
+        "value": "จักรยานออกกำลังกาย",
+        "romanization": "chakkrayan ok kamlang kai"
+      },
+      "tr": {
+        "value": "Egzersiz bisikleti"
+      },
+      "uk": {
+        "value": "Велотренажер",
+        "romanization": "Velotrenazher"
+      },
+      "ur": {
+        "value": "ورزشی سائیکل",
+        "romanization": "warzishī sāikil"
+      },
+      "uz": {
+        "value": "Velotrenajyor"
+      },
+      "vi": {
+        "value": "Xe đạp thể dục"
+      },
+      "zh": {
+        "value": "健身车",
+        "romanization": "jiànshēnchē"
+      }
+    },
+    "elliptical": {
+      "with_image": true,
+      "ar": {
+        "value": "جهاز إهليلجي",
+        "romanization": "jihaz ihlilaji"
+      },
+      "az": {
+        "value": "Elliptik trenajor"
+      },
+      "be": {
+        "value": "Эліптычны трэнажор"
+      },
+      "bg": {
+        "value": "Кростренажор",
+        "romanization": "Krostrenazhor"
+      },
+      "bn": {
+        "value": "এলিপটিকাল",
+        "romanization": "elipṭikal"
+      },
+      "ca": {
+        "value": "El·líptica",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Eliptický trenažér"
+      },
+      "da": {
+        "value": "Crosstrainer",
+        "article": "en"
+      },
+      "de": {
+        "value": "Crosstrainer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ελλειπτικό μηχάνημα",
+        "article": "το",
+        "romanization": "Elleiptiko michanima"
+      },
+      "en": {
+        "value": "Elliptical"
+      },
+      "es": {
+        "value": "Elíptica",
+        "article": "la"
+      },
+      "fa": {
+        "value": "اسکی فضایی",
+        "romanization": "eski-ye fazayi"
+      },
+      "fi": {
+        "value": "Crosstrainer"
+      },
+      "fil": {
+        "value": "Elliptical"
+      },
+      "fr": {
+        "value": "Vélo elliptique",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Traenálaí éilipseach"
+      },
+      "ha": {
+        "value": "Na’urar motsa jiki"
+      },
+      "he": {
+        "value": "אליפטיקל",
+        "romanization": "eliptikal"
+      },
+      "hi": {
+        "value": "एलिप्टिकल मशीन",
+        "romanization": "elipṭikal mashīn"
+      },
+      "hu": {
+        "value": "Elliptikus tréner"
+      },
+      "hr": {
+        "value": "Eliptični trenažer"
+      },
+      "id": {
+        "value": "Elliptical"
+      },
+      "is": {
+        "value": "Crosstrainer"
+      },
+      "it": {
+        "value": "Ellittica",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "クロストレーナー",
+        "hiragana": "くろすとれーなー",
+        "katakana": "クロストレーナー",
+        "romanization": "kurosutorēnā"
+      },
+      "ko": {
+        "value": "크로스 트레이너",
+        "romanization": "keuroseu teureineo"
+      },
+      "lt": {
+        "value": "Elipsinis treniruoklis"
+      },
+      "lv": {
+        "value": "Eliptiskais trenažieris"
+      },
+      "mn": {
+        "value": "Эллипс төхөөрөмж",
+        "romanization": "Ellips tökhöörömj"
+      },
+      "ms": {
+        "value": "Mesin senaman elips"
+      },
+      "nb": {
+        "value": "Crosstrainer",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Crosstrainer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Orbitrek"
+      },
+      "pt-BR": {
+        "value": "Elíptico",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Elíptica",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bicicletă eliptică"
+      },
+      "ru": {
+        "value": "Эллиптический тренажёр",
+        "romanization": "Ellipticheskiy trenazhër"
+      },
+      "sk": {
+        "value": "Eliptický trenažér"
+      },
+      "sl": {
+        "value": "Eliptični trenažer"
+      },
+      "sq": {
+        "value": "Eliptik"
+      },
+      "sv": {
+        "value": "Crosstrainer",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mashine ya eliptikali"
+      },
+      "th": {
+        "value": "เครื่องเดินวงรี",
+        "romanization": "khrueang doen wongri"
+      },
+      "tr": {
+        "value": "Eliptik"
+      },
+      "uk": {
+        "value": "Еліптичний тренажер",
+        "romanization": "Eliptychnyy trenazher"
+      },
+      "ur": {
+        "value": "ایلیپٹیکل",
+        "romanization": "elipṭikal"
+      },
+      "uz": {
+        "value": "Elliptik"
+      },
+      "vi": {
+        "value": "Máy tập elip"
+      },
+      "zh": {
+        "value": "椭圆机",
+        "romanization": "tuǒyuán jī"
+      }
+    },
+    "jump_rope": {
+      "with_image": true,
+      "ar": {
+        "value": "حبل القفز",
+        "romanization": "habl al-qafz"
+      },
+      "az": {
+        "value": "İp atlama"
+      },
+      "be": {
+        "value": "Скакалка"
+      },
+      "bg": {
+        "value": "Въже за скачане",
+        "romanization": "Vazhe za skachane"
+      },
+      "bn": {
+        "value": "দড়ি লাফ",
+        "romanization": "doṛi laph"
+      },
+      "ca": {
+        "value": "Saltar a la corda"
+      },
+      "cs": {
+        "value": "Švihadlo"
+      },
+      "da": {
+        "value": "Sjippetov",
+        "article": "et"
+      },
+      "de": {
+        "value": "Springseil",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σχοινάκι",
+        "article": "το",
+        "romanization": "Schoinaki"
+      },
+      "en": {
+        "value": "Jump rope"
+      },
+      "es": {
+        "value": "Comba",
+        "article": "la"
+      },
+      "fa": {
+        "value": "طناب پرش",
+        "romanization": "tanab-e paresh"
+      },
+      "fi": {
+        "value": "Hyppynaru"
+      },
+      "fil": {
+        "value": "Jump rope"
+      },
+      "fr": {
+        "value": "Corde à sauter",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Téad scipeála"
+      },
+      "ha": {
+        "value": "Tsalle igiya"
+      },
+      "he": {
+        "value": "חבל קפיצה",
+        "romanization": "khevel kfitsa"
+      },
+      "hi": {
+        "value": "रस्सी कूद",
+        "romanization": "rassī kūd"
+      },
+      "hu": {
+        "value": "Ugrókötél"
+      },
+      "hr": {
+        "value": "Vijača"
+      },
+      "id": {
+        "value": "Tali skipping"
+      },
+      "is": {
+        "value": "Sippuband"
+      },
+      "it": {
+        "value": "Corda per saltare",
+        "article": "la"
+      },
+      "ja": {
+        "value": "縄跳び",
+        "hiragana": "なわとび",
+        "katakana": "ナワトビ",
+        "kanji": "縄跳び",
+        "romanization": "nawatobi"
+      },
+      "ko": {
+        "value": "줄넘기",
+        "romanization": "julleomgi"
+      },
+      "lt": {
+        "value": "Šokdynė"
+      },
+      "lv": {
+        "value": "Lecamaukla"
+      },
+      "mn": {
+        "value": "Үсрэх дээс",
+        "romanization": "Üsrekh dees"
+      },
+      "ms": {
+        "value": "Lompat tali"
+      },
+      "nb": {
+        "value": "Hoppetau",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Springtouw",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Skakanka"
+      },
+      "pt-BR": {
+        "value": "Corda de pular",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Corda de saltar",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Coardă"
+      },
+      "ru": {
+        "value": "Скакалка",
+        "romanization": "Skakalka"
+      },
+      "sk": {
+        "value": "Švihadlo"
+      },
+      "sl": {
+        "value": "Kolebnica"
+      },
+      "sq": {
+        "value": "Litar kërcimi"
+      },
+      "sv": {
+        "value": "Hopprep",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kamba ya kuruka"
+      },
+      "th": {
+        "value": "เชือกกระโดด",
+        "romanization": "chueak kradot"
+      },
+      "tr": {
+        "value": "Atlama ipi"
+      },
+      "uk": {
+        "value": "Скакалка",
+        "romanization": "Skakalka"
+      },
+      "ur": {
+        "value": "رسی کود",
+        "romanization": "rassī kūd"
+      },
+      "uz": {
+        "value": "Sakrash arqoni"
+      },
+      "vi": {
+        "value": "Nhảy dây"
+      },
+      "zh": {
+        "value": "跳绳",
+        "romanization": "tiàoshéng"
+      }
+    },
+    "exercise_mat": {
+      "with_image": true,
+      "ar": {
+        "value": "حصيرة",
+        "romanization": "hasira"
+      },
+      "az": {
+        "value": "Məşq döşəyi"
+      },
+      "be": {
+        "value": "Дыванок для практыкаванняў"
+      },
+      "bg": {
+        "value": "Гимнастическа подложка",
+        "romanization": "Gimnasticheska podlozhka"
+      },
+      "bn": {
+        "value": "ব্যায়াম ম্যাট",
+        "romanization": "bayam maṭ"
+      },
+      "ca": {
+        "value": "Estora d’exercicis",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Podložka na cvičení"
+      },
+      "da": {
+        "value": "Træningsmåtte",
+        "article": "en"
+      },
+      "de": {
+        "value": "Trainingsmatte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Στρώμα γυμναστικής",
+        "article": "το",
+        "romanization": "Stroma gymnastikis"
+      },
+      "en": {
+        "value": "Exercise mat"
+      },
+      "es": {
+        "value": "Esterilla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تشک ورزشی",
+        "romanization": "toshak-e varzeshi"
+      },
+      "fi": {
+        "value": "Jumppamatto"
+      },
+      "fil": {
+        "value": "Exercise mat"
+      },
+      "fr": {
+        "value": "Tapis de sport",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Mata aclaíochta"
+      },
+      "ha": {
+        "value": "Katifan motsa jiki"
+      },
+      "he": {
+        "value": "מזרן אימון",
+        "romanization": "mizran imun"
+      },
+      "hi": {
+        "value": "जिम मैट",
+        "romanization": "jim maiṭ"
+      },
+      "hu": {
+        "value": "Tornaszőnyeg"
+      },
+      "hr": {
+        "value": "Prostirka za vježbanje"
+      },
+      "id": {
+        "value": "Matras"
+      },
+      "is": {
+        "value": "Æfingamotta"
+      },
+      "it": {
+        "value": "Tappetino fitness",
+        "article": "il"
+      },
+      "ja": {
+        "value": "マット",
+        "hiragana": "まっと",
+        "katakana": "マット",
+        "romanization": "matto"
+      },
+      "ko": {
+        "value": "운동 매트",
+        "romanization": "undong maeteu"
+      },
+      "lt": {
+        "value": "Sporto kilimėlis"
+      },
+      "lv": {
+        "value": "Vingrošanas paklājiņš"
+      },
+      "mn": {
+        "value": "Дасгалын дэвсгэр",
+        "romanization": "Dasgalyn devsger"
+      },
+      "ms": {
+        "value": "Tikar senaman"
+      },
+      "nb": {
+        "value": "Treningsmatte",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Mat",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Mata"
+      },
+      "pt-BR": {
+        "value": "Colchonete",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Tapete de exercício",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Saltea de antrenament"
+      },
+      "ru": {
+        "value": "Мат",
+        "romanization": "Mat"
+      },
+      "sk": {
+        "value": "Cvičebná podložka"
+      },
+      "sl": {
+        "value": "Telovadna blazina"
+      },
+      "sq": {
+        "value": "Dyshek stërvitjeje"
+      },
+      "sv": {
+        "value": "Träningsmatta",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Zulia la mazoezi"
+      },
+      "th": {
+        "value": "เสื่อออกกำลังกาย",
+        "romanization": "suea ok kamlang kai"
+      },
+      "tr": {
+        "value": "Egzersiz matı"
+      },
+      "uk": {
+        "value": "Килимок для фітнесу",
+        "romanization": "Kylymok dlya fitnesu"
+      },
+      "ur": {
+        "value": "ورزشی میٹ",
+        "romanization": "warzishī meṭ"
+      },
+      "uz": {
+        "value": "Mashq mati"
+      },
+      "vi": {
+        "value": "Thảm thể dục"
+      },
+      "zh": {
+        "value": "健身垫",
+        "romanization": "jiànshēndiàn"
+      }
+    },
+    "cardio_exercise": {
+      "ar": {
+        "value": "تمارين هوائية",
+        "romanization": "tamarin hawa'iyya"
+      },
+      "az": {
+        "value": "Kardio məşqi"
+      },
+      "be": {
+        "value": "Кардыё практыкаванні"
+      },
+      "bg": {
+        "value": "Кардио упражнение",
+        "romanization": "Kardio uprazhnenie"
+      },
+      "bn": {
+        "value": "কার্ডিও ব্যায়াম",
+        "romanization": "karḍio bayam"
+      },
+      "ca": {
+        "value": "Exercici cardiovascular",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Kardio cvičení"
+      },
+      "da": {
+        "value": "Konditionstræning"
+      },
+      "de": {
+        "value": "Cardiotraining",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αερόβια άσκηση",
+        "article": "η",
+        "romanization": "Aerovia askisi"
+      },
+      "en": {
+        "value": "Cardio exercise"
+      },
+      "es": {
+        "value": "Ejercicio aeróbico",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ورزش هوازی",
+        "romanization": "varzesh-e havazi"
+      },
+      "fi": {
+        "value": "Aerobinen liikunta"
+      },
+      "fil": {
+        "value": "Cardio"
+      },
+      "fr": {
+        "value": "Cardio",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Aclaíocht chardashoithíoch"
+      },
+      "ha": {
+        "value": "Aikin zuciya"
+      },
+      "he": {
+        "value": "אימון קרדיו",
+        "romanization": "imun kardio"
+      },
+      "hi": {
+        "value": "एरोबिक व्यायाम",
+        "romanization": "erobik vyāyām"
+      },
+      "hu": {
+        "value": "Kardióedzés"
+      },
+      "hr": {
+        "value": "Kardio vježbe"
+      },
+      "id": {
+        "value": "Latihan kardio"
+      },
+      "is": {
+        "value": "Þolæfing"
+      },
+      "it": {
+        "value": "Esercizio cardio",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "有酸素運動",
+        "hiragana": "ゆうさんそうんどう",
+        "katakana": "ユウサンソウンドウ",
+        "kanji": "有酸素運動",
+        "romanization": "yūsansoundō"
+      },
+      "ko": {
+        "value": "유산소 운동",
+        "romanization": "yusanso undong"
+      },
+      "lt": {
+        "value": "Kardio treniruotė"
+      },
+      "lv": {
+        "value": "Kardio vingrinājums"
+      },
+      "mn": {
+        "value": "Кардио дасгал",
+        "romanization": "Kardio dasgal"
+      },
+      "ms": {
+        "value": "Senaman kardio"
+      },
+      "nb": {
+        "value": "Kondisjonstrening"
+      },
+      "nl": {
+        "value": "Cardiotraining",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ćwiczenia aerobowe"
+      },
+      "pt-BR": {
+        "value": "Exercício aeróbico",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Exercício aeróbico",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Antrenament cardio"
+      },
+      "ru": {
+        "value": "Аэробные упражнения",
+        "romanization": "Aerobnyye uprazhneniya"
+      },
+      "sk": {
+        "value": "Kardio cvičenie"
+      },
+      "sl": {
+        "value": "Kardio vadba"
+      },
+      "sq": {
+        "value": "Ushtrime kardio"
+      },
+      "sv": {
+        "value": "Konditionsträning"
+      },
+      "sw": {
+        "value": "Mazoezi ya moyo"
+      },
+      "th": {
+        "value": "การออกกำลังกายแบบคาร์ดิโอ",
+        "romanization": "kan ok kamlang kai baep khadi-o"
+      },
+      "tr": {
+        "value": "Kardiyo egzersizi"
+      },
+      "uk": {
+        "value": "Кардіотренування",
+        "romanization": "Kardiotrenuvannya"
+      },
+      "ur": {
+        "value": "کارڈیو ورزش",
+        "romanization": "kārḍiyo warzish"
+      },
+      "uz": {
+        "value": "Kardio mashq"
+      },
+      "vi": {
+        "value": "Bài tập tim mạch"
+      },
+      "zh": {
+        "value": "有氧运动",
+        "romanization": "yǒuyǎng yùndòng"
+      }
+    }
+  }
+}

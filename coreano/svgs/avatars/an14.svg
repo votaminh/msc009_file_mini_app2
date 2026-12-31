@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <path d="M340 400c62 24 104 66 110 112H62c6-46 48-88 110-112z" fill="#6b7bc7"/>
+  <g transform="translate(0 24)">
+    <ellipse transform="rotate(-10 194 110)" cx="194" cy="110" rx="34" ry="92" fill="#e4e0ea"/>
+    <ellipse transform="rotate(10 318 110)" cx="318" cy="110" rx="34" ry="92" fill="#e4e0ea"/>
+    <ellipse transform="rotate(-10 194 116)" cx="194" cy="116" rx="16" ry="66" fill="#f4b8c8"/>
+    <ellipse transform="rotate(10 318 116)" cx="318" cy="116" rx="16" ry="66" fill="#f4b8c8"/>
+    <ellipse cx="256" cy="282" rx="132" ry="124" fill="#e4e0ea"/>
+    <path d="m256 300c42 0 72 20 72 48s-30 52-72 52-72-24-72-52 30-48 72-48z" fill="#f8f6fa"/>
+    <ellipse cx="198" cy="258" rx="13" ry="16" fill="#2f271e"/>
+    <ellipse cx="314" cy="258" rx="13" ry="16" fill="#2f271e"/>
+    <circle cx="204" cy="252" r="4.5" fill="#fff"/>
+    <circle cx="320" cy="252" r="4.5" fill="#fff"/>
+    <path d="m240 304c6-6 26-6 32 0-3 10-9 16-16 16s-13-6-16-16z" fill="#e57b98"/>
+    <path d="m256 320v10m0 0c-10 0-17-4-21-11m21 11c10 0 17-4 21-11" fill="none" stroke="#6b5a66" stroke-linecap="round" stroke-width="7"/>
+    <ellipse cx="176" cy="312" rx="22" ry="12" fill="#f39e9c" opacity=".3"/>
+    <ellipse cx="336" cy="312" rx="22" ry="12" fill="#f39e9c" opacity=".3"/>
+  </g>
+</svg>

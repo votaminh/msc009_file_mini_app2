@@ -1,0 +1,2556 @@
+{
+  "default": {
+    "exhibition": {
+      "ar": {
+        "value": "معرض",
+        "romanization": "ma'rid"
+      },
+      "az": {
+        "value": "Sərgi"
+      },
+      "be": {
+        "value": "Выстава"
+      },
+      "bg": {
+        "value": "Изложба",
+        "romanization": "Izlozhba"
+      },
+      "bn": {
+        "value": "প্রদর্শনী",
+        "romanization": "prodorshoni"
+      },
+      "ca": {
+        "value": "Exposició",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Výstava"
+      },
+      "da": {
+        "value": "Udstilling",
+        "article": "en"
+      },
+      "de": {
+        "value": "Ausstellung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Έκθεση",
+        "article": "η",
+        "romanization": "Ekthesi"
+      },
+      "en": {
+        "value": "Exhibition"
+      },
+      "es": {
+        "value": "Exposición",
+        "article": "la"
+      },
+      "fa": {
+        "value": "نمایشگاه",
+        "romanization": "namayeshgah"
+      },
+      "fi": {
+        "value": "Näyttely"
+      },
+      "fil": {
+        "value": "Eksibisyon"
+      },
+      "fr": {
+        "value": "Exposition",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Taispeántas"
+      },
+      "ha": {
+        "value": "Nuni"
+      },
+      "he": {
+        "value": "תערוכה",
+        "romanization": "ta'arukha"
+      },
+      "hi": {
+        "value": "प्रदर्शनी",
+        "romanization": "pradarshanī"
+      },
+      "hu": {
+        "value": "Kiállítás"
+      },
+      "hr": {
+        "value": "Izložba"
+      },
+      "id": {
+        "value": "Pameran"
+      },
+      "is": {
+        "value": "Sýning"
+      },
+      "it": {
+        "value": "Mostra",
+        "article": "la"
+      },
+      "ja": {
+        "value": "展覧会",
+        "hiragana": "てんらんかい",
+        "katakana": "テンランカイ",
+        "kanji": "展覧会",
+        "romanization": "tenrankai"
+      },
+      "ko": {
+        "value": "전시회",
+        "romanization": "jeonsihoe"
+      },
+      "lt": {
+        "value": "Paroda"
+      },
+      "lv": {
+        "value": "Izstāde"
+      },
+      "mn": {
+        "value": "Үзэсгэлэн",
+        "romanization": "Üzesgelen"
+      },
+      "ms": {
+        "value": "Pameran"
+      },
+      "nb": {
+        "value": "Utstilling",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Tentoonstelling",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wystawa"
+      },
+      "pt-BR": {
+        "value": "Exposição",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Exposição",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Expoziție"
+      },
+      "ru": {
+        "value": "Выставка",
+        "romanization": "Vystavka"
+      },
+      "sk": {
+        "value": "Výstava"
+      },
+      "sl": {
+        "value": "Razstava"
+      },
+      "sq": {
+        "value": "Ekspozitë"
+      },
+      "sv": {
+        "value": "Utställning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Maonyesho"
+      },
+      "th": {
+        "value": "นิทรรศการ",
+        "romanization": "nithatsakan"
+      },
+      "tr": {
+        "value": "Sergi"
+      },
+      "uk": {
+        "value": "Виставка",
+        "romanization": "Vystavka"
+      },
+      "ur": {
+        "value": "نمائش",
+        "romanization": "numāish"
+      },
+      "uz": {
+        "value": "Ko‘rgazma"
+      },
+      "vi": {
+        "value": "Triển lãm"
+      },
+      "zh": {
+        "value": "展览",
+        "romanization": "zhǎnlǎn"
+      }
+    },
+    "gallery": {
+      "ar": {
+        "value": "معرض فني",
+        "romanization": "ma'rid fanni"
+      },
+      "az": {
+        "value": "Qalereya"
+      },
+      "be": {
+        "value": "Галерэя"
+      },
+      "bg": {
+        "value": "Галерия",
+        "romanization": "Galeriya"
+      },
+      "bn": {
+        "value": "গ্যালারি",
+        "romanization": "galari"
+      },
+      "ca": {
+        "value": "Galeria",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Galerie"
+      },
+      "da": {
+        "value": "Galleri",
+        "article": "et"
+      },
+      "de": {
+        "value": "Galerie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πινακοθήκη",
+        "article": "η",
+        "romanization": "Pinakothiki"
+      },
+      "en": {
+        "value": "Gallery"
+      },
+      "es": {
+        "value": "Galería",
+        "article": "la"
+      },
+      "fa": {
+        "value": "گالری",
+        "romanization": "galeri"
+      },
+      "fi": {
+        "value": "Galleria"
+      },
+      "fil": {
+        "value": "Galeriya"
+      },
+      "fr": {
+        "value": "Galerie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Gailearaí"
+      },
+      "ha": {
+        "value": "Gidan kayan zane"
+      },
+      "he": {
+        "value": "גלריה",
+        "romanization": "galeria"
+      },
+      "hi": {
+        "value": "गैलरी",
+        "romanization": "gailrī"
+      },
+      "hu": {
+        "value": "Galéria"
+      },
+      "hr": {
+        "value": "Galerija"
+      },
+      "id": {
+        "value": "Galeri"
+      },
+      "is": {
+        "value": "Gallerí"
+      },
+      "it": {
+        "value": "Galleria",
+        "article": "la"
+      },
+      "ja": {
+        "value": "展示室",
+        "hiragana": "てんじしつ",
+        "katakana": "テンジシツ",
+        "kanji": "展示室",
+        "romanization": "tenjishitsu"
+      },
+      "ko": {
+        "value": "갤러리",
+        "romanization": "gaelleori"
+      },
+      "lt": {
+        "value": "Galerija"
+      },
+      "lv": {
+        "value": "Galerija"
+      },
+      "mn": {
+        "value": "Галерей",
+        "romanization": "Galerey"
+      },
+      "ms": {
+        "value": "Galeri"
+      },
+      "nb": {
+        "value": "Galleri",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Galerij",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Galeria"
+      },
+      "pt-BR": {
+        "value": "Galeria",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Galeria",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Galerie"
+      },
+      "ru": {
+        "value": "Галерея",
+        "romanization": "Galereya"
+      },
+      "sk": {
+        "value": "Galéria"
+      },
+      "sl": {
+        "value": "Galerija"
+      },
+      "sq": {
+        "value": "Galeri"
+      },
+      "sv": {
+        "value": "Galleri",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Jumba la sanaa"
+      },
+      "th": {
+        "value": "หอศิลป์",
+        "romanization": "ho sin"
+      },
+      "tr": {
+        "value": "Galeri"
+      },
+      "uk": {
+        "value": "Галерея",
+        "romanization": "Halereya"
+      },
+      "ur": {
+        "value": "گیلری",
+        "romanization": "gailrī"
+      },
+      "uz": {
+        "value": "Galereya"
+      },
+      "vi": {
+        "value": "Phòng trưng bày"
+      },
+      "zh": {
+        "value": "画廊",
+        "romanization": "huàláng"
+      }
+    },
+    "audio_guide": {
+      "ar": {
+        "value": "دليل صوتي",
+        "romanization": "dalil sawti"
+      },
+      "az": {
+        "value": "Səsli bələdçi"
+      },
+      "be": {
+        "value": "Аўдыягід"
+      },
+      "bg": {
+        "value": "Аудиогид",
+        "romanization": "Audiogid"
+      },
+      "bn": {
+        "value": "অডিও গাইড",
+        "romanization": "oḍio gaiḍ"
+      },
+      "ca": {
+        "value": "Audioguia",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Audioprůvodce"
+      },
+      "da": {
+        "value": "Lydguide",
+        "article": "en"
+      },
+      "de": {
+        "value": "Audioguide",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ηχητικός οδηγός",
+        "article": "ο",
+        "romanization": "Ichitikos odigos"
+      },
+      "en": {
+        "value": "Audio guide"
+      },
+      "es": {
+        "value": "Audioguía",
+        "article": "la"
+      },
+      "fa": {
+        "value": "راهنمای صوتی",
+        "romanization": "rahnamaye soti"
+      },
+      "fi": {
+        "value": "Ääniopas"
+      },
+      "fil": {
+        "value": "Audio guide"
+      },
+      "fr": {
+        "value": "Audioguide",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Treoir fhuaime"
+      },
+      "ha": {
+        "value": "Jagorar sauti"
+      },
+      "he": {
+        "value": "מדריך קולי",
+        "romanization": "madrikh koli"
+      },
+      "hi": {
+        "value": "ऑडियो गाइड",
+        "romanization": "oḍiyo gāiḍ"
+      },
+      "hu": {
+        "value": "Audioguide"
+      },
+      "hr": {
+        "value": "Audio vodič"
+      },
+      "id": {
+        "value": "Panduan audio"
+      },
+      "is": {
+        "value": "Hljóðleiðsögn"
+      },
+      "it": {
+        "value": "Audioguida",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "音声ガイド",
+        "hiragana": "おんせいがいど",
+        "katakana": "オンセイガイド",
+        "kanji": "音声ガイド",
+        "romanization": "onseigaido"
+      },
+      "ko": {
+        "value": "오디오 가이드",
+        "romanization": "odio gaideu"
+      },
+      "lt": {
+        "value": "Audiogidas"
+      },
+      "lv": {
+        "value": "Audiogids"
+      },
+      "mn": {
+        "value": "Аудио хөтөч",
+        "romanization": "Audio khötöch"
+      },
+      "ms": {
+        "value": "Panduan audio"
+      },
+      "nb": {
+        "value": "Lydguide",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Audiogids",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przewodnik audio"
+      },
+      "pt-BR": {
+        "value": "Audioguia",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Audioguia",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ghid audio"
+      },
+      "ru": {
+        "value": "Аудиогид",
+        "romanization": "Audiogid"
+      },
+      "sk": {
+        "value": "Audio sprievodca"
+      },
+      "sl": {
+        "value": "Avdio vodnik"
+      },
+      "sq": {
+        "value": "Udhëzues audio"
+      },
+      "sv": {
+        "value": "Audioguide",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mwongozo wa sauti"
+      },
+      "th": {
+        "value": "ไกด์เสียง",
+        "romanization": "kai siang"
+      },
+      "tr": {
+        "value": "Sesli rehber"
+      },
+      "uk": {
+        "value": "Аудіогід",
+        "romanization": "Audiohid"
+      },
+      "ur": {
+        "value": "آڈیو گائیڈ",
+        "romanization": "āḍiyo gāiḍ"
+      },
+      "uz": {
+        "value": "Audio qo‘llanma"
+      },
+      "vi": {
+        "value": "Thiết bị thuyết minh"
+      },
+      "zh": {
+        "value": "语音导览",
+        "romanization": "yǔyīn dǎolǎn"
+      }
+    },
+    "visitor": {
+      "ar": {
+        "value": "زائر",
+        "romanization": "za'ir"
+      },
+      "az": {
+        "value": "Ziyarətçi"
+      },
+      "be": {
+        "value": "Наведвальнік"
+      },
+      "bg": {
+        "value": "Посетител",
+        "romanization": "Posetitel"
+      },
+      "bn": {
+        "value": "দর্শক",
+        "romanization": "dorshok"
+      },
+      "ca": {
+        "value": "Visitant",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Návštěvník"
+      },
+      "da": {
+        "value": "Besøgende",
+        "article": "en"
+      },
+      "de": {
+        "value": "Besucher",
+        "article": "der"
+      },
+      "el": {
+        "value": "Επισκέπτης",
+        "article": "ο",
+        "romanization": "Episkeptis"
+      },
+      "en": {
+        "value": "Visitor"
+      },
+      "es": {
+        "value": "Visitante",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بازدیدکننده",
+        "romanization": "bazdidkonandeh"
+      },
+      "fi": {
+        "value": "Kävijä"
+      },
+      "fil": {
+        "value": "Bisita"
+      },
+      "fr": {
+        "value": "Visiteur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cuairteoir"
+      },
+      "ha": {
+        "value": "Baƙo"
+      },
+      "he": {
+        "value": "מבקר",
+        "romanization": "mevaker"
+      },
+      "hi": {
+        "value": "आगंतुक",
+        "romanization": "āgantuk"
+      },
+      "hu": {
+        "value": "Látogató"
+      },
+      "hr": {
+        "value": "Posjetitelj"
+      },
+      "id": {
+        "value": "Pengunjung"
+      },
+      "is": {
+        "value": "Gestur"
+      },
+      "it": {
+        "value": "Visitatore",
+        "article": "il"
+      },
+      "ja": {
+        "value": "訪問者",
+        "hiragana": "ほうもんしゃ",
+        "katakana": "ホウモンシャ",
+        "kanji": "訪問者",
+        "romanization": "hōmonsha"
+      },
+      "ko": {
+        "value": "방문객",
+        "romanization": "bangmungaek"
+      },
+      "lt": {
+        "value": "Lankytojas"
+      },
+      "lv": {
+        "value": "Apmeklētājs"
+      },
+      "mn": {
+        "value": "Зочин",
+        "romanization": "Zochin"
+      },
+      "ms": {
+        "value": "Pelawat"
+      },
+      "nb": {
+        "value": "Besøkende",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bezoeker",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zwiedzający"
+      },
+      "pt-BR": {
+        "value": "Visitante",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Visitante",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Vizitator"
+      },
+      "ru": {
+        "value": "Посетитель",
+        "romanization": "Posetitel"
+      },
+      "sk": {
+        "value": "Návštevník"
+      },
+      "sl": {
+        "value": "Obiskovalec"
+      },
+      "sq": {
+        "value": "Vizitor"
+      },
+      "sv": {
+        "value": "Besökare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mgeni"
+      },
+      "th": {
+        "value": "ผู้เยี่ยมชม",
+        "romanization": "phu yiam chom"
+      },
+      "tr": {
+        "value": "Ziyaretçi"
+      },
+      "uk": {
+        "value": "Відвідувач",
+        "romanization": "Vidviduvach"
+      },
+      "ur": {
+        "value": "دیکھنے والا",
+        "romanization": "dekhne wālā"
+      },
+      "uz": {
+        "value": "Tashrif buyuruvchi"
+      },
+      "vi": {
+        "value": "Khách tham quan"
+      },
+      "zh": {
+        "value": "游客",
+        "romanization": "yóukè"
+      }
+    },
+    "guide": {
+      "with_image": true,
+      "ar": {
+        "value": "مرشد",
+        "romanization": "murshid"
+      },
+      "az": {
+        "value": "Bələdçi"
+      },
+      "be": {
+        "value": "Гід"
+      },
+      "bg": {
+        "value": "Екскурзовод",
+        "romanization": "Ekskurzovod"
+      },
+      "bn": {
+        "value": "গাইড",
+        "romanization": "gaiḍ"
+      },
+      "ca": {
+        "value": "Guia",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Průvodce"
+      },
+      "da": {
+        "value": "Guide",
+        "article": "en"
+      },
+      "de": {
+        "value": "Fremdenführer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ξεναγός",
+        "article": "ο",
+        "romanization": "Xenagos"
+      },
+      "en": {
+        "value": "Guide"
+      },
+      "es": {
+        "value": "Guía",
+        "article": "el"
+      },
+      "fa": {
+        "value": "راهنما",
+        "romanization": "rahnama"
+      },
+      "fi": {
+        "value": "Opas"
+      },
+      "fil": {
+        "value": "Gabay"
+      },
+      "fr": {
+        "value": "Guide",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Treoraí"
+      },
+      "ha": {
+        "value": "Jagora"
+      },
+      "he": {
+        "value": "מדריך",
+        "romanization": "madrikh"
+      },
+      "hi": {
+        "value": "गाइड",
+        "romanization": "gāiḍ"
+      },
+      "hu": {
+        "value": "Idegenvezető"
+      },
+      "hr": {
+        "value": "Vodič"
+      },
+      "id": {
+        "value": "Pemandu"
+      },
+      "is": {
+        "value": "Leiðsögumaður"
+      },
+      "it": {
+        "value": "Guida",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ガイド",
+        "hiragana": "がいど",
+        "katakana": "ガイド",
+        "romanization": "gaido"
+      },
+      "ko": {
+        "value": "가이드",
+        "romanization": "gaideu"
+      },
+      "lt": {
+        "value": "Gidas"
+      },
+      "lv": {
+        "value": "Gids"
+      },
+      "mn": {
+        "value": "Хөтөч",
+        "romanization": "Khötöch"
+      },
+      "ms": {
+        "value": "Pemandu pelancong"
+      },
+      "nb": {
+        "value": "Guide",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Gids",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przewodnik"
+      },
+      "pt-BR": {
+        "value": "Guia",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Guia",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ghid"
+      },
+      "ru": {
+        "value": "Гид",
+        "romanization": "Gid"
+      },
+      "sk": {
+        "value": "Sprievodca"
+      },
+      "sl": {
+        "value": "Vodnik"
+      },
+      "sq": {
+        "value": "Udhërrëfyes"
+      },
+      "sv": {
+        "value": "Guide",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiongozi"
+      },
+      "th": {
+        "value": "ไกด์",
+        "romanization": "kai"
+      },
+      "tr": {
+        "value": "Rehber"
+      },
+      "uk": {
+        "value": "Гід",
+        "romanization": "Hid"
+      },
+      "ur": {
+        "value": "گائیڈ",
+        "romanization": "gāiḍ"
+      },
+      "uz": {
+        "value": "Gid"
+      },
+      "vi": {
+        "value": "Hướng dẫn viên"
+      },
+      "zh": {
+        "value": "导游",
+        "romanization": "dǎoyóu"
+      }
+    },
+    "artist": {
+      "with_image": true,
+      "ar": {
+        "value": "فنان",
+        "romanization": "fannan"
+      },
+      "az": {
+        "value": "Rəssam"
+      },
+      "be": {
+        "value": "Мастак"
+      },
+      "bg": {
+        "value": "Художник",
+        "romanization": "Hudozhnik"
+      },
+      "bn": {
+        "value": "শিল্পী",
+        "romanization": "shilpi"
+      },
+      "ca": {
+        "value": "Artista",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Umělec"
+      },
+      "da": {
+        "value": "Kunstner",
+        "article": "en"
+      },
+      "de": {
+        "value": "Künstler",
+        "article": "der"
+      },
+      "el": {
+        "value": "Καλλιτέχνης",
+        "article": "ο",
+        "romanization": "Kallitechnis"
+      },
+      "en": {
+        "value": "Artist"
+      },
+      "es": {
+        "value": "Artista",
+        "article": "el"
+      },
+      "fa": {
+        "value": "هنرمند",
+        "romanization": "honarmand"
+      },
+      "fi": {
+        "value": "Taiteilija"
+      },
+      "fil": {
+        "value": "Alagad ng sining"
+      },
+      "fr": {
+        "value": "Artiste",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ealaíontóir"
+      },
+      "ha": {
+        "value": "Mai zane"
+      },
+      "he": {
+        "value": "אמן",
+        "romanization": "oman"
+      },
+      "hi": {
+        "value": "कलाकार",
+        "romanization": "kalākār"
+      },
+      "hu": {
+        "value": "Művész"
+      },
+      "hr": {
+        "value": "Umjetnik"
+      },
+      "id": {
+        "value": "Seniman"
+      },
+      "is": {
+        "value": "Listamaður"
+      },
+      "it": {
+        "value": "Artista",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "芸術家",
+        "hiragana": "げいじゅつか",
+        "katakana": "ゲイジュツカ",
+        "kanji": "芸術家",
+        "romanization": "geijutsuka"
+      },
+      "ko": {
+        "value": "예술가",
+        "romanization": "yesulga"
+      },
+      "lt": {
+        "value": "Menininkas"
+      },
+      "lv": {
+        "value": "Mākslinieks"
+      },
+      "mn": {
+        "value": "Уран бүтээлч",
+        "romanization": "Uran büteelch"
+      },
+      "ms": {
+        "value": "Seniman"
+      },
+      "nb": {
+        "value": "Kunstner",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kunstenaar",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Artysta"
+      },
+      "pt-BR": {
+        "value": "Artista",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Artista",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Artist"
+      },
+      "ru": {
+        "value": "Художник",
+        "romanization": "Khudozhnik"
+      },
+      "sk": {
+        "value": "Umelec"
+      },
+      "sl": {
+        "value": "Umetnik"
+      },
+      "sq": {
+        "value": "Artist"
+      },
+      "sv": {
+        "value": "Konstnär",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Msanii"
+      },
+      "th": {
+        "value": "ศิลปิน",
+        "romanization": "sinlapin"
+      },
+      "tr": {
+        "value": "Sanatçı"
+      },
+      "uk": {
+        "value": "Художник",
+        "romanization": "Khudozhnyk"
+      },
+      "ur": {
+        "value": "فنکار",
+        "romanization": "fankār"
+      },
+      "uz": {
+        "value": "San’atkor"
+      },
+      "vi": {
+        "value": "Nghệ sĩ"
+      },
+      "zh": {
+        "value": "艺术家",
+        "romanization": "yìshùjiā"
+      }
+    },
+    "artifact": {
+      "with_image": true,
+      "ar": {
+        "value": "قطعة أثرية",
+        "romanization": "qit'a athariya"
+      },
+      "az": {
+        "value": "Artefakt"
+      },
+      "be": {
+        "value": "Артэфакт"
+      },
+      "bg": {
+        "value": "Артефакт",
+        "romanization": "Artefakt"
+      },
+      "bn": {
+        "value": "নিদর্শন",
+        "romanization": "nidorshon"
+      },
+      "ca": {
+        "value": "Artefacte",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Artefakt"
+      },
+      "da": {
+        "value": "Artefakt",
+        "article": "en"
+      },
+      "de": {
+        "value": "Artefakt",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τεχνούργημα",
+        "article": "το",
+        "romanization": "Technourgima"
+      },
+      "en": {
+        "value": "Artifact"
+      },
+      "es": {
+        "value": "Pieza de museo",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شیء تاریخی",
+        "romanization": "shey-e tarikhi"
+      },
+      "fi": {
+        "value": "Artefakti"
+      },
+      "fil": {
+        "value": "Artipakto"
+      },
+      "fr": {
+        "value": "Artefact",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Déantán"
+      },
+      "ha": {
+        "value": "Kayan tarihi"
+      },
+      "he": {
+        "value": "ממצא",
+        "romanization": "mimtsa"
+      },
+      "hi": {
+        "value": "कलाकृति",
+        "romanization": "kalākriti"
+      },
+      "hu": {
+        "value": "Műtárgy"
+      },
+      "hr": {
+        "value": "Artefakt"
+      },
+      "id": {
+        "value": "Artefak"
+      },
+      "is": {
+        "value": "Forngripur"
+      },
+      "it": {
+        "value": "Reperto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "遺物",
+        "hiragana": "いぶつ",
+        "katakana": "イブツ",
+        "kanji": "遺物",
+        "romanization": "ibutsu"
+      },
+      "ko": {
+        "value": "유물",
+        "romanization": "yumul"
+      },
+      "lt": {
+        "value": "Artefaktas"
+      },
+      "lv": {
+        "value": "Artefakts"
+      },
+      "mn": {
+        "value": "Олдвор",
+        "romanization": "Oldvor"
+      },
+      "ms": {
+        "value": "Artifak"
+      },
+      "nb": {
+        "value": "Artefakt",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Artefact",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Artefakt"
+      },
+      "pt-BR": {
+        "value": "Artefato",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Artefacto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Artefact"
+      },
+      "ru": {
+        "value": "Артефакт",
+        "romanization": "Artefakt"
+      },
+      "sk": {
+        "value": "Artefakt"
+      },
+      "sl": {
+        "value": "Artefakt"
+      },
+      "sq": {
+        "value": "Artefakt"
+      },
+      "sv": {
+        "value": "Artefakt",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kifaa cha kale"
+      },
+      "th": {
+        "value": "โบราณวัตถุ",
+        "romanization": "boran watthu"
+      },
+      "tr": {
+        "value": "Tarihî eser"
+      },
+      "uk": {
+        "value": "Артефакт",
+        "romanization": "Artefakt"
+      },
+      "ur": {
+        "value": "نوادرات",
+        "romanization": "nawādirāt"
+      },
+      "uz": {
+        "value": "Artefakt"
+      },
+      "vi": {
+        "value": "Hiện vật"
+      },
+      "zh": {
+        "value": "文物",
+        "romanization": "wénwù"
+      }
+    },
+    "fossil": {
+      "with_image": true,
+      "ar": {
+        "value": "أحفورة",
+        "romanization": "uhfura"
+      },
+      "az": {
+        "value": "Fosil"
+      },
+      "be": {
+        "value": "Выкапень"
+      },
+      "bg": {
+        "value": "Вкаменелост",
+        "romanization": "Vkamenelost"
+      },
+      "bn": {
+        "value": "জীবাশ্ম",
+        "romanization": "jibashmo"
+      },
+      "ca": {
+        "value": "Fòssil",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Fosílie"
+      },
+      "da": {
+        "value": "Fossil",
+        "article": "et"
+      },
+      "de": {
+        "value": "Fossil",
+        "article": "das"
+      },
+      "el": {
+        "value": "Απολίθωμα",
+        "article": "το",
+        "romanization": "Apolithoma"
+      },
+      "en": {
+        "value": "Fossil"
+      },
+      "es": {
+        "value": "Fósil",
+        "article": "el"
+      },
+      "fa": {
+        "value": "فسیل",
+        "romanization": "fosil"
+      },
+      "fi": {
+        "value": "Fossiili"
+      },
+      "fil": {
+        "value": "Fosil"
+      },
+      "fr": {
+        "value": "Fossile",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Iontaise"
+      },
+      "ha": {
+        "value": "Burbushin halittu"
+      },
+      "he": {
+        "value": "מאובן",
+        "romanization": "me'uban"
+      },
+      "hi": {
+        "value": "जीवाश्म",
+        "romanization": "jīvāshm"
+      },
+      "hu": {
+        "value": "Fosszília"
+      },
+      "hr": {
+        "value": "Fosil"
+      },
+      "id": {
+        "value": "Fosil"
+      },
+      "is": {
+        "value": "Steingervingur"
+      },
+      "it": {
+        "value": "Fossile",
+        "article": "il"
+      },
+      "ja": {
+        "value": "化石",
+        "hiragana": "かせき",
+        "katakana": "カセキ",
+        "kanji": "化石",
+        "romanization": "kaseki"
+      },
+      "ko": {
+        "value": "화석",
+        "romanization": "hwaseok"
+      },
+      "lt": {
+        "value": "Fosilija"
+      },
+      "lv": {
+        "value": "Fosilija"
+      },
+      "mn": {
+        "value": "Чулуужсан олдвор",
+        "romanization": "Chuluujsan oldvor"
+      },
+      "ms": {
+        "value": "Fosil"
+      },
+      "nb": {
+        "value": "Fossil",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Fossiel",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Skamieniałość"
+      },
+      "pt-BR": {
+        "value": "Fóssil",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Fóssil",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Fosilă"
+      },
+      "ru": {
+        "value": "Окаменелость",
+        "romanization": "Okamenelost"
+      },
+      "sk": {
+        "value": "Fosília"
+      },
+      "sl": {
+        "value": "Fosil"
+      },
+      "sq": {
+        "value": "Fosil"
+      },
+      "sv": {
+        "value": "Fossil",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Fosili"
+      },
+      "th": {
+        "value": "ฟอสซิล",
+        "romanization": "fotsin"
+      },
+      "tr": {
+        "value": "Fosil"
+      },
+      "uk": {
+        "value": "Скам’янілість",
+        "romanization": "Skamyanilist"
+      },
+      "ur": {
+        "value": "جیواشم",
+        "romanization": "jīwāshm"
+      },
+      "uz": {
+        "value": "Qazilma"
+      },
+      "vi": {
+        "value": "Hóa thạch"
+      },
+      "zh": {
+        "value": "化石",
+        "romanization": "huàshí"
+      }
+    },
+    "dinosaur_skeleton": {
+      "with_image": true,
+      "ar": {
+        "value": "هيكل عظمي لديناصور",
+        "romanization": "haykal 'azmi lidinasur"
+      },
+      "az": {
+        "value": "Dinozavr skeleti"
+      },
+      "be": {
+        "value": "Шкілет дыназаўра"
+      },
+      "bg": {
+        "value": "Скелет на динозавър",
+        "romanization": "Skelet na dinozavar"
+      },
+      "bn": {
+        "value": "ডাইনোসরের কঙ্কাল",
+        "romanization": "ḍainosorer kongkal"
+      },
+      "ca": {
+        "value": "Esquelet de dinosaure",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Kostra dinosaura"
+      },
+      "da": {
+        "value": "Dinosaurskelet",
+        "article": "et"
+      },
+      "de": {
+        "value": "Dinosaurierskelett",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σκελετός δεινοσαύρου",
+        "article": "ο",
+        "romanization": "Skeletos deinosavrou"
+      },
+      "en": {
+        "value": "Dinosaur skeleton"
+      },
+      "es": {
+        "value": "Esqueleto de dinosaurio",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اسکلت دایناسور",
+        "romanization": "eskelet-e daynasor"
+      },
+      "fi": {
+        "value": "Dinosauruksen luuranko"
+      },
+      "fil": {
+        "value": "Kalansay ng dinosauro"
+      },
+      "fr": {
+        "value": "Squelette de dinosaure",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cnámharlach dineasáir"
+      },
+      "ha": {
+        "value": "Kwarangwal din dinosaur"
+      },
+      "he": {
+        "value": "שלד דינוזאור",
+        "romanization": "sheled dinozaur"
+      },
+      "hi": {
+        "value": "डायनासोर का कंकाल",
+        "romanization": "ḍāynāsor kā kankāl"
+      },
+      "hu": {
+        "value": "Dinoszauruszcsontváz"
+      },
+      "hr": {
+        "value": "Kostur dinosaura"
+      },
+      "id": {
+        "value": "Kerangka dinosaurus"
+      },
+      "is": {
+        "value": "Risaeðlubeinagrind"
+      },
+      "it": {
+        "value": "Scheletro di dinosauro",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "恐竜の骨格",
+        "hiragana": "きょうりゅうのこっかく",
+        "katakana": "キョウリュウノコッカク",
+        "kanji": "恐竜の骨格",
+        "romanization": "kyōryū no kokkaku"
+      },
+      "ko": {
+        "value": "공룡 뼈대",
+        "romanization": "gongnyong ppyeodae"
+      },
+      "lt": {
+        "value": "Dinozauro skeletas"
+      },
+      "lv": {
+        "value": "Dinozaura skelets"
+      },
+      "mn": {
+        "value": "Үлэг гүрвэлийн араг яс",
+        "romanization": "Üleg gürveliyn arag yas"
+      },
+      "ms": {
+        "value": "Rangka dinosaur"
+      },
+      "nb": {
+        "value": "Dinosaurskjelett",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Dinosaurusskelet",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Szkielet dinozaura"
+      },
+      "pt-BR": {
+        "value": "Esqueleto de dinossauro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Esqueleto de dinossauro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Schelet de dinozaur"
+      },
+      "ru": {
+        "value": "Скелет динозавра",
+        "romanization": "Skelet dinozavra"
+      },
+      "sk": {
+        "value": "Kostra dinosaura"
+      },
+      "sl": {
+        "value": "Okostje dinozavra"
+      },
+      "sq": {
+        "value": "Skelet dinosauri"
+      },
+      "sv": {
+        "value": "Dinosaurieskelett",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mifupa ya dinosauri"
+      },
+      "th": {
+        "value": "โครงกระดูกไดโนเสาร์",
+        "romanization": "khrong kraduk dainosao"
+      },
+      "tr": {
+        "value": "Dinozor iskeleti"
+      },
+      "uk": {
+        "value": "Скелет динозавра",
+        "romanization": "Skelet dynozavra"
+      },
+      "ur": {
+        "value": "ڈائناسور کا ڈھانچہ",
+        "romanization": "ḍāināsor kā ḍhāncha"
+      },
+      "uz": {
+        "value": "Dinozavr skeleti"
+      },
+      "vi": {
+        "value": "Bộ xương khủng long"
+      },
+      "zh": {
+        "value": "恐龙骨架",
+        "romanization": "kǒnglóng gǔjià"
+      }
+    },
+    "art_museum": {
+      "ar": {
+        "value": "متحف الفن",
+        "romanization": "mathaf al-fann"
+      },
+      "az": {
+        "value": "İncəsənət muzeyi"
+      },
+      "be": {
+        "value": "Мастацкі музей"
+      },
+      "bg": {
+        "value": "Художествен музей",
+        "romanization": "Hudozhestven muzey"
+      },
+      "bn": {
+        "value": "শিল্পকলা জাদুঘর",
+        "romanization": "shilpokola jadughor"
+      },
+      "ca": {
+        "value": "Museu d’art",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Muzeum umění"
+      },
+      "da": {
+        "value": "Kunstmuseum",
+        "article": "et"
+      },
+      "de": {
+        "value": "Kunstmuseum",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μουσείο τέχνης",
+        "article": "το",
+        "romanization": "Mouseio technis"
+      },
+      "en": {
+        "value": "Art museum"
+      },
+      "es": {
+        "value": "Museo de arte",
+        "article": "el"
+      },
+      "fa": {
+        "value": "موزه هنر",
+        "romanization": "mozeh honar"
+      },
+      "fi": {
+        "value": "Taidemuseo"
+      },
+      "fil": {
+        "value": "Museo ng sining"
+      },
+      "fr": {
+        "value": "Musée d’art",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Músaem ealaíne"
+      },
+      "ha": {
+        "value": "Gidan kayan fasaha"
+      },
+      "he": {
+        "value": "מוזיאון לאמנות",
+        "romanization": "muzeon le'omanut"
+      },
+      "hi": {
+        "value": "कला संग्रहालय",
+        "romanization": "kalā sangrahālay"
+      },
+      "hu": {
+        "value": "Művészeti múzeum"
+      },
+      "hr": {
+        "value": "Muzej umjetnosti"
+      },
+      "id": {
+        "value": "Museum seni"
+      },
+      "is": {
+        "value": "Listasafn"
+      },
+      "it": {
+        "value": "Museo d’arte",
+        "article": "il"
+      },
+      "ja": {
+        "value": "美術館",
+        "hiragana": "びじゅつかん",
+        "katakana": "ビジュツカン",
+        "kanji": "美術館",
+        "romanization": "bijutsukan"
+      },
+      "ko": {
+        "value": "미술관",
+        "romanization": "misulgwan"
+      },
+      "lt": {
+        "value": "Meno muziejus"
+      },
+      "lv": {
+        "value": "Mākslas muzejs"
+      },
+      "mn": {
+        "value": "Урлагийн музей",
+        "romanization": "Urlagiyn muzey"
+      },
+      "ms": {
+        "value": "Muzium seni"
+      },
+      "nb": {
+        "value": "Kunstmuseum",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Kunstmuseum",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Muzeum sztuki"
+      },
+      "pt-BR": {
+        "value": "Museu de arte",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Museu de arte",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Muzeu de artă"
+      },
+      "ru": {
+        "value": "Художественный музей",
+        "romanization": "Khudozhestvennyy muzey"
+      },
+      "sk": {
+        "value": "Umelecké múzeum"
+      },
+      "sl": {
+        "value": "Muzej umetnosti"
+      },
+      "sq": {
+        "value": "Muze arti"
+      },
+      "sv": {
+        "value": "Konstmuseum",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Makumbusho ya sanaa"
+      },
+      "th": {
+        "value": "พิพิธภัณฑ์ศิลปะ",
+        "romanization": "phiphitthaphan sinlapa"
+      },
+      "tr": {
+        "value": "Sanat müzesi"
+      },
+      "uk": {
+        "value": "Художній музей",
+        "romanization": "Khudozhniy muzey"
+      },
+      "ur": {
+        "value": "آرٹ میوزیم",
+        "romanization": "ārṭ myūziyam"
+      },
+      "uz": {
+        "value": "San’at muzeyi"
+      },
+      "vi": {
+        "value": "Bảo tàng nghệ thuật"
+      },
+      "zh": {
+        "value": "艺术博物馆",
+        "romanization": "yìshù bówùguǎn"
+      }
+    },
+    "history_museum": {
+      "ar": {
+        "value": "متحف التاريخ",
+        "romanization": "mathaf at-tarikh"
+      },
+      "az": {
+        "value": "Tarix muzeyi"
+      },
+      "be": {
+        "value": "Гістарычны музей"
+      },
+      "bg": {
+        "value": "Исторически музей",
+        "romanization": "Istoricheski muzey"
+      },
+      "bn": {
+        "value": "ইতিহাস জাদুঘর",
+        "romanization": "itihas jadughor"
+      },
+      "ca": {
+        "value": "Museu d’història",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Historické muzeum"
+      },
+      "da": {
+        "value": "Historisk museum",
+        "article": "et"
+      },
+      "de": {
+        "value": "Geschichtsmuseum",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ιστορικό μουσείο",
+        "article": "το",
+        "romanization": "Istoriko mouseio"
+      },
+      "en": {
+        "value": "History museum"
+      },
+      "es": {
+        "value": "Museo de historia",
+        "article": "el"
+      },
+      "fa": {
+        "value": "موزه تاریخ",
+        "romanization": "mozeh tarikh"
+      },
+      "fi": {
+        "value": "Historiallinen museo"
+      },
+      "fil": {
+        "value": "Museo ng kasaysayan"
+      },
+      "fr": {
+        "value": "Musée d’histoire",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Músaem staire"
+      },
+      "ha": {
+        "value": "Gidan kayan tarihi"
+      },
+      "he": {
+        "value": "מוזיאון היסטוריה",
+        "romanization": "muzeon historia"
+      },
+      "hi": {
+        "value": "इतिहास संग्रहालय",
+        "romanization": "itihās sangrahālay"
+      },
+      "hu": {
+        "value": "Történelmi múzeum"
+      },
+      "hr": {
+        "value": "Povijesni muzej"
+      },
+      "id": {
+        "value": "Museum sejarah"
+      },
+      "is": {
+        "value": "Sögusafn"
+      },
+      "it": {
+        "value": "Museo storico",
+        "article": "il"
+      },
+      "ja": {
+        "value": "歴史博物館",
+        "hiragana": "れきしはくぶつかん",
+        "katakana": "レキシハクブツカン",
+        "kanji": "歴史博物館",
+        "romanization": "rekishihakubutsukan"
+      },
+      "ko": {
+        "value": "역사 박물관",
+        "romanization": "yeoksa bangmulgwan"
+      },
+      "lt": {
+        "value": "Istorijos muziejus"
+      },
+      "lv": {
+        "value": "Vēstures muzejs"
+      },
+      "mn": {
+        "value": "Түүхийн музей",
+        "romanization": "Tüükhiyn muzey"
+      },
+      "ms": {
+        "value": "Muzium sejarah"
+      },
+      "nb": {
+        "value": "Historisk museum",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Historisch museum",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Muzeum historyczne"
+      },
+      "pt-BR": {
+        "value": "Museu de história",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Museu de história",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Muzeu de istorie"
+      },
+      "ru": {
+        "value": "Исторический музей",
+        "romanization": "Istoricheskiy muzey"
+      },
+      "sk": {
+        "value": "Historické múzeum"
+      },
+      "sl": {
+        "value": "Zgodovinski muzej"
+      },
+      "sq": {
+        "value": "Muze historik"
+      },
+      "sv": {
+        "value": "Historiskt museum",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Makumbusho ya historia"
+      },
+      "th": {
+        "value": "พิพิธภัณฑ์ประวัติศาสตร์",
+        "romanization": "phiphitthaphan prawatisat"
+      },
+      "tr": {
+        "value": "Tarih müzesi"
+      },
+      "uk": {
+        "value": "Історичний музей",
+        "romanization": "Istorychnyy muzey"
+      },
+      "ur": {
+        "value": "تاریخ کا میوزیم",
+        "romanization": "tārīkh kā myūziyam"
+      },
+      "uz": {
+        "value": "Tarix muzeyi"
+      },
+      "vi": {
+        "value": "Bảo tàng lịch sử"
+      },
+      "zh": {
+        "value": "历史博物馆",
+        "romanization": "lìshǐ bówùguǎn"
+      }
+    },
+    "science_museum": {
+      "ar": {
+        "value": "متحف العلوم",
+        "romanization": "mathaf al-'ulum"
+      },
+      "az": {
+        "value": "Elm muzeyi"
+      },
+      "be": {
+        "value": "Музей навукі"
+      },
+      "bg": {
+        "value": "Музей на науката",
+        "romanization": "Muzey na naukata"
+      },
+      "bn": {
+        "value": "বিজ্ঞান জাদুঘর",
+        "romanization": "biggan jadughor"
+      },
+      "ca": {
+        "value": "Museu de ciència",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Vědecké muzeum"
+      },
+      "da": {
+        "value": "Videnskabsmuseum",
+        "article": "et"
+      },
+      "de": {
+        "value": "Wissenschaftsmuseum",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μουσείο επιστημών",
+        "article": "το",
+        "romanization": "Mouseio epistimon"
+      },
+      "en": {
+        "value": "Science museum"
+      },
+      "es": {
+        "value": "Museo de ciencia",
+        "article": "el"
+      },
+      "fa": {
+        "value": "موزه علوم",
+        "romanization": "mozeh olum"
+      },
+      "fi": {
+        "value": "Tiedemuseo"
+      },
+      "fil": {
+        "value": "Museo ng agham"
+      },
+      "fr": {
+        "value": "Musée des sciences",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Músaem eolaíochta"
+      },
+      "ha": {
+        "value": "Gidan kayan kimiyya"
+      },
+      "he": {
+        "value": "מוזיאון המדע",
+        "romanization": "muzeon hamada"
+      },
+      "hi": {
+        "value": "विज्ञान संग्रहालय",
+        "romanization": "vigyān sangrahālay"
+      },
+      "hu": {
+        "value": "Tudományos múzeum"
+      },
+      "hr": {
+        "value": "Znanstveni muzej"
+      },
+      "id": {
+        "value": "Museum sains"
+      },
+      "is": {
+        "value": "Vísindasafn"
+      },
+      "it": {
+        "value": "Museo della scienza",
+        "article": "il"
+      },
+      "ja": {
+        "value": "科学博物館",
+        "hiragana": "かがくはくぶつかん",
+        "katakana": "カガクハクブツカン",
+        "kanji": "科学博物館",
+        "romanization": "kagakuhakubutsukan"
+      },
+      "ko": {
+        "value": "과학 박물관",
+        "romanization": "gwahak bangmulgwan"
+      },
+      "lt": {
+        "value": "Mokslo muziejus"
+      },
+      "lv": {
+        "value": "Zinātnes muzejs"
+      },
+      "mn": {
+        "value": "Шинжлэх ухааны музей",
+        "romanization": "Shinjlekh ukhaany muzey"
+      },
+      "ms": {
+        "value": "Muzium sains"
+      },
+      "nb": {
+        "value": "Vitenskapsmuseum",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Wetenschapsmuseum",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Muzeum nauki"
+      },
+      "pt-BR": {
+        "value": "Museu de ciência",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Museu de ciência",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Muzeu de știință"
+      },
+      "ru": {
+        "value": "Научный музей",
+        "romanization": "Nauchnyy muzey"
+      },
+      "sk": {
+        "value": "Múzeum vedy"
+      },
+      "sl": {
+        "value": "Znanstveni muzej"
+      },
+      "sq": {
+        "value": "Muze shkencor"
+      },
+      "sv": {
+        "value": "Vetenskapsmuseum",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Makumbusho ya sayansi"
+      },
+      "th": {
+        "value": "พิพิธภัณฑ์วิทยาศาสตร์",
+        "romanization": "phiphitthaphan witthayasat"
+      },
+      "tr": {
+        "value": "Bilim müzesi"
+      },
+      "uk": {
+        "value": "Музей науки",
+        "romanization": "Muzey nauky"
+      },
+      "ur": {
+        "value": "سائنس میوزیم",
+        "romanization": "sāins myūziyam"
+      },
+      "uz": {
+        "value": "Fan muzeyi"
+      },
+      "vi": {
+        "value": "Bảo tàng khoa học"
+      },
+      "zh": {
+        "value": "科学博物馆",
+        "romanization": "kēxué bówùguǎn"
+      }
+    },
+    "natural_history_museum": {
+      "ar": {
+        "value": "متحف التاريخ الطبيعي",
+        "romanization": "mathaf at-tarikh at-tabi'i"
+      },
+      "az": {
+        "value": "Təbiət tarixi muzeyi"
+      },
+      "be": {
+        "value": "Музей прыродазнаўства"
+      },
+      "bg": {
+        "value": "Природонаучен музей",
+        "romanization": "Prirodonauchen muzey"
+      },
+      "bn": {
+        "value": "প্রাকৃতিক ইতিহাস জাদুঘর",
+        "romanization": "prakritik itihas jadughor"
+      },
+      "ca": {
+        "value": "Museu d’història natural",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Přírodovědné muzeum"
+      },
+      "da": {
+        "value": "Naturhistorisk museum",
+        "article": "et"
+      },
+      "de": {
+        "value": "Naturkundemuseum",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μουσείο φυσικής ιστορίας",
+        "article": "το",
+        "romanization": "Mouseio fysikis istorias"
+      },
+      "en": {
+        "value": "Natural history museum"
+      },
+      "es": {
+        "value": "Museo de historia natural",
+        "article": "el"
+      },
+      "fa": {
+        "value": "موزه تاریخ طبیعی",
+        "romanization": "mozeh tarikh-e tabi'i"
+      },
+      "fi": {
+        "value": "Luonnonhistoriallinen museo"
+      },
+      "fil": {
+        "value": "Museo ng likas na kasaysayan"
+      },
+      "fr": {
+        "value": "Musée d’histoire naturelle",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Músaem stair an dúlra"
+      },
+      "ha": {
+        "value": "Gidan tarihin halittu"
+      },
+      "he": {
+        "value": "מוזיאון טבע",
+        "romanization": "muzeon teva"
+      },
+      "hi": {
+        "value": "प्राकृतिक इतिहास संग्रहालय",
+        "romanization": "prākritik itihās sangrahālay"
+      },
+      "hu": {
+        "value": "Természettudományi múzeum"
+      },
+      "hr": {
+        "value": "Prirodoslovni muzej"
+      },
+      "id": {
+        "value": "Museum sejarah alam"
+      },
+      "is": {
+        "value": "Náttúrugripasafn"
+      },
+      "it": {
+        "value": "Museo di storia naturale",
+        "article": "il"
+      },
+      "ja": {
+        "value": "自然史博物館",
+        "hiragana": "しぜんしはくぶつかん",
+        "katakana": "シゼンシハクブツカン",
+        "kanji": "自然史博物館",
+        "romanization": "shizenshihakubutsukan"
+      },
+      "ko": {
+        "value": "자연사 박물관",
+        "romanization": "jayeonsa bangmulgwan"
+      },
+      "lt": {
+        "value": "Gamtos istorijos muziejus"
+      },
+      "lv": {
+        "value": "Dabas vēstures muzejs"
+      },
+      "mn": {
+        "value": "Байгалийн түүхийн музей",
+        "romanization": "Baygaliyn tüükhiyn muzey"
+      },
+      "ms": {
+        "value": "Muzium sejarah semula jadi"
+      },
+      "nb": {
+        "value": "Naturhistorisk museum",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Natuurhistorisch museum",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Muzeum historii naturalnej"
+      },
+      "pt-BR": {
+        "value": "Museu de história natural",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Museu de história natural",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Muzeu de istorie naturală"
+      },
+      "ru": {
+        "value": "Музей естественной истории",
+        "romanization": "Muzey yestestvennoy istorii"
+      },
+      "sk": {
+        "value": "Prírodovedné múzeum"
+      },
+      "sl": {
+        "value": "Naravoslovni muzej"
+      },
+      "sq": {
+        "value": "Muze historie natyrore"
+      },
+      "sv": {
+        "value": "Naturhistoriskt museum",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Makumbusho ya historia ya asili"
+      },
+      "th": {
+        "value": "พิพิธภัณฑ์ประวัติศาสตร์ธรรมชาติ",
+        "romanization": "phiphitthaphan prawatisat thammachat"
+      },
+      "tr": {
+        "value": "Doğa tarihi müzesi"
+      },
+      "uk": {
+        "value": "Музей природничої історії",
+        "romanization": "Muzey pryrodnychoyi istoriyi"
+      },
+      "ur": {
+        "value": "قدرتی تاریخ کا میوزیم",
+        "romanization": "qudratī tārīkh kā myūziyam"
+      },
+      "uz": {
+        "value": "Tabiiy tarix muzeyi"
+      },
+      "vi": {
+        "value": "Bảo tàng lịch sử tự nhiên"
+      },
+      "zh": {
+        "value": "自然历史博物馆",
+        "romanization": "zìrán lìshǐ bówùguǎn"
+      }
+    },
+    "children’s_museum": {
+      "ar": {
+        "value": "متحف الأطفال",
+        "romanization": "mathaf al-atfal"
+      },
+      "az": {
+        "value": "Uşaq muzeyi"
+      },
+      "be": {
+        "value": "Дзіцячы музей"
+      },
+      "bg": {
+        "value": "Детски музей",
+        "romanization": "Detski muzey"
+      },
+      "bn": {
+        "value": "শিশুদের জাদুঘর",
+        "romanization": "shishuder jadughor"
+      },
+      "ca": {
+        "value": "Museu infantil",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Dětské muzeum"
+      },
+      "da": {
+        "value": "Børnemuseum",
+        "article": "et"
+      },
+      "de": {
+        "value": "Kindermuseum",
+        "article": "das"
+      },
+      "el": {
+        "value": "Παιδικό μουσείο",
+        "article": "το",
+        "romanization": "Paidiko mouseio"
+      },
+      "en": {
+        "value": "Children’s museum"
+      },
+      "es": {
+        "value": "Museo infantil",
+        "article": "el"
+      },
+      "fa": {
+        "value": "موزه کودکان",
+        "romanization": "mozeh kudakan"
+      },
+      "fi": {
+        "value": "Lastenmuseo"
+      },
+      "fil": {
+        "value": "Museo ng mga bata"
+      },
+      "fr": {
+        "value": "Musée pour enfants",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Músaem leanaí"
+      },
+      "ha": {
+        "value": "Gidan kayan yara"
+      },
+      "he": {
+        "value": "מוזיאון ילדים",
+        "romanization": "muzeon yeladim"
+      },
+      "hi": {
+        "value": "बच्चों का संग्रहालय",
+        "romanization": "bachchon kā sangrahālay"
+      },
+      "hu": {
+        "value": "Gyermekmúzeum"
+      },
+      "hr": {
+        "value": "Dječji muzej"
+      },
+      "id": {
+        "value": "Museum anak-anak"
+      },
+      "is": {
+        "value": "Barnasafn"
+      },
+      "it": {
+        "value": "Museo dei bambini",
+        "article": "il"
+      },
+      "ja": {
+        "value": "子供博物館",
+        "hiragana": "こどもはくぶつかん",
+        "katakana": "コドモハクブツカン",
+        "kanji": "子供博物館",
+        "romanization": "kodomohakubutsukan"
+      },
+      "ko": {
+        "value": "어린이 박물관",
+        "romanization": "eorini bangmulgwan"
+      },
+      "lt": {
+        "value": "Vaikų muziejus"
+      },
+      "lv": {
+        "value": "Bērnu muzejs"
+      },
+      "mn": {
+        "value": "Хүүхдийн музей",
+        "romanization": "Khüükhdiyn muzey"
+      },
+      "ms": {
+        "value": "Muzium kanak-kanak"
+      },
+      "nb": {
+        "value": "Barnemuseum",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Kindermuseum",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Muzeum dziecięce"
+      },
+      "pt-BR": {
+        "value": "Museu infantil",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Museu infantil",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Muzeu pentru copii"
+      },
+      "ru": {
+        "value": "Детский музей",
+        "romanization": "Detskiy muzey"
+      },
+      "sk": {
+        "value": "Detské múzeum"
+      },
+      "sl": {
+        "value": "Otroški muzej"
+      },
+      "sq": {
+        "value": "Muze fëmijësh"
+      },
+      "sv": {
+        "value": "Barnmuseum",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Makumbusho ya watoto"
+      },
+      "th": {
+        "value": "พิพิธภัณฑ์เด็ก",
+        "romanization": "phiphitthaphan dek"
+      },
+      "tr": {
+        "value": "Çocuk müzesi"
+      },
+      "uk": {
+        "value": "Дитячий музей",
+        "romanization": "Dytyachyy muzey"
+      },
+      "ur": {
+        "value": "بچوں کا میوزیم",
+        "romanization": "bachchon kā myūziyam"
+      },
+      "uz": {
+        "value": "Bolalar muzeyi"
+      },
+      "vi": {
+        "value": "Bảo tàng thiếu nhi"
+      },
+      "zh": {
+        "value": "儿童博物馆",
+        "romanization": "értóng bówùguǎn"
+      }
+    }
+  }
+}

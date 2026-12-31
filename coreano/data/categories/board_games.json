@@ -1,0 +1,2176 @@
+{
+  "default": {
+    "board_games": {
+      "ar": {
+        "value": "ألعاب الطاولة",
+        "romanization": "al'ab at-tawila"
+      },
+      "az": {
+        "value": "Stolüstü oyunlar"
+      },
+      "be": {
+        "value": "Настольныя гульні"
+      },
+      "bg": {
+        "value": "Настолни игри",
+        "romanization": "Nastolni igri"
+      },
+      "bn": {
+        "value": "বোর্ড গেম",
+        "romanization": "borḍ gem"
+      },
+      "ca": {
+        "value": "Jocs de taula",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Deskové hry"
+      },
+      "da": {
+        "value": "Brætspil"
+      },
+      "de": {
+        "value": "Brettspiele",
+        "article": "die"
+      },
+      "el": {
+        "value": "Επιτραπέζια παιχνίδια",
+        "article": "τα",
+        "romanization": "Epitrapezia paichnidia"
+      },
+      "en": {
+        "value": "Board games"
+      },
+      "es": {
+        "value": "Juegos de mesa",
+        "article": "los"
+      },
+      "fa": {
+        "value": "بازی‌های رومیزی",
+        "romanization": "bazi-ha-ye rumizi"
+      },
+      "fi": {
+        "value": "Lautapelit"
+      },
+      "fil": {
+        "value": "Board games"
+      },
+      "fr": {
+        "value": "Jeux de société",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Cluichí boird"
+      },
+      "ha": {
+        "value": "Wasannin allo"
+      },
+      "he": {
+        "value": "משחקי לוח",
+        "romanization": "miskhakey luakh"
+      },
+      "hi": {
+        "value": "बोर्ड गेम",
+        "romanization": "borḍ gem"
+      },
+      "hu": {
+        "value": "Társasjátékok"
+      },
+      "hr": {
+        "value": "Društvene igre"
+      },
+      "id": {
+        "value": "Permainan papan"
+      },
+      "is": {
+        "value": "Borðspil"
+      },
+      "it": {
+        "value": "Giochi da tavolo",
+        "article": "i"
+      },
+      "ja": {
+        "value": "ボードゲーム",
+        "hiragana": "ぼーどげーむ",
+        "katakana": "ボードゲーム",
+        "romanization": "bōdogēmu"
+      },
+      "ko": {
+        "value": "보드게임",
+        "romanization": "bodeugeim"
+      },
+      "lt": {
+        "value": "Stalo žaidimai"
+      },
+      "lv": {
+        "value": "Galda spēles"
+      },
+      "mn": {
+        "value": "Хөлөгт тоглоом",
+        "romanization": "Khölögt togloom"
+      },
+      "ms": {
+        "value": "Permainan papan"
+      },
+      "nb": {
+        "value": "Brettspill"
+      },
+      "nl": {
+        "value": "Bordspellen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Gry planszowe"
+      },
+      "pt-BR": {
+        "value": "Jogos de tabuleiro",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Jogo de tabuleiro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Jocuri de societate"
+      },
+      "ru": {
+        "value": "Настольные игры",
+        "romanization": "Nastolnyye igry"
+      },
+      "sk": {
+        "value": "Spoločenské hry"
+      },
+      "sl": {
+        "value": "Namizne igre"
+      },
+      "sq": {
+        "value": "Lojëra tavoline"
+      },
+      "sv": {
+        "value": "Brädspel"
+      },
+      "sw": {
+        "value": "Michezo ya ubao"
+      },
+      "th": {
+        "value": "เกมกระดาน",
+        "romanization": "kem kradan"
+      },
+      "tr": {
+        "value": "Masa oyunları"
+      },
+      "uk": {
+        "value": "Настільні ігри",
+        "romanization": "Nastilni ihry"
+      },
+      "ur": {
+        "value": "بورڈ گیمز",
+        "romanization": "borḍ gemz"
+      },
+      "uz": {
+        "value": "Stol o‘yinlari"
+      },
+      "vi": {
+        "value": "Trò chơi trên bàn"
+      },
+      "zh": {
+        "value": "桌面游戏",
+        "romanization": "zhuōmiàn yóuxì"
+      }
+    },
+    "chess": {
+      "with_image": true,
+      "ar": {
+        "value": "شطرنج",
+        "romanization": "shatranj"
+      },
+      "az": {
+        "value": "Şahmat"
+      },
+      "be": {
+        "value": "Шахматы"
+      },
+      "bg": {
+        "value": "Шах",
+        "romanization": "Shah"
+      },
+      "bn": {
+        "value": "দাবা",
+        "romanization": "daba"
+      },
+      "ca": {
+        "value": "Escacs",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Šachy"
+      },
+      "da": {
+        "value": "Skak"
+      },
+      "de": {
+        "value": "Schach",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σκάκι",
+        "article": "το",
+        "romanization": "Skaki"
+      },
+      "en": {
+        "value": "Chess"
+      },
+      "es": {
+        "value": "Ajedrez",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شطرنج",
+        "romanization": "shatranj"
+      },
+      "fi": {
+        "value": "Shakki"
+      },
+      "fil": {
+        "value": "Ahedres"
+      },
+      "fr": {
+        "value": "Échecs",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Ficheall"
+      },
+      "ha": {
+        "value": "Shataranj"
+      },
+      "he": {
+        "value": "שחמט",
+        "romanization": "shakhmat"
+      },
+      "hi": {
+        "value": "शतरंज",
+        "romanization": "shatranj"
+      },
+      "hu": {
+        "value": "Sakk"
+      },
+      "hr": {
+        "value": "Šah"
+      },
+      "id": {
+        "value": "Catur"
+      },
+      "is": {
+        "value": "Skák"
+      },
+      "it": {
+        "value": "Scacchi",
+        "article": "gli"
+      },
+      "ja": {
+        "value": "チェス",
+        "hiragana": "ちぇす",
+        "katakana": "チェス",
+        "romanization": "chesu"
+      },
+      "ko": {
+        "value": "체스",
+        "romanization": "cheseu"
+      },
+      "lt": {
+        "value": "Šachmatai"
+      },
+      "lv": {
+        "value": "Šahs"
+      },
+      "mn": {
+        "value": "Шатар",
+        "romanization": "Shatar"
+      },
+      "ms": {
+        "value": "Catur"
+      },
+      "nb": {
+        "value": "Sjakk"
+      },
+      "nl": {
+        "value": "Schaken",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Szachy"
+      },
+      "pt-BR": {
+        "value": "Xadrez",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Xadrez",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Șah"
+      },
+      "ru": {
+        "value": "Шахматы",
+        "romanization": "Shakhmaty"
+      },
+      "sk": {
+        "value": "Šachy"
+      },
+      "sl": {
+        "value": "Šah"
+      },
+      "sq": {
+        "value": "Shah"
+      },
+      "sv": {
+        "value": "Schack"
+      },
+      "sw": {
+        "value": "Chesi"
+      },
+      "th": {
+        "value": "หมากรุก",
+        "romanization": "mak ruk"
+      },
+      "tr": {
+        "value": "Satranç"
+      },
+      "uk": {
+        "value": "Шахи",
+        "romanization": "Shakhy"
+      },
+      "ur": {
+        "value": "شطرنج",
+        "romanization": "shatranj"
+      },
+      "uz": {
+        "value": "Shaxmat"
+      },
+      "vi": {
+        "value": "Cờ vua"
+      },
+      "zh": {
+        "value": "国际象棋",
+        "romanization": "guójì xiàngqí"
+      }
+    },
+    "checkers": {
+      "ar": {
+        "value": "داما",
+        "romanization": "dama"
+      },
+      "az": {
+        "value": "Dama"
+      },
+      "be": {
+        "value": "Шашкі"
+      },
+      "bg": {
+        "value": "Дама",
+        "romanization": "Dama"
+      },
+      "bn": {
+        "value": "চেকার্স",
+        "romanization": "chekars"
+      },
+      "ca": {
+        "value": "Dames",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Dáma"
+      },
+      "da": {
+        "value": "Dam"
+      },
+      "de": {
+        "value": "Dame",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ντάμα",
+        "article": "η",
+        "romanization": "Dama"
+      },
+      "en": {
+        "value": "Checkers"
+      },
+      "es": {
+        "value": "Damas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "داما",
+        "romanization": "dama"
+      },
+      "fi": {
+        "value": "Tammi"
+      },
+      "fil": {
+        "value": "Dama"
+      },
+      "fr": {
+        "value": "Dames",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Táiplis bheag"
+      },
+      "ha": {
+        "value": "Dara"
+      },
+      "he": {
+        "value": "דמקה",
+        "romanization": "damka"
+      },
+      "hi": {
+        "value": "चेकर्स",
+        "romanization": "chekars"
+      },
+      "hu": {
+        "value": "Dáma"
+      },
+      "hr": {
+        "value": "Dame"
+      },
+      "id": {
+        "value": "Dam"
+      },
+      "is": {
+        "value": "Dammur"
+      },
+      "it": {
+        "value": "Dama",
+        "article": "la"
+      },
+      "ja": {
+        "value": "チェッカー",
+        "hiragana": "ちぇっかー",
+        "katakana": "チェッカー",
+        "romanization": "chekkā"
+      },
+      "ko": {
+        "value": "체커",
+        "romanization": "chekeo"
+      },
+      "lt": {
+        "value": "Šaškės"
+      },
+      "lv": {
+        "value": "Dambrete"
+      },
+      "mn": {
+        "value": "Даам",
+        "romanization": "Daam"
+      },
+      "ms": {
+        "value": "Dam"
+      },
+      "nb": {
+        "value": "Dam"
+      },
+      "nl": {
+        "value": "Dammen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Warcaby"
+      },
+      "pt-BR": {
+        "value": "Damas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Damas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Dame"
+      },
+      "ru": {
+        "value": "Шашки",
+        "romanization": "Shashki"
+      },
+      "sk": {
+        "value": "Dáma"
+      },
+      "sl": {
+        "value": "Dame"
+      },
+      "sq": {
+        "value": "Dama"
+      },
+      "sv": {
+        "value": "Damspel"
+      },
+      "sw": {
+        "value": "Drafu"
+      },
+      "th": {
+        "value": "หมากฮอส",
+        "romanization": "mak hot"
+      },
+      "tr": {
+        "value": "Dama"
+      },
+      "uk": {
+        "value": "Шашки",
+        "romanization": "Shashky"
+      },
+      "ur": {
+        "value": "چیکرز",
+        "romanization": "chekarz"
+      },
+      "uz": {
+        "value": "Shashka"
+      },
+      "vi": {
+        "value": "Cờ đam"
+      },
+      "zh": {
+        "value": "西洋跳棋",
+        "romanization": "xīyáng tiàoqí"
+      }
+    },
+    "backgammon": {
+      "ar": {
+        "value": "طاولة الزهر",
+        "romanization": "tawilat az-zahr"
+      },
+      "az": {
+        "value": "Nərd"
+      },
+      "be": {
+        "value": "Нарды"
+      },
+      "bg": {
+        "value": "Табла",
+        "romanization": "Tabla"
+      },
+      "bn": {
+        "value": "ব্যাকগ্যামন",
+        "romanization": "bakgamon"
+      },
+      "ca": {
+        "value": "Backgammon",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Vrhcáby"
+      },
+      "da": {
+        "value": "Backgammon"
+      },
+      "de": {
+        "value": "Backgammon",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τάβλι",
+        "article": "το",
+        "romanization": "Tavli"
+      },
+      "en": {
+        "value": "Backgammon"
+      },
+      "es": {
+        "value": "Backgammon",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تخته نرد",
+        "romanization": "takhteh nard"
+      },
+      "fi": {
+        "value": "Backgammon"
+      },
+      "fil": {
+        "value": "Backgammon"
+      },
+      "fr": {
+        "value": "Backgammon",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Táiplis mhór"
+      },
+      "ha": {
+        "value": "Bakgamon"
+      },
+      "he": {
+        "value": "שש בש",
+        "romanization": "shesh besh"
+      },
+      "hi": {
+        "value": "बैकगैमोन",
+        "romanization": "baikgaimon"
+      },
+      "hu": {
+        "value": "Ostábla"
+      },
+      "hr": {
+        "value": "Backgammon"
+      },
+      "id": {
+        "value": "Backgammon"
+      },
+      "is": {
+        "value": "Kotra"
+      },
+      "it": {
+        "value": "Backgammon",
+        "article": "il"
+      },
+      "ja": {
+        "value": "バックギャモン",
+        "hiragana": "ばっくぎゃもん",
+        "katakana": "バックギャモン",
+        "romanization": "bakkugyamon"
+      },
+      "ko": {
+        "value": "백개먼",
+        "romanization": "baekgaemeon"
+      },
+      "lt": {
+        "value": "Nardai"
+      },
+      "lv": {
+        "value": "Nardi"
+      },
+      "mn": {
+        "value": "Нард",
+        "romanization": "Nard"
+      },
+      "ms": {
+        "value": "Backgammon"
+      },
+      "nb": {
+        "value": "Backgammon"
+      },
+      "nl": {
+        "value": "Backgammon",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Tryktrak"
+      },
+      "pt-BR": {
+        "value": "Gamão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Gamão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Table"
+      },
+      "ru": {
+        "value": "Нарды",
+        "romanization": "Nardy"
+      },
+      "sk": {
+        "value": "Backgammon"
+      },
+      "sl": {
+        "value": "Backgammon"
+      },
+      "sq": {
+        "value": "Tavëll"
+      },
+      "sv": {
+        "value": "Backgammon"
+      },
+      "sw": {
+        "value": "Backgammon"
+      },
+      "th": {
+        "value": "แบ็คแกมมอน",
+        "romanization": "baekkaemmon"
+      },
+      "tr": {
+        "value": "Tavla"
+      },
+      "uk": {
+        "value": "Нарди",
+        "romanization": "Nardy"
+      },
+      "ur": {
+        "value": "بیک گیمون",
+        "romanization": "baik gaimon"
+      },
+      "uz": {
+        "value": "Nard"
+      },
+      "vi": {
+        "value": "Cờ tào cáo"
+      },
+      "zh": {
+        "value": "双陆棋",
+        "romanization": "shuānglùqí"
+      }
+    },
+    "dice": {
+      "with_image": true,
+      "ar": {
+        "value": "نرد",
+        "romanization": "nard"
+      },
+      "az": {
+        "value": "Zər"
+      },
+      "be": {
+        "value": "Кубік"
+      },
+      "bg": {
+        "value": "Зар",
+        "romanization": "Zar"
+      },
+      "bn": {
+        "value": "পাশা",
+        "romanization": "pasha"
+      },
+      "ca": {
+        "value": "Dau",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kostky"
+      },
+      "da": {
+        "value": "Terning",
+        "article": "en"
+      },
+      "de": {
+        "value": "Würfel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ζάρι",
+        "article": "το",
+        "romanization": "Zari"
+      },
+      "en": {
+        "value": "Dice"
+      },
+      "es": {
+        "value": "Dados",
+        "article": "los"
+      },
+      "fa": {
+        "value": "تاس",
+        "romanization": "tas"
+      },
+      "fi": {
+        "value": "Noppa"
+      },
+      "fil": {
+        "value": "Dado"
+      },
+      "fr": {
+        "value": "Dé",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Dísle"
+      },
+      "ha": {
+        "value": "Kuru"
+      },
+      "he": {
+        "value": "קובייה",
+        "romanization": "kubiya"
+      },
+      "hi": {
+        "value": "पासा",
+        "romanization": "pāsā"
+      },
+      "hu": {
+        "value": "Dobókocka"
+      },
+      "hr": {
+        "value": "Kocka"
+      },
+      "id": {
+        "value": "Dadu"
+      },
+      "is": {
+        "value": "Teningar"
+      },
+      "it": {
+        "value": "Dado",
+        "article": "il"
+      },
+      "ja": {
+        "value": "サイコロ",
+        "hiragana": "さいころ",
+        "katakana": "サイコロ",
+        "kanji": "賽子",
+        "romanization": "saikoro"
+      },
+      "ko": {
+        "value": "주사위",
+        "romanization": "jusawi"
+      },
+      "lt": {
+        "value": "Kauliukas"
+      },
+      "lv": {
+        "value": "Kauliņš"
+      },
+      "mn": {
+        "value": "Шоо",
+        "romanization": "Shoo"
+      },
+      "ms": {
+        "value": "Dadu"
+      },
+      "nb": {
+        "value": "Terning",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Dobbelsteen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kostka"
+      },
+      "pt-BR": {
+        "value": "Dado",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Dado",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Zar"
+      },
+      "ru": {
+        "value": "Кубик",
+        "romanization": "Kubik"
+      },
+      "sk": {
+        "value": "Kocka"
+      },
+      "sl": {
+        "value": "Kocka"
+      },
+      "sq": {
+        "value": "Zar"
+      },
+      "sv": {
+        "value": "Tärning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kete"
+      },
+      "th": {
+        "value": "ลูกเต๋า",
+        "romanization": "luk tao"
+      },
+      "tr": {
+        "value": "Zar"
+      },
+      "uk": {
+        "value": "Гральний кубик",
+        "romanization": "Hralnyy kubyk"
+      },
+      "ur": {
+        "value": "پاسہ",
+        "romanization": "pāsa"
+      },
+      "uz": {
+        "value": "Zar"
+      },
+      "vi": {
+        "value": "Xúc xắc"
+      },
+      "zh": {
+        "value": "骰子",
+        "romanization": "tóuzi"
+      }
+    },
+    "game_piece": {
+      "with_image": true,
+      "ar": {
+        "value": "قطعة لعب",
+        "romanization": "qit'at la'ib"
+      },
+      "az": {
+        "value": "Oyun fiquru"
+      },
+      "be": {
+        "value": "Гульнявая фішка"
+      },
+      "bg": {
+        "value": "Игрална фигура",
+        "romanization": "Igralna figura"
+      },
+      "bn": {
+        "value": "খেলার গুটি",
+        "romanization": "khelar guṭi"
+      },
+      "ca": {
+        "value": "Fitxa de joc",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Herní figurka"
+      },
+      "da": {
+        "value": "Spillebrik",
+        "article": "en"
+      },
+      "de": {
+        "value": "Spielfigur",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πιόνι",
+        "article": "το",
+        "romanization": "Pioni"
+      },
+      "en": {
+        "value": "Game piece"
+      },
+      "es": {
+        "value": "Ficha",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مهره بازی",
+        "romanization": "mohreh bazi"
+      },
+      "fi": {
+        "value": "Pelinappula"
+      },
+      "fil": {
+        "value": "Piyesa ng laro"
+      },
+      "fr": {
+        "value": "Pion de jeu",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Píosa cluiche"
+      },
+      "ha": {
+        "value": "Guntun wasa"
+      },
+      "he": {
+        "value": "כלי משחק",
+        "romanization": "kli miskhak"
+      },
+      "hi": {
+        "value": "खेल का मोहरा",
+        "romanization": "khel kā mohrā"
+      },
+      "hu": {
+        "value": "Játékfigura"
+      },
+      "hr": {
+        "value": "Figura za igru"
+      },
+      "id": {
+        "value": "Bidak permainan"
+      },
+      "is": {
+        "value": "Spilapeð"
+      },
+      "it": {
+        "value": "Pedina",
+        "article": "la"
+      },
+      "ja": {
+        "value": "駒",
+        "hiragana": "こま",
+        "katakana": "コマ",
+        "kanji": "駒",
+        "romanization": "koma"
+      },
+      "ko": {
+        "value": "말",
+        "romanization": "mal"
+      },
+      "lt": {
+        "value": "Žaidimo figūrėlė"
+      },
+      "lv": {
+        "value": "Spēles figūra"
+      },
+      "mn": {
+        "value": "Тоглоомын дүрс",
+        "romanization": "Togloomyn dürs"
+      },
+      "ms": {
+        "value": "Bidak permainan"
+      },
+      "nb": {
+        "value": "Spillbrikke",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Speelstuk",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Pionek"
+      },
+      "pt-BR": {
+        "value": "Peça do jogo",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Peça do jogo",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Piesă de joc"
+      },
+      "ru": {
+        "value": "Фишка",
+        "romanization": "Fishka"
+      },
+      "sk": {
+        "value": "Hracia figúrka"
+      },
+      "sl": {
+        "value": "Igralna figura"
+      },
+      "sq": {
+        "value": "Gur loje"
+      },
+      "sv": {
+        "value": "Spelpjäs",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kipande cha mchezo"
+      },
+      "th": {
+        "value": "ตัวเกม",
+        "romanization": "tua kem"
+      },
+      "tr": {
+        "value": "Oyun taşı"
+      },
+      "uk": {
+        "value": "Фішка",
+        "romanization": "Fishka"
+      },
+      "ur": {
+        "value": "گیم کا ٹکڑا",
+        "romanization": "gem kā ṭukṛā"
+      },
+      "uz": {
+        "value": "O‘yin donasi"
+      },
+      "vi": {
+        "value": "Quân cờ"
+      },
+      "zh": {
+        "value": "棋子",
+        "romanization": "qízǐ"
+      }
+    },
+    "game_board": {
+      "with_image": true,
+      "ar": {
+        "value": "لوحة اللعب",
+        "romanization": "lawhat al-la'ib"
+      },
+      "az": {
+        "value": "Oyun taxtası"
+      },
+      "be": {
+        "value": "Гульнявая дошка"
+      },
+      "bg": {
+        "value": "Дъска за игри",
+        "romanization": "Daska za igri"
+      },
+      "bn": {
+        "value": "খেলার বোর্ড",
+        "romanization": "khelar borḍ"
+      },
+      "ca": {
+        "value": "Tauler de joc",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Hrací deska"
+      },
+      "da": {
+        "value": "Spillebræt",
+        "article": "et"
+      },
+      "de": {
+        "value": "Spielbrett",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ταμπλό",
+        "article": "το",
+        "romanization": "Tablo"
+      },
+      "en": {
+        "value": "Game board"
+      },
+      "es": {
+        "value": "Tablero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تخته بازی",
+        "romanization": "takhteh bazi"
+      },
+      "fi": {
+        "value": "Pelilauta"
+      },
+      "fil": {
+        "value": "Game board"
+      },
+      "fr": {
+        "value": "Plateau de jeu",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Clár cluiche"
+      },
+      "ha": {
+        "value": "Allon wasa"
+      },
+      "he": {
+        "value": "לוח משחק",
+        "romanization": "luakh miskhak"
+      },
+      "hi": {
+        "value": "खेल बोर्ड",
+        "romanization": "khel borḍ"
+      },
+      "hu": {
+        "value": "Játéktábla"
+      },
+      "hr": {
+        "value": "Igraća ploča"
+      },
+      "id": {
+        "value": "Papan permainan"
+      },
+      "is": {
+        "value": "Spilaborð"
+      },
+      "it": {
+        "value": "Tabellone di gioco",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ゲーム盤",
+        "hiragana": "げーむばん",
+        "katakana": "ゲームバン",
+        "kanji": "ゲーム盤",
+        "romanization": "gēmuban"
+      },
+      "ko": {
+        "value": "게임판",
+        "romanization": "geimpan"
+      },
+      "lt": {
+        "value": "Žaidimo lenta"
+      },
+      "lv": {
+        "value": "Spēles dēlis"
+      },
+      "mn": {
+        "value": "Тоглоомын хөлөг",
+        "romanization": "Togloomyn khölög"
+      },
+      "ms": {
+        "value": "Papan permainan"
+      },
+      "nb": {
+        "value": "Spillbrett",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Spelbord",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Plansza do gry"
+      },
+      "pt-BR": {
+        "value": "Tabuleiro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Tabuleiro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tablă de joc"
+      },
+      "ru": {
+        "value": "Игровое поле",
+        "romanization": "Igrovoye pole"
+      },
+      "sk": {
+        "value": "Hracia doska"
+      },
+      "sl": {
+        "value": "Igralna plošča"
+      },
+      "sq": {
+        "value": "Tabelë loje"
+      },
+      "sv": {
+        "value": "Spelbräde",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Ubao wa mchezo"
+      },
+      "th": {
+        "value": "กระดานเกม",
+        "romanization": "kradan kem"
+      },
+      "tr": {
+        "value": "Oyun tahtası"
+      },
+      "uk": {
+        "value": "Ігрова дошка",
+        "romanization": "Ihrova doshka"
+      },
+      "ur": {
+        "value": "گیم بورڈ",
+        "romanization": "gem borḍ"
+      },
+      "uz": {
+        "value": "O‘yin taxtasi"
+      },
+      "vi": {
+        "value": "Bàn cờ"
+      },
+      "zh": {
+        "value": "棋盘",
+        "romanization": "qípán"
+      }
+    },
+    "turn": {
+      "ar": {
+        "value": "دور",
+        "romanization": "dawr"
+      },
+      "az": {
+        "value": "Növbə"
+      },
+      "be": {
+        "value": "Ход"
+      },
+      "bg": {
+        "value": "Ход",
+        "romanization": "Hod"
+      },
+      "bn": {
+        "value": "চাল",
+        "romanization": "chal"
+      },
+      "ca": {
+        "value": "Torn",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Tah"
+      },
+      "da": {
+        "value": "Tur",
+        "article": "en"
+      },
+      "de": {
+        "value": "Zug",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σειρά",
+        "article": "η",
+        "romanization": "Seira"
+      },
+      "en": {
+        "value": "Turn"
+      },
+      "es": {
+        "value": "Turno",
+        "article": "el"
+      },
+      "fa": {
+        "value": "نوبت",
+        "romanization": "nobat"
+      },
+      "fi": {
+        "value": "Vuoro"
+      },
+      "fil": {
+        "value": "Turno"
+      },
+      "fr": {
+        "value": "Tour",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Seal"
+      },
+      "ha": {
+        "value": "Juyi"
+      },
+      "he": {
+        "value": "תור",
+        "romanization": "tor"
+      },
+      "hi": {
+        "value": "बारी",
+        "romanization": "bārī"
+      },
+      "hu": {
+        "value": "Kör"
+      },
+      "hr": {
+        "value": "Potez"
+      },
+      "id": {
+        "value": "Giliran"
+      },
+      "is": {
+        "value": "Röð"
+      },
+      "it": {
+        "value": "Turno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ターン",
+        "hiragana": "たーん",
+        "katakana": "ターン",
+        "romanization": "tān"
+      },
+      "ko": {
+        "value": "차례",
+        "romanization": "charye"
+      },
+      "lt": {
+        "value": "Ėjimas"
+      },
+      "lv": {
+        "value": "Gājiens"
+      },
+      "mn": {
+        "value": "Ээлж",
+        "romanization": "Eelj"
+      },
+      "ms": {
+        "value": "Giliran"
+      },
+      "nb": {
+        "value": "Tur",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Beurt",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kolejka"
+      },
+      "pt-BR": {
+        "value": "Vez",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Vez",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Rând"
+      },
+      "ru": {
+        "value": "Ход",
+        "romanization": "Khod"
+      },
+      "sk": {
+        "value": "Ťah"
+      },
+      "sl": {
+        "value": "Poteza"
+      },
+      "sq": {
+        "value": "Radhë"
+      },
+      "sv": {
+        "value": "Tur",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Zamu"
+      },
+      "th": {
+        "value": "ตา",
+        "romanization": "ta"
+      },
+      "tr": {
+        "value": "Sıra"
+      },
+      "uk": {
+        "value": "Хід",
+        "romanization": "Khid"
+      },
+      "ur": {
+        "value": "باری",
+        "romanization": "bārī"
+      },
+      "uz": {
+        "value": "Navbat"
+      },
+      "vi": {
+        "value": "Lượt chơi"
+      },
+      "zh": {
+        "value": "回合",
+        "romanization": "huíhé"
+      }
+    },
+    "winner": {
+      "with_image": true,
+      "ar": {
+        "value": "فائز",
+        "romanization": "fa'iz"
+      },
+      "az": {
+        "value": "Qalib"
+      },
+      "be": {
+        "value": "Пераможца"
+      },
+      "bg": {
+        "value": "Победител",
+        "romanization": "Pobeditel"
+      },
+      "bn": {
+        "value": "বিজয়ী",
+        "romanization": "bijoyi"
+      },
+      "ca": {
+        "value": "Guanyador",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Vítěz"
+      },
+      "da": {
+        "value": "Vinder",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gewinner",
+        "article": "der"
+      },
+      "el": {
+        "value": "Νικητής",
+        "article": "ο",
+        "romanization": "Nikitis"
+      },
+      "en": {
+        "value": "Winner"
+      },
+      "es": {
+        "value": "Ganador",
+        "article": "el"
+      },
+      "fa": {
+        "value": "برنده",
+        "romanization": "barandeh"
+      },
+      "fi": {
+        "value": "Voittaja"
+      },
+      "fil": {
+        "value": "Panalo"
+      },
+      "fr": {
+        "value": "Gagnant",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Buaiteoir"
+      },
+      "ha": {
+        "value": "Mai nasara"
+      },
+      "he": {
+        "value": "מנצח",
+        "romanization": "menatse'akh"
+      },
+      "hi": {
+        "value": "विजेता",
+        "romanization": "vijetā"
+      },
+      "hu": {
+        "value": "Győztes"
+      },
+      "hr": {
+        "value": "Pobjednik"
+      },
+      "id": {
+        "value": "Pemenang"
+      },
+      "is": {
+        "value": "Sigurvegari"
+      },
+      "it": {
+        "value": "Vincitore",
+        "article": "il"
+      },
+      "ja": {
+        "value": "勝者",
+        "hiragana": "しょうしゃ",
+        "katakana": "ショウシャ",
+        "kanji": "勝者",
+        "romanization": "shōsha"
+      },
+      "ko": {
+        "value": "승자",
+        "romanization": "seungja"
+      },
+      "lt": {
+        "value": "Laimėtojas"
+      },
+      "lv": {
+        "value": "Uzvarētājs"
+      },
+      "mn": {
+        "value": "Ялагч",
+        "romanization": "Yalagch"
+      },
+      "ms": {
+        "value": "Pemenang"
+      },
+      "nb": {
+        "value": "Vinner",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Winnaar",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zwycięzca"
+      },
+      "pt-BR": {
+        "value": "Vencedor",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Vencedor",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Câștigător"
+      },
+      "ru": {
+        "value": "Победитель",
+        "romanization": "Pobeditel"
+      },
+      "sk": {
+        "value": "Víťaz"
+      },
+      "sl": {
+        "value": "Zmagovalec"
+      },
+      "sq": {
+        "value": "Fitues"
+      },
+      "sv": {
+        "value": "Vinnare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mshindi"
+      },
+      "th": {
+        "value": "ผู้ชนะ",
+        "romanization": "phu chana"
+      },
+      "tr": {
+        "value": "Kazanan"
+      },
+      "uk": {
+        "value": "Переможець",
+        "romanization": "Peremozhets"
+      },
+      "ur": {
+        "value": "فاتح",
+        "romanization": "fātih"
+      },
+      "uz": {
+        "value": "G‘olib"
+      },
+      "vi": {
+        "value": "Người thắng cuộc"
+      },
+      "zh": {
+        "value": "赢家",
+        "romanization": "yíngjiā"
+      }
+    },
+    "loser": {
+      "ar": {
+        "value": "خاسر",
+        "romanization": "khasir"
+      },
+      "az": {
+        "value": "Uduzan"
+      },
+      "be": {
+        "value": "Пераможаны"
+      },
+      "bg": {
+        "value": "Губещ",
+        "romanization": "Gubesht"
+      },
+      "bn": {
+        "value": "পরাজিত",
+        "romanization": "porajit"
+      },
+      "ca": {
+        "value": "Perdedor",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Poražený"
+      },
+      "da": {
+        "value": "Taber",
+        "article": "en"
+      },
+      "de": {
+        "value": "Verlierer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ηττημένος",
+        "article": "ο",
+        "romanization": "Ittimenos"
+      },
+      "en": {
+        "value": "Loser"
+      },
+      "es": {
+        "value": "Perdedor",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بازنده",
+        "romanization": "bazandeh"
+      },
+      "fi": {
+        "value": "Häviäjä"
+      },
+      "fil": {
+        "value": "Talo"
+      },
+      "fr": {
+        "value": "Perdant",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Caillteoir"
+      },
+      "ha": {
+        "value": "Mai rashin nasara"
+      },
+      "he": {
+        "value": "מפסיד",
+        "romanization": "mafsid"
+      },
+      "hi": {
+        "value": "हारने वाला",
+        "romanization": "hārne vālā"
+      },
+      "hu": {
+        "value": "Vesztes"
+      },
+      "hr": {
+        "value": "Gubitnik"
+      },
+      "id": {
+        "value": "Yang kalah"
+      },
+      "is": {
+        "value": "Tapari"
+      },
+      "it": {
+        "value": "Perdente",
+        "article": "il"
+      },
+      "ja": {
+        "value": "敗者",
+        "hiragana": "はいしゃ",
+        "katakana": "ハイシャ",
+        "kanji": "敗者",
+        "romanization": "haisha"
+      },
+      "ko": {
+        "value": "패자",
+        "romanization": "paeja"
+      },
+      "lt": {
+        "value": "Pralaimėtojas"
+      },
+      "lv": {
+        "value": "Zaudētājs"
+      },
+      "mn": {
+        "value": "Хожигдогч",
+        "romanization": "Khojigdogch"
+      },
+      "ms": {
+        "value": "Yang kalah"
+      },
+      "nb": {
+        "value": "Taper",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Verliezer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przegrany"
+      },
+      "pt-BR": {
+        "value": "Perdedor",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Perdedor",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Învins"
+      },
+      "ru": {
+        "value": "Проигравший",
+        "romanization": "Proigravshiy"
+      },
+      "sk": {
+        "value": "Porazený"
+      },
+      "sl": {
+        "value": "Poraženec"
+      },
+      "sq": {
+        "value": "Humbës"
+      },
+      "sv": {
+        "value": "Förlorare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mshindwa"
+      },
+      "th": {
+        "value": "ผู้แพ้",
+        "romanization": "phu phae"
+      },
+      "tr": {
+        "value": "Kaybeden"
+      },
+      "uk": {
+        "value": "Переможений",
+        "romanization": "Peremozhenyy"
+      },
+      "ur": {
+        "value": "ہارنے والا",
+        "romanization": "hārne wālā"
+      },
+      "uz": {
+        "value": "Mag‘lub"
+      },
+      "vi": {
+        "value": "Người thua cuộc"
+      },
+      "zh": {
+        "value": "输家",
+        "romanization": "shūjiā"
+      }
+    },
+    "rule": {
+      "ar": {
+        "value": "قاعدة",
+        "romanization": "qa'ida"
+      },
+      "az": {
+        "value": "Qayda"
+      },
+      "be": {
+        "value": "Правіла"
+      },
+      "bg": {
+        "value": "Правило",
+        "romanization": "Pravilo"
+      },
+      "bn": {
+        "value": "নিয়ম",
+        "romanization": "niyom"
+      },
+      "ca": {
+        "value": "Regla",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Pravidlo"
+      },
+      "da": {
+        "value": "Regel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Regel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κανόνας",
+        "article": "ο",
+        "romanization": "Kanonas"
+      },
+      "en": {
+        "value": "Rule"
+      },
+      "es": {
+        "value": "Regla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "قانون",
+        "romanization": "ghanun"
+      },
+      "fi": {
+        "value": "Sääntö"
+      },
+      "fil": {
+        "value": "Tuntunin"
+      },
+      "fr": {
+        "value": "Règle",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Riail"
+      },
+      "ha": {
+        "value": "Doka"
+      },
+      "he": {
+        "value": "חוק",
+        "romanization": "khok"
+      },
+      "hi": {
+        "value": "नियम",
+        "romanization": "niyam"
+      },
+      "hu": {
+        "value": "Szabály"
+      },
+      "hr": {
+        "value": "Pravilo"
+      },
+      "id": {
+        "value": "Aturan"
+      },
+      "is": {
+        "value": "Regla"
+      },
+      "it": {
+        "value": "Regola",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ルール",
+        "hiragana": "るーる",
+        "katakana": "ルール",
+        "romanization": "rūru"
+      },
+      "ko": {
+        "value": "규칙",
+        "romanization": "gyuchik"
+      },
+      "lt": {
+        "value": "Taisyklė"
+      },
+      "lv": {
+        "value": "Noteikums"
+      },
+      "mn": {
+        "value": "Дүрэм",
+        "romanization": "Dürem"
+      },
+      "ms": {
+        "value": "Peraturan"
+      },
+      "nb": {
+        "value": "Regel",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Regel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zasada"
+      },
+      "pt-BR": {
+        "value": "Regra",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Regra",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Regulă"
+      },
+      "ru": {
+        "value": "Правило",
+        "romanization": "Pravilo"
+      },
+      "sk": {
+        "value": "Pravidlo"
+      },
+      "sl": {
+        "value": "Pravilo"
+      },
+      "sq": {
+        "value": "Rregull"
+      },
+      "sv": {
+        "value": "Regel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kanuni"
+      },
+      "th": {
+        "value": "กฎ",
+        "romanization": "kot"
+      },
+      "tr": {
+        "value": "Kural"
+      },
+      "uk": {
+        "value": "Правило",
+        "romanization": "Pravylo"
+      },
+      "ur": {
+        "value": "قاعدہ",
+        "romanization": "qā'ida"
+      },
+      "uz": {
+        "value": "Qoida"
+      },
+      "vi": {
+        "value": "Luật"
+      },
+      "zh": {
+        "value": "规则",
+        "romanization": "guīzé"
+      }
+    },
+    "monopoly": {
+      "ar": {
+        "value": "مونوبولي",
+        "romanization": "munubuli"
+      },
+      "az": {
+        "value": "Monopoliya"
+      },
+      "be": {
+        "value": "Манаполія"
+      },
+      "bg": {
+        "value": "Монополи",
+        "romanization": "Monopoli"
+      },
+      "bn": {
+        "value": "মনোপলি",
+        "romanization": "monopoli"
+      },
+      "ca": {
+        "value": "Monopoly",
+        "article": "el",
+        "word_with_article": "Monopoly"
+      },
+      "cs": {
+        "value": "Monopoly"
+      },
+      "da": {
+        "value": "Matador"
+      },
+      "de": {
+        "value": "Monopoly",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μονόπολη",
+        "article": "η",
+        "word_with_article": "Μονόπολη",
+        "romanization": "Monopoli"
+      },
+      "en": {
+        "value": "Monopoly"
+      },
+      "es": {
+        "value": "Monopoly",
+        "article": "el",
+        "word_with_article": "Monopoly"
+      },
+      "fa": {
+        "value": "مونوپولی",
+        "romanization": "monopoli"
+      },
+      "fi": {
+        "value": "Monopoli"
+      },
+      "fil": {
+        "value": "Monopoly"
+      },
+      "fr": {
+        "value": "Monopoly",
+        "article": "le",
+        "word_with_article": "Monopoly"
+      },
+      "ga": {
+        "value": "Monopoly"
+      },
+      "ha": {
+        "value": "Monofoli"
+      },
+      "he": {
+        "value": "מונופול",
+        "romanization": "monopol"
+      },
+      "hi": {
+        "value": "मोनोपोली",
+        "romanization": "monopolī"
+      },
+      "hu": {
+        "value": "Monopoly"
+      },
+      "hr": {
+        "value": "Monopoly"
+      },
+      "id": {
+        "value": "Monopoli"
+      },
+      "is": {
+        "value": "Monopoly"
+      },
+      "it": {
+        "value": "Monopoli",
+        "article": "il",
+        "word_with_article": "Monopoli"
+      },
+      "ja": {
+        "value": "モノポリー",
+        "hiragana": "ものぽりー",
+        "katakana": "モノポリー",
+        "romanization": "monoporī"
+      },
+      "ko": {
+        "value": "모노폴리",
+        "romanization": "monopolli"
+      },
+      "lt": {
+        "value": "Monopolis"
+      },
+      "lv": {
+        "value": "Monopols"
+      },
+      "mn": {
+        "value": "Монополь",
+        "romanization": "Monopoli"
+      },
+      "ms": {
+        "value": "Monopoli"
+      },
+      "nb": {
+        "value": "Monopol"
+      },
+      "nl": {
+        "value": "Monopoly"
+      },
+      "pl": {
+        "value": "Monopoly"
+      },
+      "pt-BR": {
+        "value": "Banco imobiliário",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Monopólio",
+        "article": "o",
+        "word_with_article": "Monopólio"
+      },
+      "ro": {
+        "value": "Monopoly"
+      },
+      "ru": {
+        "value": "Монополия",
+        "romanization": "Monopoliya"
+      },
+      "sk": {
+        "value": "Monopoly"
+      },
+      "sl": {
+        "value": "Monopol"
+      },
+      "sq": {
+        "value": "Monopoli"
+      },
+      "sv": {
+        "value": "Monopol"
+      },
+      "sw": {
+        "value": "Monopoly"
+      },
+      "th": {
+        "value": "เกมเศรษฐี",
+        "romanization": "kem setthi"
+      },
+      "tr": {
+        "value": "Monopoly"
+      },
+      "uk": {
+        "value": "Монополія",
+        "romanization": "Monopoliya"
+      },
+      "ur": {
+        "value": "مونوپولی",
+        "romanization": "monopolī"
+      },
+      "uz": {
+        "value": "Monopoliya"
+      },
+      "vi": {
+        "value": "Cờ tỷ phú"
+      },
+      "zh": {
+        "value": "大富翁",
+        "romanization": "dàfùwēng"
+      }
+    }
+  }
+}

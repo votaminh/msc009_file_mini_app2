@@ -1,0 +1,3090 @@
+{
+  "default": {
+    "passport_doc": {
+      "with_image": true,
+      "ar": {
+        "value": "جواز سفر",
+        "romanization": "jawaz safar"
+      },
+      "az": {
+        "value": "Pasport"
+      },
+      "be": {
+        "value": "Пашпарт"
+      },
+      "bg": {
+        "value": "Паспорт",
+        "romanization": "Pasport"
+      },
+      "bn": {
+        "value": "পাসপোর্ট",
+        "romanization": "pasporṭ"
+      },
+      "ca": {
+        "value": "Passaport",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Cestovní pas"
+      },
+      "da": {
+        "value": "Pas",
+        "article": "et"
+      },
+      "de": {
+        "value": "Reisepass",
+        "article": "der"
+      },
+      "el": {
+        "value": "Διαβατήριο",
+        "article": "το",
+        "romanization": "Diavatirio"
+      },
+      "en": {
+        "value": "Passport"
+      },
+      "es": {
+        "value": "Pasaporte",
+        "article": "el"
+      },
+      "fa": {
+        "value": "گذرنامه",
+        "romanization": "gozarnameh"
+      },
+      "fi": {
+        "value": "Passi"
+      },
+      "fil": {
+        "value": "Pasaporte"
+      },
+      "fr": {
+        "value": "Passeport",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Pas"
+      },
+      "ha": {
+        "value": "Fasfo"
+      },
+      "he": {
+        "value": "דרכון",
+        "romanization": "darkon"
+      },
+      "hi": {
+        "value": "पासपोर्ट",
+        "romanization": "pāsporṭ"
+      },
+      "hu": {
+        "value": "Útlevél"
+      },
+      "hr": {
+        "value": "Putovnica"
+      },
+      "id": {
+        "value": "Paspor"
+      },
+      "is": {
+        "value": "Vegabréf"
+      },
+      "it": {
+        "value": "Passaporto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "パスポート",
+        "hiragana": "ぱすぽーと",
+        "katakana": "パスポート",
+        "romanization": "pasupōto"
+      },
+      "ko": {
+        "value": "여권",
+        "romanization": "yeogwon"
+      },
+      "lt": {
+        "value": "Pasas"
+      },
+      "lv": {
+        "value": "Pase"
+      },
+      "mn": {
+        "value": "Паспорт",
+        "romanization": "Pasport"
+      },
+      "ms": {
+        "value": "Pasport"
+      },
+      "nb": {
+        "value": "Pass",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Paspoort",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Paszport"
+      },
+      "pt-BR": {
+        "value": "Passaporte",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Passaporte",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pașaport"
+      },
+      "ru": {
+        "value": "Паспорт",
+        "romanization": "Pasport"
+      },
+      "sk": {
+        "value": "Cestovný pas"
+      },
+      "sl": {
+        "value": "Potni list"
+      },
+      "sq": {
+        "value": "Pasaportë"
+      },
+      "sv": {
+        "value": "Pass",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Pasipoti"
+      },
+      "th": {
+        "value": "หนังสือเดินทาง",
+        "romanization": "nangsue doen thang"
+      },
+      "tr": {
+        "value": "Pasaport"
+      },
+      "uk": {
+        "value": "Паспорт",
+        "romanization": "Pasport"
+      },
+      "ur": {
+        "value": "پاسپورٹ",
+        "romanization": "pāsporṭ"
+      },
+      "uz": {
+        "value": "Pasport"
+      },
+      "vi": {
+        "value": "Hộ chiếu"
+      },
+      "zh": {
+        "value": "护照",
+        "romanization": "hùzhào"
+      }
+    },
+    "airfare": {
+      "with_image": true,
+      "ar": {
+        "value": "تذكرة الطائرة",
+        "romanization": "tadhkirat at-ta'ira"
+      },
+      "az": {
+        "value": "Təyyarə bileti"
+      },
+      "be": {
+        "value": "Авіябілет"
+      },
+      "bg": {
+        "value": "Самолетен билет",
+        "romanization": "Samoleten bilet"
+      },
+      "bn": {
+        "value": "বিমানের টিকিট",
+        "romanization": "bimaner ṭikiṭ"
+      },
+      "ca": {
+        "value": "Bitllet d’avió",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Letenka"
+      },
+      "da": {
+        "value": "Flybillet",
+        "article": "en"
+      },
+      "de": {
+        "value": "Flugticket",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αεροπορικό εισιτήριο",
+        "article": "το",
+        "romanization": "Aeroporiko eisitirio"
+      },
+      "en": {
+        "value": "Plane ticket"
+      },
+      "es": {
+        "value": "Billete de avión",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بلیت هواپیما",
+        "romanization": "belit-e havapeyma"
+      },
+      "fi": {
+        "value": "Lentolippu"
+      },
+      "fil": {
+        "value": "Tiket sa eroplano"
+      },
+      "fr": {
+        "value": "Billet d’avion",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Táille eitilte"
+      },
+      "ha": {
+        "value": "Tikitin jirgin sama"
+      },
+      "he": {
+        "value": "כרטיס טיסה",
+        "romanization": "kartis tisa"
+      },
+      "hi": {
+        "value": "हवाई जहाज़ का टिकट",
+        "romanization": "havāī jahāz kā ṭikaṭ"
+      },
+      "hu": {
+        "value": "Repülőjegy"
+      },
+      "hr": {
+        "value": "Avionska karta"
+      },
+      "id": {
+        "value": "Tiket pesawat"
+      },
+      "is": {
+        "value": "Flugmiði"
+      },
+      "it": {
+        "value": "Biglietto aereo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "航空券",
+        "hiragana": "こうくうけん",
+        "katakana": "コウクウケン",
+        "kanji": "航空券",
+        "romanization": "kōkūken"
+      },
+      "ko": {
+        "value": "항공료",
+        "romanization": "hanggongnyo"
+      },
+      "lt": {
+        "value": "Lėktuvo bilietas"
+      },
+      "lv": {
+        "value": "Aviobiļete"
+      },
+      "mn": {
+        "value": "Онгоцны тийз",
+        "romanization": "Ongotsny tiyz"
+      },
+      "ms": {
+        "value": "Tambang penerbangan"
+      },
+      "nb": {
+        "value": "Flybillett",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vliegticket",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Bilet na samolot"
+      },
+      "pt-BR": {
+        "value": "Passagem aérea",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bilhete de avião",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Bilet de avion"
+      },
+      "ru": {
+        "value": "Авиабилет",
+        "romanization": "Aviabilet"
+      },
+      "sk": {
+        "value": "Letenka"
+      },
+      "sl": {
+        "value": "Letalska karta"
+      },
+      "sq": {
+        "value": "Biletë ajrore"
+      },
+      "sv": {
+        "value": "Flygbiljett",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Nauli ya ndege"
+      },
+      "th": {
+        "value": "ค่าตั๋วเครื่องบิน",
+        "romanization": "kha tua khrueang bin"
+      },
+      "tr": {
+        "value": "Uçak bileti"
+      },
+      "uk": {
+        "value": "Авіаквиток",
+        "romanization": "Aviakvytok"
+      },
+      "ur": {
+        "value": "ہوائی ٹکٹ",
+        "romanization": "hawāī ṭikaṭ"
+      },
+      "uz": {
+        "value": "Aviabilet"
+      },
+      "vi": {
+        "value": "Vé máy bay"
+      },
+      "zh": {
+        "value": "机票",
+        "romanization": "jīpiào"
+      }
+    },
+    "camera": {
+      "with_image": true,
+      "ar": {
+        "value": "كاميرا",
+        "romanization": "kamira"
+      },
+      "az": {
+        "value": "Kamera"
+      },
+      "be": {
+        "value": "Фатаапарат"
+      },
+      "bg": {
+        "value": "Фотоапарат",
+        "romanization": "Fotoaparat"
+      },
+      "bn": {
+        "value": "ক্যামেরা",
+        "romanization": "kamera"
+      },
+      "ca": {
+        "value": "Càmera",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Fotoaparát"
+      },
+      "da": {
+        "value": "Kamera",
+        "article": "et"
+      },
+      "de": {
+        "value": "Kamera",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φωτογραφική μηχανή",
+        "article": "η",
+        "romanization": "Fotografiki michani"
+      },
+      "en": {
+        "value": "Camera"
+      },
+      "es": {
+        "value": "Cámara",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دوربین",
+        "romanization": "durbin"
+      },
+      "fi": {
+        "value": "Kamera"
+      },
+      "fil": {
+        "value": "Kamera"
+      },
+      "fr": {
+        "value": "Appareil photo",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ceamara"
+      },
+      "ha": {
+        "value": "Kamara"
+      },
+      "he": {
+        "value": "מצלמה",
+        "romanization": "matslema"
+      },
+      "hi": {
+        "value": "कैमरा",
+        "romanization": "kaimrā"
+      },
+      "hu": {
+        "value": "Fényképezőgép"
+      },
+      "hr": {
+        "value": "Fotoaparat"
+      },
+      "id": {
+        "value": "Kamera"
+      },
+      "is": {
+        "value": "Myndavél"
+      },
+      "it": {
+        "value": "Macchina fotografica",
+        "article": "la"
+      },
+      "ja": {
+        "value": "カメラ",
+        "hiragana": "かめら",
+        "katakana": "カメラ",
+        "romanization": "kamera"
+      },
+      "ko": {
+        "value": "카메라",
+        "romanization": "kamera"
+      },
+      "lt": {
+        "value": "Fotoaparatas"
+      },
+      "lv": {
+        "value": "Fotoaparāts"
+      },
+      "mn": {
+        "value": "Камер",
+        "romanization": "Kamer"
+      },
+      "ms": {
+        "value": "Kamera"
+      },
+      "nb": {
+        "value": "Kamera",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Camera",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Aparat"
+      },
+      "pt-BR": {
+        "value": "Câmera",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Câmara",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Aparat foto"
+      },
+      "ru": {
+        "value": "Фотоаппарат",
+        "romanization": "Fotoapparat"
+      },
+      "sk": {
+        "value": "Fotoaparát"
+      },
+      "sl": {
+        "value": "Fotoaparat"
+      },
+      "sq": {
+        "value": "Aparat fotografik"
+      },
+      "sv": {
+        "value": "Kamera",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kamera"
+      },
+      "th": {
+        "value": "กล้อง",
+        "romanization": "klong"
+      },
+      "tr": {
+        "value": "Fotoğraf makinesi"
+      },
+      "uk": {
+        "value": "Фотоапарат",
+        "romanization": "Fotoaparat"
+      },
+      "ur": {
+        "value": "کیمرہ",
+        "romanization": "kaimrā"
+      },
+      "uz": {
+        "value": "Kamera"
+      },
+      "vi": {
+        "value": "Máy ảnh"
+      },
+      "zh": {
+        "value": "相机",
+        "romanization": "xiàngjī"
+      }
+    },
+    "case": {
+      "with_image": true,
+      "ar": {
+        "value": "حقيبة أدوات شخصية",
+        "romanization": "haqibat adawat shakhsiyya"
+      },
+      "az": {
+        "value": "Tualet ləvazimatı çantası"
+      },
+      "be": {
+        "value": "Касметычка"
+      },
+      "bg": {
+        "value": "Несесер",
+        "romanization": "Neseser"
+      },
+      "bn": {
+        "value": "প্রসাধনী ব্যাগ",
+        "romanization": "prosadhoni bag"
+      },
+      "ca": {
+        "value": "Necesser",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kosmetická taška"
+      },
+      "da": {
+        "value": "Toilettaske",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kulturbeutel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Νεσεσέρ",
+        "article": "το",
+        "romanization": "Neseser"
+      },
+      "en": {
+        "value": "Toiletry bag"
+      },
+      "es": {
+        "value": "Neceser",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کیف لوازم بهداشتی",
+        "romanization": "kif-e lavazem-e behdashti"
+      },
+      "fi": {
+        "value": "Toilettilaukku"
+      },
+      "fil": {
+        "value": "Bag ng mga gamit sa banyo"
+      },
+      "fr": {
+        "value": "Trousse de toilette",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Mála níocháin"
+      },
+      "ha": {
+        "value": "Jakar kayan wanka"
+      },
+      "he": {
+        "value": "תיק רחצה",
+        "romanization": "tik rakhtsa"
+      },
+      "hi": {
+        "value": "टॉयलेटरी बैग",
+        "romanization": "ṭoyleṭrī baig"
+      },
+      "hu": {
+        "value": "Piperetáska"
+      },
+      "hr": {
+        "value": "Toaletna torbica"
+      },
+      "id": {
+        "value": "Tas peralatan mandi"
+      },
+      "is": {
+        "value": "Snyrtitaska"
+      },
+      "it": {
+        "value": "Beauty-case",
+        "article": "il"
+      },
+      "ja": {
+        "value": "化粧ポーチ",
+        "hiragana": "けしょうぽーち",
+        "katakana": "ケショウポーチ",
+        "kanji": "化粧ポーチ",
+        "romanization": "keshōpōchi"
+      },
+      "ko": {
+        "value": "세면도구 가방",
+        "romanization": "semyeondogu gabang"
+      },
+      "lt": {
+        "value": "Kosmetinė"
+      },
+      "lv": {
+        "value": "Tualetes piederumu soma"
+      },
+      "mn": {
+        "value": "Ариун цэврийн цүнх",
+        "romanization": "Ariun tsevriyn tsünkh"
+      },
+      "ms": {
+        "value": "Beg kelengkapan mandi"
+      },
+      "nb": {
+        "value": "Toalettmappe",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Toilettas",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kosmetyczka"
+      },
+      "pt-BR": {
+        "value": "Nécessaire",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Nécessaire",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Trusă de toaletă"
+      },
+      "ru": {
+        "value": "Несессер",
+        "romanization": "Nesesser"
+      },
+      "sk": {
+        "value": "Toaletná taška"
+      },
+      "sl": {
+        "value": "Toaletna torbica"
+      },
+      "sq": {
+        "value": "Çantë tualeti"
+      },
+      "sv": {
+        "value": "Necessär",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mkoba wa vifaa vya usafi"
+      },
+      "th": {
+        "value": "ถุงใส่อุปกรณ์อาบน้ำ",
+        "romanization": "thung sai upakon ap nam"
+      },
+      "tr": {
+        "value": "Tuvalet çantası"
+      },
+      "uk": {
+        "value": "Косметичка",
+        "romanization": "Kosmetychka"
+      },
+      "ur": {
+        "value": "زیب و زینت کا بیگ",
+        "romanization": "zeb-o-zīnat kā baig"
+      },
+      "uz": {
+        "value": "Kosmetika sumkasi"
+      },
+      "vi": {
+        "value": "Túi vệ sinh"
+      },
+      "zh": {
+        "value": "洗漱包",
+        "romanization": "xǐshù bāo"
+      }
+    },
+    "charger": {
+      "with_image": true,
+      "ar": {
+        "value": "شاحن الهاتف الخلوي",
+        "romanization": "shahin al-hatif al-khalawi"
+      },
+      "az": {
+        "value": "Şarj cihazı"
+      },
+      "be": {
+        "value": "Зарадная прылада для мабільнага тэлефона"
+      },
+      "bg": {
+        "value": "Зарядно за мобилен телефон",
+        "romanization": "Zaryadno za mobilen telefon"
+      },
+      "bn": {
+        "value": "মোবাইল চার্জার",
+        "romanization": "mobail charjar"
+      },
+      "ca": {
+        "value": "Carregador de mòbil",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Nabíječka mobilního telefonu"
+      },
+      "da": {
+        "value": "Mobiloplader",
+        "article": "en"
+      },
+      "de": {
+        "value": "Handyladegerät",
+        "article": "das"
+      },
+      "el": {
+        "value": "Φορτιστής κινητού",
+        "article": "ο",
+        "romanization": "Fortistis kinitou"
+      },
+      "en": {
+        "value": "Cell phone charger"
+      },
+      "es": {
+        "value": "Cargador de móvil",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شارژر تلفن همراه",
+        "romanization": "sharzher-e telefon-e hamrah"
+      },
+      "fi": {
+        "value": "Kännykän laturi"
+      },
+      "fil": {
+        "value": "Charger ng cellphone"
+      },
+      "fr": {
+        "value": "Chargeur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Luchtaire fón póca"
+      },
+      "ha": {
+        "value": "Caja waya"
+      },
+      "he": {
+        "value": "מטען לטלפון",
+        "romanization": "mat'en letelefon"
+      },
+      "hi": {
+        "value": "चार्जर",
+        "romanization": "chārjar"
+      },
+      "hu": {
+        "value": "Mobiltelefon-töltő"
+      },
+      "hr": {
+        "value": "Punjač"
+      },
+      "id": {
+        "value": "Pengisi daya ponsel"
+      },
+      "is": {
+        "value": "Hleðslutæki fyrir farsíma"
+      },
+      "it": {
+        "value": "Caricabatterie del telefono",
+        "article": "il"
+      },
+      "ja": {
+        "value": "携帯充電器",
+        "hiragana": "けいたいじゅうでんき",
+        "katakana": "ケイタイジュウデンキ",
+        "kanji": "携帯充電器",
+        "romanization": "keitaijūdenki"
+      },
+      "ko": {
+        "value": "충전기",
+        "romanization": "chungjeongi"
+      },
+      "lt": {
+        "value": "Telefono įkroviklis"
+      },
+      "lv": {
+        "value": "Mobilā tālruņa lādētājs"
+      },
+      "mn": {
+        "value": "Утасны цэнэглэгч",
+        "romanization": "Utasny tseneglegch"
+      },
+      "ms": {
+        "value": "Pengecas telefon bimbit"
+      },
+      "nb": {
+        "value": "Mobillader",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Oplader",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ładowarka do telefonu komórkowego"
+      },
+      "pt-BR": {
+        "value": "Carregador de celular",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Carregador de telemóvel",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Încărcător de telefon mobil"
+      },
+      "ru": {
+        "value": "Зарядка для телефона",
+        "romanization": "Zaryadka dlya telefona"
+      },
+      "sk": {
+        "value": "Nabíjačka na mobil"
+      },
+      "sl": {
+        "value": "Polnilnik za telefon"
+      },
+      "sq": {
+        "value": "Karikues telefoni"
+      },
+      "sv": {
+        "value": "Mobilladdare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chaja"
+      },
+      "th": {
+        "value": "ที่ชาร์จโทรศัพท์มือถือ",
+        "romanization": "thi chat thorasap muethue"
+      },
+      "tr": {
+        "value": "Cep telefonu şarj cihazı"
+      },
+      "uk": {
+        "value": "Зарядний пристрій",
+        "romanization": "Zaryadnyy prystriy"
+      },
+      "ur": {
+        "value": "موبائل چارجر",
+        "romanization": "mobāil chārjar"
+      },
+      "uz": {
+        "value": "Telefon zaryadlovchi"
+      },
+      "vi": {
+        "value": "Đồ sạc điện thoại"
+      },
+      "zh": {
+        "value": "手机充电器",
+        "romanization": "shǒujī chōngdiànqì"
+      }
+    },
+    "clothes": {
+      "with_image": true,
+      "ar": {
+        "value": "ملابس",
+        "romanization": "malabis"
+      },
+      "az": {
+        "value": "Paltarlar"
+      },
+      "be": {
+        "value": "Адзенне"
+      },
+      "bg": {
+        "value": "Дрехи",
+        "romanization": "Drehi"
+      },
+      "bn": {
+        "value": "পোশাক",
+        "romanization": "poshak"
+      },
+      "ca": {
+        "value": "Roba",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Oblečení"
+      },
+      "da": {
+        "value": "Tøj"
+      },
+      "de": {
+        "value": "Kleidung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ρούχα",
+        "article": "τα",
+        "romanization": "Roucha"
+      },
+      "en": {
+        "value": "Clothes"
+      },
+      "es": {
+        "value": "Ropa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "لباس‌ها",
+        "romanization": "lebas-ha"
+      },
+      "fi": {
+        "value": "Vaatteet"
+      },
+      "fil": {
+        "value": "Damit"
+      },
+      "fr": {
+        "value": "Vêtements",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Éadaí"
+      },
+      "ha": {
+        "value": "Tufafi"
+      },
+      "he": {
+        "value": "בגדים",
+        "romanization": "begadim"
+      },
+      "hi": {
+        "value": "वस्त्र",
+        "romanization": "vastra"
+      },
+      "hu": {
+        "value": "Ruhák"
+      },
+      "hr": {
+        "value": "Odjeća"
+      },
+      "id": {
+        "value": "Pakaian"
+      },
+      "is": {
+        "value": "Föt"
+      },
+      "it": {
+        "value": "Vestiti",
+        "article": "i"
+      },
+      "ja": {
+        "value": "衣服",
+        "hiragana": "いふく",
+        "katakana": "イフク",
+        "kanji": "衣服",
+        "romanization": "ifuku"
+      },
+      "ko": {
+        "value": "옷",
+        "romanization": "ot"
+      },
+      "lt": {
+        "value": "Drabužiai"
+      },
+      "lv": {
+        "value": "Drēbes"
+      },
+      "mn": {
+        "value": "Хувцас",
+        "romanization": "Khuvtsas"
+      },
+      "ms": {
+        "value": "Pakaian"
+      },
+      "nb": {
+        "value": "Klær"
+      },
+      "nl": {
+        "value": "Kleding",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ubrania"
+      },
+      "pt-BR": {
+        "value": "Roupas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Roupa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Haine"
+      },
+      "ru": {
+        "value": "Одежда",
+        "romanization": "Odezhda"
+      },
+      "sk": {
+        "value": "Oblečenie"
+      },
+      "sl": {
+        "value": "Oblačila"
+      },
+      "sq": {
+        "value": "Rroba"
+      },
+      "sv": {
+        "value": "Kläder"
+      },
+      "sw": {
+        "value": "Nguo"
+      },
+      "th": {
+        "value": "เสื้อผ้า",
+        "romanization": "suea pha"
+      },
+      "tr": {
+        "value": "Kıyafet"
+      },
+      "uk": {
+        "value": "Одяг",
+        "romanization": "Odyah"
+      },
+      "ur": {
+        "value": "کپڑے",
+        "romanization": "kapṛe"
+      },
+      "uz": {
+        "value": "Kiyim"
+      },
+      "vi": {
+        "value": "Quần áo"
+      },
+      "zh": {
+        "value": "衣服",
+        "romanization": "yīfú"
+      }
+    },
+    "headphones": {
+      "with_image": true,
+      "ar": {
+        "value": "سماعات رأس",
+        "romanization": "samma'at ra's"
+      },
+      "az": {
+        "value": "Qulaqlıq"
+      },
+      "be": {
+        "value": "Навушнікі"
+      },
+      "bg": {
+        "value": "Слушалки",
+        "romanization": "Slushalki"
+      },
+      "bn": {
+        "value": "হেডফোন",
+        "romanization": "heḍphon"
+      },
+      "ca": {
+        "value": "Auriculars",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Sluchátka"
+      },
+      "da": {
+        "value": "Høretelefoner"
+      },
+      "de": {
+        "value": "Kopfhörer",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ακουστικά",
+        "article": "τα",
+        "romanization": "Akoustika"
+      },
+      "en": {
+        "value": "Headphones"
+      },
+      "es": {
+        "value": "Auriculares",
+        "article": "los"
+      },
+      "fa": {
+        "value": "هدفون",
+        "romanization": "hedfon"
+      },
+      "fi": {
+        "value": "Kuulokkeet"
+      },
+      "fil": {
+        "value": "Headphones"
+      },
+      "fr": {
+        "value": "Casque",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cluasáin"
+      },
+      "ha": {
+        "value": "Belun kunne"
+      },
+      "he": {
+        "value": "אוזניות",
+        "romanization": "ozniyot"
+      },
+      "hi": {
+        "value": "हेडफ़ोन",
+        "romanization": "heḍfon"
+      },
+      "hu": {
+        "value": "Fülhallgató"
+      },
+      "hr": {
+        "value": "Slušalice"
+      },
+      "id": {
+        "value": "Headphone"
+      },
+      "is": {
+        "value": "Heyrnartól"
+      },
+      "it": {
+        "value": "Cuffie",
+        "article": "le"
+      },
+      "ja": {
+        "value": "ヘッドフォン",
+        "hiragana": "へっどふぉん",
+        "katakana": "ヘッドフォン",
+        "romanization": "heddofon"
+      },
+      "ko": {
+        "value": "헤드폰",
+        "romanization": "hedeupon"
+      },
+      "lt": {
+        "value": "Ausinės"
+      },
+      "lv": {
+        "value": "Austiņas"
+      },
+      "mn": {
+        "value": "Чихэвч",
+        "romanization": "Chikhevch"
+      },
+      "ms": {
+        "value": "Fon kepala"
+      },
+      "nb": {
+        "value": "Hodetelefoner"
+      },
+      "nl": {
+        "value": "Koptelefoon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Słuchawki"
+      },
+      "pt-BR": {
+        "value": "Fones de ouvido",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Auscultadores",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Căști"
+      },
+      "ru": {
+        "value": "Наушники",
+        "romanization": "Naushniki"
+      },
+      "sk": {
+        "value": "Slúchadlá"
+      },
+      "sl": {
+        "value": "Slušalke"
+      },
+      "sq": {
+        "value": "Kufje"
+      },
+      "sv": {
+        "value": "Hörlurar"
+      },
+      "sw": {
+        "value": "Vipokea sauti"
+      },
+      "th": {
+        "value": "หูฟัง",
+        "romanization": "hu fang"
+      },
+      "tr": {
+        "value": "Kulaklık"
+      },
+      "uk": {
+        "value": "Навушники",
+        "romanization": "Navushnyky"
+      },
+      "ur": {
+        "value": "ہیڈفونز",
+        "romanization": "heḍfonz"
+      },
+      "uz": {
+        "value": "Quloqchinlar"
+      },
+      "vi": {
+        "value": "Tai nghe"
+      },
+      "zh": {
+        "value": "耳机",
+        "romanization": "ěrjī"
+      }
+    },
+    "health_insurance": {
+      "ar": {
+        "value": "تأمين صحي",
+        "romanization": "ta'min sihhi"
+      },
+      "az": {
+        "value": "Sağlamlıq sığortası"
+      },
+      "be": {
+        "value": "Медыцынская страхоўка"
+      },
+      "bg": {
+        "value": "Здравна застраховка",
+        "romanization": "Zdravna zastrahovka"
+      },
+      "bn": {
+        "value": "স্বাস্থ্য বীমা",
+        "romanization": "sbasthyo bima"
+      },
+      "ca": {
+        "value": "Assegurança mèdica",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Zdravotní pojištění"
+      },
+      "da": {
+        "value": "Sygeforsikring",
+        "article": "en"
+      },
+      "de": {
+        "value": "Krankenversicherung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ασφάλιση υγείας",
+        "article": "η",
+        "romanization": "Asfalisi ygeias"
+      },
+      "en": {
+        "value": "Health insurance"
+      },
+      "es": {
+        "value": "Seguro médico",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بیمه سلامت",
+        "romanization": "bimeye salamat"
+      },
+      "fi": {
+        "value": "Sairausvakuutus"
+      },
+      "fil": {
+        "value": "Seguro sa kalusugan"
+      },
+      "fr": {
+        "value": "Assurance santé",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Árachas sláinte"
+      },
+      "ha": {
+        "value": "Inshorar lafiya"
+      },
+      "he": {
+        "value": "ביטוח בריאות",
+        "romanization": "bituakh briut"
+      },
+      "hi": {
+        "value": "स्वास्थ्य बीमा",
+        "romanization": "svāsthya bīmā"
+      },
+      "hu": {
+        "value": "Egészségbiztosítás"
+      },
+      "hr": {
+        "value": "Zdravstveno osiguranje"
+      },
+      "id": {
+        "value": "Asuransi kesehatan"
+      },
+      "is": {
+        "value": "Sjúkratrygging"
+      },
+      "it": {
+        "value": "Assicurazione sanitaria",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "医療保険",
+        "hiragana": "いりょうほけん",
+        "katakana": "イリョウホケン",
+        "kanji": "医療保険",
+        "romanization": "iryōhoken"
+      },
+      "ko": {
+        "value": "건강보험",
+        "romanization": "geongangboheom"
+      },
+      "lt": {
+        "value": "Sveikatos draudimas"
+      },
+      "lv": {
+        "value": "Veselības apdrošināšana"
+      },
+      "mn": {
+        "value": "Эрүүл мэндийн даатгал",
+        "romanization": "Erüül mendiyn daatgal"
+      },
+      "ms": {
+        "value": "Insurans kesihatan"
+      },
+      "nb": {
+        "value": "Helseforsikring",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Zorgverzekering",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ubezpieczenie zdrowotne"
+      },
+      "pt-BR": {
+        "value": "Seguro-saúde",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Seguro de saúde",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Asigurare de sănătate"
+      },
+      "ru": {
+        "value": "Медицинская страховка",
+        "romanization": "Meditsinskaya strakhovka"
+      },
+      "sk": {
+        "value": "Zdravotné poistenie"
+      },
+      "sl": {
+        "value": "Zdravstveno zavarovanje"
+      },
+      "sq": {
+        "value": "Sigurim shëndetësor"
+      },
+      "sv": {
+        "value": "Sjukvårdsförsäkring",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bima ya afya"
+      },
+      "th": {
+        "value": "ประกันสุขภาพ",
+        "romanization": "prakan sukkhaphap"
+      },
+      "tr": {
+        "value": "Sağlık sigortası"
+      },
+      "uk": {
+        "value": "Медичне страхування",
+        "romanization": "Medychne strakhuvannya"
+      },
+      "ur": {
+        "value": "صحت انشورنس",
+        "romanization": "sehat inshorans"
+      },
+      "uz": {
+        "value": "Tibbiy sug‘urta"
+      },
+      "vi": {
+        "value": "Bảo hiểm y tế"
+      },
+      "zh": {
+        "value": "健康保险",
+        "romanization": "jiànkāng bǎoxiǎn"
+      }
+    },
+    "lock": {
+      "ar": {
+        "value": "قفل حقيبة السفر",
+        "romanization": "qafl haqibat as-safar"
+      },
+      "az": {
+        "value": "Çamadan kilidi"
+      },
+      "be": {
+        "value": "Замак для чамадану"
+      },
+      "bg": {
+        "value": "Ключалка за куфар",
+        "romanization": "Klyuchalka za kufar"
+      },
+      "bn": {
+        "value": "সুটকেস লক",
+        "romanization": "suṭkes lok"
+      },
+      "ca": {
+        "value": "Cadenat per a maletes",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Zámek na kufr"
+      },
+      "da": {
+        "value": "Kuffertlås",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kofferschloss",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κλειδαριά βαλίτσας",
+        "article": "η",
+        "romanization": "Kleidaria valitsas"
+      },
+      "en": {
+        "value": "Suitcase lock"
+      },
+      "es": {
+        "value": "Candado de maleta",
+        "article": "el"
+      },
+      "fa": {
+        "value": "قفل چمدان",
+        "romanization": "ghofl-e chamedan"
+      },
+      "fi": {
+        "value": "Matkalaukun riippulukko"
+      },
+      "fil": {
+        "value": "Kandado ng maleta"
+      },
+      "fr": {
+        "value": "Cadenas de valise",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Glas"
+      },
+      "ha": {
+        "value": "Makullin akwati"
+      },
+      "he": {
+        "value": "מנעול מזוודות",
+        "romanization": "man'ul mizvadot"
+      },
+      "hi": {
+        "value": "सूटकेस ताला",
+        "romanization": "sūṭkes tālā"
+      },
+      "hu": {
+        "value": "Bőröndzár"
+      },
+      "hr": {
+        "value": "Lokot za kofer"
+      },
+      "id": {
+        "value": "Gembok koper"
+      },
+      "is": {
+        "value": "Ferðatöskulás"
+      },
+      "it": {
+        "value": "Lucchetto da valigia",
+        "article": "il"
+      },
+      "ja": {
+        "value": "スーツケース用南京錠",
+        "hiragana": "すーつけーすようなんきんじょう",
+        "katakana": "スーツケースヨウナンキンジョウ",
+        "kanji": "スーツケース用南京錠",
+        "romanization": "sūtsukēsuyō nankinjō"
+      },
+      "ko": {
+        "value": "자물쇠",
+        "romanization": "jamulsoe"
+      },
+      "lt": {
+        "value": "Lagamino spyna"
+      },
+      "lv": {
+        "value": "Kofera slēdzene"
+      },
+      "mn": {
+        "value": "Чемоданы цоож",
+        "romanization": "Chemodany tsooj"
+      },
+      "ms": {
+        "value": "Kunci beg pakaian"
+      },
+      "nb": {
+        "value": "Kofferthengelås",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kofferslot",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kłódka walizkowa"
+      },
+      "pt-BR": {
+        "value": "Cadeado de mala",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cadeado de mala",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Lacăt pentru valiză"
+      },
+      "ru": {
+        "value": "Замок для чемодана",
+        "romanization": "Zamok dlya chemodana"
+      },
+      "sk": {
+        "value": "Zámok na kufor"
+      },
+      "sl": {
+        "value": "Ključavnica za kovček"
+      },
+      "sq": {
+        "value": "Kyç valixheje"
+      },
+      "sv": {
+        "value": "Resväskelås",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kufuli ya sanduku la safari"
+      },
+      "th": {
+        "value": "ล็อกกระเป๋าเดินทาง",
+        "romanization": "lok krapao doen thang"
+      },
+      "tr": {
+        "value": "Bavul kilidi"
+      },
+      "uk": {
+        "value": "Замок для валізи",
+        "romanization": "Zamok dlya valizy"
+      },
+      "ur": {
+        "value": "سوٹ کیس لاک",
+        "romanization": "sūṭ kes lāk"
+      },
+      "uz": {
+        "value": "Chemodan qulfi"
+      },
+      "vi": {
+        "value": "Khóa va li"
+      },
+      "zh": {
+        "value": "行李锁",
+        "romanization": "xínglǐsuǒ"
+      }
+    },
+    "luggage": {
+      "with_image": true,
+      "ar": {
+        "value": "أمتعة السفر",
+        "romanization": "amti'at as-safar"
+      },
+      "az": {
+        "value": "Baqaj"
+      },
+      "be": {
+        "value": "Багаж"
+      },
+      "bg": {
+        "value": "Багаж",
+        "romanization": "Bagazh"
+      },
+      "bn": {
+        "value": "লাগেজ",
+        "romanization": "lagej"
+      },
+      "ca": {
+        "value": "Equipatge",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Zavazadla"
+      },
+      "da": {
+        "value": "Bagage"
+      },
+      "de": {
+        "value": "Gepäck",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αποσκευές",
+        "article": "οι",
+        "romanization": "Aposkeves"
+      },
+      "en": {
+        "value": "Luggage"
+      },
+      "es": {
+        "value": "Equipaje",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بار سفر",
+        "romanization": "bar-e safar"
+      },
+      "fi": {
+        "value": "Matkatavarat"
+      },
+      "fil": {
+        "value": "Bagahe"
+      },
+      "fr": {
+        "value": "Bagages",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Bagáiste"
+      },
+      "ha": {
+        "value": "Kayan tafiya"
+      },
+      "he": {
+        "value": "מזוודות",
+        "romanization": "mizvadot"
+      },
+      "hi": {
+        "value": "सामान",
+        "romanization": "sāmān"
+      },
+      "hu": {
+        "value": "Poggyász"
+      },
+      "hr": {
+        "value": "Prtljaga"
+      },
+      "id": {
+        "value": "Bagasi"
+      },
+      "is": {
+        "value": "Farangur"
+      },
+      "it": {
+        "value": "Bagaglio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "荷物",
+        "hiragana": "にもつ",
+        "katakana": "ニモツ",
+        "kanji": "荷物",
+        "romanization": "nimotsu"
+      },
+      "ko": {
+        "value": "짐",
+        "romanization": "jim"
+      },
+      "lt": {
+        "value": "Bagažas"
+      },
+      "lv": {
+        "value": "Bagāža"
+      },
+      "mn": {
+        "value": "Ачаа тээш",
+        "romanization": "Achaa teesh"
+      },
+      "ms": {
+        "value": "Bagasi"
+      },
+      "nb": {
+        "value": "Bagasje"
+      },
+      "nl": {
+        "value": "Bagage",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Bagaż"
+      },
+      "pt-BR": {
+        "value": "Bagagem",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bagagem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bagaj"
+      },
+      "ru": {
+        "value": "Багаж",
+        "romanization": "Bagazh"
+      },
+      "sk": {
+        "value": "Batožina"
+      },
+      "sl": {
+        "value": "Prtljaga"
+      },
+      "sq": {
+        "value": "Bagazh"
+      },
+      "sv": {
+        "value": "Bagage"
+      },
+      "sw": {
+        "value": "Mizigo"
+      },
+      "th": {
+        "value": "สัมภาระ",
+        "romanization": "samphara"
+      },
+      "tr": {
+        "value": "Bagaj"
+      },
+      "uk": {
+        "value": "Багаж",
+        "romanization": "Bahazh"
+      },
+      "ur": {
+        "value": "سامان",
+        "romanization": "sāmān"
+      },
+      "uz": {
+        "value": "Bagaj"
+      },
+      "vi": {
+        "value": "Hành lý"
+      },
+      "zh": {
+        "value": "行李",
+        "romanization": "xínglǐ"
+      }
+    },
+    "medicines": {
+      "with_image": true,
+      "ar": {
+        "value": "أدوية",
+        "romanization": "adwiya"
+      },
+      "az": {
+        "value": "Dərmanlar"
+      },
+      "be": {
+        "value": "Лекі"
+      },
+      "bg": {
+        "value": "Лекарства",
+        "romanization": "Lekarstva"
+      },
+      "bn": {
+        "value": "ওষুধ",
+        "romanization": "oshudh"
+      },
+      "ca": {
+        "value": "Medicaments",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Léky"
+      },
+      "da": {
+        "value": "Medicin"
+      },
+      "de": {
+        "value": "Medikamente",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φάρμακα",
+        "article": "τα",
+        "romanization": "Farmaka"
+      },
+      "en": {
+        "value": "Medicines"
+      },
+      "es": {
+        "value": "Medicamentos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "دارو",
+        "romanization": "daru"
+      },
+      "fi": {
+        "value": "Lääkkeet"
+      },
+      "fil": {
+        "value": "Gamot"
+      },
+      "fr": {
+        "value": "Médicaments",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Cógais"
+      },
+      "ha": {
+        "value": "Magunguna"
+      },
+      "he": {
+        "value": "תרופות",
+        "romanization": "trufot"
+      },
+      "hi": {
+        "value": "दवाइयाँ",
+        "romanization": "davāiyān"
+      },
+      "hu": {
+        "value": "Gyógyszerek"
+      },
+      "hr": {
+        "value": "Lijekovi"
+      },
+      "id": {
+        "value": "Obat"
+      },
+      "is": {
+        "value": "Lyf"
+      },
+      "it": {
+        "value": "Medicinali",
+        "article": "i"
+      },
+      "ja": {
+        "value": "薬",
+        "hiragana": "くすり",
+        "katakana": "クスリ",
+        "kanji": "薬",
+        "romanization": "kusuri"
+      },
+      "ko": {
+        "value": "약",
+        "romanization": "yak"
+      },
+      "lt": {
+        "value": "Vaistai"
+      },
+      "lv": {
+        "value": "Zāles"
+      },
+      "mn": {
+        "value": "Эм",
+        "romanization": "Em"
+      },
+      "ms": {
+        "value": "Ubat-ubatan"
+      },
+      "nb": {
+        "value": "Medisiner"
+      },
+      "nl": {
+        "value": "Medicijnen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Leki"
+      },
+      "pt-BR": {
+        "value": "Remédios",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Medicamentos",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Medicamente"
+      },
+      "ru": {
+        "value": "Медикаменты",
+        "romanization": "Medikamenty"
+      },
+      "sk": {
+        "value": "Lieky"
+      },
+      "sl": {
+        "value": "Zdravila"
+      },
+      "sq": {
+        "value": "Barna"
+      },
+      "sv": {
+        "value": "Läkemedel"
+      },
+      "sw": {
+        "value": "Dawa"
+      },
+      "th": {
+        "value": "ยา",
+        "romanization": "ya"
+      },
+      "tr": {
+        "value": "İlaçlar"
+      },
+      "uk": {
+        "value": "Медикаменти",
+        "romanization": "Medykamenty"
+      },
+      "ur": {
+        "value": "ادویات",
+        "romanization": "adwiyāt"
+      },
+      "uz": {
+        "value": "Dori-darmon"
+      },
+      "vi": {
+        "value": "Thuốc men"
+      },
+      "zh": {
+        "value": "药物",
+        "romanization": "yàowù"
+      }
+    },
+    "passport": {
+      "ar": {
+        "value": "حامل جواز السفر",
+        "romanization": "hamil jawaz as-safar"
+      },
+      "az": {
+        "value": "Pasport qabı"
+      },
+      "be": {
+        "value": "Чахол для пашпарта"
+      },
+      "bg": {
+        "value": "Калъф за паспорт",
+        "romanization": "Kalaf za pasport"
+      },
+      "bn": {
+        "value": "পাসপোর্ট হোল্ডার",
+        "romanization": "pasporṭ holḍar"
+      },
+      "ca": {
+        "value": "Portapassaports",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Obal na pas"
+      },
+      "da": {
+        "value": "Pasomslag",
+        "article": "et"
+      },
+      "de": {
+        "value": "Passhülle",
+        "article": "die"
+      },
+      "el": {
+        "value": "Θήκη διαβατηρίου",
+        "article": "η",
+        "romanization": "Thiki diavatiriou"
+      },
+      "en": {
+        "value": "Passport holder"
+      },
+      "es": {
+        "value": "Funda de pasaporte",
+        "article": "la"
+      },
+      "fa": {
+        "value": "جلد پاسپورت",
+        "romanization": "jeld-e paspurt"
+      },
+      "fi": {
+        "value": "Passikotelo"
+      },
+      "fil": {
+        "value": "Lalagyan ng pasaporte"
+      },
+      "fr": {
+        "value": "Porte-passeport",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Coimeádán pas"
+      },
+      "ha": {
+        "value": "Mai riƙe fasfo"
+      },
+      "he": {
+        "value": "נרתיק לדרכון",
+        "romanization": "nartik ledarkon"
+      },
+      "hi": {
+        "value": "पासपोर्ट कवर",
+        "romanization": "pāsporṭ kavar"
+      },
+      "hu": {
+        "value": "Útlevéltartó"
+      },
+      "hr": {
+        "value": "Futrola za putovnicu"
+      },
+      "id": {
+        "value": "Sampul paspor"
+      },
+      "is": {
+        "value": "Vegabréfaveski"
+      },
+      "it": {
+        "value": "Portapassaporto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "パスポートケース",
+        "hiragana": "ぱすぽーとけーす",
+        "katakana": "パスポートケース",
+        "romanization": "pasupōtokēsu"
+      },
+      "ko": {
+        "value": "여권 케이스",
+        "romanization": "yeogwon keiseu"
+      },
+      "lt": {
+        "value": "Paso dėklas"
+      },
+      "lv": {
+        "value": "Pases vāciņš"
+      },
+      "mn": {
+        "value": "Паспортын гэр",
+        "romanization": "Pasportyn ger"
+      },
+      "ms": {
+        "value": "Sarung pasport"
+      },
+      "nb": {
+        "value": "Passomslag",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Paspoorthoesje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Etui na paszport"
+      },
+      "pt-BR": {
+        "value": "Porta-passaporte",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Porta-passaporte",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Husă pașaport"
+      },
+      "ru": {
+        "value": "Обложка для паспорта",
+        "romanization": "Oblozhka dlya pasporta"
+      },
+      "sk": {
+        "value": "Obal na pas"
+      },
+      "sl": {
+        "value": "Ovitek za potni list"
+      },
+      "sq": {
+        "value": "Mbajtëse pasaporte"
+      },
+      "sv": {
+        "value": "Passfodral",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kibebea pasipoti"
+      },
+      "th": {
+        "value": "ซองใส่หนังสือเดินทาง",
+        "romanization": "song sai nangsue doenthang"
+      },
+      "tr": {
+        "value": "Pasaport kılıfı"
+      },
+      "uk": {
+        "value": "Обкладинка для паспорта",
+        "romanization": "Obkladynka dlya pasporta"
+      },
+      "ur": {
+        "value": "پاسپورٹ ہولڈر",
+        "romanization": "pāsporṭ holḍar"
+      },
+      "uz": {
+        "value": "Pasport g‘ilofi"
+      },
+      "vi": {
+        "value": "Bao đựng hộ chiếu"
+      },
+      "zh": {
+        "value": "护照夹",
+        "romanization": "hùzhàojiā"
+      }
+    },
+    "pillow": {
+      "with_image": true,
+      "ar": {
+        "value": "وسادة السفر",
+        "romanization": "wisadat as-safar"
+      },
+      "az": {
+        "value": "Səyahət yastığı"
+      },
+      "be": {
+        "value": "Падушка для падарожжаў"
+      },
+      "bg": {
+        "value": "Пътна възглавница",
+        "romanization": "Patna vazglavnitsa"
+      },
+      "bn": {
+        "value": "ভ্রমণ বালিশ",
+        "romanization": "bhromon balish"
+      },
+      "ca": {
+        "value": "Coixí de viatge",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Cestovní polštář"
+      },
+      "da": {
+        "value": "Rejsepude",
+        "article": "en"
+      },
+      "de": {
+        "value": "Reisekissen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μαξιλάρι ταξιδιού",
+        "article": "το",
+        "romanization": "Maxilari taxidiou"
+      },
+      "en": {
+        "value": "Travel pillow"
+      },
+      "es": {
+        "value": "Almohada de viaje",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بالش مسافرتی",
+        "romanization": "balesh-e mosaferati"
+      },
+      "fi": {
+        "value": "Matkatyyny"
+      },
+      "fil": {
+        "value": "Unan sa paglalakbay"
+      },
+      "fr": {
+        "value": "Oreiller de voyage",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Piliúr taistil"
+      },
+      "ha": {
+        "value": "Matashin tafiya"
+      },
+      "he": {
+        "value": "כרית נסיעות",
+        "romanization": "karit nesi'ot"
+      },
+      "hi": {
+        "value": "यात्रा तकिया",
+        "romanization": "yātrā takiyā"
+      },
+      "hu": {
+        "value": "Utazópárna"
+      },
+      "hr": {
+        "value": "Jastuk za putovanje"
+      },
+      "id": {
+        "value": "Bantal perjalanan"
+      },
+      "is": {
+        "value": "Ferðapúði"
+      },
+      "it": {
+        "value": "Cuscino da viaggio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ネックピロー",
+        "hiragana": "ねっくぴろー",
+        "katakana": "ネックピロー",
+        "romanization": "nekkupirō"
+      },
+      "ko": {
+        "value": "목베개",
+        "romanization": "mokbegae"
+      },
+      "lt": {
+        "value": "Kelioninė pagalvė"
+      },
+      "lv": {
+        "value": "Ceļojuma spilvens"
+      },
+      "mn": {
+        "value": "Аяллын дэр",
+        "romanization": "Ayallyn der"
+      },
+      "ms": {
+        "value": "Bantal perjalanan"
+      },
+      "nb": {
+        "value": "Reisepute",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Reiskussen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Poduszka podróżna"
+      },
+      "pt-BR": {
+        "value": "Almofada de viagem",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Almofada de viagem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pernă de călătorie"
+      },
+      "ru": {
+        "value": "Дорожная подушка",
+        "romanization": "Dorozhnaya podushka"
+      },
+      "sk": {
+        "value": "Cestovný vankúš"
+      },
+      "sl": {
+        "value": "Potovalna blazina"
+      },
+      "sq": {
+        "value": "Jastëk udhëtimi"
+      },
+      "sv": {
+        "value": "Resekudde",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mto wa safari"
+      },
+      "th": {
+        "value": "หมอนสำหรับเดินทาง",
+        "romanization": "mon samrap doen thang"
+      },
+      "tr": {
+        "value": "Seyahat yastığı"
+      },
+      "uk": {
+        "value": "Подушка для подорожей",
+        "romanization": "Podushka dlya podorozhey"
+      },
+      "ur": {
+        "value": "سفری تکیہ",
+        "romanization": "safarī takiyā"
+      },
+      "uz": {
+        "value": "Sayohat yostig‘i"
+      },
+      "vi": {
+        "value": "Gối du lịch"
+      },
+      "zh": {
+        "value": "旅行枕",
+        "romanization": "lǚxíng zhěn"
+      }
+    },
+    "plug": {
+      "with_image": true,
+      "ar": {
+        "value": "محول منفذ",
+        "romanization": "muhawwil manfadh"
+      },
+      "az": {
+        "value": "Priz adapteri"
+      },
+      "be": {
+        "value": "Адаптар штэкера"
+      },
+      "bg": {
+        "value": "Адаптер за щепсел",
+        "romanization": "Adapter za shtepsel"
+      },
+      "bn": {
+        "value": "প্লাগ অ্যাডাপ্টার",
+        "romanization": "plag aḍapṭar"
+      },
+      "ca": {
+        "value": "Adaptador d’endoll",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Cestovní adaptér"
+      },
+      "da": {
+        "value": "Rejseadapter",
+        "article": "en"
+      },
+      "de": {
+        "value": "Reiseadapter",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αντάπτορας πρίζας",
+        "article": "ο",
+        "romanization": "Andaptoras prizas"
+      },
+      "en": {
+        "value": "Plug adapter"
+      },
+      "es": {
+        "value": "Adaptador de enchufe",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تبدیل دوشاخه",
+        "romanization": "tabdil-e doshakheh"
+      },
+      "fi": {
+        "value": "Matka-adapteri"
+      },
+      "fil": {
+        "value": "Adaptor ng plug"
+      },
+      "fr": {
+        "value": "Adaptateur de prise de courant",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Cuibheoir plugála"
+      },
+      "ha": {
+        "value": "Adaftar soket"
+      },
+      "he": {
+        "value": "מתאם שקע",
+        "romanization": "mat'em sheka"
+      },
+      "hi": {
+        "value": "प्लग",
+        "romanization": "plag"
+      },
+      "hu": {
+        "value": "Úti adapter"
+      },
+      "hr": {
+        "value": "Adapter za utičnicu"
+      },
+      "id": {
+        "value": "Adaptor stopkontak"
+      },
+      "is": {
+        "value": "Millistykki"
+      },
+      "it": {
+        "value": "Adattatore da viaggio",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "変換プラグ",
+        "hiragana": "へんかんぷらぐ",
+        "katakana": "ヘンカンプラグ",
+        "kanji": "変換プラグ",
+        "romanization": "henkanpuragu"
+      },
+      "ko": {
+        "value": "어댑터",
+        "romanization": "eodaepteo"
+      },
+      "lt": {
+        "value": "Kelioninis adapteris"
+      },
+      "lv": {
+        "value": "Kontaktligzdas adapteris"
+      },
+      "mn": {
+        "value": "Залгуур адаптер",
+        "romanization": "Zalguur adapter"
+      },
+      "ms": {
+        "value": "Penyesuai palam"
+      },
+      "nb": {
+        "value": "Reiseadapter",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Reisstekker",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Adapter podróżny"
+      },
+      "pt-BR": {
+        "value": "Adaptador de tomada",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Adaptador de tomada",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Adaptor de priză"
+      },
+      "ru": {
+        "value": "Адаптер для розетки",
+        "romanization": "Adapter dlya rozetki"
+      },
+      "sk": {
+        "value": "Adaptér"
+      },
+      "sl": {
+        "value": "Adapter za vtičnico"
+      },
+      "sq": {
+        "value": "Përshtatës prizë"
+      },
+      "sv": {
+        "value": "Kontaktadapter",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiunganishi cha plagi"
+      },
+      "th": {
+        "value": "อะแดปเตอร์ปลั๊ก",
+        "romanization": "adaeptoe plak"
+      },
+      "tr": {
+        "value": "Priz adaptörü"
+      },
+      "uk": {
+        "value": "Перехідник",
+        "romanization": "Perekhidnyk"
+      },
+      "ur": {
+        "value": "پلگ اڈاپٹر",
+        "romanization": "plag aḍapṭar"
+      },
+      "uz": {
+        "value": "Rozetka adapteri"
+      },
+      "vi": {
+        "value": "Bộ chuyển đổi phích cắm"
+      },
+      "zh": {
+        "value": "转换插头",
+        "romanization": "zhuǎnhuàn chātóu"
+      }
+    },
+    "scale": {
+      "ar": {
+        "value": "ميزان الأمتعة",
+        "romanization": "mizan al-amti'a"
+      },
+      "az": {
+        "value": "Baqaj tərəzisi"
+      },
+      "be": {
+        "value": "Шалі для багажу"
+      },
+      "bg": {
+        "value": "Кантар за багаж",
+        "romanization": "Kantar za bagazh"
+      },
+      "bn": {
+        "value": "লাগেজ স্কেল",
+        "romanization": "lagej skel"
+      },
+      "ca": {
+        "value": "Balança per equipatge",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Váha na zavazadla"
+      },
+      "da": {
+        "value": "Bagagevægt",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gepäckwaage",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ζυγαριά αποσκευών",
+        "article": "η",
+        "romanization": "Zygaria aposkevon"
+      },
+      "en": {
+        "value": "Luggage scale"
+      },
+      "es": {
+        "value": "Báscula para equipaje",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ترازوی چمدان",
+        "romanization": "tarazuye chamedan"
+      },
+      "fi": {
+        "value": "Matkatavaravaaka"
+      },
+      "fil": {
+        "value": "Timbangan ng bagahe"
+      },
+      "fr": {
+        "value": "Pèse-bagages",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Scála bagáiste"
+      },
+      "ha": {
+        "value": "Ma’aunin kaya"
+      },
+      "he": {
+        "value": "משקל מזוודות",
+        "romanization": "mishkal mizvadot"
+      },
+      "hi": {
+        "value": "लगेज स्केल",
+        "romanization": "lagej skel"
+      },
+      "hu": {
+        "value": "Poggyászmérleg"
+      },
+      "hr": {
+        "value": "Vaga za prtljagu"
+      },
+      "id": {
+        "value": "Timbangan bagasi"
+      },
+      "is": {
+        "value": "Farangursvog"
+      },
+      "it": {
+        "value": "Bilancia pesabagagli",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ラゲッジスケール",
+        "hiragana": "らげっじすけーる",
+        "katakana": "ラゲッジスケール",
+        "romanization": "ragejjisukēru"
+      },
+      "ko": {
+        "value": "수하물 저울",
+        "romanization": "suhamul jeoul"
+      },
+      "lt": {
+        "value": "Bagažo svarstyklės"
+      },
+      "lv": {
+        "value": "Bagāžas svari"
+      },
+      "mn": {
+        "value": "Ачааны жинлүүр",
+        "romanization": "Achaany jinlüür"
+      },
+      "ms": {
+        "value": "Penimbang bagasi"
+      },
+      "nb": {
+        "value": "Bagasjevekt",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Bagageweegschaal",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Waga bagażowa"
+      },
+      "pt-BR": {
+        "value": "Balança para bagagem",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Balança de bagagem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cântar pentru bagaje"
+      },
+      "ru": {
+        "value": "Багажные весы",
+        "romanization": "Bagazhnyye vesy"
+      },
+      "sk": {
+        "value": "Váha na batožinu"
+      },
+      "sl": {
+        "value": "Tehtnica za prtljago"
+      },
+      "sq": {
+        "value": "Peshore bagazhi"
+      },
+      "sv": {
+        "value": "Bagagevåg",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mizani ya mizigo"
+      },
+      "th": {
+        "value": "เครื่องชั่งน้ำหนักกระเป๋าเดินทาง",
+        "romanization": "khrueang chang nam nak krapao doen thang"
+      },
+      "tr": {
+        "value": "Bagaj tartısı"
+      },
+      "uk": {
+        "value": "Ваги для багажу",
+        "romanization": "Vahy dlya bahazhu"
+      },
+      "ur": {
+        "value": "بیگیج اسکیل",
+        "romanization": "baigej iskel"
+      },
+      "uz": {
+        "value": "Yuk tarozisi"
+      },
+      "vi": {
+        "value": "Cân hành lý"
+      },
+      "zh": {
+        "value": "行李秤",
+        "romanization": "xínglǐ chèng"
+      }
+    },
+    "suitcase": {
+      "with_image": true,
+      "ar": {
+        "value": "حقيبة سفر",
+        "romanization": "haqibat safar"
+      },
+      "az": {
+        "value": "Çamadan"
+      },
+      "be": {
+        "value": "Чамадан"
+      },
+      "bg": {
+        "value": "Куфар",
+        "romanization": "Kufar"
+      },
+      "bn": {
+        "value": "সুটকেস",
+        "romanization": "suṭkes"
+      },
+      "ca": {
+        "value": "Maleta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kufr"
+      },
+      "da": {
+        "value": "Kuffert",
+        "article": "en"
+      },
+      "de": {
+        "value": "Koffer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Βαλίτσα",
+        "article": "η",
+        "romanization": "Valitsa"
+      },
+      "en": {
+        "value": "Suitcase"
+      },
+      "es": {
+        "value": "Maleta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "چمدان",
+        "romanization": "chamedan"
+      },
+      "fi": {
+        "value": "Matkalaukku"
+      },
+      "fil": {
+        "value": "Maleta"
+      },
+      "fr": {
+        "value": "Valise",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cás"
+      },
+      "ha": {
+        "value": "Akwati"
+      },
+      "he": {
+        "value": "מזוודה",
+        "romanization": "mizvada"
+      },
+      "hi": {
+        "value": "सूटकेस",
+        "romanization": "sūṭkes"
+      },
+      "hu": {
+        "value": "Bőrönd"
+      },
+      "hr": {
+        "value": "Kofer"
+      },
+      "id": {
+        "value": "Koper"
+      },
+      "is": {
+        "value": "Ferðataska"
+      },
+      "it": {
+        "value": "Valigia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "スーツケース",
+        "hiragana": "すーつけーす",
+        "katakana": "スーツケース",
+        "romanization": "sūtsukēsu"
+      },
+      "ko": {
+        "value": "여행 가방",
+        "romanization": "yeohaeng gabang"
+      },
+      "lt": {
+        "value": "Lagaminas"
+      },
+      "lv": {
+        "value": "Koferis"
+      },
+      "mn": {
+        "value": "Чемодан",
+        "romanization": "Chemodan"
+      },
+      "ms": {
+        "value": "Beg pakaian"
+      },
+      "nb": {
+        "value": "Koffert",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Koffer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Walizka"
+      },
+      "pt-BR": {
+        "value": "Mala",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Mala",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Valiză"
+      },
+      "ru": {
+        "value": "Чемодан",
+        "romanization": "Chemodan"
+      },
+      "sk": {
+        "value": "Kufor"
+      },
+      "sl": {
+        "value": "Kovček"
+      },
+      "sq": {
+        "value": "Valixhe"
+      },
+      "sv": {
+        "value": "Resväska",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sanduku la safari"
+      },
+      "th": {
+        "value": "กระเป๋าเดินทาง",
+        "romanization": "krapao doen thang"
+      },
+      "tr": {
+        "value": "Bavul"
+      },
+      "uk": {
+        "value": "Валіза",
+        "romanization": "Valiza"
+      },
+      "ur": {
+        "value": "سوٹ کیس",
+        "romanization": "sūṭ kes"
+      },
+      "uz": {
+        "value": "Chemodan"
+      },
+      "vi": {
+        "value": "Va li"
+      },
+      "zh": {
+        "value": "行李箱",
+        "romanization": "xínglǐxiāng"
+      }
+    },
+    "visa": {
+      "ar": {
+        "value": "تأشيرة",
+        "romanization": "ta'shira"
+      },
+      "az": {
+        "value": "Viza"
+      },
+      "be": {
+        "value": "Віза"
+      },
+      "bg": {
+        "value": "Виза",
+        "romanization": "Viza"
+      },
+      "bn": {
+        "value": "ভিসা",
+        "romanization": "bhisa"
+      },
+      "ca": {
+        "value": "Visat",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Vízum"
+      },
+      "da": {
+        "value": "Visum",
+        "article": "et"
+      },
+      "de": {
+        "value": "Visum",
+        "article": "das"
+      },
+      "el": {
+        "value": "Βίζα",
+        "article": "η",
+        "romanization": "Viza"
+      },
+      "en": {
+        "value": "Visa"
+      },
+      "es": {
+        "value": "Visado",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ویزا",
+        "romanization": "viza"
+      },
+      "fi": {
+        "value": "Viisumi"
+      },
+      "fil": {
+        "value": "Visa"
+      },
+      "fr": {
+        "value": "Visa",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Víosa"
+      },
+      "ha": {
+        "value": "Biza"
+      },
+      "he": {
+        "value": "ויזה",
+        "romanization": "viza"
+      },
+      "hi": {
+        "value": "वीज़ा",
+        "romanization": "vīzā"
+      },
+      "hu": {
+        "value": "Vízum"
+      },
+      "hr": {
+        "value": "Viza"
+      },
+      "id": {
+        "value": "Visa"
+      },
+      "is": {
+        "value": "Vegabréfsáritun"
+      },
+      "it": {
+        "value": "Visto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ビザ",
+        "hiragana": "びざ",
+        "katakana": "ビザ",
+        "romanization": "biza"
+      },
+      "ko": {
+        "value": "비자",
+        "romanization": "bija"
+      },
+      "lt": {
+        "value": "Viza"
+      },
+      "lv": {
+        "value": "Vīza"
+      },
+      "mn": {
+        "value": "Виз",
+        "romanization": "Viz"
+      },
+      "ms": {
+        "value": "Visa"
+      },
+      "nb": {
+        "value": "Visum",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Visum",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Wiza"
+      },
+      "pt-BR": {
+        "value": "Visto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Visto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Viză"
+      },
+      "ru": {
+        "value": "Виза",
+        "romanization": "Viza"
+      },
+      "sk": {
+        "value": "Vízum"
+      },
+      "sl": {
+        "value": "Vizum"
+      },
+      "sq": {
+        "value": "Vizë"
+      },
+      "sv": {
+        "value": "Visum",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Viza"
+      },
+      "th": {
+        "value": "วีซ่า",
+        "romanization": "wisa"
+      },
+      "tr": {
+        "value": "Vize"
+      },
+      "uk": {
+        "value": "Віза",
+        "romanization": "Viza"
+      },
+      "ur": {
+        "value": "ویزا",
+        "romanization": "wīzā"
+      },
+      "uz": {
+        "value": "Viza"
+      },
+      "vi": {
+        "value": "Visa"
+      },
+      "zh": {
+        "value": "签证",
+        "romanization": "qiānzhèng"
+      }
+    }
+  }
+}

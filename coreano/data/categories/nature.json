@@ -1,0 +1,3461 @@
+{
+  "default": {
+    "fire": {
+      "with_image": true,
+      "ar": {
+        "value": "نار",
+        "romanization": "nar"
+      },
+      "az": {
+        "value": "Od"
+      },
+      "be": {
+        "value": "Агонь"
+      },
+      "bg": {
+        "value": "Огън",
+        "romanization": "Ogan"
+      },
+      "bn": {
+        "value": "আগুন",
+        "romanization": "agun"
+      },
+      "ca": {
+        "value": "Foc",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Oheň"
+      },
+      "da": {
+        "value": "Ild"
+      },
+      "de": {
+        "value": "Feuer",
+        "article": "das"
+      },
+      "el": {
+        "value": "Φωτιά",
+        "article": "η",
+        "romanization": "Fotia"
+      },
+      "en": {
+        "value": "Fire"
+      },
+      "es": {
+        "value": "Fuego",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آتش",
+        "romanization": "atash"
+      },
+      "fi": {
+        "value": "Tuli"
+      },
+      "fil": {
+        "value": "Apoy"
+      },
+      "fr": {
+        "value": "Feu",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tine"
+      },
+      "ha": {
+        "value": "Wuta"
+      },
+      "he": {
+        "value": "אש",
+        "romanization": "esh"
+      },
+      "hi": {
+        "value": "आग",
+        "romanization": "āg"
+      },
+      "hu": {
+        "value": "Tűz"
+      },
+      "hr": {
+        "value": "Vatra"
+      },
+      "id": {
+        "value": "Api"
+      },
+      "is": {
+        "value": "Eldur"
+      },
+      "it": {
+        "value": "Fuoco",
+        "article": "il"
+      },
+      "ja": {
+        "value": "火",
+        "hiragana": "ひ",
+        "katakana": "ヒ",
+        "kanji": "火",
+        "romanization": "hi"
+      },
+      "ko": {
+        "value": "불",
+        "romanization": "bul"
+      },
+      "lt": {
+        "value": "Ugnis"
+      },
+      "lv": {
+        "value": "Uguns"
+      },
+      "mn": {
+        "value": "Гал",
+        "romanization": "Gal"
+      },
+      "ms": {
+        "value": "Api"
+      },
+      "nb": {
+        "value": "Ild",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vuur",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Ogień"
+      },
+      "pt-BR": {
+        "value": "Fogo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Fogo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Foc"
+      },
+      "ru": {
+        "value": "Огонь",
+        "romanization": "Ogon"
+      },
+      "sk": {
+        "value": "Oheň"
+      },
+      "sl": {
+        "value": "Ogenj"
+      },
+      "sq": {
+        "value": "Zjarr"
+      },
+      "sv": {
+        "value": "Eld",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Moto"
+      },
+      "th": {
+        "value": "ไฟ",
+        "romanization": "fai"
+      },
+      "tr": {
+        "value": "Ateş"
+      },
+      "uk": {
+        "value": "Вогонь",
+        "romanization": "Vohon"
+      },
+      "ur": {
+        "value": "آگ",
+        "romanization": "āg"
+      },
+      "uz": {
+        "value": "Olov"
+      },
+      "vi": {
+        "value": "Lửa"
+      },
+      "zh": {
+        "value": "火",
+        "romanization": "huǒ"
+      }
+    },
+    "ice": {
+      "with_image": true,
+      "ar": {
+        "value": "جليد",
+        "romanization": "jalid"
+      },
+      "az": {
+        "value": "Buz"
+      },
+      "be": {
+        "value": "Лёд"
+      },
+      "bg": {
+        "value": "Лед",
+        "romanization": "Led"
+      },
+      "bn": {
+        "value": "বরফ",
+        "romanization": "boroph"
+      },
+      "ca": {
+        "value": "Gel",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Led"
+      },
+      "da": {
+        "value": "Is"
+      },
+      "de": {
+        "value": "Eis",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πάγος",
+        "article": "ο",
+        "romanization": "Pagos"
+      },
+      "en": {
+        "value": "Ice"
+      },
+      "es": {
+        "value": "Hielo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "یخ",
+        "romanization": "yakh"
+      },
+      "fi": {
+        "value": "Jää"
+      },
+      "fil": {
+        "value": "Yelo"
+      },
+      "fr": {
+        "value": "Glace",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Oighear"
+      },
+      "ha": {
+        "value": "Ƙanƙara"
+      },
+      "he": {
+        "value": "קרח",
+        "romanization": "kerakh"
+      },
+      "hi": {
+        "value": "बर्फ़",
+        "romanization": "barf"
+      },
+      "hu": {
+        "value": "Jég"
+      },
+      "hr": {
+        "value": "Led"
+      },
+      "id": {
+        "value": "Es"
+      },
+      "is": {
+        "value": "Ís"
+      },
+      "it": {
+        "value": "Ghiaccio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "氷",
+        "hiragana": "こおり",
+        "katakana": "コオリ",
+        "kanji": "氷",
+        "romanization": "kōri"
+      },
+      "ko": {
+        "value": "얼음",
+        "romanization": "eoreum"
+      },
+      "lt": {
+        "value": "Ledas"
+      },
+      "lv": {
+        "value": "Ledus"
+      },
+      "mn": {
+        "value": "Мөс",
+        "romanization": "Mös"
+      },
+      "ms": {
+        "value": "Ais"
+      },
+      "nb": {
+        "value": "Is"
+      },
+      "nl": {
+        "value": "IJs",
+        "article": "het",
+        "word_with_article": "ijs"
+      },
+      "pl": {
+        "value": "Lód"
+      },
+      "pt-BR": {
+        "value": "Gelo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Gelo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Gheață"
+      },
+      "ru": {
+        "value": "Лёд",
+        "romanization": "Lëd"
+      },
+      "sk": {
+        "value": "Ľad"
+      },
+      "sl": {
+        "value": "Led"
+      },
+      "sq": {
+        "value": "Akull"
+      },
+      "sv": {
+        "value": "Is"
+      },
+      "sw": {
+        "value": "Barafu"
+      },
+      "th": {
+        "value": "น้ำแข็ง",
+        "romanization": "nam khaeng"
+      },
+      "tr": {
+        "value": "Buz"
+      },
+      "uk": {
+        "value": "Лід",
+        "romanization": "Lid"
+      },
+      "ur": {
+        "value": "برف",
+        "romanization": "barf"
+      },
+      "uz": {
+        "value": "Muz"
+      },
+      "vi": {
+        "value": "Nước đá"
+      },
+      "zh": {
+        "value": "冰",
+        "romanization": "bīng"
+      }
+    },
+    "water": {
+      "with_image": true,
+      "ar": {
+        "value": "ماء",
+        "romanization": "ma'"
+      },
+      "az": {
+        "value": "Su"
+      },
+      "be": {
+        "value": "Вада"
+      },
+      "bg": {
+        "value": "Вода",
+        "romanization": "Voda"
+      },
+      "bn": {
+        "value": "পানি",
+        "romanization": "pani"
+      },
+      "ca": {
+        "value": "Aigua",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Voda"
+      },
+      "da": {
+        "value": "Vand"
+      },
+      "de": {
+        "value": "Wasser",
+        "article": "das"
+      },
+      "el": {
+        "value": "Νερό",
+        "article": "το",
+        "romanization": "Nero"
+      },
+      "en": {
+        "value": "Water"
+      },
+      "es": {
+        "value": "Agua",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آب",
+        "romanization": "ab"
+      },
+      "fi": {
+        "value": "Vesi"
+      },
+      "fil": {
+        "value": "Tubig"
+      },
+      "fr": {
+        "value": "Eau",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Uisce"
+      },
+      "ha": {
+        "value": "Ruwa"
+      },
+      "he": {
+        "value": "מים",
+        "romanization": "mayim"
+      },
+      "hi": {
+        "value": "पानी",
+        "romanization": "pānī"
+      },
+      "hu": {
+        "value": "Víz"
+      },
+      "hr": {
+        "value": "Voda"
+      },
+      "id": {
+        "value": "Air"
+      },
+      "is": {
+        "value": "Vatn"
+      },
+      "it": {
+        "value": "Acqua",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "水",
+        "hiragana": "みず",
+        "katakana": "ミズ",
+        "kanji": "水",
+        "romanization": "mizu"
+      },
+      "ko": {
+        "value": "물",
+        "romanization": "mul"
+      },
+      "lt": {
+        "value": "Vanduo"
+      },
+      "lv": {
+        "value": "Ūdens"
+      },
+      "mn": {
+        "value": "Ус",
+        "romanization": "Us"
+      },
+      "ms": {
+        "value": "Air"
+      },
+      "nb": {
+        "value": "Vann"
+      },
+      "nl": {
+        "value": "Water",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Woda"
+      },
+      "pt-BR": {
+        "value": "Água",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Água",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Apă"
+      },
+      "ru": {
+        "value": "Вода",
+        "romanization": "Voda"
+      },
+      "sk": {
+        "value": "Voda"
+      },
+      "sl": {
+        "value": "Voda"
+      },
+      "sq": {
+        "value": "Ujë"
+      },
+      "sv": {
+        "value": "Vatten"
+      },
+      "sw": {
+        "value": "Maji"
+      },
+      "th": {
+        "value": "น้ำ",
+        "romanization": "nam"
+      },
+      "tr": {
+        "value": "Su"
+      },
+      "uk": {
+        "value": "Вода",
+        "romanization": "Voda"
+      },
+      "ur": {
+        "value": "پانی",
+        "romanization": "pānī"
+      },
+      "uz": {
+        "value": "Suv"
+      },
+      "vi": {
+        "value": "Nước"
+      },
+      "zh": {
+        "value": "水",
+        "romanization": "shuǐ"
+      }
+    },
+    "steam": {
+      "ar": {
+        "value": "بخار",
+        "romanization": "bukhar"
+      },
+      "az": {
+        "value": "Buxar"
+      },
+      "be": {
+        "value": "Пар"
+      },
+      "bg": {
+        "value": "Пара",
+        "romanization": "Para"
+      },
+      "bn": {
+        "value": "বাষ্প",
+        "romanization": "bashpo"
+      },
+      "ca": {
+        "value": "Vapor",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Pára"
+      },
+      "da": {
+        "value": "Damp"
+      },
+      "de": {
+        "value": "Dampf",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ατμός",
+        "article": "ο",
+        "romanization": "Atmos"
+      },
+      "en": {
+        "value": "Steam"
+      },
+      "es": {
+        "value": "Vapor",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بخار",
+        "romanization": "bokhar"
+      },
+      "fi": {
+        "value": "Höyry"
+      },
+      "fil": {
+        "value": "Singaw"
+      },
+      "fr": {
+        "value": "Vapeur",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Gal"
+      },
+      "ha": {
+        "value": "Tururi"
+      },
+      "he": {
+        "value": "אדים",
+        "romanization": "edim"
+      },
+      "hi": {
+        "value": "भाप",
+        "romanization": "bhāp"
+      },
+      "hu": {
+        "value": "Gőz"
+      },
+      "hr": {
+        "value": "Para"
+      },
+      "id": {
+        "value": "Uap"
+      },
+      "is": {
+        "value": "Gufa"
+      },
+      "it": {
+        "value": "Vapore",
+        "article": "il"
+      },
+      "ja": {
+        "value": "蒸気",
+        "hiragana": "じょうき",
+        "katakana": "ジョウキ",
+        "kanji": "蒸気",
+        "romanization": "jōki"
+      },
+      "ko": {
+        "value": "증기",
+        "romanization": "jeunggi"
+      },
+      "lt": {
+        "value": "Garai"
+      },
+      "lv": {
+        "value": "Tvaiks"
+      },
+      "mn": {
+        "value": "Уур",
+        "romanization": "Uur"
+      },
+      "ms": {
+        "value": "Wap"
+      },
+      "nb": {
+        "value": "Damp"
+      },
+      "nl": {
+        "value": "Stoom",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Para"
+      },
+      "pt-BR": {
+        "value": "Vapor",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Vapor",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Abur"
+      },
+      "ru": {
+        "value": "Пар",
+        "romanization": "Par"
+      },
+      "sk": {
+        "value": "Para"
+      },
+      "sl": {
+        "value": "Para"
+      },
+      "sq": {
+        "value": "Avull"
+      },
+      "sv": {
+        "value": "Ånga"
+      },
+      "sw": {
+        "value": "Mvuke"
+      },
+      "th": {
+        "value": "ไอน้ำ",
+        "romanization": "ai nam"
+      },
+      "tr": {
+        "value": "Buhar"
+      },
+      "uk": {
+        "value": "Пара",
+        "romanization": "Para"
+      },
+      "ur": {
+        "value": "بھاپ",
+        "romanization": "bhāp"
+      },
+      "uz": {
+        "value": "Bug‘"
+      },
+      "vi": {
+        "value": "Hơi nước"
+      },
+      "zh": {
+        "value": "蒸汽",
+        "romanization": "zhēngqì"
+      }
+    },
+    "sea": {
+      "ar": {
+        "value": "بحر",
+        "romanization": "bahr"
+      },
+      "az": {
+        "value": "Dəniz"
+      },
+      "be": {
+        "value": "Мора"
+      },
+      "bg": {
+        "value": "Море",
+        "romanization": "More"
+      },
+      "bn": {
+        "value": "সমুদ্র",
+        "romanization": "somudro"
+      },
+      "ca": {
+        "value": "Mar",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Moře"
+      },
+      "da": {
+        "value": "Hav",
+        "article": "et"
+      },
+      "de": {
+        "value": "Meer",
+        "article": "das"
+      },
+      "el": {
+        "value": "Θάλασσα",
+        "article": "η",
+        "romanization": "Thalassa"
+      },
+      "en": {
+        "value": "Sea"
+      },
+      "es": {
+        "value": "Mar",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دریا",
+        "romanization": "darya"
+      },
+      "fi": {
+        "value": "Meri"
+      },
+      "fil": {
+        "value": "Dagat"
+      },
+      "fr": {
+        "value": "Mer",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Farraige"
+      },
+      "ha": {
+        "value": "Bahar"
+      },
+      "he": {
+        "value": "ים",
+        "romanization": "yam"
+      },
+      "hi": {
+        "value": "समुद्र",
+        "romanization": "samudra"
+      },
+      "hu": {
+        "value": "Tenger"
+      },
+      "hr": {
+        "value": "More"
+      },
+      "id": {
+        "value": "Laut"
+      },
+      "is": {
+        "value": "Sjór"
+      },
+      "it": {
+        "value": "Mare",
+        "article": "il"
+      },
+      "ja": {
+        "value": "海",
+        "hiragana": "うみ",
+        "katakana": "ウミ",
+        "kanji": "海",
+        "romanization": "umi"
+      },
+      "ko": {
+        "value": "바다",
+        "romanization": "bada"
+      },
+      "lt": {
+        "value": "Jūra"
+      },
+      "lv": {
+        "value": "Jūra"
+      },
+      "mn": {
+        "value": "Тэнгис",
+        "romanization": "Tengis"
+      },
+      "ms": {
+        "value": "Laut"
+      },
+      "nb": {
+        "value": "Sjø",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Zee",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Morze"
+      },
+      "pt-BR": {
+        "value": "Mar",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Mar",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Mare"
+      },
+      "ru": {
+        "value": "Море",
+        "romanization": "More"
+      },
+      "sk": {
+        "value": "More"
+      },
+      "sl": {
+        "value": "Morje"
+      },
+      "sq": {
+        "value": "Det"
+      },
+      "sv": {
+        "value": "Hav",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Bahari"
+      },
+      "th": {
+        "value": "ทะเล",
+        "romanization": "thale"
+      },
+      "tr": {
+        "value": "Deniz"
+      },
+      "uk": {
+        "value": "Море",
+        "romanization": "More"
+      },
+      "ur": {
+        "value": "سمندر",
+        "romanization": "samundar"
+      },
+      "uz": {
+        "value": "Dengiz"
+      },
+      "vi": {
+        "value": "Biển"
+      },
+      "zh": {
+        "value": "海",
+        "romanization": "hǎi"
+      }
+    },
+    "lake": {
+      "with_image": true,
+      "ar": {
+        "value": "بحيرة",
+        "romanization": "buhayra"
+      },
+      "az": {
+        "value": "Göl"
+      },
+      "be": {
+        "value": "Возера"
+      },
+      "bg": {
+        "value": "Езеро",
+        "romanization": "Ezero"
+      },
+      "bn": {
+        "value": "হ্রদ",
+        "romanization": "hrod"
+      },
+      "ca": {
+        "value": "Llac",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Jezero"
+      },
+      "da": {
+        "value": "Sø",
+        "article": "en"
+      },
+      "de": {
+        "value": "See",
+        "article": "der"
+      },
+      "el": {
+        "value": "Λίμνη",
+        "article": "η",
+        "romanization": "Limni"
+      },
+      "en": {
+        "value": "Lake"
+      },
+      "es": {
+        "value": "Lago",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دریاچه",
+        "romanization": "daryacheh"
+      },
+      "fi": {
+        "value": "Järvi"
+      },
+      "fil": {
+        "value": "Lawa"
+      },
+      "fr": {
+        "value": "Lac",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Loch"
+      },
+      "ha": {
+        "value": "Tabki"
+      },
+      "he": {
+        "value": "אגם",
+        "romanization": "agam"
+      },
+      "hi": {
+        "value": "झील",
+        "romanization": "jhīl"
+      },
+      "hu": {
+        "value": "Tó"
+      },
+      "hr": {
+        "value": "Jezero"
+      },
+      "id": {
+        "value": "Danau"
+      },
+      "is": {
+        "value": "Stöðuvatn"
+      },
+      "it": {
+        "value": "Lago",
+        "article": "il"
+      },
+      "ja": {
+        "value": "湖",
+        "hiragana": "みずうみ",
+        "katakana": "ミズウミ",
+        "kanji": "湖",
+        "romanization": "mizuumi"
+      },
+      "ko": {
+        "value": "호수",
+        "romanization": "hosu"
+      },
+      "lt": {
+        "value": "Ežeras"
+      },
+      "lv": {
+        "value": "Ezers"
+      },
+      "mn": {
+        "value": "Нуур",
+        "romanization": "Nuur"
+      },
+      "ms": {
+        "value": "Tasik"
+      },
+      "nb": {
+        "value": "Innsjø",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Meer",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Jezioro"
+      },
+      "pt-BR": {
+        "value": "Lago",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Lago",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Lac"
+      },
+      "ru": {
+        "value": "Озеро",
+        "romanization": "Ozero"
+      },
+      "sk": {
+        "value": "Jazero"
+      },
+      "sl": {
+        "value": "Jezero"
+      },
+      "sq": {
+        "value": "Liqen"
+      },
+      "sv": {
+        "value": "Sjö",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ziwa"
+      },
+      "th": {
+        "value": "ทะเลสาบ",
+        "romanization": "thale sap"
+      },
+      "tr": {
+        "value": "Göl"
+      },
+      "uk": {
+        "value": "Озеро",
+        "romanization": "Ozero"
+      },
+      "ur": {
+        "value": "جھیل",
+        "romanization": "jhīl"
+      },
+      "uz": {
+        "value": "Ko‘l"
+      },
+      "vi": {
+        "value": "Hồ"
+      },
+      "zh": {
+        "value": "湖",
+        "romanization": "hú"
+      }
+    },
+    "river": {
+      "with_image": true,
+      "ar": {
+        "value": "نهر",
+        "romanization": "nahr"
+      },
+      "az": {
+        "value": "Çay"
+      },
+      "be": {
+        "value": "Рака"
+      },
+      "bg": {
+        "value": "Река",
+        "romanization": "Reka"
+      },
+      "bn": {
+        "value": "নদী",
+        "romanization": "nodi"
+      },
+      "ca": {
+        "value": "Riu",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Řeka"
+      },
+      "da": {
+        "value": "Flod",
+        "article": "en"
+      },
+      "de": {
+        "value": "Fluss",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ποτάμι",
+        "article": "το",
+        "romanization": "Potami"
+      },
+      "en": {
+        "value": "River"
+      },
+      "es": {
+        "value": "Río",
+        "article": "el"
+      },
+      "fa": {
+        "value": "رودخانه",
+        "romanization": "rudkhaneh"
+      },
+      "fi": {
+        "value": "Joki"
+      },
+      "fil": {
+        "value": "Ilog"
+      },
+      "fr": {
+        "value": "Rivière",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Abhainn"
+      },
+      "ha": {
+        "value": "Kogi"
+      },
+      "he": {
+        "value": "נהר",
+        "romanization": "nahar"
+      },
+      "hi": {
+        "value": "नदी",
+        "romanization": "nadī"
+      },
+      "hu": {
+        "value": "Folyó"
+      },
+      "hr": {
+        "value": "Rijeka"
+      },
+      "id": {
+        "value": "Sungai"
+      },
+      "is": {
+        "value": "Á"
+      },
+      "it": {
+        "value": "Fiume",
+        "article": "il"
+      },
+      "ja": {
+        "value": "川",
+        "hiragana": "かわ",
+        "katakana": "カワ",
+        "kanji": "川",
+        "romanization": "kawa"
+      },
+      "ko": {
+        "value": "강",
+        "romanization": "gang"
+      },
+      "lt": {
+        "value": "Upė"
+      },
+      "lv": {
+        "value": "Upe"
+      },
+      "mn": {
+        "value": "Гол",
+        "romanization": "Gol"
+      },
+      "ms": {
+        "value": "Sungai"
+      },
+      "nb": {
+        "value": "Elv",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Rivier",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Rzeka"
+      },
+      "pt-BR": {
+        "value": "Rio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Rio",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Râu"
+      },
+      "ru": {
+        "value": "Река",
+        "romanization": "Reka"
+      },
+      "sk": {
+        "value": "Rieka"
+      },
+      "sl": {
+        "value": "Reka"
+      },
+      "sq": {
+        "value": "Lumë"
+      },
+      "sv": {
+        "value": "Flod",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mto"
+      },
+      "th": {
+        "value": "แม่น้ำ",
+        "romanization": "mae nam"
+      },
+      "tr": {
+        "value": "Nehir"
+      },
+      "uk": {
+        "value": "Річка",
+        "romanization": "Richka"
+      },
+      "ur": {
+        "value": "دریا",
+        "romanization": "daryā"
+      },
+      "uz": {
+        "value": "Daryo"
+      },
+      "vi": {
+        "value": "Sông"
+      },
+      "zh": {
+        "value": "河",
+        "romanization": "hé"
+      }
+    },
+    "ocean": {
+      "ar": {
+        "value": "محيط",
+        "romanization": "muhit"
+      },
+      "az": {
+        "value": "Okean"
+      },
+      "be": {
+        "value": "Акіян"
+      },
+      "bg": {
+        "value": "Океан",
+        "romanization": "Okean"
+      },
+      "bn": {
+        "value": "মহাসাগর",
+        "romanization": "mohasagor"
+      },
+      "ca": {
+        "value": "Oceà",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Oceán"
+      },
+      "da": {
+        "value": "Ocean",
+        "article": "et"
+      },
+      "de": {
+        "value": "Ozean",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ωκεανός",
+        "article": "ο",
+        "romanization": "Okeanos"
+      },
+      "en": {
+        "value": "Ocean"
+      },
+      "es": {
+        "value": "Océano",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اقیانوس",
+        "romanization": "oghyanus"
+      },
+      "fi": {
+        "value": "Valtameri"
+      },
+      "fil": {
+        "value": "Karagatan"
+      },
+      "fr": {
+        "value": "Océan",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Aigéan"
+      },
+      "ha": {
+        "value": "Teku"
+      },
+      "he": {
+        "value": "אוקיינוס",
+        "romanization": "okianos"
+      },
+      "hi": {
+        "value": "महासागर",
+        "romanization": "mahāsāgar"
+      },
+      "hu": {
+        "value": "Óceán"
+      },
+      "hr": {
+        "value": "Ocean"
+      },
+      "id": {
+        "value": "Samudra"
+      },
+      "is": {
+        "value": "Haf"
+      },
+      "it": {
+        "value": "Oceano",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "海洋",
+        "hiragana": "かいよう",
+        "katakana": "カイヨウ",
+        "kanji": "海洋",
+        "romanization": "kaiyō"
+      },
+      "ko": {
+        "value": "대양",
+        "romanization": "daeyang"
+      },
+      "lt": {
+        "value": "Vandenynas"
+      },
+      "lv": {
+        "value": "Okeāns"
+      },
+      "mn": {
+        "value": "Далай",
+        "romanization": "Dalay"
+      },
+      "ms": {
+        "value": "Lautan"
+      },
+      "nb": {
+        "value": "Hav",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Oceaan",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ocean"
+      },
+      "pt-BR": {
+        "value": "Oceano",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Oceano",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ocean"
+      },
+      "ru": {
+        "value": "Океан",
+        "romanization": "Okean"
+      },
+      "sk": {
+        "value": "Oceán"
+      },
+      "sl": {
+        "value": "Ocean"
+      },
+      "sq": {
+        "value": "Oqean"
+      },
+      "sv": {
+        "value": "Ocean",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bahari kuu"
+      },
+      "th": {
+        "value": "มหาสมุทร",
+        "romanization": "mahasamut"
+      },
+      "tr": {
+        "value": "Okyanus"
+      },
+      "uk": {
+        "value": "Океан",
+        "romanization": "Okean"
+      },
+      "ur": {
+        "value": "بحر",
+        "romanization": "bahr"
+      },
+      "uz": {
+        "value": "Okean"
+      },
+      "vi": {
+        "value": "Đại dương"
+      },
+      "zh": {
+        "value": "海洋",
+        "romanization": "hǎiyáng"
+      }
+    },
+    "cloud": {
+      "with_image": true,
+      "ar": {
+        "value": "سحابة",
+        "romanization": "sahaba"
+      },
+      "az": {
+        "value": "Bulud"
+      },
+      "be": {
+        "value": "Воблака"
+      },
+      "bg": {
+        "value": "Облак",
+        "romanization": "Oblak"
+      },
+      "bn": {
+        "value": "মেঘ",
+        "romanization": "megh"
+      },
+      "ca": {
+        "value": "Núvol",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Mrak"
+      },
+      "da": {
+        "value": "Sky",
+        "article": "en"
+      },
+      "de": {
+        "value": "Wolke",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σύννεφο",
+        "article": "το",
+        "romanization": "Synnefo"
+      },
+      "en": {
+        "value": "Cloud"
+      },
+      "es": {
+        "value": "Nube",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ابر",
+        "romanization": "abr"
+      },
+      "fi": {
+        "value": "Pilvi"
+      },
+      "fil": {
+        "value": "Ulap"
+      },
+      "fr": {
+        "value": "Nuage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Scamall"
+      },
+      "ha": {
+        "value": "Gajimare"
+      },
+      "he": {
+        "value": "ענן",
+        "romanization": "anan"
+      },
+      "hi": {
+        "value": "बादल",
+        "romanization": "bādal"
+      },
+      "hu": {
+        "value": "Felhő"
+      },
+      "hr": {
+        "value": "Oblak"
+      },
+      "id": {
+        "value": "Awan"
+      },
+      "is": {
+        "value": "Ský"
+      },
+      "it": {
+        "value": "Nuvola",
+        "article": "la"
+      },
+      "ja": {
+        "value": "雲",
+        "hiragana": "くも",
+        "katakana": "クモ",
+        "kanji": "雲",
+        "romanization": "kumo"
+      },
+      "ko": {
+        "value": "구름",
+        "romanization": "gureum"
+      },
+      "lt": {
+        "value": "Debesis"
+      },
+      "lv": {
+        "value": "Mākonis"
+      },
+      "mn": {
+        "value": "Үүл",
+        "romanization": "Üül"
+      },
+      "ms": {
+        "value": "Awan"
+      },
+      "nb": {
+        "value": "Sky",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Wolk",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Chmura"
+      },
+      "pt-BR": {
+        "value": "Nuvem",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Nuvem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Nor"
+      },
+      "ru": {
+        "value": "Облако",
+        "romanization": "Oblako"
+      },
+      "sk": {
+        "value": "Oblak"
+      },
+      "sl": {
+        "value": "Oblak"
+      },
+      "sq": {
+        "value": "Re"
+      },
+      "sv": {
+        "value": "Moln",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Wingu"
+      },
+      "th": {
+        "value": "เมฆ",
+        "romanization": "mek"
+      },
+      "tr": {
+        "value": "Bulut"
+      },
+      "uk": {
+        "value": "Хмара",
+        "romanization": "Khmara"
+      },
+      "ur": {
+        "value": "بادل",
+        "romanization": "bādal"
+      },
+      "uz": {
+        "value": "Bulut"
+      },
+      "vi": {
+        "value": "Mây"
+      },
+      "zh": {
+        "value": "云",
+        "romanization": "yún"
+      }
+    },
+    "sky": {
+      "ar": {
+        "value": "سماء",
+        "romanization": "sama"
+      },
+      "az": {
+        "value": "Göy"
+      },
+      "be": {
+        "value": "Неба"
+      },
+      "bg": {
+        "value": "Небе",
+        "romanization": "Nebe"
+      },
+      "bn": {
+        "value": "আকাশ",
+        "romanization": "akash"
+      },
+      "ca": {
+        "value": "Cel",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Nebe"
+      },
+      "da": {
+        "value": "Himmel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Himmel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ουρανός",
+        "article": "ο",
+        "romanization": "Ouranos"
+      },
+      "en": {
+        "value": "Sky"
+      },
+      "es": {
+        "value": "Cielo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آسمان",
+        "romanization": "aseman"
+      },
+      "fi": {
+        "value": "Taivas"
+      },
+      "fil": {
+        "value": "Langit"
+      },
+      "fr": {
+        "value": "Ciel",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Spéir"
+      },
+      "ha": {
+        "value": "Sama"
+      },
+      "he": {
+        "value": "שמיים",
+        "romanization": "shamayim"
+      },
+      "hi": {
+        "value": "आकाश",
+        "romanization": "ākāsh"
+      },
+      "hu": {
+        "value": "Ég"
+      },
+      "hr": {
+        "value": "Nebo"
+      },
+      "id": {
+        "value": "Langit"
+      },
+      "is": {
+        "value": "Himinn"
+      },
+      "it": {
+        "value": "Cielo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "空",
+        "hiragana": "そら",
+        "katakana": "ソラ",
+        "kanji": "空",
+        "romanization": "sora"
+      },
+      "ko": {
+        "value": "하늘",
+        "romanization": "haneul"
+      },
+      "lt": {
+        "value": "Dangus"
+      },
+      "lv": {
+        "value": "Debesis"
+      },
+      "mn": {
+        "value": "Тэнгэр",
+        "romanization": "Tenger"
+      },
+      "ms": {
+        "value": "Langit"
+      },
+      "nb": {
+        "value": "Himmel",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Lucht",
+        "article": "de",
+        "description": "hemel"
+      },
+      "pl": {
+        "value": "Niebo"
+      },
+      "pt-BR": {
+        "value": "Céu",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Céu",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cer"
+      },
+      "ru": {
+        "value": "Небо",
+        "romanization": "Nebo"
+      },
+      "sk": {
+        "value": "Obloha"
+      },
+      "sl": {
+        "value": "Nebo"
+      },
+      "sq": {
+        "value": "Qiell"
+      },
+      "sv": {
+        "value": "Himmel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Anga"
+      },
+      "th": {
+        "value": "ท้องฟ้า",
+        "romanization": "thong fa"
+      },
+      "tr": {
+        "value": "Gökyüzü"
+      },
+      "uk": {
+        "value": "Небо",
+        "romanization": "Nebo"
+      },
+      "ur": {
+        "value": "آسمان",
+        "romanization": "āsmān"
+      },
+      "uz": {
+        "value": "Osmon"
+      },
+      "vi": {
+        "value": "Trời"
+      },
+      "zh": {
+        "value": "天空",
+        "romanization": "tiānkōng"
+      }
+    },
+    "air": {
+      "ar": {
+        "value": "هواء",
+        "romanization": "hawa'"
+      },
+      "az": {
+        "value": "Hava"
+      },
+      "be": {
+        "value": "Паветра"
+      },
+      "bg": {
+        "value": "Въздух",
+        "romanization": "Vazduh"
+      },
+      "bn": {
+        "value": "বায়ু",
+        "romanization": "bayu"
+      },
+      "ca": {
+        "value": "Aire",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Vzduch"
+      },
+      "da": {
+        "value": "Luft"
+      },
+      "de": {
+        "value": "Luft",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αέρας",
+        "article": "ο",
+        "romanization": "Aeras"
+      },
+      "en": {
+        "value": "Air"
+      },
+      "es": {
+        "value": "Aire",
+        "article": "el"
+      },
+      "fa": {
+        "value": "هوا",
+        "romanization": "hava"
+      },
+      "fi": {
+        "value": "Ilma"
+      },
+      "fil": {
+        "value": "Hangin",
+        "description": "Gas na nilalanghap"
+      },
+      "fr": {
+        "value": "Air",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Aer"
+      },
+      "ha": {
+        "value": "Iska",
+        "description": "iskar da ake shaƙa"
+      },
+      "he": {
+        "value": "אוויר",
+        "romanization": "avir"
+      },
+      "hi": {
+        "value": "वायु",
+        "romanization": "vāyu"
+      },
+      "hu": {
+        "value": "Levegő"
+      },
+      "hr": {
+        "value": "Zrak"
+      },
+      "id": {
+        "value": "Udara"
+      },
+      "is": {
+        "value": "Loft"
+      },
+      "it": {
+        "value": "Aria",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "空気",
+        "hiragana": "くうき",
+        "katakana": "クウキ",
+        "kanji": "空気",
+        "romanization": "kūki"
+      },
+      "ko": {
+        "value": "공기",
+        "romanization": "gonggi"
+      },
+      "lt": {
+        "value": "Oras"
+      },
+      "lv": {
+        "value": "Gaiss"
+      },
+      "mn": {
+        "value": "Агаар",
+        "romanization": "Agaar"
+      },
+      "ms": {
+        "value": "Udara"
+      },
+      "nb": {
+        "value": "Luft"
+      },
+      "nl": {
+        "value": "Lucht",
+        "article": "de",
+        "description": "ademen"
+      },
+      "pl": {
+        "value": "Powietrze"
+      },
+      "pt-BR": {
+        "value": "Ar",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ar",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Aer"
+      },
+      "ru": {
+        "value": "Воздух",
+        "romanization": "Vozdukh"
+      },
+      "sk": {
+        "value": "Vzduch"
+      },
+      "sl": {
+        "value": "Zrak"
+      },
+      "sq": {
+        "value": "Ajër"
+      },
+      "sv": {
+        "value": "Luft"
+      },
+      "sw": {
+        "value": "Hewa"
+      },
+      "th": {
+        "value": "อากาศ",
+        "romanization": "akat"
+      },
+      "tr": {
+        "value": "Hava"
+      },
+      "uk": {
+        "value": "Повітря",
+        "romanization": "Povitrya"
+      },
+      "ur": {
+        "value": "ہوا",
+        "romanization": "hawā"
+      },
+      "uz": {
+        "value": "Havo"
+      },
+      "vi": {
+        "value": "Không khí"
+      },
+      "zh": {
+        "value": "空气",
+        "romanization": "kōngqì"
+      },
+      "not_applicable_to": [
+        "ha",
+        "nl"
+      ]
+    },
+    "wind": {
+      "with_image": true,
+      "ar": {
+        "value": "ريح",
+        "romanization": "rih"
+      },
+      "az": {
+        "value": "Külək"
+      },
+      "be": {
+        "value": "Вецер"
+      },
+      "bg": {
+        "value": "Вятър",
+        "romanization": "Vyatar"
+      },
+      "bn": {
+        "value": "বাতাস",
+        "romanization": "batas"
+      },
+      "ca": {
+        "value": "Vent",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Vítr"
+      },
+      "da": {
+        "value": "Vind",
+        "article": "en"
+      },
+      "de": {
+        "value": "Wind",
+        "article": "der"
+      },
+      "el": {
+        "value": "Άνεμος",
+        "article": "ο",
+        "romanization": "Anemos"
+      },
+      "en": {
+        "value": "Wind"
+      },
+      "es": {
+        "value": "Viento",
+        "article": "el"
+      },
+      "fa": {
+        "value": "باد",
+        "romanization": "bad"
+      },
+      "fi": {
+        "value": "Tuuli"
+      },
+      "fil": {
+        "value": "Hangin",
+        "description": "Hangin na gumagalaw"
+      },
+      "fr": {
+        "value": "Vent",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Gaoth"
+      },
+      "ha": {
+        "value": "Iska",
+        "description": "iskar da ke bugawa"
+      },
+      "he": {
+        "value": "רוח",
+        "romanization": "ruakh"
+      },
+      "hi": {
+        "value": "हवा",
+        "romanization": "havā"
+      },
+      "hu": {
+        "value": "Szél"
+      },
+      "hr": {
+        "value": "Vjetar"
+      },
+      "id": {
+        "value": "Angin"
+      },
+      "is": {
+        "value": "Vindur"
+      },
+      "it": {
+        "value": "Vento",
+        "article": "il"
+      },
+      "ja": {
+        "value": "風",
+        "hiragana": "かぜ",
+        "katakana": "カゼ",
+        "kanji": "風",
+        "romanization": "kaze"
+      },
+      "ko": {
+        "value": "바람",
+        "romanization": "baram"
+      },
+      "lt": {
+        "value": "Vėjas"
+      },
+      "lv": {
+        "value": "Vējš"
+      },
+      "mn": {
+        "value": "Салхи",
+        "romanization": "Salkhi"
+      },
+      "ms": {
+        "value": "Angin"
+      },
+      "nb": {
+        "value": "Vind",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Wind",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wiatr"
+      },
+      "pt-BR": {
+        "value": "Vento",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Vento",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Vânt"
+      },
+      "ru": {
+        "value": "Ветер",
+        "romanization": "Veter"
+      },
+      "sk": {
+        "value": "Vietor"
+      },
+      "sl": {
+        "value": "Veter"
+      },
+      "sq": {
+        "value": "Erë"
+      },
+      "sv": {
+        "value": "Vind",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Upepo"
+      },
+      "th": {
+        "value": "ลม",
+        "romanization": "lom"
+      },
+      "tr": {
+        "value": "Rüzgâr"
+      },
+      "uk": {
+        "value": "Вітер",
+        "romanization": "Viter"
+      },
+      "ur": {
+        "value": "باد",
+        "romanization": "bād"
+      },
+      "uz": {
+        "value": "Shamol"
+      },
+      "vi": {
+        "value": "Gió"
+      },
+      "zh": {
+        "value": "风",
+        "romanization": "fēng"
+      },
+      "not_applicable_to": [
+        "fil"
+      ]
+    },
+    "soil": {
+      "ar": {
+        "value": "تربة",
+        "romanization": "turba"
+      },
+      "az": {
+        "value": "Torpaq"
+      },
+      "be": {
+        "value": "Глеба"
+      },
+      "bg": {
+        "value": "Почва",
+        "romanization": "Pochva"
+      },
+      "bn": {
+        "value": "মাটি",
+        "romanization": "maṭi"
+      },
+      "ca": {
+        "value": "Sòl",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Půda"
+      },
+      "da": {
+        "value": "Jord"
+      },
+      "de": {
+        "value": "Boden",
+        "article": "der"
+      },
+      "el": {
+        "value": "Έδαφος",
+        "article": "το",
+        "romanization": "Edafos"
+      },
+      "en": {
+        "value": "Soil"
+      },
+      "es": {
+        "value": "Suelo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "خاک",
+        "romanization": "khak"
+      },
+      "fi": {
+        "value": "Maaperä"
+      },
+      "fil": {
+        "value": "Lupa"
+      },
+      "fr": {
+        "value": "Sol",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ithir"
+      },
+      "ha": {
+        "value": "Ƙasa"
+      },
+      "he": {
+        "value": "אדמה",
+        "romanization": "adama"
+      },
+      "hi": {
+        "value": "मिट्टी",
+        "romanization": "miṭṭī"
+      },
+      "hu": {
+        "value": "Talaj"
+      },
+      "hr": {
+        "value": "Tlo"
+      },
+      "id": {
+        "value": "Tanah"
+      },
+      "is": {
+        "value": "Jarðvegur"
+      },
+      "it": {
+        "value": "Suolo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "土",
+        "hiragana": "つち",
+        "katakana": "ツチ",
+        "kanji": "土",
+        "romanization": "tsuchi"
+      },
+      "ko": {
+        "value": "토양",
+        "romanization": "toyang"
+      },
+      "lt": {
+        "value": "Dirvožemis"
+      },
+      "lv": {
+        "value": "Augsne"
+      },
+      "mn": {
+        "value": "Хөрс",
+        "romanization": "Khörs"
+      },
+      "ms": {
+        "value": "Tanah"
+      },
+      "nb": {
+        "value": "Jord"
+      },
+      "nl": {
+        "value": "Aarde",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Gleba"
+      },
+      "pt-BR": {
+        "value": "Solo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Solo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sol"
+      },
+      "ru": {
+        "value": "Почва",
+        "romanization": "Pochva"
+      },
+      "sk": {
+        "value": "Pôda"
+      },
+      "sl": {
+        "value": "Prst"
+      },
+      "sq": {
+        "value": "Tokë"
+      },
+      "sv": {
+        "value": "Jord"
+      },
+      "sw": {
+        "value": "Udongo"
+      },
+      "th": {
+        "value": "ดิน",
+        "romanization": "din"
+      },
+      "tr": {
+        "value": "Toprak"
+      },
+      "uk": {
+        "value": "Ґрунт",
+        "romanization": "Grunt"
+      },
+      "ur": {
+        "value": "مٹی",
+        "romanization": "miṭṭī"
+      },
+      "uz": {
+        "value": "Tuproq"
+      },
+      "vi": {
+        "value": "Đất"
+      },
+      "zh": {
+        "value": "土壤",
+        "romanization": "tǔrǎng"
+      }
+    },
+    "stone": {
+      "with_image": true,
+      "ar": {
+        "value": "حجر",
+        "romanization": "hajar"
+      },
+      "az": {
+        "value": "Daş"
+      },
+      "be": {
+        "value": "Камень"
+      },
+      "bg": {
+        "value": "Камък",
+        "romanization": "Kamak"
+      },
+      "bn": {
+        "value": "পাথর",
+        "romanization": "pathor"
+      },
+      "ca": {
+        "value": "Pedra",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kámen"
+      },
+      "da": {
+        "value": "Sten",
+        "article": "en"
+      },
+      "de": {
+        "value": "Stein",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πέτρα",
+        "article": "η",
+        "romanization": "Petra"
+      },
+      "en": {
+        "value": "Stone"
+      },
+      "es": {
+        "value": "Piedra",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سنگ",
+        "romanization": "sang"
+      },
+      "fi": {
+        "value": "Kivi"
+      },
+      "fil": {
+        "value": "Bato"
+      },
+      "fr": {
+        "value": "Pierre",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cloch"
+      },
+      "ha": {
+        "value": "Dutse"
+      },
+      "he": {
+        "value": "אבן",
+        "romanization": "even"
+      },
+      "hi": {
+        "value": "पत्थर",
+        "romanization": "patthar"
+      },
+      "hu": {
+        "value": "Kő"
+      },
+      "hr": {
+        "value": "Kamen"
+      },
+      "id": {
+        "value": "Batu"
+      },
+      "is": {
+        "value": "Steinn"
+      },
+      "it": {
+        "value": "Pietra",
+        "article": "la"
+      },
+      "ja": {
+        "value": "石",
+        "hiragana": "いし",
+        "katakana": "イシ",
+        "kanji": "石",
+        "romanization": "ishi"
+      },
+      "ko": {
+        "value": "돌",
+        "romanization": "dol"
+      },
+      "lt": {
+        "value": "Akmuo"
+      },
+      "lv": {
+        "value": "Akmens"
+      },
+      "mn": {
+        "value": "Чулуу",
+        "romanization": "Chuluu"
+      },
+      "ms": {
+        "value": "Batu"
+      },
+      "nb": {
+        "value": "Stein",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Steen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kamień"
+      },
+      "pt-BR": {
+        "value": "Pedra",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pedra",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Piatră"
+      },
+      "ru": {
+        "value": "Камень",
+        "romanization": "Kamen"
+      },
+      "sk": {
+        "value": "Kameň"
+      },
+      "sl": {
+        "value": "Kamen"
+      },
+      "sq": {
+        "value": "Gur"
+      },
+      "sv": {
+        "value": "Sten",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jiwe"
+      },
+      "th": {
+        "value": "หิน",
+        "romanization": "hin"
+      },
+      "tr": {
+        "value": "Taş"
+      },
+      "uk": {
+        "value": "Камінь",
+        "romanization": "Kamin"
+      },
+      "ur": {
+        "value": "پتھر",
+        "romanization": "patthar"
+      },
+      "uz": {
+        "value": "Tosh"
+      },
+      "vi": {
+        "value": "Đá"
+      },
+      "zh": {
+        "value": "石头",
+        "romanization": "shítou"
+      }
+    },
+    "sand": {
+      "with_image": true,
+      "ar": {
+        "value": "رمل",
+        "romanization": "raml"
+      },
+      "az": {
+        "value": "Qum"
+      },
+      "be": {
+        "value": "Пясок"
+      },
+      "bg": {
+        "value": "Пясък",
+        "romanization": "Pyasak"
+      },
+      "bn": {
+        "value": "বালি",
+        "romanization": "bali"
+      },
+      "ca": {
+        "value": "Sorra",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Písek"
+      },
+      "da": {
+        "value": "Sand"
+      },
+      "de": {
+        "value": "Sand",
+        "article": "der"
+      },
+      "el": {
+        "value": "Άμμος",
+        "article": "η",
+        "romanization": "Ammos"
+      },
+      "en": {
+        "value": "Sand"
+      },
+      "es": {
+        "value": "Arena",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شن",
+        "romanization": "shen"
+      },
+      "fi": {
+        "value": "Hiekka"
+      },
+      "fil": {
+        "value": "Buhangin"
+      },
+      "fr": {
+        "value": "Sable",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Gaineamh"
+      },
+      "ha": {
+        "value": "Yashi"
+      },
+      "he": {
+        "value": "חול",
+        "romanization": "khol"
+      },
+      "hi": {
+        "value": "रेत",
+        "romanization": "ret"
+      },
+      "hu": {
+        "value": "Homok"
+      },
+      "hr": {
+        "value": "Pijesak"
+      },
+      "id": {
+        "value": "Pasir"
+      },
+      "is": {
+        "value": "Sandur"
+      },
+      "it": {
+        "value": "Sabbia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "砂",
+        "hiragana": "すな",
+        "katakana": "スナ",
+        "kanji": "砂",
+        "romanization": "suna"
+      },
+      "ko": {
+        "value": "모래",
+        "romanization": "morae"
+      },
+      "lt": {
+        "value": "Smėlis"
+      },
+      "lv": {
+        "value": "Smiltis"
+      },
+      "mn": {
+        "value": "Элс",
+        "romanization": "Els"
+      },
+      "ms": {
+        "value": "Pasir"
+      },
+      "nb": {
+        "value": "Sand"
+      },
+      "nl": {
+        "value": "Zand",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Piasek"
+      },
+      "pt-BR": {
+        "value": "Areia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Areia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Nisip"
+      },
+      "ru": {
+        "value": "Песок",
+        "romanization": "Pesok"
+      },
+      "sk": {
+        "value": "Piesok"
+      },
+      "sl": {
+        "value": "Pesek"
+      },
+      "sq": {
+        "value": "Rërë"
+      },
+      "sv": {
+        "value": "Sand"
+      },
+      "sw": {
+        "value": "Mchanga"
+      },
+      "th": {
+        "value": "ทราย",
+        "romanization": "sai"
+      },
+      "tr": {
+        "value": "Kum"
+      },
+      "uk": {
+        "value": "Пісок",
+        "romanization": "Pisok"
+      },
+      "ur": {
+        "value": "ریت",
+        "romanization": "ret"
+      },
+      "uz": {
+        "value": "Qum"
+      },
+      "vi": {
+        "value": "Cát"
+      },
+      "zh": {
+        "value": "沙",
+        "romanization": "shā"
+      }
+    },
+    "mud": {
+      "with_image": true,
+      "ar": {
+        "value": "وحل",
+        "romanization": "wahl"
+      },
+      "az": {
+        "value": "Palçıq"
+      },
+      "be": {
+        "value": "Гразь"
+      },
+      "bg": {
+        "value": "Кал",
+        "romanization": "Kal"
+      },
+      "bn": {
+        "value": "কাদা",
+        "romanization": "kada"
+      },
+      "ca": {
+        "value": "Fang",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bláto"
+      },
+      "da": {
+        "value": "Mudder"
+      },
+      "de": {
+        "value": "Schlamm",
+        "article": "der"
+      },
+      "el": {
+        "value": "Λάσπη",
+        "article": "η",
+        "romanization": "Laspi"
+      },
+      "en": {
+        "value": "Mud"
+      },
+      "es": {
+        "value": "Barro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "گِل",
+        "romanization": "gel"
+      },
+      "fi": {
+        "value": "Muta"
+      },
+      "fil": {
+        "value": "Putik"
+      },
+      "fr": {
+        "value": "Boue",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Láib"
+      },
+      "ha": {
+        "value": "Laka"
+      },
+      "he": {
+        "value": "בוץ",
+        "romanization": "bots"
+      },
+      "hi": {
+        "value": "कीचड़",
+        "romanization": "kīchaṛ"
+      },
+      "hu": {
+        "value": "Sár"
+      },
+      "hr": {
+        "value": "Blato"
+      },
+      "id": {
+        "value": "Lumpur"
+      },
+      "is": {
+        "value": "Aur"
+      },
+      "it": {
+        "value": "Fango",
+        "article": "il"
+      },
+      "ja": {
+        "value": "泥",
+        "hiragana": "どろ",
+        "katakana": "ドロ",
+        "kanji": "泥",
+        "romanization": "doro"
+      },
+      "ko": {
+        "value": "진흙",
+        "romanization": "jinheuk"
+      },
+      "lt": {
+        "value": "Purvas"
+      },
+      "lv": {
+        "value": "Dubļi"
+      },
+      "mn": {
+        "value": "Шавар",
+        "romanization": "Shavar"
+      },
+      "ms": {
+        "value": "Lumpur"
+      },
+      "nb": {
+        "value": "Gjørme"
+      },
+      "nl": {
+        "value": "Modder",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Błoto"
+      },
+      "pt-BR": {
+        "value": "Lama",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Lama",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Noroi"
+      },
+      "ru": {
+        "value": "Грязь",
+        "romanization": "Gryaz"
+      },
+      "sk": {
+        "value": "Blato"
+      },
+      "sl": {
+        "value": "Blato"
+      },
+      "sq": {
+        "value": "Baltë"
+      },
+      "sv": {
+        "value": "Lera"
+      },
+      "sw": {
+        "value": "Tope"
+      },
+      "th": {
+        "value": "โคลน",
+        "romanization": "khlon"
+      },
+      "tr": {
+        "value": "Çamur"
+      },
+      "uk": {
+        "value": "Багнюка",
+        "romanization": "Bahnyuka"
+      },
+      "ur": {
+        "value": "کیچڑ",
+        "romanization": "kīchaṛ"
+      },
+      "uz": {
+        "value": "Loy"
+      },
+      "vi": {
+        "value": "Bùn"
+      },
+      "zh": {
+        "value": "泥巴",
+        "romanization": "níbā"
+      }
+    },
+    "dust": {
+      "ar": {
+        "value": "غبار",
+        "romanization": "ghubar"
+      },
+      "az": {
+        "value": "Toz"
+      },
+      "be": {
+        "value": "Пыл"
+      },
+      "bg": {
+        "value": "Прах",
+        "romanization": "Prah"
+      },
+      "bn": {
+        "value": "ধুলা",
+        "romanization": "dhula"
+      },
+      "ca": {
+        "value": "Pols",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Prach"
+      },
+      "da": {
+        "value": "Støv"
+      },
+      "de": {
+        "value": "Staub",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σκόνη",
+        "article": "η",
+        "romanization": "Skoni"
+      },
+      "en": {
+        "value": "Dust"
+      },
+      "es": {
+        "value": "Polvo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "گرد و غبار",
+        "romanization": "gard o ghobar"
+      },
+      "fi": {
+        "value": "Pöly"
+      },
+      "fil": {
+        "value": "Alikabok"
+      },
+      "fr": {
+        "value": "Poussière",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Deannach"
+      },
+      "ha": {
+        "value": "Ƙura"
+      },
+      "he": {
+        "value": "אבק",
+        "romanization": "avak"
+      },
+      "hi": {
+        "value": "धूल",
+        "romanization": "dhūl"
+      },
+      "hu": {
+        "value": "Por"
+      },
+      "hr": {
+        "value": "Prašina"
+      },
+      "id": {
+        "value": "Debu"
+      },
+      "is": {
+        "value": "Ryk"
+      },
+      "it": {
+        "value": "Polvere",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ほこり",
+        "hiragana": "ほこり",
+        "katakana": "ホコリ",
+        "kanji": "埃",
+        "romanization": "hokori"
+      },
+      "ko": {
+        "value": "먼지",
+        "romanization": "meonji"
+      },
+      "lt": {
+        "value": "Dulkės"
+      },
+      "lv": {
+        "value": "Putekļi"
+      },
+      "mn": {
+        "value": "Тоос",
+        "romanization": "Toos"
+      },
+      "ms": {
+        "value": "Debu"
+      },
+      "nb": {
+        "value": "Støv"
+      },
+      "nl": {
+        "value": "Stof",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kurz"
+      },
+      "pt-BR": {
+        "value": "Poeira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pó",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Praf"
+      },
+      "ru": {
+        "value": "Пыль",
+        "romanization": "Pyl"
+      },
+      "sk": {
+        "value": "Prach"
+      },
+      "sl": {
+        "value": "Prah"
+      },
+      "sq": {
+        "value": "Pluhur"
+      },
+      "sv": {
+        "value": "Damm"
+      },
+      "sw": {
+        "value": "Vumbi"
+      },
+      "th": {
+        "value": "ฝุ่น",
+        "romanization": "fun"
+      },
+      "tr": {
+        "value": "Toz"
+      },
+      "uk": {
+        "value": "Пил",
+        "romanization": "Pyl"
+      },
+      "ur": {
+        "value": "دھول",
+        "romanization": "dhūl"
+      },
+      "uz": {
+        "value": "Chang"
+      },
+      "vi": {
+        "value": "Bụi"
+      },
+      "zh": {
+        "value": "灰尘",
+        "romanization": "huīchén"
+      }
+    },
+    "light": {
+      "ar": {
+        "value": "ضوء",
+        "romanization": "daw'"
+      },
+      "az": {
+        "value": "İşıq"
+      },
+      "be": {
+        "value": "Святло"
+      },
+      "bg": {
+        "value": "Светлина",
+        "romanization": "Svetlina"
+      },
+      "bn": {
+        "value": "আলো",
+        "romanization": "alo"
+      },
+      "ca": {
+        "value": "Llum",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Světlo"
+      },
+      "da": {
+        "value": "Lys",
+        "article": "et"
+      },
+      "de": {
+        "value": "Licht",
+        "article": "das"
+      },
+      "el": {
+        "value": "Φως",
+        "article": "το",
+        "romanization": "Fos"
+      },
+      "en": {
+        "value": "Light"
+      },
+      "es": {
+        "value": "Luz",
+        "article": "la"
+      },
+      "fa": {
+        "value": "نور",
+        "romanization": "nur"
+      },
+      "fi": {
+        "value": "Valo"
+      },
+      "fil": {
+        "value": "Liwanag"
+      },
+      "fr": {
+        "value": "Lumière",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Solas"
+      },
+      "ha": {
+        "value": "Haske"
+      },
+      "he": {
+        "value": "אור",
+        "romanization": "or"
+      },
+      "hi": {
+        "value": "प्रकाश",
+        "romanization": "prakāsh"
+      },
+      "hu": {
+        "value": "Fény"
+      },
+      "hr": {
+        "value": "Svjetlost"
+      },
+      "id": {
+        "value": "Cahaya"
+      },
+      "is": {
+        "value": "Ljós"
+      },
+      "it": {
+        "value": "Luce",
+        "article": "la"
+      },
+      "ja": {
+        "value": "光",
+        "hiragana": "ひかり",
+        "katakana": "ヒカリ",
+        "kanji": "光",
+        "romanization": "hikari"
+      },
+      "ko": {
+        "value": "빛",
+        "romanization": "bit"
+      },
+      "lt": {
+        "value": "Šviesa"
+      },
+      "lv": {
+        "value": "Gaisma"
+      },
+      "mn": {
+        "value": "Гэрэл",
+        "romanization": "Gerel"
+      },
+      "ms": {
+        "value": "Cahaya"
+      },
+      "nb": {
+        "value": "Lys",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Licht",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Światło"
+      },
+      "pt-BR": {
+        "value": "Luz",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Luz",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Lumină"
+      },
+      "ru": {
+        "value": "Свет",
+        "romanization": "Svet"
+      },
+      "sk": {
+        "value": "Svetlo"
+      },
+      "sl": {
+        "value": "Svetloba"
+      },
+      "sq": {
+        "value": "Dritë"
+      },
+      "sv": {
+        "value": "Ljus",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mwanga"
+      },
+      "th": {
+        "value": "แสง",
+        "romanization": "saeng"
+      },
+      "tr": {
+        "value": "Işık"
+      },
+      "uk": {
+        "value": "Світло",
+        "romanization": "Svitlo"
+      },
+      "ur": {
+        "value": "روشنی",
+        "romanization": "roshnī"
+      },
+      "uz": {
+        "value": "Nur"
+      },
+      "vi": {
+        "value": "Ánh sáng"
+      },
+      "zh": {
+        "value": "光",
+        "romanization": "guāng"
+      }
+    },
+    "shadow": {
+      "ar": {
+        "value": "ظل",
+        "romanization": "zill"
+      },
+      "az": {
+        "value": "Kölgə"
+      },
+      "be": {
+        "value": "Цень"
+      },
+      "bg": {
+        "value": "Сянка",
+        "romanization": "Syanka"
+      },
+      "bn": {
+        "value": "ছায়া",
+        "romanization": "chhaya"
+      },
+      "ca": {
+        "value": "Ombra",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Stín"
+      },
+      "da": {
+        "value": "Skygge",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schatten",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σκιά",
+        "article": "η",
+        "romanization": "Skia"
+      },
+      "en": {
+        "value": "Shadow"
+      },
+      "es": {
+        "value": "Sombra",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سایه",
+        "romanization": "sayeh"
+      },
+      "fi": {
+        "value": "Varjo"
+      },
+      "fil": {
+        "value": "Anino"
+      },
+      "fr": {
+        "value": "Ombre",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Scáth"
+      },
+      "ha": {
+        "value": "Inuwa"
+      },
+      "he": {
+        "value": "צל",
+        "romanization": "tsel"
+      },
+      "hi": {
+        "value": "छाया",
+        "romanization": "chhāyā"
+      },
+      "hu": {
+        "value": "Árnyék"
+      },
+      "hr": {
+        "value": "Sjena"
+      },
+      "id": {
+        "value": "Bayangan"
+      },
+      "is": {
+        "value": "Skuggi"
+      },
+      "it": {
+        "value": "Ombra",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "影",
+        "hiragana": "かげ",
+        "katakana": "カゲ",
+        "kanji": "影",
+        "romanization": "kage"
+      },
+      "ko": {
+        "value": "그림자",
+        "romanization": "geurimja"
+      },
+      "lt": {
+        "value": "Šešėlis"
+      },
+      "lv": {
+        "value": "Ēna"
+      },
+      "mn": {
+        "value": "Сүүдэр",
+        "romanization": "Süüder"
+      },
+      "ms": {
+        "value": "Bayang"
+      },
+      "nb": {
+        "value": "Skygge",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Schaduw",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Cień"
+      },
+      "pt-BR": {
+        "value": "Sombra",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Sombra",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Umbră"
+      },
+      "ru": {
+        "value": "Тень",
+        "romanization": "Ten"
+      },
+      "sk": {
+        "value": "Tieň"
+      },
+      "sl": {
+        "value": "Senca"
+      },
+      "sq": {
+        "value": "Hije"
+      },
+      "sv": {
+        "value": "Skugga",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kivuli"
+      },
+      "th": {
+        "value": "เงา",
+        "romanization": "ngao"
+      },
+      "tr": {
+        "value": "Gölge"
+      },
+      "uk": {
+        "value": "Тінь",
+        "romanization": "Tin"
+      },
+      "ur": {
+        "value": "سایہ",
+        "romanization": "sāya"
+      },
+      "uz": {
+        "value": "Soya"
+      },
+      "vi": {
+        "value": "Bóng"
+      },
+      "zh": {
+        "value": "影子",
+        "romanization": "yǐngzi"
+      }
+    }
+  }
+}

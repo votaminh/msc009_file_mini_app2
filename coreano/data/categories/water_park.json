@@ -1,0 +1,1999 @@
+{
+  "default": {
+    "pool": {
+      "with_image": true,
+      "ar": {
+        "value": "مسبح",
+        "romanization": "masbah"
+      },
+      "az": {
+        "value": "Hovuz"
+      },
+      "be": {
+        "value": "Басейн"
+      },
+      "bg": {
+        "value": "Басейн",
+        "romanization": "Baseyn"
+      },
+      "bn": {
+        "value": "সুইমিং পুল",
+        "romanization": "suiming pul"
+      },
+      "ca": {
+        "value": "Piscina",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Bazén"
+      },
+      "da": {
+        "value": "Pool",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schwimmbecken",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πισίνα",
+        "article": "η",
+        "romanization": "Pisina"
+      },
+      "en": {
+        "value": "Pool"
+      },
+      "es": {
+        "value": "Piscina",
+        "article": "la"
+      },
+      "fa": {
+        "value": "استخر",
+        "romanization": "estakhr"
+      },
+      "fi": {
+        "value": "Uima-allas"
+      },
+      "fil": {
+        "value": "Pool"
+      },
+      "fr": {
+        "value": "Piscine",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Linn snámha"
+      },
+      "ha": {
+        "value": "Tafkin nishaɗi"
+      },
+      "he": {
+        "value": "בריכה",
+        "romanization": "brekha"
+      },
+      "hi": {
+        "value": "पूल",
+        "romanization": "pūl"
+      },
+      "hu": {
+        "value": "Medence"
+      },
+      "hr": {
+        "value": "Bazen"
+      },
+      "id": {
+        "value": "Kolam renang"
+      },
+      "is": {
+        "value": "Sundlaug"
+      },
+      "it": {
+        "value": "Piscina",
+        "article": "la"
+      },
+      "ja": {
+        "value": "プール",
+        "hiragana": "ぷーる",
+        "katakana": "プール",
+        "romanization": "pūru"
+      },
+      "ko": {
+        "value": "수영장",
+        "romanization": "suyeongjang"
+      },
+      "lt": {
+        "value": "Baseinas"
+      },
+      "lv": {
+        "value": "Baseins"
+      },
+      "mn": {
+        "value": "Усан сан",
+        "romanization": "Usan san"
+      },
+      "ms": {
+        "value": "Kolam renang"
+      },
+      "nb": {
+        "value": "Basseng",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Zwembad",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Basen"
+      },
+      "pt-BR": {
+        "value": "Piscina",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Piscina",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Piscină"
+      },
+      "ru": {
+        "value": "Бассейн",
+        "romanization": "Basseyn"
+      },
+      "sk": {
+        "value": "Bazén"
+      },
+      "sl": {
+        "value": "Bazen"
+      },
+      "sq": {
+        "value": "Pishinë"
+      },
+      "sv": {
+        "value": "Bassäng",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bwawa la kuogelea"
+      },
+      "th": {
+        "value": "สระว่ายน้ำ",
+        "romanization": "sa wai nam"
+      },
+      "tr": {
+        "value": "Havuz"
+      },
+      "uk": {
+        "value": "Басейн",
+        "romanization": "Baseyn"
+      },
+      "ur": {
+        "value": "سوئمنگ پول",
+        "romanization": "swiming pūl"
+      },
+      "uz": {
+        "value": "Basseyn"
+      },
+      "vi": {
+        "value": "Bể bơi"
+      },
+      "zh": {
+        "value": "游泳池",
+        "romanization": "yóuyǒngchí"
+      }
+    },
+    "water_slide": {
+      "with_image": true,
+      "ar": {
+        "value": "زحليقة مائية",
+        "romanization": "zahliqa ma'iya"
+      },
+      "az": {
+        "value": "Su sürüşkəni"
+      },
+      "be": {
+        "value": "Вадзяная горка"
+      },
+      "bg": {
+        "value": "Водна пързалка",
+        "romanization": "Vodna parzalka"
+      },
+      "bn": {
+        "value": "ওয়াটার স্লাইড",
+        "romanization": "oyaṭar slaiḍ"
+      },
+      "ca": {
+        "value": "Tobogan aquàtic",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Tobogán"
+      },
+      "da": {
+        "value": "Vandrutsjebane",
+        "article": "en"
+      },
+      "de": {
+        "value": "Wasserrutsche",
+        "article": "die"
+      },
+      "el": {
+        "value": "Νεροτσουλήθρα",
+        "article": "η",
+        "romanization": "Nerotsoulithra"
+      },
+      "en": {
+        "value": "Water slide"
+      },
+      "es": {
+        "value": "Tobogán acuático",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سرسره آبی",
+        "romanization": "sorsoreh abi"
+      },
+      "fi": {
+        "value": "Vesiliukumäki"
+      },
+      "fil": {
+        "value": "Water slide"
+      },
+      "fr": {
+        "value": "Toboggan aquatique",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Sleamhnán uisce"
+      },
+      "ha": {
+        "value": "Zamewar ruwa"
+      },
+      "he": {
+        "value": "מגלשת מים",
+        "romanization": "miglashat mayim"
+      },
+      "hi": {
+        "value": "वॉटर स्लाइड",
+        "romanization": "voṭar slāiḍ"
+      },
+      "hu": {
+        "value": "Vízi csúszda"
+      },
+      "hr": {
+        "value": "Tobogan"
+      },
+      "id": {
+        "value": "Seluncuran air"
+      },
+      "is": {
+        "value": "Vatnsrennibraut"
+      },
+      "it": {
+        "value": "Scivolo acquatico",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "ウォータースライダー",
+        "hiragana": "うぉーたーすらいだー",
+        "katakana": "ウォータースライダー",
+        "romanization": "wōtāsuraidā"
+      },
+      "ko": {
+        "value": "워터슬라이드",
+        "romanization": "woteoseullaideu"
+      },
+      "lt": {
+        "value": "Vandens čiuožykla"
+      },
+      "lv": {
+        "value": "Ūdens slidkalniņš"
+      },
+      "mn": {
+        "value": "Усан гулсуур",
+        "romanization": "Usan gulsuur"
+      },
+      "ms": {
+        "value": "Gelongsor air"
+      },
+      "nb": {
+        "value": "Vannsklie",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Waterglijbaan",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zjeżdżalnia wodna"
+      },
+      "pt-BR": {
+        "value": "Toboágua",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Escorrega aquático",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tobogan acvatic"
+      },
+      "ru": {
+        "value": "Водная горка",
+        "romanization": "Vodnaya gorka"
+      },
+      "sk": {
+        "value": "Tobogan"
+      },
+      "sl": {
+        "value": "Vodni tobogan"
+      },
+      "sq": {
+        "value": "Rrëshqitëse uji"
+      },
+      "sv": {
+        "value": "Vattenrutschkana",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiteleza cha maji"
+      },
+      "th": {
+        "value": "สไลเดอร์น้ำ",
+        "romanization": "salaidoe nam"
+      },
+      "tr": {
+        "value": "Su kaydırağı"
+      },
+      "uk": {
+        "value": "Водна гірка",
+        "romanization": "Vodna hirka"
+      },
+      "ur": {
+        "value": "واٹر سلائیڈ",
+        "romanization": "wāṭar slāiḍ"
+      },
+      "uz": {
+        "value": "Suv tobogani"
+      },
+      "vi": {
+        "value": "Cầu trượt nước"
+      },
+      "zh": {
+        "value": "水上滑梯",
+        "romanization": "shuǐshàng huátī"
+      }
+    },
+    "wave_pool": {
+      "ar": {
+        "value": "مسبح الأمواج",
+        "romanization": "masbah al-amwaj"
+      },
+      "az": {
+        "value": "Dalğa hovuzu"
+      },
+      "be": {
+        "value": "Хвалявы басейн"
+      },
+      "bg": {
+        "value": "Басейн с вълни",
+        "romanization": "Baseyn s valni"
+      },
+      "bn": {
+        "value": "ওয়েভ পুল",
+        "romanization": "oyebh pul"
+      },
+      "ca": {
+        "value": "Piscina d’onades",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Vlnový bazén"
+      },
+      "da": {
+        "value": "Bølgebassin",
+        "article": "et"
+      },
+      "de": {
+        "value": "Wellenbad",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πισίνα με κύματα",
+        "article": "η",
+        "romanization": "Pisina me kymata"
+      },
+      "en": {
+        "value": "Wave pool"
+      },
+      "es": {
+        "value": "Piscina de olas",
+        "article": "la"
+      },
+      "fa": {
+        "value": "استخر موج",
+        "romanization": "estakhr-e moj"
+      },
+      "fi": {
+        "value": "Aaltoallas"
+      },
+      "fil": {
+        "value": "Wave pool"
+      },
+      "fr": {
+        "value": "Piscine à vagues",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Linn tonnta"
+      },
+      "ha": {
+        "value": "Tafkin igiyar ruwa"
+      },
+      "he": {
+        "value": "בריכת גלים",
+        "romanization": "brekhat galim"
+      },
+      "hi": {
+        "value": "वेव पूल",
+        "romanization": "vev pūl"
+      },
+      "hu": {
+        "value": "Hullámmedence"
+      },
+      "hr": {
+        "value": "Bazen s valovima"
+      },
+      "id": {
+        "value": "Kolam ombak"
+      },
+      "is": {
+        "value": "Öldulaug"
+      },
+      "it": {
+        "value": "Piscina a onde",
+        "article": "la"
+      },
+      "ja": {
+        "value": "波のプール",
+        "hiragana": "なみのぷーる",
+        "katakana": "ナミノプール",
+        "kanji": "波のプール",
+        "romanization": "nami no pūru"
+      },
+      "ko": {
+        "value": "파도풀",
+        "romanization": "padopul"
+      },
+      "lt": {
+        "value": "Bangų baseinas"
+      },
+      "lv": {
+        "value": "Viļņu baseins"
+      },
+      "mn": {
+        "value": "Долгионы усан сан",
+        "romanization": "Dolgiony usan san"
+      },
+      "ms": {
+        "value": "Kolam ombak"
+      },
+      "nb": {
+        "value": "Bølgebasseng",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Golfslagbad",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Basen z falami"
+      },
+      "pt-BR": {
+        "value": "Piscina de ondas",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Piscina de ondas",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Piscină cu valuri"
+      },
+      "ru": {
+        "value": "Бассейн с волнами",
+        "romanization": "Basseyn s volnami"
+      },
+      "sk": {
+        "value": "Bazén s vlnami"
+      },
+      "sl": {
+        "value": "Bazen z valovi"
+      },
+      "sq": {
+        "value": "Pishinë me valë"
+      },
+      "sv": {
+        "value": "Vågbassäng",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bwawa la mawimbi"
+      },
+      "th": {
+        "value": "สระคลื่น",
+        "romanization": "sa khluen"
+      },
+      "tr": {
+        "value": "Dalga havuzu"
+      },
+      "uk": {
+        "value": "Басейн з хвилями",
+        "romanization": "Baseyn z khvylyamy"
+      },
+      "ur": {
+        "value": "ویو پول",
+        "romanization": "wew pūl"
+      },
+      "uz": {
+        "value": "To‘lqinli basseyn"
+      },
+      "vi": {
+        "value": "Hồ tạo sóng"
+      },
+      "zh": {
+        "value": "造浪池",
+        "romanization": "zàolàngchí"
+      }
+    },
+    "kids_pool": {
+      "ar": {
+        "value": "مسبح الأطفال",
+        "romanization": "masbah al-atfal"
+      },
+      "az": {
+        "value": "Uşaq hovuzu"
+      },
+      "be": {
+        "value": "Дзіцячы басейн"
+      },
+      "bg": {
+        "value": "Детски басейн",
+        "romanization": "Detski baseyn"
+      },
+      "bn": {
+        "value": "শিশুদের পুল",
+        "romanization": "shishuder pul"
+      },
+      "ca": {
+        "value": "Piscina infantil",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Dětský bazén"
+      },
+      "da": {
+        "value": "Børnebassin",
+        "article": "et"
+      },
+      "de": {
+        "value": "Kinderbecken",
+        "article": "das"
+      },
+      "el": {
+        "value": "Παιδική πισίνα",
+        "article": "η",
+        "romanization": "Paidiki pisina"
+      },
+      "en": {
+        "value": "Kids’ pool"
+      },
+      "es": {
+        "value": "Piscina infantil",
+        "article": "la"
+      },
+      "fa": {
+        "value": "استخر کودکان",
+        "romanization": "estakhr-e kudakan"
+      },
+      "fi": {
+        "value": "Lastenallas"
+      },
+      "fil": {
+        "value": "Kiddie pool"
+      },
+      "fr": {
+        "value": "Piscine pour enfants",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Linn snámha leanaí"
+      },
+      "ha": {
+        "value": "Tafkin yara"
+      },
+      "he": {
+        "value": "בריכת ילדים",
+        "romanization": "brekhat yeladim"
+      },
+      "hi": {
+        "value": "बच्चों का पूल",
+        "romanization": "bachchon kā pūl"
+      },
+      "hu": {
+        "value": "Gyerekmedence"
+      },
+      "hr": {
+        "value": "Dječji bazen"
+      },
+      "id": {
+        "value": "Kolam anak-anak"
+      },
+      "is": {
+        "value": "Barnalaug"
+      },
+      "it": {
+        "value": "Piscina per bambini",
+        "article": "la"
+      },
+      "ja": {
+        "value": "子供用プール",
+        "hiragana": "こどもようぷーる",
+        "katakana": "コドモヨウプール",
+        "kanji": "子供用プール",
+        "romanization": "kodomoyōpūru"
+      },
+      "ko": {
+        "value": "어린이 수영장",
+        "romanization": "eorini suyeongjang"
+      },
+      "lt": {
+        "value": "Vaikų baseinas"
+      },
+      "lv": {
+        "value": "Bērnu baseins"
+      },
+      "mn": {
+        "value": "Хүүхдийн усан сан",
+        "romanization": "Khüükhdiyn usan san"
+      },
+      "ms": {
+        "value": "Kolam kanak-kanak"
+      },
+      "nb": {
+        "value": "Barnebasseng",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Kinderbad",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Basen dla dzieci"
+      },
+      "pt-BR": {
+        "value": "Piscina infantil",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Piscina infantil",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Piscină pentru copii"
+      },
+      "ru": {
+        "value": "Детский бассейн",
+        "romanization": "Detskiy basseyn"
+      },
+      "sk": {
+        "value": "Detský bazén"
+      },
+      "sl": {
+        "value": "Otroški bazen"
+      },
+      "sq": {
+        "value": "Pishinë për fëmijë"
+      },
+      "sv": {
+        "value": "Barnpool",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bwawa la watoto"
+      },
+      "th": {
+        "value": "สระเด็ก",
+        "romanization": "sa dek"
+      },
+      "tr": {
+        "value": "Çocuk havuzu"
+      },
+      "uk": {
+        "value": "Дитячий басейн",
+        "romanization": "Dytyachyy baseyn"
+      },
+      "ur": {
+        "value": "بچوں کا پول",
+        "romanization": "bachchon kā pūl"
+      },
+      "uz": {
+        "value": "Bolalar basseyni"
+      },
+      "vi": {
+        "value": "Bể bơi trẻ em"
+      },
+      "zh": {
+        "value": "儿童泳池",
+        "romanization": "értóng yǒngchí"
+      }
+    },
+    "diving_board": {
+      "with_image": true,
+      "ar": {
+        "value": "لوح الغطس",
+        "romanization": "lawh al-ghats"
+      },
+      "az": {
+        "value": "Tullanma lövhəsi"
+      },
+      "be": {
+        "value": "Трамплін"
+      },
+      "bg": {
+        "value": "Трамплин",
+        "romanization": "Tramplin"
+      },
+      "bn": {
+        "value": "ডাইভিং বোর্ড",
+        "romanization": "ḍaibhing borḍ"
+      },
+      "ca": {
+        "value": "Trampolí",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Skokanský můstek"
+      },
+      "da": {
+        "value": "Udspringsbræt",
+        "article": "et"
+      },
+      "de": {
+        "value": "Sprungbrett",
+        "article": "das"
+      },
+      "el": {
+        "value": "Βατήρας",
+        "article": "ο",
+        "romanization": "Vatiras"
+      },
+      "en": {
+        "value": "Diving board"
+      },
+      "es": {
+        "value": "Trampolín",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تخته شیرجه",
+        "romanization": "takhteh shirjeh"
+      },
+      "fi": {
+        "value": "Ponnahduslauta"
+      },
+      "fil": {
+        "value": "Diving board"
+      },
+      "fr": {
+        "value": "Plongeoir",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Clár tumadóireachta"
+      },
+      "ha": {
+        "value": "Allon tsalle"
+      },
+      "he": {
+        "value": "קרש קפיצה",
+        "romanization": "keresh kfitsa"
+      },
+      "hi": {
+        "value": "डाइविंग बोर्ड",
+        "romanization": "ḍāiving borḍ"
+      },
+      "hu": {
+        "value": "Ugródeszka"
+      },
+      "hr": {
+        "value": "Odskočna daska"
+      },
+      "id": {
+        "value": "Papan loncat"
+      },
+      "is": {
+        "value": "Stökkbretti"
+      },
+      "it": {
+        "value": "Trampolino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "飛び込み板",
+        "hiragana": "とびこみいた",
+        "katakana": "トビコミイタ",
+        "kanji": "飛び込み板",
+        "romanization": "tobikomiita"
+      },
+      "ko": {
+        "value": "다이빙대",
+        "romanization": "daibingdae"
+      },
+      "lt": {
+        "value": "Šuolių lenta"
+      },
+      "lv": {
+        "value": "Tramplīns"
+      },
+      "mn": {
+        "value": "Трамплин",
+        "romanization": "Tramplin"
+      },
+      "ms": {
+        "value": "Papan anjal"
+      },
+      "nb": {
+        "value": "Stupebrett",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Duikplank",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Trampolina"
+      },
+      "pt-BR": {
+        "value": "Trampolim",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Prancha de saltos",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Trambulină"
+      },
+      "ru": {
+        "value": "Трамплин",
+        "romanization": "Tramplin"
+      },
+      "sk": {
+        "value": "Skokanský mostík"
+      },
+      "sl": {
+        "value": "Skakalna deska"
+      },
+      "sq": {
+        "value": "Dërrasë zhytjeje"
+      },
+      "sv": {
+        "value": "Svikt",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ubao wa kurukia maji"
+      },
+      "th": {
+        "value": "กระดานกระโดดน้ำ",
+        "romanization": "kradan kradot nam"
+      },
+      "tr": {
+        "value": "Tramplen"
+      },
+      "uk": {
+        "value": "Трамплін",
+        "romanization": "Tramplin"
+      },
+      "ur": {
+        "value": "ڈائیونگ بورڈ",
+        "romanization": "ḍāiwing borḍ"
+      },
+      "uz": {
+        "value": "Sakrash taxtasi"
+      },
+      "vi": {
+        "value": "Ván nhảy"
+      },
+      "zh": {
+        "value": "跳板",
+        "romanization": "tiàobǎn"
+      }
+    },
+    "swim_cap": {
+      "ar": {
+        "value": "قبعة سباحة",
+        "romanization": "qubba'at sibaha"
+      },
+      "az": {
+        "value": "Üzgüçülük papağı"
+      },
+      "be": {
+        "value": "Шапачка для плавання"
+      },
+      "bg": {
+        "value": "Шапка за плуване",
+        "romanization": "Shapka za pluvane"
+      },
+      "bn": {
+        "value": "সুইমিং ক্যাপ",
+        "romanization": "suiming kap"
+      },
+      "ca": {
+        "value": "Gorra de bany",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Plavecká čepice"
+      },
+      "da": {
+        "value": "Badehætte",
+        "article": "en"
+      },
+      "de": {
+        "value": "Badekappe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σκουφάκι κολύμβησης",
+        "article": "το",
+        "romanization": "Skoufaki kolymvisis"
+      },
+      "en": {
+        "value": "Swim cap"
+      },
+      "es": {
+        "value": "Gorro de natación",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کلاه شنا",
+        "romanization": "kolah-e shena"
+      },
+      "fi": {
+        "value": "Uimalakki"
+      },
+      "fil": {
+        "value": "Swim cap"
+      },
+      "fr": {
+        "value": "Bonnet de bain",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Caipín snámha"
+      },
+      "ha": {
+        "value": "Hular iyo"
+      },
+      "he": {
+        "value": "כובע ים",
+        "romanization": "kova yam"
+      },
+      "hi": {
+        "value": "स्विम कैप",
+        "romanization": "svim kaip"
+      },
+      "hu": {
+        "value": "Úszósapka"
+      },
+      "hr": {
+        "value": "Kapa za plivanje"
+      },
+      "id": {
+        "value": "Topi renang"
+      },
+      "is": {
+        "value": "Sundhetta"
+      },
+      "it": {
+        "value": "Cuffia da nuoto",
+        "article": "la"
+      },
+      "ja": {
+        "value": "水泳帽",
+        "hiragana": "すいえいぼう",
+        "katakana": "スイエイボウ",
+        "kanji": "水泳帽",
+        "romanization": "suieibō"
+      },
+      "ko": {
+        "value": "수영 모자",
+        "romanization": "suyeong moja"
+      },
+      "lt": {
+        "value": "Plaukimo kepuraitė"
+      },
+      "lv": {
+        "value": "Peldcepure"
+      },
+      "mn": {
+        "value": "Усанд сэлэх малгай",
+        "romanization": "Usand selekh malgay"
+      },
+      "ms": {
+        "value": "Topi renang"
+      },
+      "nb": {
+        "value": "Badehette",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Badmuts",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Czepek pływacki"
+      },
+      "pt-BR": {
+        "value": "Touca de natação",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Touca de natação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cască de înot"
+      },
+      "ru": {
+        "value": "Шапочка для плавания",
+        "romanization": "Shapochka dlya plavaniya"
+      },
+      "sk": {
+        "value": "Plavecká čiapka"
+      },
+      "sl": {
+        "value": "Plavalna kapa"
+      },
+      "sq": {
+        "value": "Kapelë noti"
+      },
+      "sv": {
+        "value": "Badmössa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kofia ya kuogelea"
+      },
+      "th": {
+        "value": "หมวกว่ายน้ำ",
+        "romanization": "muak wai nam"
+      },
+      "tr": {
+        "value": "Bone"
+      },
+      "uk": {
+        "value": "Шапочка для плавання",
+        "romanization": "Shapochka dlya plavannya"
+      },
+      "ur": {
+        "value": "سوئمنگ کیپ",
+        "romanization": "swiming kaip"
+      },
+      "uz": {
+        "value": "Suzish qalpog‘i"
+      },
+      "vi": {
+        "value": "Mũ bơi"
+      },
+      "zh": {
+        "value": "泳帽",
+        "romanization": "yǒngmào"
+      }
+    },
+    "life_jacket": {
+      "with_image": true,
+      "ar": {
+        "value": "سترة نجاة",
+        "romanization": "sutrat naja"
+      },
+      "az": {
+        "value": "Xilasedici jilet"
+      },
+      "be": {
+        "value": "Выратавальны жылет"
+      },
+      "bg": {
+        "value": "Спасителна жилетка",
+        "romanization": "Spasitelna zhiletka"
+      },
+      "bn": {
+        "value": "লাইফ জ্যাকেট",
+        "romanization": "laiph jakeṭ"
+      },
+      "ca": {
+        "value": "Armilla salvavides",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Záchranná vesta"
+      },
+      "da": {
+        "value": "Redningsvest",
+        "article": "en"
+      },
+      "de": {
+        "value": "Rettungsweste",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σωσίβιο γιλέκο",
+        "article": "το",
+        "romanization": "Sosivio gileko"
+      },
+      "en": {
+        "value": "Life jacket"
+      },
+      "es": {
+        "value": "Chaleco salvavidas",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جلیقه نجات",
+        "romanization": "jaligheh nejat"
+      },
+      "fi": {
+        "value": "Pelastusliivi"
+      },
+      "fil": {
+        "value": "Life jacket"
+      },
+      "fr": {
+        "value": "Gilet de sauvetage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Seaicéad tarrthála"
+      },
+      "ha": {
+        "value": "Rigar ceto"
+      },
+      "he": {
+        "value": "אפודת הצלה",
+        "romanization": "afudat hatsala"
+      },
+      "hi": {
+        "value": "लाइफ़ जैकेट",
+        "romanization": "lāif jaikeṭ"
+      },
+      "hu": {
+        "value": "Mentőmellény"
+      },
+      "hr": {
+        "value": "Prsluk za spašavanje"
+      },
+      "id": {
+        "value": "Jaket pelampung"
+      },
+      "is": {
+        "value": "Björgunarvesti"
+      },
+      "it": {
+        "value": "Giubbotto di salvataggio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "救命胴衣",
+        "hiragana": "きゅうめいどうい",
+        "katakana": "キュウメイドウイ",
+        "kanji": "救命胴衣",
+        "romanization": "kyūmeidōi"
+      },
+      "ko": {
+        "value": "구명조끼",
+        "romanization": "gumyeongjokki"
+      },
+      "lt": {
+        "value": "Gelbėjimosi liemenė"
+      },
+      "lv": {
+        "value": "Glābšanas veste"
+      },
+      "mn": {
+        "value": "Аврах хантааз",
+        "romanization": "Avrakh khantaaz"
+      },
+      "ms": {
+        "value": "Jaket keselamatan"
+      },
+      "nb": {
+        "value": "Redningsvest",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Reddingsvest",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kamizelka ratunkowa"
+      },
+      "pt-BR": {
+        "value": "Colete salva-vidas",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Colete salva-vidas",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Vestă de salvare"
+      },
+      "ru": {
+        "value": "Спасательный жилет",
+        "romanization": "Spasatelnyy zhilet"
+      },
+      "sk": {
+        "value": "Záchranná vesta"
+      },
+      "sl": {
+        "value": "Rešilni jopič"
+      },
+      "sq": {
+        "value": "Jelet shpëtimi"
+      },
+      "sv": {
+        "value": "Flytväst",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Koti la kuokoa maisha"
+      },
+      "th": {
+        "value": "เสื้อชูชีพ",
+        "romanization": "suea chu chip"
+      },
+      "tr": {
+        "value": "Can yeleği"
+      },
+      "uk": {
+        "value": "Рятувальний жилет",
+        "romanization": "Ryatuvalnyy zhylet"
+      },
+      "ur": {
+        "value": "لائف جیکٹ",
+        "romanization": "lāif jaikeṭ"
+      },
+      "uz": {
+        "value": "Qutqaruv jileti"
+      },
+      "vi": {
+        "value": "Áo phao"
+      },
+      "zh": {
+        "value": "救生衣",
+        "romanization": "jiùshēngyī"
+      }
+    },
+    "locker": {
+      "ar": {
+        "value": "خزانة",
+        "romanization": "khizana"
+      },
+      "az": {
+        "value": "Şkaf"
+      },
+      "be": {
+        "value": "Шкафчык"
+      },
+      "bg": {
+        "value": "Шкафче",
+        "romanization": "Shkafche"
+      },
+      "bn": {
+        "value": "লকার",
+        "romanization": "lokar"
+      },
+      "ca": {
+        "value": "Taquilla",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Skříňka"
+      },
+      "da": {
+        "value": "Garderobeskab",
+        "article": "et"
+      },
+      "de": {
+        "value": "Schließfach",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ντουλαπάκι",
+        "article": "το",
+        "romanization": "Doulapaki"
+      },
+      "en": {
+        "value": "Locker"
+      },
+      "es": {
+        "value": "Taquilla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کمد قفل‌دار",
+        "romanization": "komod-e ghofl-dar"
+      },
+      "fi": {
+        "value": "Lokero"
+      },
+      "fil": {
+        "value": "Locker"
+      },
+      "fr": {
+        "value": "Casier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Taisceadán"
+      },
+      "ha": {
+        "value": "Kabadi"
+      },
+      "he": {
+        "value": "לוקר",
+        "romanization": "loker"
+      },
+      "hi": {
+        "value": "लॉकर",
+        "romanization": "lokar"
+      },
+      "hu": {
+        "value": "Öltözőszekrény"
+      },
+      "hr": {
+        "value": "Ormarić"
+      },
+      "id": {
+        "value": "Loker"
+      },
+      "is": {
+        "value": "Skápur"
+      },
+      "it": {
+        "value": "Armadietto",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ロッカー",
+        "hiragana": "ろっかー",
+        "katakana": "ロッカー",
+        "romanization": "rokkā"
+      },
+      "ko": {
+        "value": "사물함",
+        "romanization": "samulham"
+      },
+      "lt": {
+        "value": "Spintelė"
+      },
+      "lv": {
+        "value": "Skapītis"
+      },
+      "mn": {
+        "value": "Түгжигддэг шүүгээ",
+        "romanization": "Tügjigddeg shüügee"
+      },
+      "ms": {
+        "value": "Loker"
+      },
+      "nb": {
+        "value": "Garderobeskap",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Kluisje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Szafka"
+      },
+      "pt-BR": {
+        "value": "Guarda-volumes",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cacifo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Dulap de vestiar"
+      },
+      "ru": {
+        "value": "Шкафчик",
+        "romanization": "Shkafchik"
+      },
+      "sk": {
+        "value": "Skrinka"
+      },
+      "sl": {
+        "value": "Omarica"
+      },
+      "sq": {
+        "value": "Dollap me kyç"
+      },
+      "sv": {
+        "value": "Skåp",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kabati la kuhifadhia"
+      },
+      "th": {
+        "value": "ตู้ล็อกเกอร์",
+        "romanization": "tu lokkoe"
+      },
+      "tr": {
+        "value": "Kilitli dolap"
+      },
+      "uk": {
+        "value": "Шафка",
+        "romanization": "Shafka"
+      },
+      "ur": {
+        "value": "لاکر",
+        "romanization": "lokar"
+      },
+      "uz": {
+        "value": "Shkaf"
+      },
+      "vi": {
+        "value": "Tủ đựng đồ"
+      },
+      "zh": {
+        "value": "储物柜",
+        "romanization": "chǔwùguì"
+      }
+    },
+    "flip-flops": {
+      "with_image": true,
+      "ar": {
+        "value": "نعل",
+        "romanization": "na'l"
+      },
+      "az": {
+        "value": "Vyetnamkalar"
+      },
+      "be": {
+        "value": "Шлёпанцы"
+      },
+      "bg": {
+        "value": "Джапанки",
+        "romanization": "Dzhapanki"
+      },
+      "bn": {
+        "value": "চপ্পল",
+        "romanization": "choppol"
+      },
+      "ca": {
+        "value": "Xancletes",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Žabky"
+      },
+      "da": {
+        "value": "Klipklapper"
+      },
+      "de": {
+        "value": "Flip-Flops",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σαγιονάρες",
+        "article": "οι",
+        "romanization": "Sagionares"
+      },
+      "en": {
+        "value": "Flip-flops"
+      },
+      "es": {
+        "value": "Chanclas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "دمپایی‌ها",
+        "romanization": "dampayi-ha"
+      },
+      "fi": {
+        "value": "Varvassandaalit"
+      },
+      "fil": {
+        "value": "Tsinelas"
+      },
+      "fr": {
+        "value": "Tongs",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Bróga sleamhnáin"
+      },
+      "ha": {
+        "value": "Takalmin sheda"
+      },
+      "he": {
+        "value": "כפכפים",
+        "romanization": "kafkafim"
+      },
+      "hi": {
+        "value": "चप्पल",
+        "romanization": "chappal"
+      },
+      "hu": {
+        "value": "Papucs"
+      },
+      "hr": {
+        "value": "Japanke"
+      },
+      "id": {
+        "value": "Sandal jepit"
+      },
+      "is": {
+        "value": "Strandsandalar"
+      },
+      "it": {
+        "value": "Infradito",
+        "article": "le"
+      },
+      "ja": {
+        "value": "ビーチサンダル",
+        "hiragana": "びーちさんだる",
+        "katakana": "ビーチサンダル",
+        "romanization": "bīchisandaru"
+      },
+      "ko": {
+        "value": "쪼리",
+        "romanization": "jjori"
+      },
+      "lt": {
+        "value": "Šlepetės per pirštą"
+      },
+      "lv": {
+        "value": "Pludmales čības"
+      },
+      "mn": {
+        "value": "Шаахай",
+        "romanization": "Shaakhay"
+      },
+      "ms": {
+        "value": "Selipar Jepun"
+      },
+      "nb": {
+        "value": "Flip-flops"
+      },
+      "nl": {
+        "value": "Slippers",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Klapki"
+      },
+      "pt-BR": {
+        "value": "Chinelos",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Chinelos",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Șlapi"
+      },
+      "ru": {
+        "value": "Шлёпанцы",
+        "romanization": "Shlëpantsy"
+      },
+      "sk": {
+        "value": "Žabky"
+      },
+      "sl": {
+        "value": "Japonke"
+      },
+      "sq": {
+        "value": "Japonka"
+      },
+      "sv": {
+        "value": "Flip-flops"
+      },
+      "sw": {
+        "value": "Kandambili"
+      },
+      "th": {
+        "value": "รองเท้าแตะ",
+        "romanization": "rong thao tae"
+      },
+      "tr": {
+        "value": "Parmak arası terlik"
+      },
+      "uk": {
+        "value": "В’єтнамки",
+        "romanization": "Vyetnamky"
+      },
+      "ur": {
+        "value": "چپل",
+        "romanization": "chappal"
+      },
+      "uz": {
+        "value": "Shippak"
+      },
+      "vi": {
+        "value": "Dép xỏ ngón"
+      },
+      "zh": {
+        "value": "人字拖",
+        "romanization": "rénzìtuō"
+      }
+    },
+    "swimming": {
+      "with_image": true,
+      "ar": {
+        "value": "سباحة",
+        "romanization": "sibaha"
+      },
+      "az": {
+        "value": "Üzgüçülük"
+      },
+      "be": {
+        "value": "Плаванне"
+      },
+      "bg": {
+        "value": "Плуване",
+        "romanization": "Pluvane"
+      },
+      "bn": {
+        "value": "সাঁতার",
+        "romanization": "santar"
+      },
+      "ca": {
+        "value": "Natació",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Plavání"
+      },
+      "da": {
+        "value": "Svømning"
+      },
+      "de": {
+        "value": "Schwimmen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κολύμβηση",
+        "article": "η",
+        "romanization": "Kolymvisi"
+      },
+      "en": {
+        "value": "Swimming"
+      },
+      "es": {
+        "value": "Natación",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شنا",
+        "romanization": "shena"
+      },
+      "fi": {
+        "value": "Uinti"
+      },
+      "fil": {
+        "value": "Paglangoy"
+      },
+      "fr": {
+        "value": "Natation",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Snámh"
+      },
+      "ha": {
+        "value": "Iyo"
+      },
+      "he": {
+        "value": "שחייה",
+        "romanization": "skhiya"
+      },
+      "hi": {
+        "value": "तैराकी",
+        "romanization": "tairākī"
+      },
+      "hu": {
+        "value": "Úszás"
+      },
+      "hr": {
+        "value": "Plivanje"
+      },
+      "id": {
+        "value": "Berenang"
+      },
+      "is": {
+        "value": "Sund"
+      },
+      "it": {
+        "value": "Nuoto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "水泳",
+        "hiragana": "すいえい",
+        "katakana": "スイエイ",
+        "kanji": "水泳",
+        "romanization": "suiei"
+      },
+      "ko": {
+        "value": "수영",
+        "romanization": "suyeong"
+      },
+      "lt": {
+        "value": "Plaukimas"
+      },
+      "lv": {
+        "value": "Peldēšana"
+      },
+      "mn": {
+        "value": "Усанд сэлэлт",
+        "romanization": "Usand selelt"
+      },
+      "ms": {
+        "value": "Berenang"
+      },
+      "nb": {
+        "value": "Svømming"
+      },
+      "nl": {
+        "value": "Zwemmen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Pływanie"
+      },
+      "pt-BR": {
+        "value": "Natação",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Natação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Înot"
+      },
+      "ru": {
+        "value": "Плавание",
+        "romanization": "Plavaniye"
+      },
+      "sk": {
+        "value": "Plávanie"
+      },
+      "sl": {
+        "value": "Plavanje"
+      },
+      "sq": {
+        "value": "Not"
+      },
+      "sv": {
+        "value": "Simning"
+      },
+      "sw": {
+        "value": "Kuogelea"
+      },
+      "th": {
+        "value": "การว่ายน้ำ",
+        "romanization": "kan wai nam"
+      },
+      "tr": {
+        "value": "Yüzme"
+      },
+      "uk": {
+        "value": "Плавання",
+        "romanization": "Plavannya"
+      },
+      "ur": {
+        "value": "تیراکی",
+        "romanization": "tairākī"
+      },
+      "uz": {
+        "value": "Suzish"
+      },
+      "vi": {
+        "value": "Bơi lội"
+      },
+      "zh": {
+        "value": "游泳",
+        "romanization": "yóuyǒng"
+      }
+    },
+    "diving": {
+      "ar": {
+        "value": "غوص",
+        "romanization": "ghaws"
+      },
+      "az": {
+        "value": "Dalğıclıq"
+      },
+      "be": {
+        "value": "Ныранне"
+      },
+      "bg": {
+        "value": "Гмуркане",
+        "romanization": "Gmurkane"
+      },
+      "bn": {
+        "value": "ডাইভিং",
+        "romanization": "ḍaibhing"
+      },
+      "ca": {
+        "value": "Salt",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Skoky do vody"
+      },
+      "da": {
+        "value": "Dykning"
+      },
+      "de": {
+        "value": "Wasserspringen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Βουτιά",
+        "article": "η",
+        "romanization": "Voutia"
+      },
+      "en": {
+        "value": "Diving"
+      },
+      "es": {
+        "value": "Zambullida",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شیرجه",
+        "romanization": "shirjeh"
+      },
+      "fi": {
+        "value": "Uimahyppy"
+      },
+      "fil": {
+        "value": "Pagtalon sa tubig"
+      },
+      "fr": {
+        "value": "Plongeon",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tumadóireacht"
+      },
+      "ha": {
+        "value": "Nutsewa"
+      },
+      "he": {
+        "value": "קפיצה למים",
+        "romanization": "kfitsa lamayim"
+      },
+      "hi": {
+        "value": "गोताखोरी",
+        "romanization": "gotākhorī"
+      },
+      "hu": {
+        "value": "Fejesugrás"
+      },
+      "hr": {
+        "value": "Skokovi u vodu"
+      },
+      "id": {
+        "value": "Terjun"
+      },
+      "is": {
+        "value": "Dýfingar"
+      },
+      "it": {
+        "value": "Tuffi",
+        "article": "i"
+      },
+      "ja": {
+        "value": "飛び込み",
+        "hiragana": "とびこみ",
+        "katakana": "トビコミ",
+        "kanji": "飛び込み",
+        "romanization": "tobikomi"
+      },
+      "ko": {
+        "value": "다이빙",
+        "romanization": "daibing"
+      },
+      "lt": {
+        "value": "Šuoliai į vandenį"
+      },
+      "lv": {
+        "value": "Niršana"
+      },
+      "mn": {
+        "value": "Усанд шумбах",
+        "romanization": "Usand shumbakh"
+      },
+      "ms": {
+        "value": "Menyelam"
+      },
+      "nb": {
+        "value": "Dykking"
+      },
+      "nl": {
+        "value": "Duiken",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Skoki do wody"
+      },
+      "pt-BR": {
+        "value": "Mergulho",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Mergulho",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sărituri în apă"
+      },
+      "ru": {
+        "value": "Ныряние",
+        "romanization": "Nyryaniye"
+      },
+      "sk": {
+        "value": "Skoky do vody"
+      },
+      "sl": {
+        "value": "Skok v vodo"
+      },
+      "sq": {
+        "value": "Zhytje"
+      },
+      "sv": {
+        "value": "Simhopp"
+      },
+      "sw": {
+        "value": "Kupiga mbizi"
+      },
+      "th": {
+        "value": "การดำน้ำ",
+        "romanization": "kan dam nam"
+      },
+      "tr": {
+        "value": "Suya atlama"
+      },
+      "uk": {
+        "value": "Пірнання",
+        "romanization": "Pirnannya"
+      },
+      "ur": {
+        "value": "غوطہ خوری",
+        "romanization": "ghota khorī"
+      },
+      "uz": {
+        "value": "Sho‘ng‘ish"
+      },
+      "vi": {
+        "value": "Lặn"
+      },
+      "zh": {
+        "value": "跳水",
+        "romanization": "tiàoshuǐ"
+      }
+    }
+  }
+}

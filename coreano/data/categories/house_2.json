@@ -1,0 +1,2205 @@
+{
+  "default": {
+    "door": {
+      "with_image": true,
+      "ar": {
+        "value": "باب",
+        "romanization": "bab"
+      },
+      "az": {
+        "value": "Qapı"
+      },
+      "be": {
+        "value": "Дзверы"
+      },
+      "bg": {
+        "value": "Врата",
+        "romanization": "Vrata"
+      },
+      "bn": {
+        "value": "দরজা",
+        "romanization": "doroja"
+      },
+      "ca": {
+        "value": "Porta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Dveře"
+      },
+      "da": {
+        "value": "Dør",
+        "article": "en"
+      },
+      "de": {
+        "value": "Tür",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πόρτα",
+        "article": "η",
+        "romanization": "Porta"
+      },
+      "en": {
+        "value": "Door"
+      },
+      "es": {
+        "value": "Puerta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "در",
+        "romanization": "dar"
+      },
+      "fi": {
+        "value": "Ovi"
+      },
+      "fil": {
+        "value": "Pinto"
+      },
+      "fr": {
+        "value": "Porte",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Doras"
+      },
+      "ha": {
+        "value": "Kofa"
+      },
+      "he": {
+        "value": "דלת",
+        "romanization": "delet"
+      },
+      "hi": {
+        "value": "दरवाज़ा",
+        "romanization": "darvāzā"
+      },
+      "hu": {
+        "value": "Ajtó"
+      },
+      "hr": {
+        "value": "Vrata"
+      },
+      "id": {
+        "value": "Pintu"
+      },
+      "is": {
+        "value": "Hurð"
+      },
+      "it": {
+        "value": "Porta",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ドア",
+        "hiragana": "どあ",
+        "katakana": "ドア",
+        "romanization": "doa"
+      },
+      "ko": {
+        "value": "문",
+        "romanization": "mun"
+      },
+      "lt": {
+        "value": "Durys"
+      },
+      "lv": {
+        "value": "Durvis"
+      },
+      "mn": {
+        "value": "Хаалга",
+        "description": "өрөөний хаалга / дотор",
+        "romanization": "Khaalga"
+      },
+      "ms": {
+        "value": "Pintu"
+      },
+      "nb": {
+        "value": "Dør",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Deur",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Drzwi"
+      },
+      "pt-BR": {
+        "value": "Porta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Porta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Ușă"
+      },
+      "ru": {
+        "value": "Дверь",
+        "romanization": "Dver"
+      },
+      "sk": {
+        "value": "Dvere"
+      },
+      "sl": {
+        "value": "Vrata"
+      },
+      "sq": {
+        "value": "Derë"
+      },
+      "sv": {
+        "value": "Dörr",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mlango"
+      },
+      "th": {
+        "value": "ประตู",
+        "romanization": "pratu"
+      },
+      "tr": {
+        "value": "Kapı"
+      },
+      "uk": {
+        "value": "Двері",
+        "romanization": "Dveri"
+      },
+      "ur": {
+        "value": "دروازہ",
+        "romanization": "darwāza"
+      },
+      "uz": {
+        "value": "Eshik"
+      },
+      "vi": {
+        "value": "Cửa"
+      },
+      "zh": {
+        "value": "门",
+        "romanization": "mén"
+      }
+    },
+    "window": {
+      "with_image": true,
+      "ar": {
+        "value": "نافذة",
+        "romanization": "nafidha"
+      },
+      "az": {
+        "value": "Pəncərə"
+      },
+      "be": {
+        "value": "Акно"
+      },
+      "bg": {
+        "value": "Прозорец",
+        "romanization": "Prozorets"
+      },
+      "bn": {
+        "value": "জানালা",
+        "romanization": "janala"
+      },
+      "ca": {
+        "value": "Finestra",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Okno"
+      },
+      "da": {
+        "value": "Vindue",
+        "article": "et"
+      },
+      "de": {
+        "value": "Fenster",
+        "article": "das"
+      },
+      "el": {
+        "value": "Παράθυρο",
+        "article": "το",
+        "romanization": "Parathyro"
+      },
+      "en": {
+        "value": "Window"
+      },
+      "es": {
+        "value": "Ventana",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پنجره",
+        "romanization": "panjereh"
+      },
+      "fi": {
+        "value": "Ikkuna"
+      },
+      "fil": {
+        "value": "Bintana"
+      },
+      "fr": {
+        "value": "Fenêtre",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Fuinneog"
+      },
+      "ha": {
+        "value": "Taga"
+      },
+      "he": {
+        "value": "חלון",
+        "romanization": "khalon"
+      },
+      "hi": {
+        "value": "खिड़की",
+        "romanization": "khiṛkī"
+      },
+      "hu": {
+        "value": "Ablak"
+      },
+      "hr": {
+        "value": "Prozor"
+      },
+      "id": {
+        "value": "Jendela"
+      },
+      "is": {
+        "value": "Gluggi"
+      },
+      "it": {
+        "value": "Finestra",
+        "article": "la"
+      },
+      "ja": {
+        "value": "窓",
+        "hiragana": "まど",
+        "katakana": "マド",
+        "kanji": "窓",
+        "romanization": "mado"
+      },
+      "ko": {
+        "value": "창문",
+        "romanization": "changmun"
+      },
+      "lt": {
+        "value": "Langas"
+      },
+      "lv": {
+        "value": "Logs"
+      },
+      "mn": {
+        "value": "Цонх",
+        "romanization": "Tsonkh"
+      },
+      "ms": {
+        "value": "Tingkap"
+      },
+      "nb": {
+        "value": "Vindu",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Raam",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Okno"
+      },
+      "pt-BR": {
+        "value": "Janela",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Janela",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Fereastră"
+      },
+      "ru": {
+        "value": "Окно",
+        "romanization": "Okno"
+      },
+      "sk": {
+        "value": "Okno"
+      },
+      "sl": {
+        "value": "Okno"
+      },
+      "sq": {
+        "value": "Dritare"
+      },
+      "sv": {
+        "value": "Fönster",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Dirisha"
+      },
+      "th": {
+        "value": "หน้าต่าง",
+        "romanization": "na tang"
+      },
+      "tr": {
+        "value": "Pencere"
+      },
+      "uk": {
+        "value": "Вікно",
+        "romanization": "Vikno"
+      },
+      "ur": {
+        "value": "کھڑکی",
+        "romanization": "khiṛkī"
+      },
+      "uz": {
+        "value": "Deraza"
+      },
+      "vi": {
+        "value": "Cửa sổ"
+      },
+      "zh": {
+        "value": "窗户",
+        "romanization": "chuānghù"
+      }
+    },
+    "wall": {
+      "with_image": true,
+      "ar": {
+        "value": "حائط",
+        "romanization": "ha'it"
+      },
+      "az": {
+        "value": "Divar"
+      },
+      "be": {
+        "value": "Сцяна"
+      },
+      "bg": {
+        "value": "Стена",
+        "romanization": "Stena"
+      },
+      "bn": {
+        "value": "দেয়াল",
+        "romanization": "deyal"
+      },
+      "ca": {
+        "value": "Paret",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Zeď"
+      },
+      "da": {
+        "value": "Væg",
+        "article": "en"
+      },
+      "de": {
+        "value": "Wand",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τοίχος",
+        "article": "ο",
+        "romanization": "Toichos"
+      },
+      "en": {
+        "value": "Wall"
+      },
+      "es": {
+        "value": "Pared",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دیوار",
+        "romanization": "divar"
+      },
+      "fi": {
+        "value": "Seinä"
+      },
+      "fil": {
+        "value": "Dingding"
+      },
+      "fr": {
+        "value": "Mur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Balla"
+      },
+      "ha": {
+        "value": "Bango"
+      },
+      "he": {
+        "value": "קיר",
+        "romanization": "kir"
+      },
+      "hi": {
+        "value": "दीवार",
+        "romanization": "dīvār"
+      },
+      "hu": {
+        "value": "Fal"
+      },
+      "hr": {
+        "value": "Zid"
+      },
+      "id": {
+        "value": "Dinding"
+      },
+      "is": {
+        "value": "Veggur"
+      },
+      "it": {
+        "value": "Parete",
+        "article": "la"
+      },
+      "ja": {
+        "value": "壁",
+        "hiragana": "かべ",
+        "katakana": "カベ",
+        "kanji": "壁",
+        "romanization": "kabe"
+      },
+      "ko": {
+        "value": "벽",
+        "romanization": "byeok"
+      },
+      "lt": {
+        "value": "Siena"
+      },
+      "lv": {
+        "value": "Siena"
+      },
+      "mn": {
+        "value": "Хана",
+        "romanization": "Khana"
+      },
+      "ms": {
+        "value": "Dinding"
+      },
+      "nb": {
+        "value": "Vegg",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Muur",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ściana"
+      },
+      "pt-BR": {
+        "value": "Parede",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Parede",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Perete"
+      },
+      "ru": {
+        "value": "Стена",
+        "romanization": "Stena"
+      },
+      "sk": {
+        "value": "Stena"
+      },
+      "sl": {
+        "value": "Stena"
+      },
+      "sq": {
+        "value": "Mur"
+      },
+      "sv": {
+        "value": "Vägg",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ukuta"
+      },
+      "th": {
+        "value": "ผนัง",
+        "romanization": "phanang"
+      },
+      "tr": {
+        "value": "Duvar"
+      },
+      "uk": {
+        "value": "Стіна",
+        "romanization": "Stina"
+      },
+      "ur": {
+        "value": "دیوار",
+        "romanization": "dīwār"
+      },
+      "uz": {
+        "value": "Devor"
+      },
+      "vi": {
+        "value": "Tường"
+      },
+      "zh": {
+        "value": "墙",
+        "romanization": "qiáng"
+      }
+    },
+    "floor": {
+      "with_image": true,
+      "ar": {
+        "value": "أرضية",
+        "romanization": "ardiya"
+      },
+      "az": {
+        "value": "Döşəmə"
+      },
+      "be": {
+        "value": "Падлога"
+      },
+      "bg": {
+        "value": "Под",
+        "romanization": "Pod"
+      },
+      "bn": {
+        "value": "মেঝে",
+        "romanization": "mejhe"
+      },
+      "ca": {
+        "value": "Terra",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Podlaha"
+      },
+      "da": {
+        "value": "Gulv",
+        "article": "et"
+      },
+      "de": {
+        "value": "Boden",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πάτωμα",
+        "article": "το",
+        "romanization": "Patoma"
+      },
+      "en": {
+        "value": "Floor"
+      },
+      "es": {
+        "value": "Suelo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کف",
+        "romanization": "kaf"
+      },
+      "fi": {
+        "value": "Lattia"
+      },
+      "fil": {
+        "value": "Sahig"
+      },
+      "fr": {
+        "value": "Sol",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Urlár"
+      },
+      "ha": {
+        "value": "Ƙasa"
+      },
+      "he": {
+        "value": "רצפה",
+        "romanization": "ritspa"
+      },
+      "hi": {
+        "value": "फ़र्श",
+        "romanization": "farsh"
+      },
+      "hu": {
+        "value": "Padló"
+      },
+      "hr": {
+        "value": "Pod"
+      },
+      "id": {
+        "value": "Lantai"
+      },
+      "is": {
+        "value": "Gólf"
+      },
+      "it": {
+        "value": "Pavimento",
+        "article": "il"
+      },
+      "ja": {
+        "value": "床",
+        "hiragana": "ゆか",
+        "katakana": "ユカ",
+        "kanji": "床",
+        "romanization": "yuka"
+      },
+      "ko": {
+        "value": "바닥",
+        "romanization": "badak"
+      },
+      "lt": {
+        "value": "Grindys"
+      },
+      "lv": {
+        "value": "Grīda"
+      },
+      "mn": {
+        "value": "Шал",
+        "romanization": "Shal"
+      },
+      "ms": {
+        "value": "Lantai"
+      },
+      "nb": {
+        "value": "Gulv",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Vloer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Podłoga"
+      },
+      "pt-BR": {
+        "value": "Chão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Chão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Podea"
+      },
+      "ru": {
+        "value": "Пол",
+        "romanization": "Pol"
+      },
+      "sk": {
+        "value": "Podlaha"
+      },
+      "sl": {
+        "value": "Tla"
+      },
+      "sq": {
+        "value": "Dysheme"
+      },
+      "sv": {
+        "value": "Golv",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Sakafu"
+      },
+      "th": {
+        "value": "พื้น",
+        "romanization": "phuen"
+      },
+      "tr": {
+        "value": "Zemin"
+      },
+      "uk": {
+        "value": "Підлога",
+        "romanization": "Pidloha"
+      },
+      "ur": {
+        "value": "فرش",
+        "romanization": "farsh"
+      },
+      "uz": {
+        "value": "Pol"
+      },
+      "vi": {
+        "value": "Sàn nhà"
+      },
+      "zh": {
+        "value": "地板",
+        "romanization": "dìbǎn"
+      }
+    },
+    "roof": {
+      "with_image": true,
+      "ar": {
+        "value": "سطح المنزل",
+        "romanization": "sath al-manzil"
+      },
+      "az": {
+        "value": "Dam"
+      },
+      "be": {
+        "value": "Дах"
+      },
+      "bg": {
+        "value": "Покрив",
+        "romanization": "Pokriv"
+      },
+      "bn": {
+        "value": "ছাদ",
+        "romanization": "chhad"
+      },
+      "ca": {
+        "value": "Teulada",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Střecha"
+      },
+      "da": {
+        "value": "Tag",
+        "article": "et"
+      },
+      "de": {
+        "value": "Dach",
+        "article": "das"
+      },
+      "el": {
+        "value": "Στέγη",
+        "article": "η",
+        "romanization": "Stegi"
+      },
+      "en": {
+        "value": "Roof"
+      },
+      "es": {
+        "value": "Tejado",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بام",
+        "romanization": "bam"
+      },
+      "fi": {
+        "value": "Katto"
+      },
+      "fil": {
+        "value": "Bubong"
+      },
+      "fr": {
+        "value": "Toit",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Díon"
+      },
+      "ha": {
+        "value": "Rufin gida"
+      },
+      "he": {
+        "value": "גג",
+        "romanization": "gag"
+      },
+      "hi": {
+        "value": "छत",
+        "description": "बाहरी छत",
+        "romanization": "chhat"
+      },
+      "hu": {
+        "value": "Tető"
+      },
+      "hr": {
+        "value": "Krov"
+      },
+      "id": {
+        "value": "Atap"
+      },
+      "is": {
+        "value": "Þak"
+      },
+      "it": {
+        "value": "Tetto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "屋根",
+        "hiragana": "やね",
+        "katakana": "ヤネ",
+        "kanji": "屋根",
+        "romanization": "yane"
+      },
+      "ko": {
+        "value": "지붕",
+        "romanization": "jibung"
+      },
+      "lt": {
+        "value": "Stogas"
+      },
+      "lv": {
+        "value": "Jumts"
+      },
+      "mn": {
+        "value": "Дээвэр",
+        "romanization": "Deever"
+      },
+      "ms": {
+        "value": "Bumbung"
+      },
+      "nb": {
+        "value": "Tak",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Dak",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Dach"
+      },
+      "pt-BR": {
+        "value": "Telhado",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Telhado",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Acoperiș"
+      },
+      "ru": {
+        "value": "Крыша",
+        "romanization": "Krysha"
+      },
+      "sk": {
+        "value": "Strecha"
+      },
+      "sl": {
+        "value": "Streha"
+      },
+      "sq": {
+        "value": "Çati"
+      },
+      "sv": {
+        "value": "Yttertak",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Paa"
+      },
+      "th": {
+        "value": "หลังคา",
+        "romanization": "langkha"
+      },
+      "tr": {
+        "value": "Çatı"
+      },
+      "uk": {
+        "value": "Дах",
+        "romanization": "Dakh"
+      },
+      "ur": {
+        "value": "چھت",
+        "romanization": "chhat"
+      },
+      "uz": {
+        "value": "Tom"
+      },
+      "vi": {
+        "value": "Mái nhà"
+      },
+      "zh": {
+        "value": "屋顶",
+        "romanization": "wūdǐng"
+      }
+    },
+    "ceiling": {
+      "ar": {
+        "value": "سقف",
+        "romanization": "saqf"
+      },
+      "az": {
+        "value": "Tavan"
+      },
+      "be": {
+        "value": "Столь"
+      },
+      "bg": {
+        "value": "Таван",
+        "romanization": "Tavan"
+      },
+      "bn": {
+        "value": "সিলিং",
+        "romanization": "siling"
+      },
+      "ca": {
+        "value": "Sostre",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Strop"
+      },
+      "da": {
+        "value": "Loft",
+        "article": "et"
+      },
+      "de": {
+        "value": "Decke",
+        "article": "die"
+      },
+      "el": {
+        "value": "Οροφή",
+        "article": "η",
+        "romanization": "Orofi"
+      },
+      "en": {
+        "value": "Ceiling"
+      },
+      "es": {
+        "value": "Techo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سقف",
+        "romanization": "saghf"
+      },
+      "fi": {
+        "value": "Sisäkatto"
+      },
+      "fil": {
+        "value": "Kisame"
+      },
+      "fr": {
+        "value": "Plafond",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Síleáil"
+      },
+      "ha": {
+        "value": "Rufi"
+      },
+      "he": {
+        "value": "תקרה",
+        "romanization": "tikra"
+      },
+      "hi": {
+        "value": "छत",
+        "description": "भीतरी छत",
+        "romanization": "chhat"
+      },
+      "hu": {
+        "value": "Mennyezet"
+      },
+      "hr": {
+        "value": "Strop"
+      },
+      "id": {
+        "value": "Langit-langit"
+      },
+      "is": {
+        "value": "Loft"
+      },
+      "it": {
+        "value": "Soffitto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "天井",
+        "hiragana": "てんじょう",
+        "katakana": "テンジョウ",
+        "kanji": "天井",
+        "romanization": "tenjō"
+      },
+      "ko": {
+        "value": "천장",
+        "romanization": "cheonjang"
+      },
+      "lt": {
+        "value": "Lubos"
+      },
+      "lv": {
+        "value": "Griesti"
+      },
+      "mn": {
+        "value": "Тааз",
+        "romanization": "Taaz"
+      },
+      "ms": {
+        "value": "Siling"
+      },
+      "nb": {
+        "value": "Himling",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Plafond",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Sufit"
+      },
+      "pt-BR": {
+        "value": "Teto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Teto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tavan"
+      },
+      "ru": {
+        "value": "Потолок",
+        "romanization": "Potolok"
+      },
+      "sk": {
+        "value": "Strop"
+      },
+      "sl": {
+        "value": "Strop"
+      },
+      "sq": {
+        "value": "Tavan"
+      },
+      "sv": {
+        "value": "Innertak",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Dari"
+      },
+      "th": {
+        "value": "เพดาน",
+        "romanization": "phedan"
+      },
+      "tr": {
+        "value": "Tavan"
+      },
+      "uk": {
+        "value": "Стеля",
+        "romanization": "Stelya"
+      },
+      "ur": {
+        "value": "سقف",
+        "romanization": "saqf"
+      },
+      "uz": {
+        "value": "Shift"
+      },
+      "vi": {
+        "value": "Trần nhà"
+      },
+      "zh": {
+        "value": "天花板",
+        "romanization": "tiānhuābǎn"
+      },
+      "not_applicable_to": [
+        "hi"
+      ]
+    },
+    "gate": {
+      "with_image": true,
+      "ar": {
+        "value": "بوابة",
+        "romanization": "bawwaba"
+      },
+      "az": {
+        "value": "Darvaza"
+      },
+      "be": {
+        "value": "Вароты"
+      },
+      "bg": {
+        "value": "Порта",
+        "romanization": "Porta"
+      },
+      "bn": {
+        "value": "গেট",
+        "romanization": "geṭ"
+      },
+      "ca": {
+        "value": "Portal",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Brána"
+      },
+      "da": {
+        "value": "Låge",
+        "article": "en"
+      },
+      "de": {
+        "value": "Tor",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αυλόπορτα",
+        "article": "η",
+        "romanization": "Avloporta"
+      },
+      "en": {
+        "value": "Gate"
+      },
+      "es": {
+        "value": "Portón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دروازه",
+        "romanization": "darvazeh"
+      },
+      "fi": {
+        "value": "Portti"
+      },
+      "fil": {
+        "value": "Tarangkahan"
+      },
+      "fr": {
+        "value": "Portail",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Geata"
+      },
+      "ha": {
+        "value": "Kofar gida"
+      },
+      "he": {
+        "value": "שער",
+        "romanization": "sha'ar"
+      },
+      "hi": {
+        "value": "फाटक",
+        "romanization": "phāṭak"
+      },
+      "hu": {
+        "value": "Kapu"
+      },
+      "hr": {
+        "value": "Dvorišna vrata"
+      },
+      "id": {
+        "value": "Gerbang"
+      },
+      "is": {
+        "value": "Hlið"
+      },
+      "it": {
+        "value": "Cancello",
+        "article": "il"
+      },
+      "ja": {
+        "value": "門",
+        "hiragana": "もん",
+        "katakana": "モン",
+        "kanji": "門",
+        "romanization": "mon"
+      },
+      "ko": {
+        "value": "대문",
+        "romanization": "daemun"
+      },
+      "lt": {
+        "value": "Vartai"
+      },
+      "lv": {
+        "value": "Vārti"
+      },
+      "mn": {
+        "value": "Хаалга",
+        "romanization": "Khaalga"
+      },
+      "ms": {
+        "value": "Pintu pagar"
+      },
+      "nb": {
+        "value": "Port",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Poort",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Brama"
+      },
+      "pt-BR": {
+        "value": "Portão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Portão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Poartă"
+      },
+      "ru": {
+        "value": "Ворота",
+        "romanization": "Vorota"
+      },
+      "sk": {
+        "value": "Brána"
+      },
+      "sl": {
+        "value": "Ograjna vrata"
+      },
+      "sq": {
+        "value": "Portë"
+      },
+      "sv": {
+        "value": "Grind",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Lango"
+      },
+      "th": {
+        "value": "ประตูรั้ว",
+        "romanization": "pratu rua"
+      },
+      "tr": {
+        "value": "Bahçe kapısı"
+      },
+      "uk": {
+        "value": "Ворота",
+        "romanization": "Vorota"
+      },
+      "ur": {
+        "value": "گیٹ",
+        "romanization": "geṭ"
+      },
+      "uz": {
+        "value": "Darvoza"
+      },
+      "vi": {
+        "value": "Cổng"
+      },
+      "zh": {
+        "value": "大门",
+        "romanization": "dàmén"
+      },
+      "not_applicable_to": [
+        "mn"
+      ]
+    },
+    "fence": {
+      "with_image": true,
+      "ar": {
+        "value": "سياج",
+        "romanization": "siyaj"
+      },
+      "az": {
+        "value": "Çəpər"
+      },
+      "be": {
+        "value": "Плот"
+      },
+      "bg": {
+        "value": "Ограда",
+        "romanization": "Ograda"
+      },
+      "bn": {
+        "value": "বেড়া",
+        "romanization": "beṛa"
+      },
+      "ca": {
+        "value": "Tanca",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Plot"
+      },
+      "da": {
+        "value": "Hegn",
+        "article": "et"
+      },
+      "de": {
+        "value": "Zaun",
+        "article": "der"
+      },
+      "el": {
+        "value": "Φράχτης",
+        "article": "ο",
+        "romanization": "Frachtis"
+      },
+      "en": {
+        "value": "Fence"
+      },
+      "es": {
+        "value": "Valla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "حصار",
+        "romanization": "hesar"
+      },
+      "fi": {
+        "value": "Aita"
+      },
+      "fil": {
+        "value": "Bakod"
+      },
+      "fr": {
+        "value": "Clôture",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Fál"
+      },
+      "ha": {
+        "value": "Shinge"
+      },
+      "he": {
+        "value": "גדר",
+        "romanization": "gader"
+      },
+      "hi": {
+        "value": "बाड़",
+        "romanization": "bāṛ"
+      },
+      "hu": {
+        "value": "Kerítés"
+      },
+      "hr": {
+        "value": "Ograda"
+      },
+      "id": {
+        "value": "Pagar"
+      },
+      "is": {
+        "value": "Girðing"
+      },
+      "it": {
+        "value": "Recinzione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "フェンス",
+        "hiragana": "ふぇんす",
+        "katakana": "フェンス",
+        "romanization": "fensu"
+      },
+      "ko": {
+        "value": "울타리",
+        "romanization": "ultari"
+      },
+      "lt": {
+        "value": "Tvora"
+      },
+      "lv": {
+        "value": "Žogs"
+      },
+      "mn": {
+        "value": "Хашаа",
+        "romanization": "Khashaa"
+      },
+      "ms": {
+        "value": "Pagar"
+      },
+      "nb": {
+        "value": "Gjerde",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Hek",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Płot"
+      },
+      "pt-BR": {
+        "value": "Cerca",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Vedação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Gard"
+      },
+      "ru": {
+        "value": "Забор",
+        "romanization": "Zabor"
+      },
+      "sk": {
+        "value": "Plot"
+      },
+      "sl": {
+        "value": "Ograja"
+      },
+      "sq": {
+        "value": "Gardh"
+      },
+      "sv": {
+        "value": "Staket",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Uzio"
+      },
+      "th": {
+        "value": "รั้ว",
+        "romanization": "rua"
+      },
+      "tr": {
+        "value": "Çit"
+      },
+      "uk": {
+        "value": "Паркан",
+        "romanization": "Parkan"
+      },
+      "ur": {
+        "value": "باڑ",
+        "romanization": "bāṛ"
+      },
+      "uz": {
+        "value": "To‘siq"
+      },
+      "vi": {
+        "value": "Hàng rào"
+      },
+      "zh": {
+        "value": "围栏",
+        "romanization": "wéilán"
+      }
+    },
+    "door_handle": {
+      "with_image": true,
+      "ar": {
+        "value": "مقبض الباب",
+        "romanization": "miqbad al-bab"
+      },
+      "az": {
+        "value": "Qapı dəstəyi"
+      },
+      "be": {
+        "value": "Дзвярная ручка"
+      },
+      "bg": {
+        "value": "Дръжка на врата",
+        "romanization": "Drazhka na vrata"
+      },
+      "bn": {
+        "value": "দরজার হাতল",
+        "romanization": "dorjar hatol"
+      },
+      "ca": {
+        "value": "Pom de la porta",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Klika"
+      },
+      "da": {
+        "value": "Dørhåndtag",
+        "article": "et"
+      },
+      "de": {
+        "value": "Türgriff",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πόμολο",
+        "article": "το",
+        "romanization": "Pomolo"
+      },
+      "en": {
+        "value": "Door handle"
+      },
+      "es": {
+        "value": "Picaporte",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دستگیره در",
+        "romanization": "dastgireh-ye dar"
+      },
+      "fi": {
+        "value": "Ovenkahva"
+      },
+      "fil": {
+        "value": "Hawakan ng pinto"
+      },
+      "fr": {
+        "value": "Poignée de porte",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Hanla dorais"
+      },
+      "ha": {
+        "value": "Madaurin kofa"
+      },
+      "he": {
+        "value": "ידית",
+        "romanization": "yadit"
+      },
+      "hi": {
+        "value": "दरवाज़े का हैंडल",
+        "romanization": "darvāze kā hainḍal"
+      },
+      "hu": {
+        "value": "Kilincs"
+      },
+      "hr": {
+        "value": "Kvaka"
+      },
+      "id": {
+        "value": "Gagang pintu"
+      },
+      "is": {
+        "value": "Hurðarhúnn"
+      },
+      "it": {
+        "value": "Maniglia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ドアノブ",
+        "hiragana": "どあのぶ",
+        "katakana": "ドアノブ",
+        "romanization": "doanobu"
+      },
+      "ko": {
+        "value": "문 손잡이",
+        "romanization": "mun sonjabi"
+      },
+      "lt": {
+        "value": "Durų rankena"
+      },
+      "lv": {
+        "value": "Durvju rokturis"
+      },
+      "mn": {
+        "value": "Хаалганы бариул",
+        "romanization": "Khaalgany bariul"
+      },
+      "ms": {
+        "value": "Pemegang pintu"
+      },
+      "nb": {
+        "value": "Dørhåndtak",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Deurklink",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Klamka"
+      },
+      "pt-BR": {
+        "value": "Maçaneta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Maçaneta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Clanță"
+      },
+      "ru": {
+        "value": "Дверная ручка",
+        "romanization": "Dvernaya ruchka"
+      },
+      "sk": {
+        "value": "Kľučka"
+      },
+      "sl": {
+        "value": "Kljuka"
+      },
+      "sq": {
+        "value": "Dorezë dere"
+      },
+      "sv": {
+        "value": "Dörrhandtag",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mpini wa mlango"
+      },
+      "th": {
+        "value": "มือจับประตู",
+        "romanization": "mue chap pratu"
+      },
+      "tr": {
+        "value": "Kapı kolu"
+      },
+      "uk": {
+        "value": "Дверна ручка",
+        "romanization": "Dverna ruchka"
+      },
+      "ur": {
+        "value": "دروازے کا ہینڈل",
+        "romanization": "darwāze kā hainḍal"
+      },
+      "uz": {
+        "value": "Eshik tutqichi"
+      },
+      "vi": {
+        "value": "Tay nắm cửa"
+      },
+      "zh": {
+        "value": "门把手",
+        "romanization": "ménbǎshǒu"
+      }
+    },
+    "doorbell": {
+      "with_image": true,
+      "ar": {
+        "value": "جرس الباب",
+        "romanization": "jaras al-bab"
+      },
+      "az": {
+        "value": "Qapı zəngi"
+      },
+      "be": {
+        "value": "Дзвярны званок"
+      },
+      "bg": {
+        "value": "Звънец",
+        "romanization": "Zvanets"
+      },
+      "bn": {
+        "value": "কলিং বেল",
+        "romanization": "koling bel"
+      },
+      "ca": {
+        "value": "Timbre",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Zvonek u dveří"
+      },
+      "da": {
+        "value": "Dørklokke",
+        "article": "en"
+      },
+      "de": {
+        "value": "Türklingel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κουδούνι",
+        "article": "το",
+        "romanization": "Koudouni"
+      },
+      "en": {
+        "value": "Doorbell"
+      },
+      "es": {
+        "value": "Timbre",
+        "article": "el"
+      },
+      "fa": {
+        "value": "زنگ در",
+        "romanization": "zang-e dar"
+      },
+      "fi": {
+        "value": "Ovikello"
+      },
+      "fil": {
+        "value": "Timbre"
+      },
+      "fr": {
+        "value": "Sonnette",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cloigín dorais"
+      },
+      "ha": {
+        "value": "Kararrawa"
+      },
+      "he": {
+        "value": "פעמון דלת",
+        "romanization": "pa'amon delet"
+      },
+      "hi": {
+        "value": "दरवाज़े की घंटी",
+        "romanization": "darvāze kī ghanṭī"
+      },
+      "hu": {
+        "value": "Csengő"
+      },
+      "hr": {
+        "value": "Zvono"
+      },
+      "id": {
+        "value": "Bel pintu"
+      },
+      "is": {
+        "value": "Dyrabjalla"
+      },
+      "it": {
+        "value": "Campanello",
+        "article": "il"
+      },
+      "ja": {
+        "value": "呼び鈴",
+        "hiragana": "よびりん",
+        "katakana": "ヨビリン",
+        "kanji": "呼び鈴",
+        "romanization": "yobirin"
+      },
+      "ko": {
+        "value": "초인종",
+        "romanization": "choinjong"
+      },
+      "lt": {
+        "value": "Durų skambutis"
+      },
+      "lv": {
+        "value": "Durvju zvans"
+      },
+      "mn": {
+        "value": "Хаалганы хонх",
+        "romanization": "Khaalgany khonkh"
+      },
+      "ms": {
+        "value": "Loceng pintu"
+      },
+      "nb": {
+        "value": "Dørklokke",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Deurbel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Dzwonek do drzwi"
+      },
+      "pt-BR": {
+        "value": "Campainha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Campainha",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sonerie"
+      },
+      "ru": {
+        "value": "Дверной звонок",
+        "romanization": "Dvernoy zvonok"
+      },
+      "sk": {
+        "value": "Zvonček"
+      },
+      "sl": {
+        "value": "Hišni zvonec"
+      },
+      "sq": {
+        "value": "Zile dere"
+      },
+      "sv": {
+        "value": "Dörrklocka",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kengele ya mlango"
+      },
+      "th": {
+        "value": "กริ่งประตู",
+        "romanization": "kring pratu"
+      },
+      "tr": {
+        "value": "Kapı zili"
+      },
+      "uk": {
+        "value": "Дверний дзвінок",
+        "romanization": "Dvernyy dzvinok"
+      },
+      "ur": {
+        "value": "ڈوربیل",
+        "romanization": "ḍorbel"
+      },
+      "uz": {
+        "value": "Eshik qo‘ng‘irog‘i"
+      },
+      "vi": {
+        "value": "Chuông cửa"
+      },
+      "zh": {
+        "value": "门铃",
+        "romanization": "ménlíng"
+      }
+    },
+    "mailbox": {
+      "with_image": true,
+      "ar": {
+        "value": "صندوق البريد",
+        "romanization": "sunduq al-barid"
+      },
+      "az": {
+        "value": "Poçt qutusu"
+      },
+      "be": {
+        "value": "Паштовая скрыня"
+      },
+      "bg": {
+        "value": "Пощенска кутия",
+        "romanization": "Poshtenska kutiya"
+      },
+      "bn": {
+        "value": "ডাকবাক্স",
+        "romanization": "ḍakbakso"
+      },
+      "ca": {
+        "value": "Bústia",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Poštovní schránka"
+      },
+      "da": {
+        "value": "Postkasse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Briefkasten",
+        "article": "der"
+      },
+      "el": {
+        "value": "Γραμματοκιβώτιο",
+        "article": "το",
+        "romanization": "Grammatokivotio"
+      },
+      "en": {
+        "value": "Mailbox"
+      },
+      "es": {
+        "value": "Buzón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "صندوق پست",
+        "romanization": "sandugh-e post"
+      },
+      "fi": {
+        "value": "Postilaatikko"
+      },
+      "fil": {
+        "value": "Mailbox"
+      },
+      "fr": {
+        "value": "Boîte aux lettres",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Bosca poist"
+      },
+      "ha": {
+        "value": "Akwatin wasiƙa"
+      },
+      "he": {
+        "value": "תיבת דואר",
+        "romanization": "teivat do'ar"
+      },
+      "hi": {
+        "value": "लेटरबॉक्स",
+        "romanization": "leṭarboks"
+      },
+      "hu": {
+        "value": "Postaláda"
+      },
+      "hr": {
+        "value": "Poštanski sandučić"
+      },
+      "id": {
+        "value": "Kotak surat"
+      },
+      "is": {
+        "value": "Póstkassi"
+      },
+      "it": {
+        "value": "Cassetta postale",
+        "article": "la"
+      },
+      "ja": {
+        "value": "郵便受け",
+        "hiragana": "ゆうびんうけ",
+        "katakana": "ユウビンウケ",
+        "kanji": "郵便受け",
+        "romanization": "yūbin'uke"
+      },
+      "ko": {
+        "value": "우편함",
+        "romanization": "upyeonham"
+      },
+      "lt": {
+        "value": "Pašto dėžutė"
+      },
+      "lv": {
+        "value": "Pastkastīte"
+      },
+      "mn": {
+        "value": "Шуудангийн хайрцаг",
+        "romanization": "Shuudangiyn khayrtsag"
+      },
+      "ms": {
+        "value": "Peti surat"
+      },
+      "nb": {
+        "value": "Postkasse",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Brievenbus",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Skrzynka pocztowa"
+      },
+      "pt-BR": {
+        "value": "Caixa de correio",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Caixa de correio",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cutie poștală"
+      },
+      "ru": {
+        "value": "Почтовый ящик",
+        "romanization": "Pochtovyy yashchik"
+      },
+      "sk": {
+        "value": "Poštová schránka"
+      },
+      "sl": {
+        "value": "Poštni nabiralnik"
+      },
+      "sq": {
+        "value": "Kuti postare"
+      },
+      "sv": {
+        "value": "Brevlåda",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sanduku la barua"
+      },
+      "th": {
+        "value": "ตู้จดหมาย",
+        "romanization": "tu chotmai"
+      },
+      "tr": {
+        "value": "Posta kutusu"
+      },
+      "uk": {
+        "value": "Поштова скринька",
+        "romanization": "Poshtova skrynka"
+      },
+      "ur": {
+        "value": "میل باکس",
+        "romanization": "mel bāks"
+      },
+      "uz": {
+        "value": "Pochta qutisi"
+      },
+      "vi": {
+        "value": "Hộp thư"
+      },
+      "zh": {
+        "value": "信箱",
+        "romanization": "xìnxiāng"
+      }
+    },
+    "chimney": {
+      "with_image": true,
+      "ar": {
+        "value": "مدخنة",
+        "romanization": "midkhana"
+      },
+      "az": {
+        "value": "Baca"
+      },
+      "be": {
+        "value": "Комін"
+      },
+      "bg": {
+        "value": "Комин",
+        "romanization": "Komin"
+      },
+      "bn": {
+        "value": "চিমনি",
+        "romanization": "chimoni"
+      },
+      "ca": {
+        "value": "Xemeneia",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Komín"
+      },
+      "da": {
+        "value": "Skorsten",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schornstein",
+        "article": "der"
+      },
+      "el": {
+        "value": "Καμινάδα",
+        "article": "η",
+        "romanization": "Kaminada"
+      },
+      "en": {
+        "value": "Chimney"
+      },
+      "es": {
+        "value": "Chimenea",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دودکش",
+        "romanization": "dudkesh"
+      },
+      "fi": {
+        "value": "Savupiippu"
+      },
+      "fil": {
+        "value": "Tsimineya"
+      },
+      "fr": {
+        "value": "Cheminée",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Simléar"
+      },
+      "ha": {
+        "value": "Bututun hayaƙi"
+      },
+      "he": {
+        "value": "ארובה",
+        "romanization": "aruba"
+      },
+      "hi": {
+        "value": "चिमनी",
+        "romanization": "chimnī"
+      },
+      "hu": {
+        "value": "Kémény"
+      },
+      "hr": {
+        "value": "Dimnjak"
+      },
+      "id": {
+        "value": "Cerobong asap"
+      },
+      "is": {
+        "value": "Skorsteinn"
+      },
+      "it": {
+        "value": "Camino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "煙突",
+        "hiragana": "えんとつ",
+        "katakana": "エントツ",
+        "kanji": "煙突",
+        "romanization": "entotsu"
+      },
+      "ko": {
+        "value": "굴뚝",
+        "romanization": "gulttuk"
+      },
+      "lt": {
+        "value": "Kaminas"
+      },
+      "lv": {
+        "value": "Skurstenis"
+      },
+      "mn": {
+        "value": "Яндан",
+        "romanization": "Yandan"
+      },
+      "ms": {
+        "value": "Cerobong asap"
+      },
+      "nb": {
+        "value": "Skorstein",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Schoorsteen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Komin"
+      },
+      "pt-BR": {
+        "value": "Chaminé",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Chaminé",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Coș de fum"
+      },
+      "ru": {
+        "value": "Дымоход",
+        "romanization": "Dymokhod"
+      },
+      "sk": {
+        "value": "Komín"
+      },
+      "sl": {
+        "value": "Dimnik"
+      },
+      "sq": {
+        "value": "Oxhak"
+      },
+      "sv": {
+        "value": "Skorsten",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Dohani"
+      },
+      "th": {
+        "value": "ปล่องไฟ",
+        "romanization": "plong fai"
+      },
+      "tr": {
+        "value": "Baca"
+      },
+      "uk": {
+        "value": "Димар",
+        "romanization": "Dymar"
+      },
+      "ur": {
+        "value": "چمنی",
+        "romanization": "chimnī"
+      },
+      "uz": {
+        "value": "Mo‘ri"
+      },
+      "vi": {
+        "value": "Ống khói"
+      },
+      "zh": {
+        "value": "烟囱",
+        "romanization": "yāncōng"
+      }
+    }
+  }
+}

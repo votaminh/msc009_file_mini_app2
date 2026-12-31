@@ -1,0 +1,3107 @@
+{
+  "default": {
+    "mountain": {
+      "ar": {
+        "value": "جبل",
+        "romanization": "jabal"
+      },
+      "az": {
+        "value": "Dağ"
+      },
+      "be": {
+        "value": "Гара"
+      },
+      "bg": {
+        "value": "Планина",
+        "romanization": "Planina"
+      },
+      "bn": {
+        "value": "পর্বত",
+        "romanization": "porbot"
+      },
+      "ca": {
+        "value": "Muntanya",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Hora"
+      },
+      "da": {
+        "value": "Bjerg",
+        "article": "et"
+      },
+      "de": {
+        "value": "Berg",
+        "article": "der"
+      },
+      "el": {
+        "value": "Βουνό",
+        "article": "το",
+        "romanization": "Vouno"
+      },
+      "en": {
+        "value": "Mountain"
+      },
+      "es": {
+        "value": "Montaña",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کوه",
+        "romanization": "kuh"
+      },
+      "fi": {
+        "value": "Vuori"
+      },
+      "fil": {
+        "value": "Bundok"
+      },
+      "fr": {
+        "value": "Montagne",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Sliabh"
+      },
+      "ha": {
+        "value": "Dutse"
+      },
+      "he": {
+        "value": "הר",
+        "romanization": "har"
+      },
+      "hi": {
+        "value": "पर्वत",
+        "romanization": "parvat"
+      },
+      "hu": {
+        "value": "Hegy"
+      },
+      "hr": {
+        "value": "Planina"
+      },
+      "id": {
+        "value": "Gunung"
+      },
+      "is": {
+        "value": "Fjall"
+      },
+      "it": {
+        "value": "Montagna",
+        "article": "la"
+      },
+      "ja": {
+        "value": "山",
+        "hiragana": "やま",
+        "katakana": "ヤマ",
+        "kanji": "山",
+        "romanization": "yama"
+      },
+      "ko": {
+        "value": "산",
+        "romanization": "san"
+      },
+      "lt": {
+        "value": "Kalnas"
+      },
+      "lv": {
+        "value": "Kalns"
+      },
+      "mn": {
+        "value": "Уул",
+        "romanization": "Uul"
+      },
+      "ms": {
+        "value": "Gunung"
+      },
+      "nb": {
+        "value": "Fjell",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Berg",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Góra"
+      },
+      "pt-BR": {
+        "value": "Montanha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Montanha",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Munte"
+      },
+      "ru": {
+        "value": "Гора",
+        "romanization": "Gora"
+      },
+      "sk": {
+        "value": "Hora"
+      },
+      "sl": {
+        "value": "Gora"
+      },
+      "sq": {
+        "value": "Mal"
+      },
+      "sv": {
+        "value": "Berg",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mlima"
+      },
+      "th": {
+        "value": "ภูเขา",
+        "romanization": "phu khao"
+      },
+      "tr": {
+        "value": "Dağ"
+      },
+      "uk": {
+        "value": "Гора",
+        "romanization": "Hora"
+      },
+      "ur": {
+        "value": "پہاڑ",
+        "romanization": "pahāṛ"
+      },
+      "uz": {
+        "value": "Tog‘"
+      },
+      "vi": {
+        "value": "Núi"
+      },
+      "zh": {
+        "value": "山",
+        "romanization": "shān"
+      }
+    },
+    "mountain_range": {
+      "ar": {
+        "value": "سلسلة جبال",
+        "romanization": "silsilat jibal"
+      },
+      "az": {
+        "value": "Dağ silsiləsi"
+      },
+      "be": {
+        "value": "Горны хрыбет"
+      },
+      "bg": {
+        "value": "Планинска верига",
+        "romanization": "Planinska veriga"
+      },
+      "bn": {
+        "value": "পর্বতমালা",
+        "romanization": "porbotmala"
+      },
+      "ca": {
+        "value": "Serralada",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Pohoří"
+      },
+      "da": {
+        "value": "Bjergkæde",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gebirgskette",
+        "article": "die"
+      },
+      "el": {
+        "value": "Οροσειρά",
+        "article": "η",
+        "romanization": "Oroseira"
+      },
+      "en": {
+        "value": "Mountain range"
+      },
+      "es": {
+        "value": "Cordillera",
+        "article": "la"
+      },
+      "fa": {
+        "value": "رشته‌کوه",
+        "romanization": "reshteh-kuh"
+      },
+      "fi": {
+        "value": "Vuoristo"
+      },
+      "fil": {
+        "value": "Bulubundukin"
+      },
+      "fr": {
+        "value": "Chaîne de montagnes",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Sraith sléibhe"
+      },
+      "ha": {
+        "value": "Jerin tsaunuka"
+      },
+      "he": {
+        "value": "רכס הרים",
+        "romanization": "rekhes harim"
+      },
+      "hi": {
+        "value": "पर्वत श्रृंखला",
+        "romanization": "parvat shrinkhalā"
+      },
+      "hu": {
+        "value": "Hegylánc"
+      },
+      "hr": {
+        "value": "Planinski lanac"
+      },
+      "id": {
+        "value": "Pegunungan"
+      },
+      "is": {
+        "value": "Fjallgarður"
+      },
+      "it": {
+        "value": "Catena montuosa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "山脈",
+        "hiragana": "さんみゃく",
+        "katakana": "サンミャク",
+        "kanji": "山脈",
+        "romanization": "sanmyaku"
+      },
+      "ko": {
+        "value": "산맥",
+        "romanization": "sanmaek"
+      },
+      "lt": {
+        "value": "Kalnų grandinė"
+      },
+      "lv": {
+        "value": "Kalnu grēda"
+      },
+      "mn": {
+        "value": "Уулын нуруу",
+        "romanization": "Uulyn nuruu"
+      },
+      "ms": {
+        "value": "Banjaran gunung"
+      },
+      "nb": {
+        "value": "Fjellkjede",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bergketen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pasmo górskie"
+      },
+      "pt-BR": {
+        "value": "Cordilheira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cordilheira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Lanț montan"
+      },
+      "ru": {
+        "value": "Горный хребет",
+        "romanization": "Gornyy khrebet"
+      },
+      "sk": {
+        "value": "Pohorie"
+      },
+      "sl": {
+        "value": "Gorovje"
+      },
+      "sq": {
+        "value": "Vargmal"
+      },
+      "sv": {
+        "value": "Bergskedja",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Safu ya milima"
+      },
+      "th": {
+        "value": "เทือกเขา",
+        "romanization": "thueak khao"
+      },
+      "tr": {
+        "value": "Sıradağlar"
+      },
+      "uk": {
+        "value": "Гірський хребет",
+        "romanization": "Hirskyy khrebet"
+      },
+      "ur": {
+        "value": "پہاڑی سلسلہ",
+        "romanization": "pahāṛī silsila"
+      },
+      "uz": {
+        "value": "Tog‘ tizmasi"
+      },
+      "vi": {
+        "value": "Dãy núi"
+      },
+      "zh": {
+        "value": "山脉",
+        "romanization": "shānmài"
+      }
+    },
+    "forest": {
+      "with_image": true,
+      "ar": {
+        "value": "غابة",
+        "romanization": "ghaba"
+      },
+      "az": {
+        "value": "Meşə"
+      },
+      "be": {
+        "value": "Лес"
+      },
+      "bg": {
+        "value": "Гора",
+        "romanization": "Gora"
+      },
+      "bn": {
+        "value": "বন",
+        "romanization": "bon"
+      },
+      "ca": {
+        "value": "Bosc",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Les"
+      },
+      "da": {
+        "value": "Skov",
+        "article": "en"
+      },
+      "de": {
+        "value": "Wald",
+        "article": "der"
+      },
+      "el": {
+        "value": "Δάσος",
+        "article": "το",
+        "romanization": "Dasos"
+      },
+      "en": {
+        "value": "Forest"
+      },
+      "es": {
+        "value": "Bosque",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جنگل",
+        "romanization": "jangal"
+      },
+      "fi": {
+        "value": "Metsä"
+      },
+      "fil": {
+        "value": "Kagubatan"
+      },
+      "fr": {
+        "value": "Forêt",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Foraois"
+      },
+      "ha": {
+        "value": "Daji"
+      },
+      "he": {
+        "value": "יער",
+        "romanization": "ya'ar"
+      },
+      "hi": {
+        "value": "जंगल",
+        "romanization": "jangal"
+      },
+      "hu": {
+        "value": "Erdő"
+      },
+      "hr": {
+        "value": "Šuma"
+      },
+      "id": {
+        "value": "Hutan"
+      },
+      "is": {
+        "value": "Skógur"
+      },
+      "it": {
+        "value": "Foresta",
+        "article": "la"
+      },
+      "ja": {
+        "value": "森",
+        "hiragana": "もり",
+        "katakana": "モリ",
+        "kanji": "森",
+        "romanization": "mori"
+      },
+      "ko": {
+        "value": "숲",
+        "romanization": "sup"
+      },
+      "lt": {
+        "value": "Miškas"
+      },
+      "lv": {
+        "value": "Mežs"
+      },
+      "mn": {
+        "value": "Ой",
+        "romanization": "Oy"
+      },
+      "ms": {
+        "value": "Hutan"
+      },
+      "nb": {
+        "value": "Skog",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bos",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Las"
+      },
+      "pt-BR": {
+        "value": "Floresta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Floresta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pădure"
+      },
+      "ru": {
+        "value": "Лес",
+        "romanization": "Les"
+      },
+      "sk": {
+        "value": "Les"
+      },
+      "sl": {
+        "value": "Gozd"
+      },
+      "sq": {
+        "value": "Pyll"
+      },
+      "sv": {
+        "value": "Skog",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Msitu"
+      },
+      "th": {
+        "value": "ป่าไม้",
+        "romanization": "pa mai"
+      },
+      "tr": {
+        "value": "Orman"
+      },
+      "uk": {
+        "value": "Ліс",
+        "romanization": "Lis"
+      },
+      "ur": {
+        "value": "جنگل",
+        "romanization": "jangal"
+      },
+      "uz": {
+        "value": "O‘rmon"
+      },
+      "vi": {
+        "value": "Rừng"
+      },
+      "zh": {
+        "value": "森林",
+        "romanization": "sēnlín"
+      }
+    },
+    "island": {
+      "with_image": true,
+      "ar": {
+        "value": "جزيرة",
+        "romanization": "jazira"
+      },
+      "az": {
+        "value": "Ada"
+      },
+      "be": {
+        "value": "Востраў"
+      },
+      "bg": {
+        "value": "Остров",
+        "romanization": "Ostrov"
+      },
+      "bn": {
+        "value": "দ্বীপ",
+        "romanization": "dbip"
+      },
+      "ca": {
+        "value": "Illa",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Ostrov"
+      },
+      "da": {
+        "value": "Ø",
+        "article": "en"
+      },
+      "de": {
+        "value": "Insel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Νησί",
+        "article": "το",
+        "romanization": "Nisi"
+      },
+      "en": {
+        "value": "Island"
+      },
+      "es": {
+        "value": "Isla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "جزیره",
+        "romanization": "jazireh"
+      },
+      "fi": {
+        "value": "Saari"
+      },
+      "fil": {
+        "value": "Pulo"
+      },
+      "fr": {
+        "value": "Île",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Oileán"
+      },
+      "ha": {
+        "value": "Tsibiri"
+      },
+      "he": {
+        "value": "אי",
+        "romanization": "i"
+      },
+      "hi": {
+        "value": "द्वीप",
+        "romanization": "dvīp"
+      },
+      "hu": {
+        "value": "Sziget"
+      },
+      "hr": {
+        "value": "Otok"
+      },
+      "id": {
+        "value": "Pulau"
+      },
+      "is": {
+        "value": "Eyja"
+      },
+      "it": {
+        "value": "Isola",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "島",
+        "hiragana": "しま",
+        "katakana": "シマ",
+        "kanji": "島",
+        "romanization": "shima"
+      },
+      "ko": {
+        "value": "섬",
+        "romanization": "seom"
+      },
+      "lt": {
+        "value": "Sala"
+      },
+      "lv": {
+        "value": "Sala"
+      },
+      "mn": {
+        "value": "Арал",
+        "romanization": "Aral"
+      },
+      "ms": {
+        "value": "Pulau"
+      },
+      "nb": {
+        "value": "Øy",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Eiland",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Wyspa"
+      },
+      "pt-BR": {
+        "value": "Ilha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Ilha",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Insulă"
+      },
+      "ru": {
+        "value": "Остров",
+        "romanization": "Ostrov"
+      },
+      "sk": {
+        "value": "Ostrov"
+      },
+      "sl": {
+        "value": "Otok"
+      },
+      "sq": {
+        "value": "Ishull"
+      },
+      "sv": {
+        "value": "Ö",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kisiwa"
+      },
+      "th": {
+        "value": "เกาะ",
+        "romanization": "ko"
+      },
+      "tr": {
+        "value": "Ada"
+      },
+      "uk": {
+        "value": "Острів",
+        "romanization": "Ostriv"
+      },
+      "ur": {
+        "value": "جزیرہ",
+        "romanization": "jazīra"
+      },
+      "uz": {
+        "value": "Orol"
+      },
+      "vi": {
+        "value": "Đảo"
+      },
+      "zh": {
+        "value": "岛",
+        "romanization": "dǎo"
+      }
+    },
+    "desert": {
+      "with_image": true,
+      "ar": {
+        "value": "صحراء",
+        "romanization": "sahra"
+      },
+      "az": {
+        "value": "Səhra"
+      },
+      "be": {
+        "value": "Пустэльня"
+      },
+      "bg": {
+        "value": "Пустиня",
+        "romanization": "Pustinya"
+      },
+      "bn": {
+        "value": "মরুভূমি",
+        "romanization": "morubhumi"
+      },
+      "ca": {
+        "value": "Desert",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Poušť"
+      },
+      "da": {
+        "value": "Ørken",
+        "article": "en"
+      },
+      "de": {
+        "value": "Wüste",
+        "article": "die"
+      },
+      "el": {
+        "value": "Έρημος",
+        "article": "η",
+        "romanization": "Erimos"
+      },
+      "en": {
+        "value": "Desert"
+      },
+      "es": {
+        "value": "Desierto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بیابان",
+        "romanization": "biyaban"
+      },
+      "fi": {
+        "value": "Aavikko"
+      },
+      "fil": {
+        "value": "Disyerto"
+      },
+      "fr": {
+        "value": "Désert",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Fásach"
+      },
+      "ha": {
+        "value": "Hamada"
+      },
+      "he": {
+        "value": "מדבר",
+        "romanization": "midbar"
+      },
+      "hi": {
+        "value": "रेगिस्तान",
+        "romanization": "registān"
+      },
+      "hu": {
+        "value": "Sivatag"
+      },
+      "hr": {
+        "value": "Pustinja"
+      },
+      "id": {
+        "value": "Gurun"
+      },
+      "is": {
+        "value": "Eyðimörk"
+      },
+      "it": {
+        "value": "Deserto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "砂漠",
+        "hiragana": "さばく",
+        "katakana": "サバク",
+        "kanji": "砂漠",
+        "romanization": "sabaku"
+      },
+      "ko": {
+        "value": "사막",
+        "romanization": "samak"
+      },
+      "lt": {
+        "value": "Dykuma"
+      },
+      "lv": {
+        "value": "Tuksnesis"
+      },
+      "mn": {
+        "value": "Цөл",
+        "romanization": "Tsöl"
+      },
+      "ms": {
+        "value": "Gurun"
+      },
+      "nb": {
+        "value": "Ørken",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Woestijn",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pustynia"
+      },
+      "pt-BR": {
+        "value": "Deserto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Deserto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Deșert"
+      },
+      "ru": {
+        "value": "Пустыня",
+        "romanization": "Pustynya"
+      },
+      "sk": {
+        "value": "Púšť"
+      },
+      "sl": {
+        "value": "Puščava"
+      },
+      "sq": {
+        "value": "Shkretëtirë"
+      },
+      "sv": {
+        "value": "Öken",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jangwa"
+      },
+      "th": {
+        "value": "ทะเลทราย",
+        "romanization": "thale sai"
+      },
+      "tr": {
+        "value": "Çöl"
+      },
+      "uk": {
+        "value": "Пустеля",
+        "romanization": "Pustelya"
+      },
+      "ur": {
+        "value": "صحرا",
+        "romanization": "sahrā"
+      },
+      "uz": {
+        "value": "Cho‘l"
+      },
+      "vi": {
+        "value": "Sa mạc"
+      },
+      "zh": {
+        "value": "沙漠",
+        "romanization": "shāmò"
+      }
+    },
+    "valley": {
+      "ar": {
+        "value": "وادي",
+        "romanization": "wadi"
+      },
+      "az": {
+        "value": "Vadi"
+      },
+      "be": {
+        "value": "Даліна"
+      },
+      "bg": {
+        "value": "Долина",
+        "romanization": "Dolina"
+      },
+      "bn": {
+        "value": "উপত্যকা",
+        "romanization": "upottoka"
+      },
+      "ca": {
+        "value": "Vall",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Údolí"
+      },
+      "da": {
+        "value": "Dal",
+        "article": "en"
+      },
+      "de": {
+        "value": "Tal",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κοιλάδα",
+        "article": "η",
+        "romanization": "Koilada"
+      },
+      "en": {
+        "value": "Valley"
+      },
+      "es": {
+        "value": "Valle",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دره",
+        "romanization": "darreh"
+      },
+      "fi": {
+        "value": "Laakso"
+      },
+      "fil": {
+        "value": "Lambak"
+      },
+      "fr": {
+        "value": "Vallée",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Gleann"
+      },
+      "ha": {
+        "value": "Kwari"
+      },
+      "he": {
+        "value": "עמק",
+        "romanization": "emek"
+      },
+      "hi": {
+        "value": "घाटी",
+        "romanization": "ghāṭī"
+      },
+      "hu": {
+        "value": "Völgy"
+      },
+      "hr": {
+        "value": "Dolina"
+      },
+      "id": {
+        "value": "Lembah"
+      },
+      "is": {
+        "value": "Dalur"
+      },
+      "it": {
+        "value": "Valle",
+        "article": "la"
+      },
+      "ja": {
+        "value": "谷",
+        "hiragana": "たに",
+        "katakana": "タニ",
+        "kanji": "谷",
+        "romanization": "tani"
+      },
+      "ko": {
+        "value": "계곡",
+        "romanization": "gyegok"
+      },
+      "lt": {
+        "value": "Slėnis"
+      },
+      "lv": {
+        "value": "Ieleja"
+      },
+      "mn": {
+        "value": "Хөндий",
+        "romanization": "Khöndiy"
+      },
+      "ms": {
+        "value": "Lembah"
+      },
+      "nb": {
+        "value": "Dal",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vallei",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Dolina"
+      },
+      "pt-BR": {
+        "value": "Vale",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Vale",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Vale"
+      },
+      "ru": {
+        "value": "Долина",
+        "romanization": "Dolina"
+      },
+      "sk": {
+        "value": "Údolie"
+      },
+      "sl": {
+        "value": "Dolina"
+      },
+      "sq": {
+        "value": "Luginë"
+      },
+      "sv": {
+        "value": "Dal",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bonde"
+      },
+      "th": {
+        "value": "หุบเขา",
+        "romanization": "hup khao"
+      },
+      "tr": {
+        "value": "Vadi"
+      },
+      "uk": {
+        "value": "Долина",
+        "romanization": "Dolyna"
+      },
+      "ur": {
+        "value": "وادی",
+        "romanization": "wādī"
+      },
+      "uz": {
+        "value": "Vodiy"
+      },
+      "vi": {
+        "value": "Thung lũng"
+      },
+      "zh": {
+        "value": "山谷",
+        "romanization": "shāngǔ"
+      }
+    },
+    "hill": {
+      "ar": {
+        "value": "تل",
+        "romanization": "tall"
+      },
+      "az": {
+        "value": "Təpə"
+      },
+      "be": {
+        "value": "Пагорак"
+      },
+      "bg": {
+        "value": "Хълм",
+        "romanization": "Halm"
+      },
+      "bn": {
+        "value": "পাহাড়",
+        "romanization": "pahaṛ"
+      },
+      "ca": {
+        "value": "Turó",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kopec"
+      },
+      "da": {
+        "value": "Bakke",
+        "article": "en"
+      },
+      "de": {
+        "value": "Hügel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Λόφος",
+        "article": "ο",
+        "romanization": "Lofos"
+      },
+      "en": {
+        "value": "Hill"
+      },
+      "es": {
+        "value": "Colina",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تپه",
+        "romanization": "tappeh"
+      },
+      "fi": {
+        "value": "Kukkula"
+      },
+      "fil": {
+        "value": "Burol"
+      },
+      "fr": {
+        "value": "Colline",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cnoc"
+      },
+      "ha": {
+        "value": "Tudu"
+      },
+      "he": {
+        "value": "גבעה",
+        "romanization": "giv'a"
+      },
+      "hi": {
+        "value": "पहाड़ी",
+        "romanization": "pahāṛī"
+      },
+      "hu": {
+        "value": "Domb"
+      },
+      "hr": {
+        "value": "Brdo"
+      },
+      "id": {
+        "value": "Bukit"
+      },
+      "is": {
+        "value": "Hæð"
+      },
+      "it": {
+        "value": "Collina",
+        "article": "la"
+      },
+      "ja": {
+        "value": "丘",
+        "hiragana": "おか",
+        "katakana": "オカ",
+        "kanji": "丘",
+        "romanization": "oka"
+      },
+      "ko": {
+        "value": "언덕",
+        "romanization": "eondeok"
+      },
+      "lt": {
+        "value": "Kalva"
+      },
+      "lv": {
+        "value": "Pakalns"
+      },
+      "mn": {
+        "value": "Толгой",
+        "romanization": "Tolgoy"
+      },
+      "ms": {
+        "value": "Bukit"
+      },
+      "nb": {
+        "value": "Bakke",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Heuvel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wzgórze"
+      },
+      "pt-BR": {
+        "value": "Colina",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Colina",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Deal"
+      },
+      "ru": {
+        "value": "Холм",
+        "romanization": "Kholm"
+      },
+      "sk": {
+        "value": "Kopec"
+      },
+      "sl": {
+        "value": "Hrib"
+      },
+      "sq": {
+        "value": "Kodër"
+      },
+      "sv": {
+        "value": "Kulle",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kilima"
+      },
+      "th": {
+        "value": "เนินเขา",
+        "romanization": "noen khao"
+      },
+      "tr": {
+        "value": "Tepe"
+      },
+      "uk": {
+        "value": "Пагорб",
+        "romanization": "Pahorb"
+      },
+      "ur": {
+        "value": "پہاڑی",
+        "romanization": "pahāṛī"
+      },
+      "uz": {
+        "value": "Tepa"
+      },
+      "vi": {
+        "value": "Đồi"
+      },
+      "zh": {
+        "value": "山丘",
+        "romanization": "shānqiū"
+      }
+    },
+    "cave": {
+      "with_image": true,
+      "ar": {
+        "value": "كهف",
+        "romanization": "kahf"
+      },
+      "az": {
+        "value": "Mağara"
+      },
+      "be": {
+        "value": "Пячора"
+      },
+      "bg": {
+        "value": "Пещера",
+        "romanization": "Peshtera"
+      },
+      "bn": {
+        "value": "গুহা",
+        "romanization": "guha"
+      },
+      "ca": {
+        "value": "Cova",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Jeskyně"
+      },
+      "da": {
+        "value": "Hule",
+        "article": "en"
+      },
+      "de": {
+        "value": "Höhle",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σπηλιά",
+        "article": "η",
+        "romanization": "Spilia"
+      },
+      "en": {
+        "value": "Cave"
+      },
+      "es": {
+        "value": "Cueva",
+        "article": "la"
+      },
+      "fa": {
+        "value": "غار",
+        "romanization": "ghar"
+      },
+      "fi": {
+        "value": "Luola"
+      },
+      "fil": {
+        "value": "Yungib"
+      },
+      "fr": {
+        "value": "Grotte",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Uaimh"
+      },
+      "ha": {
+        "value": "Kogo"
+      },
+      "he": {
+        "value": "מערה",
+        "romanization": "me'ara"
+      },
+      "hi": {
+        "value": "गुफा",
+        "romanization": "guphā"
+      },
+      "hu": {
+        "value": "Barlang"
+      },
+      "hr": {
+        "value": "Špilja"
+      },
+      "id": {
+        "value": "Gua"
+      },
+      "is": {
+        "value": "Hellir"
+      },
+      "it": {
+        "value": "Caverna",
+        "article": "la"
+      },
+      "ja": {
+        "value": "洞窟",
+        "hiragana": "どうくつ",
+        "katakana": "ドウクツ",
+        "kanji": "洞窟",
+        "romanization": "dōkutsu"
+      },
+      "ko": {
+        "value": "동굴",
+        "romanization": "donggul"
+      },
+      "lt": {
+        "value": "Urvas"
+      },
+      "lv": {
+        "value": "Ala"
+      },
+      "mn": {
+        "value": "Агуй",
+        "romanization": "Aguy"
+      },
+      "ms": {
+        "value": "Gua"
+      },
+      "nb": {
+        "value": "Hule",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Grot",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Jaskinia"
+      },
+      "pt-BR": {
+        "value": "Caverna",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Gruta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Peșteră"
+      },
+      "ru": {
+        "value": "Пещера",
+        "romanization": "Peshchera"
+      },
+      "sk": {
+        "value": "Jaskyňa"
+      },
+      "sl": {
+        "value": "Jama"
+      },
+      "sq": {
+        "value": "Shpellë"
+      },
+      "sv": {
+        "value": "Grotta",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Pango"
+      },
+      "th": {
+        "value": "ถ้ำ",
+        "romanization": "tham"
+      },
+      "tr": {
+        "value": "Mağara"
+      },
+      "uk": {
+        "value": "Печера",
+        "romanization": "Pechera"
+      },
+      "ur": {
+        "value": "غار",
+        "romanization": "ghār"
+      },
+      "uz": {
+        "value": "G‘or"
+      },
+      "vi": {
+        "value": "Hang động"
+      },
+      "zh": {
+        "value": "洞穴",
+        "romanization": "dòngxué"
+      }
+    },
+    "waterfall": {
+      "with_image": true,
+      "ar": {
+        "value": "شلال",
+        "romanization": "shallal"
+      },
+      "az": {
+        "value": "Şəlalə"
+      },
+      "be": {
+        "value": "Вадаспад"
+      },
+      "bg": {
+        "value": "Водопад",
+        "romanization": "Vodopad"
+      },
+      "bn": {
+        "value": "জলপ্রপাত",
+        "romanization": "jolpropat"
+      },
+      "ca": {
+        "value": "Cascada",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Vodopád"
+      },
+      "da": {
+        "value": "Vandfald",
+        "article": "et"
+      },
+      "de": {
+        "value": "Wasserfall",
+        "article": "der"
+      },
+      "el": {
+        "value": "Καταρράκτης",
+        "article": "ο",
+        "romanization": "Katarraktis"
+      },
+      "en": {
+        "value": "Waterfall"
+      },
+      "es": {
+        "value": "Cascada",
+        "article": "la"
+      },
+      "fa": {
+        "value": "آبشار",
+        "romanization": "abshar"
+      },
+      "fi": {
+        "value": "Vesiputous"
+      },
+      "fil": {
+        "value": "Talon"
+      },
+      "fr": {
+        "value": "Cascade",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Eas"
+      },
+      "ha": {
+        "value": "Faɗuwar ruwa"
+      },
+      "he": {
+        "value": "מפל",
+        "romanization": "mapal"
+      },
+      "hi": {
+        "value": "झरना",
+        "romanization": "jharnā"
+      },
+      "hu": {
+        "value": "Vízesés"
+      },
+      "hr": {
+        "value": "Slap"
+      },
+      "id": {
+        "value": "Air terjun"
+      },
+      "is": {
+        "value": "Foss"
+      },
+      "it": {
+        "value": "Cascata",
+        "article": "la"
+      },
+      "ja": {
+        "value": "滝",
+        "hiragana": "たき",
+        "katakana": "タキ",
+        "kanji": "滝",
+        "romanization": "taki"
+      },
+      "ko": {
+        "value": "폭포",
+        "romanization": "pokpo"
+      },
+      "lt": {
+        "value": "Krioklys"
+      },
+      "lv": {
+        "value": "Ūdenskritums"
+      },
+      "mn": {
+        "value": "Хүрхрээ",
+        "romanization": "Khürkhree"
+      },
+      "ms": {
+        "value": "Air terjun"
+      },
+      "nb": {
+        "value": "Foss",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Waterval",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wodospad"
+      },
+      "pt-BR": {
+        "value": "Cachoeira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cascata",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cascadă"
+      },
+      "ru": {
+        "value": "Водопад",
+        "romanization": "Vodopad"
+      },
+      "sk": {
+        "value": "Vodopád"
+      },
+      "sl": {
+        "value": "Slap"
+      },
+      "sq": {
+        "value": "Ujëvarë"
+      },
+      "sv": {
+        "value": "Vattenfall",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Maporomoko ya maji"
+      },
+      "th": {
+        "value": "น้ำตก",
+        "romanization": "nam tok"
+      },
+      "tr": {
+        "value": "Şelale"
+      },
+      "uk": {
+        "value": "Водоспад",
+        "romanization": "Vodospad"
+      },
+      "ur": {
+        "value": "آبشار",
+        "romanization": "ābshār"
+      },
+      "uz": {
+        "value": "Sharshara"
+      },
+      "vi": {
+        "value": "Thác nước"
+      },
+      "zh": {
+        "value": "瀑布",
+        "romanization": "pùbù"
+      }
+    },
+    "volcano": {
+      "with_image": true,
+      "ar": {
+        "value": "بركان",
+        "romanization": "burkan"
+      },
+      "az": {
+        "value": "Vulkan"
+      },
+      "be": {
+        "value": "Вулкан"
+      },
+      "bg": {
+        "value": "Вулкан",
+        "romanization": "Vulkan"
+      },
+      "bn": {
+        "value": "আগ্নেয়গিরি",
+        "romanization": "agneygiri"
+      },
+      "ca": {
+        "value": "Volcà",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sopka"
+      },
+      "da": {
+        "value": "Vulkan",
+        "article": "en"
+      },
+      "de": {
+        "value": "Vulkan",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ηφαίστειο",
+        "article": "το",
+        "romanization": "Ifaisteio"
+      },
+      "en": {
+        "value": "Volcano"
+      },
+      "es": {
+        "value": "Volcán",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آتشفشان",
+        "romanization": "atashfeshan"
+      },
+      "fi": {
+        "value": "Tulivuori"
+      },
+      "fil": {
+        "value": "Bulkan"
+      },
+      "fr": {
+        "value": "Volcan",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bolcán"
+      },
+      "ha": {
+        "value": "Dutsen mai aman wuta"
+      },
+      "he": {
+        "value": "הר געש",
+        "romanization": "har ga'ash"
+      },
+      "hi": {
+        "value": "ज्वालामुखी",
+        "romanization": "jvālāmukhī"
+      },
+      "hu": {
+        "value": "Vulkán"
+      },
+      "hr": {
+        "value": "Vulkan"
+      },
+      "id": {
+        "value": "Gunung berapi"
+      },
+      "is": {
+        "value": "Eldfjall"
+      },
+      "it": {
+        "value": "Vulcano",
+        "article": "il"
+      },
+      "ja": {
+        "value": "火山",
+        "hiragana": "かざん",
+        "katakana": "カザン",
+        "kanji": "火山",
+        "romanization": "kazan"
+      },
+      "ko": {
+        "value": "화산",
+        "romanization": "hwasan"
+      },
+      "lt": {
+        "value": "Ugnikalnis"
+      },
+      "lv": {
+        "value": "Vulkāns"
+      },
+      "mn": {
+        "value": "Галт уул",
+        "romanization": "Galt uul"
+      },
+      "ms": {
+        "value": "Gunung berapi"
+      },
+      "nb": {
+        "value": "Vulkan",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vulkaan",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wulkan"
+      },
+      "pt-BR": {
+        "value": "Vulcão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Vulcão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Vulcan"
+      },
+      "ru": {
+        "value": "Вулкан",
+        "romanization": "Vulkan"
+      },
+      "sk": {
+        "value": "Sopka"
+      },
+      "sl": {
+        "value": "Vulkan"
+      },
+      "sq": {
+        "value": "Vullkan"
+      },
+      "sv": {
+        "value": "Vulkan",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Volkano"
+      },
+      "th": {
+        "value": "ภูเขาไฟ",
+        "romanization": "phu khao fai"
+      },
+      "tr": {
+        "value": "Yanardağ"
+      },
+      "uk": {
+        "value": "Вулкан",
+        "romanization": "Vulkan"
+      },
+      "ur": {
+        "value": "آتش فشاں",
+        "romanization": "ātish fishān"
+      },
+      "uz": {
+        "value": "Vulqon"
+      },
+      "vi": {
+        "value": "Núi lửa"
+      },
+      "zh": {
+        "value": "火山",
+        "romanization": "huǒshān"
+      }
+    },
+    "cliff": {
+      "with_image": true,
+      "ar": {
+        "value": "جرف",
+        "romanization": "jurf"
+      },
+      "az": {
+        "value": "Uçurum"
+      },
+      "be": {
+        "value": "Уцёс"
+      },
+      "bg": {
+        "value": "Скала",
+        "romanization": "Skala"
+      },
+      "bn": {
+        "value": "খাড়া পাহাড়",
+        "romanization": "khaṛa pahaṛ"
+      },
+      "ca": {
+        "value": "Cingle",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Útes"
+      },
+      "da": {
+        "value": "Klippe",
+        "article": "en"
+      },
+      "de": {
+        "value": "Klippe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γκρεμός",
+        "article": "ο",
+        "romanization": "Gremos"
+      },
+      "en": {
+        "value": "Cliff"
+      },
+      "es": {
+        "value": "Acantilado",
+        "article": "el"
+      },
+      "fa": {
+        "value": "صخره",
+        "romanization": "sakhreh"
+      },
+      "fi": {
+        "value": "Jyrkänne"
+      },
+      "fil": {
+        "value": "Bangin"
+      },
+      "fr": {
+        "value": "Falaise",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Aill"
+      },
+      "ha": {
+        "value": "Gindin dutse"
+      },
+      "he": {
+        "value": "מצוק",
+        "romanization": "matsok"
+      },
+      "hi": {
+        "value": "खड़ी चट्टान",
+        "romanization": "khaṛī chaṭṭān"
+      },
+      "hu": {
+        "value": "Sziklafal"
+      },
+      "hr": {
+        "value": "Litica"
+      },
+      "id": {
+        "value": "Tebing"
+      },
+      "is": {
+        "value": "Klettur"
+      },
+      "it": {
+        "value": "Scogliera",
+        "article": "la"
+      },
+      "ja": {
+        "value": "崖",
+        "hiragana": "がけ",
+        "katakana": "ガケ",
+        "kanji": "崖",
+        "romanization": "gake"
+      },
+      "ko": {
+        "value": "절벽",
+        "romanization": "jeolbyeok"
+      },
+      "lt": {
+        "value": "Skardis"
+      },
+      "lv": {
+        "value": "Klints"
+      },
+      "mn": {
+        "value": "Хадан цохио",
+        "romanization": "Khadan tsokhio"
+      },
+      "ms": {
+        "value": "Tebing"
+      },
+      "nb": {
+        "value": "Klippe",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Klif",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Klif"
+      },
+      "pt-BR": {
+        "value": "Penhasco",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Falésia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Stâncă"
+      },
+      "ru": {
+        "value": "Скала",
+        "romanization": "Skala"
+      },
+      "sk": {
+        "value": "Útes"
+      },
+      "sl": {
+        "value": "Pečina"
+      },
+      "sq": {
+        "value": "Shkëmb i thepisur"
+      },
+      "sv": {
+        "value": "Klippa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Genge"
+      },
+      "th": {
+        "value": "หน้าผา",
+        "romanization": "na pha"
+      },
+      "tr": {
+        "value": "Uçurum"
+      },
+      "uk": {
+        "value": "Скеля",
+        "romanization": "Skelya"
+      },
+      "ur": {
+        "value": "چٹان",
+        "romanization": "chaṭṭān"
+      },
+      "uz": {
+        "value": "Qoya"
+      },
+      "vi": {
+        "value": "Vách đá"
+      },
+      "zh": {
+        "value": "悬崖",
+        "romanization": "xuányá"
+      }
+    },
+    "canyon": {
+      "with_image": true,
+      "ar": {
+        "value": "أخدود",
+        "romanization": "ukhdud"
+      },
+      "az": {
+        "value": "Kanyon"
+      },
+      "be": {
+        "value": "Каньён"
+      },
+      "bg": {
+        "value": "Каньон",
+        "romanization": "Kanyon"
+      },
+      "bn": {
+        "value": "গিরিখাত",
+        "romanization": "girikhat"
+      },
+      "ca": {
+        "value": "Canyó",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kaňon"
+      },
+      "da": {
+        "value": "Canyon",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schlucht",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φαράγγι",
+        "article": "το",
+        "romanization": "Farangi"
+      },
+      "en": {
+        "value": "Canyon"
+      },
+      "es": {
+        "value": "Cañón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دره عمیق",
+        "romanization": "darreh-ye amigh"
+      },
+      "fi": {
+        "value": "Kanjoni"
+      },
+      "fil": {
+        "value": "Canyon"
+      },
+      "fr": {
+        "value": "Canyon",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cainneon"
+      },
+      "ha": {
+        "value": "Kwarin dutse"
+      },
+      "he": {
+        "value": "קניון",
+        "romanization": "kanyon"
+      },
+      "hi": {
+        "value": "कैनियन",
+        "romanization": "kainiyan"
+      },
+      "hu": {
+        "value": "Kanyon"
+      },
+      "hr": {
+        "value": "Kanjon"
+      },
+      "id": {
+        "value": "Ngarai"
+      },
+      "is": {
+        "value": "Gljúfur"
+      },
+      "it": {
+        "value": "Canyon",
+        "article": "il"
+      },
+      "ja": {
+        "value": "峡谷",
+        "hiragana": "きょうこく",
+        "katakana": "キョウコク",
+        "kanji": "峡谷",
+        "romanization": "kyōkoku"
+      },
+      "ko": {
+        "value": "협곡",
+        "romanization": "hyeopgok"
+      },
+      "lt": {
+        "value": "Kanjonas"
+      },
+      "lv": {
+        "value": "Kanjons"
+      },
+      "mn": {
+        "value": "Хавцал",
+        "romanization": "Khavtsal"
+      },
+      "ms": {
+        "value": "Jurang"
+      },
+      "nb": {
+        "value": "Canyon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Canyon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kanion"
+      },
+      "pt-BR": {
+        "value": "Cânion",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Desfiladeiro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Canion"
+      },
+      "ru": {
+        "value": "Каньон",
+        "romanization": "Kanon"
+      },
+      "sk": {
+        "value": "Kaňon"
+      },
+      "sl": {
+        "value": "Kanjon"
+      },
+      "sq": {
+        "value": "Kanion"
+      },
+      "sv": {
+        "value": "Canyon",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Korongo"
+      },
+      "th": {
+        "value": "หุบเขาลึก",
+        "romanization": "hup khao luek"
+      },
+      "tr": {
+        "value": "Kanyon"
+      },
+      "uk": {
+        "value": "Каньйон",
+        "romanization": "Kanyon"
+      },
+      "ur": {
+        "value": "کینیون",
+        "romanization": "kainiyan"
+      },
+      "uz": {
+        "value": "Kanyon"
+      },
+      "vi": {
+        "value": "Hẻm núi"
+      },
+      "zh": {
+        "value": "峡谷",
+        "romanization": "xiágǔ"
+      }
+    },
+    "glacier": {
+      "with_image": true,
+      "ar": {
+        "value": "نهر جليدي",
+        "romanization": "nahr jalidi"
+      },
+      "az": {
+        "value": "Buzlaq"
+      },
+      "be": {
+        "value": "Леднік"
+      },
+      "bg": {
+        "value": "Ледник",
+        "romanization": "Lednik"
+      },
+      "bn": {
+        "value": "হিমবাহ",
+        "romanization": "himbaho"
+      },
+      "ca": {
+        "value": "Glacera",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Ledovec"
+      },
+      "da": {
+        "value": "Gletsjer",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gletscher",
+        "article": "der"
+      },
+      "el": {
+        "value": "Παγετώνας",
+        "article": "ο",
+        "romanization": "Pagetonas"
+      },
+      "en": {
+        "value": "Glacier"
+      },
+      "es": {
+        "value": "Glaciar",
+        "article": "el"
+      },
+      "fa": {
+        "value": "یخچال طبیعی",
+        "romanization": "yakhchal-e tabi'i"
+      },
+      "fi": {
+        "value": "Jäätikkö"
+      },
+      "fil": {
+        "value": "Glasyar"
+      },
+      "fr": {
+        "value": "Glacier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Oighearshruth"
+      },
+      "ha": {
+        "value": "Dutsen ƙanƙara"
+      },
+      "he": {
+        "value": "קרחון",
+        "romanization": "karkhon"
+      },
+      "hi": {
+        "value": "हिमनद",
+        "romanization": "himnad"
+      },
+      "hu": {
+        "value": "Gleccser"
+      },
+      "hr": {
+        "value": "Ledenjak"
+      },
+      "id": {
+        "value": "Gletser"
+      },
+      "is": {
+        "value": "Jökull"
+      },
+      "it": {
+        "value": "Ghiacciaio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "氷河",
+        "hiragana": "ひょうが",
+        "katakana": "ヒョウガ",
+        "kanji": "氷河",
+        "romanization": "hyōga"
+      },
+      "ko": {
+        "value": "빙하",
+        "romanization": "bingha"
+      },
+      "lt": {
+        "value": "Ledynas"
+      },
+      "lv": {
+        "value": "Ledājs"
+      },
+      "mn": {
+        "value": "Мөсөн гол",
+        "romanization": "Mösön gol"
+      },
+      "ms": {
+        "value": "Glasier"
+      },
+      "nb": {
+        "value": "Bre",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Gletsjer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lodowiec"
+      },
+      "pt-BR": {
+        "value": "Geleira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Glaciar",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ghețar"
+      },
+      "ru": {
+        "value": "Ледник",
+        "romanization": "Lednik"
+      },
+      "sk": {
+        "value": "Ľadovec"
+      },
+      "sl": {
+        "value": "Ledenik"
+      },
+      "sq": {
+        "value": "Akullnajë"
+      },
+      "sv": {
+        "value": "Glaciär",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Barafu ya mlima"
+      },
+      "th": {
+        "value": "ธารน้ำแข็ง",
+        "romanization": "than nam khaeng"
+      },
+      "tr": {
+        "value": "Buzul"
+      },
+      "uk": {
+        "value": "Льодовик",
+        "romanization": "Lodovyk"
+      },
+      "ur": {
+        "value": "گلیشیئر",
+        "romanization": "gleshiyar"
+      },
+      "uz": {
+        "value": "Muzlik"
+      },
+      "vi": {
+        "value": "Sông băng"
+      },
+      "zh": {
+        "value": "冰川",
+        "romanization": "bīngchuān"
+      }
+    },
+    "dune": {
+      "ar": {
+        "value": "كثيب",
+        "romanization": "kathib"
+      },
+      "az": {
+        "value": "Qum təpəsi"
+      },
+      "be": {
+        "value": "Дзюна"
+      },
+      "bg": {
+        "value": "Дюна",
+        "romanization": "Dyuna"
+      },
+      "bn": {
+        "value": "বালিয়াড়ি",
+        "romanization": "baliyaṛi"
+      },
+      "ca": {
+        "value": "Duna",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Duna"
+      },
+      "da": {
+        "value": "Klit",
+        "article": "en"
+      },
+      "de": {
+        "value": "Düne",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αμμόλοφος",
+        "article": "ο",
+        "romanization": "Ammolofos"
+      },
+      "en": {
+        "value": "Dune"
+      },
+      "es": {
+        "value": "Duna",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تپه شنی",
+        "romanization": "tappeh-ye sheni"
+      },
+      "fi": {
+        "value": "Dyyni"
+      },
+      "fil": {
+        "value": "Bunton ng buhangin"
+      },
+      "fr": {
+        "value": "Dune",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Dumhach"
+      },
+      "ha": {
+        "value": "Tudu mai yashi"
+      },
+      "he": {
+        "value": "דיונה",
+        "romanization": "diyuna"
+      },
+      "hi": {
+        "value": "टिब्बा",
+        "romanization": "ṭibbā"
+      },
+      "hu": {
+        "value": "Dűne"
+      },
+      "hr": {
+        "value": "Dina"
+      },
+      "id": {
+        "value": "Bukit pasir"
+      },
+      "is": {
+        "value": "Sandhóll"
+      },
+      "it": {
+        "value": "Duna",
+        "article": "la"
+      },
+      "ja": {
+        "value": "砂丘",
+        "hiragana": "さきゅう",
+        "katakana": "サキュウ",
+        "kanji": "砂丘",
+        "romanization": "sakyū"
+      },
+      "ko": {
+        "value": "모래언덕",
+        "romanization": "moraeeondeok"
+      },
+      "lt": {
+        "value": "Kopa"
+      },
+      "lv": {
+        "value": "Kāpa"
+      },
+      "mn": {
+        "value": "Манхан",
+        "romanization": "Mankhan"
+      },
+      "ms": {
+        "value": "Bukit pasir"
+      },
+      "nb": {
+        "value": "Sanddyne",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Duin",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Wydma"
+      },
+      "pt-BR": {
+        "value": "Duna",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Duna",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Dună"
+      },
+      "ru": {
+        "value": "Дюна",
+        "romanization": "Dyuna"
+      },
+      "sk": {
+        "value": "Duna"
+      },
+      "sl": {
+        "value": "Sipina"
+      },
+      "sq": {
+        "value": "Dunë"
+      },
+      "sv": {
+        "value": "Sanddyn",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tuta la mchanga"
+      },
+      "th": {
+        "value": "เนินทราย",
+        "romanization": "noen sai"
+      },
+      "tr": {
+        "value": "Kumul"
+      },
+      "uk": {
+        "value": "Дюна",
+        "romanization": "Dyuna"
+      },
+      "ur": {
+        "value": "ٹیلا",
+        "romanization": "ṭīlā"
+      },
+      "uz": {
+        "value": "Qumtepa"
+      },
+      "vi": {
+        "value": "Đụn cát"
+      },
+      "zh": {
+        "value": "沙丘",
+        "romanization": "shāqiū"
+      }
+    },
+    "oasis": {
+      "with_image": true,
+      "ar": {
+        "value": "واحة",
+        "romanization": "waha"
+      },
+      "az": {
+        "value": "Vaha"
+      },
+      "be": {
+        "value": "Аазіс"
+      },
+      "bg": {
+        "value": "Оазис",
+        "romanization": "Oazis"
+      },
+      "bn": {
+        "value": "মরুদ্যান",
+        "romanization": "moruddan"
+      },
+      "ca": {
+        "value": "Oasi",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Oáza"
+      },
+      "da": {
+        "value": "Oase",
+        "article": "en"
+      },
+      "de": {
+        "value": "Oase",
+        "article": "die"
+      },
+      "el": {
+        "value": "Όαση",
+        "article": "η",
+        "romanization": "Oasi"
+      },
+      "en": {
+        "value": "Oasis"
+      },
+      "es": {
+        "value": "Oasis",
+        "article": "el"
+      },
+      "fa": {
+        "value": "واحه",
+        "romanization": "vaheh"
+      },
+      "fi": {
+        "value": "Oaasi"
+      },
+      "fil": {
+        "value": "Oasis"
+      },
+      "fr": {
+        "value": "Oasis",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ósais"
+      },
+      "ha": {
+        "value": "Rumfar hamada"
+      },
+      "he": {
+        "value": "נווה מדבר",
+        "romanization": "neve midbar"
+      },
+      "hi": {
+        "value": "ओएसिस",
+        "romanization": "oesis"
+      },
+      "hu": {
+        "value": "Oázis"
+      },
+      "hr": {
+        "value": "Oaza"
+      },
+      "id": {
+        "value": "Oasis"
+      },
+      "is": {
+        "value": "Vin"
+      },
+      "it": {
+        "value": "Oasi",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "オアシス",
+        "hiragana": "おあしす",
+        "katakana": "オアシス",
+        "romanization": "oashisu"
+      },
+      "ko": {
+        "value": "오아시스",
+        "romanization": "oasiseu"
+      },
+      "lt": {
+        "value": "Oazė"
+      },
+      "lv": {
+        "value": "Oāze"
+      },
+      "mn": {
+        "value": "Баянбүрд",
+        "romanization": "Bayanbürd"
+      },
+      "ms": {
+        "value": "Oasis"
+      },
+      "nb": {
+        "value": "Oase",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Oase",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Oaza"
+      },
+      "pt-BR": {
+        "value": "Oásis",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Oásis",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Oază"
+      },
+      "ru": {
+        "value": "Оазис",
+        "romanization": "Oazis"
+      },
+      "sk": {
+        "value": "Oáza"
+      },
+      "sl": {
+        "value": "Oaza"
+      },
+      "sq": {
+        "value": "Oaz"
+      },
+      "sv": {
+        "value": "Oas",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Oasisi"
+      },
+      "th": {
+        "value": "โอเอซิส",
+        "romanization": "oesit"
+      },
+      "tr": {
+        "value": "Vaha"
+      },
+      "uk": {
+        "value": "Оазис",
+        "romanization": "Oazys"
+      },
+      "ur": {
+        "value": "واحہ",
+        "romanization": "wāha"
+      },
+      "uz": {
+        "value": "Voha"
+      },
+      "vi": {
+        "value": "Ốc đảo"
+      },
+      "zh": {
+        "value": "绿洲",
+        "romanization": "lǜzhōu"
+      }
+    },
+    "peninsula": {
+      "ar": {
+        "value": "شبه جزيرة",
+        "romanization": "shibh jazira"
+      },
+      "az": {
+        "value": "Yarımada"
+      },
+      "be": {
+        "value": "Паўвостраў"
+      },
+      "bg": {
+        "value": "Полуостров",
+        "romanization": "Poluostrov"
+      },
+      "bn": {
+        "value": "উপদ্বীপ",
+        "romanization": "upodbip"
+      },
+      "ca": {
+        "value": "Península",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Poloostrov"
+      },
+      "da": {
+        "value": "Halvø",
+        "article": "en"
+      },
+      "de": {
+        "value": "Halbinsel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Χερσόνησος",
+        "article": "η",
+        "romanization": "Chersonisos"
+      },
+      "en": {
+        "value": "Peninsula"
+      },
+      "es": {
+        "value": "Península",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شبه‌جزیره",
+        "romanization": "shebh-e jazireh"
+      },
+      "fi": {
+        "value": "Niemimaa"
+      },
+      "fil": {
+        "value": "Tangway"
+      },
+      "fr": {
+        "value": "Péninsule",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Leithinis"
+      },
+      "ha": {
+        "value": "Ɗan tsibiri"
+      },
+      "he": {
+        "value": "חצי אי",
+        "romanization": "khatsi i"
+      },
+      "hi": {
+        "value": "प्रायद्वीप",
+        "romanization": "prāyadvīp"
+      },
+      "hu": {
+        "value": "Félsziget"
+      },
+      "hr": {
+        "value": "Poluotok"
+      },
+      "id": {
+        "value": "Semenanjung"
+      },
+      "is": {
+        "value": "Skagi"
+      },
+      "it": {
+        "value": "Penisola",
+        "article": "la"
+      },
+      "ja": {
+        "value": "半島",
+        "hiragana": "はんとう",
+        "katakana": "ハントウ",
+        "kanji": "半島",
+        "romanization": "hantō"
+      },
+      "ko": {
+        "value": "반도",
+        "romanization": "bando"
+      },
+      "lt": {
+        "value": "Pusiasalis"
+      },
+      "lv": {
+        "value": "Pussala"
+      },
+      "mn": {
+        "value": "Хойг",
+        "romanization": "Khoyg"
+      },
+      "ms": {
+        "value": "Semenanjung"
+      },
+      "nb": {
+        "value": "Halvøy",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Schiereiland",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Półwysep"
+      },
+      "pt-BR": {
+        "value": "Península",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Península",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Peninsulă"
+      },
+      "ru": {
+        "value": "Полуостров",
+        "romanization": "Poluostrov"
+      },
+      "sk": {
+        "value": "Polostrov"
+      },
+      "sl": {
+        "value": "Polotok"
+      },
+      "sq": {
+        "value": "Gadishull"
+      },
+      "sv": {
+        "value": "Halvö",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Rasi"
+      },
+      "th": {
+        "value": "คาบสมุทร",
+        "romanization": "khap samut"
+      },
+      "tr": {
+        "value": "Yarımada"
+      },
+      "uk": {
+        "value": "Півострів",
+        "romanization": "Pivostriv"
+      },
+      "ur": {
+        "value": "جزیرہ نما",
+        "romanization": "jazīra numā"
+      },
+      "uz": {
+        "value": "Yarim orol"
+      },
+      "vi": {
+        "value": "Bán đảo"
+      },
+      "zh": {
+        "value": "半岛",
+        "romanization": "bàndǎo"
+      }
+    },
+    "archipelago": {
+      "ar": {
+        "value": "أرخبيل",
+        "romanization": "arkhabil"
+      },
+      "az": {
+        "value": "Arxipelaq"
+      },
+      "be": {
+        "value": "Архіпелаг"
+      },
+      "bg": {
+        "value": "Архипелаг",
+        "romanization": "Arhipelag"
+      },
+      "bn": {
+        "value": "দ্বীপপুঞ্জ",
+        "romanization": "dbippunjo"
+      },
+      "ca": {
+        "value": "Arxipèlag",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Souostroví"
+      },
+      "da": {
+        "value": "Øgruppe",
+        "article": "en"
+      },
+      "de": {
+        "value": "Archipel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αρχιπέλαγος",
+        "article": "το",
+        "romanization": "Archipelagos"
+      },
+      "en": {
+        "value": "Archipelago"
+      },
+      "es": {
+        "value": "Archipiélago",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مجمع‌الجزایر",
+        "romanization": "majma'-ol-jazayer"
+      },
+      "fi": {
+        "value": "Saaristo"
+      },
+      "fil": {
+        "value": "Kapuluan"
+      },
+      "fr": {
+        "value": "Archipel",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Oileánra"
+      },
+      "ha": {
+        "value": "Jerin tsibirai"
+      },
+      "he": {
+        "value": "ארכיפלג",
+        "romanization": "arkhipelag"
+      },
+      "hi": {
+        "value": "द्वीपसमूह",
+        "romanization": "dvīpsamūh"
+      },
+      "hu": {
+        "value": "Szigetcsoport"
+      },
+      "hr": {
+        "value": "Arhipelag"
+      },
+      "id": {
+        "value": "Kepulauan"
+      },
+      "is": {
+        "value": "Eyjaklasi"
+      },
+      "it": {
+        "value": "Arcipelago",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "群島",
+        "hiragana": "ぐんとう",
+        "katakana": "グントウ",
+        "kanji": "群島",
+        "romanization": "guntō"
+      },
+      "ko": {
+        "value": "군도",
+        "romanization": "gundo"
+      },
+      "lt": {
+        "value": "Salynas"
+      },
+      "lv": {
+        "value": "Arhipelāgs"
+      },
+      "mn": {
+        "value": "Олтрог",
+        "romanization": "Oltrog"
+      },
+      "ms": {
+        "value": "Kepulauan"
+      },
+      "nb": {
+        "value": "Øygruppe",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Archipel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Archipelag"
+      },
+      "pt-BR": {
+        "value": "Arquipélago",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Arquipélago",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Arhipelag"
+      },
+      "ru": {
+        "value": "Архипелаг",
+        "romanization": "Arkhipelag"
+      },
+      "sk": {
+        "value": "Súostrovie"
+      },
+      "sl": {
+        "value": "Arhipelag"
+      },
+      "sq": {
+        "value": "Arkipelag"
+      },
+      "sv": {
+        "value": "Skärgård",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Funguvisiwa"
+      },
+      "th": {
+        "value": "หมู่เกาะ",
+        "romanization": "mu ko"
+      },
+      "tr": {
+        "value": "Takımada"
+      },
+      "uk": {
+        "value": "Архіпелаг",
+        "romanization": "Arkhipelah"
+      },
+      "ur": {
+        "value": "مجمع الجزائر",
+        "romanization": "majma-ul-jazāir"
+      },
+      "uz": {
+        "value": "Arxipelag"
+      },
+      "vi": {
+        "value": "Quần đảo"
+      },
+      "zh": {
+        "value": "群岛",
+        "romanization": "qúndǎo"
+      }
+    }
+  }
+}

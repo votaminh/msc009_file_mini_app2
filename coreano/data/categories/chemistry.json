@@ -1,0 +1,1822 @@
+{
+  "default": {
+    "atom": {
+      "ar": {
+        "value": "ذرة",
+        "romanization": "dharra"
+      },
+      "az": {
+        "value": "Atom"
+      },
+      "be": {
+        "value": "Атам"
+      },
+      "bg": {
+        "value": "Атом",
+        "romanization": "Atom"
+      },
+      "bn": {
+        "value": "পরমাণু",
+        "romanization": "pormanu"
+      },
+      "ca": {
+        "value": "Àtom",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Atom"
+      },
+      "da": {
+        "value": "Atom",
+        "article": "et"
+      },
+      "de": {
+        "value": "Atom",
+        "article": "das"
+      },
+      "el": {
+        "value": "Άτομο",
+        "article": "το",
+        "romanization": "Atomo"
+      },
+      "en": {
+        "value": "Atom"
+      },
+      "es": {
+        "value": "Átomo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اتم",
+        "romanization": "atom"
+      },
+      "fi": {
+        "value": "Atomi"
+      },
+      "fil": {
+        "value": "Atomo"
+      },
+      "fr": {
+        "value": "Atome",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Adamh"
+      },
+      "ha": {
+        "value": "Zarra"
+      },
+      "he": {
+        "value": "אטום",
+        "romanization": "atom"
+      },
+      "hi": {
+        "value": "परमाणु",
+        "romanization": "parmāṇu"
+      },
+      "hu": {
+        "value": "Atom"
+      },
+      "hr": {
+        "value": "Atom"
+      },
+      "id": {
+        "value": "Atom"
+      },
+      "is": {
+        "value": "Frumeind"
+      },
+      "it": {
+        "value": "Atomo",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "原子",
+        "hiragana": "げんし",
+        "katakana": "ゲンシ",
+        "kanji": "原子",
+        "romanization": "genshi"
+      },
+      "ko": {
+        "value": "원자",
+        "romanization": "wonja"
+      },
+      "lt": {
+        "value": "Atomas"
+      },
+      "lv": {
+        "value": "Atoms"
+      },
+      "mn": {
+        "value": "Атом",
+        "romanization": "Atom"
+      },
+      "ms": {
+        "value": "Atom"
+      },
+      "nb": {
+        "value": "Atom",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Atoom",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Atom"
+      },
+      "pt-BR": {
+        "value": "Átomo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Átomo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Atom"
+      },
+      "ru": {
+        "value": "Атом",
+        "romanization": "Atom"
+      },
+      "sk": {
+        "value": "Atóm"
+      },
+      "sl": {
+        "value": "Atom"
+      },
+      "sq": {
+        "value": "Atom"
+      },
+      "sv": {
+        "value": "Atom",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Atomi"
+      },
+      "th": {
+        "value": "อะตอม",
+        "romanization": "atom"
+      },
+      "tr": {
+        "value": "Atom"
+      },
+      "uk": {
+        "value": "Атом",
+        "romanization": "Atom"
+      },
+      "ur": {
+        "value": "ایٹم",
+        "romanization": "eṭam"
+      },
+      "uz": {
+        "value": "Atom"
+      },
+      "vi": {
+        "value": "Nguyên tử"
+      },
+      "zh": {
+        "value": "原子",
+        "romanization": "yuánzǐ"
+      }
+    },
+    "molecule": {
+      "with_image": true,
+      "ar": {
+        "value": "جزيء",
+        "romanization": "juzay'"
+      },
+      "az": {
+        "value": "Molekul"
+      },
+      "be": {
+        "value": "Малекула"
+      },
+      "bg": {
+        "value": "Молекула",
+        "romanization": "Molekula"
+      },
+      "bn": {
+        "value": "অণু",
+        "romanization": "onu"
+      },
+      "ca": {
+        "value": "Molècula",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Molekula"
+      },
+      "da": {
+        "value": "Molekyle",
+        "article": "et"
+      },
+      "de": {
+        "value": "Molekül",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μόριο",
+        "article": "το",
+        "romanization": "Morio"
+      },
+      "en": {
+        "value": "Molecule"
+      },
+      "es": {
+        "value": "Molécula",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مولکول",
+        "romanization": "molekul"
+      },
+      "fi": {
+        "value": "Molekyyli"
+      },
+      "fil": {
+        "value": "Molekula"
+      },
+      "fr": {
+        "value": "Molécule",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Móilín"
+      },
+      "ha": {
+        "value": "Ƙwayar zarra"
+      },
+      "he": {
+        "value": "מולקולה",
+        "romanization": "molekula"
+      },
+      "hi": {
+        "value": "अणु",
+        "romanization": "aṇu"
+      },
+      "hu": {
+        "value": "Molekula"
+      },
+      "hr": {
+        "value": "Molekula"
+      },
+      "id": {
+        "value": "Molekul"
+      },
+      "is": {
+        "value": "Sameind"
+      },
+      "it": {
+        "value": "Molecola",
+        "article": "la"
+      },
+      "ja": {
+        "value": "分子",
+        "hiragana": "ぶんし",
+        "katakana": "ブンシ",
+        "kanji": "分子",
+        "romanization": "bunshi"
+      },
+      "ko": {
+        "value": "분자",
+        "romanization": "bunja"
+      },
+      "lt": {
+        "value": "Molekulė"
+      },
+      "lv": {
+        "value": "Molekula"
+      },
+      "mn": {
+        "value": "Молекул",
+        "romanization": "Molekul"
+      },
+      "ms": {
+        "value": "Molekul"
+      },
+      "nb": {
+        "value": "Molekyl",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Molecuul",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Cząsteczka"
+      },
+      "pt-BR": {
+        "value": "Molécula",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Molécula",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Moleculă"
+      },
+      "ru": {
+        "value": "Молекула",
+        "romanization": "Molekula"
+      },
+      "sk": {
+        "value": "Molekula"
+      },
+      "sl": {
+        "value": "Molekula"
+      },
+      "sq": {
+        "value": "Molekulë"
+      },
+      "sv": {
+        "value": "Molekyl",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Molekuli"
+      },
+      "th": {
+        "value": "โมเลกุล",
+        "romanization": "molekun"
+      },
+      "tr": {
+        "value": "Molekül"
+      },
+      "uk": {
+        "value": "Молекула",
+        "romanization": "Molekula"
+      },
+      "ur": {
+        "value": "مالیکیول",
+        "romanization": "mālīkyūl"
+      },
+      "uz": {
+        "value": "Molekula"
+      },
+      "vi": {
+        "value": "Phân tử"
+      },
+      "zh": {
+        "value": "分子",
+        "romanization": "fēnzǐ"
+      }
+    },
+    "element": {
+      "ar": {
+        "value": "عنصر",
+        "romanization": "unsur"
+      },
+      "az": {
+        "value": "Element"
+      },
+      "be": {
+        "value": "Элемент"
+      },
+      "bg": {
+        "value": "Елемент",
+        "romanization": "Element"
+      },
+      "bn": {
+        "value": "মৌল",
+        "romanization": "moul"
+      },
+      "ca": {
+        "value": "Element",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Prvek"
+      },
+      "da": {
+        "value": "Grundstof",
+        "article": "et"
+      },
+      "de": {
+        "value": "Element",
+        "article": "das"
+      },
+      "el": {
+        "value": "Στοιχείο",
+        "article": "το",
+        "romanization": "Stoicheio"
+      },
+      "en": {
+        "value": "Element"
+      },
+      "es": {
+        "value": "Elemento",
+        "article": "el"
+      },
+      "fa": {
+        "value": "عنصر",
+        "romanization": "onsor"
+      },
+      "fi": {
+        "value": "Alkuaine"
+      },
+      "fil": {
+        "value": "Elemento"
+      },
+      "fr": {
+        "value": "Élément",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Dúil"
+      },
+      "ha": {
+        "value": "Sinadari"
+      },
+      "he": {
+        "value": "יסוד",
+        "romanization": "yesod"
+      },
+      "hi": {
+        "value": "तत्व",
+        "romanization": "tatva"
+      },
+      "hu": {
+        "value": "Elem"
+      },
+      "hr": {
+        "value": "Element"
+      },
+      "id": {
+        "value": "Unsur"
+      },
+      "is": {
+        "value": "Frumefni"
+      },
+      "it": {
+        "value": "Elemento",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "元素",
+        "hiragana": "げんそ",
+        "katakana": "ゲンソ",
+        "kanji": "元素",
+        "romanization": "genso"
+      },
+      "ko": {
+        "value": "원소",
+        "romanization": "wonso"
+      },
+      "lt": {
+        "value": "Elementas"
+      },
+      "lv": {
+        "value": "Elements"
+      },
+      "mn": {
+        "value": "Элемент",
+        "romanization": "Element"
+      },
+      "ms": {
+        "value": "Unsur"
+      },
+      "nb": {
+        "value": "Element",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Element",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Pierwiastek"
+      },
+      "pt-BR": {
+        "value": "Elemento",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Elemento",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Element"
+      },
+      "ru": {
+        "value": "Элемент",
+        "romanization": "Element"
+      },
+      "sk": {
+        "value": "Prvok"
+      },
+      "sl": {
+        "value": "Element"
+      },
+      "sq": {
+        "value": "Element"
+      },
+      "sv": {
+        "value": "Grundämne",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Elementi"
+      },
+      "th": {
+        "value": "ธาตุ",
+        "romanization": "that"
+      },
+      "tr": {
+        "value": "Element"
+      },
+      "uk": {
+        "value": "Елемент",
+        "romanization": "Element"
+      },
+      "ur": {
+        "value": "عنصر",
+        "romanization": "unsur"
+      },
+      "uz": {
+        "value": "Element"
+      },
+      "vi": {
+        "value": "Nguyên tố"
+      },
+      "zh": {
+        "value": "元素",
+        "romanization": "yuánsù"
+      }
+    },
+    "solid": {
+      "with_image": true,
+      "ar": {
+        "value": "صلب",
+        "romanization": "sulb"
+      },
+      "az": {
+        "value": "Bərk maddə"
+      },
+      "be": {
+        "value": "Цвёрдае цела"
+      },
+      "bg": {
+        "value": "Твърдо вещество",
+        "romanization": "Tvardo veshtestvo"
+      },
+      "bn": {
+        "value": "কঠিন",
+        "romanization": "koṭhin"
+      },
+      "ca": {
+        "value": "Sòlid",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Pevná látka"
+      },
+      "da": {
+        "value": "Fast stof",
+        "article": "et"
+      },
+      "de": {
+        "value": "Feststoff",
+        "article": "der"
+      },
+      "el": {
+        "value": "Στερεό",
+        "article": "το",
+        "romanization": "Stereo"
+      },
+      "en": {
+        "value": "Solid"
+      },
+      "es": {
+        "value": "Sólido",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جامد",
+        "romanization": "jamed"
+      },
+      "fi": {
+        "value": "Kiinteä aine"
+      },
+      "fil": {
+        "value": "Solido"
+      },
+      "fr": {
+        "value": "Solide",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Soladach"
+      },
+      "ha": {
+        "value": "Abu mai tauri"
+      },
+      "he": {
+        "value": "מוצק",
+        "romanization": "mutsak"
+      },
+      "hi": {
+        "value": "ठोस",
+        "romanization": "ṭhos"
+      },
+      "hu": {
+        "value": "Szilárd"
+      },
+      "hr": {
+        "value": "Krutina"
+      },
+      "id": {
+        "value": "Padat"
+      },
+      "is": {
+        "value": "Fast efni"
+      },
+      "it": {
+        "value": "Solido",
+        "article": "il"
+      },
+      "ja": {
+        "value": "固体",
+        "hiragana": "こたい",
+        "katakana": "コタイ",
+        "kanji": "固体",
+        "romanization": "kotai"
+      },
+      "ko": {
+        "value": "고체",
+        "romanization": "goche"
+      },
+      "lt": {
+        "value": "Kietoji medžiaga"
+      },
+      "lv": {
+        "value": "Cietviela"
+      },
+      "mn": {
+        "value": "Хатуу",
+        "romanization": "Khatuu"
+      },
+      "ms": {
+        "value": "Pepejal"
+      },
+      "nb": {
+        "value": "Fast stoff",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Vaste stof",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ciało stałe"
+      },
+      "pt-BR": {
+        "value": "Sólido",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Sólido",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Solid"
+      },
+      "ru": {
+        "value": "Твёрдое тело",
+        "romanization": "Tvërdoye telo"
+      },
+      "sk": {
+        "value": "Pevná látka"
+      },
+      "sl": {
+        "value": "Trdna snov"
+      },
+      "sq": {
+        "value": "I ngurtë"
+      },
+      "sv": {
+        "value": "Fast form"
+      },
+      "sw": {
+        "value": "Mango"
+      },
+      "th": {
+        "value": "ของแข็ง",
+        "romanization": "khong khaeng"
+      },
+      "tr": {
+        "value": "Katı"
+      },
+      "uk": {
+        "value": "Тверде тіло",
+        "romanization": "Tverde tilo"
+      },
+      "ur": {
+        "value": "ٹھوس",
+        "romanization": "ṭhos"
+      },
+      "uz": {
+        "value": "Qattiq jism"
+      },
+      "vi": {
+        "value": "Chất rắn"
+      },
+      "zh": {
+        "value": "固体",
+        "romanization": "gùtǐ"
+      }
+    },
+    "liquid": {
+      "with_image": true,
+      "ar": {
+        "value": "سائل",
+        "romanization": "sa'il"
+      },
+      "az": {
+        "value": "Maye"
+      },
+      "be": {
+        "value": "Вадкасць"
+      },
+      "bg": {
+        "value": "Течност",
+        "romanization": "Technost"
+      },
+      "bn": {
+        "value": "তরল",
+        "romanization": "torol"
+      },
+      "ca": {
+        "value": "Líquid",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kapalina"
+      },
+      "da": {
+        "value": "Væske",
+        "article": "en"
+      },
+      "de": {
+        "value": "Flüssigkeit",
+        "article": "die"
+      },
+      "el": {
+        "value": "Υγρό",
+        "article": "το",
+        "romanization": "Ygro"
+      },
+      "en": {
+        "value": "Liquid"
+      },
+      "es": {
+        "value": "Líquido",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مایع",
+        "romanization": "maye'"
+      },
+      "fi": {
+        "value": "Neste"
+      },
+      "fil": {
+        "value": "Likido"
+      },
+      "fr": {
+        "value": "Liquide",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Leacht"
+      },
+      "ha": {
+        "value": "Abu mai ruwa"
+      },
+      "he": {
+        "value": "נוזל",
+        "romanization": "nozel"
+      },
+      "hi": {
+        "value": "तरल",
+        "romanization": "taral"
+      },
+      "hu": {
+        "value": "Folyadék"
+      },
+      "hr": {
+        "value": "Tekućina"
+      },
+      "id": {
+        "value": "Cairan"
+      },
+      "is": {
+        "value": "Vökvi"
+      },
+      "it": {
+        "value": "Liquido",
+        "article": "il"
+      },
+      "ja": {
+        "value": "液体",
+        "hiragana": "えきたい",
+        "katakana": "エキタイ",
+        "kanji": "液体",
+        "romanization": "ekitai"
+      },
+      "ko": {
+        "value": "액체",
+        "romanization": "aekche"
+      },
+      "lt": {
+        "value": "Skystis"
+      },
+      "lv": {
+        "value": "Šķidrums"
+      },
+      "mn": {
+        "value": "Шингэн",
+        "romanization": "Shingen"
+      },
+      "ms": {
+        "value": "Cecair"
+      },
+      "nb": {
+        "value": "Væske",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Vloeistof",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ciecz"
+      },
+      "pt-BR": {
+        "value": "Líquido",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Líquido",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Lichid"
+      },
+      "ru": {
+        "value": "Жидкость",
+        "romanization": "Zhidkost"
+      },
+      "sk": {
+        "value": "Kvapalina"
+      },
+      "sl": {
+        "value": "Tekočina"
+      },
+      "sq": {
+        "value": "Lëng"
+      },
+      "sv": {
+        "value": "Vätskeform"
+      },
+      "sw": {
+        "value": "Kioevu"
+      },
+      "th": {
+        "value": "ของเหลว",
+        "romanization": "khong leo"
+      },
+      "tr": {
+        "value": "Sıvı"
+      },
+      "uk": {
+        "value": "Рідина",
+        "romanization": "Ridyna"
+      },
+      "ur": {
+        "value": "مائع",
+        "romanization": "māye"
+      },
+      "uz": {
+        "value": "Suyuqlik"
+      },
+      "vi": {
+        "value": "Chất lỏng"
+      },
+      "zh": {
+        "value": "液体",
+        "romanization": "yètǐ"
+      }
+    },
+    "gas": {
+      "with_image": true,
+      "ar": {
+        "value": "غاز",
+        "romanization": "ghaz"
+      },
+      "az": {
+        "value": "Qaz"
+      },
+      "be": {
+        "value": "Газ"
+      },
+      "bg": {
+        "value": "Газ",
+        "romanization": "Gaz"
+      },
+      "bn": {
+        "value": "গ্যাস",
+        "romanization": "gas"
+      },
+      "ca": {
+        "value": "Gas",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Plyn"
+      },
+      "da": {
+        "value": "Gas",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gas",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αέριο",
+        "article": "το",
+        "romanization": "Aerio"
+      },
+      "en": {
+        "value": "Gas"
+      },
+      "es": {
+        "value": "Gas",
+        "article": "el"
+      },
+      "fa": {
+        "value": "گاز",
+        "romanization": "gaz"
+      },
+      "fi": {
+        "value": "Kaasu"
+      },
+      "fil": {
+        "value": "Gas"
+      },
+      "fr": {
+        "value": "Gaz",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Gás"
+      },
+      "ha": {
+        "value": "Iskar gas"
+      },
+      "he": {
+        "value": "גז",
+        "romanization": "gaz"
+      },
+      "hi": {
+        "value": "गैस",
+        "romanization": "gais"
+      },
+      "hu": {
+        "value": "Gáz"
+      },
+      "hr": {
+        "value": "Plin"
+      },
+      "id": {
+        "value": "Gas"
+      },
+      "is": {
+        "value": "Gas"
+      },
+      "it": {
+        "value": "Gas",
+        "article": "il"
+      },
+      "ja": {
+        "value": "気体",
+        "hiragana": "きたい",
+        "katakana": "キタイ",
+        "kanji": "気体",
+        "romanization": "kitai"
+      },
+      "ko": {
+        "value": "기체",
+        "romanization": "giche"
+      },
+      "lt": {
+        "value": "Dujos"
+      },
+      "lv": {
+        "value": "Gāze"
+      },
+      "mn": {
+        "value": "Хий",
+        "romanization": "Khiy"
+      },
+      "ms": {
+        "value": "Gas"
+      },
+      "nb": {
+        "value": "Gass",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Gas",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Gaz"
+      },
+      "pt-BR": {
+        "value": "Gás",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Gás",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Gaz"
+      },
+      "ru": {
+        "value": "Газ",
+        "romanization": "Gaz"
+      },
+      "sk": {
+        "value": "Plyn"
+      },
+      "sl": {
+        "value": "Plin"
+      },
+      "sq": {
+        "value": "Gaz"
+      },
+      "sv": {
+        "value": "Gasform"
+      },
+      "sw": {
+        "value": "Gesi"
+      },
+      "th": {
+        "value": "ก๊าซ",
+        "romanization": "kat"
+      },
+      "tr": {
+        "value": "Gaz"
+      },
+      "uk": {
+        "value": "Газ",
+        "romanization": "Haz"
+      },
+      "ur": {
+        "value": "گیس",
+        "romanization": "gais"
+      },
+      "uz": {
+        "value": "Gaz"
+      },
+      "vi": {
+        "value": "Khí"
+      },
+      "zh": {
+        "value": "气体",
+        "romanization": "qìtǐ"
+      }
+    },
+    "acid": {
+      "ar": {
+        "value": "حمض",
+        "romanization": "hamd"
+      },
+      "az": {
+        "value": "Turşu"
+      },
+      "be": {
+        "value": "Кіслата"
+      },
+      "bg": {
+        "value": "Киселина",
+        "romanization": "Kiselina"
+      },
+      "bn": {
+        "value": "অ্যাসিড",
+        "romanization": "asiḍ"
+      },
+      "ca": {
+        "value": "Àcid",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Kyselina"
+      },
+      "da": {
+        "value": "Syre",
+        "article": "en"
+      },
+      "de": {
+        "value": "Säure",
+        "article": "die"
+      },
+      "el": {
+        "value": "Οξύ",
+        "article": "το",
+        "romanization": "Oxy"
+      },
+      "en": {
+        "value": "Acid"
+      },
+      "es": {
+        "value": "Ácido",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اسید",
+        "romanization": "asid"
+      },
+      "fi": {
+        "value": "Happo"
+      },
+      "fil": {
+        "value": "Asido"
+      },
+      "fr": {
+        "value": "Acide",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Aigéad"
+      },
+      "ha": {
+        "value": "Asid"
+      },
+      "he": {
+        "value": "חומצה",
+        "romanization": "khumtsa"
+      },
+      "hi": {
+        "value": "अम्ल",
+        "romanization": "amla"
+      },
+      "hu": {
+        "value": "Sav"
+      },
+      "hr": {
+        "value": "Kiselina"
+      },
+      "id": {
+        "value": "Asam"
+      },
+      "is": {
+        "value": "Sýra"
+      },
+      "it": {
+        "value": "Acido",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "酸",
+        "hiragana": "さん",
+        "katakana": "サン",
+        "kanji": "酸",
+        "romanization": "san"
+      },
+      "ko": {
+        "value": "산",
+        "romanization": "san"
+      },
+      "lt": {
+        "value": "Rūgštis"
+      },
+      "lv": {
+        "value": "Skābe"
+      },
+      "mn": {
+        "value": "Хүчил",
+        "romanization": "Khüchil"
+      },
+      "ms": {
+        "value": "Asid"
+      },
+      "nb": {
+        "value": "Syre",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Zuur",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kwas"
+      },
+      "pt-BR": {
+        "value": "Ácido",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ácido",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Acid"
+      },
+      "ru": {
+        "value": "Кислота",
+        "romanization": "Kislota"
+      },
+      "sk": {
+        "value": "Kyselina"
+      },
+      "sl": {
+        "value": "Kislina"
+      },
+      "sq": {
+        "value": "Acid"
+      },
+      "sv": {
+        "value": "Syra",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Asidi"
+      },
+      "th": {
+        "value": "กรด",
+        "romanization": "krot"
+      },
+      "tr": {
+        "value": "Asit"
+      },
+      "uk": {
+        "value": "Кислота",
+        "romanization": "Kyslota"
+      },
+      "ur": {
+        "value": "تیزاب",
+        "romanization": "tezāb"
+      },
+      "uz": {
+        "value": "Kislota"
+      },
+      "vi": {
+        "value": "Axit"
+      },
+      "zh": {
+        "value": "酸",
+        "romanization": "suān"
+      }
+    },
+    "base": {
+      "ar": {
+        "value": "قاعدة",
+        "romanization": "qa'ida"
+      },
+      "az": {
+        "value": "Əsas"
+      },
+      "be": {
+        "value": "Аснова"
+      },
+      "bg": {
+        "value": "Основа",
+        "romanization": "Osnova"
+      },
+      "bn": {
+        "value": "ক্ষারক",
+        "romanization": "kharok"
+      },
+      "ca": {
+        "value": "Base",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Zásada"
+      },
+      "da": {
+        "value": "Base",
+        "article": "en"
+      },
+      "de": {
+        "value": "Base",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βάση",
+        "article": "η",
+        "romanization": "Vasi"
+      },
+      "en": {
+        "value": "Base"
+      },
+      "es": {
+        "value": "Base",
+        "article": "la"
+      },
+      "fa": {
+        "value": "باز",
+        "romanization": "baz"
+      },
+      "fi": {
+        "value": "Emäs"
+      },
+      "fil": {
+        "value": "Base"
+      },
+      "fr": {
+        "value": "Base",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Bun"
+      },
+      "ha": {
+        "value": "Sinadarin alkali"
+      },
+      "he": {
+        "value": "בסיס",
+        "romanization": "basis"
+      },
+      "hi": {
+        "value": "क्षारक",
+        "romanization": "kshārak"
+      },
+      "hu": {
+        "value": "Bázis"
+      },
+      "hr": {
+        "value": "Baza"
+      },
+      "id": {
+        "value": "Basa"
+      },
+      "is": {
+        "value": "Basi"
+      },
+      "it": {
+        "value": "Base",
+        "article": "la"
+      },
+      "ja": {
+        "value": "塩基",
+        "hiragana": "えんき",
+        "katakana": "エンキ",
+        "kanji": "塩基",
+        "romanization": "enki"
+      },
+      "ko": {
+        "value": "염기",
+        "romanization": "yeomgi"
+      },
+      "lt": {
+        "value": "Bazė"
+      },
+      "lv": {
+        "value": "Bāze"
+      },
+      "mn": {
+        "value": "Суурь",
+        "romanization": "Suuri"
+      },
+      "ms": {
+        "value": "Bes"
+      },
+      "nb": {
+        "value": "Base",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Base",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zasada"
+      },
+      "pt-BR": {
+        "value": "Base",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Base",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bază"
+      },
+      "ru": {
+        "value": "Основание",
+        "romanization": "Osnovaniye"
+      },
+      "sk": {
+        "value": "Zásada"
+      },
+      "sl": {
+        "value": "Baza"
+      },
+      "sq": {
+        "value": "Bazë"
+      },
+      "sv": {
+        "value": "Bas",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Besi"
+      },
+      "th": {
+        "value": "ด่าง",
+        "romanization": "dang"
+      },
+      "tr": {
+        "value": "Baz"
+      },
+      "uk": {
+        "value": "Основа",
+        "romanization": "Osnova"
+      },
+      "ur": {
+        "value": "اساس",
+        "romanization": "asās"
+      },
+      "uz": {
+        "value": "Asos"
+      },
+      "vi": {
+        "value": "Bazơ"
+      },
+      "zh": {
+        "value": "碱",
+        "romanization": "jiǎn"
+      }
+    },
+    "periodic_table": {
+      "ar": {
+        "value": "جدول دوري",
+        "romanization": "jadwal dawri"
+      },
+      "az": {
+        "value": "Dövri cədvəl"
+      },
+      "be": {
+        "value": "Перыядычная табліца"
+      },
+      "bg": {
+        "value": "Периодична таблица",
+        "romanization": "Periodichna tablitsa"
+      },
+      "bn": {
+        "value": "পর্যায় সারণি",
+        "romanization": "porjay saroni"
+      },
+      "ca": {
+        "value": "Taula periòdica",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Periodická tabulka"
+      },
+      "da": {
+        "value": "Det periodiske system"
+      },
+      "de": {
+        "value": "Periodensystem",
+        "article": "das"
+      },
+      "el": {
+        "value": "Περιοδικός πίνακας",
+        "article": "ο",
+        "romanization": "Periodikos pinakas"
+      },
+      "en": {
+        "value": "Periodic table"
+      },
+      "es": {
+        "value": "Tabla periódica",
+        "article": "la"
+      },
+      "fa": {
+        "value": "جدول تناوبی",
+        "romanization": "jadval-e tanavobi"
+      },
+      "fi": {
+        "value": "Jaksollinen järjestelmä"
+      },
+      "fil": {
+        "value": "Talahanayang peryodiko"
+      },
+      "fr": {
+        "value": "Tableau périodique",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tábla tréimhsiúil"
+      },
+      "ha": {
+        "value": "Teburin sinadarai"
+      },
+      "he": {
+        "value": "טבלה מחזורית",
+        "romanization": "tavla makhzorit"
+      },
+      "hi": {
+        "value": "आवर्त सारणी",
+        "romanization": "āvart sārṇī"
+      },
+      "hu": {
+        "value": "Periódusos rendszer"
+      },
+      "hr": {
+        "value": "Periodni sustav elemenata"
+      },
+      "id": {
+        "value": "Tabel periodik"
+      },
+      "is": {
+        "value": "Lotukerfi"
+      },
+      "it": {
+        "value": "Tavola periodica",
+        "article": "la"
+      },
+      "ja": {
+        "value": "周期表",
+        "hiragana": "しゅうきひょう",
+        "katakana": "シュウキヒョウ",
+        "kanji": "周期表",
+        "romanization": "shūkihyō"
+      },
+      "ko": {
+        "value": "주기율표",
+        "romanization": "jugiyulpyo"
+      },
+      "lt": {
+        "value": "Periodinė elementų lentelė"
+      },
+      "lv": {
+        "value": "Periodiskā tabula"
+      },
+      "mn": {
+        "value": "Үелэх систем",
+        "romanization": "Üyelekh sistem"
+      },
+      "ms": {
+        "value": "Jadual berkala"
+      },
+      "nb": {
+        "value": "Periodesystemet"
+      },
+      "nl": {
+        "value": "Periodiek systeem",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Układ okresowy"
+      },
+      "pt-BR": {
+        "value": "Tabela periódica",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Tabela periódica",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Tabel periodic"
+      },
+      "ru": {
+        "value": "Периодическая таблица",
+        "romanization": "Periodicheskaya tablitsa"
+      },
+      "sk": {
+        "value": "Periodická tabuľka"
+      },
+      "sl": {
+        "value": "Periodni sistem"
+      },
+      "sq": {
+        "value": "Tabela periodike"
+      },
+      "sv": {
+        "value": "Periodiska systemet"
+      },
+      "sw": {
+        "value": "Jedwali la elementi"
+      },
+      "th": {
+        "value": "ตารางธาตุ",
+        "romanization": "tarang that"
+      },
+      "tr": {
+        "value": "Periyodik tablo"
+      },
+      "uk": {
+        "value": "Періодична таблиця",
+        "romanization": "Periodychna tablytsya"
+      },
+      "ur": {
+        "value": "دوری جدول",
+        "romanization": "daurī jadwal"
+      },
+      "uz": {
+        "value": "Davriy jadval"
+      },
+      "vi": {
+        "value": "Bảng tuần hoàn"
+      },
+      "zh": {
+        "value": "元素周期表",
+        "romanization": "yuánsù zhōuqībiǎo"
+      }
+    },
+    "chemical_formula": {
+      "ar": {
+        "value": "صيغة كيميائية",
+        "romanization": "sigha kimiya'iya"
+      },
+      "az": {
+        "value": "Kimyəvi düstur"
+      },
+      "be": {
+        "value": "Хімічная формула"
+      },
+      "bg": {
+        "value": "Химическа формула",
+        "romanization": "Himicheska formula"
+      },
+      "bn": {
+        "value": "রাসায়নিক সূত্র",
+        "romanization": "rasayonik sutro"
+      },
+      "ca": {
+        "value": "Fórmula química",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Chemický vzorec"
+      },
+      "da": {
+        "value": "Kemisk formel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Chemische Formel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Χημικός τύπος",
+        "article": "ο",
+        "romanization": "Chimikos typos"
+      },
+      "en": {
+        "value": "Chemical formula"
+      },
+      "es": {
+        "value": "Fórmula química",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فرمول شیمیایی",
+        "romanization": "formul-e shimiyayi"
+      },
+      "fi": {
+        "value": "Kemiallinen kaava"
+      },
+      "fil": {
+        "value": "Pormulang kemikal"
+      },
+      "fr": {
+        "value": "Formule chimique",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Foirmle ceimiceach"
+      },
+      "ha": {
+        "value": "Tsarin sinadarai"
+      },
+      "he": {
+        "value": "נוסחה כימית",
+        "romanization": "nuskha khimit"
+      },
+      "hi": {
+        "value": "रासायनिक सूत्र",
+        "romanization": "rāsāynik sūtra"
+      },
+      "hu": {
+        "value": "Kémiai képlet"
+      },
+      "hr": {
+        "value": "Kemijska formula"
+      },
+      "id": {
+        "value": "Rumus kimia"
+      },
+      "is": {
+        "value": "Efnaformúla"
+      },
+      "it": {
+        "value": "Formula chimica",
+        "article": "la"
+      },
+      "ja": {
+        "value": "化学式",
+        "hiragana": "かがくしき",
+        "katakana": "カガクシキ",
+        "kanji": "化学式",
+        "romanization": "kagakushiki"
+      },
+      "ko": {
+        "value": "화학식",
+        "romanization": "hwahaksik"
+      },
+      "lt": {
+        "value": "Cheminė formulė"
+      },
+      "lv": {
+        "value": "Ķīmiskā formula"
+      },
+      "mn": {
+        "value": "Химийн томьёо",
+        "romanization": "Khimiyn tomiyoo"
+      },
+      "ms": {
+        "value": "Rumus kimia"
+      },
+      "nb": {
+        "value": "Kjemisk formel",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Chemische formule",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wzór chemiczny"
+      },
+      "pt-BR": {
+        "value": "Fórmula química",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Fórmula química",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Formulă chimică"
+      },
+      "ru": {
+        "value": "Химическая формула",
+        "romanization": "Khimicheskaya formula"
+      },
+      "sk": {
+        "value": "Chemický vzorec"
+      },
+      "sl": {
+        "value": "Kemična formula"
+      },
+      "sq": {
+        "value": "Formulë kimike"
+      },
+      "sv": {
+        "value": "Kemisk formel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Fomula ya kemikali"
+      },
+      "th": {
+        "value": "สูตรเคมี",
+        "romanization": "sut khemi"
+      },
+      "tr": {
+        "value": "Kimyasal formül"
+      },
+      "uk": {
+        "value": "Хімічна формула",
+        "romanization": "Khimichna formula"
+      },
+      "ur": {
+        "value": "کیمیائی فارمولہ",
+        "romanization": "kīmiyāī fārmūla"
+      },
+      "uz": {
+        "value": "Kimyoviy formula"
+      },
+      "vi": {
+        "value": "Công thức hóa học"
+      },
+      "zh": {
+        "value": "化学式",
+        "romanization": "huàxuéshì"
+      }
+    }
+  }
+}

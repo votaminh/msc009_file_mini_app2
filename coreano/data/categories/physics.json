@@ -1,0 +1,2178 @@
+{
+  "default": {
+    "acceleration": {
+      "ar": {
+        "value": "تسارع",
+        "romanization": "tasaru'"
+      },
+      "az": {
+        "value": "Təcil"
+      },
+      "be": {
+        "value": "Паскарэнне"
+      },
+      "bg": {
+        "value": "Ускорение",
+        "romanization": "Uskorenie"
+      },
+      "bn": {
+        "value": "ত্বরণ",
+        "romanization": "toron"
+      },
+      "ca": {
+        "value": "Acceleració",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Zrychlení"
+      },
+      "da": {
+        "value": "Acceleration",
+        "article": "en"
+      },
+      "de": {
+        "value": "Beschleunigung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Επιτάχυνση",
+        "article": "η",
+        "romanization": "Epitachynsi"
+      },
+      "en": {
+        "value": "Acceleration"
+      },
+      "es": {
+        "value": "Aceleración",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شتاب",
+        "romanization": "shetab"
+      },
+      "fi": {
+        "value": "Kiihtyvyys"
+      },
+      "fil": {
+        "value": "Akselerasyon"
+      },
+      "fr": {
+        "value": "Accélération",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Luasghéarú"
+      },
+      "ha": {
+        "value": "Ƙaruwar gudu"
+      },
+      "he": {
+        "value": "תאוצה",
+        "romanization": "te'utsa"
+      },
+      "hi": {
+        "value": "त्वरण",
+        "romanization": "tvaraṇ"
+      },
+      "hu": {
+        "value": "Gyorsulás"
+      },
+      "hr": {
+        "value": "Ubrzanje"
+      },
+      "id": {
+        "value": "Percepatan"
+      },
+      "is": {
+        "value": "Hröðun"
+      },
+      "it": {
+        "value": "Accelerazione",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "加速度",
+        "hiragana": "かそくど",
+        "katakana": "カソクド",
+        "kanji": "加速度",
+        "romanization": "kasokudo"
+      },
+      "ko": {
+        "value": "가속도",
+        "romanization": "gasokdo"
+      },
+      "lt": {
+        "value": "Pagreitis"
+      },
+      "lv": {
+        "value": "Paātrinājums"
+      },
+      "mn": {
+        "value": "Хурдатгал",
+        "romanization": "Khurdatgal"
+      },
+      "ms": {
+        "value": "Pecutan"
+      },
+      "nb": {
+        "value": "Akselerasjon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Versnelling",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przyspieszenie"
+      },
+      "pt-BR": {
+        "value": "Aceleração",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Aceleração",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Accelerație"
+      },
+      "ru": {
+        "value": "Ускорение",
+        "romanization": "Uskoreniye"
+      },
+      "sk": {
+        "value": "Zrýchlenie"
+      },
+      "sl": {
+        "value": "Pospešek"
+      },
+      "sq": {
+        "value": "Përshpejtim"
+      },
+      "sv": {
+        "value": "Acceleration",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Uharakishaji"
+      },
+      "th": {
+        "value": "ความเร่ง",
+        "romanization": "khwam reng"
+      },
+      "tr": {
+        "value": "İvme"
+      },
+      "uk": {
+        "value": "Прискорення",
+        "romanization": "Pryskorennya"
+      },
+      "ur": {
+        "value": "اسراع",
+        "romanization": "isrā"
+      },
+      "uz": {
+        "value": "Tezlanish"
+      },
+      "vi": {
+        "value": "Gia tốc"
+      },
+      "zh": {
+        "value": "加速度",
+        "romanization": "jiāsùdù"
+      }
+    },
+    "force": {
+      "ar": {
+        "value": "قوة",
+        "romanization": "quwwa"
+      },
+      "az": {
+        "value": "Qüvvə"
+      },
+      "be": {
+        "value": "Сіла"
+      },
+      "bg": {
+        "value": "Сила",
+        "romanization": "Sila"
+      },
+      "bn": {
+        "value": "বল",
+        "romanization": "bol"
+      },
+      "ca": {
+        "value": "Força",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Síla"
+      },
+      "da": {
+        "value": "Kraft",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kraft",
+        "article": "die"
+      },
+      "el": {
+        "value": "Δύναμη",
+        "article": "η",
+        "romanization": "Dynami"
+      },
+      "en": {
+        "value": "Force"
+      },
+      "es": {
+        "value": "Fuerza",
+        "article": "la"
+      },
+      "fa": {
+        "value": "نیرو",
+        "romanization": "niru"
+      },
+      "fi": {
+        "value": "Voima"
+      },
+      "fil": {
+        "value": "Puwersa"
+      },
+      "fr": {
+        "value": "Force",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Fórsa"
+      },
+      "ha": {
+        "value": "Ƙarfi"
+      },
+      "he": {
+        "value": "כוח",
+        "romanization": "koakh"
+      },
+      "hi": {
+        "value": "बल",
+        "romanization": "bal"
+      },
+      "hu": {
+        "value": "Erő"
+      },
+      "hr": {
+        "value": "Sila"
+      },
+      "id": {
+        "value": "Gaya"
+      },
+      "is": {
+        "value": "Kraftur"
+      },
+      "it": {
+        "value": "Forza",
+        "article": "la"
+      },
+      "ja": {
+        "value": "力",
+        "hiragana": "ちから",
+        "katakana": "チカラ",
+        "kanji": "力",
+        "romanization": "chikara"
+      },
+      "ko": {
+        "value": "힘",
+        "romanization": "him"
+      },
+      "lt": {
+        "value": "Jėga"
+      },
+      "lv": {
+        "value": "Spēks"
+      },
+      "mn": {
+        "value": "Хүч",
+        "romanization": "Khüch"
+      },
+      "ms": {
+        "value": "Daya"
+      },
+      "nb": {
+        "value": "Kraft",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kracht",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Siła"
+      },
+      "pt-BR": {
+        "value": "Força",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Força",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Forță"
+      },
+      "ru": {
+        "value": "Сила",
+        "romanization": "Sila"
+      },
+      "sk": {
+        "value": "Sila"
+      },
+      "sl": {
+        "value": "Sila"
+      },
+      "sq": {
+        "value": "Forcë"
+      },
+      "sv": {
+        "value": "Kraft",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Nguvu"
+      },
+      "th": {
+        "value": "แรง",
+        "romanization": "raeng"
+      },
+      "tr": {
+        "value": "Kuvvet"
+      },
+      "uk": {
+        "value": "Сила",
+        "romanization": "Syla"
+      },
+      "ur": {
+        "value": "قوت",
+        "romanization": "quwwat"
+      },
+      "uz": {
+        "value": "Kuch"
+      },
+      "vi": {
+        "value": "Lực"
+      },
+      "zh": {
+        "value": "力",
+        "romanization": "lì"
+      }
+    },
+    "mass": {
+      "ar": {
+        "value": "كتلة",
+        "romanization": "kutla"
+      },
+      "az": {
+        "value": "Kütlə"
+      },
+      "be": {
+        "value": "Маса"
+      },
+      "bg": {
+        "value": "Маса",
+        "romanization": "Masa"
+      },
+      "bn": {
+        "value": "ভর",
+        "romanization": "bhor"
+      },
+      "ca": {
+        "value": "Massa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Hmotnost"
+      },
+      "da": {
+        "value": "Masse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Masse",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μάζα",
+        "article": "η",
+        "romanization": "Maza"
+      },
+      "en": {
+        "value": "Mass"
+      },
+      "es": {
+        "value": "Masa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "جرم",
+        "romanization": "jerm"
+      },
+      "fi": {
+        "value": "Massa"
+      },
+      "fil": {
+        "value": "Masa"
+      },
+      "fr": {
+        "value": "Masse",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Mais"
+      },
+      "ha": {
+        "value": "Yawan abu"
+      },
+      "he": {
+        "value": "מסה",
+        "romanization": "masa"
+      },
+      "hi": {
+        "value": "द्रव्यमान",
+        "romanization": "dravyamān"
+      },
+      "hu": {
+        "value": "Tömeg"
+      },
+      "hr": {
+        "value": "Masa"
+      },
+      "id": {
+        "value": "Massa"
+      },
+      "is": {
+        "value": "Massi"
+      },
+      "it": {
+        "value": "Massa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "質量",
+        "hiragana": "しつりょう",
+        "katakana": "シツリョウ",
+        "kanji": "質量",
+        "romanization": "shitsuryō"
+      },
+      "ko": {
+        "value": "질량",
+        "romanization": "jillyang"
+      },
+      "lt": {
+        "value": "Masė"
+      },
+      "lv": {
+        "value": "Masa"
+      },
+      "mn": {
+        "value": "Масс",
+        "romanization": "Mass"
+      },
+      "ms": {
+        "value": "Jisim"
+      },
+      "nb": {
+        "value": "Masse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Massa",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Masa"
+      },
+      "pt-BR": {
+        "value": "Massa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Massa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Masă"
+      },
+      "ru": {
+        "value": "Масса",
+        "romanization": "Massa"
+      },
+      "sk": {
+        "value": "Hmotnosť"
+      },
+      "sl": {
+        "value": "Masa"
+      },
+      "sq": {
+        "value": "Masë"
+      },
+      "sv": {
+        "value": "Massa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Misa"
+      },
+      "th": {
+        "value": "มวล",
+        "romanization": "muan"
+      },
+      "tr": {
+        "value": "Kütle"
+      },
+      "uk": {
+        "value": "Маса",
+        "romanization": "Masa"
+      },
+      "ur": {
+        "value": "کمیت",
+        "romanization": "kammiyat"
+      },
+      "uz": {
+        "value": "Massa"
+      },
+      "vi": {
+        "value": "Khối lượng"
+      },
+      "zh": {
+        "value": "质量",
+        "romanization": "zhìliàng"
+      }
+    },
+    "energy": {
+      "ar": {
+        "value": "طاقة",
+        "romanization": "taqa"
+      },
+      "az": {
+        "value": "Enerji"
+      },
+      "be": {
+        "value": "Энергія"
+      },
+      "bg": {
+        "value": "Енергия",
+        "romanization": "Energiya"
+      },
+      "bn": {
+        "value": "শক্তি",
+        "romanization": "shokti"
+      },
+      "ca": {
+        "value": "Energia",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Energie"
+      },
+      "da": {
+        "value": "Energi"
+      },
+      "de": {
+        "value": "Energie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ενέργεια",
+        "article": "η",
+        "romanization": "Energeia"
+      },
+      "en": {
+        "value": "Energy"
+      },
+      "es": {
+        "value": "Energía",
+        "article": "la"
+      },
+      "fa": {
+        "value": "انرژی",
+        "romanization": "enerzhi"
+      },
+      "fi": {
+        "value": "Energia"
+      },
+      "fil": {
+        "value": "Enerhiya"
+      },
+      "fr": {
+        "value": "Énergie",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Fuinneamh"
+      },
+      "ha": {
+        "value": "Makamashi"
+      },
+      "he": {
+        "value": "אנרגיה",
+        "romanization": "energia"
+      },
+      "hi": {
+        "value": "ऊर्जा",
+        "romanization": "ūrjā"
+      },
+      "hu": {
+        "value": "Energia"
+      },
+      "hr": {
+        "value": "Energija"
+      },
+      "id": {
+        "value": "Energi"
+      },
+      "is": {
+        "value": "Orka"
+      },
+      "it": {
+        "value": "Energia",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "エネルギー",
+        "hiragana": "えねるぎー",
+        "katakana": "エネルギー",
+        "romanization": "enerugī"
+      },
+      "ko": {
+        "value": "에너지",
+        "romanization": "eneoji"
+      },
+      "lt": {
+        "value": "Energija"
+      },
+      "lv": {
+        "value": "Enerģija"
+      },
+      "mn": {
+        "value": "Энерги",
+        "romanization": "Energi"
+      },
+      "ms": {
+        "value": "Tenaga"
+      },
+      "nb": {
+        "value": "Energi"
+      },
+      "nl": {
+        "value": "Energie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Energia"
+      },
+      "pt-BR": {
+        "value": "Energia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Energia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Energie"
+      },
+      "ru": {
+        "value": "Энергия",
+        "romanization": "Energiya"
+      },
+      "sk": {
+        "value": "Energia"
+      },
+      "sl": {
+        "value": "Energija"
+      },
+      "sq": {
+        "value": "Energji"
+      },
+      "sv": {
+        "value": "Energi"
+      },
+      "sw": {
+        "value": "Nishati"
+      },
+      "th": {
+        "value": "พลังงาน",
+        "romanization": "phalang-ngan"
+      },
+      "tr": {
+        "value": "Enerji"
+      },
+      "uk": {
+        "value": "Енергія",
+        "romanization": "Enerhiya"
+      },
+      "ur": {
+        "value": "توانائی",
+        "romanization": "tawānāī"
+      },
+      "uz": {
+        "value": "Energiya"
+      },
+      "vi": {
+        "value": "Năng lượng"
+      },
+      "zh": {
+        "value": "能量",
+        "romanization": "néngliàng"
+      }
+    },
+    "friction": {
+      "ar": {
+        "value": "احتكاك",
+        "romanization": "ihtikak"
+      },
+      "az": {
+        "value": "Sürtünmə"
+      },
+      "be": {
+        "value": "Трэнне"
+      },
+      "bg": {
+        "value": "Триене",
+        "romanization": "Triene"
+      },
+      "bn": {
+        "value": "ঘর্ষণ",
+        "romanization": "ghorshon"
+      },
+      "ca": {
+        "value": "Fricció",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Tření"
+      },
+      "da": {
+        "value": "Friktion"
+      },
+      "de": {
+        "value": "Reibung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τριβή",
+        "article": "η",
+        "romanization": "Trivi"
+      },
+      "en": {
+        "value": "Friction"
+      },
+      "es": {
+        "value": "Fricción",
+        "article": "la"
+      },
+      "fa": {
+        "value": "اصطکاک",
+        "romanization": "estekak"
+      },
+      "fi": {
+        "value": "Kitka"
+      },
+      "fil": {
+        "value": "Friction"
+      },
+      "fr": {
+        "value": "Frottement",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Frithchuimilt"
+      },
+      "ha": {
+        "value": "Gogayya"
+      },
+      "he": {
+        "value": "חיכוך",
+        "romanization": "khikhukh"
+      },
+      "hi": {
+        "value": "घर्षण",
+        "romanization": "gharshaṇ"
+      },
+      "hu": {
+        "value": "Súrlódás"
+      },
+      "hr": {
+        "value": "Trenje"
+      },
+      "id": {
+        "value": "Gesekan"
+      },
+      "is": {
+        "value": "Núningur"
+      },
+      "it": {
+        "value": "Attrito",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "摩擦",
+        "hiragana": "まさつ",
+        "katakana": "マサツ",
+        "kanji": "摩擦",
+        "romanization": "masatsu"
+      },
+      "ko": {
+        "value": "마찰",
+        "romanization": "machal"
+      },
+      "lt": {
+        "value": "Trintis"
+      },
+      "lv": {
+        "value": "Berze"
+      },
+      "mn": {
+        "value": "Үрэлт",
+        "romanization": "Ürelt"
+      },
+      "ms": {
+        "value": "Geseran"
+      },
+      "nb": {
+        "value": "Friksjon"
+      },
+      "nl": {
+        "value": "Wrijving",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Tarcie"
+      },
+      "pt-BR": {
+        "value": "Atrito",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Atrito",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Frecare"
+      },
+      "ru": {
+        "value": "Трение",
+        "romanization": "Treniye"
+      },
+      "sk": {
+        "value": "Trenie"
+      },
+      "sl": {
+        "value": "Trenje"
+      },
+      "sq": {
+        "value": "Fërkim"
+      },
+      "sv": {
+        "value": "Friktion"
+      },
+      "sw": {
+        "value": "Msuguano"
+      },
+      "th": {
+        "value": "แรงเสียดทาน",
+        "romanization": "raeng siat than"
+      },
+      "tr": {
+        "value": "Sürtünme"
+      },
+      "uk": {
+        "value": "Тертя",
+        "romanization": "Tertya"
+      },
+      "ur": {
+        "value": "رگڑ",
+        "romanization": "ragaṛ"
+      },
+      "uz": {
+        "value": "Ishqalanish"
+      },
+      "vi": {
+        "value": "Ma sát"
+      },
+      "zh": {
+        "value": "摩擦力",
+        "romanization": "mócālì"
+      }
+    },
+    "gravity": {
+      "ar": {
+        "value": "جاذبية",
+        "romanization": "jadhibiyya"
+      },
+      "az": {
+        "value": "Cazibə qüvvəsi"
+      },
+      "be": {
+        "value": "Гравітацыя"
+      },
+      "bg": {
+        "value": "Гравитация",
+        "romanization": "Gravitatsiya"
+      },
+      "bn": {
+        "value": "মাধ্যাকর্ষণ",
+        "romanization": "maddhakorshon"
+      },
+      "ca": {
+        "value": "Gravetat",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Gravitace"
+      },
+      "da": {
+        "value": "Tyngdekraft"
+      },
+      "de": {
+        "value": "Gravitation",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βαρύτητα",
+        "article": "η",
+        "romanization": "Varytita"
+      },
+      "en": {
+        "value": "Gravity"
+      },
+      "es": {
+        "value": "Gravedad",
+        "article": "la"
+      },
+      "fa": {
+        "value": "گرانش",
+        "romanization": "geranesh"
+      },
+      "fi": {
+        "value": "Painovoima"
+      },
+      "fil": {
+        "value": "Grabidad"
+      },
+      "fr": {
+        "value": "Gravité",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Domhantarraingt"
+      },
+      "ha": {
+        "value": "Nauyi"
+      },
+      "he": {
+        "value": "כבידה",
+        "romanization": "kvida"
+      },
+      "hi": {
+        "value": "गुरुत्वाकर्षण",
+        "romanization": "gurutvākarshaṇ"
+      },
+      "hu": {
+        "value": "Gravitáció"
+      },
+      "hr": {
+        "value": "Gravitacija"
+      },
+      "id": {
+        "value": "Gravitasi"
+      },
+      "is": {
+        "value": "Þyngdarafl"
+      },
+      "it": {
+        "value": "Gravità",
+        "article": "la"
+      },
+      "ja": {
+        "value": "重力",
+        "hiragana": "じゅうりょく",
+        "katakana": "ジュウリョク",
+        "kanji": "重力",
+        "romanization": "jūryoku"
+      },
+      "ko": {
+        "value": "중력",
+        "romanization": "jungnyeok"
+      },
+      "lt": {
+        "value": "Gravitacija"
+      },
+      "lv": {
+        "value": "Gravitācija"
+      },
+      "mn": {
+        "value": "Таталцал",
+        "romanization": "Tataltsal"
+      },
+      "ms": {
+        "value": "Graviti"
+      },
+      "nb": {
+        "value": "Gravitasjon"
+      },
+      "nl": {
+        "value": "Zwaartekracht",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Grawitacja"
+      },
+      "pt-BR": {
+        "value": "Gravidade",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Gravidade",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Gravitație"
+      },
+      "ru": {
+        "value": "Гравитация",
+        "romanization": "Gravitatsiya"
+      },
+      "sk": {
+        "value": "Gravitácia"
+      },
+      "sl": {
+        "value": "Gravitacija"
+      },
+      "sq": {
+        "value": "Gravitet"
+      },
+      "sv": {
+        "value": "Gravitation"
+      },
+      "sw": {
+        "value": "Mvutano"
+      },
+      "th": {
+        "value": "แรงโน้มถ่วง",
+        "romanization": "raeng nom thuang"
+      },
+      "tr": {
+        "value": "Yer çekimi"
+      },
+      "uk": {
+        "value": "Гравітація",
+        "romanization": "Hravitatsiya"
+      },
+      "ur": {
+        "value": "کشش ثقل",
+        "romanization": "kashish-e-saqal"
+      },
+      "uz": {
+        "value": "Tortish kuchi"
+      },
+      "vi": {
+        "value": "Trọng lực"
+      },
+      "zh": {
+        "value": "重力",
+        "romanization": "zhònglì"
+      }
+    },
+    "speed": {
+      "ar": {
+        "value": "سرعة",
+        "romanization": "sur'a"
+      },
+      "az": {
+        "value": "Sürət"
+      },
+      "be": {
+        "value": "Хуткасць"
+      },
+      "bg": {
+        "value": "Скорост",
+        "romanization": "Skorost"
+      },
+      "bn": {
+        "value": "গতি",
+        "romanization": "goti"
+      },
+      "ca": {
+        "value": "Velocitat",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Rychlost"
+      },
+      "da": {
+        "value": "Hastighed",
+        "article": "en"
+      },
+      "de": {
+        "value": "Geschwindigkeit",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ταχύτητα",
+        "article": "η",
+        "romanization": "Tachytita"
+      },
+      "en": {
+        "value": "Speed"
+      },
+      "es": {
+        "value": "Velocidad",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سرعت",
+        "romanization": "sor'at"
+      },
+      "fi": {
+        "value": "Nopeus"
+      },
+      "fil": {
+        "value": "Bilis"
+      },
+      "fr": {
+        "value": "Vitesse",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Luas"
+      },
+      "ha": {
+        "value": "Gudu"
+      },
+      "he": {
+        "value": "מהירות",
+        "romanization": "mehirut"
+      },
+      "hi": {
+        "value": "गति",
+        "romanization": "gati"
+      },
+      "hu": {
+        "value": "Sebesség"
+      },
+      "hr": {
+        "value": "Brzina"
+      },
+      "id": {
+        "value": "Kelajuan"
+      },
+      "is": {
+        "value": "Hraði"
+      },
+      "it": {
+        "value": "Velocità",
+        "article": "la"
+      },
+      "ja": {
+        "value": "速度",
+        "hiragana": "そくど",
+        "katakana": "ソクド",
+        "kanji": "速度",
+        "romanization": "sokudo"
+      },
+      "ko": {
+        "value": "속도",
+        "romanization": "sokdo"
+      },
+      "lt": {
+        "value": "Greitis"
+      },
+      "lv": {
+        "value": "Ātrums"
+      },
+      "mn": {
+        "value": "Хурд",
+        "romanization": "Khurd"
+      },
+      "ms": {
+        "value": "Kelajuan"
+      },
+      "nb": {
+        "value": "Hastighet",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Snelheid",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Prędkość"
+      },
+      "pt-BR": {
+        "value": "Velocidade",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Velocidade",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Viteză"
+      },
+      "ru": {
+        "value": "Скорость",
+        "romanization": "Skorost"
+      },
+      "sk": {
+        "value": "Rýchlosť"
+      },
+      "sl": {
+        "value": "Hitrost"
+      },
+      "sq": {
+        "value": "Shpejtësi"
+      },
+      "sv": {
+        "value": "Hastighet",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mwendo kasi"
+      },
+      "th": {
+        "value": "ความเร็ว",
+        "romanization": "khwam reo"
+      },
+      "tr": {
+        "value": "Hız"
+      },
+      "uk": {
+        "value": "Швидкість",
+        "romanization": "Shvydkist"
+      },
+      "ur": {
+        "value": "رفتار",
+        "romanization": "raftār"
+      },
+      "uz": {
+        "value": "Tezlik"
+      },
+      "vi": {
+        "value": "Tốc độ"
+      },
+      "zh": {
+        "value": "速度",
+        "romanization": "sùdù"
+      }
+    },
+    "pressure": {
+      "ar": {
+        "value": "ضغط",
+        "romanization": "daght"
+      },
+      "az": {
+        "value": "Təzyiq"
+      },
+      "be": {
+        "value": "Ціск"
+      },
+      "bg": {
+        "value": "Налягане",
+        "romanization": "Nalyagane"
+      },
+      "bn": {
+        "value": "চাপ",
+        "romanization": "chap"
+      },
+      "ca": {
+        "value": "Pressió",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Tlak"
+      },
+      "da": {
+        "value": "Tryk",
+        "article": "et"
+      },
+      "de": {
+        "value": "Druck",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πίεση",
+        "article": "η",
+        "romanization": "Piesi"
+      },
+      "en": {
+        "value": "Pressure"
+      },
+      "es": {
+        "value": "Presión",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فشار",
+        "romanization": "feshar"
+      },
+      "fi": {
+        "value": "Paine"
+      },
+      "fil": {
+        "value": "Presyon"
+      },
+      "fr": {
+        "value": "Pression",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Brú"
+      },
+      "ha": {
+        "value": "Matsi"
+      },
+      "he": {
+        "value": "לחץ",
+        "romanization": "lakhats"
+      },
+      "hi": {
+        "value": "दबाव",
+        "romanization": "dabāv"
+      },
+      "hu": {
+        "value": "Nyomás"
+      },
+      "hr": {
+        "value": "Tlak"
+      },
+      "id": {
+        "value": "Tekanan"
+      },
+      "is": {
+        "value": "Þrýstingur"
+      },
+      "it": {
+        "value": "Pressione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "圧力",
+        "hiragana": "あつりょく",
+        "katakana": "アツリョク",
+        "kanji": "圧力",
+        "romanization": "atsuryoku"
+      },
+      "ko": {
+        "value": "압력",
+        "romanization": "amnyeok"
+      },
+      "lt": {
+        "value": "Slėgis"
+      },
+      "lv": {
+        "value": "Spiediens"
+      },
+      "mn": {
+        "value": "Даралт",
+        "romanization": "Daralt"
+      },
+      "ms": {
+        "value": "Tekanan"
+      },
+      "nb": {
+        "value": "Trykk",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Druk",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ciśnienie"
+      },
+      "pt-BR": {
+        "value": "Pressão",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pressão",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Presiune"
+      },
+      "ru": {
+        "value": "Давление",
+        "romanization": "Davleniye"
+      },
+      "sk": {
+        "value": "Tlak"
+      },
+      "sl": {
+        "value": "Tlak"
+      },
+      "sq": {
+        "value": "Presion"
+      },
+      "sv": {
+        "value": "Tryck",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Shinikizo"
+      },
+      "th": {
+        "value": "ความดัน",
+        "romanization": "khwam dan"
+      },
+      "tr": {
+        "value": "Basınç"
+      },
+      "uk": {
+        "value": "Тиск",
+        "romanization": "Tysk"
+      },
+      "ur": {
+        "value": "دباؤ",
+        "romanization": "dabāo"
+      },
+      "uz": {
+        "value": "Bosim"
+      },
+      "vi": {
+        "value": "Áp suất"
+      },
+      "zh": {
+        "value": "压力",
+        "romanization": "yālì"
+      }
+    },
+    "temperature": {
+      "ar": {
+        "value": "درجة الحرارة",
+        "romanization": "darajat al-harara"
+      },
+      "az": {
+        "value": "Temperatur"
+      },
+      "be": {
+        "value": "Тэмпература"
+      },
+      "bg": {
+        "value": "Температура",
+        "romanization": "Temperatura"
+      },
+      "bn": {
+        "value": "তাপমাত্রা",
+        "romanization": "tapmatra"
+      },
+      "ca": {
+        "value": "Temperatura",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Teplota"
+      },
+      "da": {
+        "value": "Temperatur",
+        "article": "en"
+      },
+      "de": {
+        "value": "Temperatur",
+        "article": "die"
+      },
+      "el": {
+        "value": "Θερμοκρασία",
+        "article": "η",
+        "romanization": "Thermokrasia"
+      },
+      "en": {
+        "value": "Temperature"
+      },
+      "es": {
+        "value": "Temperatura",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دما",
+        "romanization": "dama"
+      },
+      "fi": {
+        "value": "Lämpötila"
+      },
+      "fil": {
+        "value": "Temperatura"
+      },
+      "fr": {
+        "value": "Température",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Teocht"
+      },
+      "ha": {
+        "value": "Yanayin zafi"
+      },
+      "he": {
+        "value": "טמפרטורה",
+        "romanization": "temperatura"
+      },
+      "hi": {
+        "value": "तापमान",
+        "romanization": "tāpmān"
+      },
+      "hu": {
+        "value": "Hőmérséklet"
+      },
+      "hr": {
+        "value": "Temperatura"
+      },
+      "id": {
+        "value": "Suhu"
+      },
+      "is": {
+        "value": "Hitastig"
+      },
+      "it": {
+        "value": "Temperatura",
+        "article": "la"
+      },
+      "ja": {
+        "value": "温度",
+        "hiragana": "おんど",
+        "katakana": "オンド",
+        "kanji": "温度",
+        "romanization": "ondo"
+      },
+      "ko": {
+        "value": "온도",
+        "romanization": "ondo"
+      },
+      "lt": {
+        "value": "Temperatūra"
+      },
+      "lv": {
+        "value": "Temperatūra"
+      },
+      "mn": {
+        "value": "Температур",
+        "romanization": "Temperatur"
+      },
+      "ms": {
+        "value": "Suhu"
+      },
+      "nb": {
+        "value": "Temperatur",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Temperatuur",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Temperatura"
+      },
+      "pt-BR": {
+        "value": "Temperatura",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Temperatura",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Temperatură"
+      },
+      "ru": {
+        "value": "Температура",
+        "romanization": "Temperatura"
+      },
+      "sk": {
+        "value": "Teplota"
+      },
+      "sl": {
+        "value": "Temperatura"
+      },
+      "sq": {
+        "value": "Temperaturë"
+      },
+      "sv": {
+        "value": "Temperatur",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Halijoto"
+      },
+      "th": {
+        "value": "อุณหภูมิ",
+        "romanization": "unhaphum"
+      },
+      "tr": {
+        "value": "Sıcaklık"
+      },
+      "uk": {
+        "value": "Температура",
+        "romanization": "Temperatura"
+      },
+      "ur": {
+        "value": "درجہ حرارت",
+        "romanization": "darja harārat"
+      },
+      "uz": {
+        "value": "Harorat"
+      },
+      "vi": {
+        "value": "Nhiệt độ"
+      },
+      "zh": {
+        "value": "温度",
+        "romanization": "wēndù"
+      }
+    },
+    "density": {
+      "ar": {
+        "value": "كثافة",
+        "romanization": "kathafa"
+      },
+      "az": {
+        "value": "Sıxlıq"
+      },
+      "be": {
+        "value": "Шчыльнасць"
+      },
+      "bg": {
+        "value": "Плътност",
+        "romanization": "Platnost"
+      },
+      "bn": {
+        "value": "ঘনত্ব",
+        "romanization": "ghonotto"
+      },
+      "ca": {
+        "value": "Densitat",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Hustota"
+      },
+      "da": {
+        "value": "Densitet",
+        "article": "en"
+      },
+      "de": {
+        "value": "Dichte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πυκνότητα",
+        "article": "η",
+        "romanization": "Pyknotita"
+      },
+      "en": {
+        "value": "Density"
+      },
+      "es": {
+        "value": "Densidad",
+        "article": "la"
+      },
+      "fa": {
+        "value": "چگالی",
+        "romanization": "chegali"
+      },
+      "fi": {
+        "value": "Tiheys"
+      },
+      "fil": {
+        "value": "Densidad"
+      },
+      "fr": {
+        "value": "Densité",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Dlús"
+      },
+      "ha": {
+        "value": "Yawan cunkoso"
+      },
+      "he": {
+        "value": "צפיפות",
+        "romanization": "tsfifut"
+      },
+      "hi": {
+        "value": "घनत्व",
+        "romanization": "ghanatva"
+      },
+      "hu": {
+        "value": "Sűrűség"
+      },
+      "hr": {
+        "value": "Gustoća"
+      },
+      "id": {
+        "value": "Massa jenis"
+      },
+      "is": {
+        "value": "Eðlismassi"
+      },
+      "it": {
+        "value": "Densità",
+        "article": "la"
+      },
+      "ja": {
+        "value": "密度",
+        "hiragana": "みつど",
+        "katakana": "ミツド",
+        "kanji": "密度",
+        "romanization": "mitsudo"
+      },
+      "ko": {
+        "value": "밀도",
+        "romanization": "mildo"
+      },
+      "lt": {
+        "value": "Tankis"
+      },
+      "lv": {
+        "value": "Blīvums"
+      },
+      "mn": {
+        "value": "Нягт",
+        "romanization": "Nyagt"
+      },
+      "ms": {
+        "value": "Ketumpatan"
+      },
+      "nb": {
+        "value": "Tetthet",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Dichtheid",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Gęstość"
+      },
+      "pt-BR": {
+        "value": "Densidade",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Densidade",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Densitate"
+      },
+      "ru": {
+        "value": "Плотность",
+        "romanization": "Plotnost"
+      },
+      "sk": {
+        "value": "Hustota"
+      },
+      "sl": {
+        "value": "Gostota"
+      },
+      "sq": {
+        "value": "Dendësi"
+      },
+      "sv": {
+        "value": "Densitet",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Msongamano"
+      },
+      "th": {
+        "value": "ความหนาแน่น",
+        "romanization": "khwam na naen"
+      },
+      "tr": {
+        "value": "Yoğunluk"
+      },
+      "uk": {
+        "value": "Густина",
+        "romanization": "Hustyna"
+      },
+      "ur": {
+        "value": "کثافت",
+        "romanization": "kasāfat"
+      },
+      "uz": {
+        "value": "Zichlik"
+      },
+      "vi": {
+        "value": "Mật độ"
+      },
+      "zh": {
+        "value": "密度",
+        "romanization": "mìdù"
+      }
+    },
+    "current": {
+      "ar": {
+        "value": "تيار كهربائي",
+        "romanization": "tayyar kahraba'i"
+      },
+      "az": {
+        "value": "Elektrik cərəyanı"
+      },
+      "be": {
+        "value": "Электрычны ток"
+      },
+      "bg": {
+        "value": "Ток",
+        "romanization": "Tok"
+      },
+      "bn": {
+        "value": "তড়িৎ প্রবাহ",
+        "romanization": "toṛit probaho"
+      },
+      "ca": {
+        "value": "Corrent",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Elektrický proud"
+      },
+      "da": {
+        "value": "Elektrisk strøm",
+        "article": "en"
+      },
+      "de": {
+        "value": "Strom",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ρεύμα",
+        "article": "το",
+        "romanization": "Revma"
+      },
+      "en": {
+        "value": "Electric current"
+      },
+      "es": {
+        "value": "Corriente eléctrica",
+        "article": "la"
+      },
+      "fa": {
+        "value": "جریان",
+        "romanization": "jaryan"
+      },
+      "fi": {
+        "value": "Sähkövirta"
+      },
+      "fil": {
+        "value": "Kuryente"
+      },
+      "fr": {
+        "value": "Courant électrique",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Sruth"
+      },
+      "ha": {
+        "value": "Wutar lantarki"
+      },
+      "he": {
+        "value": "זרם חשמלי",
+        "romanization": "zerem khashmali"
+      },
+      "hi": {
+        "value": "विद्युत धारा",
+        "romanization": "vidyut dhārā"
+      },
+      "hu": {
+        "value": "Áram"
+      },
+      "hr": {
+        "value": "Struja"
+      },
+      "id": {
+        "value": "Arus"
+      },
+      "is": {
+        "value": "Rafstraumur"
+      },
+      "it": {
+        "value": "Corrente elettrica",
+        "article": "la"
+      },
+      "ja": {
+        "value": "電流",
+        "hiragana": "でんりゅう",
+        "katakana": "デンリュウ",
+        "kanji": "電流",
+        "romanization": "denryū"
+      },
+      "ko": {
+        "value": "전류",
+        "romanization": "jeollyu"
+      },
+      "lt": {
+        "value": "Elektros srovė"
+      },
+      "lv": {
+        "value": "Elektriskā strāva"
+      },
+      "mn": {
+        "value": "Цахилгаан гүйдэл",
+        "romanization": "Tsakhilgaan güydel"
+      },
+      "ms": {
+        "value": "Arus"
+      },
+      "nb": {
+        "value": "Strøm",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Stroom",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Prąd"
+      },
+      "pt-BR": {
+        "value": "Corrente elétrica",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Corrente elétrica",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Curent electric"
+      },
+      "ru": {
+        "value": "Электрический ток",
+        "romanization": "Elektricheskiy tok"
+      },
+      "sk": {
+        "value": "Elektrický prúd"
+      },
+      "sl": {
+        "value": "Električni tok"
+      },
+      "sq": {
+        "value": "Rrymë"
+      },
+      "sv": {
+        "value": "Elektrisk ström",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mkondo"
+      },
+      "th": {
+        "value": "กระแสไฟฟ้า",
+        "romanization": "krasae fai fa"
+      },
+      "tr": {
+        "value": "Akım"
+      },
+      "uk": {
+        "value": "Струм",
+        "romanization": "Strum"
+      },
+      "ur": {
+        "value": "برقی رو",
+        "romanization": "barqī rau"
+      },
+      "uz": {
+        "value": "Tok"
+      },
+      "vi": {
+        "value": "Dòng điện"
+      },
+      "zh": {
+        "value": "电流",
+        "romanization": "diànliú"
+      }
+    },
+    "voltage": {
+      "ar": {
+        "value": "جهد كهربائي",
+        "romanization": "juhd kahraba'i"
+      },
+      "az": {
+        "value": "Gərginlik"
+      },
+      "be": {
+        "value": "Напружанне"
+      },
+      "bg": {
+        "value": "Напрежение",
+        "romanization": "Naprezhenie"
+      },
+      "bn": {
+        "value": "ভোল্টেজ",
+        "romanization": "bholṭej"
+      },
+      "ca": {
+        "value": "Voltatge",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Napětí"
+      },
+      "da": {
+        "value": "Spænding",
+        "article": "en"
+      },
+      "de": {
+        "value": "Spannung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τάση",
+        "article": "η",
+        "romanization": "Tasi"
+      },
+      "en": {
+        "value": "Voltage"
+      },
+      "es": {
+        "value": "Tensión eléctrica",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ولتاژ",
+        "romanization": "voltazh"
+      },
+      "fi": {
+        "value": "Jännite"
+      },
+      "fil": {
+        "value": "Boltahe"
+      },
+      "fr": {
+        "value": "Tension électrique",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Voltas"
+      },
+      "ha": {
+        "value": "Ƙarfin lantarki"
+      },
+      "he": {
+        "value": "מתח חשמלי",
+        "romanization": "metakh khashmali"
+      },
+      "hi": {
+        "value": "वोल्टेज",
+        "romanization": "volṭej"
+      },
+      "hu": {
+        "value": "Feszültség"
+      },
+      "hr": {
+        "value": "Napon"
+      },
+      "id": {
+        "value": "Tegangan"
+      },
+      "is": {
+        "value": "Spenna"
+      },
+      "it": {
+        "value": "Tensione elettrica",
+        "article": "la"
+      },
+      "ja": {
+        "value": "電圧",
+        "hiragana": "でんあつ",
+        "katakana": "デンアツ",
+        "kanji": "電圧",
+        "romanization": "den'atsu"
+      },
+      "ko": {
+        "value": "전압",
+        "romanization": "jeonap"
+      },
+      "lt": {
+        "value": "Įtampa"
+      },
+      "lv": {
+        "value": "Spriegums"
+      },
+      "mn": {
+        "value": "Хүчдэл",
+        "romanization": "Khüchdel"
+      },
+      "ms": {
+        "value": "Voltan"
+      },
+      "nb": {
+        "value": "Spenning",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Spanning",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Napięcie elektryczne"
+      },
+      "pt-BR": {
+        "value": "Tensão elétrica",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Tensão elétrica",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Tensiune electrică"
+      },
+      "ru": {
+        "value": "Электрическое напряжение",
+        "romanization": "Elektricheskoye napryazheniye"
+      },
+      "sk": {
+        "value": "Napätie"
+      },
+      "sl": {
+        "value": "Napetost"
+      },
+      "sq": {
+        "value": "Tension"
+      },
+      "sv": {
+        "value": "Spänning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Volteji"
+      },
+      "th": {
+        "value": "แรงดันไฟฟ้า",
+        "romanization": "raeng dan fai fa"
+      },
+      "tr": {
+        "value": "Voltaj"
+      },
+      "uk": {
+        "value": "Напруга",
+        "romanization": "Napruha"
+      },
+      "ur": {
+        "value": "وولٹیج",
+        "romanization": "volṭej"
+      },
+      "uz": {
+        "value": "Kuchlanish"
+      },
+      "vi": {
+        "value": "Điện áp"
+      },
+      "zh": {
+        "value": "电压",
+        "romanization": "diànyā"
+      }
+    }
+  }
+}

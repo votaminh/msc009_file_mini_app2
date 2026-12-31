@@ -1,0 +1,1465 @@
+{
+  "default": {
+    "lipstick": {
+      "with_image": true,
+      "ar": {
+        "value": "أحمر الشفاه",
+        "romanization": "ahmar ash-shifah"
+      },
+      "az": {
+        "value": "Dodaq boyası"
+      },
+      "be": {
+        "value": "Памада"
+      },
+      "bg": {
+        "value": "Червило",
+        "romanization": "Chervilo"
+      },
+      "bn": {
+        "value": "লিপস্টিক",
+        "romanization": "lipsṭik"
+      },
+      "ca": {
+        "value": "Pintallavis",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Rtěnka"
+      },
+      "da": {
+        "value": "Læbestift",
+        "article": "en"
+      },
+      "de": {
+        "value": "Lippenstift",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κραγιόν",
+        "article": "το",
+        "romanization": "Kragion"
+      },
+      "en": {
+        "value": "Lipstick"
+      },
+      "es": {
+        "value": "Pintalabios",
+        "article": "el"
+      },
+      "fa": {
+        "value": "رژ لب",
+        "romanization": "rozh-e lab"
+      },
+      "fi": {
+        "value": "Huulipuna"
+      },
+      "fil": {
+        "value": "Lipstick"
+      },
+      "fr": {
+        "value": "Rouge à lèvres",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Béaldath"
+      },
+      "ha": {
+        "value": "Manne leɓe"
+      },
+      "he": {
+        "value": "שפתון",
+        "romanization": "sfaton"
+      },
+      "hi": {
+        "value": "लिपस्टिक",
+        "romanization": "lipasṭik"
+      },
+      "hu": {
+        "value": "Rúzs"
+      },
+      "hr": {
+        "value": "Ruž"
+      },
+      "id": {
+        "value": "Lipstik"
+      },
+      "is": {
+        "value": "Varalitur"
+      },
+      "it": {
+        "value": "Rossetto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "口紅",
+        "hiragana": "くちべに",
+        "katakana": "クチベニ",
+        "kanji": "口紅",
+        "romanization": "kuchibeni"
+      },
+      "ko": {
+        "value": "립스틱",
+        "romanization": "ripseutik"
+      },
+      "lt": {
+        "value": "Lūpų dažai"
+      },
+      "lv": {
+        "value": "Lūpu krāsa"
+      },
+      "mn": {
+        "value": "Уруулын будаг",
+        "romanization": "Uruulyn budag"
+      },
+      "ms": {
+        "value": "Gincu"
+      },
+      "nb": {
+        "value": "Leppestift",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Lippenstift",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pomadka"
+      },
+      "pt-BR": {
+        "value": "Batom",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Batom",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ruj"
+      },
+      "ru": {
+        "value": "Губная помада",
+        "romanization": "Gubnaya pomada"
+      },
+      "sk": {
+        "value": "Rúž"
+      },
+      "sl": {
+        "value": "Šminka"
+      },
+      "sq": {
+        "value": "Buzëkuq"
+      },
+      "sv": {
+        "value": "Läppstift",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Rangi ya midomo"
+      },
+      "th": {
+        "value": "ลิปสติก",
+        "romanization": "lipsatik"
+      },
+      "tr": {
+        "value": "Ruj"
+      },
+      "uk": {
+        "value": "Губна помада",
+        "romanization": "Hubna pomada"
+      },
+      "ur": {
+        "value": "لپ اسٹک",
+        "romanization": "lip isṭik"
+      },
+      "uz": {
+        "value": "Lab bo‘yag‘i"
+      },
+      "vi": {
+        "value": "Son môi"
+      },
+      "zh": {
+        "value": "口红",
+        "romanization": "kǒuhóng"
+      }
+    },
+    "lip_balm": {
+      "with_image": true,
+      "ar": {
+        "value": "مرطب شفاه",
+        "romanization": "murattib shifah"
+      },
+      "az": {
+        "value": "Dodaq balzamı"
+      },
+      "be": {
+        "value": "Бальзам для губ"
+      },
+      "bg": {
+        "value": "Балсам за устни",
+        "romanization": "Balsam za ustni"
+      },
+      "bn": {
+        "value": "লিপ বাম",
+        "romanization": "lip bam"
+      },
+      "ca": {
+        "value": "Bàlsam labial",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Balzám na rty"
+      },
+      "da": {
+        "value": "Læbepomade",
+        "article": "en"
+      },
+      "de": {
+        "value": "Lippenbalsam",
+        "article": "der"
+      },
+      "el": {
+        "value": "Λιπ μπαλμ",
+        "article": "το",
+        "romanization": "Lip balm"
+      },
+      "en": {
+        "value": "Lip balm"
+      },
+      "es": {
+        "value": "Bálsamo labial",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بالم لب",
+        "romanization": "balm-e lab"
+      },
+      "fi": {
+        "value": "Huulirasva"
+      },
+      "fil": {
+        "value": "Lip balm"
+      },
+      "fr": {
+        "value": "Baume à lèvres",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Balsam liopa"
+      },
+      "ha": {
+        "value": "Mai danshin lebe"
+      },
+      "he": {
+        "value": "שפתון לחות",
+        "romanization": "sfaton lakhut"
+      },
+      "hi": {
+        "value": "लिप बाम",
+        "romanization": "lip bām"
+      },
+      "hu": {
+        "value": "Ajakbalzsam"
+      },
+      "hr": {
+        "value": "Balzam za usne"
+      },
+      "id": {
+        "value": "Pelembap bibir"
+      },
+      "is": {
+        "value": "Varasalvi"
+      },
+      "it": {
+        "value": "Balsamo per le labbra",
+        "article": "il"
+      },
+      "ja": {
+        "value": "リップクリーム",
+        "hiragana": "りっぷくりーむ",
+        "katakana": "リップクリーム",
+        "romanization": "rippukurīmu"
+      },
+      "ko": {
+        "value": "립밤",
+        "romanization": "ripbam"
+      },
+      "lt": {
+        "value": "Lūpų balzamas"
+      },
+      "lv": {
+        "value": "Lūpu balzams"
+      },
+      "mn": {
+        "value": "Уруулын тос",
+        "romanization": "Uruulyn tos"
+      },
+      "ms": {
+        "value": "Pelembap bibir"
+      },
+      "nb": {
+        "value": "Leppebalsam",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Lippenbalsem",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Balsam do ust"
+      },
+      "pt-BR": {
+        "value": "Hidratante labial",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Bálsamo labial",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Balsam de buze"
+      },
+      "ru": {
+        "value": "Бальзам для губ",
+        "romanization": "Balzam dlya gub"
+      },
+      "sk": {
+        "value": "Balzam na pery"
+      },
+      "sl": {
+        "value": "Balzam za ustnice"
+      },
+      "sq": {
+        "value": "Balsam për buzë"
+      },
+      "sv": {
+        "value": "Läppbalsam",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mafuta ya midomo"
+      },
+      "th": {
+        "value": "ลิปบาล์ม",
+        "romanization": "lip bam"
+      },
+      "tr": {
+        "value": "Dudak balsamı"
+      },
+      "uk": {
+        "value": "Бальзам для губ",
+        "romanization": "Balzam dlya hub"
+      },
+      "ur": {
+        "value": "لپ بام",
+        "romanization": "lip bām"
+      },
+      "uz": {
+        "value": "Lab balzami"
+      },
+      "vi": {
+        "value": "Dưỡng môi"
+      },
+      "zh": {
+        "value": "润唇膏",
+        "romanization": "rùnchúngāo"
+      }
+    },
+    "lip_gloss": {
+      "with_image": true,
+      "ar": {
+        "value": "ملمع شفاه",
+        "romanization": "mulammi' shifah"
+      },
+      "az": {
+        "value": "Dodaq parıldadıcısı"
+      },
+      "be": {
+        "value": "Бляск для вуснаў"
+      },
+      "bg": {
+        "value": "Гланц за устни",
+        "romanization": "Glants za ustni"
+      },
+      "bn": {
+        "value": "লিপ গ্লস",
+        "romanization": "lip glos"
+      },
+      "ca": {
+        "value": "Brillant de llavis",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Lesk na rty"
+      },
+      "da": {
+        "value": "Lipgloss",
+        "article": "en"
+      },
+      "de": {
+        "value": "Lipgloss",
+        "article": "der"
+      },
+      "el": {
+        "value": "Γκλος χειλιών",
+        "article": "το",
+        "romanization": "Glos cheilion"
+      },
+      "en": {
+        "value": "Lip gloss"
+      },
+      "es": {
+        "value": "Brillo labial",
+        "article": "el"
+      },
+      "fa": {
+        "value": "برق لب",
+        "romanization": "bargh-e lab"
+      },
+      "fi": {
+        "value": "Huulikiilto"
+      },
+      "fil": {
+        "value": "Lip gloss"
+      },
+      "fr": {
+        "value": "Gloss à lèvres",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Snas liopaí"
+      },
+      "ha": {
+        "value": "Man leɓe mai walƙiya"
+      },
+      "he": {
+        "value": "גלוס לשפתיים",
+        "romanization": "glos lisfatayim"
+      },
+      "hi": {
+        "value": "लिप ग्लॉस",
+        "romanization": "lip glos"
+      },
+      "hu": {
+        "value": "Szájfény"
+      },
+      "hr": {
+        "value": "Sjajilo za usne"
+      },
+      "id": {
+        "value": "Lip gloss"
+      },
+      "is": {
+        "value": "Varaglossi"
+      },
+      "it": {
+        "value": "Lucidalabbra",
+        "article": "il"
+      },
+      "ja": {
+        "value": "リップグロス",
+        "hiragana": "りっぷぐろす",
+        "katakana": "リップグロス",
+        "romanization": "rippugurosu"
+      },
+      "ko": {
+        "value": "립글로스",
+        "romanization": "ripgeulloseu"
+      },
+      "lt": {
+        "value": "Lūpų blizgesys"
+      },
+      "lv": {
+        "value": "Lūpu spīdums"
+      },
+      "mn": {
+        "value": "Уруулын гялбаа",
+        "romanization": "Uruulyn gyalbaa"
+      },
+      "ms": {
+        "value": "Lip gloss"
+      },
+      "nb": {
+        "value": "Leppeglans",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Lipgloss",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Błyszczyk"
+      },
+      "pt-BR": {
+        "value": "Gloss labial",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Gloss labial",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Luciu de buze"
+      },
+      "ru": {
+        "value": "Блеск для губ",
+        "romanization": "Blesk dlya gub"
+      },
+      "sk": {
+        "value": "Lesk na pery"
+      },
+      "sl": {
+        "value": "Sijaj za ustnice"
+      },
+      "sq": {
+        "value": "Shkëlqim buzësh"
+      },
+      "sv": {
+        "value": "Läppglans",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Lipglosi"
+      },
+      "th": {
+        "value": "ลิปกลอส",
+        "romanization": "lip klot"
+      },
+      "tr": {
+        "value": "Dudak parlatıcısı"
+      },
+      "uk": {
+        "value": "Блиск для губ",
+        "romanization": "Blysk dlya hub"
+      },
+      "ur": {
+        "value": "لب گلوس",
+        "romanization": "lab glos"
+      },
+      "uz": {
+        "value": "Lab yaltirog‘i"
+      },
+      "vi": {
+        "value": "Son bóng"
+      },
+      "zh": {
+        "value": "唇彩",
+        "romanization": "chúncǎi"
+      }
+    },
+    "eyelash_mascara": {
+      "with_image": true,
+      "ar": {
+        "value": "ماسكارا الرموش",
+        "romanization": "maskara ar-rumush"
+      },
+      "az": {
+        "value": "Kirpik tuşu"
+      },
+      "be": {
+        "value": "Туш для павек"
+      },
+      "bg": {
+        "value": "Спирала",
+        "romanization": "Spirala"
+      },
+      "bn": {
+        "value": "আইল্যাশ মাস্কারা",
+        "romanization": "ailash maskara"
+      },
+      "ca": {
+        "value": "Rímel",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Řasenka"
+      },
+      "da": {
+        "value": "Mascara",
+        "article": "en"
+      },
+      "de": {
+        "value": "Wimperntusche",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μάσκαρα",
+        "article": "η",
+        "romanization": "Maskara"
+      },
+      "en": {
+        "value": "Eyelash mascara"
+      },
+      "es": {
+        "value": "Máscara de pestañas",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ریمل مژه",
+        "romanization": "rimel-e mezheh"
+      },
+      "fi": {
+        "value": "Ripsiväri"
+      },
+      "fil": {
+        "value": "Mascara"
+      },
+      "fr": {
+        "value": "Mascara",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Mascára"
+      },
+      "ha": {
+        "value": "Mascara na gashin ido"
+      },
+      "he": {
+        "value": "מסקרה",
+        "romanization": "maskara"
+      },
+      "hi": {
+        "value": "मस्कारा",
+        "romanization": "maskārā"
+      },
+      "hu": {
+        "value": "Szempillaspirál"
+      },
+      "hr": {
+        "value": "Maskara"
+      },
+      "id": {
+        "value": "Maskara bulu mata"
+      },
+      "is": {
+        "value": "Maskari"
+      },
+      "it": {
+        "value": "Mascara",
+        "article": "il"
+      },
+      "ja": {
+        "value": "マスカラ",
+        "hiragana": "ますから",
+        "katakana": "マスカラ",
+        "romanization": "masukara"
+      },
+      "ko": {
+        "value": "마스카라",
+        "romanization": "maseukara"
+      },
+      "lt": {
+        "value": "Blakstienų tušas"
+      },
+      "lv": {
+        "value": "Skropstu tuša"
+      },
+      "mn": {
+        "value": "Сормуусны будаг",
+        "romanization": "Sormuusny budag"
+      },
+      "ms": {
+        "value": "Maskara bulu mata"
+      },
+      "nb": {
+        "value": "Mascara",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Mascara",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Tusz do rzęs"
+      },
+      "pt-BR": {
+        "value": "Máscara de cílios",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Rímel",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Rimel"
+      },
+      "ru": {
+        "value": "Тушь для ресниц",
+        "romanization": "Tush dlya resnits"
+      },
+      "sk": {
+        "value": "Riasenka"
+      },
+      "sl": {
+        "value": "Maskara"
+      },
+      "sq": {
+        "value": "Maskara për qerpikë"
+      },
+      "sv": {
+        "value": "Mascara",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Rimeli"
+      },
+      "th": {
+        "value": "มาสคาร่า",
+        "romanization": "matkhara"
+      },
+      "tr": {
+        "value": "Rimel"
+      },
+      "uk": {
+        "value": "Туш для вій",
+        "romanization": "Tush dlya viy"
+      },
+      "ur": {
+        "value": "آئی لیش مسکارا",
+        "romanization": "āī laish maskārā"
+      },
+      "uz": {
+        "value": "Kiprik tuslagich"
+      },
+      "vi": {
+        "value": "Mascara"
+      },
+      "zh": {
+        "value": "睫毛膏",
+        "romanization": "jiémáogāo"
+      }
+    },
+    "blush": {
+      "with_image": true,
+      "ar": {
+        "value": "أحمر الخدود",
+        "romanization": "ahmar al-khudud"
+      },
+      "az": {
+        "value": "Ənlik"
+      },
+      "be": {
+        "value": "Румяны"
+      },
+      "bg": {
+        "value": "Руж",
+        "romanization": "Ruzh"
+      },
+      "bn": {
+        "value": "ব্লাশ",
+        "romanization": "blash"
+      },
+      "ca": {
+        "value": "Coloret",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Tvářenka"
+      },
+      "da": {
+        "value": "Blush",
+        "article": "en"
+      },
+      "de": {
+        "value": "Rouge",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ρουζ",
+        "article": "το",
+        "romanization": "Rouz"
+      },
+      "en": {
+        "value": "Blush"
+      },
+      "es": {
+        "value": "Colorete",
+        "article": "el"
+      },
+      "fa": {
+        "value": "رژگونه",
+        "romanization": "rozhguneh"
+      },
+      "fi": {
+        "value": "Poskipuna"
+      },
+      "fil": {
+        "value": "Blush"
+      },
+      "fr": {
+        "value": "Fard à joues",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Luisneach"
+      },
+      "ha": {
+        "value": "Blush"
+      },
+      "he": {
+        "value": "סומק",
+        "romanization": "somek"
+      },
+      "hi": {
+        "value": "ब्लश",
+        "romanization": "blash"
+      },
+      "hu": {
+        "value": "Pirosító"
+      },
+      "hr": {
+        "value": "Rumenilo"
+      },
+      "id": {
+        "value": "Perona pipi"
+      },
+      "is": {
+        "value": "Kinnalitur"
+      },
+      "it": {
+        "value": "Fard",
+        "article": "il"
+      },
+      "ja": {
+        "value": "チーク",
+        "hiragana": "ちーく",
+        "katakana": "チーク",
+        "romanization": "chīku"
+      },
+      "ko": {
+        "value": "블러셔",
+        "romanization": "beulleosyeo"
+      },
+      "lt": {
+        "value": "Skaistalai"
+      },
+      "lv": {
+        "value": "Vaigu sārtums"
+      },
+      "mn": {
+        "value": "Хацрын будаг",
+        "romanization": "Khatsryn budag"
+      },
+      "ms": {
+        "value": "Pemerah pipi"
+      },
+      "nb": {
+        "value": "Rouge",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Blush",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Róż do policzków"
+      },
+      "pt-BR": {
+        "value": "Blush",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Blush",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Fard de obraz"
+      },
+      "ru": {
+        "value": "Румяна",
+        "romanization": "Rumyana"
+      },
+      "sk": {
+        "value": "Lícenka"
+      },
+      "sl": {
+        "value": "Rdečilo"
+      },
+      "sq": {
+        "value": "Blush"
+      },
+      "sv": {
+        "value": "Rouge",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Blashi"
+      },
+      "th": {
+        "value": "บลัชออน",
+        "romanization": "blat on"
+      },
+      "tr": {
+        "value": "Allık"
+      },
+      "uk": {
+        "value": "Рум’яна",
+        "romanization": "Rumyana"
+      },
+      "ur": {
+        "value": "بلش",
+        "romanization": "blash"
+      },
+      "uz": {
+        "value": "Rumyona"
+      },
+      "vi": {
+        "value": "Phấn má hồng"
+      },
+      "zh": {
+        "value": "腮红",
+        "romanization": "sāihóng"
+      }
+    },
+    "foundation": {
+      "with_image": true,
+      "ar": {
+        "value": "أساس",
+        "romanization": "asas"
+      },
+      "az": {
+        "value": "Ton kremi"
+      },
+      "be": {
+        "value": "Аснова"
+      },
+      "bg": {
+        "value": "Фон дьо тен",
+        "romanization": "Fon dyo ten"
+      },
+      "bn": {
+        "value": "ফাউন্ডেশন",
+        "romanization": "phaunḍeshon"
+      },
+      "ca": {
+        "value": "Base de maquillatge",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Make-up"
+      },
+      "da": {
+        "value": "Foundation",
+        "article": "en"
+      },
+      "de": {
+        "value": "Foundation",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μέικ απ",
+        "article": "το",
+        "romanization": "Meik ap"
+      },
+      "en": {
+        "value": "Foundation"
+      },
+      "es": {
+        "value": "Base de maquillaje",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کرم پودر",
+        "romanization": "kerem pudr"
+      },
+      "fi": {
+        "value": "Meikkivoide"
+      },
+      "fil": {
+        "value": "Foundation"
+      },
+      "fr": {
+        "value": "Fond de teint",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bonnsmideadh"
+      },
+      "ha": {
+        "value": "Tushe"
+      },
+      "he": {
+        "value": "מייקאפ",
+        "romanization": "meikap"
+      },
+      "hi": {
+        "value": "फ़ाउंडेशन",
+        "romanization": "fāunḍeshan"
+      },
+      "hu": {
+        "value": "Alapozó"
+      },
+      "hr": {
+        "value": "Tekući puder"
+      },
+      "id": {
+        "value": "Alas bedak"
+      },
+      "is": {
+        "value": "Farði"
+      },
+      "it": {
+        "value": "Fondotinta",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ファンデーション",
+        "hiragana": "ふぁんでーしょん",
+        "katakana": "ファンデーション",
+        "romanization": "fandēshon"
+      },
+      "ko": {
+        "value": "파운데이션",
+        "romanization": "paundeisyeon"
+      },
+      "lt": {
+        "value": "Makiažo pagrindas"
+      },
+      "lv": {
+        "value": "Tonālais krēms"
+      },
+      "mn": {
+        "value": "Тональ крем",
+        "romanization": "Tonali krem"
+      },
+      "ms": {
+        "value": "Alas bedak"
+      },
+      "nb": {
+        "value": "Foundation",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Foundation",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Podkład"
+      },
+      "pt-BR": {
+        "value": "Base",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Base",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Fond de ten"
+      },
+      "ru": {
+        "value": "Тональный крем",
+        "romanization": "Tonalnyy krem"
+      },
+      "sk": {
+        "value": "Podkladový krém"
+      },
+      "sl": {
+        "value": "Tekoča podlaga"
+      },
+      "sq": {
+        "value": "Fondotintë"
+      },
+      "sv": {
+        "value": "Foundation",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Faundesheni"
+      },
+      "th": {
+        "value": "รองพื้น",
+        "romanization": "rong phuen"
+      },
+      "tr": {
+        "value": "Fondöten"
+      },
+      "uk": {
+        "value": "Тональний крем",
+        "romanization": "Tonalnyy krem"
+      },
+      "ur": {
+        "value": "فاؤنڈیشن",
+        "romanization": "fāunḍeshan"
+      },
+      "uz": {
+        "value": "Tonal krem"
+      },
+      "vi": {
+        "value": "Kem nền"
+      },
+      "zh": {
+        "value": "粉底",
+        "romanization": "fěndǐ"
+      },
+      "not_applicable_to": [
+        "sw"
+      ]
+    },
+    "makeup_brush": {
+      "with_image": true,
+      "ar": {
+        "value": "فرشاة ماكياج",
+        "romanization": "furshat makiyaj"
+      },
+      "az": {
+        "value": "Makiyaj fırçası"
+      },
+      "be": {
+        "value": "Шчотка для макіяжу"
+      },
+      "bg": {
+        "value": "Четка за грим",
+        "romanization": "Chetka za grim"
+      },
+      "bn": {
+        "value": "মেকআপ ব্রাশ",
+        "romanization": "mekoap brash"
+      },
+      "ca": {
+        "value": "Pinzell de maquillatge",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Štěteček na make-up"
+      },
+      "da": {
+        "value": "Makeupbørste",
+        "article": "en"
+      },
+      "de": {
+        "value": "Make-up-Pinsel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πινέλο μακιγιάζ",
+        "article": "το",
+        "romanization": "Pinelo makigiaz"
+      },
+      "en": {
+        "value": "Makeup brush"
+      },
+      "es": {
+        "value": "Brocha de maquillaje",
+        "article": "la"
+      },
+      "fa": {
+        "value": "برس آرایش",
+        "romanization": "beres-e arayesh"
+      },
+      "fi": {
+        "value": "Meikkisivellin"
+      },
+      "fil": {
+        "value": "Makeup brush"
+      },
+      "fr": {
+        "value": "Pinceau à maquillage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Scuab smididh"
+      },
+      "ha": {
+        "value": "Burushi na kwalliya"
+      },
+      "he": {
+        "value": "מברשת איפור",
+        "romanization": "mivreshet ipur"
+      },
+      "hi": {
+        "value": "मेकअप ब्रश",
+        "romanization": "mekap brash"
+      },
+      "hu": {
+        "value": "Sminkecset"
+      },
+      "hr": {
+        "value": "Kist za šminkanje"
+      },
+      "id": {
+        "value": "Kuas rias"
+      },
+      "is": {
+        "value": "Förðunarbursti"
+      },
+      "it": {
+        "value": "Pennello da trucco",
+        "article": "il"
+      },
+      "ja": {
+        "value": "メイクブラシ",
+        "hiragana": "めいくぶらし",
+        "katakana": "メイクブラシ",
+        "romanization": "meikuburashi"
+      },
+      "ko": {
+        "value": "메이크업 브러시",
+        "romanization": "meikeueop beureosi"
+      },
+      "lt": {
+        "value": "Makiažo teptukas"
+      },
+      "lv": {
+        "value": "Grima ota"
+      },
+      "mn": {
+        "value": "Нүүр будалтын багс",
+        "romanization": "Nüür budaltyn bags"
+      },
+      "ms": {
+        "value": "Berus solekan"
+      },
+      "nb": {
+        "value": "Sminkebørste",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Make-upkwast",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pędzel do makijażu"
+      },
+      "pt-BR": {
+        "value": "Pincel de maquiagem",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pincel de maquilhagem",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pensulă de machiaj"
+      },
+      "ru": {
+        "value": "Кисточка для макияжа",
+        "romanization": "Kistochka dlya makiyazha"
+      },
+      "sk": {
+        "value": "Štetec na make-up"
+      },
+      "sl": {
+        "value": "Čopič za ličila"
+      },
+      "sq": {
+        "value": "Furçë për makijazh"
+      },
+      "sv": {
+        "value": "Sminkborste",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Brashi ya mapambo"
+      },
+      "th": {
+        "value": "แปรงแต่งหน้า",
+        "romanization": "praeng taeng na"
+      },
+      "tr": {
+        "value": "Makyaj fırçası"
+      },
+      "uk": {
+        "value": "Пензлик для макіяжу",
+        "romanization": "Penzlyk dlya makiyazhu"
+      },
+      "ur": {
+        "value": "میک اپ برش",
+        "romanization": "mek ap brash"
+      },
+      "uz": {
+        "value": "Makiyaj cho‘tkasi"
+      },
+      "vi": {
+        "value": "Cọ trang điểm"
+      },
+      "zh": {
+        "value": "化妆刷",
+        "romanization": "huàzhuāng shuā"
+      }
+    },
+    "tweezers": {
+      "with_image": true,
+      "ar": {
+        "value": "ملقط",
+        "romanization": "milqat"
+      },
+      "az": {
+        "value": "Cımbız"
+      },
+      "be": {
+        "value": "Пінцэт"
+      },
+      "bg": {
+        "value": "Пинсети",
+        "romanization": "Pinseti"
+      },
+      "bn": {
+        "value": "টুইজার",
+        "romanization": "ṭuijar"
+      },
+      "ca": {
+        "value": "Pinces",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Pinzeta"
+      },
+      "da": {
+        "value": "Pincet",
+        "article": "en"
+      },
+      "de": {
+        "value": "Pinzette",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τσιμπιδάκια",
+        "article": "τα",
+        "romanization": "Tsimbidakia"
+      },
+      "en": {
+        "value": "Tweezers"
+      },
+      "es": {
+        "value": "Pinzas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "موچین",
+        "romanization": "muchin"
+      },
+      "fi": {
+        "value": "Pinsetit"
+      },
+      "fil": {
+        "value": "Tweezers"
+      },
+      "fr": {
+        "value": "Pince à épiler",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Pionsúirín"
+      },
+      "ha": {
+        "value": "Matsatsi"
+      },
+      "he": {
+        "value": "פינצטה",
+        "romanization": "pintseta"
+      },
+      "hi": {
+        "value": "चिमटी",
+        "romanization": "chimṭī"
+      },
+      "hu": {
+        "value": "Csipesz"
+      },
+      "hr": {
+        "value": "Pinceta"
+      },
+      "id": {
+        "value": "Pinset"
+      },
+      "is": {
+        "value": "Flísatöng"
+      },
+      "it": {
+        "value": "Pinzette",
+        "article": "le"
+      },
+      "ja": {
+        "value": "毛抜き",
+        "hiragana": "けぬき",
+        "katakana": "ケヌキ",
+        "kanji": "毛抜き",
+        "romanization": "kenuki"
+      },
+      "ko": {
+        "value": "족집게",
+        "romanization": "jokjipge"
+      },
+      "lt": {
+        "value": "Pincetas"
+      },
+      "lv": {
+        "value": "Pincete"
+      },
+      "mn": {
+        "value": "Чимхүүр",
+        "romanization": "Chimkhüür"
+      },
+      "ms": {
+        "value": "Penyepit kecil"
+      },
+      "nb": {
+        "value": "Pinsett",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Pincet",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Pinceta"
+      },
+      "pt-BR": {
+        "value": "Pinça",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pinça",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pensetă"
+      },
+      "ru": {
+        "value": "Пинцет",
+        "romanization": "Pintset"
+      },
+      "sk": {
+        "value": "Pinzeta"
+      },
+      "sl": {
+        "value": "Pinceta"
+      },
+      "sq": {
+        "value": "Pincetë"
+      },
+      "sv": {
+        "value": "Pincett",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kibano"
+      },
+      "th": {
+        "value": "แหนบ",
+        "romanization": "naep"
+      },
+      "tr": {
+        "value": "Cımbız"
+      },
+      "uk": {
+        "value": "Пінцет",
+        "romanization": "Pintset"
+      },
+      "ur": {
+        "value": "چمٹی",
+        "romanization": "chimṭī"
+      },
+      "uz": {
+        "value": "Pinset"
+      },
+      "vi": {
+        "value": "Nhíp"
+      },
+      "zh": {
+        "value": "镊子",
+        "romanization": "nièzi"
+      }
+    }
+  }
+}

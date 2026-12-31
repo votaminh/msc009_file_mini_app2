@@ -1,0 +1,2183 @@
+{
+  "default": {
+    "pain": {
+      "ar": {
+        "value": "ألم",
+        "romanization": "alam"
+      },
+      "az": {
+        "value": "Ağrı"
+      },
+      "be": {
+        "value": "Боль"
+      },
+      "bg": {
+        "value": "Болка",
+        "romanization": "Bolka"
+      },
+      "bn": {
+        "value": "ব্যথা",
+        "romanization": "byatha"
+      },
+      "ca": {
+        "value": "Dolor",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bolest"
+      },
+      "da": {
+        "value": "Smerte",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schmerzen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πόνος",
+        "article": "ο",
+        "romanization": "Ponos"
+      },
+      "en": {
+        "value": "Pain"
+      },
+      "es": {
+        "value": "Dolor",
+        "article": "el"
+      },
+      "fa": {
+        "value": "درد",
+        "romanization": "dard"
+      },
+      "fi": {
+        "value": "Kipu"
+      },
+      "fil": {
+        "value": "Sakit"
+      },
+      "fr": {
+        "value": "Douleur",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Pian"
+      },
+      "ha": {
+        "value": "Ciwo"
+      },
+      "he": {
+        "value": "כאב",
+        "romanization": "ke'ev"
+      },
+      "hi": {
+        "value": "दर्द",
+        "romanization": "dard"
+      },
+      "hu": {
+        "value": "Fájdalom"
+      },
+      "hr": {
+        "value": "Bol"
+      },
+      "id": {
+        "value": "Rasa sakit"
+      },
+      "is": {
+        "value": "Sársauki"
+      },
+      "it": {
+        "value": "Dolore",
+        "article": "il"
+      },
+      "ja": {
+        "value": "痛み",
+        "hiragana": "いたみ",
+        "katakana": "イタミ",
+        "kanji": "痛み",
+        "romanization": "itami"
+      },
+      "ko": {
+        "value": "통증",
+        "romanization": "tongjeung"
+      },
+      "lt": {
+        "value": "Skausmas"
+      },
+      "lv": {
+        "value": "Sāpes"
+      },
+      "mn": {
+        "value": "Өвдөлт",
+        "romanization": "Övdölt"
+      },
+      "ms": {
+        "value": "Sakit"
+      },
+      "nb": {
+        "value": "Smerte",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Pijn",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ból"
+      },
+      "pt-BR": {
+        "value": "Dor",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Dor",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Durere"
+      },
+      "ru": {
+        "value": "Боль",
+        "romanization": "Bol"
+      },
+      "sk": {
+        "value": "Bolesť"
+      },
+      "sl": {
+        "value": "Bolečina"
+      },
+      "sq": {
+        "value": "Dhimbje"
+      },
+      "sv": {
+        "value": "Smärta",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Maumivu"
+      },
+      "th": {
+        "value": "ความเจ็บปวด",
+        "romanization": "khwam chep puat"
+      },
+      "tr": {
+        "value": "Ağrı"
+      },
+      "uk": {
+        "value": "Біль",
+        "romanization": "Bil"
+      },
+      "ur": {
+        "value": "درد",
+        "romanization": "dard"
+      },
+      "uz": {
+        "value": "Og‘riq"
+      },
+      "vi": {
+        "value": "Đau"
+      },
+      "zh": {
+        "value": "疼痛",
+        "romanization": "téngtòng"
+      }
+    },
+    "fever": {
+      "with_image": true,
+      "ar": {
+        "value": "حمى",
+        "romanization": "humma"
+      },
+      "az": {
+        "value": "Qızdırma"
+      },
+      "be": {
+        "value": "Ліхаманка"
+      },
+      "bg": {
+        "value": "Треска",
+        "romanization": "Treska"
+      },
+      "bn": {
+        "value": "জ্বর",
+        "romanization": "jbor"
+      },
+      "ca": {
+        "value": "Febre",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Horečka"
+      },
+      "da": {
+        "value": "Feber",
+        "article": "en"
+      },
+      "de": {
+        "value": "Fieber",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πυρετός",
+        "article": "ο",
+        "romanization": "Pyretos"
+      },
+      "en": {
+        "value": "Fever"
+      },
+      "es": {
+        "value": "Fiebre",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تب",
+        "romanization": "tab"
+      },
+      "fi": {
+        "value": "Kuume"
+      },
+      "fil": {
+        "value": "Lagnat"
+      },
+      "fr": {
+        "value": "Fièvre",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Fiabhras"
+      },
+      "ha": {
+        "value": "Zazzabi"
+      },
+      "he": {
+        "value": "חום",
+        "romanization": "khom"
+      },
+      "hi": {
+        "value": "बुखार",
+        "romanization": "bukhār"
+      },
+      "hu": {
+        "value": "Láz"
+      },
+      "hr": {
+        "value": "Vrućica"
+      },
+      "id": {
+        "value": "Demam"
+      },
+      "is": {
+        "value": "Hiti"
+      },
+      "it": {
+        "value": "Febbre",
+        "article": "la"
+      },
+      "ja": {
+        "value": "熱",
+        "hiragana": "ねつ",
+        "katakana": "ネツ",
+        "kanji": "熱",
+        "romanization": "netsu"
+      },
+      "ko": {
+        "value": "열",
+        "romanization": "yeol"
+      },
+      "lt": {
+        "value": "Karščiavimas"
+      },
+      "lv": {
+        "value": "Drudzis"
+      },
+      "mn": {
+        "value": "Халууралт",
+        "romanization": "Khaluuralt"
+      },
+      "ms": {
+        "value": "Demam"
+      },
+      "nb": {
+        "value": "Feber",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Koorts",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Gorączka"
+      },
+      "pt-BR": {
+        "value": "Febre",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Febre",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Febră"
+      },
+      "ru": {
+        "value": "Жар",
+        "romanization": "Zhar"
+      },
+      "sk": {
+        "value": "Horúčka"
+      },
+      "sl": {
+        "value": "Vročina"
+      },
+      "sq": {
+        "value": "Ethe"
+      },
+      "sv": {
+        "value": "Feber"
+      },
+      "sw": {
+        "value": "Homa"
+      },
+      "th": {
+        "value": "ไข้",
+        "romanization": "khai"
+      },
+      "tr": {
+        "value": "Ateş"
+      },
+      "uk": {
+        "value": "Лихоманка",
+        "romanization": "Lykhomanka"
+      },
+      "ur": {
+        "value": "بخار",
+        "romanization": "bukhār"
+      },
+      "uz": {
+        "value": "Isitma"
+      },
+      "vi": {
+        "value": "Sốt"
+      },
+      "zh": {
+        "value": "发烧",
+        "romanization": "fāshāo"
+      }
+    },
+    "headache": {
+      "with_image": true,
+      "ar": {
+        "value": "صداع",
+        "romanization": "suda'"
+      },
+      "az": {
+        "value": "Baş ağrısı"
+      },
+      "be": {
+        "value": "Галаўны боль"
+      },
+      "bg": {
+        "value": "Главоболие",
+        "romanization": "Glavobolie"
+      },
+      "bn": {
+        "value": "মাথাব্যথা",
+        "romanization": "mathabyatha"
+      },
+      "ca": {
+        "value": "Mal de cap",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bolest hlavy"
+      },
+      "da": {
+        "value": "Hovedpine",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kopfschmerzen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πονοκέφαλος",
+        "article": "ο",
+        "romanization": "Ponokefalos"
+      },
+      "en": {
+        "value": "Headache"
+      },
+      "es": {
+        "value": "Dolor de cabeza",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سردرد",
+        "romanization": "sardard"
+      },
+      "fi": {
+        "value": "Päänsärky"
+      },
+      "fil": {
+        "value": "Sakit ng ulo"
+      },
+      "fr": {
+        "value": "Mal de tête",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tinneas cinn"
+      },
+      "ha": {
+        "value": "Ciwon kai"
+      },
+      "he": {
+        "value": "כאב ראש",
+        "romanization": "ke'ev rosh"
+      },
+      "hi": {
+        "value": "सिर दर्द",
+        "romanization": "sir dard"
+      },
+      "hu": {
+        "value": "Fejfájás"
+      },
+      "hr": {
+        "value": "Glavobolja"
+      },
+      "id": {
+        "value": "Sakit kepala"
+      },
+      "is": {
+        "value": "Höfuðverkur"
+      },
+      "it": {
+        "value": "Mal di testa",
+        "article": "il"
+      },
+      "ja": {
+        "value": "頭痛",
+        "hiragana": "ずつう",
+        "katakana": "ズツウ",
+        "kanji": "頭痛",
+        "romanization": "zutsū"
+      },
+      "ko": {
+        "value": "두통",
+        "romanization": "dutong"
+      },
+      "lt": {
+        "value": "Galvos skausmas"
+      },
+      "lv": {
+        "value": "Galvassāpes"
+      },
+      "mn": {
+        "value": "Толгойн өвдөлт",
+        "romanization": "Tolgoyn övdölt"
+      },
+      "ms": {
+        "value": "Sakit kepala"
+      },
+      "nb": {
+        "value": "Hodepine",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Hoofdpijn",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ból głowy"
+      },
+      "pt-BR": {
+        "value": "Dor de cabeça",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Dor de cabeça",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Durere de cap"
+      },
+      "ru": {
+        "value": "Головная боль",
+        "romanization": "Golovnaya bol"
+      },
+      "sk": {
+        "value": "Bolesť hlavy"
+      },
+      "sl": {
+        "value": "Glavobol"
+      },
+      "sq": {
+        "value": "Dhimbje koke"
+      },
+      "sv": {
+        "value": "Huvudvärk"
+      },
+      "sw": {
+        "value": "Maumivu ya kichwa"
+      },
+      "th": {
+        "value": "ปวดหัว",
+        "romanization": "puat hua"
+      },
+      "tr": {
+        "value": "Baş ağrısı"
+      },
+      "uk": {
+        "value": "Головний біль",
+        "romanization": "Holovnyy bil"
+      },
+      "ur": {
+        "value": "سر درد",
+        "romanization": "sar dard"
+      },
+      "uz": {
+        "value": "Bosh og‘rig‘i"
+      },
+      "vi": {
+        "value": "Đau đầu"
+      },
+      "zh": {
+        "value": "头痛",
+        "romanization": "tóutòng"
+      }
+    },
+    "cough": {
+      "ar": {
+        "value": "سعال",
+        "romanization": "su'al"
+      },
+      "az": {
+        "value": "Öskürək"
+      },
+      "be": {
+        "value": "Кашаль"
+      },
+      "bg": {
+        "value": "Кашлица",
+        "romanization": "Kashlitsa"
+      },
+      "bn": {
+        "value": "কাশি",
+        "romanization": "kashi"
+      },
+      "ca": {
+        "value": "Tos",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kašel"
+      },
+      "da": {
+        "value": "Hoste",
+        "article": "en"
+      },
+      "de": {
+        "value": "Husten",
+        "article": "der"
+      },
+      "el": {
+        "value": "Βήχας",
+        "article": "ο",
+        "romanization": "Vichas"
+      },
+      "en": {
+        "value": "Cough"
+      },
+      "es": {
+        "value": "Tos",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سرفه",
+        "romanization": "sorfeh"
+      },
+      "fi": {
+        "value": "Yskä"
+      },
+      "fil": {
+        "value": "Ubo"
+      },
+      "fr": {
+        "value": "Toux",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Casacht"
+      },
+      "ha": {
+        "value": "Tari"
+      },
+      "he": {
+        "value": "שיעול",
+        "romanization": "shi'ul"
+      },
+      "hi": {
+        "value": "खाँसी",
+        "romanization": "khānsī"
+      },
+      "hu": {
+        "value": "Köhögés"
+      },
+      "hr": {
+        "value": "Kašalj"
+      },
+      "id": {
+        "value": "Batuk"
+      },
+      "is": {
+        "value": "Hósti"
+      },
+      "it": {
+        "value": "Tosse",
+        "article": "la"
+      },
+      "ja": {
+        "value": "咳",
+        "hiragana": "せき",
+        "katakana": "セキ",
+        "kanji": "咳",
+        "romanization": "seki"
+      },
+      "ko": {
+        "value": "기침",
+        "romanization": "gichim"
+      },
+      "lt": {
+        "value": "Kosulys"
+      },
+      "lv": {
+        "value": "Klepus"
+      },
+      "mn": {
+        "value": "Ханиалга",
+        "romanization": "Khanialga"
+      },
+      "ms": {
+        "value": "Batuk"
+      },
+      "nb": {
+        "value": "Hoste",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Hoest",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kaszel"
+      },
+      "pt-BR": {
+        "value": "Tosse",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Tosse",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Tuse"
+      },
+      "ru": {
+        "value": "Кашель",
+        "romanization": "Kashel"
+      },
+      "sk": {
+        "value": "Kašeľ"
+      },
+      "sl": {
+        "value": "Kašelj"
+      },
+      "sq": {
+        "value": "Kollë"
+      },
+      "sv": {
+        "value": "Hosta"
+      },
+      "sw": {
+        "value": "Kikohozi"
+      },
+      "th": {
+        "value": "ไอ",
+        "romanization": "ai"
+      },
+      "tr": {
+        "value": "Öksürük"
+      },
+      "uk": {
+        "value": "Кашель",
+        "romanization": "Kashel"
+      },
+      "ur": {
+        "value": "کھانسی",
+        "romanization": "khānsī"
+      },
+      "uz": {
+        "value": "Yo‘tal"
+      },
+      "vi": {
+        "value": "Ho"
+      },
+      "zh": {
+        "value": "咳嗽",
+        "romanization": "késou"
+      }
+    },
+    "sore_throat": {
+      "ar": {
+        "value": "التهاب الحلق",
+        "romanization": "iltihab al-halq"
+      },
+      "az": {
+        "value": "Boğaz ağrısı"
+      },
+      "be": {
+        "value": "Боль у горле"
+      },
+      "bg": {
+        "value": "Болка в гърлото",
+        "romanization": "Bolka v garloto"
+      },
+      "bn": {
+        "value": "গলা ব্যথা",
+        "romanization": "gola byatha"
+      },
+      "ca": {
+        "value": "Mal de gola",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bolest v krku"
+      },
+      "da": {
+        "value": "Ondt i halsen"
+      },
+      "de": {
+        "value": "Halsschmerzen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πονόλαιμος",
+        "article": "ο",
+        "romanization": "Ponolaimos"
+      },
+      "en": {
+        "value": "Sore throat"
+      },
+      "es": {
+        "value": "Dolor de garganta",
+        "article": "el"
+      },
+      "fa": {
+        "value": "گلودرد",
+        "romanization": "galu dard"
+      },
+      "fi": {
+        "value": "Kurkkukipu"
+      },
+      "fil": {
+        "value": "Masakit na lalamunan"
+      },
+      "fr": {
+        "value": "Mal de gorge",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Scornach thinn"
+      },
+      "ha": {
+        "value": "Ciwon makogwaro"
+      },
+      "he": {
+        "value": "כאב גרון",
+        "romanization": "ke'ev garon"
+      },
+      "hi": {
+        "value": "गले में खराश",
+        "romanization": "gale men kharāsh"
+      },
+      "hu": {
+        "value": "Torokfájás"
+      },
+      "hr": {
+        "value": "Grlobolja"
+      },
+      "id": {
+        "value": "Sakit tenggorokan"
+      },
+      "is": {
+        "value": "Hálsbólga"
+      },
+      "it": {
+        "value": "Mal di gola",
+        "article": "il"
+      },
+      "ja": {
+        "value": "のどの痛み",
+        "hiragana": "のどのいたみ",
+        "katakana": "ノドノイタミ",
+        "kanji": "喉の痛み",
+        "romanization": "nodo no itami"
+      },
+      "ko": {
+        "value": "인후통",
+        "romanization": "inhutong"
+      },
+      "lt": {
+        "value": "Gerklės skausmas"
+      },
+      "lv": {
+        "value": "Kakla sāpes"
+      },
+      "mn": {
+        "value": "Хоолойн өвдөлт",
+        "romanization": "Khooloyn övdölt"
+      },
+      "ms": {
+        "value": "Sakit tekak"
+      },
+      "nb": {
+        "value": "Sår hals",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Keelpijn",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ból gardła"
+      },
+      "pt-BR": {
+        "value": "Dor de garganta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Dor de garganta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Durere în gât"
+      },
+      "ru": {
+        "value": "Боль в горле",
+        "romanization": "Bol v gorle"
+      },
+      "sk": {
+        "value": "Bolesť hrdla"
+      },
+      "sl": {
+        "value": "Vneto grlo"
+      },
+      "sq": {
+        "value": "Dhimbje fyti"
+      },
+      "sv": {
+        "value": "Halsont"
+      },
+      "sw": {
+        "value": "Maumivu ya koo"
+      },
+      "th": {
+        "value": "เจ็บคอ",
+        "romanization": "chep kho"
+      },
+      "tr": {
+        "value": "Boğaz ağrısı"
+      },
+      "uk": {
+        "value": "Біль у горлі",
+        "romanization": "Bil u horli"
+      },
+      "ur": {
+        "value": "گلے کی سوزش",
+        "romanization": "gale kī sozish"
+      },
+      "uz": {
+        "value": "Tomoq og‘rig‘i"
+      },
+      "vi": {
+        "value": "Đau họng"
+      },
+      "zh": {
+        "value": "咽喉痛",
+        "romanization": "yānhóu tòng"
+      }
+    },
+    "stomachache": {
+      "with_image": true,
+      "ar": {
+        "value": "آلام المعدة",
+        "romanization": "alam al-ma'ida"
+      },
+      "az": {
+        "value": "Mədə ağrısı"
+      },
+      "be": {
+        "value": "Боль у страўніку"
+      },
+      "bg": {
+        "value": "Болка в стомаха",
+        "romanization": "Bolka v stomaha"
+      },
+      "bn": {
+        "value": "পেটের ব্যথা",
+        "romanization": "peṭer byatha"
+      },
+      "ca": {
+        "value": "Mal de panxa",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bolest břicha"
+      },
+      "da": {
+        "value": "Mavepine",
+        "article": "en"
+      },
+      "de": {
+        "value": "Magenschmerzen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Στομαχόπονος",
+        "article": "ο",
+        "romanization": "Stomachoponos"
+      },
+      "en": {
+        "value": "Stomachache"
+      },
+      "es": {
+        "value": "Dolor de estómago",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دل‌درد",
+        "romanization": "del dard"
+      },
+      "fi": {
+        "value": "Vatsakipu"
+      },
+      "fil": {
+        "value": "Sakit ng tiyan"
+      },
+      "fr": {
+        "value": "Mal de ventre",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tinneas boilg"
+      },
+      "ha": {
+        "value": "Ciwon ciki"
+      },
+      "he": {
+        "value": "כאב בטן",
+        "romanization": "ke'ev beten"
+      },
+      "hi": {
+        "value": "पेट दर्द",
+        "romanization": "peṭ dard"
+      },
+      "hu": {
+        "value": "Hasfájás"
+      },
+      "hr": {
+        "value": "Bol u trbuhu"
+      },
+      "id": {
+        "value": "Sakit perut"
+      },
+      "is": {
+        "value": "Magaverkur"
+      },
+      "it": {
+        "value": "Mal di stomaco",
+        "article": "il"
+      },
+      "ja": {
+        "value": "腹痛",
+        "hiragana": "ふくつう",
+        "katakana": "フクツウ",
+        "kanji": "腹痛",
+        "romanization": "fukutsū"
+      },
+      "ko": {
+        "value": "위통",
+        "romanization": "witong"
+      },
+      "lt": {
+        "value": "Skrandžio skausmas"
+      },
+      "lv": {
+        "value": "Vēdera sāpes"
+      },
+      "mn": {
+        "value": "Ходоодны өвдөлт",
+        "romanization": "Khodoodny övdölt"
+      },
+      "ms": {
+        "value": "Sakit perut"
+      },
+      "nb": {
+        "value": "Magesmerter"
+      },
+      "nl": {
+        "value": "Buikpijn",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ból brzucha"
+      },
+      "pt-BR": {
+        "value": "Dor de estômago",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Dor de estômago",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Durere de stomac"
+      },
+      "ru": {
+        "value": "Боль в животе",
+        "romanization": "Bol v zhivote"
+      },
+      "sk": {
+        "value": "Bolesť brucha"
+      },
+      "sl": {
+        "value": "Bolečina v trebuhu"
+      },
+      "sq": {
+        "value": "Dhimbje stomaku"
+      },
+      "sv": {
+        "value": "Magont"
+      },
+      "sw": {
+        "value": "Maumivu ya tumbo"
+      },
+      "th": {
+        "value": "ปวดท้อง",
+        "romanization": "puat thong"
+      },
+      "tr": {
+        "value": "Mide ağrısı"
+      },
+      "uk": {
+        "value": "Біль у животі",
+        "romanization": "Bil u zhyvoti"
+      },
+      "ur": {
+        "value": "معدے کا درد",
+        "romanization": "ma'de kā dard"
+      },
+      "uz": {
+        "value": "Qorin og‘rig‘i"
+      },
+      "vi": {
+        "value": "Đau bụng"
+      },
+      "zh": {
+        "value": "肚子痛",
+        "romanization": "dùzi tòng"
+      }
+    },
+    "toothache": {
+      "with_image": true,
+      "ar": {
+        "value": "وجع الأسنان",
+        "romanization": "waja' al-asnan"
+      },
+      "az": {
+        "value": "Diş ağrısı"
+      },
+      "be": {
+        "value": "Зубны боль"
+      },
+      "bg": {
+        "value": "Зъбобол",
+        "romanization": "Zabobol"
+      },
+      "bn": {
+        "value": "দাঁতের ব্যথা",
+        "romanization": "danter byatha"
+      },
+      "ca": {
+        "value": "Mal de queixal",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bolest zubů"
+      },
+      "da": {
+        "value": "Tandpine",
+        "article": "en"
+      },
+      "de": {
+        "value": "Zahnschmerzen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πονόδοντος",
+        "article": "ο",
+        "romanization": "Ponodondos"
+      },
+      "en": {
+        "value": "Toothache"
+      },
+      "es": {
+        "value": "Dolor de muelas",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دندان‌درد",
+        "romanization": "dandan dard"
+      },
+      "fi": {
+        "value": "Hammassärky"
+      },
+      "fil": {
+        "value": "Sakit ng ngipin"
+      },
+      "fr": {
+        "value": "Mal de dents",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tinneas fiacaile"
+      },
+      "ha": {
+        "value": "Ciwon hakori"
+      },
+      "he": {
+        "value": "כאב שן",
+        "romanization": "ke'ev shen"
+      },
+      "hi": {
+        "value": "दाँत दर्द",
+        "romanization": "dānt dard"
+      },
+      "hu": {
+        "value": "Fogfájás"
+      },
+      "hr": {
+        "value": "Zubobolja"
+      },
+      "id": {
+        "value": "Sakit gigi"
+      },
+      "is": {
+        "value": "Tannverkur"
+      },
+      "it": {
+        "value": "Mal di denti",
+        "article": "il"
+      },
+      "ja": {
+        "value": "歯痛",
+        "hiragana": "しつう",
+        "katakana": "シツウ",
+        "kanji": "歯痛",
+        "romanization": "shitsū"
+      },
+      "ko": {
+        "value": "치통",
+        "romanization": "chitong"
+      },
+      "lt": {
+        "value": "Danties skausmas"
+      },
+      "lv": {
+        "value": "Zobu sāpes"
+      },
+      "mn": {
+        "value": "Шүдний өвдөлт",
+        "romanization": "Shüdniy övdölt"
+      },
+      "ms": {
+        "value": "Sakit gigi"
+      },
+      "nb": {
+        "value": "Tannverk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Tandpijn",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ból zęba"
+      },
+      "pt-BR": {
+        "value": "Dor de dente",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Dor de dentes",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Durere de dinți"
+      },
+      "ru": {
+        "value": "Зубная боль",
+        "romanization": "Zubnaya bol"
+      },
+      "sk": {
+        "value": "Bolesť zuba"
+      },
+      "sl": {
+        "value": "Zobobol"
+      },
+      "sq": {
+        "value": "Dhimbje dhëmbi"
+      },
+      "sv": {
+        "value": "Tandvärk"
+      },
+      "sw": {
+        "value": "Maumivu ya jino"
+      },
+      "th": {
+        "value": "ปวดฟัน",
+        "romanization": "puat fan"
+      },
+      "tr": {
+        "value": "Diş ağrısı"
+      },
+      "uk": {
+        "value": "Зубний біль",
+        "romanization": "Zubnyy bil"
+      },
+      "ur": {
+        "value": "دانت کا درد",
+        "romanization": "dānt kā dard"
+      },
+      "uz": {
+        "value": "Tish og‘rig‘i"
+      },
+      "vi": {
+        "value": "Đau răng"
+      },
+      "zh": {
+        "value": "牙痛",
+        "romanization": "yátòng"
+      }
+    },
+    "earache": {
+      "ar": {
+        "value": "وجع الأذن",
+        "romanization": "waja' al-udhun"
+      },
+      "az": {
+        "value": "Qulaq ağrısı"
+      },
+      "be": {
+        "value": "Боль у вушах"
+      },
+      "bg": {
+        "value": "Болка в ухото",
+        "romanization": "Bolka v uhoto"
+      },
+      "bn": {
+        "value": "কানের ব্যথা",
+        "romanization": "kaner byatha"
+      },
+      "ca": {
+        "value": "Mal d’orelles",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bolest ucha"
+      },
+      "da": {
+        "value": "Ørepine",
+        "article": "en"
+      },
+      "de": {
+        "value": "Ohrenschmerzen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πόνος στο αυτί",
+        "article": "ο",
+        "romanization": "Ponos sto afti"
+      },
+      "en": {
+        "value": "Earache"
+      },
+      "es": {
+        "value": "Dolor de oídos",
+        "article": "el"
+      },
+      "fa": {
+        "value": "گوش‌درد",
+        "romanization": "gushdard"
+      },
+      "fi": {
+        "value": "Korvasärky"
+      },
+      "fil": {
+        "value": "Sakit sa tainga"
+      },
+      "fr": {
+        "value": "Mal d’oreille",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Pian chluaise"
+      },
+      "ha": {
+        "value": "Ciwon kunne"
+      },
+      "he": {
+        "value": "כאב אוזניים",
+        "romanization": "ke'ev oznayim"
+      },
+      "hi": {
+        "value": "कान का दर्द",
+        "romanization": "kān kā dard"
+      },
+      "hu": {
+        "value": "Fülfájás"
+      },
+      "hr": {
+        "value": "Bol u uhu"
+      },
+      "id": {
+        "value": "Sakit telinga"
+      },
+      "is": {
+        "value": "Eyrnaverkur"
+      },
+      "it": {
+        "value": "Mal d’orecchi",
+        "article": "il"
+      },
+      "ja": {
+        "value": "耳の痛み",
+        "hiragana": "みみのいたみ",
+        "katakana": "ミミノイタミ",
+        "kanji": "耳の痛み",
+        "romanization": "mimi no itami"
+      },
+      "ko": {
+        "value": "귀앓이",
+        "romanization": "gwiari"
+      },
+      "lt": {
+        "value": "Ausies skausmas"
+      },
+      "lv": {
+        "value": "Ausu sāpes"
+      },
+      "mn": {
+        "value": "Чихний өвдөлт",
+        "romanization": "Chikhniy övdölt"
+      },
+      "ms": {
+        "value": "Sakit telinga"
+      },
+      "nb": {
+        "value": "Øreverk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Oorpijn",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ból ucha"
+      },
+      "pt-BR": {
+        "value": "Dor de ouvido",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Dor de ouvidos",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Durere de urechi"
+      },
+      "ru": {
+        "value": "Боль в ухе",
+        "romanization": "Bol v ukhe"
+      },
+      "sk": {
+        "value": "Bolesť ucha"
+      },
+      "sl": {
+        "value": "Bolečina v ušesu"
+      },
+      "sq": {
+        "value": "Dhimbje veshi"
+      },
+      "sv": {
+        "value": "Öronvärk"
+      },
+      "sw": {
+        "value": "Maumivu ya sikio"
+      },
+      "th": {
+        "value": "ปวดหู",
+        "romanization": "puat hu"
+      },
+      "tr": {
+        "value": "Kulak ağrısı"
+      },
+      "uk": {
+        "value": "Біль у вусі",
+        "romanization": "Bil u vusi"
+      },
+      "ur": {
+        "value": "کان کا درد",
+        "romanization": "kān kā dard"
+      },
+      "uz": {
+        "value": "Quloq og‘rig‘i"
+      },
+      "vi": {
+        "value": "Đau tai"
+      },
+      "zh": {
+        "value": "耳痛",
+        "romanization": "ěrtòng"
+      }
+    },
+    "sneeze": {
+      "ar": {
+        "value": "عطاس",
+        "romanization": "utas"
+      },
+      "az": {
+        "value": "Asqırma"
+      },
+      "be": {
+        "value": "Чханне"
+      },
+      "bg": {
+        "value": "Кихане",
+        "romanization": "Kihane"
+      },
+      "bn": {
+        "value": "হাঁচি",
+        "romanization": "hanchi"
+      },
+      "ca": {
+        "value": "Esternut",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Kýchání"
+      },
+      "da": {
+        "value": "Nys",
+        "article": "et"
+      },
+      "de": {
+        "value": "Niesen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Φτέρνισμα",
+        "article": "το",
+        "romanization": "Fternisma"
+      },
+      "en": {
+        "value": "Sneeze"
+      },
+      "es": {
+        "value": "Estornudo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "عطسه",
+        "romanization": "atseh"
+      },
+      "fi": {
+        "value": "Aivastus"
+      },
+      "fil": {
+        "value": "Bahing"
+      },
+      "fr": {
+        "value": "Éternuement",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Sraoth"
+      },
+      "ha": {
+        "value": "Atishawa"
+      },
+      "he": {
+        "value": "עיטוש",
+        "romanization": "itush"
+      },
+      "hi": {
+        "value": "छींक",
+        "romanization": "chhīnk"
+      },
+      "hu": {
+        "value": "Tüsszentés"
+      },
+      "hr": {
+        "value": "Kihanje"
+      },
+      "id": {
+        "value": "Bersin"
+      },
+      "is": {
+        "value": "Hnerri"
+      },
+      "it": {
+        "value": "Starnuto",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "くしゃみ",
+        "hiragana": "くしゃみ",
+        "katakana": "クシャミ",
+        "kanji": "嚏",
+        "romanization": "kushami"
+      },
+      "ko": {
+        "value": "재채기",
+        "romanization": "jaechaegi"
+      },
+      "lt": {
+        "value": "Čiaudulys"
+      },
+      "lv": {
+        "value": "Šķaudīšana"
+      },
+      "mn": {
+        "value": "Найтаалт",
+        "romanization": "Naytaalt"
+      },
+      "ms": {
+        "value": "Bersin"
+      },
+      "nb": {
+        "value": "Nys",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Nies",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kichnięcie"
+      },
+      "pt-BR": {
+        "value": "Espirro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Espirro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Strănut"
+      },
+      "ru": {
+        "value": "Чихание",
+        "romanization": "Chikhaniye"
+      },
+      "sk": {
+        "value": "Kýchanie"
+      },
+      "sl": {
+        "value": "Kihanje"
+      },
+      "sq": {
+        "value": "Teshtim"
+      },
+      "sv": {
+        "value": "Nysning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kupiga chafya"
+      },
+      "th": {
+        "value": "จาม",
+        "romanization": "cham"
+      },
+      "tr": {
+        "value": "Hapşırık"
+      },
+      "uk": {
+        "value": "Чхання",
+        "romanization": "Chkhannya"
+      },
+      "ur": {
+        "value": "چھینک",
+        "romanization": "chhīnk"
+      },
+      "uz": {
+        "value": "Aksirish"
+      },
+      "vi": {
+        "value": "Hắt xì hơi"
+      },
+      "zh": {
+        "value": "打喷嚏",
+        "romanization": "dǎ pēntì"
+      }
+    },
+    "vomit": {
+      "with_image": true,
+      "ar": {
+        "value": "تقيؤ",
+        "romanization": "taqayyu'"
+      },
+      "az": {
+        "value": "Qusma"
+      },
+      "be": {
+        "value": "Ваніты"
+      },
+      "bg": {
+        "value": "Повръщане",
+        "romanization": "Povrashtane"
+      },
+      "bn": {
+        "value": "বমি",
+        "romanization": "bomi"
+      },
+      "ca": {
+        "value": "Vòmit",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Zvracení"
+      },
+      "da": {
+        "value": "Opkastning",
+        "article": "en"
+      },
+      "de": {
+        "value": "Erbrechen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Εμετός",
+        "article": "ο",
+        "romanization": "Emetos"
+      },
+      "en": {
+        "value": "Vomit"
+      },
+      "es": {
+        "value": "Vómito",
+        "article": "el"
+      },
+      "fa": {
+        "value": "استفراغ",
+        "romanization": "estefragh"
+      },
+      "fi": {
+        "value": "Oksentaminen"
+      },
+      "fil": {
+        "value": "Pagsusuka"
+      },
+      "fr": {
+        "value": "Vomissement",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Urlacan"
+      },
+      "ha": {
+        "value": "Amai"
+      },
+      "he": {
+        "value": "הקאה",
+        "romanization": "haka'a"
+      },
+      "hi": {
+        "value": "उल्टी",
+        "romanization": "ulṭī"
+      },
+      "hu": {
+        "value": "Hányás"
+      },
+      "hr": {
+        "value": "Povraćanje"
+      },
+      "id": {
+        "value": "Muntah"
+      },
+      "is": {
+        "value": "Uppköst"
+      },
+      "it": {
+        "value": "Vomito",
+        "article": "il"
+      },
+      "ja": {
+        "value": "嘔吐",
+        "hiragana": "おうと",
+        "katakana": "オウト",
+        "kanji": "嘔吐",
+        "romanization": "ōto"
+      },
+      "ko": {
+        "value": "구토",
+        "romanization": "guto"
+      },
+      "lt": {
+        "value": "Vėmimas"
+      },
+      "lv": {
+        "value": "Vemšana"
+      },
+      "mn": {
+        "value": "Бөөлжилт",
+        "romanization": "Bööljilt"
+      },
+      "ms": {
+        "value": "Muntah"
+      },
+      "nb": {
+        "value": "Oppkast",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Overgeven",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Wymioty"
+      },
+      "pt-BR": {
+        "value": "Vômito",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Vómito",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Vărsături"
+      },
+      "ru": {
+        "value": "Рвота",
+        "romanization": "Rvota"
+      },
+      "sk": {
+        "value": "Vracanie"
+      },
+      "sl": {
+        "value": "Bruhanje"
+      },
+      "sq": {
+        "value": "Të vjella"
+      },
+      "sv": {
+        "value": "Kräkning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kutapika"
+      },
+      "th": {
+        "value": "อาเจียน",
+        "romanization": "achian"
+      },
+      "tr": {
+        "value": "Kusma"
+      },
+      "uk": {
+        "value": "Блювання",
+        "romanization": "Blyuvannya"
+      },
+      "ur": {
+        "value": "قے",
+        "romanization": "qai"
+      },
+      "uz": {
+        "value": "Qusish"
+      },
+      "vi": {
+        "value": "Nôn"
+      },
+      "zh": {
+        "value": "呕吐",
+        "romanization": "ǒutù"
+      }
+    },
+    "colic": {
+      "ar": {
+        "value": "مغص",
+        "romanization": "maghs"
+      },
+      "az": {
+        "value": "Sancı"
+      },
+      "be": {
+        "value": "Колікі"
+      },
+      "bg": {
+        "value": "Колики",
+        "romanization": "Koliki"
+      },
+      "bn": {
+        "value": "শূলব্যথা",
+        "romanization": "shulobyatha"
+      },
+      "ca": {
+        "value": "Còlic",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kolika"
+      },
+      "da": {
+        "value": "Kolik",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kolik",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κολικός",
+        "article": "ο",
+        "romanization": "Kolikos"
+      },
+      "en": {
+        "value": "Colic"
+      },
+      "es": {
+        "value": "Cólico",
+        "article": "el"
+      },
+      "fa": {
+        "value": "قولنج",
+        "romanization": "ghulanj"
+      },
+      "fi": {
+        "value": "Koliikki"
+      },
+      "fil": {
+        "value": "Koliko"
+      },
+      "fr": {
+        "value": "Coliques",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Coiliceam"
+      },
+      "ha": {
+        "value": "Murɗewar ciki"
+      },
+      "he": {
+        "value": "עווית בבטן",
+        "romanization": "avit babeten"
+      },
+      "hi": {
+        "value": "ऐंठन",
+        "romanization": "ainṭhan"
+      },
+      "hu": {
+        "value": "Kólika"
+      },
+      "hr": {
+        "value": "Grčevi"
+      },
+      "id": {
+        "value": "Kolik"
+      },
+      "is": {
+        "value": "Kveisa"
+      },
+      "it": {
+        "value": "Colica",
+        "article": "la"
+      },
+      "ja": {
+        "value": "疝痛",
+        "hiragana": "せんつう",
+        "katakana": "センツウ",
+        "kanji": "疝痛",
+        "romanization": "sentsū"
+      },
+      "ko": {
+        "value": "복통",
+        "romanization": "boktong"
+      },
+      "lt": {
+        "value": "Diegliai"
+      },
+      "lv": {
+        "value": "Kolikas"
+      },
+      "mn": {
+        "value": "Колик",
+        "romanization": "Kolik"
+      },
+      "ms": {
+        "value": "Kolik"
+      },
+      "nb": {
+        "value": "Kolikk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Koliek",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kolka"
+      },
+      "pt-BR": {
+        "value": "Cólica",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cólicas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Colică"
+      },
+      "ru": {
+        "value": "Колики",
+        "romanization": "Koliki"
+      },
+      "sk": {
+        "value": "Kolika"
+      },
+      "sl": {
+        "value": "Kolika"
+      },
+      "sq": {
+        "value": "Kolikë"
+      },
+      "sv": {
+        "value": "Kolik"
+      },
+      "sw": {
+        "value": "Tumbo la gesi"
+      },
+      "th": {
+        "value": "โคลิก",
+        "romanization": "kholik"
+      },
+      "tr": {
+        "value": "Kolik"
+      },
+      "uk": {
+        "value": "Кольки",
+        "romanization": "Kolky"
+      },
+      "ur": {
+        "value": "پیٹ کا درد",
+        "romanization": "peṭ kā dard"
+      },
+      "uz": {
+        "value": "Kolik"
+      },
+      "vi": {
+        "value": "Đau bụng quặn"
+      },
+      "zh": {
+        "value": "绞痛",
+        "romanization": "jiǎotòng"
+      }
+    },
+    "fainting": {
+      "ar": {
+        "value": "إغماء",
+        "romanization": "ighma'"
+      },
+      "az": {
+        "value": "Bayılma"
+      },
+      "be": {
+        "value": "Непрытомнасць"
+      },
+      "bg": {
+        "value": "Припадък",
+        "romanization": "Pripadak"
+      },
+      "bn": {
+        "value": "মূর্ছা",
+        "romanization": "murchha"
+      },
+      "ca": {
+        "value": "Desmai",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Mdloba"
+      },
+      "da": {
+        "value": "Besvimelse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Ohnmacht",
+        "article": "die"
+      },
+      "el": {
+        "value": "Λιποθυμία",
+        "article": "η",
+        "romanization": "Lipothymia"
+      },
+      "en": {
+        "value": "Fainting"
+      },
+      "es": {
+        "value": "Desmayo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "غش کردن",
+        "romanization": "ghash kardan"
+      },
+      "fi": {
+        "value": "Pyörtyminen"
+      },
+      "fil": {
+        "value": "Pagkahimatay"
+      },
+      "fr": {
+        "value": "Évanouissement",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Fanntais"
+      },
+      "ha": {
+        "value": "Suma"
+      },
+      "he": {
+        "value": "התעלפות",
+        "romanization": "hit'alfut"
+      },
+      "hi": {
+        "value": "बेहोशी",
+        "romanization": "behoshī"
+      },
+      "hu": {
+        "value": "Ájulás"
+      },
+      "hr": {
+        "value": "Nesvjestica"
+      },
+      "id": {
+        "value": "Pingsan"
+      },
+      "is": {
+        "value": "Yfirlið"
+      },
+      "it": {
+        "value": "Svenimento",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "失神",
+        "hiragana": "しっしん",
+        "katakana": "シッシン",
+        "kanji": "失神",
+        "romanization": "shisshin"
+      },
+      "ko": {
+        "value": "기절",
+        "romanization": "gijeol"
+      },
+      "lt": {
+        "value": "Alpimas"
+      },
+      "lv": {
+        "value": "Ģībonis"
+      },
+      "mn": {
+        "value": "Ухаан алдалт",
+        "romanization": "Ukhaan aldalt"
+      },
+      "ms": {
+        "value": "Pengsan"
+      },
+      "nb": {
+        "value": "Besvimelse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Flauwte",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Omdlenie"
+      },
+      "pt-BR": {
+        "value": "Desmaio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Desmaio",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Leșin"
+      },
+      "ru": {
+        "value": "Обморок",
+        "romanization": "Obmorok"
+      },
+      "sk": {
+        "value": "Mdloby"
+      },
+      "sl": {
+        "value": "Omedlevica"
+      },
+      "sq": {
+        "value": "Të fikët"
+      },
+      "sv": {
+        "value": "Svimning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kupoteza fahamu"
+      },
+      "th": {
+        "value": "เป็นลม",
+        "romanization": "pen lom"
+      },
+      "tr": {
+        "value": "Bayılma"
+      },
+      "uk": {
+        "value": "Непритомність",
+        "romanization": "Neprytomnist"
+      },
+      "ur": {
+        "value": "بے ہوشی",
+        "romanization": "be hoshī"
+      },
+      "uz": {
+        "value": "Hushdan ketish"
+      },
+      "vi": {
+        "value": "Ngất"
+      },
+      "zh": {
+        "value": "昏厥",
+        "romanization": "hūnjué"
+      }
+    }
+  }
+}

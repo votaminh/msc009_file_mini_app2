@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <radialGradient id="radial-gradient" cx="88" cy="88" r="88" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#12bbff" offset="0"/>
+    <stop stop-color="#11b8fb" offset="1"/>
+  </radialGradient>
+  <g transform="scale(2.9091)" stroke-width=".34375" data-name="Layer 2">
+    <g stroke-width=".11816" data-name="26.tilde">
+      <rect width="176" height="176" rx="88" fill="url(#radial-gradient)"/>
+      <path d="m103.16 78.31a10.74 10.74 0 0 1-1.59 6 4.71 4.71 0 0 1-4.07 2.43c-2 0-4.29-1.21-6.72-3.65a24.71 24.71 0 0 0-6.71-5.09 15.66 15.66 0 0 0-6.79-1.45 14.18 14.18 0 0 0-11.84 5.64q-4.36 5.64-4.37 15.21l11.62 0.19a10.3 10.3 0 0 1 1.64-6 4.81 4.81 0 0 1 4.08-2.39c2.11 0 4.41 1.22 6.9 3.68a26.2 26.2 0 0 0 6.69 5.12 15.05 15.05 0 0 0 6.62 1.42 14.24 14.24 0 0 0 11.84-5.76q4.47-5.76 4.47-15.33z" fill="#fff"/>
+    </g>
+  </g>
+</svg>

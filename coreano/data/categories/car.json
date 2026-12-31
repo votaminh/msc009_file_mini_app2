@@ -1,0 +1,2543 @@
+{
+  "default": {
+    "wheel": {
+      "ar": {
+        "value": "عجلة",
+        "romanization": "ajala"
+      },
+      "az": {
+        "value": "Təkər"
+      },
+      "be": {
+        "value": "Кола"
+      },
+      "bg": {
+        "value": "Колело",
+        "romanization": "Kolelo"
+      },
+      "bn": {
+        "value": "চাকা",
+        "romanization": "chaka"
+      },
+      "ca": {
+        "value": "Roda",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kolo"
+      },
+      "da": {
+        "value": "Hjul",
+        "article": "et"
+      },
+      "de": {
+        "value": "Rad",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ρόδα",
+        "article": "η",
+        "romanization": "Roda"
+      },
+      "en": {
+        "value": "Wheel"
+      },
+      "es": {
+        "value": "Rueda",
+        "article": "la"
+      },
+      "fa": {
+        "value": "چرخ",
+        "romanization": "charkh"
+      },
+      "fi": {
+        "value": "Pyörä"
+      },
+      "fil": {
+        "value": "Gulong"
+      },
+      "fr": {
+        "value": "Roue",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Roth"
+      },
+      "ha": {
+        "value": "Ƙafar mota"
+      },
+      "he": {
+        "value": "גלגל",
+        "romanization": "galgal"
+      },
+      "hi": {
+        "value": "पहिया",
+        "romanization": "pahiyā"
+      },
+      "hu": {
+        "value": "Kerék"
+      },
+      "hr": {
+        "value": "Kotač"
+      },
+      "id": {
+        "value": "Roda"
+      },
+      "is": {
+        "value": "Hjól"
+      },
+      "it": {
+        "value": "Ruota",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ホイール",
+        "hiragana": "ほいーる",
+        "katakana": "ホイール",
+        "romanization": "hoīru"
+      },
+      "ko": {
+        "value": "휠",
+        "romanization": "hwil"
+      },
+      "lt": {
+        "value": "Ratas"
+      },
+      "lv": {
+        "value": "Ritenis"
+      },
+      "mn": {
+        "value": "Дугуй",
+        "romanization": "Duguy"
+      },
+      "ms": {
+        "value": "Roda"
+      },
+      "nb": {
+        "value": "Hjul",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Wiel",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Koło"
+      },
+      "pt-BR": {
+        "value": "Roda",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Roda",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Roată"
+      },
+      "ru": {
+        "value": "Колесо",
+        "romanization": "Koleso"
+      },
+      "sk": {
+        "value": "Koleso"
+      },
+      "sl": {
+        "value": "Kolo"
+      },
+      "sq": {
+        "value": "Rrotë"
+      },
+      "sv": {
+        "value": "Hjul",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Gurudumu"
+      },
+      "th": {
+        "value": "ล้อ",
+        "romanization": "lo"
+      },
+      "tr": {
+        "value": "Tekerlek"
+      },
+      "uk": {
+        "value": "Колесо",
+        "romanization": "Koleso"
+      },
+      "ur": {
+        "value": "پہیہ",
+        "romanization": "pahiyā"
+      },
+      "uz": {
+        "value": "G‘ildirak"
+      },
+      "vi": {
+        "value": "Bánh xe"
+      },
+      "zh": {
+        "value": "车轮",
+        "romanization": "chēlún"
+      }
+    },
+    "tire": {
+      "ar": {
+        "value": "إطار",
+        "romanization": "itar"
+      },
+      "az": {
+        "value": "Şin"
+      },
+      "be": {
+        "value": "Шына"
+      },
+      "bg": {
+        "value": "Гума",
+        "romanization": "Guma"
+      },
+      "bn": {
+        "value": "টায়ার",
+        "romanization": "ṭayar"
+      },
+      "ca": {
+        "value": "Pneumàtic",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Pneumatika"
+      },
+      "da": {
+        "value": "Dæk",
+        "article": "et"
+      },
+      "de": {
+        "value": "Reifen",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ελαστικό",
+        "article": "το",
+        "romanization": "Elastiko"
+      },
+      "en": {
+        "value": "Tire"
+      },
+      "es": {
+        "value": "Neumático",
+        "article": "el"
+      },
+      "fa": {
+        "value": "لاستیک",
+        "romanization": "lastik"
+      },
+      "fi": {
+        "value": "Rengas"
+      },
+      "fil": {
+        "value": "Gulong"
+      },
+      "fr": {
+        "value": "Pneu",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bonn"
+      },
+      "ha": {
+        "value": "Taya"
+      },
+      "he": {
+        "value": "צמיג",
+        "romanization": "tsamig"
+      },
+      "hi": {
+        "value": "टायर",
+        "romanization": "ṭāyar"
+      },
+      "hu": {
+        "value": "Autógumi"
+      },
+      "hr": {
+        "value": "Guma"
+      },
+      "id": {
+        "value": "Ban"
+      },
+      "is": {
+        "value": "Dekk"
+      },
+      "it": {
+        "value": "Pneumatico",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "タイヤ",
+        "hiragana": "たいや",
+        "katakana": "タイヤ",
+        "romanization": "taiya"
+      },
+      "ko": {
+        "value": "타이어",
+        "romanization": "taieo"
+      },
+      "lt": {
+        "value": "Padanga"
+      },
+      "lv": {
+        "value": "Riepa"
+      },
+      "mn": {
+        "value": "Шин",
+        "romanization": "Shin"
+      },
+      "ms": {
+        "value": "Tayar"
+      },
+      "nb": {
+        "value": "Dekk",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Band",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Opona"
+      },
+      "pt-BR": {
+        "value": "Pneu",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pneu",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Anvelopă"
+      },
+      "ru": {
+        "value": "Шина",
+        "romanization": "Shina"
+      },
+      "sk": {
+        "value": "Pneumatika"
+      },
+      "sl": {
+        "value": "Pnevmatika"
+      },
+      "sq": {
+        "value": "Gomë"
+      },
+      "sv": {
+        "value": "Däck",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Tairi"
+      },
+      "th": {
+        "value": "ยางรถ",
+        "romanization": "yang rot"
+      },
+      "tr": {
+        "value": "Lastik"
+      },
+      "uk": {
+        "value": "Шина",
+        "romanization": "Shyna"
+      },
+      "ur": {
+        "value": "ٹائر",
+        "romanization": "ṭāyar"
+      },
+      "uz": {
+        "value": "Shina"
+      },
+      "vi": {
+        "value": "Lốp xe"
+      },
+      "zh": {
+        "value": "轮胎",
+        "romanization": "lúntāi"
+      }
+    },
+    "seat": {
+      "ar": {
+        "value": "مقعد السيارة",
+        "romanization": "maq'ad as-sayyara"
+      },
+      "az": {
+        "value": "Oturacaq"
+      },
+      "be": {
+        "value": "Сядзенне"
+      },
+      "bg": {
+        "value": "Седалка",
+        "romanization": "Sedalka"
+      },
+      "bn": {
+        "value": "আসন",
+        "romanization": "ason"
+      },
+      "ca": {
+        "value": "Seient",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sedadlo"
+      },
+      "da": {
+        "value": "Sæde",
+        "article": "et"
+      },
+      "de": {
+        "value": "Sitz",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κάθισμα",
+        "article": "το",
+        "romanization": "Kathisma"
+      },
+      "en": {
+        "value": "Seat"
+      },
+      "es": {
+        "value": "Asiento",
+        "article": "el"
+      },
+      "fa": {
+        "value": "صندلی",
+        "romanization": "sandali"
+      },
+      "fi": {
+        "value": "Istuin"
+      },
+      "fil": {
+        "value": "Upuan"
+      },
+      "fr": {
+        "value": "Siège",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Suíochán"
+      },
+      "ha": {
+        "value": "Kujera"
+      },
+      "he": {
+        "value": "מושב",
+        "romanization": "moshav"
+      },
+      "hi": {
+        "value": "सीट",
+        "romanization": "sīṭ"
+      },
+      "hu": {
+        "value": "Ülés"
+      },
+      "hr": {
+        "value": "Sjedalo"
+      },
+      "id": {
+        "value": "Tempat duduk"
+      },
+      "is": {
+        "value": "Sæti"
+      },
+      "it": {
+        "value": "Sedile",
+        "article": "il"
+      },
+      "ja": {
+        "value": "シート",
+        "hiragana": "しーと",
+        "katakana": "シート",
+        "romanization": "shīto"
+      },
+      "ko": {
+        "value": "좌석",
+        "romanization": "jwaseok"
+      },
+      "lt": {
+        "value": "Sėdynė"
+      },
+      "lv": {
+        "value": "Sēdeklis"
+      },
+      "mn": {
+        "value": "Суудал",
+        "romanization": "Suudal"
+      },
+      "ms": {
+        "value": "Tempat duduk"
+      },
+      "nb": {
+        "value": "Sete",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Stoel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Siedzenie"
+      },
+      "pt-BR": {
+        "value": "Banco",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Banco",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Scaun"
+      },
+      "ru": {
+        "value": "Сиденье",
+        "romanization": "Sidenye"
+      },
+      "sk": {
+        "value": "Sedadlo"
+      },
+      "sl": {
+        "value": "Sedež"
+      },
+      "sq": {
+        "value": "Sedilje"
+      },
+      "sv": {
+        "value": "Säte",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kiti"
+      },
+      "th": {
+        "value": "ที่นั่ง",
+        "romanization": "thi nang"
+      },
+      "tr": {
+        "value": "Koltuk"
+      },
+      "uk": {
+        "value": "Сидіння",
+        "romanization": "Sydinnya"
+      },
+      "ur": {
+        "value": "سیٹ",
+        "romanization": "sīṭ"
+      },
+      "uz": {
+        "value": "O‘rindiq"
+      },
+      "vi": {
+        "value": "Ghế"
+      },
+      "zh": {
+        "value": "座位",
+        "romanization": "zuòwèi"
+      }
+    },
+    "engine": {
+      "ar": {
+        "value": "محرك",
+        "romanization": "muharrik"
+      },
+      "az": {
+        "value": "Mühərrik"
+      },
+      "be": {
+        "value": "Рухавік"
+      },
+      "bg": {
+        "value": "Двигател",
+        "romanization": "Dvigatel"
+      },
+      "bn": {
+        "value": "ইঞ্জিন",
+        "romanization": "injin"
+      },
+      "ca": {
+        "value": "Motor",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Motor"
+      },
+      "da": {
+        "value": "Motor",
+        "article": "en"
+      },
+      "de": {
+        "value": "Motor",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κινητήρας",
+        "article": "ο",
+        "romanization": "Kinitiras"
+      },
+      "en": {
+        "value": "Engine"
+      },
+      "es": {
+        "value": "Motor",
+        "article": "el"
+      },
+      "fa": {
+        "value": "موتور",
+        "romanization": "motor"
+      },
+      "fi": {
+        "value": "Moottori"
+      },
+      "fil": {
+        "value": "Makina"
+      },
+      "fr": {
+        "value": "Moteur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Inneall"
+      },
+      "ha": {
+        "value": "Inji"
+      },
+      "he": {
+        "value": "מנוע",
+        "romanization": "mano'a"
+      },
+      "hi": {
+        "value": "इंजन",
+        "romanization": "injan"
+      },
+      "hu": {
+        "value": "Motor"
+      },
+      "hr": {
+        "value": "Motor"
+      },
+      "id": {
+        "value": "Mesin"
+      },
+      "is": {
+        "value": "Vél"
+      },
+      "it": {
+        "value": "Motore",
+        "article": "il"
+      },
+      "ja": {
+        "value": "エンジン",
+        "hiragana": "えんじん",
+        "katakana": "エンジン",
+        "romanization": "enjin"
+      },
+      "ko": {
+        "value": "엔진",
+        "romanization": "enjin"
+      },
+      "lt": {
+        "value": "Variklis"
+      },
+      "lv": {
+        "value": "Dzinējs"
+      },
+      "mn": {
+        "value": "Хөдөлгүүр",
+        "romanization": "Khödölgüür"
+      },
+      "ms": {
+        "value": "Enjin"
+      },
+      "nb": {
+        "value": "Motor",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Motor",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Silnik"
+      },
+      "pt-BR": {
+        "value": "Motor",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Motor",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Motor"
+      },
+      "ru": {
+        "value": "Двигатель",
+        "romanization": "Dvigatel"
+      },
+      "sk": {
+        "value": "Motor"
+      },
+      "sl": {
+        "value": "Motor"
+      },
+      "sq": {
+        "value": "Motor"
+      },
+      "sv": {
+        "value": "Motor",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Injini"
+      },
+      "th": {
+        "value": "เครื่องยนต์",
+        "romanization": "khrueang yon"
+      },
+      "tr": {
+        "value": "Motor"
+      },
+      "uk": {
+        "value": "Двигун",
+        "romanization": "Dvyhun"
+      },
+      "ur": {
+        "value": "انجن",
+        "romanization": "injan"
+      },
+      "uz": {
+        "value": "Dvigatel"
+      },
+      "vi": {
+        "value": "Động cơ"
+      },
+      "zh": {
+        "value": "发动机",
+        "romanization": "fādòngjī"
+      }
+    },
+    "brake": {
+      "ar": {
+        "value": "فرامل",
+        "romanization": "faramil"
+      },
+      "az": {
+        "value": "Əyləc"
+      },
+      "be": {
+        "value": "Тармаз"
+      },
+      "bg": {
+        "value": "Спирачка",
+        "romanization": "Spirachka"
+      },
+      "bn": {
+        "value": "ব্রেক",
+        "romanization": "brek"
+      },
+      "ca": {
+        "value": "Fre",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Brzda"
+      },
+      "da": {
+        "value": "Bremse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bremse",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φρένο",
+        "article": "το",
+        "romanization": "Freno"
+      },
+      "en": {
+        "value": "Brake"
+      },
+      "es": {
+        "value": "Freno",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ترمز",
+        "romanization": "tormoz"
+      },
+      "fi": {
+        "value": "Jarru"
+      },
+      "fil": {
+        "value": "Preno"
+      },
+      "fr": {
+        "value": "Frein",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Coscán"
+      },
+      "ha": {
+        "value": "Birki"
+      },
+      "he": {
+        "value": "בלם",
+        "romanization": "belem"
+      },
+      "hi": {
+        "value": "ब्रेक",
+        "romanization": "brek"
+      },
+      "hu": {
+        "value": "Fék"
+      },
+      "hr": {
+        "value": "Kočnica"
+      },
+      "id": {
+        "value": "Rem"
+      },
+      "is": {
+        "value": "Bremsa"
+      },
+      "it": {
+        "value": "Freno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ブレーキ",
+        "hiragana": "ぶれーき",
+        "katakana": "ブレーキ",
+        "romanization": "burēki"
+      },
+      "ko": {
+        "value": "브레이크",
+        "romanization": "beureikeu"
+      },
+      "lt": {
+        "value": "Stabdys"
+      },
+      "lv": {
+        "value": "Bremze"
+      },
+      "mn": {
+        "value": "Тоормос",
+        "romanization": "Toormos"
+      },
+      "ms": {
+        "value": "Brek"
+      },
+      "nb": {
+        "value": "Bremse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Rem",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Hamulec"
+      },
+      "pt-BR": {
+        "value": "Freio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Travão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Frână"
+      },
+      "ru": {
+        "value": "Тормоз",
+        "romanization": "Tormoz"
+      },
+      "sk": {
+        "value": "Brzda"
+      },
+      "sl": {
+        "value": "Zavora"
+      },
+      "sq": {
+        "value": "Fren"
+      },
+      "sv": {
+        "value": "Broms",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Breki"
+      },
+      "th": {
+        "value": "เบรก",
+        "romanization": "brek"
+      },
+      "tr": {
+        "value": "Fren"
+      },
+      "uk": {
+        "value": "Гальмо",
+        "romanization": "Halmo"
+      },
+      "ur": {
+        "value": "بریک",
+        "romanization": "brek"
+      },
+      "uz": {
+        "value": "Tormoz"
+      },
+      "vi": {
+        "value": "Phanh"
+      },
+      "zh": {
+        "value": "刹车",
+        "romanization": "shāchē"
+      }
+    },
+    "horn": {
+      "ar": {
+        "value": "بوق السيارة",
+        "romanization": "buq as-sayyara"
+      },
+      "az": {
+        "value": "Siqnal"
+      },
+      "be": {
+        "value": "Гукавы сігнал"
+      },
+      "bg": {
+        "value": "Клаксон",
+        "romanization": "Klakson"
+      },
+      "bn": {
+        "value": "হর্ন",
+        "romanization": "horn"
+      },
+      "ca": {
+        "value": "Bocina",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Klakson"
+      },
+      "da": {
+        "value": "Horn",
+        "article": "et"
+      },
+      "de": {
+        "value": "Hupe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κόρνα",
+        "article": "η",
+        "romanization": "Korna"
+      },
+      "en": {
+        "value": "Horn"
+      },
+      "es": {
+        "value": "Claxon",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بوق",
+        "romanization": "bugh"
+      },
+      "fi": {
+        "value": "Torvi"
+      },
+      "fil": {
+        "value": "Busina"
+      },
+      "fr": {
+        "value": "Klaxon",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bonnán"
+      },
+      "ha": {
+        "value": "Ƙaho"
+      },
+      "he": {
+        "value": "צופר",
+        "romanization": "tsofar"
+      },
+      "hi": {
+        "value": "हॉर्न",
+        "romanization": "horn"
+      },
+      "hu": {
+        "value": "Duda"
+      },
+      "hr": {
+        "value": "Truba"
+      },
+      "id": {
+        "value": "Klakson"
+      },
+      "is": {
+        "value": "Flauta"
+      },
+      "it": {
+        "value": "Clacson",
+        "article": "il"
+      },
+      "ja": {
+        "value": "クラクション",
+        "hiragana": "くらくしょん",
+        "katakana": "クラクション",
+        "romanization": "kurakushon"
+      },
+      "ko": {
+        "value": "경적",
+        "romanization": "gyeongjeok"
+      },
+      "lt": {
+        "value": "Garso signalas"
+      },
+      "lv": {
+        "value": "Klaksons"
+      },
+      "mn": {
+        "value": "Дуут дохио",
+        "romanization": "Duut dokhio"
+      },
+      "ms": {
+        "value": "Hon"
+      },
+      "nb": {
+        "value": "Horn",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Claxon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Klakson"
+      },
+      "pt-BR": {
+        "value": "Buzina",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Buzina",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Claxon"
+      },
+      "ru": {
+        "value": "Клаксон",
+        "romanization": "Klakson"
+      },
+      "sk": {
+        "value": "Klaksón"
+      },
+      "sl": {
+        "value": "Hupa"
+      },
+      "sq": {
+        "value": "Bori"
+      },
+      "sv": {
+        "value": "Signalhorn",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Honi"
+      },
+      "th": {
+        "value": "แตร",
+        "romanization": "trae"
+      },
+      "tr": {
+        "value": "Korna"
+      },
+      "uk": {
+        "value": "Клаксон",
+        "romanization": "Klakson"
+      },
+      "ur": {
+        "value": "ہارن",
+        "romanization": "hārn"
+      },
+      "uz": {
+        "value": "Signal"
+      },
+      "vi": {
+        "value": "Còi"
+      },
+      "zh": {
+        "value": "喇叭",
+        "romanization": "lǎbā"
+      }
+    },
+    "trunk": {
+      "ar": {
+        "value": "صندوق السيارة",
+        "romanization": "sunduq as-sayyara"
+      },
+      "az": {
+        "value": "Baqaj"
+      },
+      "be": {
+        "value": "Багажнік"
+      },
+      "bg": {
+        "value": "Багажник",
+        "romanization": "Bagazhnik"
+      },
+      "bn": {
+        "value": "ডিকি",
+        "romanization": "ḍiki"
+      },
+      "ca": {
+        "value": "Maleter",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kufr"
+      },
+      "da": {
+        "value": "Bagagerum",
+        "article": "et"
+      },
+      "de": {
+        "value": "Kofferraum",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πορτμπαγκάζ",
+        "article": "το",
+        "romanization": "Portbagaz"
+      },
+      "en": {
+        "value": "Trunk"
+      },
+      "es": {
+        "value": "Maletero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "صندوق عقب",
+        "romanization": "sandugh-e aghab"
+      },
+      "fi": {
+        "value": "Tavaratila"
+      },
+      "fil": {
+        "value": "Trunk"
+      },
+      "fr": {
+        "value": "Coffre",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bút"
+      },
+      "ha": {
+        "value": "Akwatin mota"
+      },
+      "he": {
+        "value": "תא מטען",
+        "romanization": "ta mit'an"
+      },
+      "hi": {
+        "value": "डिक्की",
+        "romanization": "ḍikkī"
+      },
+      "hu": {
+        "value": "Csomagtartó"
+      },
+      "hr": {
+        "value": "Prtljažnik"
+      },
+      "id": {
+        "value": "Bagasi"
+      },
+      "is": {
+        "value": "Skott"
+      },
+      "it": {
+        "value": "Bagagliaio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "トランク",
+        "hiragana": "とらんく",
+        "katakana": "トランク",
+        "romanization": "toranku"
+      },
+      "ko": {
+        "value": "트렁크",
+        "romanization": "teureongkeu"
+      },
+      "lt": {
+        "value": "Bagažinė"
+      },
+      "lv": {
+        "value": "Bagāžnieks"
+      },
+      "mn": {
+        "value": "Ачааны тасалгаа",
+        "romanization": "Achaany tasalgaa"
+      },
+      "ms": {
+        "value": "But kereta"
+      },
+      "nb": {
+        "value": "Bagasjerom",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Kofferbak",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Bagażnik"
+      },
+      "pt-BR": {
+        "value": "Porta-malas",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Porta-bagagens",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Portbagaj"
+      },
+      "ru": {
+        "value": "Багажник",
+        "romanization": "Bagazhnik"
+      },
+      "sk": {
+        "value": "Kufor"
+      },
+      "sl": {
+        "value": "Prtljažnik"
+      },
+      "sq": {
+        "value": "Bagazh"
+      },
+      "sv": {
+        "value": "Bagageutrymme",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Buti"
+      },
+      "th": {
+        "value": "กระโปรงหลัง",
+        "romanization": "kraprong lang"
+      },
+      "tr": {
+        "value": "Bagaj"
+      },
+      "uk": {
+        "value": "Багажник",
+        "romanization": "Bahazhnyk"
+      },
+      "ur": {
+        "value": "ڈگی",
+        "romanization": "ḍiggī"
+      },
+      "uz": {
+        "value": "Bagajnik"
+      },
+      "vi": {
+        "value": "Cốp xe"
+      },
+      "zh": {
+        "value": "后备箱",
+        "romanization": "hòubèixiāng"
+      }
+    },
+    "steering_wheel": {
+      "with_image": true,
+      "ar": {
+        "value": "مقود",
+        "romanization": "miqwad"
+      },
+      "az": {
+        "value": "Sükan"
+      },
+      "be": {
+        "value": "Руль"
+      },
+      "bg": {
+        "value": "Волан",
+        "romanization": "Volan"
+      },
+      "bn": {
+        "value": "স্টিয়ারিং হুইল",
+        "romanization": "sṭiyaring huil"
+      },
+      "ca": {
+        "value": "Volant",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Volant"
+      },
+      "da": {
+        "value": "Rat",
+        "article": "et"
+      },
+      "de": {
+        "value": "Lenkrad",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τιμόνι",
+        "article": "το",
+        "romanization": "Timoni"
+      },
+      "en": {
+        "value": "Steering wheel"
+      },
+      "es": {
+        "value": "Volante",
+        "article": "el"
+      },
+      "fa": {
+        "value": "فرمان",
+        "romanization": "farman"
+      },
+      "fi": {
+        "value": "Ohjauspyörä"
+      },
+      "fil": {
+        "value": "Manibela"
+      },
+      "fr": {
+        "value": "Volant",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Roth stiúrtha"
+      },
+      "ha": {
+        "value": "Sitiyari"
+      },
+      "he": {
+        "value": "הגה",
+        "romanization": "hege"
+      },
+      "hi": {
+        "value": "स्टीयरिंग व्हील",
+        "romanization": "sṭīyring vhīl"
+      },
+      "hu": {
+        "value": "Kormánykerék"
+      },
+      "hr": {
+        "value": "Volan"
+      },
+      "id": {
+        "value": "Setir"
+      },
+      "is": {
+        "value": "Stýri"
+      },
+      "it": {
+        "value": "Volante",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ハンドル",
+        "hiragana": "はんどる",
+        "katakana": "ハンドル",
+        "romanization": "handoru"
+      },
+      "ko": {
+        "value": "핸들",
+        "romanization": "haendeul"
+      },
+      "lt": {
+        "value": "Vairas"
+      },
+      "lv": {
+        "value": "Stūre"
+      },
+      "mn": {
+        "value": "Жолооны хүрд",
+        "romanization": "Joloony khürd"
+      },
+      "ms": {
+        "value": "Stereng"
+      },
+      "nb": {
+        "value": "Ratt",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Stuur",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kierownica"
+      },
+      "pt-BR": {
+        "value": "Volante",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Volante",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Volan"
+      },
+      "ru": {
+        "value": "Руль",
+        "romanization": "Rul"
+      },
+      "sk": {
+        "value": "Volant"
+      },
+      "sl": {
+        "value": "Volan"
+      },
+      "sq": {
+        "value": "Timon"
+      },
+      "sv": {
+        "value": "Ratt",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Usukani"
+      },
+      "th": {
+        "value": "พวงมาลัย",
+        "romanization": "phuang malai"
+      },
+      "tr": {
+        "value": "Direksiyon"
+      },
+      "uk": {
+        "value": "Кермо",
+        "romanization": "Kermo"
+      },
+      "ur": {
+        "value": "اسٹیئرنگ وہیل",
+        "romanization": "isṭīyring vhīl"
+      },
+      "uz": {
+        "value": "Rul"
+      },
+      "vi": {
+        "value": "Tay lái"
+      },
+      "zh": {
+        "value": "方向盘",
+        "romanization": "fāngxiàngpán"
+      }
+    },
+    "headlight": {
+      "ar": {
+        "value": "مصباح أمامي",
+        "romanization": "misbah amami"
+      },
+      "az": {
+        "value": "Far"
+      },
+      "be": {
+        "value": "Фара"
+      },
+      "bg": {
+        "value": "Фар",
+        "romanization": "Far"
+      },
+      "bn": {
+        "value": "হেডলাইট",
+        "romanization": "heḍlaiṭ"
+      },
+      "ca": {
+        "value": "Far",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Přední světlo"
+      },
+      "da": {
+        "value": "Forlygte",
+        "article": "en"
+      },
+      "de": {
+        "value": "Scheinwerfer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Προβολέας",
+        "article": "ο",
+        "romanization": "Provoleas"
+      },
+      "en": {
+        "value": "Headlight"
+      },
+      "es": {
+        "value": "Faro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "چراغ جلو",
+        "romanization": "cheragh-e jelo"
+      },
+      "fi": {
+        "value": "Ajovalo"
+      },
+      "fil": {
+        "value": "Headlight"
+      },
+      "fr": {
+        "value": "Phare",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ceannsolas"
+      },
+      "ha": {
+        "value": "Fitilar gaba"
+      },
+      "he": {
+        "value": "פנס קדמי",
+        "romanization": "panas kidmi"
+      },
+      "hi": {
+        "value": "हेडलाइट",
+        "romanization": "heḍlāiṭ"
+      },
+      "hu": {
+        "value": "Fényszóró"
+      },
+      "hr": {
+        "value": "Far"
+      },
+      "id": {
+        "value": "Lampu depan"
+      },
+      "is": {
+        "value": "Framljós"
+      },
+      "it": {
+        "value": "Faro",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ヘッドライト",
+        "hiragana": "へっどらいと",
+        "katakana": "ヘッドライト",
+        "romanization": "heddoraito"
+      },
+      "ko": {
+        "value": "헤드라이트",
+        "romanization": "hedeuraiteu"
+      },
+      "lt": {
+        "value": "Priekinis žibintas"
+      },
+      "lv": {
+        "value": "Priekšējais lukturis"
+      },
+      "mn": {
+        "value": "Урд гэрэл",
+        "romanization": "Urd gerel"
+      },
+      "ms": {
+        "value": "Lampu depan"
+      },
+      "nb": {
+        "value": "Frontlykt",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Koplamp",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Reflektor"
+      },
+      "pt-BR": {
+        "value": "Farol dianteiro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Farol dianteiro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Far"
+      },
+      "ru": {
+        "value": "Фара",
+        "romanization": "Fara"
+      },
+      "sk": {
+        "value": "Svetlomet"
+      },
+      "sl": {
+        "value": "Žaromet"
+      },
+      "sq": {
+        "value": "Far"
+      },
+      "sv": {
+        "value": "Strålkastare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Taa ya mbele"
+      },
+      "th": {
+        "value": "ไฟหน้า",
+        "romanization": "fai na"
+      },
+      "tr": {
+        "value": "Far"
+      },
+      "uk": {
+        "value": "Фара",
+        "romanization": "Fara"
+      },
+      "ur": {
+        "value": "ہیڈ لائٹ",
+        "romanization": "heḍ lāiṭ"
+      },
+      "uz": {
+        "value": "Far"
+      },
+      "vi": {
+        "value": "Đèn pha"
+      },
+      "zh": {
+        "value": "大灯",
+        "romanization": "dàdēng"
+      }
+    },
+    "windshield": {
+      "with_image": true,
+      "ar": {
+        "value": "زجاج أمامي",
+        "romanization": "zujaj amami"
+      },
+      "az": {
+        "value": "Ön şüşə"
+      },
+      "be": {
+        "value": "Лабавое шкло"
+      },
+      "bg": {
+        "value": "Предно стъкло",
+        "romanization": "Predno staklo"
+      },
+      "bn": {
+        "value": "উইন্ডস্ক্রিন",
+        "romanization": "uinḍskrin"
+      },
+      "ca": {
+        "value": "Parabrisa",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Čelní sklo"
+      },
+      "da": {
+        "value": "Forrude",
+        "article": "en"
+      },
+      "de": {
+        "value": "Windschutzscheibe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Παρμπρίζ",
+        "article": "το",
+        "romanization": "Parbriz"
+      },
+      "en": {
+        "value": "Windshield"
+      },
+      "es": {
+        "value": "Parabrisas",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شیشه جلو",
+        "romanization": "shisheh-ye jelo"
+      },
+      "fi": {
+        "value": "Tuulilasi"
+      },
+      "fil": {
+        "value": "Windshield"
+      },
+      "fr": {
+        "value": "Pare-brise",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Gaothscáth"
+      },
+      "ha": {
+        "value": "Gilashin gaba"
+      },
+      "he": {
+        "value": "שמשה קדמית",
+        "romanization": "shimsha kidmit"
+      },
+      "hi": {
+        "value": "विंडशील्ड",
+        "romanization": "vinḍshīlḍ"
+      },
+      "hu": {
+        "value": "Szélvédő"
+      },
+      "hr": {
+        "value": "Vjetrobransko staklo"
+      },
+      "id": {
+        "value": "Kaca depan"
+      },
+      "is": {
+        "value": "Framrúða"
+      },
+      "it": {
+        "value": "Parabrezza",
+        "article": "il"
+      },
+      "ja": {
+        "value": "フロントガラス",
+        "hiragana": "ふろんとがらす",
+        "katakana": "フロントガラス",
+        "romanization": "furontogarasu"
+      },
+      "ko": {
+        "value": "앞유리",
+        "romanization": "amnyuri"
+      },
+      "lt": {
+        "value": "Priekinis stiklas"
+      },
+      "lv": {
+        "value": "Vējstikls"
+      },
+      "mn": {
+        "value": "Салхины шил",
+        "romanization": "Salkhiny shil"
+      },
+      "ms": {
+        "value": "Cermin depan"
+      },
+      "nb": {
+        "value": "Frontrute",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Voorruit",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przednia szyba"
+      },
+      "pt-BR": {
+        "value": "Para-brisa",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Para-brisas",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Parbriz"
+      },
+      "ru": {
+        "value": "Лобовое стекло",
+        "romanization": "Lobovoye steklo"
+      },
+      "sk": {
+        "value": "Čelné sklo"
+      },
+      "sl": {
+        "value": "Vetrobransko steklo"
+      },
+      "sq": {
+        "value": "Xham i përparmë"
+      },
+      "sv": {
+        "value": "Vindruta",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kioo cha mbele"
+      },
+      "th": {
+        "value": "กระจกหน้ารถ",
+        "romanization": "krachok na rot"
+      },
+      "tr": {
+        "value": "Ön cam"
+      },
+      "uk": {
+        "value": "Лобове скло",
+        "romanization": "Lobove sklo"
+      },
+      "ur": {
+        "value": "ونڈ اسکرین",
+        "romanization": "vinḍ iskrīn"
+      },
+      "uz": {
+        "value": "Old oyna"
+      },
+      "vi": {
+        "value": "Kính chắn gió"
+      },
+      "zh": {
+        "value": "挡风玻璃",
+        "romanization": "dǎngfēng bōli"
+      }
+    },
+    "license_plate": {
+      "with_image": true,
+      "ar": {
+        "value": "لوحة السيارة",
+        "romanization": "lawhat as-sayyara"
+      },
+      "az": {
+        "value": "Nömrə nişanı"
+      },
+      "be": {
+        "value": "Нумарны знак"
+      },
+      "bg": {
+        "value": "Регистрационен номер",
+        "romanization": "Registratsionen nomer"
+      },
+      "bn": {
+        "value": "গাড়ির নম্বর প্লেট",
+        "romanization": "gaṛir nombor pleṭ"
+      },
+      "ca": {
+        "value": "Matrícula",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Poznávací značka"
+      },
+      "da": {
+        "value": "Nummerplade",
+        "article": "en"
+      },
+      "de": {
+        "value": "Nummernschild",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πινακίδα κυκλοφορίας",
+        "article": "η",
+        "romanization": "Pinakida kykloforias"
+      },
+      "en": {
+        "value": "License plate"
+      },
+      "es": {
+        "value": "Matrícula",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پلاک",
+        "romanization": "pelak"
+      },
+      "fi": {
+        "value": "Rekisterikilpi"
+      },
+      "fil": {
+        "value": "Plaka ng sasakyan"
+      },
+      "fr": {
+        "value": "Plaque d’immatriculation",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Uimhirphláta"
+      },
+      "ha": {
+        "value": "Lambar mota"
+      },
+      "he": {
+        "value": "לוחית רישוי",
+        "romanization": "lukhit rishuy"
+      },
+      "hi": {
+        "value": "लाइसेंस प्लेट",
+        "romanization": "lāisens pleṭ"
+      },
+      "hu": {
+        "value": "Rendszámtábla"
+      },
+      "hr": {
+        "value": "Registarska pločica"
+      },
+      "id": {
+        "value": "Pelat nomor"
+      },
+      "is": {
+        "value": "Númeraplata"
+      },
+      "it": {
+        "value": "Targa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ナンバープレート",
+        "hiragana": "なんばーぷれーと",
+        "katakana": "ナンバープレート",
+        "romanization": "nanbāpurēto"
+      },
+      "ko": {
+        "value": "번호판",
+        "romanization": "beonhopan"
+      },
+      "lt": {
+        "value": "Valstybinis numeris"
+      },
+      "lv": {
+        "value": "Numura zīme"
+      },
+      "mn": {
+        "value": "Улсын дугаар",
+        "romanization": "Ulsyn dugaar"
+      },
+      "ms": {
+        "value": "Plat nombor"
+      },
+      "nb": {
+        "value": "Bilskilt",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Kentekenplaat",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Tablica rejestracyjna"
+      },
+      "pt-BR": {
+        "value": "Placa de carro",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Matrícula",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Număr de înmatriculare"
+      },
+      "ru": {
+        "value": "Номерной знак",
+        "romanization": "Nomernoy znak"
+      },
+      "sk": {
+        "value": "Poznávacia značka"
+      },
+      "sl": {
+        "value": "Registrska tablica"
+      },
+      "sq": {
+        "value": "Targë"
+      },
+      "sv": {
+        "value": "Registreringsskylt",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bamba la usajili"
+      },
+      "th": {
+        "value": "ป้ายทะเบียน",
+        "romanization": "pai thabian"
+      },
+      "tr": {
+        "value": "Plaka"
+      },
+      "uk": {
+        "value": "Номерний знак",
+        "romanization": "Nomernyy znak"
+      },
+      "ur": {
+        "value": "گاڑی کی نمبر پلیٹ",
+        "romanization": "gāṛī kī nambar pleṭ"
+      },
+      "uz": {
+        "value": "Davlat raqami"
+      },
+      "vi": {
+        "value": "Biển số xe"
+      },
+      "zh": {
+        "value": "车牌",
+        "romanization": "chēpái"
+      }
+    },
+    "battery": {
+      "with_image": true,
+      "ar": {
+        "value": "بطارية",
+        "romanization": "battariyya"
+      },
+      "az": {
+        "value": "Akkumulyator"
+      },
+      "be": {
+        "value": "Акумулятар"
+      },
+      "bg": {
+        "value": "Акумулатор",
+        "romanization": "Akumulator"
+      },
+      "bn": {
+        "value": "ব্যাটারি",
+        "romanization": "baṭari"
+      },
+      "ca": {
+        "value": "Bateria",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Autobaterie"
+      },
+      "da": {
+        "value": "Batteri",
+        "article": "et"
+      },
+      "de": {
+        "value": "Autobatterie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μπαταρία",
+        "article": "η",
+        "romanization": "Bataria"
+      },
+      "en": {
+        "value": "Battery"
+      },
+      "es": {
+        "value": "Batería",
+        "article": "la"
+      },
+      "fa": {
+        "value": "باتری",
+        "romanization": "batri"
+      },
+      "fi": {
+        "value": "Akku"
+      },
+      "fil": {
+        "value": "Baterya"
+      },
+      "fr": {
+        "value": "Batterie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cadhnra"
+      },
+      "ha": {
+        "value": "Baturi"
+      },
+      "he": {
+        "value": "מצבר",
+        "romanization": "matsber"
+      },
+      "hi": {
+        "value": "बैटरी",
+        "romanization": "baiṭrī"
+      },
+      "hu": {
+        "value": "Akkumulátor"
+      },
+      "hr": {
+        "value": "Akumulator"
+      },
+      "id": {
+        "value": "Baterai"
+      },
+      "is": {
+        "value": "Rafgeymir"
+      },
+      "it": {
+        "value": "Batteria",
+        "article": "la"
+      },
+      "ja": {
+        "value": "バッテリー",
+        "hiragana": "ばってりー",
+        "katakana": "バッテリー",
+        "romanization": "batterī"
+      },
+      "ko": {
+        "value": "배터리",
+        "romanization": "baeteori"
+      },
+      "lt": {
+        "value": "Akumuliatorius"
+      },
+      "lv": {
+        "value": "Akumulators"
+      },
+      "mn": {
+        "value": "Аккумулятор",
+        "romanization": "Akkumulyator"
+      },
+      "ms": {
+        "value": "Bateri"
+      },
+      "nb": {
+        "value": "Batteri",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Accu",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Akumulator"
+      },
+      "pt-BR": {
+        "value": "Bateria",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bateria",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Acumulator"
+      },
+      "ru": {
+        "value": "Аккумулятор",
+        "romanization": "Akkumulyator"
+      },
+      "sk": {
+        "value": "Batéria"
+      },
+      "sl": {
+        "value": "Akumulator"
+      },
+      "sq": {
+        "value": "Akumulator"
+      },
+      "sv": {
+        "value": "Batteri",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Betri"
+      },
+      "th": {
+        "value": "แบตเตอรี่",
+        "romanization": "baettoeri"
+      },
+      "tr": {
+        "value": "Akü"
+      },
+      "uk": {
+        "value": "Батарея",
+        "romanization": "Batareya"
+      },
+      "ur": {
+        "value": "بیٹری",
+        "romanization": "baiṭrī"
+      },
+      "uz": {
+        "value": "Akkumulyator"
+      },
+      "vi": {
+        "value": "Ắc quy"
+      },
+      "zh": {
+        "value": "电池",
+        "romanization": "diànchí"
+      }
+    },
+    "hood": {
+      "ar": {
+        "value": "غطاء المحرك",
+        "romanization": "ghita' al-muharrik"
+      },
+      "az": {
+        "value": "Kapot"
+      },
+      "be": {
+        "value": "Капот"
+      },
+      "bg": {
+        "value": "Капак на двигателя",
+        "romanization": "Kapak na dvigatelya"
+      },
+      "bn": {
+        "value": "বনেট",
+        "romanization": "boneṭ"
+      },
+      "ca": {
+        "value": "Capó",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kapota"
+      },
+      "da": {
+        "value": "Motorhjelm",
+        "article": "en"
+      },
+      "de": {
+        "value": "Motorhaube",
+        "article": "die"
+      },
+      "el": {
+        "value": "Καπό",
+        "article": "το",
+        "romanization": "Kapo"
+      },
+      "en": {
+        "value": "Hood"
+      },
+      "es": {
+        "value": "Capó",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کاپوت",
+        "romanization": "kaput"
+      },
+      "fi": {
+        "value": "Konepelti"
+      },
+      "fil": {
+        "value": "Hood"
+      },
+      "fr": {
+        "value": "Capot",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Boinéad"
+      },
+      "ha": {
+        "value": "Hufan mota"
+      },
+      "he": {
+        "value": "מכסה מנוע",
+        "romanization": "mikhse mano'a"
+      },
+      "hi": {
+        "value": "बोनट",
+        "romanization": "bonaṭ"
+      },
+      "hu": {
+        "value": "Motorháztető"
+      },
+      "hr": {
+        "value": "Hauba"
+      },
+      "id": {
+        "value": "Kap mobil"
+      },
+      "is": {
+        "value": "Vélarhlíf"
+      },
+      "it": {
+        "value": "Cofano",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ボンネット",
+        "hiragana": "ぼんねっと",
+        "katakana": "ボンネット",
+        "romanization": "bonnetto"
+      },
+      "ko": {
+        "value": "보닛",
+        "romanization": "bonit"
+      },
+      "lt": {
+        "value": "Kapotas"
+      },
+      "lv": {
+        "value": "Motora pārsegs"
+      },
+      "mn": {
+        "value": "Капот",
+        "romanization": "Kapot"
+      },
+      "ms": {
+        "value": "Hud"
+      },
+      "nb": {
+        "value": "Panser",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Motorkap",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Maska"
+      },
+      "pt-BR": {
+        "value": "Capô",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Capot",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Capotă"
+      },
+      "ru": {
+        "value": "Капот",
+        "romanization": "Kapot"
+      },
+      "sk": {
+        "value": "Kapota"
+      },
+      "sl": {
+        "value": "Pokrov motorja"
+      },
+      "sq": {
+        "value": "Kapot"
+      },
+      "sv": {
+        "value": "Huv",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Boneti"
+      },
+      "th": {
+        "value": "กระโปรงหน้า",
+        "romanization": "kraprong na"
+      },
+      "tr": {
+        "value": "Kaput"
+      },
+      "uk": {
+        "value": "Капот",
+        "romanization": "Kapot"
+      },
+      "ur": {
+        "value": "بونٹ",
+        "romanization": "bonaṭ"
+      },
+      "uz": {
+        "value": "Kapot"
+      },
+      "vi": {
+        "value": "Nắp ca-pô"
+      },
+      "zh": {
+        "value": "引擎盖",
+        "romanization": "yǐnqínggài"
+      }
+    },
+    "gas_tank": {
+      "ar": {
+        "value": "خزان بنزين",
+        "romanization": "khazzan banzin"
+      },
+      "az": {
+        "value": "Yanacaq çəni"
+      },
+      "be": {
+        "value": "Бензабак"
+      },
+      "bg": {
+        "value": "Резервоар за гориво",
+        "romanization": "Rezervoar za gorivo"
+      },
+      "bn": {
+        "value": "জ্বালানি ট্যাংক",
+        "romanization": "jalani ṭangk"
+      },
+      "ca": {
+        "value": "Dipòsit de gasolina",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Palivová nádrž"
+      },
+      "da": {
+        "value": "Benzintank",
+        "article": "en"
+      },
+      "de": {
+        "value": "Benzintank",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ρεζερβουάρ",
+        "article": "το",
+        "romanization": "Rezervouar"
+      },
+      "en": {
+        "value": "Gas tank"
+      },
+      "es": {
+        "value": "Depósito de gasolina",
+        "article": "el"
+      },
+      "fa": {
+        "value": "باک بنزین",
+        "romanization": "bak-e benzin"
+      },
+      "fi": {
+        "value": "Polttoainesäiliö"
+      },
+      "fil": {
+        "value": "Tangke ng gasolina"
+      },
+      "fr": {
+        "value": "Réservoir d’essence",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Umar gáis"
+      },
+      "ha": {
+        "value": "Tankin mai"
+      },
+      "he": {
+        "value": "מיכל דלק",
+        "romanization": "meikhal delek"
+      },
+      "hi": {
+        "value": "पेट्रोल टंकी",
+        "romanization": "peṭrol ṭankī"
+      },
+      "hu": {
+        "value": "Üzemanyagtartály"
+      },
+      "hr": {
+        "value": "Spremnik goriva"
+      },
+      "id": {
+        "value": "Tangki bensin"
+      },
+      "is": {
+        "value": "Bensíntankur"
+      },
+      "it": {
+        "value": "Serbatoio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "燃料タンク",
+        "hiragana": "ねんりょうたんく",
+        "katakana": "ネンリョウタンク",
+        "kanji": "燃料タンク",
+        "romanization": "nenryōtanku"
+      },
+      "ko": {
+        "value": "연료 탱크",
+        "romanization": "yeollyo taengkeu"
+      },
+      "lt": {
+        "value": "Degalų bakas"
+      },
+      "lv": {
+        "value": "Degvielas tvertne"
+      },
+      "mn": {
+        "value": "Шатахууны сав",
+        "romanization": "Shatakhuuny sav"
+      },
+      "ms": {
+        "value": "Tangki minyak"
+      },
+      "nb": {
+        "value": "Bensintank",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Benzinetank",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zbiornik paliwa"
+      },
+      "pt-BR": {
+        "value": "Tanque de gasolina",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Depósito de combustível",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Rezervor"
+      },
+      "ru": {
+        "value": "Бензобак",
+        "romanization": "Benzobak"
+      },
+      "sk": {
+        "value": "Palivová nádrž"
+      },
+      "sl": {
+        "value": "Rezervoar za gorivo"
+      },
+      "sq": {
+        "value": "Rezervuar karburanti"
+      },
+      "sv": {
+        "value": "Bensintank",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tangi la mafuta"
+      },
+      "th": {
+        "value": "ถังน้ำมัน",
+        "romanization": "thang nam man"
+      },
+      "tr": {
+        "value": "Benzin deposu"
+      },
+      "uk": {
+        "value": "Паливний бак",
+        "romanization": "Palyvnyy bak"
+      },
+      "ur": {
+        "value": "پیٹرول ٹینک",
+        "romanization": "peṭrol ṭaink"
+      },
+      "uz": {
+        "value": "Bak"
+      },
+      "vi": {
+        "value": "Bình xăng"
+      },
+      "zh": {
+        "value": "油箱",
+        "romanization": "yóuxiāng"
+      }
+    }
+  }
+}

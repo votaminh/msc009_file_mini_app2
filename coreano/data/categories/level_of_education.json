@@ -1,0 +1,2029 @@
+{
+  "default": {
+    "education_system": {
+      "ar": {
+        "value": "نظام التعليم",
+        "romanization": "nizam at-ta'lim"
+      },
+      "az": {
+        "value": "Təhsil sistemi"
+      },
+      "be": {
+        "value": "Сістэма адукацыі"
+      },
+      "bg": {
+        "value": "Образователна система",
+        "romanization": "Obrazovatelna sistema"
+      },
+      "bn": {
+        "value": "শিক্ষা ব্যবস্থা",
+        "romanization": "shikkha byabostha"
+      },
+      "ca": {
+        "value": "Sistema educatiu",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Vzdělávací systém"
+      },
+      "da": {
+        "value": "Uddannelsessystem",
+        "article": "et"
+      },
+      "de": {
+        "value": "Bildungssystem",
+        "article": "das"
+      },
+      "el": {
+        "value": "Εκπαιδευτικό σύστημα",
+        "article": "το",
+        "romanization": "Ekpaideftiko systima"
+      },
+      "en": {
+        "value": "Education system"
+      },
+      "es": {
+        "value": "Sistema educativo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سیستم آموزشی",
+        "romanization": "sistem-e amuzeshi"
+      },
+      "fi": {
+        "value": "Koulutusjärjestelmä"
+      },
+      "fil": {
+        "value": "Sistema ng edukasyon"
+      },
+      "fr": {
+        "value": "Système éducatif",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Córas oideachais"
+      },
+      "ha": {
+        "value": "Tsarin ilimi"
+      },
+      "he": {
+        "value": "מערכת החינוך",
+        "romanization": "ma'arekhet hakhinukh"
+      },
+      "hi": {
+        "value": "शिक्षा प्रणाली",
+        "romanization": "shikshā praṇālī"
+      },
+      "hu": {
+        "value": "Oktatási rendszer"
+      },
+      "hr": {
+        "value": "Obrazovni sustav"
+      },
+      "id": {
+        "value": "Sistem pendidikan"
+      },
+      "is": {
+        "value": "Menntakerfi"
+      },
+      "it": {
+        "value": "Sistema educativo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "教育制度",
+        "hiragana": "きょういくせいど",
+        "katakana": "キョウイクセイド",
+        "kanji": "教育制度",
+        "romanization": "kyōikuseido"
+      },
+      "ko": {
+        "value": "교육 시스템",
+        "romanization": "gyoyuk siseutem"
+      },
+      "lt": {
+        "value": "Švietimo sistema"
+      },
+      "lv": {
+        "value": "Izglītības sistēma"
+      },
+      "mn": {
+        "value": "Боловсролын систем",
+        "romanization": "Bolovsrolyn sistem"
+      },
+      "ms": {
+        "value": "Sistem pendidikan"
+      },
+      "nb": {
+        "value": "Utdanningssystem",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Onderwijssysteem",
+        "article": "het"
+      },
+      "pl": {
+        "value": "System edukacyjny"
+      },
+      "pt-BR": {
+        "value": "Sistema de educação",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Sistema de ensino",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sistem de învățământ"
+      },
+      "ru": {
+        "value": "Образовательная система",
+        "romanization": "Obrazovatelnaya sistema"
+      },
+      "sk": {
+        "value": "Vzdelávací systém"
+      },
+      "sl": {
+        "value": "Izobraževalni sistem"
+      },
+      "sq": {
+        "value": "Sistem arsimor"
+      },
+      "sv": {
+        "value": "Utbildningssystem",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mfumo wa elimu"
+      },
+      "th": {
+        "value": "ระบบการศึกษา",
+        "romanization": "rabop kan sueksa"
+      },
+      "tr": {
+        "value": "Eğitim sistemi"
+      },
+      "uk": {
+        "value": "Освітня система",
+        "romanization": "Osvitnya systema"
+      },
+      "ur": {
+        "value": "تعلیمی نظام",
+        "romanization": "ta'līmī nizām"
+      },
+      "uz": {
+        "value": "Ta’lim tizimi"
+      },
+      "vi": {
+        "value": "Hệ thống giáo dục"
+      },
+      "zh": {
+        "value": "教育系统",
+        "romanization": "jiàoyù xìtǒng"
+      }
+    },
+    "daycare": {
+      "ar": {
+        "value": "حضانة",
+        "romanization": "hadana"
+      },
+      "az": {
+        "value": "Uşaq bağçası"
+      },
+      "be": {
+        "value": "Дзіцячы сад"
+      },
+      "bg": {
+        "value": "Ясла",
+        "romanization": "Yasla"
+      },
+      "bn": {
+        "value": "ডে-কেয়ার",
+        "romanization": "ḍe-keyar"
+      },
+      "ca": {
+        "value": "Guarderia",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Jesle"
+      },
+      "da": {
+        "value": "Vuggestue",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kinderkrippe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Παιδικός σταθμός",
+        "article": "ο",
+        "romanization": "Paidikos stathmos"
+      },
+      "en": {
+        "value": "Daycare"
+      },
+      "es": {
+        "value": "Guardería",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مهدکودک",
+        "romanization": "mahd-e kudak"
+      },
+      "fi": {
+        "value": "Päiväkoti"
+      },
+      "fil": {
+        "value": "Daycare"
+      },
+      "fr": {
+        "value": "Crèche",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Naíolann"
+      },
+      "ha": {
+        "value": "Cibiyar kula da yara"
+      },
+      "he": {
+        "value": "מעון יום",
+        "romanization": "ma'on yom"
+      },
+      "hi": {
+        "value": "डेकेयर",
+        "romanization": "ḍekeyar"
+      },
+      "hu": {
+        "value": "Bölcsőde"
+      },
+      "hr": {
+        "value": "Jaslice"
+      },
+      "id": {
+        "value": "Penitipan anak"
+      },
+      "is": {
+        "value": "Dagvist"
+      },
+      "it": {
+        "value": "Asilo nido",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "保育園",
+        "hiragana": "ほいくえん",
+        "katakana": "ホイクエン",
+        "kanji": "保育園",
+        "romanization": "hoikuen"
+      },
+      "ko": {
+        "value": "어린이집",
+        "romanization": "eorinijip"
+      },
+      "lt": {
+        "value": "Lopšelis"
+      },
+      "lv": {
+        "value": "Bērnudārzs"
+      },
+      "mn": {
+        "value": "Ясли",
+        "romanization": "Yasli"
+      },
+      "ms": {
+        "value": "Taska"
+      },
+      "nb": {
+        "value": "Barnehage",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kinderdagverblijf",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Żłobek"
+      },
+      "pt-BR": {
+        "value": "Creche",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Creche",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Creșă"
+      },
+      "ru": {
+        "value": "Ясли",
+        "romanization": "Yasli"
+      },
+      "sk": {
+        "value": "Jasle"
+      },
+      "sl": {
+        "value": "Vrtec"
+      },
+      "sq": {
+        "value": "Çerdhe"
+      },
+      "sv": {
+        "value": "Förskola",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kituo cha kulelea watoto"
+      },
+      "th": {
+        "value": "ศูนย์ดูแลเด็ก",
+        "romanization": "sun du lae dek"
+      },
+      "tr": {
+        "value": "Kreş"
+      },
+      "uk": {
+        "value": "Дитячий садок",
+        "romanization": "Dytyachyy sadok"
+      },
+      "ur": {
+        "value": "ڈے کیئر",
+        "romanization": "ḍe keyar"
+      },
+      "uz": {
+        "value": "Bolalar bog‘chasi"
+      },
+      "vi": {
+        "value": "Nhà trẻ"
+      },
+      "zh": {
+        "value": "托儿所",
+        "romanization": "tuō'érsuǒ"
+      }
+    },
+    "preschool": {
+      "ar": {
+        "value": "روضة أطفال",
+        "romanization": "rawdat atfal"
+      },
+      "az": {
+        "value": "Məktəbəqədər təhsil"
+      },
+      "be": {
+        "value": "Дашкольная адукацыя"
+      },
+      "bg": {
+        "value": "Детска градина",
+        "romanization": "Detska gradina"
+      },
+      "bn": {
+        "value": "প্রিস্কুল",
+        "romanization": "priskul"
+      },
+      "ca": {
+        "value": "Educació infantil",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Mateřská škola"
+      },
+      "da": {
+        "value": "Børnehave",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kindergarten",
+        "article": "der"
+      },
+      "el": {
+        "value": "Νηπιαγωγείο",
+        "article": "το",
+        "romanization": "Nipiagogeio"
+      },
+      "en": {
+        "value": "Preschool"
+      },
+      "es": {
+        "value": "Educación infantil",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پیش‌دبستانی",
+        "romanization": "pish-dabestani"
+      },
+      "fi": {
+        "value": "Esiopetus"
+      },
+      "fil": {
+        "value": "Preschool"
+      },
+      "fr": {
+        "value": "École maternelle",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Naíscoil"
+      },
+      "ha": {
+        "value": "Makarantar yara"
+      },
+      "he": {
+        "value": "גן ילדים",
+        "romanization": "gan yeladim"
+      },
+      "hi": {
+        "value": "प्रीस्कूल",
+        "romanization": "prīskūl"
+      },
+      "hu": {
+        "value": "Óvoda"
+      },
+      "hr": {
+        "value": "Predškola"
+      },
+      "id": {
+        "value": "Pendidikan anak usia dini"
+      },
+      "is": {
+        "value": "Leikskóli"
+      },
+      "it": {
+        "value": "Scuola dell’infanzia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "幼稚園",
+        "hiragana": "ようちえん",
+        "katakana": "ヨウチエン",
+        "kanji": "幼稚園",
+        "romanization": "yōchien"
+      },
+      "ko": {
+        "value": "유치원",
+        "romanization": "yuchiwon"
+      },
+      "lt": {
+        "value": "Darželis"
+      },
+      "lv": {
+        "value": "Pirmsskola"
+      },
+      "mn": {
+        "value": "Цэцэрлэг",
+        "romanization": "Tsetserleg"
+      },
+      "ms": {
+        "value": "Prasekolah"
+      },
+      "nb": {
+        "value": "Førskole",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kleuterschool",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przedszkole"
+      },
+      "pt-BR": {
+        "value": "Pré-escola",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Ensino pré-escolar",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Grădiniță"
+      },
+      "ru": {
+        "value": "Детский сад",
+        "romanization": "Detskiy sad"
+      },
+      "sk": {
+        "value": "Materská škola"
+      },
+      "sl": {
+        "value": "Predšolska vzgoja"
+      },
+      "sq": {
+        "value": "Kopsht fëmijësh"
+      },
+      "sv": {
+        "value": "Förskoleklass",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Shule ya awali"
+      },
+      "th": {
+        "value": "โรงเรียนอนุบาล",
+        "romanization": "rongrian anuban"
+      },
+      "tr": {
+        "value": "Anaokulu"
+      },
+      "uk": {
+        "value": "Дошкільна освіта",
+        "romanization": "Doshkilna osvita"
+      },
+      "ur": {
+        "value": "پری اسکول",
+        "romanization": "prī skūl"
+      },
+      "uz": {
+        "value": "Maktabgacha ta’lim"
+      },
+      "vi": {
+        "value": "Giáo dục mầm non"
+      },
+      "zh": {
+        "value": "学前教育",
+        "romanization": "xuéqián jiàoyù"
+      }
+    },
+    "elementary_school": {
+      "ar": {
+        "value": "مدرسة ابتدائية",
+        "romanization": "madrasa ibtida'iya"
+      },
+      "az": {
+        "value": "İbtidai məktəb"
+      },
+      "be": {
+        "value": "Пачатковая школа"
+      },
+      "bg": {
+        "value": "Начално училище",
+        "romanization": "Nachalno uchilishte"
+      },
+      "bn": {
+        "value": "প্রাথমিক বিদ্যালয়",
+        "romanization": "prathomik biddaloy"
+      },
+      "ca": {
+        "value": "Escola primària",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Základní škola",
+        "description": "První stupeň základní školy"
+      },
+      "da": {
+        "value": "Folkeskole",
+        "article": "en"
+      },
+      "de": {
+        "value": "Grundschule",
+        "article": "die"
+      },
+      "el": {
+        "value": "Δημοτικό σχολείο",
+        "article": "το",
+        "romanization": "Dimotiko scholeio"
+      },
+      "en": {
+        "value": "Elementary school"
+      },
+      "es": {
+        "value": "Educación primaria",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دبستان",
+        "romanization": "dabestan"
+      },
+      "fi": {
+        "value": "Alakoulu"
+      },
+      "fil": {
+        "value": "Elementarya"
+      },
+      "fr": {
+        "value": "École élémentaire",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Bunscoil"
+      },
+      "ha": {
+        "value": "Makarantar firamare"
+      },
+      "he": {
+        "value": "בית ספר יסודי",
+        "romanization": "beit sefer yesodi"
+      },
+      "hi": {
+        "value": "प्राथमिक विद्यालय",
+        "romanization": "prāthamik vidyālay"
+      },
+      "hu": {
+        "value": "Általános iskola"
+      },
+      "hr": {
+        "value": "Osnovna škola",
+        "description": "Niži razredi osnovne škole"
+      },
+      "id": {
+        "value": "Sekolah dasar"
+      },
+      "is": {
+        "value": "Grunnskóli"
+      },
+      "it": {
+        "value": "Scuola elementare",
+        "article": "la"
+      },
+      "ja": {
+        "value": "小学校",
+        "hiragana": "しょうがっこう",
+        "katakana": "ショウガッコウ",
+        "kanji": "小学校",
+        "romanization": "shōgakkō"
+      },
+      "ko": {
+        "value": "초등학교",
+        "romanization": "chodeunghakgyo"
+      },
+      "lt": {
+        "value": "Pradinė mokykla"
+      },
+      "lv": {
+        "value": "Sākumskola"
+      },
+      "mn": {
+        "value": "Бага сургууль",
+        "romanization": "Baga surguuli"
+      },
+      "ms": {
+        "value": "Sekolah rendah"
+      },
+      "nb": {
+        "value": "Barneskole",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Basisschool",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Szkoła podstawowa",
+        "description": "Klasy 1-4"
+      },
+      "pt-BR": {
+        "value": "Ensino fundamental I",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "1.º ciclo do ensino básico",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Școală primară"
+      },
+      "ru": {
+        "value": "Начальная школа",
+        "romanization": "Nachalnaya shkola"
+      },
+      "sk": {
+        "value": "Základná škola",
+        "description": "Prvý stupeň základnej školy"
+      },
+      "sl": {
+        "value": "Osnovna šola"
+      },
+      "sq": {
+        "value": "Shkolla fillore"
+      },
+      "sv": {
+        "value": "Lågstadiet"
+      },
+      "sw": {
+        "value": "Shule ya msingi"
+      },
+      "th": {
+        "value": "โรงเรียนประถม",
+        "romanization": "rong rian prathom"
+      },
+      "tr": {
+        "value": "İlkokul"
+      },
+      "uk": {
+        "value": "Початкова школа",
+        "romanization": "Pochatkova shkola"
+      },
+      "ur": {
+        "value": "ابتدائی اسکول",
+        "romanization": "ibtidāī skūl"
+      },
+      "uz": {
+        "value": "Boshlang‘ich sinflar"
+      },
+      "vi": {
+        "value": "Trường tiểu học"
+      },
+      "zh": {
+        "value": "小学",
+        "romanization": "xiǎoxué"
+      }
+    },
+    "middle_school": {
+      "ar": {
+        "value": "مدرسة متوسطة",
+        "romanization": "madrasa mutawassita"
+      },
+      "az": {
+        "value": "Orta məktəbin aşağı mərhələsi"
+      },
+      "be": {
+        "value": "Базавая школа"
+      },
+      "bg": {
+        "value": "Прогимназия",
+        "romanization": "Progimnaziya"
+      },
+      "bn": {
+        "value": "মাধ্যমিক বিদ্যালয়",
+        "romanization": "maddhomik biddaloy"
+      },
+      "ca": {
+        "value": "Institut",
+        "article": "l'",
+        "description": "ESO"
+      },
+      "cs": {
+        "value": "Základní škola",
+        "description": "Druhý stupeň základní školy"
+      },
+      "da": {
+        "value": "Mellemtrin",
+        "article": "et"
+      },
+      "de": {
+        "value": "Mittelschule",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γυμνάσιο",
+        "article": "το",
+        "romanization": "Gymnasio"
+      },
+      "en": {
+        "value": "Middle school"
+      },
+      "es": {
+        "value": "Educación secundaria",
+        "article": "la"
+      },
+      "fa": {
+        "value": "متوسطه اول",
+        "romanization": "motevasseteh-ye avval"
+      },
+      "fi": {
+        "value": "Yläkoulu"
+      },
+      "fil": {
+        "value": "Junior high school"
+      },
+      "fr": {
+        "value": "Collège",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Meánscoil"
+      },
+      "ha": {
+        "value": "Makarantar sakandare ta tsakiya"
+      },
+      "he": {
+        "value": "חטיבת ביניים",
+        "romanization": "khativat beinayim"
+      },
+      "hi": {
+        "value": "मध्य विद्यालय",
+        "romanization": "madhya vidyālay"
+      },
+      "hu": {
+        "value": "Felső tagozat"
+      },
+      "hr": {
+        "value": "Osnovna škola",
+        "description": "Viši razredi osnovne škole"
+      },
+      "id": {
+        "value": "Sekolah menengah pertama"
+      },
+      "is": {
+        "value": "Miðstig"
+      },
+      "it": {
+        "value": "Scuola media",
+        "article": "la"
+      },
+      "ja": {
+        "value": "中学校",
+        "hiragana": "ちゅうがっこう",
+        "katakana": "チュウガッコウ",
+        "kanji": "中学校",
+        "romanization": "chūgakkō"
+      },
+      "ko": {
+        "value": "중학교",
+        "romanization": "junghakgyo"
+      },
+      "lt": {
+        "value": "Pagrindinė mokykla"
+      },
+      "lv": {
+        "value": "Pamatskola"
+      },
+      "mn": {
+        "value": "Дунд сургууль",
+        "romanization": "Dund surguuli"
+      },
+      "ms": {
+        "value": "Sekolah menengah",
+        "description": "menengah rendah (tingkatan 1–3)"
+      },
+      "nb": {
+        "value": "Ungdomsskole",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Middelbare school",
+        "article": "de",
+        "description": "VS: school tussen basis en middelbaar"
+      },
+      "pl": {
+        "value": "Szkoła podstawowa",
+        "description": "Klasy 5-8"
+      },
+      "pt-BR": {
+        "value": "Ensino fundamental II",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "2.º e 3.º ciclos do ensino básico",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Gimnaziu"
+      },
+      "ru": {
+        "value": "Средняя школа",
+        "romanization": "Srednyaya shkola"
+      },
+      "sk": {
+        "value": "Základná škola",
+        "description": "Druhý stupeň základnej školy"
+      },
+      "sl": {
+        "value": "Nižja srednja šola"
+      },
+      "sq": {
+        "value": "Shkolla e mesme e ulët"
+      },
+      "sv": {
+        "value": "Högstadiet"
+      },
+      "sw": {
+        "value": "Shule ya kati"
+      },
+      "th": {
+        "value": "โรงเรียนมัธยมต้น",
+        "romanization": "rong rian matthayom ton"
+      },
+      "tr": {
+        "value": "Ortaokul"
+      },
+      "uk": {
+        "value": "Основна школа",
+        "romanization": "Osnovna shkola"
+      },
+      "ur": {
+        "value": "مڈل اسکول",
+        "romanization": "miḍal skūl"
+      },
+      "uz": {
+        "value": "O‘rta sinflar"
+      },
+      "vi": {
+        "value": "Trường trung học cơ sở"
+      },
+      "zh": {
+        "value": "初中",
+        "romanization": "chūzhōng"
+      },
+      "not_applicable_to": [
+        "ca",
+        "cs",
+        "de",
+        "hr",
+        "lv",
+        "ms",
+        "nl",
+        "pl",
+        "sk",
+        "sl"
+      ]
+    },
+    "high_school": {
+      "ar": {
+        "value": "مدرسة ثانوية",
+        "romanization": "madrasa thanawiya"
+      },
+      "az": {
+        "value": "Orta məktəb"
+      },
+      "be": {
+        "value": "Сярэдняя школа"
+      },
+      "bg": {
+        "value": "Гимназия",
+        "romanization": "Gimnaziya"
+      },
+      "bn": {
+        "value": "উচ্চ বিদ্যালয়",
+        "romanization": "uchcho biddaloy"
+      },
+      "ca": {
+        "value": "Institut",
+        "article": "l'",
+        "description": "batxillerat"
+      },
+      "cs": {
+        "value": "Střední škola"
+      },
+      "da": {
+        "value": "Gymnasium",
+        "article": "et"
+      },
+      "de": {
+        "value": "Gymnasium",
+        "article": "das"
+      },
+      "el": {
+        "value": "Λύκειο",
+        "article": "το",
+        "romanization": "Lykeio"
+      },
+      "en": {
+        "value": "High school"
+      },
+      "es": {
+        "value": "Bachillerato",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دبیرستان",
+        "romanization": "dabirestan"
+      },
+      "fi": {
+        "value": "Lukio"
+      },
+      "fil": {
+        "value": "High school"
+      },
+      "fr": {
+        "value": "Lycée",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ardscoil"
+      },
+      "ha": {
+        "value": "Makarantar sakandare"
+      },
+      "he": {
+        "value": "תיכון",
+        "romanization": "tikhon"
+      },
+      "hi": {
+        "value": "हाई स्कूल",
+        "romanization": "hāī skūl"
+      },
+      "hu": {
+        "value": "Középiskola"
+      },
+      "hr": {
+        "value": "Srednja škola"
+      },
+      "id": {
+        "value": "Sekolah menengah atas"
+      },
+      "is": {
+        "value": "Framhaldsskóli"
+      },
+      "it": {
+        "value": "Scuola superiore",
+        "article": "la"
+      },
+      "ja": {
+        "value": "高等学校",
+        "hiragana": "こうとうがっこう",
+        "katakana": "コウトウガッコウ",
+        "kanji": "高等学校",
+        "romanization": "kōtōgakkō"
+      },
+      "ko": {
+        "value": "고등학교",
+        "romanization": "godeunghakgyo"
+      },
+      "lt": {
+        "value": "Vidurinė mokykla"
+      },
+      "lv": {
+        "value": "Vidusskola"
+      },
+      "mn": {
+        "value": "Ахлах сургууль",
+        "romanization": "Akhlakh surguuli"
+      },
+      "ms": {
+        "value": "Sekolah menengah",
+        "description": "menengah atas (tingkatan 4–5)"
+      },
+      "nb": {
+        "value": "Videregående skole",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Middelbare school",
+        "article": "de",
+        "description": "voortgezet onderwijs"
+      },
+      "pl": {
+        "value": "Szkoła średnia"
+      },
+      "pt-BR": {
+        "value": "Ensino médio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ensino secundário",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Liceu"
+      },
+      "ru": {
+        "value": "Старшая школа",
+        "romanization": "Starshaya shkola"
+      },
+      "sk": {
+        "value": "Stredná škola"
+      },
+      "sl": {
+        "value": "Srednja šola"
+      },
+      "sq": {
+        "value": "Shkolla e mesme"
+      },
+      "sv": {
+        "value": "Gymnasium",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Shule ya sekondari"
+      },
+      "th": {
+        "value": "โรงเรียนมัธยมปลาย",
+        "romanization": "rong rian matthayom plai"
+      },
+      "tr": {
+        "value": "Lise"
+      },
+      "uk": {
+        "value": "Старша школа",
+        "romanization": "Starsha shkola"
+      },
+      "ur": {
+        "value": "ہائی اسکول",
+        "romanization": "hāī skūl"
+      },
+      "uz": {
+        "value": "Yuqori sinflar"
+      },
+      "vi": {
+        "value": "Trường trung học phổ thông"
+      },
+      "zh": {
+        "value": "高中",
+        "romanization": "gāozhōng"
+      }
+    },
+    "bachelors_degree_program": {
+      "ar": {
+        "value": "برنامج درجة البكالوريوس",
+        "romanization": "barnamaj darajat al-bakalawriyus"
+      },
+      "az": {
+        "value": "Bakalavr təhsili"
+      },
+      "be": {
+        "value": "Праграма бакалаўрыята"
+      },
+      "bg": {
+        "value": "Бакалавърска програма",
+        "romanization": "Bakalavarska programa"
+      },
+      "bn": {
+        "value": "স্নাতক ডিগ্রি",
+        "romanization": "snatok ḍigri"
+      },
+      "ca": {
+        "value": "Grau universitari",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bakalářský program"
+      },
+      "da": {
+        "value": "Bacheloruddannelse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bachelorstudiengang",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πρόγραμμα πτυχίου",
+        "article": "το",
+        "romanization": "Programma ptychiou"
+      },
+      "en": {
+        "value": "Bachelor’s degree"
+      },
+      "es": {
+        "value": "Grado",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کارشناسی",
+        "romanization": "karshenasi"
+      },
+      "fi": {
+        "value": "Kandidaattiohjelma"
+      },
+      "fil": {
+        "value": "Bachelor’s degree"
+      },
+      "fr": {
+        "value": "Licence",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Céim bhaitsiléara"
+      },
+      "ha": {
+        "value": "Shirin digiri na farko"
+      },
+      "he": {
+        "value": "תואר ראשון",
+        "romanization": "to'ar rishon"
+      },
+      "hi": {
+        "value": "स्नातक कार्यक्रम",
+        "romanization": "snātak kāryakram"
+      },
+      "hu": {
+        "value": "Alapképzés"
+      },
+      "hr": {
+        "value": "Prijediplomski studij"
+      },
+      "id": {
+        "value": "Program sarjana"
+      },
+      "is": {
+        "value": "Bakkalárnám"
+      },
+      "it": {
+        "value": "Laurea triennale",
+        "article": "la"
+      },
+      "ja": {
+        "value": "学士課程",
+        "hiragana": "がくしかてい",
+        "katakana": "ガクシカテイ",
+        "kanji": "学士課程",
+        "romanization": "gakushikatei"
+      },
+      "ko": {
+        "value": "학사 학위 과정",
+        "romanization": "haksa hagwi gwajeong"
+      },
+      "lt": {
+        "value": "Bakalauro programa"
+      },
+      "lv": {
+        "value": "Bakalaura studiju programma"
+      },
+      "mn": {
+        "value": "Бакалаврын зэрэг",
+        "romanization": "Bakalavryn zereg"
+      },
+      "ms": {
+        "value": "Program ijazah sarjana muda"
+      },
+      "nb": {
+        "value": "Bachelorgrad",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bacheloropleiding",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Studia licencjackie"
+      },
+      "pt-BR": {
+        "value": "Graduação",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Licenciatura",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Program de licență"
+      },
+      "ru": {
+        "value": "Бакалавриат",
+        "romanization": "Bakalavriat"
+      },
+      "sk": {
+        "value": "Bakalársky program"
+      },
+      "sl": {
+        "value": "Dodiplomski študij"
+      },
+      "sq": {
+        "value": "Program bachelor"
+      },
+      "sv": {
+        "value": "Kandidatexamen",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Shahada ya kwanza"
+      },
+      "th": {
+        "value": "หลักสูตรปริญญาตรี",
+        "romanization": "lak sut parinya tri"
+      },
+      "tr": {
+        "value": "Lisans programı"
+      },
+      "uk": {
+        "value": "Бакалаврат",
+        "romanization": "Bakalavrat"
+      },
+      "ur": {
+        "value": "بیچلر ڈگری",
+        "romanization": "bechlar ḍigrī"
+      },
+      "uz": {
+        "value": "Bakalavr dasturi"
+      },
+      "vi": {
+        "value": "Chương trình đại học"
+      },
+      "zh": {
+        "value": "本科学位课程",
+        "romanization": "běnkē xuéwèi kèchéng"
+      }
+    },
+    "postgraduate_studies": {
+      "ar": {
+        "value": "دراسات عليا",
+        "romanization": "dirasat 'ulya"
+      },
+      "az": {
+        "value": "Aspirantura"
+      },
+      "be": {
+        "value": "Паслядыпломная адукацыя"
+      },
+      "bg": {
+        "value": "Следдипломна квалификация",
+        "romanization": "Sleddiplomna kvalifikatsiya"
+      },
+      "bn": {
+        "value": "স্নাতকোত্তর",
+        "romanization": "snatkottor"
+      },
+      "ca": {
+        "value": "Estudis de postgrau",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Postgraduální studium"
+      },
+      "da": {
+        "value": "Videreuddannelse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Postgraduales Studium",
+        "article": "das",
+        "word_with_article": "postgraduale Studium"
+      },
+      "el": {
+        "value": "Μεταπτυχιακές σπουδές",
+        "article": "οι",
+        "romanization": "Metaptychiakes spoudes"
+      },
+      "en": {
+        "value": "Postgraduate studies"
+      },
+      "es": {
+        "value": "Estudios de posgrado",
+        "article": "los"
+      },
+      "fa": {
+        "value": "تحصیلات تکمیلی",
+        "romanization": "tahsilat-e takmili"
+      },
+      "fi": {
+        "value": "Jatko-opinnot"
+      },
+      "fil": {
+        "value": "Postgraduate"
+      },
+      "fr": {
+        "value": "Troisième cycle",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Iarchéim"
+      },
+      "ha": {
+        "value": "Karatun bayan digiri"
+      },
+      "he": {
+        "value": "לימודים מתקדמים",
+        "romanization": "limudim mitkadmim"
+      },
+      "hi": {
+        "value": "स्नातकोत्तर अध्ययन",
+        "romanization": "snātakottar adhyayan"
+      },
+      "hu": {
+        "value": "Posztgraduális tanulmányok"
+      },
+      "hr": {
+        "value": "Poslijediplomski studij"
+      },
+      "id": {
+        "value": "Studi pascasarjana"
+      },
+      "is": {
+        "value": "Framhaldsnám"
+      },
+      "it": {
+        "value": "Studi post-laurea",
+        "article": "gli"
+      },
+      "ja": {
+        "value": "大学院",
+        "hiragana": "だいがくいん",
+        "katakana": "ダイガクイン",
+        "kanji": "大学院",
+        "romanization": "daigakuin"
+      },
+      "ko": {
+        "value": "대학원 과정",
+        "romanization": "daehagwon gwajeong"
+      },
+      "lt": {
+        "value": "Podiplominės studijos"
+      },
+      "lv": {
+        "value": "Pēcdiploma studijas"
+      },
+      "mn": {
+        "value": "Төгсөлтийн дараах сургалт",
+        "romanization": "Tögsöltiyn daraakh surgalt"
+      },
+      "ms": {
+        "value": "Pengajian pasca siswazah"
+      },
+      "nb": {
+        "value": "Høyere grads studier"
+      },
+      "nl": {
+        "value": "Postacademische studies",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Studia podyplomowe"
+      },
+      "pt-BR": {
+        "value": "Pós-graduação",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pós-graduação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Studii postuniversitare"
+      },
+      "ru": {
+        "value": "Аспирантура",
+        "romanization": "Aspirantura"
+      },
+      "sk": {
+        "value": "Postgraduálne štúdium"
+      },
+      "sl": {
+        "value": "Podiplomski študij"
+      },
+      "sq": {
+        "value": "Studime pasuniversitare"
+      },
+      "sv": {
+        "value": "Påbyggnadsutbildning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Masomo ya uzamili"
+      },
+      "th": {
+        "value": "บัณฑิตศึกษา",
+        "romanization": "bandit sueksa"
+      },
+      "tr": {
+        "value": "Lisansüstü eğitim"
+      },
+      "uk": {
+        "value": "Післядипломна освіта",
+        "romanization": "Pislyadyplomna osvita"
+      },
+      "ur": {
+        "value": "پوسٹ گریجویٹ",
+        "romanization": "posṭ grejueṭ"
+      },
+      "uz": {
+        "value": "Aspirantura"
+      },
+      "vi": {
+        "value": "Học sau đại học"
+      },
+      "zh": {
+        "value": "研究生教育",
+        "romanization": "yánjiūshēng jiàoyù"
+      },
+      "not_applicable_to": [
+        "nl"
+      ]
+    },
+    "masters_degree_program": {
+      "ar": {
+        "value": "برنامج درجة الماجستير",
+        "romanization": "barnamaj darajat al-majistir"
+      },
+      "az": {
+        "value": "Magistratura"
+      },
+      "be": {
+        "value": "Магістратура"
+      },
+      "bg": {
+        "value": "Магистърска програма",
+        "romanization": "Magistarska programa"
+      },
+      "bn": {
+        "value": "স্নাতকোত্তর ডিগ্রি",
+        "romanization": "snatkottor ḍigri"
+      },
+      "ca": {
+        "value": "Programa de màster",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Magisterský program"
+      },
+      "da": {
+        "value": "Kandidatuddannelse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Masterstudiengang",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πρόγραμμα μεταπτυχιακού",
+        "article": "το",
+        "romanization": "Programma metaptychiakou"
+      },
+      "en": {
+        "value": "Master’s degree"
+      },
+      "es": {
+        "value": "Máster",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کارشناسی ارشد",
+        "romanization": "karshenasi-ye arshad"
+      },
+      "fi": {
+        "value": "Maisteriohjelma"
+      },
+      "fil": {
+        "value": "Master’s degree"
+      },
+      "fr": {
+        "value": "Master",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Máistreacht"
+      },
+      "ha": {
+        "value": "Shirin digiri na biyu"
+      },
+      "he": {
+        "value": "תואר שני",
+        "romanization": "to'ar sheni"
+      },
+      "hi": {
+        "value": "मास्टर्स डिग्री प्रोग्राम",
+        "romanization": "māsṭars ḍigrī progrām"
+      },
+      "hu": {
+        "value": "Mesterképzés"
+      },
+      "hr": {
+        "value": "Diplomski studij"
+      },
+      "id": {
+        "value": "Program magister"
+      },
+      "is": {
+        "value": "Meistaranám"
+      },
+      "it": {
+        "value": "Laurea magistrale",
+        "article": "la"
+      },
+      "ja": {
+        "value": "修士課程",
+        "hiragana": "しゅうしかてい",
+        "katakana": "シュウシカテイ",
+        "kanji": "修士課程",
+        "romanization": "shūshikatei"
+      },
+      "ko": {
+        "value": "석사 학위 과정",
+        "romanization": "seoksa hagwi gwajeong"
+      },
+      "lt": {
+        "value": "Magistrantūros programa"
+      },
+      "lv": {
+        "value": "Maģistra studiju programma"
+      },
+      "mn": {
+        "value": "Магистрын зэрэг",
+        "romanization": "Magistryn zereg"
+      },
+      "ms": {
+        "value": "Program sarjana"
+      },
+      "nb": {
+        "value": "Mastergrad",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Masteropleiding",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Studia magisterskie"
+      },
+      "pt-BR": {
+        "value": "Mestrado",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Mestrado",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Program de master"
+      },
+      "ru": {
+        "value": "Магистратура",
+        "romanization": "Magistratura"
+      },
+      "sk": {
+        "value": "Magisterský program"
+      },
+      "sl": {
+        "value": "Magistrski študij"
+      },
+      "sq": {
+        "value": "Program master"
+      },
+      "sv": {
+        "value": "Masterexamen",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Shahada ya uzamili"
+      },
+      "th": {
+        "value": "หลักสูตรปริญญาโท",
+        "romanization": "lak sut parinya tho"
+      },
+      "tr": {
+        "value": "Yüksek lisans programı"
+      },
+      "uk": {
+        "value": "Магістратура",
+        "romanization": "Mahistratura"
+      },
+      "ur": {
+        "value": "ماسٹرز ڈگری",
+        "romanization": "māsṭarz ḍigrī"
+      },
+      "uz": {
+        "value": "Magistratura dasturi"
+      },
+      "vi": {
+        "value": "Chương trình thạc sĩ"
+      },
+      "zh": {
+        "value": "硕士学位课程",
+        "romanization": "shuòshì xuéwèi kèchéng"
+      }
+    },
+    "doctoral_degree_program": {
+      "ar": {
+        "value": "برنامج درجة الدكتوراه",
+        "romanization": "barnamaj darajat ad-dukturah"
+      },
+      "az": {
+        "value": "Doktorantura"
+      },
+      "be": {
+        "value": "Доктарская праграма"
+      },
+      "bg": {
+        "value": "Докторска програма",
+        "romanization": "Doktorska programa"
+      },
+      "bn": {
+        "value": "ডক্টরাল ডিগ্রি",
+        "romanization": "ḍokṭoral ḍigri"
+      },
+      "ca": {
+        "value": "Programa de doctorat",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Doktorský program"
+      },
+      "da": {
+        "value": "Ph.d.-uddannelse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Promotionsstudium",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πρόγραμμα διδακτορικού",
+        "article": "το",
+        "romanization": "Programma didaktorikou"
+      },
+      "en": {
+        "value": "Doctoral degree"
+      },
+      "es": {
+        "value": "Doctorado",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دکترا",
+        "romanization": "doktora"
+      },
+      "fi": {
+        "value": "Tohtoriohjelma"
+      },
+      "fil": {
+        "value": "Doctorate"
+      },
+      "fr": {
+        "value": "Doctorat",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Dochtúireacht"
+      },
+      "ha": {
+        "value": "Shirin digiri na uku"
+      },
+      "he": {
+        "value": "תואר שלישי",
+        "romanization": "to'ar shlishi"
+      },
+      "hi": {
+        "value": "डॉक्टरेट प्रोग्राम",
+        "romanization": "ḍokṭareṭ progrām"
+      },
+      "hu": {
+        "value": "Doktori képzés"
+      },
+      "hr": {
+        "value": "Doktorski studij"
+      },
+      "id": {
+        "value": "Program doktor"
+      },
+      "is": {
+        "value": "Doktorsnám"
+      },
+      "it": {
+        "value": "Dottorato",
+        "article": "il"
+      },
+      "ja": {
+        "value": "博士課程",
+        "hiragana": "はくしかてい",
+        "katakana": "ハクシカテイ",
+        "kanji": "博士課程",
+        "romanization": "hakushikatei"
+      },
+      "ko": {
+        "value": "박사 학위 과정",
+        "romanization": "baksa hagwi gwajeong"
+      },
+      "lt": {
+        "value": "Doktorantūros programa"
+      },
+      "lv": {
+        "value": "Doktora studiju programma"
+      },
+      "mn": {
+        "value": "Докторын зэрэг",
+        "romanization": "Doktoryn zereg"
+      },
+      "ms": {
+        "value": "Program doktor falsafah"
+      },
+      "nb": {
+        "value": "Doktorgrad",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Promotietraject",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Studia doktoranckie"
+      },
+      "pt-BR": {
+        "value": "Doutorado",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Doutoramento",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Program de doctorat"
+      },
+      "ru": {
+        "value": "Докторантура",
+        "romanization": "Doktorantura"
+      },
+      "sk": {
+        "value": "Doktorandský program"
+      },
+      "sl": {
+        "value": "Doktorski študij"
+      },
+      "sq": {
+        "value": "Program doktorature"
+      },
+      "sv": {
+        "value": "Doktorsexamen",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Shahada ya uzamivu"
+      },
+      "th": {
+        "value": "หลักสูตรปริญญาเอก",
+        "romanization": "lak sut parinya ek"
+      },
+      "tr": {
+        "value": "Doktora programı"
+      },
+      "uk": {
+        "value": "Аспірантура",
+        "romanization": "Aspirantura"
+      },
+      "ur": {
+        "value": "ڈاکٹرل ڈگری",
+        "romanization": "ḍākṭaral ḍigrī"
+      },
+      "uz": {
+        "value": "Doktorantura dasturi"
+      },
+      "vi": {
+        "value": "Chương trình tiến sĩ"
+      },
+      "zh": {
+        "value": "博士学位课程",
+        "romanization": "bóshì xuéwèi kèchéng"
+      }
+    },
+    "postdoctoral_research": {
+      "ar": {
+        "value": "بحث بعد الدكتوراه",
+        "romanization": "bahth ba'd ad-dukturah"
+      },
+      "az": {
+        "value": "Postdoktorantura"
+      },
+      "be": {
+        "value": "Паслядактарскае даследаванне"
+      },
+      "bg": {
+        "value": "Постдокторски изследвания",
+        "romanization": "Postdoktorski izsledvaniya"
+      },
+      "bn": {
+        "value": "পোস্টডক্টরাল",
+        "romanization": "posṭḍokṭoral"
+      },
+      "ca": {
+        "value": "Recerca postdoctoral",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Postdoktorandský výzkum"
+      },
+      "da": {
+        "value": "Postdoktorforskning"
+      },
+      "de": {
+        "value": "Postdoktorandenforschung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μεταδιδακτορική έρευνα",
+        "article": "η",
+        "romanization": "Metadidaktoriki erevna"
+      },
+      "en": {
+        "value": "Postdoctoral research"
+      },
+      "es": {
+        "value": "Investigación postdoctoral",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پسادکتری",
+        "romanization": "pasadoktori"
+      },
+      "fi": {
+        "value": "Post doc -tutkimus"
+      },
+      "fil": {
+        "value": "Postdoctoral"
+      },
+      "fr": {
+        "value": "Recherche postdoctorale",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Iardhochtúireacht"
+      },
+      "ha": {
+        "value": "Binciken bayan digiri na uku"
+      },
+      "he": {
+        "value": "מחקר פוסט-דוקטורט",
+        "romanization": "mekhkar post-doktorat"
+      },
+      "hi": {
+        "value": "पोस्ट-डॉक्टोरल अनुसंधान",
+        "romanization": "posṭ-ḍokṭoral anusandhān"
+      },
+      "hu": {
+        "value": "Posztdoktori kutatás"
+      },
+      "hr": {
+        "value": "Postdoktorsko istraživanje"
+      },
+      "id": {
+        "value": "Penelitian pascadoktoral"
+      },
+      "is": {
+        "value": "Nýdoktorsrannsóknir"
+      },
+      "it": {
+        "value": "Ricerca post-dottorato",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ポスドク",
+        "hiragana": "ぽすどく",
+        "katakana": "ポスドク",
+        "romanization": "posudoku"
+      },
+      "ko": {
+        "value": "박사 후 연구",
+        "romanization": "baksa hu yeongu"
+      },
+      "lt": {
+        "value": "Podoktorantūra"
+      },
+      "lv": {
+        "value": "Pēcdoktorantūras pētījumi"
+      },
+      "mn": {
+        "value": "Докторын дараах судалгаа",
+        "romanization": "Doktoryn daraakh sudalgaa"
+      },
+      "ms": {
+        "value": "Penyelidikan pasca doktor"
+      },
+      "nb": {
+        "value": "Postdoktorforskning"
+      },
+      "nl": {
+        "value": "Postdoctoraal onderzoek",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Badania postdoktoranckie"
+      },
+      "pt-BR": {
+        "value": "Pós-doutorado",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pós-doutoramento",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cercetare postdoctorală"
+      },
+      "ru": {
+        "value": "Постдокторская работа",
+        "romanization": "Postdoktorskaya rabota"
+      },
+      "sk": {
+        "value": "Postdoktorandský výskum"
+      },
+      "sl": {
+        "value": "Podoktorsko raziskovanje"
+      },
+      "sq": {
+        "value": "Kërkime postdoktorale"
+      },
+      "sv": {
+        "value": "Postdoktoral forskning"
+      },
+      "sw": {
+        "value": "Utafiti wa baada ya uzamivu"
+      },
+      "th": {
+        "value": "การวิจัยหลังปริญญาเอก",
+        "romanization": "kan wichai lang parinya ek"
+      },
+      "tr": {
+        "value": "Doktora sonrası araştırma"
+      },
+      "uk": {
+        "value": "Постдокторальні дослідження",
+        "romanization": "Postdoktoralni doslidzhennya"
+      },
+      "ur": {
+        "value": "پوسٹ ڈاکٹرل",
+        "romanization": "posṭ ḍākṭaral"
+      },
+      "uz": {
+        "value": "Postdoktorlik tadqiqoti"
+      },
+      "vi": {
+        "value": "Nghiên cứu hậu tiến sĩ"
+      },
+      "zh": {
+        "value": "博士后研究",
+        "romanization": "bóshìhòu yánjiū"
+      }
+    }
+  }
+}

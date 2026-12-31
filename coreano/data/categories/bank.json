@@ -1,0 +1,2733 @@
+{
+  "default": {
+    "bill": {
+      "with_image": true,
+      "ar": {
+        "value": "ورقة نقدية",
+        "romanization": "waraqa naqdiyya"
+      },
+      "az": {
+        "value": "Əskinas"
+      },
+      "be": {
+        "value": "Банкнота"
+      },
+      "bg": {
+        "value": "Банкнота",
+        "romanization": "Banknota"
+      },
+      "bn": {
+        "value": "নোট",
+        "romanization": "noṭ"
+      },
+      "ca": {
+        "value": "Bitllet",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bankovka"
+      },
+      "da": {
+        "value": "Seddel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Geldschein",
+        "article": "der"
+      },
+      "el": {
+        "value": "Χαρτονόμισμα",
+        "article": "το",
+        "romanization": "Chartonomisma"
+      },
+      "en": {
+        "value": "Bill"
+      },
+      "es": {
+        "value": "Billete",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اسکناس",
+        "romanization": "eskenas"
+      },
+      "fi": {
+        "value": "Seteli"
+      },
+      "fil": {
+        "value": "Perang papel"
+      },
+      "fr": {
+        "value": "Billet",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Nóta bainc"
+      },
+      "ha": {
+        "value": "Takardar kuɗi"
+      },
+      "he": {
+        "value": "שטר",
+        "romanization": "shtar"
+      },
+      "hi": {
+        "value": "नोट",
+        "romanization": "noṭ"
+      },
+      "hu": {
+        "value": "Bankjegy"
+      },
+      "hr": {
+        "value": "Novčanica"
+      },
+      "id": {
+        "value": "Uang kertas"
+      },
+      "is": {
+        "value": "Seðill"
+      },
+      "it": {
+        "value": "Banconota",
+        "article": "la"
+      },
+      "ja": {
+        "value": "紙幣",
+        "hiragana": "しへい",
+        "katakana": "シヘイ",
+        "kanji": "紙幣",
+        "romanization": "shihei"
+      },
+      "ko": {
+        "value": "지폐",
+        "romanization": "jipye"
+      },
+      "lt": {
+        "value": "Banknotas"
+      },
+      "lv": {
+        "value": "Banknote"
+      },
+      "mn": {
+        "value": "Мөнгөн дэвсгэрт",
+        "romanization": "Möngön devsgert"
+      },
+      "ms": {
+        "value": "Wang kertas"
+      },
+      "nb": {
+        "value": "Seddel",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bankbiljet",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Banknot"
+      },
+      "pt-BR": {
+        "value": "Cédula",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Nota",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bancnotă"
+      },
+      "ru": {
+        "value": "Купюра",
+        "romanization": "Kupyura"
+      },
+      "sk": {
+        "value": "Bankovka"
+      },
+      "sl": {
+        "value": "Bankovec"
+      },
+      "sq": {
+        "value": "Kartëmonedhë"
+      },
+      "sv": {
+        "value": "Sedel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Noti"
+      },
+      "th": {
+        "value": "ธนบัตร",
+        "romanization": "thanabat"
+      },
+      "tr": {
+        "value": "Banknot"
+      },
+      "uk": {
+        "value": "Банкнота",
+        "romanization": "Banknota"
+      },
+      "ur": {
+        "value": "نوٹ",
+        "romanization": "noṭ"
+      },
+      "uz": {
+        "value": "Banknota"
+      },
+      "vi": {
+        "value": "Tờ tiền"
+      },
+      "zh": {
+        "value": "纸币",
+        "romanization": "zhǐbì"
+      }
+    },
+    "coin": {
+      "with_image": true,
+      "ar": {
+        "value": "عملة معدنية",
+        "romanization": "'umla ma'diniyya"
+      },
+      "az": {
+        "value": "Sikkə"
+      },
+      "be": {
+        "value": "Манета"
+      },
+      "bg": {
+        "value": "Монета",
+        "romanization": "Moneta"
+      },
+      "bn": {
+        "value": "মুদ্রা",
+        "romanization": "mudra"
+      },
+      "ca": {
+        "value": "Moneda",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Mince"
+      },
+      "da": {
+        "value": "Mønt",
+        "article": "en"
+      },
+      "de": {
+        "value": "Münze",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κέρμα",
+        "article": "το",
+        "romanization": "Kerma"
+      },
+      "en": {
+        "value": "Coin"
+      },
+      "es": {
+        "value": "Moneda",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سکه",
+        "romanization": "sekkeh"
+      },
+      "fi": {
+        "value": "Kolikko"
+      },
+      "fil": {
+        "value": "Barya"
+      },
+      "fr": {
+        "value": "Pièce de monnaie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Bonn"
+      },
+      "ha": {
+        "value": "Tsabar kudi"
+      },
+      "he": {
+        "value": "מטבע",
+        "romanization": "matbea"
+      },
+      "hi": {
+        "value": "सिक्का",
+        "romanization": "sikkā"
+      },
+      "hu": {
+        "value": "Érme"
+      },
+      "hr": {
+        "value": "Kovanica"
+      },
+      "id": {
+        "value": "Koin"
+      },
+      "is": {
+        "value": "Mynt"
+      },
+      "it": {
+        "value": "Moneta",
+        "article": "la"
+      },
+      "ja": {
+        "value": "硬貨",
+        "hiragana": "こうか",
+        "katakana": "コウカ",
+        "kanji": "硬貨",
+        "romanization": "kōka"
+      },
+      "ko": {
+        "value": "동전",
+        "romanization": "dongjeon"
+      },
+      "lt": {
+        "value": "Moneta"
+      },
+      "lv": {
+        "value": "Monēta"
+      },
+      "mn": {
+        "value": "Зоос",
+        "romanization": "Zoos"
+      },
+      "ms": {
+        "value": "Syiling"
+      },
+      "nb": {
+        "value": "Mynt",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Munt",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Moneta"
+      },
+      "pt-BR": {
+        "value": "Moeda",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Moeda",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Monedă"
+      },
+      "ru": {
+        "value": "Монета",
+        "romanization": "Moneta"
+      },
+      "sk": {
+        "value": "Minca"
+      },
+      "sl": {
+        "value": "Kovanec"
+      },
+      "sq": {
+        "value": "Monedhë"
+      },
+      "sv": {
+        "value": "Mynt",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Sarafu"
+      },
+      "th": {
+        "value": "เหรียญ",
+        "romanization": "rian"
+      },
+      "tr": {
+        "value": "Madeni para"
+      },
+      "uk": {
+        "value": "Монета",
+        "romanization": "Moneta"
+      },
+      "ur": {
+        "value": "سکہ",
+        "romanization": "sikkā"
+      },
+      "uz": {
+        "value": "Tanga"
+      },
+      "vi": {
+        "value": "Đồng xu"
+      },
+      "zh": {
+        "value": "硬币",
+        "romanization": "yìngbì"
+      }
+    },
+    "deposit": {
+      "ar": {
+        "value": "إيداع",
+        "romanization": "ida'"
+      },
+      "az": {
+        "value": "Depozit"
+      },
+      "be": {
+        "value": "Дэпазіт"
+      },
+      "bg": {
+        "value": "Депозит",
+        "romanization": "Depozit"
+      },
+      "bn": {
+        "value": "আমানত",
+        "romanization": "amanot"
+      },
+      "ca": {
+        "value": "Dipòsit",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Vklad"
+      },
+      "da": {
+        "value": "Indskud",
+        "article": "et"
+      },
+      "de": {
+        "value": "Einzahlung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κατάθεση",
+        "article": "η",
+        "romanization": "Katathesi"
+      },
+      "en": {
+        "value": "Deposit"
+      },
+      "es": {
+        "value": "Ingreso",
+        "article": "el"
+      },
+      "fa": {
+        "value": "واریز",
+        "romanization": "variz"
+      },
+      "fi": {
+        "value": "Talletus"
+      },
+      "fil": {
+        "value": "Deposito"
+      },
+      "fr": {
+        "value": "Dépôt",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Taisce"
+      },
+      "ha": {
+        "value": "Ajiya"
+      },
+      "he": {
+        "value": "הפקדה",
+        "romanization": "hafkada"
+      },
+      "hi": {
+        "value": "जमा",
+        "romanization": "jamā"
+      },
+      "hu": {
+        "value": "Befizetés"
+      },
+      "hr": {
+        "value": "Uplata"
+      },
+      "id": {
+        "value": "Setoran"
+      },
+      "is": {
+        "value": "Innborgun"
+      },
+      "it": {
+        "value": "Versamento",
+        "article": "il"
+      },
+      "ja": {
+        "value": "預金",
+        "hiragana": "よきん",
+        "katakana": "ヨキン",
+        "kanji": "預金",
+        "romanization": "yokin"
+      },
+      "ko": {
+        "value": "예금",
+        "romanization": "yegeum"
+      },
+      "lt": {
+        "value": "Indėlis"
+      },
+      "lv": {
+        "value": "Iemaksa"
+      },
+      "mn": {
+        "value": "Орлого",
+        "romanization": "Orlogo"
+      },
+      "ms": {
+        "value": "Deposit"
+      },
+      "nb": {
+        "value": "Innskudd",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Storting",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wpłata"
+      },
+      "pt-BR": {
+        "value": "Depósito",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Depósito",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Depunere"
+      },
+      "ru": {
+        "value": "Вклад",
+        "romanization": "Vklad"
+      },
+      "sk": {
+        "value": "Vklad"
+      },
+      "sl": {
+        "value": "Depozit"
+      },
+      "sq": {
+        "value": "Depozitë"
+      },
+      "sv": {
+        "value": "Insättning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Amana"
+      },
+      "th": {
+        "value": "เงินฝาก",
+        "romanization": "ngoen fak"
+      },
+      "tr": {
+        "value": "Para yatırma"
+      },
+      "uk": {
+        "value": "Депозит",
+        "romanization": "Depozyt"
+      },
+      "ur": {
+        "value": "جمع",
+        "romanization": "jama'"
+      },
+      "uz": {
+        "value": "Omonat"
+      },
+      "vi": {
+        "value": "Gửi tiền"
+      },
+      "zh": {
+        "value": "存款",
+        "romanization": "cúnkuǎn"
+      }
+    },
+    "withdrawal": {
+      "ar": {
+        "value": "سحب",
+        "romanization": "sahb"
+      },
+      "az": {
+        "value": "Pul çıxarma"
+      },
+      "be": {
+        "value": "Зняцце грошай"
+      },
+      "bg": {
+        "value": "Теглене",
+        "romanization": "Teglene"
+      },
+      "bn": {
+        "value": "উত্তোলন",
+        "romanization": "uttolon"
+      },
+      "ca": {
+        "value": "Retirada",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Výběr"
+      },
+      "da": {
+        "value": "Hævning",
+        "article": "en"
+      },
+      "de": {
+        "value": "Abhebung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ανάληψη",
+        "article": "η",
+        "romanization": "Analipsi"
+      },
+      "en": {
+        "value": "Withdrawal"
+      },
+      "es": {
+        "value": "Reintegro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "برداشت",
+        "romanization": "bardasht"
+      },
+      "fi": {
+        "value": "Nosto"
+      },
+      "fil": {
+        "value": "Pag-withdraw"
+      },
+      "fr": {
+        "value": "Retrait",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Aistarraingt"
+      },
+      "ha": {
+        "value": "Cirewa"
+      },
+      "he": {
+        "value": "משיכה",
+        "romanization": "meshikha"
+      },
+      "hi": {
+        "value": "निकासी",
+        "romanization": "nikāsī"
+      },
+      "hu": {
+        "value": "Készpénzfelvétel"
+      },
+      "hr": {
+        "value": "Podizanje novca"
+      },
+      "id": {
+        "value": "Penarikan"
+      },
+      "is": {
+        "value": "Úttekt"
+      },
+      "it": {
+        "value": "Prelievo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "引き出し",
+        "hiragana": "ひきだし",
+        "katakana": "ヒキダシ",
+        "kanji": "引き出し",
+        "romanization": "hikidashi"
+      },
+      "ko": {
+        "value": "인출",
+        "romanization": "inchul"
+      },
+      "lt": {
+        "value": "Grynųjų pinigų išėmimas"
+      },
+      "lv": {
+        "value": "Naudas izņemšana"
+      },
+      "mn": {
+        "value": "Бэлэн мөнгө авах",
+        "romanization": "Belen möngö avakh"
+      },
+      "ms": {
+        "value": "Pengeluaran"
+      },
+      "nb": {
+        "value": "Uttak",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Opname",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wypłata"
+      },
+      "pt-BR": {
+        "value": "Saque",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Levantamento",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Retragere"
+      },
+      "ru": {
+        "value": "Снятие",
+        "romanization": "Snyatiye"
+      },
+      "sk": {
+        "value": "Výber"
+      },
+      "sl": {
+        "value": "Dvig"
+      },
+      "sq": {
+        "value": "Tërheqje"
+      },
+      "sv": {
+        "value": "Uttag",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Utoaji"
+      },
+      "th": {
+        "value": "การถอนเงิน",
+        "romanization": "kan thon ngoen"
+      },
+      "tr": {
+        "value": "Para çekme"
+      },
+      "uk": {
+        "value": "Зняття коштів",
+        "romanization": "Znyattya koshtiv"
+      },
+      "ur": {
+        "value": "نقدی نکالنا",
+        "romanization": "naqdī nikālnā"
+      },
+      "uz": {
+        "value": "Pul yechib olish"
+      },
+      "vi": {
+        "value": "Rút tiền"
+      },
+      "zh": {
+        "value": "取款",
+        "romanization": "qǔkuǎn"
+      }
+    },
+    "transfer": {
+      "ar": {
+        "value": "تحويل",
+        "romanization": "tahwil"
+      },
+      "az": {
+        "value": "Köçürmə"
+      },
+      "be": {
+        "value": "Перавод"
+      },
+      "bg": {
+        "value": "Превод",
+        "romanization": "Prevod"
+      },
+      "bn": {
+        "value": "স্থানান্তর",
+        "romanization": "sthanantor"
+      },
+      "ca": {
+        "value": "Transferència",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Převod"
+      },
+      "da": {
+        "value": "Overførsel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Überweisung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μεταφορά",
+        "article": "η",
+        "romanization": "Metafora"
+      },
+      "en": {
+        "value": "Transfer"
+      },
+      "es": {
+        "value": "Transferencia",
+        "article": "la"
+      },
+      "fa": {
+        "value": "انتقال",
+        "romanization": "enteghal"
+      },
+      "fi": {
+        "value": "Siirto"
+      },
+      "fil": {
+        "value": "Paglipat"
+      },
+      "fr": {
+        "value": "Virement",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Aistriú"
+      },
+      "ha": {
+        "value": "Canja wuri"
+      },
+      "he": {
+        "value": "העברה",
+        "romanization": "ha'avara"
+      },
+      "hi": {
+        "value": "ट्रांसफ़र",
+        "romanization": "ṭrānsfar"
+      },
+      "hu": {
+        "value": "Átutalás"
+      },
+      "hr": {
+        "value": "Prijenos"
+      },
+      "id": {
+        "value": "Transfer"
+      },
+      "is": {
+        "value": "Millifærsla"
+      },
+      "it": {
+        "value": "Bonifico",
+        "article": "il"
+      },
+      "ja": {
+        "value": "振込",
+        "hiragana": "ふりこみ",
+        "katakana": "フリコミ",
+        "kanji": "振込",
+        "romanization": "furikomi"
+      },
+      "ko": {
+        "value": "이체",
+        "romanization": "iche"
+      },
+      "lt": {
+        "value": "Pervedimas"
+      },
+      "lv": {
+        "value": "Pārskaitījums"
+      },
+      "mn": {
+        "value": "Шилжүүлэг",
+        "romanization": "Shiljüüleg"
+      },
+      "ms": {
+        "value": "Pemindahan"
+      },
+      "nb": {
+        "value": "Overføring",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Overschrijving",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przelew"
+      },
+      "pt-BR": {
+        "value": "Transferência",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Transferência",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Transfer"
+      },
+      "ru": {
+        "value": "Перевод",
+        "romanization": "Perevod"
+      },
+      "sk": {
+        "value": "Prevod"
+      },
+      "sl": {
+        "value": "Nakazilo"
+      },
+      "sq": {
+        "value": "Transferim"
+      },
+      "sv": {
+        "value": "Överföring",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Uhamisho"
+      },
+      "th": {
+        "value": "การโอนเงิน",
+        "romanization": "kan on ngoen"
+      },
+      "tr": {
+        "value": "Havale"
+      },
+      "uk": {
+        "value": "Переказ",
+        "romanization": "Perekaz"
+      },
+      "ur": {
+        "value": "ٹرانسفر",
+        "romanization": "ṭrānsfar"
+      },
+      "uz": {
+        "value": "O‘tkazma"
+      },
+      "vi": {
+        "value": "Chuyển khoản"
+      },
+      "zh": {
+        "value": "转账",
+        "romanization": "zhuǎnzhàng"
+      }
+    },
+    "payment": {
+      "ar": {
+        "value": "دفع",
+        "romanization": "daf'"
+      },
+      "az": {
+        "value": "Ödəniş"
+      },
+      "be": {
+        "value": "Плацёж"
+      },
+      "bg": {
+        "value": "Плащане",
+        "romanization": "Plashtane"
+      },
+      "bn": {
+        "value": "পেমেন্ট",
+        "romanization": "pemenṭ"
+      },
+      "ca": {
+        "value": "Pagament",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Platba"
+      },
+      "da": {
+        "value": "Betaling",
+        "article": "en"
+      },
+      "de": {
+        "value": "Zahlung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πληρωμή",
+        "article": "η",
+        "romanization": "Pliromi"
+      },
+      "en": {
+        "value": "Payment"
+      },
+      "es": {
+        "value": "Pago",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پرداخت",
+        "romanization": "pardakht"
+      },
+      "fi": {
+        "value": "Maksu"
+      },
+      "fil": {
+        "value": "Bayad"
+      },
+      "fr": {
+        "value": "Paiement",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Íocaíocht"
+      },
+      "ha": {
+        "value": "Biya"
+      },
+      "he": {
+        "value": "תשלום",
+        "romanization": "tashlum"
+      },
+      "hi": {
+        "value": "भुगतान",
+        "romanization": "bhugtān"
+      },
+      "hu": {
+        "value": "Fizetés"
+      },
+      "hr": {
+        "value": "Plaćanje"
+      },
+      "id": {
+        "value": "Pembayaran"
+      },
+      "is": {
+        "value": "Greiðsla"
+      },
+      "it": {
+        "value": "Pagamento",
+        "article": "il"
+      },
+      "ja": {
+        "value": "支払い",
+        "hiragana": "しはらい",
+        "katakana": "シハライ",
+        "kanji": "支払い",
+        "romanization": "shiharai"
+      },
+      "ko": {
+        "value": "결제",
+        "romanization": "gyeolje"
+      },
+      "lt": {
+        "value": "Mokėjimas"
+      },
+      "lv": {
+        "value": "Maksājums"
+      },
+      "mn": {
+        "value": "Төлбөр",
+        "romanization": "Tölbör"
+      },
+      "ms": {
+        "value": "Bayaran"
+      },
+      "nb": {
+        "value": "Betaling",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Betaling",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Płatność"
+      },
+      "pt-BR": {
+        "value": "Pagamento",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pagamento",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Plată"
+      },
+      "ru": {
+        "value": "Оплата",
+        "romanization": "Oplata"
+      },
+      "sk": {
+        "value": "Platba"
+      },
+      "sl": {
+        "value": "Plačilo"
+      },
+      "sq": {
+        "value": "Pagesë"
+      },
+      "sv": {
+        "value": "Betalning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Malipo"
+      },
+      "th": {
+        "value": "การชำระเงิน",
+        "romanization": "kan chamra ngoen"
+      },
+      "tr": {
+        "value": "Ödeme"
+      },
+      "uk": {
+        "value": "Оплата",
+        "romanization": "Oplata"
+      },
+      "ur": {
+        "value": "ادائیگی",
+        "romanization": "adāigī"
+      },
+      "uz": {
+        "value": "To‘lov"
+      },
+      "vi": {
+        "value": "Thanh toán"
+      },
+      "zh": {
+        "value": "付款",
+        "romanization": "fùkuǎn"
+      }
+    },
+    "loan": {
+      "ar": {
+        "value": "قرض",
+        "romanization": "qard"
+      },
+      "az": {
+        "value": "Kredit"
+      },
+      "be": {
+        "value": "Крэдыт"
+      },
+      "bg": {
+        "value": "Заем",
+        "romanization": "Zaem"
+      },
+      "bn": {
+        "value": "ঋণ",
+        "romanization": "rin"
+      },
+      "ca": {
+        "value": "Préstec",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Půjčka"
+      },
+      "da": {
+        "value": "Lån",
+        "article": "et"
+      },
+      "de": {
+        "value": "Darlehen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Δάνειο",
+        "article": "το",
+        "romanization": "Daneio"
+      },
+      "en": {
+        "value": "Loan"
+      },
+      "es": {
+        "value": "Préstamo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "وام",
+        "romanization": "vam"
+      },
+      "fi": {
+        "value": "Laina"
+      },
+      "fil": {
+        "value": "Pautang"
+      },
+      "fr": {
+        "value": "Prêt",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Iasacht"
+      },
+      "ha": {
+        "value": "Lamuni"
+      },
+      "he": {
+        "value": "הלוואה",
+        "romanization": "halva'a"
+      },
+      "hi": {
+        "value": "ऋण",
+        "romanization": "riṇ"
+      },
+      "hu": {
+        "value": "Kölcsön"
+      },
+      "hr": {
+        "value": "Zajam"
+      },
+      "id": {
+        "value": "Pinjaman"
+      },
+      "is": {
+        "value": "Lán"
+      },
+      "it": {
+        "value": "Prestito",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ローン",
+        "hiragana": "ろーん",
+        "katakana": "ローン",
+        "romanization": "rōn"
+      },
+      "ko": {
+        "value": "대출",
+        "romanization": "daechul"
+      },
+      "lt": {
+        "value": "Paskola"
+      },
+      "lv": {
+        "value": "Aizdevums"
+      },
+      "mn": {
+        "value": "Зээл",
+        "romanization": "Zeel"
+      },
+      "ms": {
+        "value": "Pinjaman"
+      },
+      "nb": {
+        "value": "Lån",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Lening",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pożyczka"
+      },
+      "pt-BR": {
+        "value": "Empréstimo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Empréstimo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Împrumut"
+      },
+      "ru": {
+        "value": "Кредит",
+        "romanization": "Kredit"
+      },
+      "sk": {
+        "value": "Pôžička"
+      },
+      "sl": {
+        "value": "Posojilo"
+      },
+      "sq": {
+        "value": "Hua"
+      },
+      "sv": {
+        "value": "Lån",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mkopo"
+      },
+      "th": {
+        "value": "เงินกู้",
+        "romanization": "ngoen ku"
+      },
+      "tr": {
+        "value": "Kredi"
+      },
+      "uk": {
+        "value": "Позика",
+        "romanization": "Pozyka"
+      },
+      "ur": {
+        "value": "قرض",
+        "romanization": "qarz"
+      },
+      "uz": {
+        "value": "Kredit"
+      },
+      "vi": {
+        "value": "Khoản vay"
+      },
+      "zh": {
+        "value": "贷款",
+        "romanization": "dàikuǎn"
+      }
+    },
+    "interest": {
+      "ar": {
+        "value": "فائدة",
+        "romanization": "fa'ida"
+      },
+      "az": {
+        "value": "Faiz"
+      },
+      "be": {
+        "value": "Працэнты"
+      },
+      "bg": {
+        "value": "Лихва",
+        "romanization": "Lihva"
+      },
+      "bn": {
+        "value": "সুদ",
+        "romanization": "sud"
+      },
+      "ca": {
+        "value": "Interès",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Úrok"
+      },
+      "da": {
+        "value": "Rente",
+        "article": "en"
+      },
+      "de": {
+        "value": "Zinsen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τόκος",
+        "article": "ο",
+        "romanization": "Tokos"
+      },
+      "en": {
+        "value": "Interest"
+      },
+      "es": {
+        "value": "Interés",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بهره",
+        "romanization": "bahreh"
+      },
+      "fi": {
+        "value": "Korko"
+      },
+      "fil": {
+        "value": "Interes"
+      },
+      "fr": {
+        "value": "Intérêt",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ús"
+      },
+      "ha": {
+        "value": "Riba"
+      },
+      "he": {
+        "value": "ריבית",
+        "romanization": "ribit"
+      },
+      "hi": {
+        "value": "ब्याज",
+        "romanization": "byāj"
+      },
+      "hu": {
+        "value": "Kamat"
+      },
+      "hr": {
+        "value": "Kamata"
+      },
+      "id": {
+        "value": "Bunga"
+      },
+      "is": {
+        "value": "Vextir"
+      },
+      "it": {
+        "value": "Interessi",
+        "article": "gli"
+      },
+      "ja": {
+        "value": "利息",
+        "hiragana": "りそく",
+        "katakana": "リソク",
+        "kanji": "利息",
+        "romanization": "risoku"
+      },
+      "ko": {
+        "value": "이자",
+        "romanization": "ija"
+      },
+      "lt": {
+        "value": "Palūkanos"
+      },
+      "lv": {
+        "value": "Procenti"
+      },
+      "mn": {
+        "value": "Хүү",
+        "romanization": "Khüü"
+      },
+      "ms": {
+        "value": "Faedah"
+      },
+      "nb": {
+        "value": "Rente",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Rente",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Odsetki"
+      },
+      "pt-BR": {
+        "value": "Juros",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Juros",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Dobândă"
+      },
+      "ru": {
+        "value": "Проценты",
+        "romanization": "Protsenty"
+      },
+      "sk": {
+        "value": "Úrok"
+      },
+      "sl": {
+        "value": "Obresti"
+      },
+      "sq": {
+        "value": "Interes"
+      },
+      "sv": {
+        "value": "Ränta",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Riba"
+      },
+      "th": {
+        "value": "ดอกเบี้ย",
+        "romanization": "dok bia"
+      },
+      "tr": {
+        "value": "Faiz"
+      },
+      "uk": {
+        "value": "Відсотки",
+        "romanization": "Vidsotky"
+      },
+      "ur": {
+        "value": "سود",
+        "romanization": "sūd"
+      },
+      "uz": {
+        "value": "Foiz"
+      },
+      "vi": {
+        "value": "Lãi"
+      },
+      "zh": {
+        "value": "利息",
+        "romanization": "lìxī"
+      }
+    },
+    "balance": {
+      "ar": {
+        "value": "رصيد",
+        "romanization": "rasid"
+      },
+      "az": {
+        "value": "Balans"
+      },
+      "be": {
+        "value": "Астатак сродкаў"
+      },
+      "bg": {
+        "value": "Салдо",
+        "romanization": "Saldo"
+      },
+      "bn": {
+        "value": "ব্যালান্স",
+        "romanization": "balans"
+      },
+      "ca": {
+        "value": "Saldo",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Zůstatek"
+      },
+      "da": {
+        "value": "Saldo",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kontostand",
+        "article": "der"
+      },
+      "el": {
+        "value": "Υπόλοιπο",
+        "article": "το",
+        "romanization": "Ypoloipo"
+      },
+      "en": {
+        "value": "Balance"
+      },
+      "es": {
+        "value": "Saldo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "موجودی",
+        "romanization": "mojudi"
+      },
+      "fi": {
+        "value": "Saldo"
+      },
+      "fil": {
+        "value": "Balanse"
+      },
+      "fr": {
+        "value": "Solde",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Iarmhéid"
+      },
+      "ha": {
+        "value": "Ma’auni"
+      },
+      "he": {
+        "value": "יתרה",
+        "romanization": "yitra"
+      },
+      "hi": {
+        "value": "शेष राशि",
+        "romanization": "shesh rāshi"
+      },
+      "hu": {
+        "value": "Egyenleg"
+      },
+      "hr": {
+        "value": "Stanje računa"
+      },
+      "id": {
+        "value": "Saldo"
+      },
+      "is": {
+        "value": "Staða"
+      },
+      "it": {
+        "value": "Saldo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "残高",
+        "hiragana": "ざんだか",
+        "katakana": "ザンダカ",
+        "kanji": "残高",
+        "romanization": "zandaka"
+      },
+      "ko": {
+        "value": "잔액",
+        "romanization": "janaek"
+      },
+      "lt": {
+        "value": "Likutis"
+      },
+      "lv": {
+        "value": "Atlikums"
+      },
+      "mn": {
+        "value": "Үлдэгдэл",
+        "romanization": "Üldegdel"
+      },
+      "ms": {
+        "value": "Baki"
+      },
+      "nb": {
+        "value": "Saldo",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Saldo",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Saldo"
+      },
+      "pt-BR": {
+        "value": "Saldo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Saldo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sold"
+      },
+      "ru": {
+        "value": "Баланс",
+        "romanization": "Balans"
+      },
+      "sk": {
+        "value": "Zostatok"
+      },
+      "sl": {
+        "value": "Stanje"
+      },
+      "sq": {
+        "value": "Gjendje llogarie"
+      },
+      "sv": {
+        "value": "Saldo",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Salio"
+      },
+      "th": {
+        "value": "ยอดเงินคงเหลือ",
+        "romanization": "yot ngoen khong luea"
+      },
+      "tr": {
+        "value": "Bakiye"
+      },
+      "uk": {
+        "value": "Баланс",
+        "romanization": "Balans"
+      },
+      "ur": {
+        "value": "بیلنس",
+        "romanization": "bailans"
+      },
+      "uz": {
+        "value": "Qoldiq"
+      },
+      "vi": {
+        "value": "Số dư"
+      },
+      "zh": {
+        "value": "余额",
+        "romanization": "yú'é"
+      }
+    },
+    "fee": {
+      "ar": {
+        "value": "رسوم",
+        "romanization": "rusum"
+      },
+      "az": {
+        "value": "Xidmət haqqı"
+      },
+      "be": {
+        "value": "Камісія"
+      },
+      "bg": {
+        "value": "Такса",
+        "romanization": "Taksa"
+      },
+      "bn": {
+        "value": "ফি",
+        "romanization": "phi"
+      },
+      "ca": {
+        "value": "Comissió",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Poplatek"
+      },
+      "da": {
+        "value": "Gebyr",
+        "article": "et"
+      },
+      "de": {
+        "value": "Gebühr",
+        "article": "die"
+      },
+      "el": {
+        "value": "Προμήθεια",
+        "article": "η",
+        "romanization": "Promitheia"
+      },
+      "en": {
+        "value": "Fee"
+      },
+      "es": {
+        "value": "Comisión",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کارمزد",
+        "romanization": "karmozd"
+      },
+      "fi": {
+        "value": "Palvelumaksu"
+      },
+      "fil": {
+        "value": "Singil"
+      },
+      "fr": {
+        "value": "Frais",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Táille"
+      },
+      "ha": {
+        "value": "Kudin sabis"
+      },
+      "he": {
+        "value": "עמלה",
+        "romanization": "amla"
+      },
+      "hi": {
+        "value": "शुल्क",
+        "romanization": "shulk"
+      },
+      "hu": {
+        "value": "Díj"
+      },
+      "hr": {
+        "value": "Naknada"
+      },
+      "id": {
+        "value": "Biaya"
+      },
+      "is": {
+        "value": "Gjald"
+      },
+      "it": {
+        "value": "Commissione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "手数料",
+        "hiragana": "てすうりょう",
+        "katakana": "テスウリョウ",
+        "kanji": "手数料",
+        "romanization": "tesūryō"
+      },
+      "ko": {
+        "value": "수수료",
+        "romanization": "susuryo"
+      },
+      "lt": {
+        "value": "Komisinis mokestis"
+      },
+      "lv": {
+        "value": "Komisijas maksa"
+      },
+      "mn": {
+        "value": "Шимтгэл",
+        "romanization": "Shimtgel"
+      },
+      "ms": {
+        "value": "Caj"
+      },
+      "nb": {
+        "value": "Gebyr",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Kosten",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Opłata"
+      },
+      "pt-BR": {
+        "value": "Taxa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Taxa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Comision"
+      },
+      "ru": {
+        "value": "Комиссия",
+        "romanization": "Komissiya"
+      },
+      "sk": {
+        "value": "Poplatok"
+      },
+      "sl": {
+        "value": "Nadomestilo"
+      },
+      "sq": {
+        "value": "Tarifë"
+      },
+      "sv": {
+        "value": "Avgift",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ada"
+      },
+      "th": {
+        "value": "ค่าธรรมเนียม",
+        "romanization": "kha thamniam"
+      },
+      "tr": {
+        "value": "Ücret"
+      },
+      "uk": {
+        "value": "Комісія",
+        "romanization": "Komisiya"
+      },
+      "ur": {
+        "value": "فیس",
+        "romanization": "fīs"
+      },
+      "uz": {
+        "value": "Xizmat haqi"
+      },
+      "vi": {
+        "value": "Phí"
+      },
+      "zh": {
+        "value": "手续费",
+        "romanization": "shǒuxùfèi"
+      }
+    },
+    "bank_account": {
+      "ar": {
+        "value": "حساب بنكي",
+        "romanization": "hisab banki"
+      },
+      "az": {
+        "value": "Bank hesabı"
+      },
+      "be": {
+        "value": "Банкаўскі рахунак"
+      },
+      "bg": {
+        "value": "Банкова сметка",
+        "romanization": "Bankova smetka"
+      },
+      "bn": {
+        "value": "ব্যাংক অ্যাকাউন্ট",
+        "romanization": "bangk akaunṭ"
+      },
+      "ca": {
+        "value": "Compte bancari",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bankovní účet"
+      },
+      "da": {
+        "value": "Bankkonto",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bankkonto",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τραπεζικός λογαριασμός",
+        "article": "ο",
+        "romanization": "Trapezikos logariasmos"
+      },
+      "en": {
+        "value": "Bank account"
+      },
+      "es": {
+        "value": "Cuenta bancaria",
+        "article": "la"
+      },
+      "fa": {
+        "value": "حساب بانکی",
+        "romanization": "hesab-e banki"
+      },
+      "fi": {
+        "value": "Pankkitili"
+      },
+      "fil": {
+        "value": "Bank account"
+      },
+      "fr": {
+        "value": "Compte bancaire",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cuntas bainc"
+      },
+      "ha": {
+        "value": "Asusun banki"
+      },
+      "he": {
+        "value": "חשבון בנק",
+        "romanization": "kheshbon bank"
+      },
+      "hi": {
+        "value": "बैंक खाता",
+        "romanization": "baink khātā"
+      },
+      "hu": {
+        "value": "Bankszámla"
+      },
+      "hr": {
+        "value": "Bankovni račun"
+      },
+      "id": {
+        "value": "Rekening bank"
+      },
+      "is": {
+        "value": "Bankareikningur"
+      },
+      "it": {
+        "value": "Conto bancario",
+        "article": "il"
+      },
+      "ja": {
+        "value": "銀行口座",
+        "hiragana": "ぎんこうこうざ",
+        "katakana": "ギンコウコウザ",
+        "kanji": "銀行口座",
+        "romanization": "ginkōkōza"
+      },
+      "ko": {
+        "value": "은행 계좌",
+        "romanization": "eunhaeng gyejwa"
+      },
+      "lt": {
+        "value": "Banko sąskaita"
+      },
+      "lv": {
+        "value": "Bankas konts"
+      },
+      "mn": {
+        "value": "Банкны данс",
+        "romanization": "Bankny dans"
+      },
+      "ms": {
+        "value": "Akaun bank"
+      },
+      "nb": {
+        "value": "Bankkonto",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bankrekening",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Konto bankowe"
+      },
+      "pt-BR": {
+        "value": "Conta bancária",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Conta bancária",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cont bancar"
+      },
+      "ru": {
+        "value": "Банковский счёт",
+        "romanization": "Bankovskiy schët"
+      },
+      "sk": {
+        "value": "Bankový účet"
+      },
+      "sl": {
+        "value": "Bančni račun"
+      },
+      "sq": {
+        "value": "Llogari bankare"
+      },
+      "sv": {
+        "value": "Bankkonto",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Akaunti ya benki"
+      },
+      "th": {
+        "value": "บัญชีธนาคาร",
+        "romanization": "banchi thanakhan"
+      },
+      "tr": {
+        "value": "Banka hesabı"
+      },
+      "uk": {
+        "value": "Банківський рахунок",
+        "romanization": "Bankivskyy rakhunok"
+      },
+      "ur": {
+        "value": "بینک اکاؤنٹ",
+        "romanization": "baink akāunṭ"
+      },
+      "uz": {
+        "value": "Bank hisobi"
+      },
+      "vi": {
+        "value": "Tài khoản ngân hàng"
+      },
+      "zh": {
+        "value": "银行账户",
+        "romanization": "yínháng zhànghù"
+      }
+    },
+    "savings_account": {
+      "ar": {
+        "value": "حساب توفير",
+        "romanization": "hisab tawfir"
+      },
+      "az": {
+        "value": "Əmanət hesabı"
+      },
+      "be": {
+        "value": "Ашчадны рахунак"
+      },
+      "bg": {
+        "value": "Спестовна сметка",
+        "romanization": "Spestovna smetka"
+      },
+      "bn": {
+        "value": "সঞ্চয়ী হিসাব",
+        "romanization": "sonchoyi hisab"
+      },
+      "ca": {
+        "value": "Compte d’estalvis",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Spořicí účet"
+      },
+      "da": {
+        "value": "Opsparingskonto",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sparkonto",
+        "article": "das"
+      },
+      "el": {
+        "value": "Λογαριασμός ταμιευτηρίου",
+        "article": "ο",
+        "romanization": "Logariasmos tamieftiriou"
+      },
+      "en": {
+        "value": "Savings account"
+      },
+      "es": {
+        "value": "Cuenta de ahorro",
+        "article": "la"
+      },
+      "fa": {
+        "value": "حساب پس‌انداز",
+        "romanization": "hesab-e pas-andaz"
+      },
+      "fi": {
+        "value": "Säästötili"
+      },
+      "fil": {
+        "value": "Savings account"
+      },
+      "fr": {
+        "value": "Compte d’épargne",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cuntas coigiltis"
+      },
+      "ha": {
+        "value": "Asusun ajiya"
+      },
+      "he": {
+        "value": "חשבון חיסכון",
+        "romanization": "kheshbon khisakhon"
+      },
+      "hi": {
+        "value": "बचत खाता",
+        "romanization": "bachat khātā"
+      },
+      "hu": {
+        "value": "Takarékszámla"
+      },
+      "hr": {
+        "value": "Štedni račun"
+      },
+      "id": {
+        "value": "Rekening tabungan"
+      },
+      "is": {
+        "value": "Sparnaðarreikningur"
+      },
+      "it": {
+        "value": "Conto di risparmio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "貯金口座",
+        "hiragana": "ちょきんこうざ",
+        "katakana": "チョキンコウザ",
+        "kanji": "貯金口座",
+        "romanization": "chokinkōza"
+      },
+      "ko": {
+        "value": "저축 계좌",
+        "romanization": "jeochuk gyejwa"
+      },
+      "lt": {
+        "value": "Taupomoji sąskaita"
+      },
+      "lv": {
+        "value": "Krājkonts"
+      },
+      "mn": {
+        "value": "Хадгаламжийн данс",
+        "romanization": "Khadgalamjiyn dans"
+      },
+      "ms": {
+        "value": "Akaun simpanan"
+      },
+      "nb": {
+        "value": "Sparekonto",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Spaarrekening",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Konto oszczędnościowe"
+      },
+      "pt-BR": {
+        "value": "Conta poupança",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Conta-poupança",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cont de economii"
+      },
+      "ru": {
+        "value": "Сберегательный счёт",
+        "romanization": "Sberegatelnyy schët"
+      },
+      "sk": {
+        "value": "Sporiaci účet"
+      },
+      "sl": {
+        "value": "Varčevalni račun"
+      },
+      "sq": {
+        "value": "Llogari kursimi"
+      },
+      "sv": {
+        "value": "Sparkonto",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Akaunti ya akiba"
+      },
+      "th": {
+        "value": "บัญชีออมทรัพย์",
+        "romanization": "banchi om sap"
+      },
+      "tr": {
+        "value": "Tasarruf hesabı"
+      },
+      "uk": {
+        "value": "Ощадний рахунок",
+        "romanization": "Oshchadnyy rakhunok"
+      },
+      "ur": {
+        "value": "بچت کھاتہ",
+        "romanization": "bachat khātā"
+      },
+      "uz": {
+        "value": "Jamg‘arma hisobi"
+      },
+      "vi": {
+        "value": "Tài khoản tiết kiệm"
+      },
+      "zh": {
+        "value": "储蓄账户",
+        "romanization": "chǔxù zhànghù"
+      }
+    },
+    "checking_account": {
+      "ar": {
+        "value": "حساب جاري",
+        "romanization": "hisab jari"
+      },
+      "az": {
+        "value": "Cari hesab"
+      },
+      "be": {
+        "value": "Разліковы рахунак"
+      },
+      "bg": {
+        "value": "Разплащателна сметка",
+        "romanization": "Razplashtatelna smetka"
+      },
+      "bn": {
+        "value": "চলতি হিসাব",
+        "romanization": "cholti hisab"
+      },
+      "ca": {
+        "value": "Compte corrent",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Běžný účet"
+      },
+      "da": {
+        "value": "Lønkonto",
+        "article": "en"
+      },
+      "de": {
+        "value": "Girokonto",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τρεχούμενος λογαριασμός",
+        "article": "ο",
+        "romanization": "Trechoumenos logariasmos"
+      },
+      "en": {
+        "value": "Checking account"
+      },
+      "es": {
+        "value": "Cuenta corriente",
+        "article": "la"
+      },
+      "fa": {
+        "value": "حساب جاری",
+        "romanization": "hesab-e jari"
+      },
+      "fi": {
+        "value": "Käyttötili"
+      },
+      "fil": {
+        "value": "Checking account"
+      },
+      "fr": {
+        "value": "Compte courant",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cuntas reatha"
+      },
+      "ha": {
+        "value": "Asusun dubawa"
+      },
+      "he": {
+        "value": "חשבון עובר ושב",
+        "romanization": "kheshbon over vashav"
+      },
+      "hi": {
+        "value": "चालू खाता",
+        "romanization": "chālū khātā"
+      },
+      "hu": {
+        "value": "Folyószámla"
+      },
+      "hr": {
+        "value": "Tekući račun"
+      },
+      "id": {
+        "value": "Rekening giro"
+      },
+      "is": {
+        "value": "Veltureikningur"
+      },
+      "it": {
+        "value": "Conto corrente",
+        "article": "il"
+      },
+      "ja": {
+        "value": "当座預金口座",
+        "hiragana": "とうざよきんこうざ",
+        "katakana": "トウザヨキンコウザ",
+        "kanji": "当座預金口座",
+        "romanization": "tōzayokinkōza"
+      },
+      "ko": {
+        "value": "입출금 계좌",
+        "romanization": "ipchulgeum gyejwa"
+      },
+      "lt": {
+        "value": "Einamoji sąskaita"
+      },
+      "lv": {
+        "value": "Norēķinu konts"
+      },
+      "mn": {
+        "value": "Харилцах данс",
+        "romanization": "Khariltsakh dans"
+      },
+      "ms": {
+        "value": "Akaun semasa"
+      },
+      "nb": {
+        "value": "Brukskonto",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Betaalrekening",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Konto bieżące"
+      },
+      "pt-BR": {
+        "value": "Conta corrente",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Conta à ordem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cont curent"
+      },
+      "ru": {
+        "value": "Текущий счёт",
+        "romanization": "Tekushchiy schët"
+      },
+      "sk": {
+        "value": "Bežný účet"
+      },
+      "sl": {
+        "value": "Tekoči račun"
+      },
+      "sq": {
+        "value": "Llogari rrjedhëse"
+      },
+      "sv": {
+        "value": "Lönekonto",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Akaunti ya sasa"
+      },
+      "th": {
+        "value": "บัญชีกระแสรายวัน",
+        "romanization": "banchi krasae rai wan"
+      },
+      "tr": {
+        "value": "Vadesiz hesap"
+      },
+      "uk": {
+        "value": "Поточний рахунок",
+        "romanization": "Potochnyy rakhunok"
+      },
+      "ur": {
+        "value": "چالو کھاتہ",
+        "romanization": "chālū khātā"
+      },
+      "uz": {
+        "value": "Joriy hisob"
+      },
+      "vi": {
+        "value": "Tài khoản thanh toán"
+      },
+      "zh": {
+        "value": "活期账户",
+        "romanization": "huóqī zhànghù"
+      }
+    },
+    "credit_card": {
+      "ar": {
+        "value": "بطاقة ائتمان",
+        "romanization": "bitaqat i'timan"
+      },
+      "az": {
+        "value": "Kredit kartı"
+      },
+      "be": {
+        "value": "Крэдытная картка"
+      },
+      "bg": {
+        "value": "Кредитна карта",
+        "romanization": "Kreditna karta"
+      },
+      "bn": {
+        "value": "ক্রেডিট কার্ড",
+        "romanization": "kreḍiṭ karḍ"
+      },
+      "ca": {
+        "value": "Targeta de crèdit",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kreditní karta"
+      },
+      "da": {
+        "value": "Kreditkort",
+        "article": "et"
+      },
+      "de": {
+        "value": "Kreditkarte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πιστωτική κάρτα",
+        "article": "η",
+        "romanization": "Pistotiki karta"
+      },
+      "en": {
+        "value": "Credit card"
+      },
+      "es": {
+        "value": "Tarjeta de crédito",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کارت اعتباری",
+        "romanization": "kart-e e'tebari"
+      },
+      "fi": {
+        "value": "Luottokortti"
+      },
+      "fil": {
+        "value": "Credit card"
+      },
+      "fr": {
+        "value": "Carte de crédit",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cárta creidmheasa"
+      },
+      "ha": {
+        "value": "Katin bashi"
+      },
+      "he": {
+        "value": "כרטיס אשראי",
+        "romanization": "kartis ashrai"
+      },
+      "hi": {
+        "value": "क्रेडिट कार्ड",
+        "romanization": "kreḍiṭ kārḍ"
+      },
+      "hu": {
+        "value": "Hitelkártya"
+      },
+      "hr": {
+        "value": "Kreditna kartica"
+      },
+      "id": {
+        "value": "Kartu kredit"
+      },
+      "is": {
+        "value": "Kreditkort"
+      },
+      "it": {
+        "value": "Carta di credito",
+        "article": "la"
+      },
+      "ja": {
+        "value": "クレジットカード",
+        "hiragana": "くれじっとかーど",
+        "katakana": "クレジットカード",
+        "romanization": "kurejittokādo"
+      },
+      "ko": {
+        "value": "신용 카드",
+        "romanization": "sinyong kadeu"
+      },
+      "lt": {
+        "value": "Kreditinė kortelė"
+      },
+      "lv": {
+        "value": "Kredītkarte"
+      },
+      "mn": {
+        "value": "Зээлийн карт",
+        "romanization": "Zeeliyn kart"
+      },
+      "ms": {
+        "value": "Kad kredit"
+      },
+      "nb": {
+        "value": "Kredittkort",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Creditcard",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Karta kredytowa"
+      },
+      "pt-BR": {
+        "value": "Cartão de crédito",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cartão de crédito",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Card de credit"
+      },
+      "ru": {
+        "value": "Кредитная карта",
+        "romanization": "Kreditnaya karta"
+      },
+      "sk": {
+        "value": "Kreditná karta"
+      },
+      "sl": {
+        "value": "Kreditna kartica"
+      },
+      "sq": {
+        "value": "Kartë krediti"
+      },
+      "sv": {
+        "value": "Kreditkort",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kadi ya mkopo"
+      },
+      "th": {
+        "value": "บัตรเครดิต",
+        "romanization": "bat khredit"
+      },
+      "tr": {
+        "value": "Kredi kartı"
+      },
+      "uk": {
+        "value": "Кредитна картка",
+        "romanization": "Kredytna kartka"
+      },
+      "ur": {
+        "value": "کریڈٹ کارڈ",
+        "romanization": "kreḍiṭ kārḍ"
+      },
+      "uz": {
+        "value": "Kredit karta"
+      },
+      "vi": {
+        "value": "Thẻ tín dụng"
+      },
+      "zh": {
+        "value": "信用卡",
+        "romanization": "xìnyòngkǎ"
+      }
+    },
+    "debit_card": {
+      "ar": {
+        "value": "بطاقة خصم",
+        "romanization": "bitaqat khasm"
+      },
+      "az": {
+        "value": "Debet kartı"
+      },
+      "be": {
+        "value": "Дэбетавая картка"
+      },
+      "bg": {
+        "value": "Дебитна карта",
+        "romanization": "Debitna karta"
+      },
+      "bn": {
+        "value": "ডেবিট কার্ড",
+        "romanization": "ḍebiṭ karḍ"
+      },
+      "ca": {
+        "value": "Targeta de dèbit",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Debetní karta"
+      },
+      "da": {
+        "value": "Debetkort",
+        "article": "et"
+      },
+      "de": {
+        "value": "Debitkarte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Χρεωστική κάρτα",
+        "article": "η",
+        "romanization": "Chreostiki karta"
+      },
+      "en": {
+        "value": "Debit card"
+      },
+      "es": {
+        "value": "Tarjeta de débito",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کارت بدهی",
+        "romanization": "kart-e bedehi"
+      },
+      "fi": {
+        "value": "Pankkikortti"
+      },
+      "fil": {
+        "value": "Debit card"
+      },
+      "fr": {
+        "value": "Carte bancaire",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cárta dochair"
+      },
+      "ha": {
+        "value": "Katin cire kuɗi"
+      },
+      "he": {
+        "value": "כרטיס דביט",
+        "romanization": "kartis debit"
+      },
+      "hi": {
+        "value": "डेबिट कार्ड",
+        "romanization": "ḍebiṭ kārḍ"
+      },
+      "hu": {
+        "value": "Bankkártya"
+      },
+      "hr": {
+        "value": "Debitna kartica"
+      },
+      "id": {
+        "value": "Kartu debit"
+      },
+      "is": {
+        "value": "Debetkort"
+      },
+      "it": {
+        "value": "Carta di debito",
+        "article": "la"
+      },
+      "ja": {
+        "value": "デビットカード",
+        "hiragana": "でびっとかーど",
+        "katakana": "デビットカード",
+        "romanization": "debittokādo"
+      },
+      "ko": {
+        "value": "체크 카드",
+        "romanization": "chekeu kadeu"
+      },
+      "lt": {
+        "value": "Debetinė kortelė"
+      },
+      "lv": {
+        "value": "Debetkarte"
+      },
+      "mn": {
+        "value": "Дебит карт",
+        "romanization": "Debit kart"
+      },
+      "ms": {
+        "value": "Kad debit"
+      },
+      "nb": {
+        "value": "Debetkort",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Betaalpas",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Karta debetowa"
+      },
+      "pt-BR": {
+        "value": "Cartão de débito",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cartão de débito",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Card de debit"
+      },
+      "ru": {
+        "value": "Дебетовая карта",
+        "romanization": "Debetovaya karta"
+      },
+      "sk": {
+        "value": "Debetná karta"
+      },
+      "sl": {
+        "value": "Debetna kartica"
+      },
+      "sq": {
+        "value": "Kartë debiti"
+      },
+      "sv": {
+        "value": "Bankkort",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kadi ya benki"
+      },
+      "th": {
+        "value": "บัตรเดบิต",
+        "romanization": "bat debit"
+      },
+      "tr": {
+        "value": "Banka kartı"
+      },
+      "uk": {
+        "value": "Дебетова картка",
+        "romanization": "Debetova kartka"
+      },
+      "ur": {
+        "value": "ڈیبٹ کارڈ",
+        "romanization": "ḍebiṭ kārḍ"
+      },
+      "uz": {
+        "value": "Debet karta"
+      },
+      "vi": {
+        "value": "Thẻ ghi nợ"
+      },
+      "zh": {
+        "value": "借记卡",
+        "romanization": "jièjìkǎ"
+      }
+    }
+  }
+}

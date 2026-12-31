@@ -1,0 +1,2375 @@
+{
+  "default": {
+    "plate": {
+      "with_image": true,
+      "ar": {
+        "value": "صحن",
+        "romanization": "sahn"
+      },
+      "az": {
+        "value": "Boşqab"
+      },
+      "be": {
+        "value": "Талерка"
+      },
+      "bg": {
+        "value": "Чиния",
+        "romanization": "Chiniya"
+      },
+      "bn": {
+        "value": "প্লেট",
+        "romanization": "pleṭ"
+      },
+      "ca": {
+        "value": "Plat",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Talíř"
+      },
+      "da": {
+        "value": "Tallerken",
+        "article": "en"
+      },
+      "de": {
+        "value": "Teller",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πιάτο",
+        "article": "το",
+        "romanization": "Piato"
+      },
+      "en": {
+        "value": "Plate"
+      },
+      "es": {
+        "value": "Plato",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بشقاب",
+        "romanization": "boshghab"
+      },
+      "fi": {
+        "value": "Lautanen"
+      },
+      "fil": {
+        "value": "Plato"
+      },
+      "fr": {
+        "value": "Assiette",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Pláta"
+      },
+      "ha": {
+        "value": "Faranti"
+      },
+      "he": {
+        "value": "צלחת",
+        "romanization": "tsalakhat"
+      },
+      "hi": {
+        "value": "थाली",
+        "romanization": "thālī"
+      },
+      "hu": {
+        "value": "Tányér"
+      },
+      "hr": {
+        "value": "Tanjur"
+      },
+      "id": {
+        "value": "Piring"
+      },
+      "is": {
+        "value": "Diskur"
+      },
+      "it": {
+        "value": "Piatto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "皿",
+        "hiragana": "さら",
+        "katakana": "サラ",
+        "kanji": "皿",
+        "romanization": "sara"
+      },
+      "ko": {
+        "value": "접시",
+        "romanization": "jeopsi"
+      },
+      "lt": {
+        "value": "Lėkštė"
+      },
+      "lv": {
+        "value": "Šķīvis"
+      },
+      "mn": {
+        "value": "Таваг",
+        "romanization": "Tavag"
+      },
+      "ms": {
+        "value": "Pinggan"
+      },
+      "nb": {
+        "value": "Tallerken",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bord",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Talerz"
+      },
+      "pt-BR": {
+        "value": "Prato",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Prato",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Farfurie"
+      },
+      "ru": {
+        "value": "Тарелка",
+        "romanization": "Tarelka"
+      },
+      "sk": {
+        "value": "Tanier"
+      },
+      "sl": {
+        "value": "Krožnik"
+      },
+      "sq": {
+        "value": "Pjatë"
+      },
+      "sv": {
+        "value": "Tallrik",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sahani"
+      },
+      "th": {
+        "value": "จาน",
+        "romanization": "chan"
+      },
+      "tr": {
+        "value": "Tabak"
+      },
+      "uk": {
+        "value": "Тарілка",
+        "romanization": "Tarilka"
+      },
+      "ur": {
+        "value": "پلیٹ",
+        "romanization": "pleṭ"
+      },
+      "uz": {
+        "value": "Tarelka"
+      },
+      "vi": {
+        "value": "Đĩa"
+      },
+      "zh": {
+        "value": "盘子",
+        "romanization": "pánzi"
+      }
+    },
+    "bowl": {
+      "with_image": true,
+      "ar": {
+        "value": "وعاء",
+        "romanization": "wi'a'"
+      },
+      "az": {
+        "value": "Kasa"
+      },
+      "be": {
+        "value": "Міска"
+      },
+      "bg": {
+        "value": "Купа",
+        "romanization": "Kupa"
+      },
+      "bn": {
+        "value": "বাটি",
+        "romanization": "baṭi"
+      },
+      "ca": {
+        "value": "Bol",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Miska"
+      },
+      "da": {
+        "value": "Skål",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schüssel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μπολ",
+        "article": "το",
+        "romanization": "Bol"
+      },
+      "en": {
+        "value": "Bowl"
+      },
+      "es": {
+        "value": "Cuenco",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کاسه",
+        "romanization": "kaseh"
+      },
+      "fi": {
+        "value": "Kulho"
+      },
+      "fil": {
+        "value": "Mangkok"
+      },
+      "fr": {
+        "value": "Bol",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Babhla"
+      },
+      "ha": {
+        "value": "Kwano"
+      },
+      "he": {
+        "value": "קערה",
+        "romanization": "keara"
+      },
+      "hi": {
+        "value": "कटोरा",
+        "romanization": "kaṭorā"
+      },
+      "hu": {
+        "value": "Tál"
+      },
+      "hr": {
+        "value": "Zdjela"
+      },
+      "id": {
+        "value": "Mangkuk"
+      },
+      "is": {
+        "value": "Skál"
+      },
+      "it": {
+        "value": "Ciotola",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ボウル",
+        "hiragana": "ぼうる",
+        "katakana": "ボウル",
+        "romanization": "bōru"
+      },
+      "ko": {
+        "value": "그릇",
+        "romanization": "geureut"
+      },
+      "lt": {
+        "value": "Dubuo"
+      },
+      "lv": {
+        "value": "Bļoda"
+      },
+      "mn": {
+        "value": "Аяга",
+        "romanization": "Ayaga"
+      },
+      "ms": {
+        "value": "Mangkuk"
+      },
+      "nb": {
+        "value": "Bolle",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kom",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Miska"
+      },
+      "pt-BR": {
+        "value": "Tigela",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Taça",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bol"
+      },
+      "ru": {
+        "value": "Миска",
+        "romanization": "Miska"
+      },
+      "sk": {
+        "value": "Miska"
+      },
+      "sl": {
+        "value": "Skleda"
+      },
+      "sq": {
+        "value": "Tas"
+      },
+      "sv": {
+        "value": "Skål",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bakuli"
+      },
+      "th": {
+        "value": "ชาม",
+        "romanization": "cham"
+      },
+      "tr": {
+        "value": "Kâse"
+      },
+      "uk": {
+        "value": "Миска",
+        "romanization": "Myska"
+      },
+      "ur": {
+        "value": "پیالہ",
+        "romanization": "piyāla"
+      },
+      "uz": {
+        "value": "Kosa"
+      },
+      "vi": {
+        "value": "Bát"
+      },
+      "zh": {
+        "value": "碗",
+        "romanization": "wǎn"
+      },
+      "not_applicable_to": [
+        "mn"
+      ]
+    },
+    "cup": {
+      "with_image": true,
+      "ar": {
+        "value": "فنجان",
+        "romanization": "finjan"
+      },
+      "az": {
+        "value": "Fincan"
+      },
+      "be": {
+        "value": "Кубак"
+      },
+      "bg": {
+        "value": "Чаша за чай",
+        "romanization": "Chasha za chay"
+      },
+      "bn": {
+        "value": "কাপ",
+        "romanization": "kap"
+      },
+      "ca": {
+        "value": "Tassa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Šálek"
+      },
+      "da": {
+        "value": "Kop",
+        "article": "en"
+      },
+      "de": {
+        "value": "Tasse",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κούπα",
+        "article": "η",
+        "romanization": "Koupa"
+      },
+      "en": {
+        "value": "Cup"
+      },
+      "es": {
+        "value": "Taza",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فنجان",
+        "romanization": "fenjan"
+      },
+      "fi": {
+        "value": "Kuppi"
+      },
+      "fil": {
+        "value": "Tasa"
+      },
+      "fr": {
+        "value": "Tasse",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cupán"
+      },
+      "ha": {
+        "value": "Kofi"
+      },
+      "he": {
+        "value": "ספל",
+        "romanization": "sefel"
+      },
+      "hi": {
+        "value": "कप",
+        "romanization": "kap"
+      },
+      "hu": {
+        "value": "Csésze"
+      },
+      "hr": {
+        "value": "Šalica"
+      },
+      "id": {
+        "value": "Cangkir"
+      },
+      "is": {
+        "value": "Bolli"
+      },
+      "it": {
+        "value": "Tazza",
+        "article": "la"
+      },
+      "ja": {
+        "value": "カップ",
+        "hiragana": "かっぷ",
+        "katakana": "カップ",
+        "romanization": "kappu"
+      },
+      "ko": {
+        "value": "컵",
+        "romanization": "keop"
+      },
+      "lt": {
+        "value": "Puodelis"
+      },
+      "lv": {
+        "value": "Tase"
+      },
+      "mn": {
+        "value": "Аяга",
+        "description": "жижиг, барих сав",
+        "romanization": "Ayaga"
+      },
+      "ms": {
+        "value": "Cawan"
+      },
+      "nb": {
+        "value": "Kopp",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kopje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Filiżanka"
+      },
+      "pt-BR": {
+        "value": "Xícara",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Chávena",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Ceașcă"
+      },
+      "ru": {
+        "value": "Чашка",
+        "romanization": "Chashka"
+      },
+      "sk": {
+        "value": "Šálka"
+      },
+      "sl": {
+        "value": "Skodelica"
+      },
+      "sq": {
+        "value": "Filxhan"
+      },
+      "sv": {
+        "value": "Kopp",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kikombe"
+      },
+      "th": {
+        "value": "ถ้วย",
+        "romanization": "thuai"
+      },
+      "tr": {
+        "value": "Fincan"
+      },
+      "uk": {
+        "value": "Чашка",
+        "romanization": "Chashka"
+      },
+      "ur": {
+        "value": "کپ",
+        "romanization": "kap"
+      },
+      "uz": {
+        "value": "Piyola"
+      },
+      "vi": {
+        "value": "Tách"
+      },
+      "zh": {
+        "value": "茶杯",
+        "romanization": "chábēi"
+      }
+    },
+    "glass": {
+      "with_image": true,
+      "ar": {
+        "value": "كوب",
+        "romanization": "kub"
+      },
+      "az": {
+        "value": "Stəkan"
+      },
+      "be": {
+        "value": "Шклянка"
+      },
+      "bg": {
+        "value": "Чаша",
+        "romanization": "Chasha"
+      },
+      "bn": {
+        "value": "গ্লাস",
+        "romanization": "glas"
+      },
+      "ca": {
+        "value": "Got",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sklenice"
+      },
+      "da": {
+        "value": "Glas",
+        "article": "et"
+      },
+      "de": {
+        "value": "Glas",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ποτήρι",
+        "article": "το",
+        "romanization": "Potiri"
+      },
+      "en": {
+        "value": "Glass"
+      },
+      "es": {
+        "value": "Vaso",
+        "article": "el"
+      },
+      "fa": {
+        "value": "لیوان",
+        "romanization": "livan"
+      },
+      "fi": {
+        "value": "Lasi"
+      },
+      "fil": {
+        "value": "Baso"
+      },
+      "fr": {
+        "value": "Verre",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Gloine"
+      },
+      "ha": {
+        "value": "Gilashin sha"
+      },
+      "he": {
+        "value": "כוס",
+        "romanization": "kos"
+      },
+      "hi": {
+        "value": "गिलास",
+        "romanization": "gilās"
+      },
+      "hu": {
+        "value": "Pohár"
+      },
+      "hr": {
+        "value": "Čaša"
+      },
+      "id": {
+        "value": "Gelas"
+      },
+      "is": {
+        "value": "Glas"
+      },
+      "it": {
+        "value": "Bicchiere",
+        "article": "il"
+      },
+      "ja": {
+        "value": "コップ",
+        "hiragana": "こっぷ",
+        "katakana": "コップ",
+        "romanization": "koppu"
+      },
+      "ko": {
+        "value": "유리잔",
+        "romanization": "yurijan"
+      },
+      "lt": {
+        "value": "Stiklinė"
+      },
+      "lv": {
+        "value": "Glāze"
+      },
+      "mn": {
+        "value": "Шилэн аяга",
+        "romanization": "Shilen ayaga"
+      },
+      "ms": {
+        "value": "Gelas"
+      },
+      "nb": {
+        "value": "Glass",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Glas",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Szklanka"
+      },
+      "pt-BR": {
+        "value": "Copo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Copo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pahar"
+      },
+      "ru": {
+        "value": "Стакан",
+        "romanization": "Stakan"
+      },
+      "sk": {
+        "value": "Pohár"
+      },
+      "sl": {
+        "value": "Kozarec"
+      },
+      "sq": {
+        "value": "Gotë"
+      },
+      "sv": {
+        "value": "Glas",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Glasi"
+      },
+      "th": {
+        "value": "แก้ว",
+        "romanization": "kaeo"
+      },
+      "tr": {
+        "value": "Bardak"
+      },
+      "uk": {
+        "value": "Склянка",
+        "romanization": "Sklyanka"
+      },
+      "ur": {
+        "value": "گلاس",
+        "romanization": "gilās"
+      },
+      "uz": {
+        "value": "Stakan"
+      },
+      "vi": {
+        "value": "Cốc"
+      },
+      "zh": {
+        "value": "玻璃杯",
+        "romanization": "bōli bēi"
+      }
+    },
+    "bottle": {
+      "with_image": true,
+      "ar": {
+        "value": "زجاجة",
+        "romanization": "zujaja"
+      },
+      "az": {
+        "value": "Butulka"
+      },
+      "be": {
+        "value": "Бутэлька"
+      },
+      "bg": {
+        "value": "Бутилка",
+        "romanization": "Butilka"
+      },
+      "bn": {
+        "value": "বোতল",
+        "romanization": "botol"
+      },
+      "ca": {
+        "value": "Ampolla",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Láhev"
+      },
+      "da": {
+        "value": "Flaske",
+        "article": "en"
+      },
+      "de": {
+        "value": "Flasche",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μπουκάλι",
+        "article": "το",
+        "romanization": "Boukali"
+      },
+      "en": {
+        "value": "Bottle"
+      },
+      "es": {
+        "value": "Botella",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بطری",
+        "romanization": "botri"
+      },
+      "fi": {
+        "value": "Pullo"
+      },
+      "fil": {
+        "value": "Bote"
+      },
+      "fr": {
+        "value": "Bouteille",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Buidéal"
+      },
+      "ha": {
+        "value": "Kwalba"
+      },
+      "he": {
+        "value": "בקבוק",
+        "romanization": "bakbuk"
+      },
+      "hi": {
+        "value": "बोतल",
+        "romanization": "botal"
+      },
+      "hu": {
+        "value": "Üveg"
+      },
+      "hr": {
+        "value": "Boca"
+      },
+      "id": {
+        "value": "Botol"
+      },
+      "is": {
+        "value": "Flaska"
+      },
+      "it": {
+        "value": "Bottiglia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ボトル",
+        "hiragana": "ぼとる",
+        "katakana": "ボトル",
+        "romanization": "botoru"
+      },
+      "ko": {
+        "value": "병",
+        "romanization": "byeong"
+      },
+      "lt": {
+        "value": "Butelis"
+      },
+      "lv": {
+        "value": "Pudele"
+      },
+      "mn": {
+        "value": "Лонх",
+        "romanization": "Lonkh"
+      },
+      "ms": {
+        "value": "Botol"
+      },
+      "nb": {
+        "value": "Flaske",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Fles",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Butelka"
+      },
+      "pt-BR": {
+        "value": "Garrafa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Garrafa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sticlă"
+      },
+      "ru": {
+        "value": "Бутылка",
+        "romanization": "Butylka"
+      },
+      "sk": {
+        "value": "Fľaša"
+      },
+      "sl": {
+        "value": "Steklenica"
+      },
+      "sq": {
+        "value": "Shishe"
+      },
+      "sv": {
+        "value": "Flaska",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chupa"
+      },
+      "th": {
+        "value": "ขวด",
+        "romanization": "khuat"
+      },
+      "tr": {
+        "value": "Şişe"
+      },
+      "uk": {
+        "value": "Пляшка",
+        "romanization": "Plyashka"
+      },
+      "ur": {
+        "value": "بوتل",
+        "romanization": "botal"
+      },
+      "uz": {
+        "value": "Shisha"
+      },
+      "vi": {
+        "value": "Chai"
+      },
+      "zh": {
+        "value": "瓶子",
+        "romanization": "píngzi"
+      }
+    },
+    "cutlery": {
+      "with_image": true,
+      "ar": {
+        "value": "أدوات المائدة",
+        "romanization": "adawat al-ma'ida"
+      },
+      "az": {
+        "value": "Çəngəl-bıçaq dəsti"
+      },
+      "be": {
+        "value": "Сталовыя прыборы"
+      },
+      "bg": {
+        "value": "Прибори",
+        "romanization": "Pribori"
+      },
+      "bn": {
+        "value": "কাটলারি",
+        "romanization": "kaṭlari"
+      },
+      "ca": {
+        "value": "Coberts",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Příbory"
+      },
+      "da": {
+        "value": "Bestik"
+      },
+      "de": {
+        "value": "Besteck",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μαχαιροπήρουνα",
+        "article": "τα",
+        "romanization": "Machairopirouna"
+      },
+      "en": {
+        "value": "Cutlery"
+      },
+      "es": {
+        "value": "Cubiertos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "قاشق و چنگال",
+        "romanization": "ghashogh-o changal"
+      },
+      "fi": {
+        "value": "Aterimet"
+      },
+      "fil": {
+        "value": "Kubyertos"
+      },
+      "fr": {
+        "value": "Couverts",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Sceanra"
+      },
+      "ha": {
+        "value": "Kayan cin abinci"
+      },
+      "he": {
+        "value": "סכו״ם",
+        "romanization": "sakum"
+      },
+      "hi": {
+        "value": "छुरी-काँटे",
+        "romanization": "chhurī-kānṭe"
+      },
+      "hu": {
+        "value": "Evőeszközök"
+      },
+      "hr": {
+        "value": "Pribor za jelo"
+      },
+      "id": {
+        "value": "Peralatan makan"
+      },
+      "is": {
+        "value": "Hnífapör"
+      },
+      "it": {
+        "value": "Posate",
+        "article": "le"
+      },
+      "ja": {
+        "value": "カトラリー",
+        "hiragana": "かとらりー",
+        "katakana": "カトラリー",
+        "romanization": "katorarī"
+      },
+      "ko": {
+        "value": "커트러리",
+        "romanization": "keoteureori"
+      },
+      "lt": {
+        "value": "Stalo įrankiai"
+      },
+      "lv": {
+        "value": "Galda piederumi"
+      },
+      "mn": {
+        "value": "Хоолны хэрэгсэл",
+        "romanization": "Khoolny kheregsel"
+      },
+      "ms": {
+        "value": "Kutleri"
+      },
+      "nb": {
+        "value": "Bestikk"
+      },
+      "nl": {
+        "value": "Bestek",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Sztućce"
+      },
+      "pt-BR": {
+        "value": "Talheres",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Talheres",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Tacâmuri"
+      },
+      "ru": {
+        "value": "Столовые приборы",
+        "romanization": "Stolovyye pribory"
+      },
+      "sk": {
+        "value": "Príbory"
+      },
+      "sl": {
+        "value": "Jedilni pribor"
+      },
+      "sq": {
+        "value": "Takëm"
+      },
+      "sv": {
+        "value": "Bestick",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Vifaa vya kula"
+      },
+      "th": {
+        "value": "อุปกรณ์รับประทานอาหาร",
+        "romanization": "upakon rapprathan ahan"
+      },
+      "tr": {
+        "value": "Çatal bıçak takımı"
+      },
+      "uk": {
+        "value": "Столові прибори",
+        "romanization": "Stolovi prybory"
+      },
+      "ur": {
+        "value": "چھری کانٹا",
+        "romanization": "chhurī kānṭā"
+      },
+      "uz": {
+        "value": "Stol anjomlari"
+      },
+      "vi": {
+        "value": "Dao kéo"
+      },
+      "zh": {
+        "value": "餐具",
+        "romanization": "cānjù"
+      }
+    },
+    "fork": {
+      "with_image": true,
+      "ar": {
+        "value": "شوكة",
+        "romanization": "shawka"
+      },
+      "az": {
+        "value": "Çəngəl"
+      },
+      "be": {
+        "value": "Відэлец"
+      },
+      "bg": {
+        "value": "Вилица",
+        "romanization": "Vilitsa"
+      },
+      "bn": {
+        "value": "কাঁটাচামচ",
+        "romanization": "kanṭachamoch"
+      },
+      "ca": {
+        "value": "Forquilla",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Vidlička"
+      },
+      "da": {
+        "value": "Gaffel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gabel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πιρούνι",
+        "article": "το",
+        "romanization": "Pirouni"
+      },
+      "en": {
+        "value": "Fork"
+      },
+      "es": {
+        "value": "Tenedor",
+        "article": "el"
+      },
+      "fa": {
+        "value": "چنگال",
+        "romanization": "changal"
+      },
+      "fi": {
+        "value": "Haarukka"
+      },
+      "fil": {
+        "value": "Tinidor"
+      },
+      "fr": {
+        "value": "Fourchette",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Forc"
+      },
+      "ha": {
+        "value": "Cokali mai yatsu"
+      },
+      "he": {
+        "value": "מזלג",
+        "romanization": "mazleg"
+      },
+      "hi": {
+        "value": "काँटा",
+        "romanization": "kānṭā"
+      },
+      "hu": {
+        "value": "Villa"
+      },
+      "hr": {
+        "value": "Vilica"
+      },
+      "id": {
+        "value": "Garpu"
+      },
+      "is": {
+        "value": "Gaffall"
+      },
+      "it": {
+        "value": "Forchetta",
+        "article": "la"
+      },
+      "ja": {
+        "value": "フォーク",
+        "hiragana": "ふぉーく",
+        "katakana": "フォーク",
+        "romanization": "fōku"
+      },
+      "ko": {
+        "value": "포크",
+        "romanization": "pokeu"
+      },
+      "lt": {
+        "value": "Šakutė"
+      },
+      "lv": {
+        "value": "Dakšiņa"
+      },
+      "mn": {
+        "value": "Сэрээ",
+        "romanization": "Seree"
+      },
+      "ms": {
+        "value": "Garpu"
+      },
+      "nb": {
+        "value": "Gaffel",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vork",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Widelec"
+      },
+      "pt-BR": {
+        "value": "Garfo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Garfo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Furculiță"
+      },
+      "ru": {
+        "value": "Вилка",
+        "romanization": "Vilka"
+      },
+      "sk": {
+        "value": "Vidlička"
+      },
+      "sl": {
+        "value": "Vilice"
+      },
+      "sq": {
+        "value": "Pirun"
+      },
+      "sv": {
+        "value": "Gaffel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Uma"
+      },
+      "th": {
+        "value": "ส้อม",
+        "romanization": "som"
+      },
+      "tr": {
+        "value": "Çatal"
+      },
+      "uk": {
+        "value": "Виделка",
+        "romanization": "Vydelka"
+      },
+      "ur": {
+        "value": "کانٹا",
+        "romanization": "kānṭā"
+      },
+      "uz": {
+        "value": "Sanchqi"
+      },
+      "vi": {
+        "value": "Dĩa"
+      },
+      "zh": {
+        "value": "叉子",
+        "romanization": "chāzi"
+      }
+    },
+    "knife": {
+      "with_image": true,
+      "ar": {
+        "value": "سكين",
+        "romanization": "sikkin"
+      },
+      "az": {
+        "value": "Bıçaq"
+      },
+      "be": {
+        "value": "Нож"
+      },
+      "bg": {
+        "value": "Нож",
+        "romanization": "Nozh"
+      },
+      "bn": {
+        "value": "ছুরি",
+        "romanization": "chhuri"
+      },
+      "ca": {
+        "value": "Ganivet",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Nůž"
+      },
+      "da": {
+        "value": "Kniv",
+        "article": "en"
+      },
+      "de": {
+        "value": "Messer",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μαχαίρι",
+        "article": "το",
+        "romanization": "Machairi"
+      },
+      "en": {
+        "value": "Knife"
+      },
+      "es": {
+        "value": "Cuchillo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "چاقو",
+        "romanization": "chaghu"
+      },
+      "fi": {
+        "value": "Veitsi"
+      },
+      "fil": {
+        "value": "Kutsilyo"
+      },
+      "fr": {
+        "value": "Couteau",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Scian"
+      },
+      "ha": {
+        "value": "Wuƙa"
+      },
+      "he": {
+        "value": "סכין",
+        "romanization": "sakin"
+      },
+      "hi": {
+        "value": "चाकू",
+        "romanization": "chākū"
+      },
+      "hu": {
+        "value": "Kés"
+      },
+      "hr": {
+        "value": "Nož"
+      },
+      "id": {
+        "value": "Pisau"
+      },
+      "is": {
+        "value": "Hnífur"
+      },
+      "it": {
+        "value": "Coltello",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ナイフ",
+        "hiragana": "ないふ",
+        "katakana": "ナイフ",
+        "romanization": "naifu"
+      },
+      "ko": {
+        "value": "칼",
+        "romanization": "kal"
+      },
+      "lt": {
+        "value": "Peilis"
+      },
+      "lv": {
+        "value": "Nazis"
+      },
+      "mn": {
+        "value": "Хутга",
+        "romanization": "Khutga"
+      },
+      "ms": {
+        "value": "Pisau"
+      },
+      "nb": {
+        "value": "Kniv",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Mes",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Nóż"
+      },
+      "pt-BR": {
+        "value": "Faca",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Faca",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cuțit"
+      },
+      "ru": {
+        "value": "Нож",
+        "romanization": "Nozh"
+      },
+      "sk": {
+        "value": "Nôž"
+      },
+      "sl": {
+        "value": "Nož"
+      },
+      "sq": {
+        "value": "Thikë"
+      },
+      "sv": {
+        "value": "Kniv",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kisu"
+      },
+      "th": {
+        "value": "มีด",
+        "romanization": "mit"
+      },
+      "tr": {
+        "value": "Bıçak"
+      },
+      "uk": {
+        "value": "Ніж",
+        "romanization": "Nizh"
+      },
+      "ur": {
+        "value": "چاقو",
+        "romanization": "chāqū"
+      },
+      "uz": {
+        "value": "Pichoq"
+      },
+      "vi": {
+        "value": "Dao"
+      },
+      "zh": {
+        "value": "刀",
+        "romanization": "dāo"
+      }
+    },
+    "spoon": {
+      "with_image": true,
+      "ar": {
+        "value": "ملعقة",
+        "romanization": "mil'aqa"
+      },
+      "az": {
+        "value": "Qaşıq"
+      },
+      "be": {
+        "value": "Лыжка"
+      },
+      "bg": {
+        "value": "Лъжица",
+        "romanization": "Lazhitsa"
+      },
+      "bn": {
+        "value": "চামচ",
+        "romanization": "chamoch"
+      },
+      "ca": {
+        "value": "Cullera",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Lžíce"
+      },
+      "da": {
+        "value": "Ske",
+        "article": "en"
+      },
+      "de": {
+        "value": "Löffel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κουτάλι",
+        "article": "το",
+        "romanization": "Koutali"
+      },
+      "en": {
+        "value": "Spoon"
+      },
+      "es": {
+        "value": "Cuchara",
+        "article": "la"
+      },
+      "fa": {
+        "value": "قاشق",
+        "romanization": "ghashogh"
+      },
+      "fi": {
+        "value": "Lusikka"
+      },
+      "fil": {
+        "value": "Kutsara"
+      },
+      "fr": {
+        "value": "Cuillère",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Spúnóg"
+      },
+      "ha": {
+        "value": "Cokali"
+      },
+      "he": {
+        "value": "כף",
+        "romanization": "kaf"
+      },
+      "hi": {
+        "value": "चम्मच",
+        "romanization": "chammach"
+      },
+      "hu": {
+        "value": "Kanál"
+      },
+      "hr": {
+        "value": "Žlica"
+      },
+      "id": {
+        "value": "Sendok"
+      },
+      "is": {
+        "value": "Skeið"
+      },
+      "it": {
+        "value": "Cucchiaio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "スプーン",
+        "hiragana": "すぷーん",
+        "katakana": "スプーン",
+        "romanization": "supūn"
+      },
+      "ko": {
+        "value": "숟가락",
+        "romanization": "sutgarak"
+      },
+      "lt": {
+        "value": "Šaukštas"
+      },
+      "lv": {
+        "value": "Karote"
+      },
+      "mn": {
+        "value": "Халбага",
+        "romanization": "Khalbaga"
+      },
+      "ms": {
+        "value": "Sudu"
+      },
+      "nb": {
+        "value": "Skje",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Lepel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Łyżka"
+      },
+      "pt-BR": {
+        "value": "Colher",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Colher",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Lingură"
+      },
+      "ru": {
+        "value": "Ложка",
+        "romanization": "Lozhka"
+      },
+      "sk": {
+        "value": "Lyžica"
+      },
+      "sl": {
+        "value": "Žlica"
+      },
+      "sq": {
+        "value": "Lugë"
+      },
+      "sv": {
+        "value": "Sked",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kijiko"
+      },
+      "th": {
+        "value": "ช้อน",
+        "romanization": "chon"
+      },
+      "tr": {
+        "value": "Kaşık"
+      },
+      "uk": {
+        "value": "Ложка",
+        "romanization": "Lozhka"
+      },
+      "ur": {
+        "value": "چمچ",
+        "romanization": "chammach"
+      },
+      "uz": {
+        "value": "Qoshiq"
+      },
+      "vi": {
+        "value": "Thìa"
+      },
+      "zh": {
+        "value": "勺子",
+        "romanization": "sháozi"
+      }
+    },
+    "napkin": {
+      "with_image": true,
+      "ar": {
+        "value": "منديل",
+        "romanization": "mandil"
+      },
+      "az": {
+        "value": "Salfet"
+      },
+      "be": {
+        "value": "Сурвэтка"
+      },
+      "bg": {
+        "value": "Салфетка",
+        "romanization": "Salfetka"
+      },
+      "bn": {
+        "value": "ন্যাপকিন",
+        "romanization": "napkin"
+      },
+      "ca": {
+        "value": "Tovalló",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Ubrousek"
+      },
+      "da": {
+        "value": "Serviet",
+        "article": "en"
+      },
+      "de": {
+        "value": "Serviette",
+        "article": "die"
+      },
+      "el": {
+        "value": "Χαρτοπετσέτα",
+        "article": "η",
+        "romanization": "Chartopetseta"
+      },
+      "en": {
+        "value": "Napkin"
+      },
+      "es": {
+        "value": "Servilleta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دستمال سفره",
+        "romanization": "dastmal-e sofreh"
+      },
+      "fi": {
+        "value": "Lautasliina"
+      },
+      "fil": {
+        "value": "Serbilyeta"
+      },
+      "fr": {
+        "value": "Serviette de table",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Naipcín"
+      },
+      "ha": {
+        "value": "Zanen goge baki"
+      },
+      "he": {
+        "value": "מפית",
+        "romanization": "mapit"
+      },
+      "hi": {
+        "value": "नैपकिन",
+        "romanization": "naipkin"
+      },
+      "hu": {
+        "value": "Szalvéta"
+      },
+      "hr": {
+        "value": "Salveta"
+      },
+      "id": {
+        "value": "Serbet"
+      },
+      "is": {
+        "value": "Servíetta"
+      },
+      "it": {
+        "value": "Tovagliolo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ナプキン",
+        "hiragana": "なぷきん",
+        "katakana": "ナプキン",
+        "romanization": "napukin"
+      },
+      "ko": {
+        "value": "냅킨",
+        "romanization": "naepkin"
+      },
+      "lt": {
+        "value": "Servetėlė"
+      },
+      "lv": {
+        "value": "Salvete"
+      },
+      "mn": {
+        "value": "Салфетка",
+        "romanization": "Salfetka"
+      },
+      "ms": {
+        "value": "Serbet"
+      },
+      "nb": {
+        "value": "Serviett",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Servet",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Serwetka"
+      },
+      "pt-BR": {
+        "value": "Guardanapo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Guardanapo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Șervețel"
+      },
+      "ru": {
+        "value": "Салфетка",
+        "romanization": "Salfetka"
+      },
+      "sk": {
+        "value": "Servítka"
+      },
+      "sl": {
+        "value": "Prtiček"
+      },
+      "sq": {
+        "value": "Pecetë"
+      },
+      "sv": {
+        "value": "Servett",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Napkini"
+      },
+      "th": {
+        "value": "ผ้าเช็ดปาก",
+        "romanization": "pha chet pak"
+      },
+      "tr": {
+        "value": "Peçete"
+      },
+      "uk": {
+        "value": "Серветка",
+        "romanization": "Servetka"
+      },
+      "ur": {
+        "value": "نیپکن",
+        "romanization": "naipkin"
+      },
+      "uz": {
+        "value": "Salfetka"
+      },
+      "vi": {
+        "value": "Khăn ăn"
+      },
+      "zh": {
+        "value": "餐巾",
+        "romanization": "cānjīn"
+      }
+    },
+    "fridge": {
+      "with_image": true,
+      "ar": {
+        "value": "ثلاجة",
+        "romanization": "thallaja"
+      },
+      "az": {
+        "value": "Soyuducu"
+      },
+      "be": {
+        "value": "Халадзільнік"
+      },
+      "bg": {
+        "value": "Хладилник",
+        "romanization": "Hladilnik"
+      },
+      "bn": {
+        "value": "ফ্রিজ",
+        "romanization": "phrij"
+      },
+      "ca": {
+        "value": "Nevera",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Lednice"
+      },
+      "da": {
+        "value": "Køleskab",
+        "article": "et"
+      },
+      "de": {
+        "value": "Kühlschrank",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ψυγείο",
+        "article": "το",
+        "romanization": "Psygeio"
+      },
+      "en": {
+        "value": "Fridge"
+      },
+      "es": {
+        "value": "Frigorífico",
+        "article": "el"
+      },
+      "fa": {
+        "value": "یخچال",
+        "romanization": "yakhchal"
+      },
+      "fi": {
+        "value": "Jääkaappi"
+      },
+      "fil": {
+        "value": "Refrigerator"
+      },
+      "fr": {
+        "value": "Réfrigérateur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cuisneoir"
+      },
+      "ha": {
+        "value": "Firiji"
+      },
+      "he": {
+        "value": "מקרר",
+        "romanization": "mekarer"
+      },
+      "hi": {
+        "value": "फ़्रिज",
+        "romanization": "frij"
+      },
+      "hu": {
+        "value": "Hűtő"
+      },
+      "hr": {
+        "value": "Hladnjak"
+      },
+      "id": {
+        "value": "Kulkas"
+      },
+      "is": {
+        "value": "Ísskápur"
+      },
+      "it": {
+        "value": "Frigorifero",
+        "article": "il"
+      },
+      "ja": {
+        "value": "冷蔵庫",
+        "hiragana": "れいぞうこ",
+        "katakana": "レイゾウコ",
+        "kanji": "冷蔵庫",
+        "romanization": "reizōko"
+      },
+      "ko": {
+        "value": "냉장고",
+        "romanization": "naengjanggo"
+      },
+      "lt": {
+        "value": "Šaldytuvas"
+      },
+      "lv": {
+        "value": "Ledusskapis"
+      },
+      "mn": {
+        "value": "Хөргөгч",
+        "romanization": "Khörgögch"
+      },
+      "ms": {
+        "value": "Peti sejuk"
+      },
+      "nb": {
+        "value": "Kjøleskap",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Koelkast",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lodówka"
+      },
+      "pt-BR": {
+        "value": "Geladeira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Frigorífico",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Frigider"
+      },
+      "ru": {
+        "value": "Холодильник",
+        "romanization": "Kholodilnik"
+      },
+      "sk": {
+        "value": "Chladnička"
+      },
+      "sl": {
+        "value": "Hladilnik"
+      },
+      "sq": {
+        "value": "Frigorifer"
+      },
+      "sv": {
+        "value": "Kylskåp",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Friji"
+      },
+      "th": {
+        "value": "ตู้เย็น",
+        "romanization": "tu yen"
+      },
+      "tr": {
+        "value": "Buzdolabı"
+      },
+      "uk": {
+        "value": "Холодильник",
+        "romanization": "Kholodylnyk"
+      },
+      "ur": {
+        "value": "فرج",
+        "romanization": "frij"
+      },
+      "uz": {
+        "value": "Muzlatgich"
+      },
+      "vi": {
+        "value": "Tủ lạnh"
+      },
+      "zh": {
+        "value": "冰箱",
+        "romanization": "bīngxiāng"
+      }
+    },
+    "stove": {
+      "with_image": true,
+      "ar": {
+        "value": "موقد",
+        "romanization": "mawqid"
+      },
+      "az": {
+        "value": "Plitə"
+      },
+      "be": {
+        "value": "Пліта"
+      },
+      "bg": {
+        "value": "Печка",
+        "romanization": "Pechka"
+      },
+      "bn": {
+        "value": "চুলা",
+        "romanization": "chula"
+      },
+      "ca": {
+        "value": "Fogons",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Sporák"
+      },
+      "da": {
+        "value": "Komfur",
+        "article": "et"
+      },
+      "de": {
+        "value": "Herd",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κουζίνα",
+        "article": "η",
+        "romanization": "Kouzina"
+      },
+      "en": {
+        "value": "Stove"
+      },
+      "es": {
+        "value": "Cocina de gas",
+        "article": "la"
+      },
+      "fa": {
+        "value": "اجاق گاز",
+        "romanization": "ojagh-e gaz"
+      },
+      "fi": {
+        "value": "Liesi"
+      },
+      "fil": {
+        "value": "Kalan"
+      },
+      "fr": {
+        "value": "Cuisinière",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Sorn"
+      },
+      "ha": {
+        "value": "Murhu"
+      },
+      "he": {
+        "value": "כיריים",
+        "romanization": "kirayim"
+      },
+      "hi": {
+        "value": "चूल्हा",
+        "romanization": "chūlhā"
+      },
+      "hu": {
+        "value": "Tűzhely"
+      },
+      "hr": {
+        "value": "Štednjak"
+      },
+      "id": {
+        "value": "Kompor"
+      },
+      "is": {
+        "value": "Eldavél"
+      },
+      "it": {
+        "value": "Fornelli",
+        "article": "i"
+      },
+      "ja": {
+        "value": "コンロ",
+        "hiragana": "こんろ",
+        "katakana": "コンロ",
+        "kanji": "焜炉",
+        "romanization": "konro"
+      },
+      "ko": {
+        "value": "가스레인지",
+        "romanization": "gaseureinji"
+      },
+      "lt": {
+        "value": "Viryklė"
+      },
+      "lv": {
+        "value": "Plīts"
+      },
+      "mn": {
+        "value": "Плитка",
+        "romanization": "Plitka"
+      },
+      "ms": {
+        "value": "Dapur"
+      },
+      "nb": {
+        "value": "Komfyr",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Fornuis",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kuchenka"
+      },
+      "pt-BR": {
+        "value": "Fogão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Fogão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Aragaz"
+      },
+      "ru": {
+        "value": "Плита",
+        "romanization": "Plita"
+      },
+      "sk": {
+        "value": "Sporák"
+      },
+      "sl": {
+        "value": "Štedilnik"
+      },
+      "sq": {
+        "value": "Sobë gatimi"
+      },
+      "sv": {
+        "value": "Spis",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jiko"
+      },
+      "th": {
+        "value": "เตา",
+        "romanization": "tao"
+      },
+      "tr": {
+        "value": "Ocak"
+      },
+      "uk": {
+        "value": "Плита",
+        "romanization": "Plyta"
+      },
+      "ur": {
+        "value": "چولہا",
+        "romanization": "chūlhā"
+      },
+      "uz": {
+        "value": "Plita"
+      },
+      "vi": {
+        "value": "Bếp lò"
+      },
+      "zh": {
+        "value": "炉灶",
+        "romanization": "lúzào"
+      }
+    },
+    "oven": {
+      "with_image": true,
+      "ar": {
+        "value": "فرن",
+        "romanization": "furn"
+      },
+      "az": {
+        "value": "Fırın"
+      },
+      "be": {
+        "value": "Духоўка"
+      },
+      "bg": {
+        "value": "Фурна",
+        "romanization": "Furna"
+      },
+      "bn": {
+        "value": "ওভেন",
+        "romanization": "obhen"
+      },
+      "ca": {
+        "value": "Forn",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Trouba"
+      },
+      "da": {
+        "value": "Ovn",
+        "article": "en"
+      },
+      "de": {
+        "value": "Backofen",
+        "article": "der"
+      },
+      "el": {
+        "value": "Φούρνος",
+        "article": "ο",
+        "romanization": "Fournos"
+      },
+      "en": {
+        "value": "Oven"
+      },
+      "es": {
+        "value": "Horno",
+        "article": "el"
+      },
+      "fa": {
+        "value": "فر",
+        "romanization": "fer"
+      },
+      "fi": {
+        "value": "Uuni"
+      },
+      "fil": {
+        "value": "Oven"
+      },
+      "fr": {
+        "value": "Four",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Oigheann"
+      },
+      "ha": {
+        "value": "Tanda"
+      },
+      "he": {
+        "value": "תנור",
+        "romanization": "tanur"
+      },
+      "hi": {
+        "value": "ओवन",
+        "romanization": "ovan"
+      },
+      "hu": {
+        "value": "Sütő"
+      },
+      "hr": {
+        "value": "Pećnica"
+      },
+      "id": {
+        "value": "Oven"
+      },
+      "is": {
+        "value": "Ofn"
+      },
+      "it": {
+        "value": "Forno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "オーブン",
+        "hiragana": "おーぶん",
+        "katakana": "オーブン",
+        "romanization": "ōbun"
+      },
+      "ko": {
+        "value": "오븐",
+        "romanization": "obeun"
+      },
+      "lt": {
+        "value": "Orkaitė"
+      },
+      "lv": {
+        "value": "Cepeškrāsns"
+      },
+      "mn": {
+        "value": "Шарах шүүгээ",
+        "romanization": "Sharakh shüügee"
+      },
+      "ms": {
+        "value": "Ketuhar"
+      },
+      "nb": {
+        "value": "Stekeovn",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Oven",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Piekarnik"
+      },
+      "pt-BR": {
+        "value": "Forno",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Forno",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cuptor"
+      },
+      "ru": {
+        "value": "Духовка",
+        "romanization": "Dukhovka"
+      },
+      "sk": {
+        "value": "Rúra"
+      },
+      "sl": {
+        "value": "Pečica"
+      },
+      "sq": {
+        "value": "Furrë"
+      },
+      "sv": {
+        "value": "Ugn",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Oveni"
+      },
+      "th": {
+        "value": "เตาอบ",
+        "romanization": "tao op"
+      },
+      "tr": {
+        "value": "Fırın"
+      },
+      "uk": {
+        "value": "Духовка",
+        "romanization": "Dukhovka"
+      },
+      "ur": {
+        "value": "اوون",
+        "romanization": "ovan"
+      },
+      "uz": {
+        "value": "Duxovka"
+      },
+      "vi": {
+        "value": "Lò nướng"
+      },
+      "zh": {
+        "value": "烤箱",
+        "romanization": "kǎoxiāng"
+      }
+    }
+  }
+}

@@ -1,0 +1,2912 @@
+{
+  "default": {
+    "painting": {
+      "with_image": true,
+      "ar": {
+        "value": "رسم بالألوان",
+        "romanization": "rasm bi-al-alwan"
+      },
+      "az": {
+        "value": "Rəssamlıq"
+      },
+      "be": {
+        "value": "Жывапіс"
+      },
+      "bg": {
+        "value": "Живопис",
+        "romanization": "Zhivopis"
+      },
+      "bn": {
+        "value": "পেইন্টিং",
+        "romanization": "peinṭing"
+      },
+      "ca": {
+        "value": "Pintura",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Malířství"
+      },
+      "da": {
+        "value": "Maleri",
+        "article": "et"
+      },
+      "de": {
+        "value": "Malerei",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ζωγραφική",
+        "article": "η",
+        "romanization": "Zografiki"
+      },
+      "en": {
+        "value": "Painting"
+      },
+      "es": {
+        "value": "Pintura",
+        "article": "la"
+      },
+      "fa": {
+        "value": "نقاشی",
+        "romanization": "naghashi"
+      },
+      "fi": {
+        "value": "Maalaustaide"
+      },
+      "fil": {
+        "value": "Pagpipinta"
+      },
+      "fr": {
+        "value": "Peinture",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Péintéireacht"
+      },
+      "ha": {
+        "value": "Zanen fenti"
+      },
+      "he": {
+        "value": "ציור",
+        "romanization": "tsiyur"
+      },
+      "hi": {
+        "value": "पेंटिंग",
+        "romanization": "penṭing"
+      },
+      "hu": {
+        "value": "Festészet"
+      },
+      "hr": {
+        "value": "Slikarstvo"
+      },
+      "id": {
+        "value": "Lukisan"
+      },
+      "is": {
+        "value": "Málaralist"
+      },
+      "it": {
+        "value": "Pittura",
+        "article": "la"
+      },
+      "ja": {
+        "value": "絵",
+        "hiragana": "え",
+        "katakana": "エ",
+        "kanji": "絵",
+        "romanization": "e"
+      },
+      "ko": {
+        "value": "회화",
+        "romanization": "hoehwa"
+      },
+      "lt": {
+        "value": "Tapyba"
+      },
+      "lv": {
+        "value": "Glezniecība"
+      },
+      "mn": {
+        "value": "Уран зураг",
+        "romanization": "Uran zurag"
+      },
+      "ms": {
+        "value": "Catan"
+      },
+      "nb": {
+        "value": "Maleri",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Schilderkunst",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Malarstwo"
+      },
+      "pt-BR": {
+        "value": "Pintura",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pintura",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pictură"
+      },
+      "ru": {
+        "value": "Живопись",
+        "romanization": "Zhivopis"
+      },
+      "sk": {
+        "value": "Maľba"
+      },
+      "sl": {
+        "value": "Slikarstvo"
+      },
+      "sq": {
+        "value": "Pikturë"
+      },
+      "sv": {
+        "value": "Målning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mchoro wa rangi"
+      },
+      "th": {
+        "value": "จิตรกรรม",
+        "romanization": "chittrakam"
+      },
+      "tr": {
+        "value": "Resim"
+      },
+      "uk": {
+        "value": "Живопис",
+        "romanization": "Zhyvopys"
+      },
+      "ur": {
+        "value": "پینٹنگ",
+        "romanization": "penṭing"
+      },
+      "uz": {
+        "value": "Rangtasvir"
+      },
+      "vi": {
+        "value": "Hội họa"
+      },
+      "zh": {
+        "value": "绘画",
+        "romanization": "huìhuà"
+      }
+    },
+    "drawing": {
+      "ar": {
+        "value": "رسمة",
+        "romanization": "rasma"
+      },
+      "az": {
+        "value": "Rəsm"
+      },
+      "be": {
+        "value": "Малюнак"
+      },
+      "bg": {
+        "value": "Рисунка",
+        "romanization": "Risunka"
+      },
+      "bn": {
+        "value": "অঙ্কন",
+        "romanization": "onkon"
+      },
+      "ca": {
+        "value": "Dibuix",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kresba"
+      },
+      "da": {
+        "value": "Tegning",
+        "article": "en"
+      },
+      "de": {
+        "value": "Zeichnung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σχέδιο",
+        "article": "το",
+        "romanization": "Schedio"
+      },
+      "en": {
+        "value": "Drawing"
+      },
+      "es": {
+        "value": "Dibujo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "طرح",
+        "romanization": "tarh"
+      },
+      "fi": {
+        "value": "Piirustus"
+      },
+      "fil": {
+        "value": "Guhit"
+      },
+      "fr": {
+        "value": "Dessin",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Líníocht"
+      },
+      "ha": {
+        "value": "Zane"
+      },
+      "he": {
+        "value": "רישום",
+        "romanization": "rishum"
+      },
+      "hi": {
+        "value": "चित्र",
+        "romanization": "chitra"
+      },
+      "hu": {
+        "value": "Rajz"
+      },
+      "hr": {
+        "value": "Crtež"
+      },
+      "id": {
+        "value": "Gambar"
+      },
+      "is": {
+        "value": "Teikning"
+      },
+      "it": {
+        "value": "Disegno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "デッサン",
+        "hiragana": "でっさん",
+        "katakana": "デッサン",
+        "romanization": "dessan"
+      },
+      "ko": {
+        "value": "그림",
+        "romanization": "geurim"
+      },
+      "lt": {
+        "value": "Piešinys"
+      },
+      "lv": {
+        "value": "Zīmējums"
+      },
+      "mn": {
+        "value": "Зураг",
+        "romanization": "Zurag"
+      },
+      "ms": {
+        "value": "Lukisan"
+      },
+      "nb": {
+        "value": "Tegning",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Tekening",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Rysunek"
+      },
+      "pt-BR": {
+        "value": "Desenho",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Desenho",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Desen"
+      },
+      "ru": {
+        "value": "Рисунок",
+        "romanization": "Risunok"
+      },
+      "sk": {
+        "value": "Kresba"
+      },
+      "sl": {
+        "value": "Risba"
+      },
+      "sq": {
+        "value": "Vizatim"
+      },
+      "sv": {
+        "value": "Teckning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mchoro"
+      },
+      "th": {
+        "value": "รูปวาด",
+        "romanization": "rup wat"
+      },
+      "tr": {
+        "value": "Çizim"
+      },
+      "uk": {
+        "value": "Малюнок",
+        "romanization": "Malyunok"
+      },
+      "ur": {
+        "value": "ڈرائنگ",
+        "romanization": "ḍrāing"
+      },
+      "uz": {
+        "value": "Rasm"
+      },
+      "vi": {
+        "value": "Bức vẽ"
+      },
+      "zh": {
+        "value": "素描",
+        "romanization": "sùmiáo"
+      }
+    },
+    "photography": {
+      "with_image": true,
+      "ar": {
+        "value": "تصوير",
+        "romanization": "taswir"
+      },
+      "az": {
+        "value": "Fotoqrafiya"
+      },
+      "be": {
+        "value": "Фатаграфія"
+      },
+      "bg": {
+        "value": "Фотография",
+        "romanization": "Fotografiya"
+      },
+      "bn": {
+        "value": "ফটোগ্রাফি",
+        "romanization": "phoṭographi"
+      },
+      "ca": {
+        "value": "Fotografia",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Fotografie"
+      },
+      "da": {
+        "value": "Fotografi",
+        "article": "et"
+      },
+      "de": {
+        "value": "Fotografie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φωτογραφία",
+        "article": "η",
+        "romanization": "Fotografia"
+      },
+      "en": {
+        "value": "Photography"
+      },
+      "es": {
+        "value": "Fotografía",
+        "article": "la"
+      },
+      "fa": {
+        "value": "عکاسی",
+        "romanization": "akkasi"
+      },
+      "fi": {
+        "value": "Valokuvaus"
+      },
+      "fil": {
+        "value": "Potograpiya"
+      },
+      "fr": {
+        "value": "Photographie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Grianghrafadóireacht"
+      },
+      "ha": {
+        "value": "Ɗaukar hoto"
+      },
+      "he": {
+        "value": "צילום",
+        "romanization": "tsilum"
+      },
+      "hi": {
+        "value": "फ़ोटोग्राफ़ी",
+        "romanization": "foṭogrāfī"
+      },
+      "hu": {
+        "value": "Fényképezés"
+      },
+      "hr": {
+        "value": "Fotografija"
+      },
+      "id": {
+        "value": "Fotografi"
+      },
+      "is": {
+        "value": "Ljósmyndun"
+      },
+      "it": {
+        "value": "Fotografia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "写真",
+        "hiragana": "しゃしん",
+        "katakana": "シャシン",
+        "kanji": "写真",
+        "romanization": "shashin"
+      },
+      "ko": {
+        "value": "사진",
+        "romanization": "sajin"
+      },
+      "lt": {
+        "value": "Fotografija"
+      },
+      "lv": {
+        "value": "Fotogrāfija"
+      },
+      "mn": {
+        "value": "Гэрэл зураг",
+        "romanization": "Gerel zurag"
+      },
+      "ms": {
+        "value": "Fotografi"
+      },
+      "nb": {
+        "value": "Fotografering"
+      },
+      "nl": {
+        "value": "Fotografie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Fotografia"
+      },
+      "pt-BR": {
+        "value": "Fotografia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Fotografia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Fotografie"
+      },
+      "ru": {
+        "value": "Фотография",
+        "romanization": "Fotografiya"
+      },
+      "sk": {
+        "value": "Fotografia"
+      },
+      "sl": {
+        "value": "Fotografija"
+      },
+      "sq": {
+        "value": "Fotografi"
+      },
+      "sv": {
+        "value": "Fotografi"
+      },
+      "sw": {
+        "value": "Upigaji picha"
+      },
+      "th": {
+        "value": "การถ่ายภาพ",
+        "romanization": "kan thai phap"
+      },
+      "tr": {
+        "value": "Fotoğrafçılık"
+      },
+      "uk": {
+        "value": "Фотографія",
+        "romanization": "Fotohrafiya"
+      },
+      "ur": {
+        "value": "فوٹوگرافی",
+        "romanization": "foṭogrāfī"
+      },
+      "uz": {
+        "value": "Fotografiya"
+      },
+      "vi": {
+        "value": "Nhiếp ảnh"
+      },
+      "zh": {
+        "value": "摄影",
+        "romanization": "shèyǐng"
+      }
+    },
+    "sculpture": {
+      "with_image": true,
+      "ar": {
+        "value": "نحت",
+        "romanization": "naht"
+      },
+      "az": {
+        "value": "Heykəl"
+      },
+      "be": {
+        "value": "Скульптура"
+      },
+      "bg": {
+        "value": "Скулптура",
+        "romanization": "Skulptura"
+      },
+      "bn": {
+        "value": "ভাস্কর্য",
+        "romanization": "bhaskorjo"
+      },
+      "ca": {
+        "value": "Escultura",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Socha"
+      },
+      "da": {
+        "value": "Skulptur",
+        "article": "en"
+      },
+      "de": {
+        "value": "Skulptur",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γλυπτό",
+        "article": "το",
+        "romanization": "Glypto"
+      },
+      "en": {
+        "value": "Sculpture"
+      },
+      "es": {
+        "value": "Escultura",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مجسمه",
+        "romanization": "mojassameh"
+      },
+      "fi": {
+        "value": "Veistos"
+      },
+      "fil": {
+        "value": "Eskultura"
+      },
+      "fr": {
+        "value": "Sculpture",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Dealbhóireacht"
+      },
+      "ha": {
+        "value": "Sassaƙa"
+      },
+      "he": {
+        "value": "פסל",
+        "romanization": "pesel"
+      },
+      "hi": {
+        "value": "मूर्ति",
+        "romanization": "mūrti"
+      },
+      "hu": {
+        "value": "Szobor"
+      },
+      "hr": {
+        "value": "Skulptura"
+      },
+      "id": {
+        "value": "Patung"
+      },
+      "is": {
+        "value": "Höggmynd"
+      },
+      "it": {
+        "value": "Scultura",
+        "article": "la"
+      },
+      "ja": {
+        "value": "彫刻",
+        "hiragana": "ちょうこく",
+        "katakana": "チョウコク",
+        "kanji": "彫刻",
+        "romanization": "chōkoku"
+      },
+      "ko": {
+        "value": "조각",
+        "romanization": "jogak"
+      },
+      "lt": {
+        "value": "Skulptūra"
+      },
+      "lv": {
+        "value": "Skulptūra"
+      },
+      "mn": {
+        "value": "Баримал",
+        "romanization": "Barimal"
+      },
+      "ms": {
+        "value": "Arca"
+      },
+      "nb": {
+        "value": "Skulptur",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Beeldhouwwerk",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Rzeźba"
+      },
+      "pt-BR": {
+        "value": "Escultura",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Escultura",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sculptură"
+      },
+      "ru": {
+        "value": "Скульптура",
+        "romanization": "Skulptura"
+      },
+      "sk": {
+        "value": "Socha"
+      },
+      "sl": {
+        "value": "Skulptura"
+      },
+      "sq": {
+        "value": "Skulpturë"
+      },
+      "sv": {
+        "value": "Skulptur",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sanamu"
+      },
+      "th": {
+        "value": "ประติมากรรม",
+        "romanization": "pratimakam"
+      },
+      "tr": {
+        "value": "Heykel"
+      },
+      "uk": {
+        "value": "Скульптура",
+        "romanization": "Skulptura"
+      },
+      "ur": {
+        "value": "مجسمہ",
+        "romanization": "mujassima"
+      },
+      "uz": {
+        "value": "Haykal"
+      },
+      "vi": {
+        "value": "Điêu khắc"
+      },
+      "zh": {
+        "value": "雕塑",
+        "romanization": "diāosù"
+      }
+    },
+    "sketch": {
+      "ar": {
+        "value": "رسم كروكي",
+        "romanization": "rasm kuruki"
+      },
+      "az": {
+        "value": "Eskiz"
+      },
+      "be": {
+        "value": "Замалёўка"
+      },
+      "bg": {
+        "value": "Скица",
+        "romanization": "Skitsa"
+      },
+      "bn": {
+        "value": "স্কেচ",
+        "romanization": "skech"
+      },
+      "ca": {
+        "value": "Esbós",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Náčrt"
+      },
+      "da": {
+        "value": "Skitse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Skizze",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σκίτσο",
+        "article": "το",
+        "romanization": "Skitso"
+      },
+      "en": {
+        "value": "Sketch"
+      },
+      "es": {
+        "value": "Boceto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "طرح اولیه",
+        "romanization": "tarh-e avvaliyeh"
+      },
+      "fi": {
+        "value": "Luonnos"
+      },
+      "fil": {
+        "value": "Eskis"
+      },
+      "fr": {
+        "value": "Esquisse",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Sceitse"
+      },
+      "ha": {
+        "value": "Zanen farko"
+      },
+      "he": {
+        "value": "סקיצה",
+        "romanization": "skitsa"
+      },
+      "hi": {
+        "value": "रेखाचित्र",
+        "romanization": "rekhāchitra"
+      },
+      "hu": {
+        "value": "Vázlat"
+      },
+      "hr": {
+        "value": "Skica"
+      },
+      "id": {
+        "value": "Sketsa"
+      },
+      "is": {
+        "value": "Skissa"
+      },
+      "it": {
+        "value": "Schizzo",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "スケッチ",
+        "hiragana": "すけっち",
+        "katakana": "スケッチ",
+        "romanization": "suketchi"
+      },
+      "ko": {
+        "value": "스케치",
+        "romanization": "seukechi"
+      },
+      "lt": {
+        "value": "Eskizas"
+      },
+      "lv": {
+        "value": "Skice"
+      },
+      "mn": {
+        "value": "Ноорог",
+        "romanization": "Noorog"
+      },
+      "ms": {
+        "value": "Sketsa"
+      },
+      "nb": {
+        "value": "Skisse",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Schets",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Szkic"
+      },
+      "pt-BR": {
+        "value": "Esboço",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Esboço",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Schiță"
+      },
+      "ru": {
+        "value": "Набросок",
+        "romanization": "Nabrosok"
+      },
+      "sk": {
+        "value": "Skica"
+      },
+      "sl": {
+        "value": "Skica"
+      },
+      "sq": {
+        "value": "Skicë"
+      },
+      "sv": {
+        "value": "Skiss",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Rasimu ya mchoro"
+      },
+      "th": {
+        "value": "ภาพร่าง",
+        "romanization": "phap rang"
+      },
+      "tr": {
+        "value": "Eskiz"
+      },
+      "uk": {
+        "value": "Ескіз",
+        "romanization": "Eskiz"
+      },
+      "ur": {
+        "value": "اسکیچ",
+        "romanization": "iskech"
+      },
+      "uz": {
+        "value": "Eskiz"
+      },
+      "vi": {
+        "value": "Phác họa"
+      },
+      "zh": {
+        "value": "草图",
+        "romanization": "cǎotú"
+      }
+    },
+    "camera": {
+      "ar": {
+        "value": "كاميرا",
+        "romanization": "kamira"
+      },
+      "az": {
+        "value": "Kamera"
+      },
+      "be": {
+        "value": "Фатаапарат"
+      },
+      "bg": {
+        "value": "Фотоапарат",
+        "romanization": "Fotoaparat"
+      },
+      "bn": {
+        "value": "ক্যামেরা",
+        "romanization": "kamera"
+      },
+      "ca": {
+        "value": "Càmera",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Profesionální fotoaparát"
+      },
+      "da": {
+        "value": "Professionelt kamera",
+        "article": "et"
+      },
+      "de": {
+        "value": "Profikamera",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φωτογραφική μηχανή",
+        "article": "η",
+        "romanization": "Fotografiki michani"
+      },
+      "en": {
+        "value": "Professional camera"
+      },
+      "es": {
+        "value": "Cámara",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دوربین",
+        "romanization": "durbin"
+      },
+      "fi": {
+        "value": "Järjestelmäkamera"
+      },
+      "fil": {
+        "value": "Kamera"
+      },
+      "fr": {
+        "value": "Appareil photo professionnel",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ceamara"
+      },
+      "ha": {
+        "value": "Kamara"
+      },
+      "he": {
+        "value": "מצלמה",
+        "romanization": "matslema"
+      },
+      "hi": {
+        "value": "कैमरा",
+        "romanization": "kaimrā"
+      },
+      "hu": {
+        "value": "Profi fényképezőgép"
+      },
+      "hr": {
+        "value": "Profesionalni fotoaparat"
+      },
+      "id": {
+        "value": "Kamera"
+      },
+      "is": {
+        "value": "Atvinnumyndavél"
+      },
+      "it": {
+        "value": "Macchina fotografica",
+        "article": "la"
+      },
+      "ja": {
+        "value": "カメラ",
+        "hiragana": "かめら",
+        "katakana": "カメラ",
+        "romanization": "kamera"
+      },
+      "ko": {
+        "value": "카메라",
+        "romanization": "kamera"
+      },
+      "lt": {
+        "value": "Profesionalus fotoaparatas"
+      },
+      "lv": {
+        "value": "Profesionāls fotoaparāts"
+      },
+      "mn": {
+        "value": "Мэргэжлийн камер",
+        "romanization": "Mergejliyn kamer"
+      },
+      "ms": {
+        "value": "Kamera"
+      },
+      "nb": {
+        "value": "Systemkamera",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Professionele camera",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Aparat"
+      },
+      "pt-BR": {
+        "value": "Câmera profissional",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Câmara",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Aparat foto profesional"
+      },
+      "ru": {
+        "value": "Фотоаппарат",
+        "romanization": "Fotoapparat"
+      },
+      "sk": {
+        "value": "Profesionálny fotoaparát"
+      },
+      "sl": {
+        "value": "Profesionalni fotoaparat"
+      },
+      "sq": {
+        "value": "Aparat fotografik profesional"
+      },
+      "sv": {
+        "value": "Systemkamera",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kamera"
+      },
+      "th": {
+        "value": "กล้อง",
+        "romanization": "klong"
+      },
+      "tr": {
+        "value": "Profesyonel fotoğraf makinesi"
+      },
+      "uk": {
+        "value": "Фотоапарат",
+        "romanization": "Fotoaparat"
+      },
+      "ur": {
+        "value": "کیمرہ",
+        "romanization": "kaimrā"
+      },
+      "uz": {
+        "value": "Kamera"
+      },
+      "vi": {
+        "value": "Máy ảnh"
+      },
+      "zh": {
+        "value": "相机",
+        "romanization": "xiàngjī"
+      }
+    },
+    "stage": {
+      "with_image": true,
+      "ar": {
+        "value": "خشبة المسرح",
+        "romanization": "khashabat al-masrah"
+      },
+      "az": {
+        "value": "Səhnə"
+      },
+      "be": {
+        "value": "Сцэна"
+      },
+      "bg": {
+        "value": "Сцена",
+        "romanization": "Stsena"
+      },
+      "bn": {
+        "value": "মঞ্চ",
+        "romanization": "moncho"
+      },
+      "ca": {
+        "value": "Escenari",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Jeviště"
+      },
+      "da": {
+        "value": "Scene",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bühne",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σκηνή",
+        "article": "η",
+        "romanization": "Skini"
+      },
+      "en": {
+        "value": "Stage"
+      },
+      "es": {
+        "value": "Escenario",
+        "article": "el"
+      },
+      "fa": {
+        "value": "صحنه",
+        "romanization": "sahneh"
+      },
+      "fi": {
+        "value": "Näyttämö"
+      },
+      "fil": {
+        "value": "Entablado"
+      },
+      "fr": {
+        "value": "Scène",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Stáitse"
+      },
+      "ha": {
+        "value": "Dandali"
+      },
+      "he": {
+        "value": "במה",
+        "romanization": "bama"
+      },
+      "hi": {
+        "value": "मंच",
+        "romanization": "manch"
+      },
+      "hu": {
+        "value": "Színpad"
+      },
+      "hr": {
+        "value": "Pozornica"
+      },
+      "id": {
+        "value": "Panggung"
+      },
+      "is": {
+        "value": "Svið"
+      },
+      "it": {
+        "value": "Palco",
+        "article": "il"
+      },
+      "ja": {
+        "value": "舞台",
+        "hiragana": "ぶたい",
+        "katakana": "ブタイ",
+        "kanji": "舞台",
+        "romanization": "butai"
+      },
+      "ko": {
+        "value": "무대",
+        "romanization": "mudae"
+      },
+      "lt": {
+        "value": "Scena"
+      },
+      "lv": {
+        "value": "Skatuve"
+      },
+      "mn": {
+        "value": "Тайз",
+        "romanization": "Tayz"
+      },
+      "ms": {
+        "value": "Pentas"
+      },
+      "nb": {
+        "value": "Scene",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Podium",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Scena"
+      },
+      "pt-BR": {
+        "value": "Palco",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Palco",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Scenă"
+      },
+      "ru": {
+        "value": "Сцена",
+        "romanization": "Stsena"
+      },
+      "sk": {
+        "value": "Javisko"
+      },
+      "sl": {
+        "value": "Oder"
+      },
+      "sq": {
+        "value": "Skenë"
+      },
+      "sv": {
+        "value": "Scen",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jukwaa"
+      },
+      "th": {
+        "value": "เวที",
+        "romanization": "wethi"
+      },
+      "tr": {
+        "value": "Sahne"
+      },
+      "uk": {
+        "value": "Сцена",
+        "romanization": "Stsena"
+      },
+      "ur": {
+        "value": "اسٹیج",
+        "romanization": "isṭej"
+      },
+      "uz": {
+        "value": "Sahna"
+      },
+      "vi": {
+        "value": "Sân khấu"
+      },
+      "zh": {
+        "value": "舞台",
+        "romanization": "wǔtái"
+      }
+    },
+    "theater_play": {
+      "ar": {
+        "value": "مسرحية",
+        "romanization": "masrahiyya"
+      },
+      "az": {
+        "value": "Teatr tamaşası"
+      },
+      "be": {
+        "value": "Тэатральная пастаноўка"
+      },
+      "bg": {
+        "value": "Театрална постановка",
+        "romanization": "Teatralna postanovka"
+      },
+      "bn": {
+        "value": "মঞ্চনাটক",
+        "romanization": "monchonaṭok"
+      },
+      "ca": {
+        "value": "Obra de teatre",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Divadelní hra"
+      },
+      "da": {
+        "value": "Teaterstykke",
+        "article": "et"
+      },
+      "de": {
+        "value": "Theaterstück",
+        "article": "das"
+      },
+      "el": {
+        "value": "Θεατρική παράσταση",
+        "article": "η",
+        "romanization": "Theatriki parastasi"
+      },
+      "en": {
+        "value": "Theater play"
+      },
+      "es": {
+        "value": "Obra de teatro",
+        "article": "la"
+      },
+      "fa": {
+        "value": "نمایش تئاتر",
+        "romanization": "namayesh-e te'atr"
+      },
+      "fi": {
+        "value": "Näytelmä"
+      },
+      "fil": {
+        "value": "Dula"
+      },
+      "fr": {
+        "value": "Pièce de théâtre",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Dráma amharclainne"
+      },
+      "ha": {
+        "value": "Wasan kwaikwayo"
+      },
+      "he": {
+        "value": "מחזה",
+        "romanization": "makhaze"
+      },
+      "hi": {
+        "value": "नाटक",
+        "romanization": "nāṭak"
+      },
+      "hu": {
+        "value": "Színdarab"
+      },
+      "hr": {
+        "value": "Kazališna predstava"
+      },
+      "id": {
+        "value": "Pertunjukan teater"
+      },
+      "is": {
+        "value": "Leikrit"
+      },
+      "it": {
+        "value": "Spettacolo teatrale",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "演劇",
+        "hiragana": "えんげき",
+        "katakana": "エンゲキ",
+        "kanji": "演劇",
+        "romanization": "engeki"
+      },
+      "ko": {
+        "value": "연극",
+        "romanization": "yeongeuk"
+      },
+      "lt": {
+        "value": "Teatro spektaklis"
+      },
+      "lv": {
+        "value": "Teātra izrāde"
+      },
+      "mn": {
+        "value": "Театрын жүжиг",
+        "romanization": "Teatryn jüjig"
+      },
+      "ms": {
+        "value": "Pementasan teater"
+      },
+      "nb": {
+        "value": "Teaterstykke",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Toneelstuk",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Sztuka teatralna"
+      },
+      "pt-BR": {
+        "value": "Peça de teatro",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Peça de teatro",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Piesă de teatru"
+      },
+      "ru": {
+        "value": "Пьеса",
+        "romanization": "Pyesa"
+      },
+      "sk": {
+        "value": "Divadelná hra"
+      },
+      "sl": {
+        "value": "Gledališka predstava"
+      },
+      "sq": {
+        "value": "Shfaqje teatrale"
+      },
+      "sv": {
+        "value": "Teaterpjäs",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tamthilia"
+      },
+      "th": {
+        "value": "ละครเวที",
+        "romanization": "lakhon wethi"
+      },
+      "tr": {
+        "value": "Tiyatro oyunu"
+      },
+      "uk": {
+        "value": "П’єса",
+        "romanization": "Pyesa"
+      },
+      "ur": {
+        "value": "تھیٹر کا کھیل",
+        "romanization": "theṭar kā khel"
+      },
+      "uz": {
+        "value": "Teatr spektakli"
+      },
+      "vi": {
+        "value": "Vở kịch"
+      },
+      "zh": {
+        "value": "话剧",
+        "romanization": "huàjù"
+      }
+    },
+    "audience": {
+      "ar": {
+        "value": "جمهور",
+        "romanization": "jumhur"
+      },
+      "az": {
+        "value": "Tamaşaçı"
+      },
+      "be": {
+        "value": "Аўдыторыя"
+      },
+      "bg": {
+        "value": "Публика",
+        "romanization": "Publika"
+      },
+      "bn": {
+        "value": "দর্শক",
+        "romanization": "dorshok"
+      },
+      "ca": {
+        "value": "Públic",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Publikum"
+      },
+      "da": {
+        "value": "Publikum",
+        "article": "et"
+      },
+      "de": {
+        "value": "Publikum",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κοινό",
+        "article": "το",
+        "romanization": "Koino"
+      },
+      "en": {
+        "value": "Audience"
+      },
+      "es": {
+        "value": "Público",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تماشاگران",
+        "romanization": "tamashagaran"
+      },
+      "fi": {
+        "value": "Yleisö"
+      },
+      "fil": {
+        "value": "Manonood"
+      },
+      "fr": {
+        "value": "Public",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Lucht féachana"
+      },
+      "ha": {
+        "value": "Masu sauraro"
+      },
+      "he": {
+        "value": "קהל",
+        "romanization": "kahal"
+      },
+      "hi": {
+        "value": "दर्शक",
+        "romanization": "darshak"
+      },
+      "hu": {
+        "value": "Közönség"
+      },
+      "hr": {
+        "value": "Publika"
+      },
+      "id": {
+        "value": "Penonton"
+      },
+      "is": {
+        "value": "Áhorfendur"
+      },
+      "it": {
+        "value": "Pubblico",
+        "article": "il"
+      },
+      "ja": {
+        "value": "観客",
+        "hiragana": "かんきゃく",
+        "katakana": "カンキャク",
+        "kanji": "観客",
+        "romanization": "kankyaku"
+      },
+      "ko": {
+        "value": "관객",
+        "romanization": "gwangaek"
+      },
+      "lt": {
+        "value": "Publika"
+      },
+      "lv": {
+        "value": "Publika"
+      },
+      "mn": {
+        "value": "Үзэгчид",
+        "romanization": "Üzegchid"
+      },
+      "ms": {
+        "value": "Khalayak"
+      },
+      "nb": {
+        "value": "Publikum",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Publiek",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Publiczność"
+      },
+      "pt-BR": {
+        "value": "Plateia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Plateia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Public"
+      },
+      "ru": {
+        "value": "Публика",
+        "romanization": "Publika"
+      },
+      "sk": {
+        "value": "Publikum"
+      },
+      "sl": {
+        "value": "Občinstvo"
+      },
+      "sq": {
+        "value": "Publik"
+      },
+      "sv": {
+        "value": "Publik",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Hadhira"
+      },
+      "th": {
+        "value": "ผู้ชม",
+        "romanization": "phuchom"
+      },
+      "tr": {
+        "value": "Seyirci"
+      },
+      "uk": {
+        "value": "Публіка",
+        "romanization": "Publika"
+      },
+      "ur": {
+        "value": "سامعین",
+        "romanization": "sāmi'īn"
+      },
+      "uz": {
+        "value": "Tomoshabinlar"
+      },
+      "vi": {
+        "value": "Khán giả"
+      },
+      "zh": {
+        "value": "观众",
+        "romanization": "guānzhòng"
+      }
+    },
+    "applause": {
+      "with_image": true,
+      "ar": {
+        "value": "تصفيق",
+        "romanization": "tasfiq"
+      },
+      "az": {
+        "value": "Alqışlar"
+      },
+      "be": {
+        "value": "Апладысменты"
+      },
+      "bg": {
+        "value": "Аплодисменти",
+        "romanization": "Aplodismenti"
+      },
+      "bn": {
+        "value": "করতালি",
+        "romanization": "kortali"
+      },
+      "ca": {
+        "value": "Aplaudiments",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Potlesk"
+      },
+      "da": {
+        "value": "Bifald"
+      },
+      "de": {
+        "value": "Applaus",
+        "article": "der"
+      },
+      "el": {
+        "value": "Χειροκρότημα",
+        "article": "το",
+        "romanization": "Cheirokrotima"
+      },
+      "en": {
+        "value": "Applause"
+      },
+      "es": {
+        "value": "Aplausos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "تشویق",
+        "romanization": "tashvigh"
+      },
+      "fi": {
+        "value": "Aplodit"
+      },
+      "fil": {
+        "value": "Palakpakan"
+      },
+      "fr": {
+        "value": "Applaudissements",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Bualadh bos"
+      },
+      "ha": {
+        "value": "Tafi"
+      },
+      "he": {
+        "value": "מחיאות כפיים",
+        "romanization": "mekhi'ot kapayim"
+      },
+      "hi": {
+        "value": "तालियाँ",
+        "romanization": "tāliyān"
+      },
+      "hu": {
+        "value": "Taps"
+      },
+      "hr": {
+        "value": "Pljesak"
+      },
+      "id": {
+        "value": "Tepuk tangan"
+      },
+      "is": {
+        "value": "Lófaklapp"
+      },
+      "it": {
+        "value": "Applauso",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "拍手",
+        "hiragana": "はくしゅ",
+        "katakana": "ハクシュ",
+        "kanji": "拍手",
+        "romanization": "hakushu"
+      },
+      "ko": {
+        "value": "박수",
+        "romanization": "baksu"
+      },
+      "lt": {
+        "value": "Plojimai"
+      },
+      "lv": {
+        "value": "Aplausi"
+      },
+      "mn": {
+        "value": "Алга ташилт",
+        "romanization": "Alga tashilt"
+      },
+      "ms": {
+        "value": "Tepukan"
+      },
+      "nb": {
+        "value": "Bifall"
+      },
+      "nl": {
+        "value": "Applaus",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Oklaski"
+      },
+      "pt-BR": {
+        "value": "Aplausos",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Aplausos",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Aplauze"
+      },
+      "ru": {
+        "value": "Аплодисменты",
+        "romanization": "Aplodismenty"
+      },
+      "sk": {
+        "value": "Potlesk"
+      },
+      "sl": {
+        "value": "Aplavz"
+      },
+      "sq": {
+        "value": "Duartrokitje"
+      },
+      "sv": {
+        "value": "Applåd",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Makofi"
+      },
+      "th": {
+        "value": "ปรบมือ",
+        "romanization": "prop mue"
+      },
+      "tr": {
+        "value": "Alkış"
+      },
+      "uk": {
+        "value": "Оплески",
+        "romanization": "Oplesky"
+      },
+      "ur": {
+        "value": "تالیاں",
+        "romanization": "tāliyān"
+      },
+      "uz": {
+        "value": "Olqish"
+      },
+      "vi": {
+        "value": "Vỗ tay"
+      },
+      "zh": {
+        "value": "掌声",
+        "romanization": "zhǎngshēng"
+      }
+    },
+    "cast": {
+      "ar": {
+        "value": "طاقم الفيلم",
+        "romanization": "taqim al-film"
+      },
+      "az": {
+        "value": "Aktyor heyəti"
+      },
+      "be": {
+        "value": "Акцёрскі склад"
+      },
+      "bg": {
+        "value": "Актьорски състав",
+        "romanization": "Aktyorski sastav"
+      },
+      "bn": {
+        "value": "কাস্ট",
+        "romanization": "kasṭ"
+      },
+      "ca": {
+        "value": "Repartiment",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Obsazení"
+      },
+      "da": {
+        "value": "Medvirkende"
+      },
+      "de": {
+        "value": "Besetzung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Καστ",
+        "article": "το",
+        "romanization": "Kast"
+      },
+      "en": {
+        "value": "Cast"
+      },
+      "es": {
+        "value": "Reparto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بازیگران",
+        "romanization": "bazigaran"
+      },
+      "fi": {
+        "value": "Näyttelijät"
+      },
+      "fil": {
+        "value": "Cast"
+      },
+      "fr": {
+        "value": "Distribution",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cliar"
+      },
+      "ha": {
+        "value": "’Yan wasa"
+      },
+      "he": {
+        "value": "צוות שחקנים",
+        "romanization": "tsevet sakhkanim"
+      },
+      "hi": {
+        "value": "पात्रवर्ग",
+        "romanization": "pātravarg"
+      },
+      "hu": {
+        "value": "Szereplőgárda"
+      },
+      "hr": {
+        "value": "Glumačka postava"
+      },
+      "id": {
+        "value": "Pemeran"
+      },
+      "is": {
+        "value": "Leikarar"
+      },
+      "it": {
+        "value": "Cast",
+        "article": "il"
+      },
+      "ja": {
+        "value": "キャスト",
+        "hiragana": "きゃすと",
+        "katakana": "キャスト",
+        "romanization": "kyasuto"
+      },
+      "ko": {
+        "value": "캐스트",
+        "romanization": "kaeseuteu"
+      },
+      "lt": {
+        "value": "Aktorių sudėtis"
+      },
+      "lv": {
+        "value": "Aktieru sastāvs"
+      },
+      "mn": {
+        "value": "Жүжигчид",
+        "romanization": "Jüjigchid"
+      },
+      "ms": {
+        "value": "Pelakon"
+      },
+      "nb": {
+        "value": "Rollebesetning",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Cast",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Obsada"
+      },
+      "pt-BR": {
+        "value": "Elenco",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Elenco",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Distribuție"
+      },
+      "ru": {
+        "value": "Актёрский состав",
+        "romanization": "Aktërskiy sostav"
+      },
+      "sk": {
+        "value": "Obsadenie"
+      },
+      "sl": {
+        "value": "Igralska zasedba"
+      },
+      "sq": {
+        "value": "Grup aktorësh"
+      },
+      "sv": {
+        "value": "Rollbesättning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Waigizaji"
+      },
+      "th": {
+        "value": "คณะนักแสดง",
+        "romanization": "khana nak sadaeng"
+      },
+      "tr": {
+        "value": "Oyuncu kadrosu"
+      },
+      "uk": {
+        "value": "Акторський склад",
+        "romanization": "Aktorskyy sklad"
+      },
+      "ur": {
+        "value": "کاسٹ",
+        "romanization": "kāsṭ"
+      },
+      "uz": {
+        "value": "Aktyorlar tarkibi"
+      },
+      "vi": {
+        "value": "Dàn diễn viên"
+      },
+      "zh": {
+        "value": "演员阵容",
+        "romanization": "yǎnyuán zhènróng"
+      }
+    },
+    "circus": {
+      "with_image": true,
+      "ar": {
+        "value": "سيرك",
+        "romanization": "sirk"
+      },
+      "az": {
+        "value": "Sirk"
+      },
+      "be": {
+        "value": "Цырк"
+      },
+      "bg": {
+        "value": "Цирк",
+        "romanization": "Tsirk"
+      },
+      "bn": {
+        "value": "সার্কাস",
+        "romanization": "sarkas"
+      },
+      "ca": {
+        "value": "Circ",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Cirkus"
+      },
+      "da": {
+        "value": "Cirkus",
+        "article": "et"
+      },
+      "de": {
+        "value": "Zirkus",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τσίρκο",
+        "article": "το",
+        "romanization": "Tsirko"
+      },
+      "en": {
+        "value": "Circus"
+      },
+      "es": {
+        "value": "Circo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سیرک",
+        "romanization": "sirk"
+      },
+      "fi": {
+        "value": "Sirkus"
+      },
+      "fil": {
+        "value": "Sirko"
+      },
+      "fr": {
+        "value": "Cirque",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Sorcas"
+      },
+      "ha": {
+        "value": "Cirko"
+      },
+      "he": {
+        "value": "קרקס",
+        "romanization": "kirkas"
+      },
+      "hi": {
+        "value": "सर्कस",
+        "romanization": "sarkas"
+      },
+      "hu": {
+        "value": "Cirkusz"
+      },
+      "hr": {
+        "value": "Cirkus"
+      },
+      "id": {
+        "value": "Sirkus"
+      },
+      "is": {
+        "value": "Sirkus"
+      },
+      "it": {
+        "value": "Circo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "サーカス",
+        "hiragana": "さーかす",
+        "katakana": "サーカス",
+        "romanization": "sākasu"
+      },
+      "ko": {
+        "value": "서커스",
+        "romanization": "seokeoseu"
+      },
+      "lt": {
+        "value": "Cirkas"
+      },
+      "lv": {
+        "value": "Cirks"
+      },
+      "mn": {
+        "value": "Цирк",
+        "romanization": "Tsirk"
+      },
+      "ms": {
+        "value": "Sarkas"
+      },
+      "nb": {
+        "value": "Sirkus",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Circus",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Cyrk"
+      },
+      "pt-BR": {
+        "value": "Circo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Circo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Circ"
+      },
+      "ru": {
+        "value": "Цирк",
+        "romanization": "Tsirk"
+      },
+      "sk": {
+        "value": "Cirkus"
+      },
+      "sl": {
+        "value": "Cirkus"
+      },
+      "sq": {
+        "value": "Cirk"
+      },
+      "sv": {
+        "value": "Cirkus",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sarakasi"
+      },
+      "th": {
+        "value": "ละครสัตว์",
+        "romanization": "lakhon sat"
+      },
+      "tr": {
+        "value": "Sirk"
+      },
+      "uk": {
+        "value": "Цирк",
+        "romanization": "Tsyrk"
+      },
+      "ur": {
+        "value": "سرکس",
+        "romanization": "sarkas"
+      },
+      "uz": {
+        "value": "Sirk"
+      },
+      "vi": {
+        "value": "Xiếc"
+      },
+      "zh": {
+        "value": "马戏团",
+        "romanization": "mǎxìtuán"
+      }
+    },
+    "easel": {
+      "with_image": true,
+      "ar": {
+        "value": "حامل لوحات",
+        "romanization": "hamil lawhat"
+      },
+      "az": {
+        "value": "Molbert"
+      },
+      "be": {
+        "value": "Мальберт"
+      },
+      "bg": {
+        "value": "Статив",
+        "romanization": "Stativ"
+      },
+      "bn": {
+        "value": "ইজেল",
+        "romanization": "ijel"
+      },
+      "ca": {
+        "value": "Cavallet",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Malířský stojan"
+      },
+      "da": {
+        "value": "Staffeli",
+        "article": "et"
+      },
+      "de": {
+        "value": "Staffelei",
+        "article": "die"
+      },
+      "el": {
+        "value": "Καβαλέτο",
+        "article": "το",
+        "romanization": "Kavaleto"
+      },
+      "en": {
+        "value": "Easel"
+      },
+      "es": {
+        "value": "Caballete",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سه‌پایه",
+        "romanization": "se-payeh"
+      },
+      "fi": {
+        "value": "Maalausteline"
+      },
+      "fil": {
+        "value": "Easel"
+      },
+      "fr": {
+        "value": "Chevalet",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tacas"
+      },
+      "ha": {
+        "value": "Sandar zane"
+      },
+      "he": {
+        "value": "כן ציור",
+        "romanization": "kan tsiyur"
+      },
+      "hi": {
+        "value": "चित्रफलक",
+        "romanization": "chitraphalak"
+      },
+      "hu": {
+        "value": "Festőállvány"
+      },
+      "hr": {
+        "value": "Štafelaj"
+      },
+      "id": {
+        "value": "Kuda-kuda lukis"
+      },
+      "is": {
+        "value": "Trönur"
+      },
+      "it": {
+        "value": "Cavalletto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "イーゼル",
+        "hiragana": "いーぜる",
+        "katakana": "イーゼル",
+        "romanization": "īzeru"
+      },
+      "ko": {
+        "value": "이젤",
+        "romanization": "ijel"
+      },
+      "lt": {
+        "value": "Molbertas"
+      },
+      "lv": {
+        "value": "Molberts"
+      },
+      "mn": {
+        "value": "Зургийн тавиур",
+        "romanization": "Zurgiyn taviur"
+      },
+      "ms": {
+        "value": "Kekuda"
+      },
+      "nb": {
+        "value": "Staffeli",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Schildersezel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sztaluga"
+      },
+      "pt-BR": {
+        "value": "Cavalete",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cavalete",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Șevalet"
+      },
+      "ru": {
+        "value": "Мольберт",
+        "romanization": "Molbert"
+      },
+      "sk": {
+        "value": "Stojan na maľbu"
+      },
+      "sl": {
+        "value": "Slikarsko stojalo"
+      },
+      "sq": {
+        "value": "Kavalet"
+      },
+      "sv": {
+        "value": "Staffli",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Eseli"
+      },
+      "th": {
+        "value": "ขาตั้งภาพ",
+        "romanization": "kha tang phap"
+      },
+      "tr": {
+        "value": "Şövale"
+      },
+      "uk": {
+        "value": "Мольберт",
+        "romanization": "Molbert"
+      },
+      "ur": {
+        "value": "تختہ مصوری",
+        "romanization": "takhta-e-musawwarī"
+      },
+      "uz": {
+        "value": "Molbert"
+      },
+      "vi": {
+        "value": "Giá vẽ"
+      },
+      "zh": {
+        "value": "画架",
+        "romanization": "huàjià"
+      }
+    },
+    "lens": {
+      "with_image": true,
+      "ar": {
+        "value": "عدسة",
+        "romanization": "adasa"
+      },
+      "az": {
+        "value": "Linza"
+      },
+      "be": {
+        "value": "Аб’ектыў"
+      },
+      "bg": {
+        "value": "Обектив",
+        "romanization": "Obektiv"
+      },
+      "bn": {
+        "value": "লেন্স",
+        "romanization": "lens"
+      },
+      "ca": {
+        "value": "Objectiu",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Objektiv"
+      },
+      "da": {
+        "value": "Linse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Linse",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φακός",
+        "article": "ο",
+        "romanization": "Fakos"
+      },
+      "en": {
+        "value": "Lens"
+      },
+      "es": {
+        "value": "Objetivo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "لنز",
+        "romanization": "lenz"
+      },
+      "fi": {
+        "value": "Linssi"
+      },
+      "fil": {
+        "value": "Lente"
+      },
+      "fr": {
+        "value": "Objectif",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Lionsa"
+      },
+      "ha": {
+        "value": "Ruwan tabarau"
+      },
+      "he": {
+        "value": "עדשה",
+        "romanization": "adasha"
+      },
+      "hi": {
+        "value": "लेंस",
+        "romanization": "lens"
+      },
+      "hu": {
+        "value": "Lencse"
+      },
+      "hr": {
+        "value": "Leća"
+      },
+      "id": {
+        "value": "Lensa"
+      },
+      "is": {
+        "value": "Linsa"
+      },
+      "it": {
+        "value": "Obiettivo",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "レンズ",
+        "hiragana": "れんず",
+        "katakana": "レンズ",
+        "romanization": "renzu"
+      },
+      "ko": {
+        "value": "렌즈",
+        "romanization": "renjeu"
+      },
+      "lt": {
+        "value": "Objektyvas"
+      },
+      "lv": {
+        "value": "Objektīvs"
+      },
+      "mn": {
+        "value": "Линз",
+        "romanization": "Linz"
+      },
+      "ms": {
+        "value": "Kanta"
+      },
+      "nb": {
+        "value": "Linse",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Lens",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Obiektyw"
+      },
+      "pt-BR": {
+        "value": "Lente",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Lente",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Obiectiv"
+      },
+      "ru": {
+        "value": "Объектив",
+        "romanization": "Obyektiv"
+      },
+      "sk": {
+        "value": "Objektív"
+      },
+      "sl": {
+        "value": "Leča"
+      },
+      "sq": {
+        "value": "Objektiv"
+      },
+      "sv": {
+        "value": "Objektiv",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Lenzi"
+      },
+      "th": {
+        "value": "เลนส์",
+        "romanization": "len"
+      },
+      "tr": {
+        "value": "Mercek"
+      },
+      "uk": {
+        "value": "Об’єктив",
+        "romanization": "Obyektyv"
+      },
+      "ur": {
+        "value": "لینس",
+        "romanization": "lens"
+      },
+      "uz": {
+        "value": "Ob’ektiv"
+      },
+      "vi": {
+        "value": "Ống kính"
+      },
+      "zh": {
+        "value": "镜头",
+        "romanization": "jìngtóu"
+      }
+    },
+    "megaphone": {
+      "with_image": true,
+      "ar": {
+        "value": "مكبر الصوت",
+        "romanization": "mukabbir as-sawt"
+      },
+      "az": {
+        "value": "Meqafon"
+      },
+      "be": {
+        "value": "Мегафон"
+      },
+      "bg": {
+        "value": "Мегафон",
+        "romanization": "Megafon"
+      },
+      "bn": {
+        "value": "মেগাফোন",
+        "romanization": "megaphon"
+      },
+      "ca": {
+        "value": "Megàfon",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Megafon"
+      },
+      "da": {
+        "value": "Megafon",
+        "article": "en"
+      },
+      "de": {
+        "value": "Megafon",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τηλεβόας",
+        "article": "ο",
+        "romanization": "Tilevoas"
+      },
+      "en": {
+        "value": "Megaphone"
+      },
+      "es": {
+        "value": "Megáfono",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بلندگوی دستی",
+        "romanization": "bolandguy-e dasti"
+      },
+      "fi": {
+        "value": "Megafoni"
+      },
+      "fil": {
+        "value": "Megapono"
+      },
+      "fr": {
+        "value": "Mégaphone",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Meigeafón"
+      },
+      "ha": {
+        "value": "Megafon"
+      },
+      "he": {
+        "value": "מגפון",
+        "romanization": "megafon"
+      },
+      "hi": {
+        "value": "मेगाफ़ोन",
+        "romanization": "megāfon"
+      },
+      "hu": {
+        "value": "Megafon"
+      },
+      "hr": {
+        "value": "Megafon"
+      },
+      "id": {
+        "value": "Megafon"
+      },
+      "is": {
+        "value": "Gjallarhorn"
+      },
+      "it": {
+        "value": "Megafono",
+        "article": "il"
+      },
+      "ja": {
+        "value": "メガホン",
+        "hiragana": "めがほん",
+        "katakana": "メガホン",
+        "romanization": "megahon"
+      },
+      "ko": {
+        "value": "메가폰",
+        "romanization": "megapon"
+      },
+      "lt": {
+        "value": "Megafonas"
+      },
+      "lv": {
+        "value": "Megafons"
+      },
+      "mn": {
+        "value": "Мегафон",
+        "romanization": "Megafon"
+      },
+      "ms": {
+        "value": "Megafon"
+      },
+      "nb": {
+        "value": "Megafon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Megafoon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Megafon"
+      },
+      "pt-BR": {
+        "value": "Megafone",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Megafone",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Megafon"
+      },
+      "ru": {
+        "value": "Мегафон",
+        "romanization": "Megafon"
+      },
+      "sk": {
+        "value": "Megafón"
+      },
+      "sl": {
+        "value": "Megafon"
+      },
+      "sq": {
+        "value": "Megafon"
+      },
+      "sv": {
+        "value": "Megafon",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Megafoni"
+      },
+      "th": {
+        "value": "โทรโข่ง",
+        "romanization": "thorakhong"
+      },
+      "tr": {
+        "value": "Megafon"
+      },
+      "uk": {
+        "value": "Мегафон",
+        "romanization": "Mehafon"
+      },
+      "ur": {
+        "value": "میگافون",
+        "romanization": "megāfon"
+      },
+      "uz": {
+        "value": "Megafon"
+      },
+      "vi": {
+        "value": "Loa phóng thanh"
+      },
+      "zh": {
+        "value": "喊话器",
+        "romanization": "hǎnhuàqì"
+      }
+    },
+    "clapperboard": {
+      "with_image": true,
+      "ar": {
+        "value": "كلاكيت",
+        "romanization": "klakit"
+      },
+      "az": {
+        "value": "Klaket"
+      },
+      "be": {
+        "value": "Клапушка"
+      },
+      "bg": {
+        "value": "Клапа",
+        "romanization": "Klapa"
+      },
+      "bn": {
+        "value": "ক্ল্যাপারবোর্ড",
+        "romanization": "klaparborḍ"
+      },
+      "ca": {
+        "value": "Claqueta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Klapka"
+      },
+      "da": {
+        "value": "Klaptræ",
+        "article": "et"
+      },
+      "de": {
+        "value": "Filmklappe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κλακέτα",
+        "article": "η",
+        "romanization": "Klaketa"
+      },
+      "en": {
+        "value": "Clapperboard"
+      },
+      "es": {
+        "value": "Claqueta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کلاکت",
+        "romanization": "kelaket"
+      },
+      "fi": {
+        "value": "Klaffi"
+      },
+      "fil": {
+        "value": "Klaket"
+      },
+      "fr": {
+        "value": "Clap",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Clabaire"
+      },
+      "ha": {
+        "value": "Allon daukar hoto"
+      },
+      "he": {
+        "value": "לוח צילום",
+        "romanization": "luakh tsilum"
+      },
+      "hi": {
+        "value": "क्लैपरबोर्ड",
+        "romanization": "klaiparborḍ"
+      },
+      "hu": {
+        "value": "Csapó"
+      },
+      "hr": {
+        "value": "Filmska klapa"
+      },
+      "id": {
+        "value": "Clapperboard"
+      },
+      "is": {
+        "value": "Klappatré"
+      },
+      "it": {
+        "value": "Ciak",
+        "article": "il"
+      },
+      "ja": {
+        "value": "カチンコ",
+        "hiragana": "かちんこ",
+        "katakana": "カチンコ",
+        "romanization": "kachinko"
+      },
+      "ko": {
+        "value": "슬레이트",
+        "romanization": "seulleiteu"
+      },
+      "lt": {
+        "value": "Filmavimo lentelė"
+      },
+      "lv": {
+        "value": "Klaperdēlis"
+      },
+      "mn": {
+        "value": "Кино авалтын самбар",
+        "romanization": "Kino avaltyn sambar"
+      },
+      "ms": {
+        "value": "Papan pengetap"
+      },
+      "nb": {
+        "value": "Filmklapper",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Filmklapper",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Klaps"
+      },
+      "pt-BR": {
+        "value": "Claquete",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Claquete",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Clachetă"
+      },
+      "ru": {
+        "value": "Хлопушка",
+        "romanization": "Khlopushka"
+      },
+      "sk": {
+        "value": "Klapka"
+      },
+      "sl": {
+        "value": "Filmska klapa"
+      },
+      "sq": {
+        "value": "Klaketë"
+      },
+      "sv": {
+        "value": "Filmklappa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kibao cha filamu"
+      },
+      "th": {
+        "value": "แคลปบอร์ด",
+        "romanization": "khlaepbot"
+      },
+      "tr": {
+        "value": "Klaket"
+      },
+      "uk": {
+        "value": "Хлопавка",
+        "romanization": "Khlopavka"
+      },
+      "ur": {
+        "value": "کلیپر بورڈ",
+        "romanization": "klaipar borḍ"
+      },
+      "uz": {
+        "value": "Klapper"
+      },
+      "vi": {
+        "value": "Bảng phim"
+      },
+      "zh": {
+        "value": "场记板",
+        "romanization": "chǎngjìbǎn"
+      }
+    }
+  }
+}

@@ -1,0 +1,1615 @@
+{
+  "default": {
+    "honesty": {
+      "ar": {
+        "value": "صدق",
+        "romanization": "sidq"
+      },
+      "az": {
+        "value": "Dürüstlük"
+      },
+      "be": {
+        "value": "Чэснасць"
+      },
+      "bg": {
+        "value": "Честност",
+        "romanization": "Chestnost"
+      },
+      "bn": {
+        "value": "সততা",
+        "romanization": "sotota"
+      },
+      "ca": {
+        "value": "Honestedat",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Čestnost"
+      },
+      "da": {
+        "value": "Ærlighed"
+      },
+      "de": {
+        "value": "Ehrlichkeit",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ειλικρίνεια",
+        "article": "η",
+        "romanization": "Eilikrineia"
+      },
+      "en": {
+        "value": "Honesty"
+      },
+      "es": {
+        "value": "Honestidad",
+        "article": "la"
+      },
+      "fa": {
+        "value": "صداقت",
+        "romanization": "sedaghat"
+      },
+      "fi": {
+        "value": "Rehellisyys"
+      },
+      "fil": {
+        "value": "Katapatan"
+      },
+      "fr": {
+        "value": "Honnêteté",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ionracas"
+      },
+      "ha": {
+        "value": "Gaskiya"
+      },
+      "he": {
+        "value": "יושר",
+        "romanization": "yosher"
+      },
+      "hi": {
+        "value": "ईमानदारी",
+        "romanization": "īmāndārī"
+      },
+      "hu": {
+        "value": "Őszinteség"
+      },
+      "hr": {
+        "value": "Poštenje"
+      },
+      "id": {
+        "value": "Kejujuran"
+      },
+      "is": {
+        "value": "Heiðarleiki"
+      },
+      "it": {
+        "value": "Onestà",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "正直",
+        "hiragana": "しょうじき",
+        "katakana": "ショウジキ",
+        "kanji": "正直",
+        "romanization": "shōjiki"
+      },
+      "ko": {
+        "value": "정직",
+        "romanization": "jeongjik"
+      },
+      "lt": {
+        "value": "Sąžiningumas"
+      },
+      "lv": {
+        "value": "Godīgums"
+      },
+      "mn": {
+        "value": "Шударга байдал",
+        "romanization": "Shudarga baydal"
+      },
+      "ms": {
+        "value": "Kejujuran"
+      },
+      "nb": {
+        "value": "Ærlighet"
+      },
+      "nl": {
+        "value": "Eerlijkheid",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Uczciwość"
+      },
+      "pt-BR": {
+        "value": "Honestidade",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Honestidade",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Onestitate"
+      },
+      "ru": {
+        "value": "Честность",
+        "romanization": "Chestnost"
+      },
+      "sk": {
+        "value": "Čestnosť"
+      },
+      "sl": {
+        "value": "Poštenost"
+      },
+      "sq": {
+        "value": "Ndershmëri"
+      },
+      "sv": {
+        "value": "Ärlighet"
+      },
+      "sw": {
+        "value": "Uaminifu"
+      },
+      "th": {
+        "value": "ความซื่อสัตย์",
+        "romanization": "khwam sue sat"
+      },
+      "tr": {
+        "value": "Dürüstlük"
+      },
+      "uk": {
+        "value": "Чесність",
+        "romanization": "Chesnist"
+      },
+      "ur": {
+        "value": "دیانتداری",
+        "romanization": "diyānatdārī"
+      },
+      "uz": {
+        "value": "Halollik"
+      },
+      "vi": {
+        "value": "Trung thực"
+      },
+      "zh": {
+        "value": "诚实",
+        "romanization": "chéngshí"
+      }
+    },
+    "kindness": {
+      "ar": {
+        "value": "عطف",
+        "romanization": "'atf"
+      },
+      "az": {
+        "value": "Xeyirxahlıq"
+      },
+      "be": {
+        "value": "Дабрыня"
+      },
+      "bg": {
+        "value": "Доброта",
+        "romanization": "Dobrota"
+      },
+      "bn": {
+        "value": "দয়া",
+        "romanization": "doya"
+      },
+      "ca": {
+        "value": "Bondat",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Laskavost"
+      },
+      "da": {
+        "value": "Venlighed"
+      },
+      "de": {
+        "value": "Freundlichkeit",
+        "article": "die"
+      },
+      "el": {
+        "value": "Καλοσύνη",
+        "article": "η",
+        "romanization": "Kalosyni"
+      },
+      "en": {
+        "value": "Kindness"
+      },
+      "es": {
+        "value": "Amabilidad",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مهربانی",
+        "romanization": "mehrabani"
+      },
+      "fi": {
+        "value": "Ystävällisyys"
+      },
+      "fil": {
+        "value": "Kabaitan"
+      },
+      "fr": {
+        "value": "Bonté",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cineáltas"
+      },
+      "ha": {
+        "value": "Kirki"
+      },
+      "he": {
+        "value": "אדיבות",
+        "romanization": "adivut"
+      },
+      "hi": {
+        "value": "दयालुता",
+        "romanization": "dayālutā"
+      },
+      "hu": {
+        "value": "Kedvesség"
+      },
+      "hr": {
+        "value": "Dobrota"
+      },
+      "id": {
+        "value": "Kebaikan"
+      },
+      "is": {
+        "value": "Góðvild"
+      },
+      "it": {
+        "value": "Gentilezza",
+        "article": "la"
+      },
+      "ja": {
+        "value": "親切",
+        "hiragana": "しんせつ",
+        "katakana": "シンセツ",
+        "kanji": "親切",
+        "romanization": "shinsetsu"
+      },
+      "ko": {
+        "value": "친절",
+        "romanization": "chinjeol"
+      },
+      "lt": {
+        "value": "Gerumas"
+      },
+      "lv": {
+        "value": "Laipnība"
+      },
+      "mn": {
+        "value": "Эелдэг зан",
+        "romanization": "Eyeldeg zan"
+      },
+      "ms": {
+        "value": "Kebaikan"
+      },
+      "nb": {
+        "value": "Vennlighet"
+      },
+      "nl": {
+        "value": "Vriendelijkheid",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Życzliwość"
+      },
+      "pt-BR": {
+        "value": "Gentileza",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Gentileza",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Amabilitate"
+      },
+      "ru": {
+        "value": "Доброта",
+        "romanization": "Dobrota"
+      },
+      "sk": {
+        "value": "Láskavosť"
+      },
+      "sl": {
+        "value": "Prijaznost"
+      },
+      "sq": {
+        "value": "Mirësi"
+      },
+      "sv": {
+        "value": "Vänlighet"
+      },
+      "sw": {
+        "value": "Wema"
+      },
+      "th": {
+        "value": "ความมีน้ำใจ",
+        "romanization": "khwam mi namchai"
+      },
+      "tr": {
+        "value": "Nezaket"
+      },
+      "uk": {
+        "value": "Доброта",
+        "romanization": "Dobrota"
+      },
+      "ur": {
+        "value": "مہربانی",
+        "romanization": "meharbānī"
+      },
+      "uz": {
+        "value": "Mehribonlik"
+      },
+      "vi": {
+        "value": "Lòng tốt"
+      },
+      "zh": {
+        "value": "善良",
+        "romanization": "shànliáng"
+      }
+    },
+    "patience": {
+      "ar": {
+        "value": "صبر",
+        "romanization": "sabr"
+      },
+      "az": {
+        "value": "Səbir"
+      },
+      "be": {
+        "value": "Цярплівасць"
+      },
+      "bg": {
+        "value": "Търпение",
+        "romanization": "Tarpenie"
+      },
+      "bn": {
+        "value": "ধৈর্য",
+        "romanization": "dhoirjo"
+      },
+      "ca": {
+        "value": "Paciència",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Trpělivost"
+      },
+      "da": {
+        "value": "Tålmodighed"
+      },
+      "de": {
+        "value": "Geduld",
+        "article": "die"
+      },
+      "el": {
+        "value": "Υπομονή",
+        "article": "η",
+        "romanization": "Ypomoni"
+      },
+      "en": {
+        "value": "Patience"
+      },
+      "es": {
+        "value": "Paciencia",
+        "article": "la"
+      },
+      "fa": {
+        "value": "صبر",
+        "romanization": "sabr"
+      },
+      "fi": {
+        "value": "Kärsivällisyys"
+      },
+      "fil": {
+        "value": "Pasensiya"
+      },
+      "fr": {
+        "value": "Patience",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Foighne"
+      },
+      "ha": {
+        "value": "Hakuri"
+      },
+      "he": {
+        "value": "סבלנות",
+        "romanization": "savlanut"
+      },
+      "hi": {
+        "value": "धैर्य",
+        "romanization": "dhairya"
+      },
+      "hu": {
+        "value": "Türelem"
+      },
+      "hr": {
+        "value": "Strpljenje"
+      },
+      "id": {
+        "value": "Kesabaran"
+      },
+      "is": {
+        "value": "Þolinmæði"
+      },
+      "it": {
+        "value": "Pazienza",
+        "article": "la"
+      },
+      "ja": {
+        "value": "忍耐",
+        "hiragana": "にんたい",
+        "katakana": "ニンタイ",
+        "kanji": "忍耐",
+        "romanization": "nintai"
+      },
+      "ko": {
+        "value": "인내",
+        "romanization": "innae"
+      },
+      "lt": {
+        "value": "Kantrybė"
+      },
+      "lv": {
+        "value": "Pacietība"
+      },
+      "mn": {
+        "value": "Тэвчээр",
+        "romanization": "Tevcheer"
+      },
+      "ms": {
+        "value": "Kesabaran"
+      },
+      "nb": {
+        "value": "Tålmodighet"
+      },
+      "nl": {
+        "value": "Geduld",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Cierpliwość"
+      },
+      "pt-BR": {
+        "value": "Paciência",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Paciência",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Răbdare"
+      },
+      "ru": {
+        "value": "Терпение",
+        "romanization": "Terpeniye"
+      },
+      "sk": {
+        "value": "Trpezlivosť"
+      },
+      "sl": {
+        "value": "Potrpežljivost"
+      },
+      "sq": {
+        "value": "Durim"
+      },
+      "sv": {
+        "value": "Tålamod"
+      },
+      "sw": {
+        "value": "Uvumilivu"
+      },
+      "th": {
+        "value": "ความอดทน",
+        "romanization": "khwam ot thon"
+      },
+      "tr": {
+        "value": "Sabır"
+      },
+      "uk": {
+        "value": "Терпіння",
+        "romanization": "Terpinnya"
+      },
+      "ur": {
+        "value": "صبر",
+        "romanization": "sabr"
+      },
+      "uz": {
+        "value": "Sabr"
+      },
+      "vi": {
+        "value": "Kiên nhẫn"
+      },
+      "zh": {
+        "value": "耐心",
+        "romanization": "nàixīn"
+      }
+    },
+    "courage": {
+      "ar": {
+        "value": "شجاعة",
+        "romanization": "shaja'a"
+      },
+      "az": {
+        "value": "Cəsarət"
+      },
+      "be": {
+        "value": "Мужнасць"
+      },
+      "bg": {
+        "value": "Смелост",
+        "romanization": "Smelost"
+      },
+      "bn": {
+        "value": "সাহস",
+        "romanization": "sahos"
+      },
+      "ca": {
+        "value": "Coratge",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Odvaha"
+      },
+      "da": {
+        "value": "Mod"
+      },
+      "de": {
+        "value": "Mut",
+        "article": "der"
+      },
+      "el": {
+        "value": "Γενναιότητα",
+        "article": "η",
+        "romanization": "Gennaiotita"
+      },
+      "en": {
+        "value": "Courage"
+      },
+      "es": {
+        "value": "Valentía",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شجاعت",
+        "romanization": "shoja'at"
+      },
+      "fi": {
+        "value": "Rohkeus"
+      },
+      "fil": {
+        "value": "Katapangan"
+      },
+      "fr": {
+        "value": "Courage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Misneach"
+      },
+      "ha": {
+        "value": "Jaruntaka"
+      },
+      "he": {
+        "value": "אומץ",
+        "romanization": "omets"
+      },
+      "hi": {
+        "value": "साहस",
+        "romanization": "sāhas"
+      },
+      "hu": {
+        "value": "Bátorság"
+      },
+      "hr": {
+        "value": "Hrabrost"
+      },
+      "id": {
+        "value": "Keberanian"
+      },
+      "is": {
+        "value": "Hugrekki"
+      },
+      "it": {
+        "value": "Coraggio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "勇気",
+        "hiragana": "ゆうき",
+        "katakana": "ユウキ",
+        "kanji": "勇気",
+        "romanization": "yūki"
+      },
+      "ko": {
+        "value": "용기",
+        "romanization": "yonggi"
+      },
+      "lt": {
+        "value": "Drąsa"
+      },
+      "lv": {
+        "value": "Drosme"
+      },
+      "mn": {
+        "value": "Зориг",
+        "romanization": "Zorig"
+      },
+      "ms": {
+        "value": "Keberanian"
+      },
+      "nb": {
+        "value": "Mot"
+      },
+      "nl": {
+        "value": "Moed",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Odwaga"
+      },
+      "pt-BR": {
+        "value": "Coragem",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Coragem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Curaj"
+      },
+      "ru": {
+        "value": "Мужество",
+        "romanization": "Muzhestvo"
+      },
+      "sk": {
+        "value": "Odvaha"
+      },
+      "sl": {
+        "value": "Pogum"
+      },
+      "sq": {
+        "value": "Guxim"
+      },
+      "sv": {
+        "value": "Mod"
+      },
+      "sw": {
+        "value": "Ujasiri"
+      },
+      "th": {
+        "value": "ความกล้าหาญ",
+        "romanization": "khwam klahan"
+      },
+      "tr": {
+        "value": "Cesaret"
+      },
+      "uk": {
+        "value": "Мужність",
+        "romanization": "Muzhnist"
+      },
+      "ur": {
+        "value": "بہادری",
+        "romanization": "bahādurī"
+      },
+      "uz": {
+        "value": "Jasorat"
+      },
+      "vi": {
+        "value": "Can đảm"
+      },
+      "zh": {
+        "value": "勇气",
+        "romanization": "yǒngqì"
+      }
+    },
+    "generosity": {
+      "ar": {
+        "value": "كرم",
+        "romanization": "karam"
+      },
+      "az": {
+        "value": "Səxavət"
+      },
+      "be": {
+        "value": "Шчодрасць"
+      },
+      "bg": {
+        "value": "Щедрост",
+        "romanization": "Shtedrost"
+      },
+      "bn": {
+        "value": "উদারতা",
+        "romanization": "udarota"
+      },
+      "ca": {
+        "value": "Generositat",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Štědrost"
+      },
+      "da": {
+        "value": "Generøsitet"
+      },
+      "de": {
+        "value": "Großzügigkeit",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γενναιοδωρία",
+        "article": "η",
+        "romanization": "Gennaiodoria"
+      },
+      "en": {
+        "value": "Generosity"
+      },
+      "es": {
+        "value": "Generosidad",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سخاوت",
+        "romanization": "sakhavat"
+      },
+      "fi": {
+        "value": "Anteliaisuus"
+      },
+      "fil": {
+        "value": "Pagkamapagbigay"
+      },
+      "fr": {
+        "value": "Générosité",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Flaithiúlacht"
+      },
+      "ha": {
+        "value": "Karimci"
+      },
+      "he": {
+        "value": "נדיבות",
+        "romanization": "nedivut"
+      },
+      "hi": {
+        "value": "उदारता",
+        "romanization": "udārtā"
+      },
+      "hu": {
+        "value": "Nagylelkűség"
+      },
+      "hr": {
+        "value": "Velikodušnost"
+      },
+      "id": {
+        "value": "Kemurahan hati"
+      },
+      "is": {
+        "value": "Örlæti"
+      },
+      "it": {
+        "value": "Generosità",
+        "article": "la"
+      },
+      "ja": {
+        "value": "寛大さ",
+        "hiragana": "かんだいさ",
+        "katakana": "カンダイサ",
+        "kanji": "寛大さ",
+        "romanization": "kandaisa"
+      },
+      "ko": {
+        "value": "관대함",
+        "romanization": "gwandaeham"
+      },
+      "lt": {
+        "value": "Dosnumas"
+      },
+      "lv": {
+        "value": "Dāsnums"
+      },
+      "mn": {
+        "value": "Өгөөмөр сэтгэл",
+        "romanization": "Ögöömör setgel"
+      },
+      "ms": {
+        "value": "Kemurahan hati"
+      },
+      "nb": {
+        "value": "Generøsitet"
+      },
+      "nl": {
+        "value": "Vrijgevigheid",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Hojność"
+      },
+      "pt-BR": {
+        "value": "Generosidade",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Generosidade",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Generozitate"
+      },
+      "ru": {
+        "value": "Щедрость",
+        "romanization": "Shchedrost"
+      },
+      "sk": {
+        "value": "Štedrosť"
+      },
+      "sl": {
+        "value": "Velikodušnost"
+      },
+      "sq": {
+        "value": "Bujari"
+      },
+      "sv": {
+        "value": "Generositet"
+      },
+      "sw": {
+        "value": "Ukarimu"
+      },
+      "th": {
+        "value": "ความเอื้อเฟื้อ",
+        "romanization": "khwamueafuea"
+      },
+      "tr": {
+        "value": "Cömertlik"
+      },
+      "uk": {
+        "value": "Щедрість",
+        "romanization": "Shchedrist"
+      },
+      "ur": {
+        "value": "فیاضی",
+        "romanization": "fayyāzī"
+      },
+      "uz": {
+        "value": "Saxovat"
+      },
+      "vi": {
+        "value": "Sự hào phóng"
+      },
+      "zh": {
+        "value": "慷慨",
+        "romanization": "kāngkǎi"
+      }
+    },
+    "empathy": {
+      "ar": {
+        "value": "تعاطف",
+        "romanization": "ta'atuf"
+      },
+      "az": {
+        "value": "Empatiya"
+      },
+      "be": {
+        "value": "Эмпатыя"
+      },
+      "bg": {
+        "value": "Емпатия",
+        "romanization": "Empatiya"
+      },
+      "bn": {
+        "value": "সহানুভূতি",
+        "romanization": "sohanubhuti"
+      },
+      "ca": {
+        "value": "Empatia",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Empatie"
+      },
+      "da": {
+        "value": "Empati"
+      },
+      "de": {
+        "value": "Empathie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ενσυναίσθηση",
+        "article": "η",
+        "romanization": "Ensynaisthisi"
+      },
+      "en": {
+        "value": "Empathy"
+      },
+      "es": {
+        "value": "Empatía",
+        "article": "la"
+      },
+      "fa": {
+        "value": "همدلی",
+        "romanization": "hamdeli"
+      },
+      "fi": {
+        "value": "Empatia"
+      },
+      "fil": {
+        "value": "Empatiya"
+      },
+      "fr": {
+        "value": "Empathie",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Comhbhá"
+      },
+      "ha": {
+        "value": "Tausayi"
+      },
+      "he": {
+        "value": "אמפתיה",
+        "romanization": "empatiya"
+      },
+      "hi": {
+        "value": "सहानुभूति",
+        "romanization": "sahānubhūti"
+      },
+      "hu": {
+        "value": "Empátia"
+      },
+      "hr": {
+        "value": "Empatija"
+      },
+      "id": {
+        "value": "Empati"
+      },
+      "is": {
+        "value": "Samkennd"
+      },
+      "it": {
+        "value": "Empatia",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "共感",
+        "hiragana": "きょうかん",
+        "katakana": "キョウカン",
+        "kanji": "共感",
+        "romanization": "kyōkan"
+      },
+      "ko": {
+        "value": "공감",
+        "romanization": "gonggam"
+      },
+      "lt": {
+        "value": "Empatija"
+      },
+      "lv": {
+        "value": "Empātija"
+      },
+      "mn": {
+        "value": "Бусдыг ойлгох сэтгэл",
+        "romanization": "Busdyg oylgokh setgel"
+      },
+      "ms": {
+        "value": "Empati"
+      },
+      "nb": {
+        "value": "Empati"
+      },
+      "nl": {
+        "value": "Empathie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Empatia"
+      },
+      "pt-BR": {
+        "value": "Empatia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Empatia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Empatie"
+      },
+      "ru": {
+        "value": "Эмпатия",
+        "romanization": "Empatiya"
+      },
+      "sk": {
+        "value": "Empatia"
+      },
+      "sl": {
+        "value": "Empatija"
+      },
+      "sq": {
+        "value": "Empati"
+      },
+      "sv": {
+        "value": "Empati"
+      },
+      "sw": {
+        "value": "Huruma"
+      },
+      "th": {
+        "value": "ความเห็นอกเห็นใจ",
+        "romanization": "khwam hen ok hen chai"
+      },
+      "tr": {
+        "value": "Empati"
+      },
+      "uk": {
+        "value": "Емпатія",
+        "romanization": "Empatiya"
+      },
+      "ur": {
+        "value": "ہمدردی",
+        "romanization": "hamdardī"
+      },
+      "uz": {
+        "value": "Hamdardlik"
+      },
+      "vi": {
+        "value": "Thấu cảm"
+      },
+      "zh": {
+        "value": "同理心",
+        "romanization": "tónglǐxīn"
+      }
+    },
+    "humility": {
+      "ar": {
+        "value": "تواضع",
+        "romanization": "tawadu'"
+      },
+      "az": {
+        "value": "Təvazökarlıq"
+      },
+      "be": {
+        "value": "Сціпласць"
+      },
+      "bg": {
+        "value": "Смирение",
+        "romanization": "Smirenie"
+      },
+      "bn": {
+        "value": "নম্রতা",
+        "romanization": "nomrota"
+      },
+      "ca": {
+        "value": "Humilitat",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Pokora"
+      },
+      "da": {
+        "value": "Ydmyghed"
+      },
+      "de": {
+        "value": "Demut",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ταπεινοφροσύνη",
+        "article": "η",
+        "romanization": "Tapeinofrosyni"
+      },
+      "en": {
+        "value": "Humility"
+      },
+      "es": {
+        "value": "Humildad",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فروتنی",
+        "romanization": "forutani"
+      },
+      "fi": {
+        "value": "Nöyryys"
+      },
+      "fil": {
+        "value": "Kababaang-loob"
+      },
+      "fr": {
+        "value": "Humilité",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Uirísealacht"
+      },
+      "ha": {
+        "value": "Tawali’u"
+      },
+      "he": {
+        "value": "ענווה",
+        "romanization": "anava"
+      },
+      "hi": {
+        "value": "विनम्रता",
+        "romanization": "vinamratā"
+      },
+      "hu": {
+        "value": "Alázat"
+      },
+      "hr": {
+        "value": "Skromnost"
+      },
+      "id": {
+        "value": "Kerendahan hati"
+      },
+      "is": {
+        "value": "Auðmýkt"
+      },
+      "it": {
+        "value": "Umiltà",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "謙虚",
+        "hiragana": "けんきょ",
+        "katakana": "ケンキョ",
+        "kanji": "謙虚",
+        "romanization": "kenkyo"
+      },
+      "ko": {
+        "value": "겸손",
+        "romanization": "gyeomson"
+      },
+      "lt": {
+        "value": "Kuklumas"
+      },
+      "lv": {
+        "value": "Pazemība"
+      },
+      "mn": {
+        "value": "Даруу байдал",
+        "romanization": "Daruu baydal"
+      },
+      "ms": {
+        "value": "Kerendahan hati"
+      },
+      "nb": {
+        "value": "Ydmykhet"
+      },
+      "nl": {
+        "value": "Nederigheid",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pokora"
+      },
+      "pt-BR": {
+        "value": "Humildade",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Humildade",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Modestie"
+      },
+      "ru": {
+        "value": "Скромность",
+        "romanization": "Skromnost"
+      },
+      "sk": {
+        "value": "Pokora"
+      },
+      "sl": {
+        "value": "Ponižnost"
+      },
+      "sq": {
+        "value": "Përulësi"
+      },
+      "sv": {
+        "value": "Ödmjukhet"
+      },
+      "sw": {
+        "value": "Unyenyekevu"
+      },
+      "th": {
+        "value": "ความถ่อมตัว",
+        "romanization": "khwam thom tua"
+      },
+      "tr": {
+        "value": "Alçakgönüllülük"
+      },
+      "uk": {
+        "value": "Скромність",
+        "romanization": "Skromnist"
+      },
+      "ur": {
+        "value": "عاجزی",
+        "romanization": "ājizī"
+      },
+      "uz": {
+        "value": "Kamtarlik"
+      },
+      "vi": {
+        "value": "Sự khiêm tốn"
+      },
+      "zh": {
+        "value": "谦逊",
+        "romanization": "qiānxùn"
+      }
+    },
+    "optimism": {
+      "ar": {
+        "value": "تفاؤل",
+        "romanization": "tafa'ul"
+      },
+      "az": {
+        "value": "Nikbinlik"
+      },
+      "be": {
+        "value": "Аптымізм"
+      },
+      "bg": {
+        "value": "Оптимизъм",
+        "romanization": "Optimizam"
+      },
+      "bn": {
+        "value": "আশাবাদ",
+        "romanization": "ashabad"
+      },
+      "ca": {
+        "value": "Optimisme",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Optimismus"
+      },
+      "da": {
+        "value": "Optimisme"
+      },
+      "de": {
+        "value": "Optimismus",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αισιοδοξία",
+        "article": "η",
+        "romanization": "Aisiodoxia"
+      },
+      "en": {
+        "value": "Optimism"
+      },
+      "es": {
+        "value": "Optimismo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "خوش‌بینی",
+        "romanization": "khoshbini"
+      },
+      "fi": {
+        "value": "Optimismi"
+      },
+      "fil": {
+        "value": "Optimismo"
+      },
+      "fr": {
+        "value": "Optimisme",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Dóchas"
+      },
+      "ha": {
+        "value": "Kyakkyawan fata"
+      },
+      "he": {
+        "value": "אופטימיות",
+        "romanization": "optimiyut"
+      },
+      "hi": {
+        "value": "आशावाद",
+        "romanization": "āshāvād"
+      },
+      "hu": {
+        "value": "Optimizmus"
+      },
+      "hr": {
+        "value": "Optimizam"
+      },
+      "id": {
+        "value": "Optimisme"
+      },
+      "is": {
+        "value": "Bjartsýni"
+      },
+      "it": {
+        "value": "Ottimismo",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "楽観",
+        "hiragana": "らっかん",
+        "katakana": "ラッカン",
+        "kanji": "楽観",
+        "romanization": "rakkan"
+      },
+      "ko": {
+        "value": "낙관",
+        "romanization": "nakgwan"
+      },
+      "lt": {
+        "value": "Optimizmas"
+      },
+      "lv": {
+        "value": "Optimisms"
+      },
+      "mn": {
+        "value": "Өөдрөг үзэл",
+        "romanization": "Öödrög üzel"
+      },
+      "ms": {
+        "value": "Optimisme"
+      },
+      "nb": {
+        "value": "Optimisme"
+      },
+      "nl": {
+        "value": "Optimisme",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Optymizm"
+      },
+      "pt-BR": {
+        "value": "Otimismo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Otimismo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Optimism"
+      },
+      "ru": {
+        "value": "Оптимизм",
+        "romanization": "Optimizm"
+      },
+      "sk": {
+        "value": "Optimizmus"
+      },
+      "sl": {
+        "value": "Optimizem"
+      },
+      "sq": {
+        "value": "Optimizëm"
+      },
+      "sv": {
+        "value": "Optimism"
+      },
+      "sw": {
+        "value": "Matumaini"
+      },
+      "th": {
+        "value": "ความมองโลกในแง่ดี",
+        "romanization": "khwam mong lok nai ngae di"
+      },
+      "tr": {
+        "value": "İyimserlik"
+      },
+      "uk": {
+        "value": "Оптимізм",
+        "romanization": "Optymizm"
+      },
+      "ur": {
+        "value": "مثبت سوچ",
+        "romanization": "musbat soch"
+      },
+      "uz": {
+        "value": "Optimizm"
+      },
+      "vi": {
+        "value": "Lạc quan"
+      },
+      "zh": {
+        "value": "乐观",
+        "romanization": "lèguān"
+      }
+    },
+    "resilience": {
+      "ar": {
+        "value": "صمود",
+        "romanization": "sumud"
+      },
+      "az": {
+        "value": "Dözümlülük"
+      },
+      "be": {
+        "value": "Вынослівасць"
+      },
+      "bg": {
+        "value": "Устойчивост",
+        "romanization": "Ustoychivost"
+      },
+      "bn": {
+        "value": "সহনশীলতা",
+        "romanization": "sohonshilota"
+      },
+      "ca": {
+        "value": "Resiliència",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Odolnost"
+      },
+      "da": {
+        "value": "Resiliens"
+      },
+      "de": {
+        "value": "Widerstandsfähigkeit",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ανθεκτικότητα",
+        "article": "η",
+        "romanization": "Anthektikotita"
+      },
+      "en": {
+        "value": "Resilience"
+      },
+      "es": {
+        "value": "Resiliencia",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تاب‌آوری",
+        "romanization": "tab-avari"
+      },
+      "fi": {
+        "value": "Resilienssi"
+      },
+      "fil": {
+        "value": "Katatagan"
+      },
+      "fr": {
+        "value": "Résilience",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Athléimneacht"
+      },
+      "ha": {
+        "value": "Juriya"
+      },
+      "he": {
+        "value": "חוסן",
+        "romanization": "khosen"
+      },
+      "hi": {
+        "value": "लचीलापन",
+        "romanization": "lachīlāpan"
+      },
+      "hu": {
+        "value": "Ellenállóképesség"
+      },
+      "hr": {
+        "value": "Otpornost"
+      },
+      "id": {
+        "value": "Resiliensi"
+      },
+      "is": {
+        "value": "Seigla"
+      },
+      "it": {
+        "value": "Resilienza",
+        "article": "la"
+      },
+      "ja": {
+        "value": "回復力",
+        "hiragana": "かいふくりょく",
+        "katakana": "カイフクリョク",
+        "kanji": "回復力",
+        "romanization": "kaifukuryoku"
+      },
+      "ko": {
+        "value": "회복력",
+        "romanization": "hoebongnyeok"
+      },
+      "lt": {
+        "value": "Atsparumas"
+      },
+      "lv": {
+        "value": "Noturība"
+      },
+      "mn": {
+        "value": "Тэсвэр хатуужил",
+        "romanization": "Tesver khatuujil"
+      },
+      "ms": {
+        "value": "Ketahanan"
+      },
+      "nb": {
+        "value": "Motstandsdyktighet"
+      },
+      "nl": {
+        "value": "Veerkracht",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Odporność"
+      },
+      "pt-BR": {
+        "value": "Resiliência",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Resiliência",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Reziliență"
+      },
+      "ru": {
+        "value": "Стойкость",
+        "romanization": "Stoykost"
+      },
+      "sk": {
+        "value": "Odolnosť"
+      },
+      "sl": {
+        "value": "Odpornost"
+      },
+      "sq": {
+        "value": "Qëndrueshmëri"
+      },
+      "sv": {
+        "value": "Resiliens"
+      },
+      "sw": {
+        "value": "Ustahimilivu"
+      },
+      "th": {
+        "value": "ความสามารถในการฟื้นตัว",
+        "romanization": "khwamsamat nai kanfuentua"
+      },
+      "tr": {
+        "value": "Psikolojik dayanıklılık"
+      },
+      "uk": {
+        "value": "Стійкість",
+        "romanization": "Stiykist"
+      },
+      "ur": {
+        "value": "لچک",
+        "romanization": "lachak"
+      },
+      "uz": {
+        "value": "Chidamlilik"
+      },
+      "vi": {
+        "value": "Kiên cường"
+      },
+      "zh": {
+        "value": "韧性",
+        "romanization": "rènxìng"
+      }
+    }
+  }
+}

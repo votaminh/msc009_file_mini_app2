@@ -1,0 +1,2557 @@
+{
+  "default": {
+    "wake_up": {
+      "ar": {
+        "value": "يستيقظ",
+        "romanization": "yastayqiz"
+      },
+      "az": {
+        "value": "Oyanmaq"
+      },
+      "be": {
+        "value": "Прачнуцца"
+      },
+      "bg": {
+        "value": "Да се събудя",
+        "romanization": "Da se sabudya"
+      },
+      "bn": {
+        "value": "জেগে ওঠা",
+        "romanization": "jege oṭha"
+      },
+      "ca": {
+        "value": "Despertar-se"
+      },
+      "cs": {
+        "value": "Probudit se"
+      },
+      "da": {
+        "value": "At vågne op"
+      },
+      "de": {
+        "value": "Aufwachen"
+      },
+      "el": {
+        "value": "Ξυπνάω",
+        "romanization": "Xypnao"
+      },
+      "en": {
+        "value": "To wake up"
+      },
+      "es": {
+        "value": "Despertarse"
+      },
+      "fa": {
+        "value": "بیدار شدن",
+        "romanization": "bidar shodan"
+      },
+      "fi": {
+        "value": "Herätä"
+      },
+      "fil": {
+        "value": "Gumising"
+      },
+      "fr": {
+        "value": "Se réveiller"
+      },
+      "ga": {
+        "value": "Dúiseacht"
+      },
+      "ha": {
+        "value": "Farka"
+      },
+      "he": {
+        "value": "להתעורר",
+        "romanization": "lehit'orer"
+      },
+      "hi": {
+        "value": "जागना",
+        "romanization": "jāgnā"
+      },
+      "hu": {
+        "value": "Felébredni"
+      },
+      "hr": {
+        "value": "Probuditi se"
+      },
+      "id": {
+        "value": "Bangun"
+      },
+      "is": {
+        "value": "Að vakna"
+      },
+      "it": {
+        "value": "Svegliarsi"
+      },
+      "ja": {
+        "value": "目を覚ます",
+        "hiragana": "めをさます",
+        "katakana": "メヲサマス",
+        "kanji": "目を覚ます",
+        "romanization": "me o samasu"
+      },
+      "ko": {
+        "value": "일어나다",
+        "romanization": "ireonada"
+      },
+      "lt": {
+        "value": "Pabusti"
+      },
+      "lv": {
+        "value": "Pamosties"
+      },
+      "mn": {
+        "value": "Сэрэх",
+        "romanization": "Serekh"
+      },
+      "ms": {
+        "value": "Bangun"
+      },
+      "nb": {
+        "value": "Å våkne"
+      },
+      "nl": {
+        "value": "Wakker worden"
+      },
+      "pl": {
+        "value": "Obudzić się"
+      },
+      "pt-BR": {
+        "value": "Acordar"
+      },
+      "pt-PT": {
+        "value": "Acordar"
+      },
+      "ro": {
+        "value": "A se trezi"
+      },
+      "ru": {
+        "value": "Просыпаться",
+        "romanization": "Prosypatsya"
+      },
+      "sk": {
+        "value": "Zobudiť sa"
+      },
+      "sl": {
+        "value": "Zbuditi se"
+      },
+      "sq": {
+        "value": "Zgjohem"
+      },
+      "sv": {
+        "value": "Att vakna"
+      },
+      "sw": {
+        "value": "Kuamka"
+      },
+      "th": {
+        "value": "ตื่นนอน",
+        "romanization": "tuen non"
+      },
+      "tr": {
+        "value": "Uyanmak"
+      },
+      "uk": {
+        "value": "Прокидатися",
+        "romanization": "Prokydatysya"
+      },
+      "ur": {
+        "value": "جاگنا",
+        "romanization": "jāgnā"
+      },
+      "uz": {
+        "value": "Uyg‘onmoq"
+      },
+      "vi": {
+        "value": "Thức dậy"
+      },
+      "zh": {
+        "value": "醒来",
+        "romanization": "xǐnglái"
+      }
+    },
+    "die": {
+      "ar": {
+        "value": "يموت",
+        "romanization": "yamut"
+      },
+      "az": {
+        "value": "Ölmək"
+      },
+      "be": {
+        "value": "Памерці"
+      },
+      "bg": {
+        "value": "Да умра",
+        "romanization": "Da umra"
+      },
+      "bn": {
+        "value": "মারা যাওয়া",
+        "romanization": "mara jaoya"
+      },
+      "ca": {
+        "value": "Morir"
+      },
+      "cs": {
+        "value": "Zemřít"
+      },
+      "da": {
+        "value": "At dø"
+      },
+      "de": {
+        "value": "Sterben"
+      },
+      "el": {
+        "value": "Πεθαίνω",
+        "romanization": "Pethaino"
+      },
+      "en": {
+        "value": "To die"
+      },
+      "es": {
+        "value": "Morir"
+      },
+      "fa": {
+        "value": "مردن",
+        "romanization": "mordan"
+      },
+      "fi": {
+        "value": "Kuolla"
+      },
+      "fil": {
+        "value": "Mamatay"
+      },
+      "fr": {
+        "value": "Mourir"
+      },
+      "ga": {
+        "value": "Bás a fháil"
+      },
+      "ha": {
+        "value": "Mutu"
+      },
+      "he": {
+        "value": "למות",
+        "romanization": "lamut"
+      },
+      "hi": {
+        "value": "मरना",
+        "romanization": "marnā"
+      },
+      "hu": {
+        "value": "Meghalni"
+      },
+      "hr": {
+        "value": "Umrijeti"
+      },
+      "id": {
+        "value": "Mati"
+      },
+      "is": {
+        "value": "Að deyja"
+      },
+      "it": {
+        "value": "Morire"
+      },
+      "ja": {
+        "value": "死ぬ",
+        "hiragana": "しぬ",
+        "katakana": "シヌ",
+        "kanji": "死ぬ",
+        "romanization": "shinu"
+      },
+      "ko": {
+        "value": "죽다",
+        "romanization": "jukda"
+      },
+      "lt": {
+        "value": "Mirti"
+      },
+      "lv": {
+        "value": "Mirt"
+      },
+      "mn": {
+        "value": "Үхэх",
+        "romanization": "Ükhekh"
+      },
+      "ms": {
+        "value": "Mati"
+      },
+      "nb": {
+        "value": "Å dø"
+      },
+      "nl": {
+        "value": "Sterven"
+      },
+      "pl": {
+        "value": "Umierać"
+      },
+      "pt-BR": {
+        "value": "Morrer"
+      },
+      "pt-PT": {
+        "value": "Morrer"
+      },
+      "ro": {
+        "value": "A muri"
+      },
+      "ru": {
+        "value": "Умирать",
+        "romanization": "Umirat"
+      },
+      "sk": {
+        "value": "Zomrieť"
+      },
+      "sl": {
+        "value": "Umreti"
+      },
+      "sq": {
+        "value": "Vdes"
+      },
+      "sv": {
+        "value": "Att dö"
+      },
+      "sw": {
+        "value": "Kufa"
+      },
+      "th": {
+        "value": "ตาย",
+        "romanization": "tai"
+      },
+      "tr": {
+        "value": "Ölmek"
+      },
+      "uk": {
+        "value": "Помирати",
+        "romanization": "Pomyraty"
+      },
+      "ur": {
+        "value": "مرنا",
+        "romanization": "marnā"
+      },
+      "uz": {
+        "value": "O‘lmoq"
+      },
+      "vi": {
+        "value": "Chết"
+      },
+      "zh": {
+        "value": "死",
+        "romanization": "sǐ"
+      }
+    },
+    "fall": {
+      "ar": {
+        "value": "يسقط",
+        "romanization": "yasqut"
+      },
+      "az": {
+        "value": "Yıxılmaq"
+      },
+      "be": {
+        "value": "Падаць"
+      },
+      "bg": {
+        "value": "Да падна",
+        "romanization": "Da padna"
+      },
+      "bn": {
+        "value": "পড়ে যাওয়া",
+        "romanization": "poṛe jaoya"
+      },
+      "ca": {
+        "value": "Caure"
+      },
+      "cs": {
+        "value": "Spadnout"
+      },
+      "da": {
+        "value": "At falde"
+      },
+      "de": {
+        "value": "Fallen"
+      },
+      "el": {
+        "value": "Πέφτω",
+        "romanization": "Pefto"
+      },
+      "en": {
+        "value": "To fall"
+      },
+      "es": {
+        "value": "Caer"
+      },
+      "fa": {
+        "value": "افتادن",
+        "romanization": "oftadan"
+      },
+      "fi": {
+        "value": "Kaatua"
+      },
+      "fil": {
+        "value": "Mahulog"
+      },
+      "fr": {
+        "value": "Tomber"
+      },
+      "ga": {
+        "value": "Titim"
+      },
+      "ha": {
+        "value": "Faɗi"
+      },
+      "he": {
+        "value": "ליפול",
+        "romanization": "lipol"
+      },
+      "hi": {
+        "value": "गिरना",
+        "romanization": "girnā"
+      },
+      "hu": {
+        "value": "Esni"
+      },
+      "hr": {
+        "value": "Pasti"
+      },
+      "id": {
+        "value": "Jatuh"
+      },
+      "is": {
+        "value": "Að detta"
+      },
+      "it": {
+        "value": "Cadere"
+      },
+      "ja": {
+        "value": "転ぶ",
+        "hiragana": "ころぶ",
+        "katakana": "コロブ",
+        "kanji": "転ぶ",
+        "romanization": "korobu"
+      },
+      "ko": {
+        "value": "떨어지다",
+        "romanization": "tteoreojida"
+      },
+      "lt": {
+        "value": "Kristi"
+      },
+      "lv": {
+        "value": "Krist"
+      },
+      "mn": {
+        "value": "Унах",
+        "romanization": "Unakh"
+      },
+      "ms": {
+        "value": "Jatuh"
+      },
+      "nb": {
+        "value": "Å falle"
+      },
+      "nl": {
+        "value": "Vallen"
+      },
+      "pl": {
+        "value": "Spadać"
+      },
+      "pt-BR": {
+        "value": "Cair"
+      },
+      "pt-PT": {
+        "value": "Cair"
+      },
+      "ro": {
+        "value": "A cădea"
+      },
+      "ru": {
+        "value": "Падать",
+        "romanization": "Padat"
+      },
+      "sk": {
+        "value": "Padnúť"
+      },
+      "sl": {
+        "value": "Pasti"
+      },
+      "sq": {
+        "value": "Bie"
+      },
+      "sv": {
+        "value": "Att falla"
+      },
+      "sw": {
+        "value": "Kuanguka"
+      },
+      "th": {
+        "value": "ล้ม",
+        "romanization": "lom"
+      },
+      "tr": {
+        "value": "Düşmek"
+      },
+      "uk": {
+        "value": "Падати",
+        "romanization": "Padaty"
+      },
+      "ur": {
+        "value": "گرنا",
+        "romanization": "girnā"
+      },
+      "uz": {
+        "value": "Yiqilmoq"
+      },
+      "vi": {
+        "value": "Ngã"
+      },
+      "zh": {
+        "value": "落下",
+        "romanization": "luòxià"
+      }
+    },
+    "jump": {
+      "ar": {
+        "value": "يقفز",
+        "romanization": "yaqfiz"
+      },
+      "az": {
+        "value": "Tullanmaq"
+      },
+      "be": {
+        "value": "Скакаць"
+      },
+      "bg": {
+        "value": "Да скоча",
+        "romanization": "Da skocha"
+      },
+      "bn": {
+        "value": "লাফানো",
+        "romanization": "laphano"
+      },
+      "ca": {
+        "value": "Saltar"
+      },
+      "cs": {
+        "value": "Skákat"
+      },
+      "da": {
+        "value": "At hoppe"
+      },
+      "de": {
+        "value": "Springen"
+      },
+      "el": {
+        "value": "Πηδάω",
+        "romanization": "Pidao"
+      },
+      "en": {
+        "value": "To jump"
+      },
+      "es": {
+        "value": "Saltar"
+      },
+      "fa": {
+        "value": "پریدن",
+        "romanization": "paridan"
+      },
+      "fi": {
+        "value": "Hypätä"
+      },
+      "fil": {
+        "value": "Tumalon"
+      },
+      "fr": {
+        "value": "Sauter"
+      },
+      "ga": {
+        "value": "Léim"
+      },
+      "ha": {
+        "value": "Tsalle"
+      },
+      "he": {
+        "value": "לקפוץ",
+        "romanization": "likpots"
+      },
+      "hi": {
+        "value": "कूदना",
+        "romanization": "kūdnā"
+      },
+      "hu": {
+        "value": "Ugrani"
+      },
+      "hr": {
+        "value": "Skočiti"
+      },
+      "id": {
+        "value": "Melompat"
+      },
+      "is": {
+        "value": "Að hoppa"
+      },
+      "it": {
+        "value": "Saltare"
+      },
+      "ja": {
+        "value": "跳ぶ",
+        "hiragana": "とぶ",
+        "katakana": "トブ",
+        "kanji": "跳ぶ",
+        "romanization": "tobu"
+      },
+      "ko": {
+        "value": "뛰다",
+        "romanization": "ttwida"
+      },
+      "lt": {
+        "value": "Šokinėti"
+      },
+      "lv": {
+        "value": "Lēkt"
+      },
+      "mn": {
+        "value": "Үсрэх",
+        "romanization": "Üsrekh"
+      },
+      "ms": {
+        "value": "Melompat"
+      },
+      "nb": {
+        "value": "Å hoppe"
+      },
+      "nl": {
+        "value": "Springen"
+      },
+      "pl": {
+        "value": "Skakać"
+      },
+      "pt-BR": {
+        "value": "Pular"
+      },
+      "pt-PT": {
+        "value": "Saltar"
+      },
+      "ro": {
+        "value": "A sări"
+      },
+      "ru": {
+        "value": "Прыгать",
+        "romanization": "Prygat"
+      },
+      "sk": {
+        "value": "Skákať"
+      },
+      "sl": {
+        "value": "Skočiti"
+      },
+      "sq": {
+        "value": "Kërcej"
+      },
+      "sv": {
+        "value": "Att hoppa"
+      },
+      "sw": {
+        "value": "Kuruka"
+      },
+      "th": {
+        "value": "กระโดด",
+        "romanization": "kradot"
+      },
+      "tr": {
+        "value": "Zıplamak"
+      },
+      "uk": {
+        "value": "Стрибати",
+        "romanization": "Strybaty"
+      },
+      "ur": {
+        "value": "چھلانگ لگانا",
+        "romanization": "chhalāng lagānā"
+      },
+      "uz": {
+        "value": "Sakramoq"
+      },
+      "vi": {
+        "value": "Nhảy"
+      },
+      "zh": {
+        "value": "跳",
+        "romanization": "tiào"
+      }
+    },
+    "throw": {
+      "ar": {
+        "value": "يرمي",
+        "romanization": "yarmi"
+      },
+      "az": {
+        "value": "Atmaq"
+      },
+      "be": {
+        "value": "Кінуць"
+      },
+      "bg": {
+        "value": "Да хвърля",
+        "romanization": "Da hvarlya"
+      },
+      "bn": {
+        "value": "নিক্ষেপ করা",
+        "romanization": "nikshep kora"
+      },
+      "ca": {
+        "value": "Llançar"
+      },
+      "cs": {
+        "value": "Hodit"
+      },
+      "da": {
+        "value": "At kaste"
+      },
+      "de": {
+        "value": "Werfen"
+      },
+      "el": {
+        "value": "Ρίχνω",
+        "romanization": "Richno"
+      },
+      "en": {
+        "value": "To throw"
+      },
+      "es": {
+        "value": "Lanzar"
+      },
+      "fa": {
+        "value": "پرتاب کردن",
+        "romanization": "partab kardan"
+      },
+      "fi": {
+        "value": "Heittää"
+      },
+      "fil": {
+        "value": "Ihagis"
+      },
+      "fr": {
+        "value": "Jeter"
+      },
+      "ga": {
+        "value": "Caitheamh"
+      },
+      "ha": {
+        "value": "Jefa"
+      },
+      "he": {
+        "value": "לזרוק",
+        "romanization": "lizrok"
+      },
+      "hi": {
+        "value": "फेंकना",
+        "romanization": "phenknā"
+      },
+      "hu": {
+        "value": "Dobni"
+      },
+      "hr": {
+        "value": "Baciti"
+      },
+      "id": {
+        "value": "Melemparkan"
+      },
+      "is": {
+        "value": "Að kasta"
+      },
+      "it": {
+        "value": "Lanciare"
+      },
+      "ja": {
+        "value": "投げる",
+        "hiragana": "なげる",
+        "katakana": "ナゲル",
+        "kanji": "投げる",
+        "romanization": "nageru"
+      },
+      "ko": {
+        "value": "던지다",
+        "romanization": "deonjida"
+      },
+      "lt": {
+        "value": "Mesti"
+      },
+      "lv": {
+        "value": "Mest"
+      },
+      "mn": {
+        "value": "Шидэх",
+        "romanization": "Shidekh"
+      },
+      "ms": {
+        "value": "Melontar"
+      },
+      "nb": {
+        "value": "Å kaste"
+      },
+      "nl": {
+        "value": "Gooien"
+      },
+      "pl": {
+        "value": "Rzucić"
+      },
+      "pt-BR": {
+        "value": "Lançar"
+      },
+      "pt-PT": {
+        "value": "Atirar"
+      },
+      "ro": {
+        "value": "A arunca"
+      },
+      "ru": {
+        "value": "Бросать",
+        "romanization": "Brosat"
+      },
+      "sk": {
+        "value": "Hodiť"
+      },
+      "sl": {
+        "value": "Vreči"
+      },
+      "sq": {
+        "value": "Hedh"
+      },
+      "sv": {
+        "value": "Att kasta"
+      },
+      "sw": {
+        "value": "Kurusha"
+      },
+      "th": {
+        "value": "ขว้าง",
+        "romanization": "khwang"
+      },
+      "tr": {
+        "value": "Atmak"
+      },
+      "uk": {
+        "value": "Кидати",
+        "romanization": "Kydaty"
+      },
+      "ur": {
+        "value": "پھینکنا",
+        "romanization": "phenknā"
+      },
+      "uz": {
+        "value": "Otmoq"
+      },
+      "vi": {
+        "value": "Ném"
+      },
+      "zh": {
+        "value": "扔",
+        "romanization": "rēng"
+      }
+    },
+    "cut": {
+      "ar": {
+        "value": "يقطع",
+        "romanization": "yaqta'"
+      },
+      "az": {
+        "value": "Kəsmək"
+      },
+      "be": {
+        "value": "Парэзаць"
+      },
+      "bg": {
+        "value": "Да режа",
+        "romanization": "Da rezha"
+      },
+      "bn": {
+        "value": "কাটা",
+        "romanization": "kaṭa"
+      },
+      "ca": {
+        "value": "Tallar"
+      },
+      "cs": {
+        "value": "Řezat"
+      },
+      "da": {
+        "value": "At skære"
+      },
+      "de": {
+        "value": "Schneiden"
+      },
+      "el": {
+        "value": "Κόβω",
+        "romanization": "Kovo"
+      },
+      "en": {
+        "value": "To cut"
+      },
+      "es": {
+        "value": "Cortar"
+      },
+      "fa": {
+        "value": "بریدن",
+        "romanization": "boridan"
+      },
+      "fi": {
+        "value": "Leikata"
+      },
+      "fil": {
+        "value": "Hiwain"
+      },
+      "fr": {
+        "value": "Couper"
+      },
+      "ga": {
+        "value": "Gearradh"
+      },
+      "ha": {
+        "value": "Yanke"
+      },
+      "he": {
+        "value": "לחתוך",
+        "romanization": "lakhtokh"
+      },
+      "hi": {
+        "value": "काटना",
+        "romanization": "kāṭnā"
+      },
+      "hu": {
+        "value": "Vágni"
+      },
+      "hr": {
+        "value": "Rezati"
+      },
+      "id": {
+        "value": "Memotong"
+      },
+      "is": {
+        "value": "Að skera"
+      },
+      "it": {
+        "value": "Tagliare"
+      },
+      "ja": {
+        "value": "切る",
+        "hiragana": "きる",
+        "katakana": "キル",
+        "kanji": "切る",
+        "romanization": "kiru"
+      },
+      "ko": {
+        "value": "자르다",
+        "romanization": "jareuda"
+      },
+      "lt": {
+        "value": "Pjauti"
+      },
+      "lv": {
+        "value": "Griezt"
+      },
+      "mn": {
+        "value": "Зүсэх",
+        "romanization": "Züsekh"
+      },
+      "ms": {
+        "value": "Memotong"
+      },
+      "nb": {
+        "value": "Å kutte"
+      },
+      "nl": {
+        "value": "Snijden"
+      },
+      "pl": {
+        "value": "Ciąć"
+      },
+      "pt-BR": {
+        "value": "Cortar"
+      },
+      "pt-PT": {
+        "value": "Cortar"
+      },
+      "ro": {
+        "value": "A tăia"
+      },
+      "ru": {
+        "value": "Резать",
+        "romanization": "Rezat"
+      },
+      "sk": {
+        "value": "Rezať"
+      },
+      "sl": {
+        "value": "Rezati"
+      },
+      "sq": {
+        "value": "Pres",
+        "description": "Të ndash me mjet të mprehtë"
+      },
+      "sv": {
+        "value": "Att skära"
+      },
+      "sw": {
+        "value": "Kukata"
+      },
+      "th": {
+        "value": "ตัด",
+        "romanization": "tat"
+      },
+      "tr": {
+        "value": "Kesmek"
+      },
+      "uk": {
+        "value": "Різати",
+        "romanization": "Rizaty"
+      },
+      "ur": {
+        "value": "کاٹنا",
+        "romanization": "kāṭnā"
+      },
+      "uz": {
+        "value": "Kesmoq"
+      },
+      "vi": {
+        "value": "Cắt"
+      },
+      "zh": {
+        "value": "切",
+        "romanization": "qiē"
+      },
+      "not_applicable_to": [
+        "sq"
+      ]
+    },
+    "remove": {
+      "ar": {
+        "value": "يزيل",
+        "romanization": "yuzil"
+      },
+      "az": {
+        "value": "Çıxarmaq"
+      },
+      "be": {
+        "value": "Выдаліць"
+      },
+      "bg": {
+        "value": "Да махна",
+        "romanization": "Da mahna"
+      },
+      "bn": {
+        "value": "অপসারণ করা",
+        "romanization": "oposaron kora"
+      },
+      "ca": {
+        "value": "Treure"
+      },
+      "cs": {
+        "value": "Odstranit"
+      },
+      "da": {
+        "value": "At fjerne"
+      },
+      "de": {
+        "value": "Entfernen"
+      },
+      "el": {
+        "value": "Αφαιρώ",
+        "romanization": "Afairo"
+      },
+      "en": {
+        "value": "To remove"
+      },
+      "es": {
+        "value": "Quitar"
+      },
+      "fa": {
+        "value": "برداشتن",
+        "romanization": "bardashtan"
+      },
+      "fi": {
+        "value": "Poistaa"
+      },
+      "fil": {
+        "value": "Alisin"
+      },
+      "fr": {
+        "value": "Retirer"
+      },
+      "ga": {
+        "value": "Baint"
+      },
+      "ha": {
+        "value": "Cire"
+      },
+      "he": {
+        "value": "להסיר",
+        "romanization": "lehasir"
+      },
+      "hi": {
+        "value": "हटाना",
+        "romanization": "haṭānā"
+      },
+      "hu": {
+        "value": "Eltávolítani"
+      },
+      "hr": {
+        "value": "Ukloniti"
+      },
+      "id": {
+        "value": "Menyingkirkan"
+      },
+      "is": {
+        "value": "Að fjarlægja"
+      },
+      "it": {
+        "value": "Rimuovere"
+      },
+      "ja": {
+        "value": "取り除く",
+        "hiragana": "とりのぞく",
+        "katakana": "トリノゾク",
+        "kanji": "取り除く",
+        "romanization": "torinozoku"
+      },
+      "ko": {
+        "value": "치우다",
+        "romanization": "chiuda"
+      },
+      "lt": {
+        "value": "Pašalinti"
+      },
+      "lv": {
+        "value": "Noņemt"
+      },
+      "mn": {
+        "value": "Арилгах",
+        "romanization": "Arilgakh"
+      },
+      "ms": {
+        "value": "Mengeluarkan"
+      },
+      "nb": {
+        "value": "Å fjerne"
+      },
+      "nl": {
+        "value": "Verwijderen"
+      },
+      "pl": {
+        "value": "Usunąć"
+      },
+      "pt-BR": {
+        "value": "Remover"
+      },
+      "pt-PT": {
+        "value": "Remover"
+      },
+      "ro": {
+        "value": "A îndepărta"
+      },
+      "ru": {
+        "value": "Удалять",
+        "romanization": "Udalyat"
+      },
+      "sk": {
+        "value": "Odstrániť"
+      },
+      "sl": {
+        "value": "Odstraniti"
+      },
+      "sq": {
+        "value": "Heq"
+      },
+      "sv": {
+        "value": "Att ta bort"
+      },
+      "sw": {
+        "value": "Kuondoa"
+      },
+      "th": {
+        "value": "เอาออก",
+        "romanization": "ao ok"
+      },
+      "tr": {
+        "value": "Kaldırmak"
+      },
+      "uk": {
+        "value": "Видаляти",
+        "romanization": "Vydalyaty"
+      },
+      "ur": {
+        "value": "ہٹانا",
+        "romanization": "haṭānā"
+      },
+      "uz": {
+        "value": "Olib tashlamoq"
+      },
+      "vi": {
+        "value": "Gỡ bỏ"
+      },
+      "zh": {
+        "value": "拿走",
+        "romanization": "názǒu"
+      }
+    },
+    "kiss": {
+      "ar": {
+        "value": "يقبل",
+        "romanization": "yuqabbil"
+      },
+      "az": {
+        "value": "Öpmək"
+      },
+      "be": {
+        "value": "Пацалаваць"
+      },
+      "bg": {
+        "value": "Да целуна",
+        "romanization": "Da tseluna"
+      },
+      "bn": {
+        "value": "চুম্বন করা",
+        "romanization": "chumbon kora"
+      },
+      "ca": {
+        "value": "Besar"
+      },
+      "cs": {
+        "value": "Líbat"
+      },
+      "da": {
+        "value": "At kysse"
+      },
+      "de": {
+        "value": "Küssen"
+      },
+      "el": {
+        "value": "Φιλώ",
+        "romanization": "Filo"
+      },
+      "en": {
+        "value": "To kiss"
+      },
+      "es": {
+        "value": "Besar"
+      },
+      "fa": {
+        "value": "بوسیدن",
+        "romanization": "busidan"
+      },
+      "fi": {
+        "value": "Suudella"
+      },
+      "fil": {
+        "value": "Humalik"
+      },
+      "fr": {
+        "value": "Embrasser"
+      },
+      "ga": {
+        "value": "Póg"
+      },
+      "ha": {
+        "value": "Sumbata"
+      },
+      "he": {
+        "value": "לנשק",
+        "romanization": "lenashek"
+      },
+      "hi": {
+        "value": "चूमना",
+        "romanization": "chūmnā"
+      },
+      "hu": {
+        "value": "Csókolni"
+      },
+      "hr": {
+        "value": "Poljubiti"
+      },
+      "id": {
+        "value": "Mencium"
+      },
+      "is": {
+        "value": "Að kyssa"
+      },
+      "it": {
+        "value": "Baciare"
+      },
+      "ja": {
+        "value": "キスする",
+        "hiragana": "きすする",
+        "katakana": "キススル",
+        "romanization": "kisu suru"
+      },
+      "ko": {
+        "value": "키스하다",
+        "romanization": "kiseuhada"
+      },
+      "lt": {
+        "value": "Bučiuoti"
+      },
+      "lv": {
+        "value": "Skūpstīt"
+      },
+      "mn": {
+        "value": "Үнсэх",
+        "romanization": "Ünsekh"
+      },
+      "ms": {
+        "value": "Mencium"
+      },
+      "nb": {
+        "value": "Å kysse"
+      },
+      "nl": {
+        "value": "Zoenen"
+      },
+      "pl": {
+        "value": "Całować"
+      },
+      "pt-BR": {
+        "value": "Beijar"
+      },
+      "pt-PT": {
+        "value": "Beijar"
+      },
+      "ro": {
+        "value": "A săruta"
+      },
+      "ru": {
+        "value": "Целовать",
+        "romanization": "Tselovat"
+      },
+      "sk": {
+        "value": "Bozkať"
+      },
+      "sl": {
+        "value": "Poljubiti"
+      },
+      "sq": {
+        "value": "Puth"
+      },
+      "sv": {
+        "value": "Att kyssa"
+      },
+      "sw": {
+        "value": "Kubusu"
+      },
+      "th": {
+        "value": "จูบ",
+        "romanization": "chup"
+      },
+      "tr": {
+        "value": "Öpmek"
+      },
+      "uk": {
+        "value": "Цілувати",
+        "romanization": "Tsiluvaty"
+      },
+      "ur": {
+        "value": "چومنا",
+        "romanization": "chūmnā"
+      },
+      "uz": {
+        "value": "O‘pmoq"
+      },
+      "vi": {
+        "value": "Hôn"
+      },
+      "zh": {
+        "value": "吻",
+        "romanization": "wěn"
+      }
+    },
+    "hug": {
+      "ar": {
+        "value": "يعانق",
+        "romanization": "yu'aniq"
+      },
+      "az": {
+        "value": "Qucaqlamaq"
+      },
+      "be": {
+        "value": "Абдымаць"
+      },
+      "bg": {
+        "value": "Да прегърна",
+        "romanization": "Da pregarna"
+      },
+      "bn": {
+        "value": "আলিঙ্গন করা",
+        "romanization": "alinggon kora"
+      },
+      "ca": {
+        "value": "Abraçar"
+      },
+      "cs": {
+        "value": "Objímat"
+      },
+      "da": {
+        "value": "At kramme"
+      },
+      "de": {
+        "value": "Umarmen"
+      },
+      "el": {
+        "value": "Αγκαλιάζω",
+        "romanization": "Angaliazo"
+      },
+      "en": {
+        "value": "To hug"
+      },
+      "es": {
+        "value": "Abrazar"
+      },
+      "fa": {
+        "value": "بغل کردن",
+        "romanization": "baghal kardan"
+      },
+      "fi": {
+        "value": "Halata"
+      },
+      "fil": {
+        "value": "Yumakap"
+      },
+      "fr": {
+        "value": "Serrer dans ses bras"
+      },
+      "ga": {
+        "value": "Barróg a thabhairt"
+      },
+      "ha": {
+        "value": "Runguma"
+      },
+      "he": {
+        "value": "לחבק",
+        "romanization": "lekhabek"
+      },
+      "hi": {
+        "value": "गले लगाना",
+        "romanization": "gale lagānā"
+      },
+      "hu": {
+        "value": "Ölelni"
+      },
+      "hr": {
+        "value": "Zagrliti"
+      },
+      "id": {
+        "value": "Memeluk"
+      },
+      "is": {
+        "value": "Að faðma"
+      },
+      "it": {
+        "value": "Abbracciare"
+      },
+      "ja": {
+        "value": "抱きしめる",
+        "hiragana": "だきしめる",
+        "katakana": "ダキシメル",
+        "kanji": "抱きしめる",
+        "romanization": "dakishimeru"
+      },
+      "ko": {
+        "value": "안아주다",
+        "romanization": "anajuda"
+      },
+      "lt": {
+        "value": "Apkabinti"
+      },
+      "lv": {
+        "value": "Apskaut"
+      },
+      "mn": {
+        "value": "Тэврэх",
+        "romanization": "Tevrekh"
+      },
+      "ms": {
+        "value": "Memeluk"
+      },
+      "nb": {
+        "value": "Å klemme"
+      },
+      "nl": {
+        "value": "Knuffelen"
+      },
+      "pl": {
+        "value": "Przytulać"
+      },
+      "pt-BR": {
+        "value": "Abraçar"
+      },
+      "pt-PT": {
+        "value": "Abraçar"
+      },
+      "ro": {
+        "value": "A îmbrățișa"
+      },
+      "ru": {
+        "value": "Обнимать",
+        "romanization": "Obnimat"
+      },
+      "sk": {
+        "value": "Objímať"
+      },
+      "sl": {
+        "value": "Objeti"
+      },
+      "sq": {
+        "value": "Përqafoj"
+      },
+      "sv": {
+        "value": "Att krama"
+      },
+      "sw": {
+        "value": "Kukumbatia"
+      },
+      "th": {
+        "value": "กอด",
+        "romanization": "kot"
+      },
+      "tr": {
+        "value": "Sarılmak"
+      },
+      "uk": {
+        "value": "Обіймати",
+        "romanization": "Obiymaty"
+      },
+      "ur": {
+        "value": "گلے لگانا",
+        "romanization": "gale lagānā"
+      },
+      "uz": {
+        "value": "Quchoqlamoq"
+      },
+      "vi": {
+        "value": "Ôm"
+      },
+      "zh": {
+        "value": "拥抱",
+        "romanization": "yōngbào"
+      }
+    },
+    "agree": {
+      "ar": {
+        "value": "يوافق",
+        "romanization": "yuwafiq"
+      },
+      "az": {
+        "value": "Razılaşmaq"
+      },
+      "be": {
+        "value": "Пагадзіцца"
+      },
+      "bg": {
+        "value": "Да се съглася",
+        "romanization": "Da se saglasya"
+      },
+      "bn": {
+        "value": "একমত হওয়া",
+        "romanization": "ekmot hooya"
+      },
+      "ca": {
+        "value": "Estar d’acord"
+      },
+      "cs": {
+        "value": "Souhlasit"
+      },
+      "da": {
+        "value": "At være enig"
+      },
+      "de": {
+        "value": "Zustimmen"
+      },
+      "el": {
+        "value": "Συμφωνώ",
+        "romanization": "Symfono"
+      },
+      "en": {
+        "value": "To agree"
+      },
+      "es": {
+        "value": "Estar de acuerdo"
+      },
+      "fa": {
+        "value": "موافقت کردن",
+        "romanization": "movafeghat kardan"
+      },
+      "fi": {
+        "value": "Olla samaa mieltä"
+      },
+      "fil": {
+        "value": "Sumang-ayon"
+      },
+      "fr": {
+        "value": "Être d’accord"
+      },
+      "ga": {
+        "value": "Aontú"
+      },
+      "ha": {
+        "value": "Yarda"
+      },
+      "he": {
+        "value": "להסכים",
+        "romanization": "lehaskim"
+      },
+      "hi": {
+        "value": "सहमत होना",
+        "romanization": "sahmat honā"
+      },
+      "hu": {
+        "value": "Egyetérteni"
+      },
+      "hr": {
+        "value": "Složiti se"
+      },
+      "id": {
+        "value": "Setuju"
+      },
+      "is": {
+        "value": "Að vera sammála"
+      },
+      "it": {
+        "value": "Essere d’accordo"
+      },
+      "ja": {
+        "value": "同意する",
+        "hiragana": "どういする",
+        "katakana": "ドウイスル",
+        "kanji": "同意する",
+        "romanization": "dōi suru"
+      },
+      "ko": {
+        "value": "동의하다",
+        "romanization": "donguihada"
+      },
+      "lt": {
+        "value": "Sutikti"
+      },
+      "lv": {
+        "value": "Piekrist"
+      },
+      "mn": {
+        "value": "Санал нийлэх",
+        "romanization": "Sanal niylekh"
+      },
+      "ms": {
+        "value": "Bersetuju"
+      },
+      "nb": {
+        "value": "Å være enig"
+      },
+      "nl": {
+        "value": "Het eens zijn"
+      },
+      "pl": {
+        "value": "Zgodzić się"
+      },
+      "pt-BR": {
+        "value": "Concordar"
+      },
+      "pt-PT": {
+        "value": "Concordar"
+      },
+      "ro": {
+        "value": "A fi de acord"
+      },
+      "ru": {
+        "value": "Соглашаться",
+        "romanization": "Soglashatsya"
+      },
+      "sk": {
+        "value": "Súhlasiť"
+      },
+      "sl": {
+        "value": "Strinjati se"
+      },
+      "sq": {
+        "value": "Pajtohem"
+      },
+      "sv": {
+        "value": "Att hålla med"
+      },
+      "sw": {
+        "value": "Kukubaliana"
+      },
+      "th": {
+        "value": "เห็นด้วย",
+        "romanization": "hen duai"
+      },
+      "tr": {
+        "value": "Katılmak"
+      },
+      "uk": {
+        "value": "Погоджуватися",
+        "romanization": "Pohodzhuvatysya"
+      },
+      "ur": {
+        "value": "اتفاق کرنا",
+        "romanization": "ittifāq karnā"
+      },
+      "uz": {
+        "value": "Rozilik bildirmoq"
+      },
+      "vi": {
+        "value": "Đồng ý"
+      },
+      "zh": {
+        "value": "同意",
+        "romanization": "tóngyì"
+      }
+    },
+    "disagree": {
+      "ar": {
+        "value": "يختلف",
+        "romanization": "yakhtalif"
+      },
+      "az": {
+        "value": "Razılaşmamaq"
+      },
+      "be": {
+        "value": "Не згаджацца"
+      },
+      "bg": {
+        "value": "Да не се съглася",
+        "romanization": "Da ne se saglasya"
+      },
+      "bn": {
+        "value": "দ্বিমত পোষণ করা",
+        "romanization": "dbimot poshon kora"
+      },
+      "ca": {
+        "value": "No estar d’acord"
+      },
+      "cs": {
+        "value": "Nesouhlasit"
+      },
+      "da": {
+        "value": "At være uenig"
+      },
+      "de": {
+        "value": "Nicht einverstanden sein"
+      },
+      "el": {
+        "value": "Διαφωνώ",
+        "romanization": "Diafono"
+      },
+      "en": {
+        "value": "To disagree"
+      },
+      "es": {
+        "value": "No estar de acuerdo"
+      },
+      "fa": {
+        "value": "مخالفت کردن",
+        "romanization": "mokhalefat kardan"
+      },
+      "fi": {
+        "value": "Olla eri mieltä"
+      },
+      "fil": {
+        "value": "Hindi sumang-ayon"
+      },
+      "fr": {
+        "value": "Ne pas être d’accord"
+      },
+      "ga": {
+        "value": "Easaontú"
+      },
+      "ha": {
+        "value": "Rashin yarda"
+      },
+      "he": {
+        "value": "לא להסכים",
+        "romanization": "lo lehaskim"
+      },
+      "hi": {
+        "value": "असहमत होना",
+        "romanization": "asahmat honā"
+      },
+      "hu": {
+        "value": "Nem egyetérteni"
+      },
+      "hr": {
+        "value": "Ne složiti se"
+      },
+      "id": {
+        "value": "Tidak setuju"
+      },
+      "is": {
+        "value": "Að vera ósammála"
+      },
+      "it": {
+        "value": "Non essere d’accordo"
+      },
+      "ja": {
+        "value": "反対する",
+        "hiragana": "はんたいする",
+        "katakana": "ハンタイスル",
+        "kanji": "反対する",
+        "romanization": "hantai suru"
+      },
+      "ko": {
+        "value": "동의하지 않다",
+        "romanization": "donguihaji anta"
+      },
+      "lt": {
+        "value": "Nesutikti"
+      },
+      "lv": {
+        "value": "Nepiekrist"
+      },
+      "mn": {
+        "value": "Санал нийлэхгүй байх",
+        "romanization": "Sanal niylekhgüy baykh"
+      },
+      "ms": {
+        "value": "Tidak setuju"
+      },
+      "nb": {
+        "value": "Å være uenig"
+      },
+      "nl": {
+        "value": "Het oneens zijn"
+      },
+      "pl": {
+        "value": "Nie zgadzać się"
+      },
+      "pt-BR": {
+        "value": "Discordar"
+      },
+      "pt-PT": {
+        "value": "Discordar"
+      },
+      "ro": {
+        "value": "A fi în dezacord"
+      },
+      "ru": {
+        "value": "Не соглашаться",
+        "romanization": "Ne soglashatsya"
+      },
+      "sk": {
+        "value": "Nesúhlasiť"
+      },
+      "sl": {
+        "value": "Ne strinjati se"
+      },
+      "sq": {
+        "value": "Nuk pajtohem"
+      },
+      "sv": {
+        "value": "Att inte hålla med"
+      },
+      "sw": {
+        "value": "Kutokubaliana"
+      },
+      "th": {
+        "value": "ไม่เห็นด้วย",
+        "romanization": "mai hen duai"
+      },
+      "tr": {
+        "value": "Katılmamak"
+      },
+      "uk": {
+        "value": "Не погоджуватися",
+        "romanization": "Ne pohodzhuvatysya"
+      },
+      "ur": {
+        "value": "اختلاف کرنا",
+        "romanization": "ikhtilāf karnā"
+      },
+      "uz": {
+        "value": "Kelishmovchilik qilmoq"
+      },
+      "vi": {
+        "value": "Không đồng ý"
+      },
+      "zh": {
+        "value": "不同意",
+        "romanization": "bù tóngyì"
+      }
+    },
+    "promise": {
+      "ar": {
+        "value": "يعد",
+        "romanization": "ya'id"
+      },
+      "az": {
+        "value": "Söz vermək"
+      },
+      "be": {
+        "value": "Абяцаць"
+      },
+      "bg": {
+        "value": "Да обещая",
+        "romanization": "Da obeshtaya"
+      },
+      "bn": {
+        "value": "প্রতিশ্রুতি দেওয়া",
+        "romanization": "protishruti deoya"
+      },
+      "ca": {
+        "value": "Prometre"
+      },
+      "cs": {
+        "value": "Slibovat"
+      },
+      "da": {
+        "value": "At love"
+      },
+      "de": {
+        "value": "Versprechen"
+      },
+      "el": {
+        "value": "Υπόσχομαι",
+        "romanization": "Yposchomai"
+      },
+      "en": {
+        "value": "To promise"
+      },
+      "es": {
+        "value": "Prometer"
+      },
+      "fa": {
+        "value": "قول دادن",
+        "romanization": "ghol dadan"
+      },
+      "fi": {
+        "value": "Luvata"
+      },
+      "fil": {
+        "value": "Mangako"
+      },
+      "fr": {
+        "value": "Promettre"
+      },
+      "ga": {
+        "value": "Gealladh"
+      },
+      "ha": {
+        "value": "Yi alkawari"
+      },
+      "he": {
+        "value": "להבטיח",
+        "romanization": "lehavtiakh"
+      },
+      "hi": {
+        "value": "वादा करना",
+        "romanization": "vādā karnā"
+      },
+      "hu": {
+        "value": "Ígérni"
+      },
+      "hr": {
+        "value": "Obećati"
+      },
+      "id": {
+        "value": "Berjanji"
+      },
+      "is": {
+        "value": "Að lofa"
+      },
+      "it": {
+        "value": "Promettere"
+      },
+      "ja": {
+        "value": "約束する",
+        "hiragana": "やくそくする",
+        "katakana": "ヤクソクスル",
+        "kanji": "約束する",
+        "romanization": "yakusoku suru"
+      },
+      "ko": {
+        "value": "약속하다",
+        "romanization": "yaksokada"
+      },
+      "lt": {
+        "value": "Pažadėti"
+      },
+      "lv": {
+        "value": "Solīt"
+      },
+      "mn": {
+        "value": "Амлах",
+        "romanization": "Amlakh"
+      },
+      "ms": {
+        "value": "Berjanji"
+      },
+      "nb": {
+        "value": "Å love"
+      },
+      "nl": {
+        "value": "Beloven"
+      },
+      "pl": {
+        "value": "Obiecywać"
+      },
+      "pt-BR": {
+        "value": "Prometer"
+      },
+      "pt-PT": {
+        "value": "Prometer"
+      },
+      "ro": {
+        "value": "A promite"
+      },
+      "ru": {
+        "value": "Обещать",
+        "romanization": "Obeshchat"
+      },
+      "sk": {
+        "value": "Sľúbiť"
+      },
+      "sl": {
+        "value": "Obljubiti"
+      },
+      "sq": {
+        "value": "Premtoj"
+      },
+      "sv": {
+        "value": "Att lova"
+      },
+      "sw": {
+        "value": "Kuahidi"
+      },
+      "th": {
+        "value": "สัญญา",
+        "romanization": "sanya"
+      },
+      "tr": {
+        "value": "Söz vermek"
+      },
+      "uk": {
+        "value": "Обіцяти",
+        "romanization": "Obitsyaty"
+      },
+      "ur": {
+        "value": "وعدہ کرنا",
+        "romanization": "wāda karnā"
+      },
+      "uz": {
+        "value": "Va’da bermoq"
+      },
+      "vi": {
+        "value": "Hứa"
+      },
+      "zh": {
+        "value": "承诺",
+        "romanization": "chéngnuò"
+      }
+    },
+    "apologize": {
+      "ar": {
+        "value": "يعتذر",
+        "romanization": "ya'tadhir"
+      },
+      "az": {
+        "value": "Üzr istəmək"
+      },
+      "be": {
+        "value": "Прасіць прабачэння"
+      },
+      "bg": {
+        "value": "Да се извиня",
+        "romanization": "Da se izvinya"
+      },
+      "bn": {
+        "value": "ক্ষমা চাওয়া",
+        "romanization": "kshoma chaoya"
+      },
+      "ca": {
+        "value": "Disculpar-se"
+      },
+      "cs": {
+        "value": "Omluvit se"
+      },
+      "da": {
+        "value": "At undskylde"
+      },
+      "de": {
+        "value": "Sich entschuldigen"
+      },
+      "el": {
+        "value": "Ζητώ συγγνώμη",
+        "romanization": "Zito syngnomi"
+      },
+      "en": {
+        "value": "To apologize"
+      },
+      "es": {
+        "value": "Pedir disculpas"
+      },
+      "fa": {
+        "value": "عذرخواهی کردن",
+        "romanization": "ozrkhahi kardan"
+      },
+      "fi": {
+        "value": "Pyytää anteeksi"
+      },
+      "fil": {
+        "value": "Humingi ng tawad"
+      },
+      "fr": {
+        "value": "S’excuser"
+      },
+      "ga": {
+        "value": "Leithscéal a ghabháil"
+      },
+      "ha": {
+        "value": "Yi hakuri"
+      },
+      "he": {
+        "value": "להתנצל",
+        "romanization": "lehitnatsel"
+      },
+      "hi": {
+        "value": "माफ़ी माँगना",
+        "romanization": "māfī māngnā"
+      },
+      "hu": {
+        "value": "Bocsánatot kérni"
+      },
+      "hr": {
+        "value": "Ispričati se"
+      },
+      "id": {
+        "value": "Meminta maaf"
+      },
+      "is": {
+        "value": "Að biðjast afsökunar"
+      },
+      "it": {
+        "value": "Chiedere scusa"
+      },
+      "ja": {
+        "value": "謝る",
+        "hiragana": "あやまる",
+        "katakana": "アヤマル",
+        "kanji": "謝る",
+        "romanization": "ayamaru"
+      },
+      "ko": {
+        "value": "사과하다",
+        "romanization": "sagwahada"
+      },
+      "lt": {
+        "value": "Atsiprašyti"
+      },
+      "lv": {
+        "value": "Atvainoties"
+      },
+      "mn": {
+        "value": "Уучлалт гуйх",
+        "romanization": "Uuchlalt guykh"
+      },
+      "ms": {
+        "value": "Meminta maaf"
+      },
+      "nb": {
+        "value": "Å be om unnskyldning"
+      },
+      "nl": {
+        "value": "Zich verontschuldigen"
+      },
+      "pl": {
+        "value": "Przepraszać"
+      },
+      "pt-BR": {
+        "value": "Pedir desculpas"
+      },
+      "pt-PT": {
+        "value": "Pedir desculpa"
+      },
+      "ro": {
+        "value": "A-și cere scuze"
+      },
+      "ru": {
+        "value": "Извиняться",
+        "romanization": "Izvinyatsya"
+      },
+      "sk": {
+        "value": "Ospravedlniť sa"
+      },
+      "sl": {
+        "value": "Opravičiti se"
+      },
+      "sq": {
+        "value": "Kërkoj falje"
+      },
+      "sv": {
+        "value": "Att be om ursäkt"
+      },
+      "sw": {
+        "value": "Kuomba msamaha"
+      },
+      "th": {
+        "value": "ขอโทษ",
+        "romanization": "kho thot"
+      },
+      "tr": {
+        "value": "Özür dilemek"
+      },
+      "uk": {
+        "value": "Вибачатися",
+        "romanization": "Vybachatysya"
+      },
+      "ur": {
+        "value": "معافی مانگنا",
+        "romanization": "māfī māngnā"
+      },
+      "uz": {
+        "value": "Kechirim so‘ramoq"
+      },
+      "vi": {
+        "value": "Xin lỗi"
+      },
+      "zh": {
+        "value": "道歉",
+        "romanization": "dàoqiàn"
+      }
+    },
+    "forgive": {
+      "ar": {
+        "value": "يغفر",
+        "romanization": "yaghfir"
+      },
+      "az": {
+        "value": "Bağışlamaq"
+      },
+      "be": {
+        "value": "Прабачыць"
+      },
+      "bg": {
+        "value": "Да простя",
+        "romanization": "Da prostya"
+      },
+      "bn": {
+        "value": "ক্ষমা করা",
+        "romanization": "kshoma kora"
+      },
+      "ca": {
+        "value": "Perdonar"
+      },
+      "cs": {
+        "value": "Odpustit"
+      },
+      "da": {
+        "value": "At tilgive"
+      },
+      "de": {
+        "value": "Vergeben"
+      },
+      "el": {
+        "value": "Συγχωρώ",
+        "romanization": "Synchoro"
+      },
+      "en": {
+        "value": "To forgive"
+      },
+      "es": {
+        "value": "Perdonar"
+      },
+      "fa": {
+        "value": "بخشیدن",
+        "romanization": "bakhshidan"
+      },
+      "fi": {
+        "value": "Antaa anteeksi"
+      },
+      "fil": {
+        "value": "Patawarin"
+      },
+      "fr": {
+        "value": "Pardonner"
+      },
+      "ga": {
+        "value": "Maitheamh"
+      },
+      "ha": {
+        "value": "Gafarta"
+      },
+      "he": {
+        "value": "לסלוח",
+        "romanization": "lisloakh"
+      },
+      "hi": {
+        "value": "माफ़ करना",
+        "romanization": "māf karnā"
+      },
+      "hu": {
+        "value": "Megbocsátani"
+      },
+      "hr": {
+        "value": "Oprostiti"
+      },
+      "id": {
+        "value": "Memaafkan"
+      },
+      "is": {
+        "value": "Að fyrirgefa"
+      },
+      "it": {
+        "value": "Perdonare"
+      },
+      "ja": {
+        "value": "許す",
+        "hiragana": "ゆるす",
+        "katakana": "ユルス",
+        "kanji": "許す",
+        "romanization": "yurusu"
+      },
+      "ko": {
+        "value": "용서하다",
+        "romanization": "yongseohada"
+      },
+      "lt": {
+        "value": "Atleisti"
+      },
+      "lv": {
+        "value": "Piedot"
+      },
+      "mn": {
+        "value": "Уучлах",
+        "romanization": "Uuchlakh"
+      },
+      "ms": {
+        "value": "Memaafkan"
+      },
+      "nb": {
+        "value": "Å tilgi"
+      },
+      "nl": {
+        "value": "Vergeven"
+      },
+      "pl": {
+        "value": "Wybaczać"
+      },
+      "pt-BR": {
+        "value": "Perdoar"
+      },
+      "pt-PT": {
+        "value": "Perdoar"
+      },
+      "ro": {
+        "value": "A ierta"
+      },
+      "ru": {
+        "value": "Прощать",
+        "romanization": "Proshchat"
+      },
+      "sk": {
+        "value": "Odpustiť"
+      },
+      "sl": {
+        "value": "Odpustiti"
+      },
+      "sq": {
+        "value": "Fal"
+      },
+      "sv": {
+        "value": "Att förlåta"
+      },
+      "sw": {
+        "value": "Kusamehe"
+      },
+      "th": {
+        "value": "ให้อภัย",
+        "romanization": "hai aphai"
+      },
+      "tr": {
+        "value": "Affetmek"
+      },
+      "uk": {
+        "value": "Прощати",
+        "romanization": "Proshchaty"
+      },
+      "ur": {
+        "value": "معاف کرنا",
+        "romanization": "māf karnā"
+      },
+      "uz": {
+        "value": "Kechirmoq"
+      },
+      "vi": {
+        "value": "Tha thứ"
+      },
+      "zh": {
+        "value": "原谅",
+        "romanization": "yuánliàng"
+      }
+    },
+    "kill": {
+      "ar": {
+        "value": "يقتل",
+        "romanization": "yaqtul"
+      },
+      "az": {
+        "value": "Öldürmək"
+      },
+      "be": {
+        "value": "Забіваць"
+      },
+      "bg": {
+        "value": "Да убия",
+        "romanization": "Da ubiya"
+      },
+      "bn": {
+        "value": "হত্যা করা",
+        "romanization": "hotta kora"
+      },
+      "ca": {
+        "value": "Matar"
+      },
+      "cs": {
+        "value": "Zabít"
+      },
+      "da": {
+        "value": "At dræbe"
+      },
+      "de": {
+        "value": "Töten"
+      },
+      "el": {
+        "value": "Σκοτώνω",
+        "romanization": "Skotono"
+      },
+      "en": {
+        "value": "To kill"
+      },
+      "es": {
+        "value": "Matar"
+      },
+      "fa": {
+        "value": "کشتن",
+        "romanization": "koshtan"
+      },
+      "fi": {
+        "value": "Tappaa"
+      },
+      "fil": {
+        "value": "Pumatay"
+      },
+      "fr": {
+        "value": "Tuer"
+      },
+      "ga": {
+        "value": "Marú"
+      },
+      "ha": {
+        "value": "Kashe"
+      },
+      "he": {
+        "value": "להרוג",
+        "romanization": "laharog"
+      },
+      "hi": {
+        "value": "मारना",
+        "romanization": "mārnā"
+      },
+      "hu": {
+        "value": "Megölni"
+      },
+      "hr": {
+        "value": "Ubiti"
+      },
+      "id": {
+        "value": "Membunuh"
+      },
+      "is": {
+        "value": "Að drepa"
+      },
+      "it": {
+        "value": "Uccidere"
+      },
+      "ja": {
+        "value": "殺す",
+        "hiragana": "ころす",
+        "katakana": "コロス",
+        "kanji": "殺す",
+        "romanization": "korosu"
+      },
+      "ko": {
+        "value": "죽이다",
+        "romanization": "jugida"
+      },
+      "lt": {
+        "value": "Nužudyti"
+      },
+      "lv": {
+        "value": "Nogalināt"
+      },
+      "mn": {
+        "value": "Алах",
+        "romanization": "Alakh"
+      },
+      "ms": {
+        "value": "Membunuh"
+      },
+      "nb": {
+        "value": "Å drepe"
+      },
+      "nl": {
+        "value": "Doden"
+      },
+      "pl": {
+        "value": "Zabić"
+      },
+      "pt-BR": {
+        "value": "Matar"
+      },
+      "pt-PT": {
+        "value": "Matar"
+      },
+      "ro": {
+        "value": "A ucide"
+      },
+      "ru": {
+        "value": "Убивать",
+        "romanization": "Ubivat"
+      },
+      "sk": {
+        "value": "Zabiť"
+      },
+      "sl": {
+        "value": "Ubiti"
+      },
+      "sq": {
+        "value": "Vras"
+      },
+      "sv": {
+        "value": "Att döda"
+      },
+      "sw": {
+        "value": "Kuua"
+      },
+      "th": {
+        "value": "ฆ่า",
+        "romanization": "kha"
+      },
+      "tr": {
+        "value": "Öldürmek"
+      },
+      "uk": {
+        "value": "Вбивати",
+        "romanization": "Vbyvaty"
+      },
+      "ur": {
+        "value": "مار ڈالنا",
+        "romanization": "mār ḍālnā"
+      },
+      "uz": {
+        "value": "O‘ldirmoq"
+      },
+      "vi": {
+        "value": "Giết"
+      },
+      "zh": {
+        "value": "杀",
+        "romanization": "shā"
+      }
+    }
+  }
+}

@@ -1,0 +1,1794 @@
+{
+  "default": {
+    "deck_of_cards": {
+      "ar": {
+        "value": "أوراق اللعب",
+        "romanization": "awraq al-la'ib"
+      },
+      "az": {
+        "value": "Kart dəsti"
+      },
+      "be": {
+        "value": "Калода карт"
+      },
+      "bg": {
+        "value": "Тесте карти",
+        "romanization": "Teste karti"
+      },
+      "bn": {
+        "value": "তাসের প্যাকেট",
+        "romanization": "taser pakeṭ"
+      },
+      "ca": {
+        "value": "Baralla de cartes",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Balíček karet"
+      },
+      "da": {
+        "value": "Et spil kort"
+      },
+      "de": {
+        "value": "Kartendeck",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τράπουλα",
+        "article": "η",
+        "romanization": "Trapoula"
+      },
+      "en": {
+        "value": "Deck of cards"
+      },
+      "es": {
+        "value": "Baraja",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دسته ورق",
+        "romanization": "dasteh varagh"
+      },
+      "fi": {
+        "value": "Korttipakka"
+      },
+      "fil": {
+        "value": "Baraha"
+      },
+      "fr": {
+        "value": "Jeu de cartes",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Paca cártaí"
+      },
+      "ha": {
+        "value": "Tarin katunan wasa"
+      },
+      "he": {
+        "value": "חפיסת קלפים",
+        "romanization": "khafisat klafim"
+      },
+      "hi": {
+        "value": "ताश की गड्डी",
+        "romanization": "tāsh kī gaḍḍī"
+      },
+      "hu": {
+        "value": "Kártyapakli"
+      },
+      "hr": {
+        "value": "Špil karata"
+      },
+      "id": {
+        "value": "Setumpuk kartu"
+      },
+      "is": {
+        "value": "Spilastokkur"
+      },
+      "it": {
+        "value": "Mazzo di carte",
+        "article": "il"
+      },
+      "ja": {
+        "value": "トランプ",
+        "hiragana": "とらんぷ",
+        "katakana": "トランプ",
+        "romanization": "toranpu"
+      },
+      "ko": {
+        "value": "카드 한 벌",
+        "romanization": "kadeu han beol"
+      },
+      "lt": {
+        "value": "Kortų kaladė"
+      },
+      "lv": {
+        "value": "Kāršu kava"
+      },
+      "mn": {
+        "value": "Хөзрийн багц",
+        "romanization": "Khözriyn bagts"
+      },
+      "ms": {
+        "value": "Set kad"
+      },
+      "nb": {
+        "value": "Kortstokk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kaartspel",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Talia kart"
+      },
+      "pt-BR": {
+        "value": "Baralho",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Baralho",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pachet de cărți"
+      },
+      "ru": {
+        "value": "Колода карт",
+        "romanization": "Koloda kart"
+      },
+      "sk": {
+        "value": "Balíček kariet"
+      },
+      "sl": {
+        "value": "Komplet kart"
+      },
+      "sq": {
+        "value": "Pako letrash"
+      },
+      "sv": {
+        "value": "Kortlek",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Staha ya kadi"
+      },
+      "th": {
+        "value": "สำรับไพ่",
+        "romanization": "samrap phai"
+      },
+      "tr": {
+        "value": "İskambil destesi"
+      },
+      "uk": {
+        "value": "Колода карт",
+        "romanization": "Koloda kart"
+      },
+      "ur": {
+        "value": "تاش کے پتے",
+        "romanization": "tāsh ke patte"
+      },
+      "uz": {
+        "value": "Karta paki"
+      },
+      "vi": {
+        "value": "Bộ bài"
+      },
+      "zh": {
+        "value": "扑克牌",
+        "romanization": "pūkèpái"
+      }
+    },
+    "card": {
+      "ar": {
+        "value": "ورقة لعب",
+        "romanization": "waraqat la'ib"
+      },
+      "az": {
+        "value": "Kart"
+      },
+      "be": {
+        "value": "Карта"
+      },
+      "bg": {
+        "value": "Карта",
+        "romanization": "Karta"
+      },
+      "bn": {
+        "value": "তাস",
+        "romanization": "tas"
+      },
+      "ca": {
+        "value": "Carta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Karta"
+      },
+      "da": {
+        "value": "Kort",
+        "article": "et"
+      },
+      "de": {
+        "value": "Karte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τραπουλόχαρτο",
+        "article": "το",
+        "romanization": "Trapoulocharto"
+      },
+      "en": {
+        "value": "Card"
+      },
+      "es": {
+        "value": "Carta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کارت",
+        "romanization": "kart"
+      },
+      "fi": {
+        "value": "Kortti"
+      },
+      "fil": {
+        "value": "Kard"
+      },
+      "fr": {
+        "value": "Carte",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cárta"
+      },
+      "ha": {
+        "value": "Kati"
+      },
+      "he": {
+        "value": "קלף",
+        "romanization": "klaf"
+      },
+      "hi": {
+        "value": "पत्ता",
+        "romanization": "pattā"
+      },
+      "hu": {
+        "value": "Kártya"
+      },
+      "hr": {
+        "value": "Karta"
+      },
+      "id": {
+        "value": "Kartu"
+      },
+      "is": {
+        "value": "Spil"
+      },
+      "it": {
+        "value": "Carta",
+        "article": "la"
+      },
+      "ja": {
+        "value": "カード",
+        "hiragana": "かーど",
+        "katakana": "カード",
+        "romanization": "kādo"
+      },
+      "ko": {
+        "value": "카드",
+        "romanization": "kadeu"
+      },
+      "lt": {
+        "value": "Korta"
+      },
+      "lv": {
+        "value": "Kārts"
+      },
+      "mn": {
+        "value": "Хөзөр",
+        "romanization": "Khözör"
+      },
+      "ms": {
+        "value": "Kad"
+      },
+      "nb": {
+        "value": "Kort",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Speelkaart",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Karta"
+      },
+      "pt-BR": {
+        "value": "Carta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Carta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Carte de joc"
+      },
+      "ru": {
+        "value": "Карта",
+        "romanization": "Karta"
+      },
+      "sk": {
+        "value": "Karta"
+      },
+      "sl": {
+        "value": "Karta"
+      },
+      "sq": {
+        "value": "Kartë"
+      },
+      "sv": {
+        "value": "Kort",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Karata"
+      },
+      "th": {
+        "value": "ไพ่",
+        "romanization": "phai"
+      },
+      "tr": {
+        "value": "İskambil kâğıdı"
+      },
+      "uk": {
+        "value": "Карта",
+        "romanization": "Karta"
+      },
+      "ur": {
+        "value": "کارڈ",
+        "romanization": "kārḍ"
+      },
+      "uz": {
+        "value": "Karta"
+      },
+      "vi": {
+        "value": "Lá bài"
+      },
+      "zh": {
+        "value": "牌",
+        "romanization": "pái"
+      }
+    },
+    "suit": {
+      "ar": {
+        "value": "نوع",
+        "romanization": "naw'"
+      },
+      "az": {
+        "value": "Mast"
+      },
+      "be": {
+        "value": "Масць"
+      },
+      "bg": {
+        "value": "Боя",
+        "romanization": "Boya"
+      },
+      "bn": {
+        "value": "রং",
+        "romanization": "rong"
+      },
+      "ca": {
+        "value": "Pal",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Barva"
+      },
+      "da": {
+        "value": "Kulør",
+        "article": "en"
+      },
+      "de": {
+        "value": "Farbe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Χρώμα",
+        "article": "το",
+        "romanization": "Chroma"
+      },
+      "en": {
+        "value": "Suit"
+      },
+      "es": {
+        "value": "Palo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "خال",
+        "romanization": "khal"
+      },
+      "fi": {
+        "value": "Maa"
+      },
+      "fil": {
+        "value": "Pinta"
+      },
+      "fr": {
+        "value": "Couleur",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Dath"
+      },
+      "ha": {
+        "value": "Nau’in katin"
+      },
+      "he": {
+        "value": "סדרה",
+        "romanization": "sidra"
+      },
+      "hi": {
+        "value": "रंग",
+        "romanization": "rang"
+      },
+      "hu": {
+        "value": "Szín"
+      },
+      "hr": {
+        "value": "Boja"
+      },
+      "id": {
+        "value": "Jenis kartu"
+      },
+      "is": {
+        "value": "Litur"
+      },
+      "it": {
+        "value": "Seme",
+        "article": "il"
+      },
+      "ja": {
+        "value": "スート",
+        "hiragana": "すーと",
+        "katakana": "スート",
+        "romanization": "sūto"
+      },
+      "ko": {
+        "value": "무늬",
+        "romanization": "munui"
+      },
+      "lt": {
+        "value": "Rūšis"
+      },
+      "lv": {
+        "value": "Masts"
+      },
+      "mn": {
+        "value": "Өнгө",
+        "romanization": "Öngö"
+      },
+      "ms": {
+        "value": "Sut"
+      },
+      "nb": {
+        "value": "Farge",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kleur",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kolor"
+      },
+      "pt-BR": {
+        "value": "Naipe",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Naipe",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Culoare"
+      },
+      "ru": {
+        "value": "Масть",
+        "romanization": "Mast"
+      },
+      "sk": {
+        "value": "Farba"
+      },
+      "sl": {
+        "value": "Barva"
+      },
+      "sq": {
+        "value": "Ngjyrë"
+      },
+      "sv": {
+        "value": "Färg",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Aina ya kadi"
+      },
+      "th": {
+        "value": "ดอกไพ่",
+        "romanization": "dok phai"
+      },
+      "tr": {
+        "value": "Takım"
+      },
+      "uk": {
+        "value": "Масть",
+        "romanization": "Mast"
+      },
+      "ur": {
+        "value": "رنگ",
+        "romanization": "rang"
+      },
+      "uz": {
+        "value": "Mast"
+      },
+      "vi": {
+        "value": "Chất bài"
+      },
+      "zh": {
+        "value": "花色",
+        "romanization": "huāsè"
+      }
+    },
+    "hearts": {
+      "with_image": true,
+      "ar": {
+        "value": "قلوب",
+        "romanization": "qulub"
+      },
+      "az": {
+        "value": "Çervi"
+      },
+      "be": {
+        "value": "Чырвы"
+      },
+      "bg": {
+        "value": "Купа",
+        "romanization": "Kupa"
+      },
+      "bn": {
+        "value": "হরতন",
+        "romanization": "horton"
+      },
+      "ca": {
+        "value": "Cors",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Srdce"
+      },
+      "da": {
+        "value": "Hjerter"
+      },
+      "de": {
+        "value": "Herz",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κούπες",
+        "article": "οι",
+        "romanization": "Koupes"
+      },
+      "en": {
+        "value": "Hearts"
+      },
+      "es": {
+        "value": "Corazones",
+        "article": "los"
+      },
+      "fa": {
+        "value": "دل",
+        "romanization": "del"
+      },
+      "fi": {
+        "value": "Hertta"
+      },
+      "fil": {
+        "value": "Puso"
+      },
+      "fr": {
+        "value": "Cœurs",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Hart"
+      },
+      "ha": {
+        "value": "Zuciya"
+      },
+      "he": {
+        "value": "לבבות",
+        "romanization": "levavot"
+      },
+      "hi": {
+        "value": "पान",
+        "romanization": "pān"
+      },
+      "hu": {
+        "value": "Kőr"
+      },
+      "hr": {
+        "value": "Herc"
+      },
+      "id": {
+        "value": "Hati"
+      },
+      "is": {
+        "value": "Hjarta"
+      },
+      "it": {
+        "value": "Cuori",
+        "article": "i"
+      },
+      "ja": {
+        "value": "ハート",
+        "hiragana": "はーと",
+        "katakana": "ハート",
+        "romanization": "hāto"
+      },
+      "ko": {
+        "value": "하트",
+        "romanization": "hateu"
+      },
+      "lt": {
+        "value": "Širdys"
+      },
+      "lv": {
+        "value": "Sirdis"
+      },
+      "mn": {
+        "value": "Зүрх",
+        "romanization": "Zürkh"
+      },
+      "ms": {
+        "value": "Hati"
+      },
+      "nb": {
+        "value": "Hjerter"
+      },
+      "nl": {
+        "value": "Harten"
+      },
+      "pl": {
+        "value": "Kier"
+      },
+      "pt-BR": {
+        "value": "Copas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Copas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Inimă roșie"
+      },
+      "ru": {
+        "value": "Червы",
+        "romanization": "Chervy"
+      },
+      "sk": {
+        "value": "Srdcia"
+      },
+      "sl": {
+        "value": "Srce"
+      },
+      "sq": {
+        "value": "Kupë"
+      },
+      "sv": {
+        "value": "Hjärter"
+      },
+      "sw": {
+        "value": "Kopa"
+      },
+      "th": {
+        "value": "โพแดง",
+        "romanization": "pho daeng"
+      },
+      "tr": {
+        "value": "Kupa"
+      },
+      "uk": {
+        "value": "Чирви",
+        "romanization": "Chyrvy"
+      },
+      "ur": {
+        "value": "پان",
+        "romanization": "pān"
+      },
+      "uz": {
+        "value": "Chervi"
+      },
+      "vi": {
+        "value": "Cơ"
+      },
+      "zh": {
+        "value": "红心",
+        "romanization": "hóngxīn"
+      }
+    },
+    "diamonds": {
+      "with_image": true,
+      "ar": {
+        "value": "ماس",
+        "romanization": "mas"
+      },
+      "az": {
+        "value": "Karo"
+      },
+      "be": {
+        "value": "Бубны"
+      },
+      "bg": {
+        "value": "Каро",
+        "romanization": "Karo"
+      },
+      "bn": {
+        "value": "রুইতন",
+        "romanization": "ruiton"
+      },
+      "ca": {
+        "value": "Diamants",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Káry"
+      },
+      "da": {
+        "value": "Ruder"
+      },
+      "de": {
+        "value": "Karo",
+        "article": "das"
+      },
+      "el": {
+        "value": "Καρό",
+        "article": "το",
+        "romanization": "Karo"
+      },
+      "en": {
+        "value": "Diamonds"
+      },
+      "es": {
+        "value": "Diamantes",
+        "article": "los"
+      },
+      "fa": {
+        "value": "خشت",
+        "romanization": "khesht"
+      },
+      "fi": {
+        "value": "Ruutu"
+      },
+      "fil": {
+        "value": "Diyamante"
+      },
+      "fr": {
+        "value": "Carreaux",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Muileata"
+      },
+      "ha": {
+        "value": "Lu’ulu’u"
+      },
+      "he": {
+        "value": "יהלומים",
+        "romanization": "yahalomim"
+      },
+      "hi": {
+        "value": "ईंट",
+        "romanization": "īnṭ"
+      },
+      "hu": {
+        "value": "Káró"
+      },
+      "hr": {
+        "value": "Karo"
+      },
+      "id": {
+        "value": "Wajik"
+      },
+      "is": {
+        "value": "Tígull"
+      },
+      "it": {
+        "value": "Quadri",
+        "article": "i"
+      },
+      "ja": {
+        "value": "ダイヤ",
+        "hiragana": "だいや",
+        "katakana": "ダイヤ",
+        "romanization": "daiya"
+      },
+      "ko": {
+        "value": "다이아몬드",
+        "romanization": "daiamondeu"
+      },
+      "lt": {
+        "value": "Būgnai"
+      },
+      "lv": {
+        "value": "Kāravi"
+      },
+      "mn": {
+        "value": "Очир",
+        "romanization": "Ochir"
+      },
+      "ms": {
+        "value": "Berlian"
+      },
+      "nb": {
+        "value": "Ruter"
+      },
+      "nl": {
+        "value": "Ruiten"
+      },
+      "pl": {
+        "value": "Karo"
+      },
+      "pt-BR": {
+        "value": "Ouros",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Ouros",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Caro"
+      },
+      "ru": {
+        "value": "Бубны",
+        "romanization": "Bubny"
+      },
+      "sk": {
+        "value": "Káro"
+      },
+      "sl": {
+        "value": "Karo"
+      },
+      "sq": {
+        "value": "Karo"
+      },
+      "sv": {
+        "value": "Ruter"
+      },
+      "sw": {
+        "value": "Uru"
+      },
+      "th": {
+        "value": "ข้าวหลามตัด",
+        "romanization": "khao lam tat"
+      },
+      "tr": {
+        "value": "Karo"
+      },
+      "uk": {
+        "value": "Бубни",
+        "romanization": "Bubny"
+      },
+      "ur": {
+        "value": "اینٹ",
+        "romanization": "īnṭ"
+      },
+      "uz": {
+        "value": "Buba"
+      },
+      "vi": {
+        "value": "Rô"
+      },
+      "zh": {
+        "value": "方块",
+        "romanization": "fāngkuài"
+      }
+    },
+    "clubs": {
+      "with_image": true,
+      "ar": {
+        "value": "سباتي",
+        "romanization": "sibati"
+      },
+      "az": {
+        "value": "Tref"
+      },
+      "be": {
+        "value": "Трэфы"
+      },
+      "bg": {
+        "value": "Спатия",
+        "romanization": "Spatiya"
+      },
+      "bn": {
+        "value": "চিড়িতন",
+        "romanization": "chiṛiton"
+      },
+      "ca": {
+        "value": "Trèvols",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Kříže"
+      },
+      "da": {
+        "value": "Klør"
+      },
+      "de": {
+        "value": "Kreuz",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σπαθιά",
+        "article": "τα",
+        "romanization": "Spathia"
+      },
+      "en": {
+        "value": "Clubs"
+      },
+      "es": {
+        "value": "Tréboles",
+        "article": "los"
+      },
+      "fa": {
+        "value": "خاج",
+        "romanization": "khaj"
+      },
+      "fi": {
+        "value": "Risti"
+      },
+      "fil": {
+        "value": "Trebol"
+      },
+      "fr": {
+        "value": "Trèfles",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Triuf"
+      },
+      "ha": {
+        "value": "Sanda"
+      },
+      "he": {
+        "value": "תלתנים",
+        "romanization": "tiltanim"
+      },
+      "hi": {
+        "value": "चिड़ी",
+        "romanization": "chiṛī"
+      },
+      "hu": {
+        "value": "Treff"
+      },
+      "hr": {
+        "value": "Tref"
+      },
+      "id": {
+        "value": "Keriting"
+      },
+      "is": {
+        "value": "Lauf"
+      },
+      "it": {
+        "value": "Fiori",
+        "article": "i"
+      },
+      "ja": {
+        "value": "クラブ",
+        "hiragana": "くらぶ",
+        "katakana": "クラブ",
+        "romanization": "kurabu"
+      },
+      "ko": {
+        "value": "클로버",
+        "romanization": "keullobeo"
+      },
+      "lt": {
+        "value": "Kryžiai"
+      },
+      "lv": {
+        "value": "Krusti"
+      },
+      "mn": {
+        "value": "Цэцэг",
+        "romanization": "Tsetseg"
+      },
+      "ms": {
+        "value": "Kelawar"
+      },
+      "nb": {
+        "value": "Kløver"
+      },
+      "nl": {
+        "value": "Klaveren"
+      },
+      "pl": {
+        "value": "Trefl"
+      },
+      "pt-BR": {
+        "value": "Paus",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Paus",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Treflă"
+      },
+      "ru": {
+        "value": "Трефы",
+        "romanization": "Trefy"
+      },
+      "sk": {
+        "value": "Kríže"
+      },
+      "sl": {
+        "value": "Križ"
+      },
+      "sq": {
+        "value": "Spathi"
+      },
+      "sv": {
+        "value": "Klöver"
+      },
+      "sw": {
+        "value": "Pao"
+      },
+      "th": {
+        "value": "ดอกจิก",
+        "romanization": "dok chik"
+      },
+      "tr": {
+        "value": "Sinek"
+      },
+      "uk": {
+        "value": "Трефи",
+        "romanization": "Trefy"
+      },
+      "ur": {
+        "value": "چڑی",
+        "romanization": "chiṛī"
+      },
+      "uz": {
+        "value": "Tref"
+      },
+      "vi": {
+        "value": "Chuồn"
+      },
+      "zh": {
+        "value": "梅花",
+        "romanization": "méihuā"
+      }
+    },
+    "spades": {
+      "with_image": true,
+      "ar": {
+        "value": "بستوني",
+        "romanization": "bastuni"
+      },
+      "az": {
+        "value": "Pik"
+      },
+      "be": {
+        "value": "Пікі"
+      },
+      "bg": {
+        "value": "Пика",
+        "romanization": "Pika"
+      },
+      "bn": {
+        "value": "ইশকাপন",
+        "romanization": "ishkapon"
+      },
+      "ca": {
+        "value": "Piques",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Piky"
+      },
+      "da": {
+        "value": "Spar"
+      },
+      "de": {
+        "value": "Pik",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μπαστούνια",
+        "article": "τα",
+        "romanization": "Bastounia"
+      },
+      "en": {
+        "value": "Spades"
+      },
+      "es": {
+        "value": "Picas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "پیک",
+        "romanization": "pik"
+      },
+      "fi": {
+        "value": "Pata"
+      },
+      "fil": {
+        "value": "Espada"
+      },
+      "fr": {
+        "value": "Piques",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Spéireata"
+      },
+      "ha": {
+        "value": "Fartanya"
+      },
+      "he": {
+        "value": "עלים",
+        "romanization": "alim"
+      },
+      "hi": {
+        "value": "हुकुम",
+        "romanization": "hukum"
+      },
+      "hu": {
+        "value": "Pikk"
+      },
+      "hr": {
+        "value": "Pik"
+      },
+      "id": {
+        "value": "Sekop"
+      },
+      "is": {
+        "value": "Spaði"
+      },
+      "it": {
+        "value": "Picche",
+        "article": "le"
+      },
+      "ja": {
+        "value": "スペード",
+        "hiragana": "すぺーど",
+        "katakana": "スペード",
+        "romanization": "supēdo"
+      },
+      "ko": {
+        "value": "스페이드",
+        "romanization": "seupeideu"
+      },
+      "lt": {
+        "value": "Pikai"
+      },
+      "lv": {
+        "value": "Pīķi"
+      },
+      "mn": {
+        "value": "Гилбэр",
+        "romanization": "Gilber"
+      },
+      "ms": {
+        "value": "Sekop"
+      },
+      "nb": {
+        "value": "Spar"
+      },
+      "nl": {
+        "value": "Schoppen"
+      },
+      "pl": {
+        "value": "Pik"
+      },
+      "pt-BR": {
+        "value": "Espadas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Espadas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Pică"
+      },
+      "ru": {
+        "value": "Пики",
+        "romanization": "Piki"
+      },
+      "sk": {
+        "value": "Piky"
+      },
+      "sl": {
+        "value": "Pik"
+      },
+      "sq": {
+        "value": "Maç"
+      },
+      "sv": {
+        "value": "Spader"
+      },
+      "sw": {
+        "value": "Shupaza"
+      },
+      "th": {
+        "value": "โพดำ",
+        "romanization": "pho dam"
+      },
+      "tr": {
+        "value": "Maça"
+      },
+      "uk": {
+        "value": "Піки",
+        "romanization": "Piky"
+      },
+      "ur": {
+        "value": "حکم",
+        "romanization": "hukm"
+      },
+      "uz": {
+        "value": "Pika"
+      },
+      "vi": {
+        "value": "Bích"
+      },
+      "zh": {
+        "value": "黑桃",
+        "romanization": "hēitáo"
+      }
+    },
+    "joker": {
+      "with_image": true,
+      "ar": {
+        "value": "جوكر",
+        "romanization": "jukar"
+      },
+      "az": {
+        "value": "Coker"
+      },
+      "be": {
+        "value": "Джокер"
+      },
+      "bg": {
+        "value": "Жокер",
+        "romanization": "Zhoker"
+      },
+      "bn": {
+        "value": "জোকার",
+        "romanization": "jokar"
+      },
+      "ca": {
+        "value": "Comodí",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Žolík"
+      },
+      "da": {
+        "value": "Joker",
+        "article": "en"
+      },
+      "de": {
+        "value": "Joker",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τζόκερ",
+        "article": "ο",
+        "romanization": "Tzoker"
+      },
+      "en": {
+        "value": "Joker"
+      },
+      "es": {
+        "value": "Comodín",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جوکر",
+        "romanization": "joker"
+      },
+      "fi": {
+        "value": "Jokeri"
+      },
+      "fil": {
+        "value": "Joker"
+      },
+      "fr": {
+        "value": "Joker",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Jócair"
+      },
+      "ha": {
+        "value": "Joka"
+      },
+      "he": {
+        "value": "ג׳וקר",
+        "romanization": "joker"
+      },
+      "hi": {
+        "value": "जोकर",
+        "romanization": "jokar"
+      },
+      "hu": {
+        "value": "Joker"
+      },
+      "hr": {
+        "value": "Džoker"
+      },
+      "id": {
+        "value": "Joker"
+      },
+      "is": {
+        "value": "Jóker"
+      },
+      "it": {
+        "value": "Jolly",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ジョーカー",
+        "hiragana": "じょーかー",
+        "katakana": "ジョーカー",
+        "romanization": "jōkā"
+      },
+      "ko": {
+        "value": "조커",
+        "romanization": "jokeo"
+      },
+      "lt": {
+        "value": "Džokeris"
+      },
+      "lv": {
+        "value": "Džokers"
+      },
+      "mn": {
+        "value": "Жокер",
+        "romanization": "Joker"
+      },
+      "ms": {
+        "value": "Joker"
+      },
+      "nb": {
+        "value": "Joker",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Joker",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Joker"
+      },
+      "pt-BR": {
+        "value": "Curinga",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Joker",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Joker"
+      },
+      "ru": {
+        "value": "Джокер",
+        "romanization": "Dzhoker"
+      },
+      "sk": {
+        "value": "Žolík"
+      },
+      "sl": {
+        "value": "Džoker"
+      },
+      "sq": {
+        "value": "Xhoker"
+      },
+      "sv": {
+        "value": "Joker",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jokeri"
+      },
+      "th": {
+        "value": "โจ๊กเกอร์",
+        "romanization": "chokkoe"
+      },
+      "tr": {
+        "value": "Joker"
+      },
+      "uk": {
+        "value": "Джокер",
+        "romanization": "Dzhoker"
+      },
+      "ur": {
+        "value": "جوکر",
+        "romanization": "jokar"
+      },
+      "uz": {
+        "value": "Joker"
+      },
+      "vi": {
+        "value": "Quân bài Joker"
+      },
+      "zh": {
+        "value": "大小王",
+        "romanization": "dàxiǎowáng"
+      }
+    },
+    "shuffle": {
+      "ar": {
+        "value": "خلط الأوراق",
+        "romanization": "khalt al-awraq"
+      },
+      "az": {
+        "value": "Kartları qarışdırmaq"
+      },
+      "be": {
+        "value": "Тасаваць"
+      },
+      "bg": {
+        "value": "Разбъркване",
+        "romanization": "Razbarkvane"
+      },
+      "bn": {
+        "value": "শাফল",
+        "romanization": "shaphol"
+      },
+      "ca": {
+        "value": "Barrejar"
+      },
+      "cs": {
+        "value": "Zamíchat"
+      },
+      "da": {
+        "value": "At blande"
+      },
+      "de": {
+        "value": "Mischen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ανακάτεμα",
+        "article": "το",
+        "romanization": "Anakatema"
+      },
+      "en": {
+        "value": "Shuffle"
+      },
+      "es": {
+        "value": "Barajar"
+      },
+      "fa": {
+        "value": "بُر زدن",
+        "romanization": "bor zadan"
+      },
+      "fi": {
+        "value": "Sekoittaa"
+      },
+      "fil": {
+        "value": "Magbalasa"
+      },
+      "fr": {
+        "value": "Battre les cartes"
+      },
+      "ga": {
+        "value": "Meascadh"
+      },
+      "ha": {
+        "value": "Girgiza"
+      },
+      "he": {
+        "value": "לערבב",
+        "romanization": "le'arbev"
+      },
+      "hi": {
+        "value": "फेंटना",
+        "romanization": "phenṭnā"
+      },
+      "hu": {
+        "value": "Keverni"
+      },
+      "hr": {
+        "value": "Miješati"
+      },
+      "id": {
+        "value": "Mengocok"
+      },
+      "is": {
+        "value": "Að stokka"
+      },
+      "it": {
+        "value": "Mescolare"
+      },
+      "ja": {
+        "value": "シャッフルする",
+        "hiragana": "しゃっふるする",
+        "katakana": "シャッフルスル",
+        "romanization": "shaffuru suru"
+      },
+      "ko": {
+        "value": "섞다",
+        "romanization": "seokda"
+      },
+      "lt": {
+        "value": "Maišyti"
+      },
+      "lv": {
+        "value": "Sajaukt"
+      },
+      "mn": {
+        "value": "Холих",
+        "romanization": "Kholikh"
+      },
+      "ms": {
+        "value": "Kocok"
+      },
+      "nb": {
+        "value": "Stokke"
+      },
+      "nl": {
+        "value": "Schudden",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Tasowanie"
+      },
+      "pt-BR": {
+        "value": "Embaralhar"
+      },
+      "pt-PT": {
+        "value": "Baralhar"
+      },
+      "ro": {
+        "value": "A amesteca"
+      },
+      "ru": {
+        "value": "Тасовать",
+        "romanization": "Tasovat"
+      },
+      "sk": {
+        "value": "Zamiešať"
+      },
+      "sl": {
+        "value": "Premešati"
+      },
+      "sq": {
+        "value": "Përziej"
+      },
+      "sv": {
+        "value": "Blanda"
+      },
+      "sw": {
+        "value": "Kuchanganya"
+      },
+      "th": {
+        "value": "สับไพ่",
+        "romanization": "sap phai"
+      },
+      "tr": {
+        "value": "Karıştırmak"
+      },
+      "uk": {
+        "value": "Тасування",
+        "romanization": "Tasuvannya"
+      },
+      "ur": {
+        "value": "شفل کرنا",
+        "romanization": "shafal karnā"
+      },
+      "uz": {
+        "value": "Aralashtirish"
+      },
+      "vi": {
+        "value": "Xáo bài"
+      },
+      "zh": {
+        "value": "洗牌",
+        "romanization": "xǐpái"
+      }
+    },
+    "bet": {
+      "ar": {
+        "value": "رهان",
+        "romanization": "rihan"
+      },
+      "az": {
+        "value": "Mərc"
+      },
+      "be": {
+        "value": "Стаўка"
+      },
+      "bg": {
+        "value": "Залог",
+        "romanization": "Zalog"
+      },
+      "bn": {
+        "value": "বাজি",
+        "romanization": "baji"
+      },
+      "ca": {
+        "value": "Aposta",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Sázka"
+      },
+      "da": {
+        "value": "Indsats",
+        "article": "en"
+      },
+      "de": {
+        "value": "Wette",
+        "article": "die"
+      },
+      "el": {
+        "value": "Στοίχημα",
+        "article": "το",
+        "romanization": "Stoichima"
+      },
+      "en": {
+        "value": "Bet"
+      },
+      "es": {
+        "value": "Apuesta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شرط‌بندی",
+        "romanization": "shart-bandi"
+      },
+      "fi": {
+        "value": "Veto"
+      },
+      "fil": {
+        "value": "Pusta"
+      },
+      "fr": {
+        "value": "Pari",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Geall"
+      },
+      "ha": {
+        "value": "Fare"
+      },
+      "he": {
+        "value": "הימור",
+        "romanization": "himur"
+      },
+      "hi": {
+        "value": "शर्त",
+        "romanization": "shart"
+      },
+      "hu": {
+        "value": "Fogadás"
+      },
+      "hr": {
+        "value": "Ulog"
+      },
+      "id": {
+        "value": "Taruhan"
+      },
+      "is": {
+        "value": "Veðmál"
+      },
+      "it": {
+        "value": "Scommessa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "賭け",
+        "hiragana": "かけ",
+        "katakana": "カケ",
+        "kanji": "賭け",
+        "romanization": "kake"
+      },
+      "ko": {
+        "value": "내기",
+        "romanization": "naegi"
+      },
+      "lt": {
+        "value": "Statymas"
+      },
+      "lv": {
+        "value": "Likme"
+      },
+      "mn": {
+        "value": "Бооцоо",
+        "romanization": "Bootsoo"
+      },
+      "ms": {
+        "value": "Pertaruhan"
+      },
+      "nb": {
+        "value": "Veddemål",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Weddenschap",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zakład"
+      },
+      "pt-BR": {
+        "value": "Aposta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Aposta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pariu"
+      },
+      "ru": {
+        "value": "Ставка",
+        "romanization": "Stavka"
+      },
+      "sk": {
+        "value": "Stávka"
+      },
+      "sl": {
+        "value": "Stava"
+      },
+      "sq": {
+        "value": "Bast"
+      },
+      "sv": {
+        "value": "Insats",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Dau"
+      },
+      "th": {
+        "value": "เดิมพัน",
+        "romanization": "doem phan"
+      },
+      "tr": {
+        "value": "Bahis"
+      },
+      "uk": {
+        "value": "Ставка",
+        "romanization": "Stavka"
+      },
+      "ur": {
+        "value": "شرط",
+        "romanization": "shart"
+      },
+      "uz": {
+        "value": "Tikish"
+      },
+      "vi": {
+        "value": "Cược"
+      },
+      "zh": {
+        "value": "赌注",
+        "romanization": "dǔzhù"
+      }
+    }
+  }
+}

@@ -1,0 +1,1814 @@
+{
+  "default": {
+    "terminal": {
+      "ar": {
+        "value": "مبنى الركاب",
+        "romanization": "mabna ar-rukkab"
+      },
+      "az": {
+        "value": "Terminal"
+      },
+      "be": {
+        "value": "Тэрмінал аэрапорта"
+      },
+      "bg": {
+        "value": "Терминал",
+        "romanization": "Terminal"
+      },
+      "bn": {
+        "value": "টার্মিনাল",
+        "romanization": "ṭarminal"
+      },
+      "ca": {
+        "value": "Terminal",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Terminál"
+      },
+      "da": {
+        "value": "Terminal",
+        "article": "en"
+      },
+      "de": {
+        "value": "Terminal",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τερματικός σταθμός",
+        "article": "ο",
+        "romanization": "Termatikos stathmos"
+      },
+      "en": {
+        "value": "Airport terminal"
+      },
+      "es": {
+        "value": "Terminal",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ترمینال",
+        "romanization": "terminal"
+      },
+      "fi": {
+        "value": "Lentoterminaali"
+      },
+      "fil": {
+        "value": "Terminal"
+      },
+      "fr": {
+        "value": "Terminal",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Críochfort"
+      },
+      "ha": {
+        "value": "Tashar filin jirgin sama"
+      },
+      "he": {
+        "value": "טרמינל",
+        "romanization": "terminal"
+      },
+      "hi": {
+        "value": "टर्मिनल",
+        "romanization": "ṭarminal"
+      },
+      "hu": {
+        "value": "Terminál"
+      },
+      "hr": {
+        "value": "Terminal"
+      },
+      "id": {
+        "value": "Terminal"
+      },
+      "is": {
+        "value": "Flugstöð"
+      },
+      "it": {
+        "value": "Terminal",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ターミナル",
+        "hiragana": "たーみなる",
+        "katakana": "ターミナル",
+        "romanization": "tāminaru"
+      },
+      "ko": {
+        "value": "터미널",
+        "romanization": "teomineol"
+      },
+      "lt": {
+        "value": "Terminalas"
+      },
+      "lv": {
+        "value": "Terminālis"
+      },
+      "mn": {
+        "value": "Терминал",
+        "romanization": "Terminal"
+      },
+      "ms": {
+        "value": "Terminal"
+      },
+      "nb": {
+        "value": "Terminal",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Terminal",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Terminal"
+      },
+      "pt-BR": {
+        "value": "Terminal do aeroporto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Terminal",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Terminal"
+      },
+      "ru": {
+        "value": "Терминал",
+        "romanization": "Terminal"
+      },
+      "sk": {
+        "value": "Terminál"
+      },
+      "sl": {
+        "value": "Terminal"
+      },
+      "sq": {
+        "value": "Terminal"
+      },
+      "sv": {
+        "value": "Terminal",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kituo cha mwisho"
+      },
+      "th": {
+        "value": "อาคารผู้โดยสาร",
+        "romanization": "akhan phu doi san"
+      },
+      "tr": {
+        "value": "Terminal"
+      },
+      "uk": {
+        "value": "Термінал",
+        "romanization": "Terminal"
+      },
+      "ur": {
+        "value": "ٹرمینل",
+        "romanization": "ṭarminal"
+      },
+      "uz": {
+        "value": "Terminal"
+      },
+      "vi": {
+        "value": "Nhà ga hành khách"
+      },
+      "zh": {
+        "value": "航站楼",
+        "romanization": "hángzhànlóu"
+      }
+    },
+    "check-in": {
+      "ar": {
+        "value": "تسجيل الوصول",
+        "romanization": "tasjil al-wusul"
+      },
+      "az": {
+        "value": "Qeydiyyat"
+      },
+      "be": {
+        "value": "Рэгістрацыя"
+      },
+      "bg": {
+        "value": "Чек-ин",
+        "romanization": "Chek-in"
+      },
+      "bn": {
+        "value": "চেক-ইন",
+        "romanization": "chek-in"
+      },
+      "ca": {
+        "value": "Facturació",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Check-in"
+      },
+      "da": {
+        "value": "Check-in",
+        "article": "en"
+      },
+      "de": {
+        "value": "Check-in",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τσεκ-ιν",
+        "article": "το",
+        "romanization": "Tsek-in"
+      },
+      "en": {
+        "value": "Check-in"
+      },
+      "es": {
+        "value": "Facturación",
+        "article": "la"
+      },
+      "fa": {
+        "value": "چک‌این",
+        "romanization": "chek-in"
+      },
+      "fi": {
+        "value": "Check-in"
+      },
+      "fil": {
+        "value": "Check-in"
+      },
+      "fr": {
+        "value": "Enregistrement",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Seiceáil isteach"
+      },
+      "ha": {
+        "value": "Rajista"
+      },
+      "he": {
+        "value": "צ׳ק-אין",
+        "romanization": "chek-in"
+      },
+      "hi": {
+        "value": "चेक-इन",
+        "romanization": "chek-in"
+      },
+      "hu": {
+        "value": "Utasfelvétel"
+      },
+      "hr": {
+        "value": "Prijava"
+      },
+      "id": {
+        "value": "Check-in"
+      },
+      "is": {
+        "value": "Innritun"
+      },
+      "it": {
+        "value": "Check-in",
+        "article": "il"
+      },
+      "ja": {
+        "value": "チェックイン",
+        "hiragana": "ちぇっくいん",
+        "katakana": "チェックイン",
+        "romanization": "chekkuin"
+      },
+      "ko": {
+        "value": "체크인",
+        "romanization": "chekeuin"
+      },
+      "lt": {
+        "value": "Registracija"
+      },
+      "lv": {
+        "value": "Reģistrēšanās"
+      },
+      "mn": {
+        "value": "Бүртгэл",
+        "romanization": "Bürtgel"
+      },
+      "ms": {
+        "value": "Daftar masuk"
+      },
+      "nb": {
+        "value": "Innsjekk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Inchecken",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Odprawa"
+      },
+      "pt-BR": {
+        "value": "Check-in",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Check-in",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Check-in"
+      },
+      "ru": {
+        "value": "Регистрация",
+        "romanization": "Registratsiya"
+      },
+      "sk": {
+        "value": "Check-in"
+      },
+      "sl": {
+        "value": "Prijava"
+      },
+      "sq": {
+        "value": "Check-in"
+      },
+      "sv": {
+        "value": "Incheckning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kujiandikisha"
+      },
+      "th": {
+        "value": "เช็กอิน",
+        "romanization": "chek in"
+      },
+      "tr": {
+        "value": "Check-in"
+      },
+      "uk": {
+        "value": "Реєстрація",
+        "romanization": "Reyestratsiya"
+      },
+      "ur": {
+        "value": "چیک ان",
+        "romanization": "chek in"
+      },
+      "uz": {
+        "value": "Ro‘yxatdan o‘tish"
+      },
+      "vi": {
+        "value": "Làm thủ tục"
+      },
+      "zh": {
+        "value": "值机",
+        "romanization": "zhíjī"
+      }
+    },
+    "boarding_pass": {
+      "ar": {
+        "value": "بطاقة الصعود",
+        "romanization": "bitaqat as-su'ud"
+      },
+      "az": {
+        "value": "Minik kartı"
+      },
+      "be": {
+        "value": "Пасадкавы талон"
+      },
+      "bg": {
+        "value": "Бордна карта",
+        "romanization": "Bordna karta"
+      },
+      "bn": {
+        "value": "বোর্ডিং পাস",
+        "romanization": "borḍing pas"
+      },
+      "ca": {
+        "value": "Targeta d’embarcament",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Palubní lístek"
+      },
+      "da": {
+        "value": "Boardingkort",
+        "article": "et"
+      },
+      "de": {
+        "value": "Bordkarte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κάρτα επιβίβασης",
+        "article": "η",
+        "romanization": "Karta epivivasis"
+      },
+      "en": {
+        "value": "Boarding pass"
+      },
+      "es": {
+        "value": "Tarjeta de embarque",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کارت پرواز",
+        "romanization": "kart-e parvaz"
+      },
+      "fi": {
+        "value": "Tarkastuskortti"
+      },
+      "fil": {
+        "value": "Boarding pass"
+      },
+      "fr": {
+        "value": "Carte d’embarquement",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cárta bordála"
+      },
+      "ha": {
+        "value": "Takardar shiga jirgi"
+      },
+      "he": {
+        "value": "כרטיס עלייה למטוס",
+        "romanization": "kartis aliya lematos"
+      },
+      "hi": {
+        "value": "बोर्डिंग पास",
+        "romanization": "borḍing pās"
+      },
+      "hu": {
+        "value": "Beszállókártya"
+      },
+      "hr": {
+        "value": "Ukrcajna propusnica"
+      },
+      "id": {
+        "value": "Boarding pass"
+      },
+      "is": {
+        "value": "Brottfararspjald"
+      },
+      "it": {
+        "value": "Carta d’imbarco",
+        "article": "la"
+      },
+      "ja": {
+        "value": "搭乗券",
+        "hiragana": "とうじょうけん",
+        "katakana": "トウジョウケン",
+        "kanji": "搭乗券",
+        "romanization": "tōjōken"
+      },
+      "ko": {
+        "value": "탑승권",
+        "romanization": "tapseunggwon"
+      },
+      "lt": {
+        "value": "Įlaipinimo kortelė"
+      },
+      "lv": {
+        "value": "Iekāpšanas karte"
+      },
+      "mn": {
+        "value": "Суултын хуудас",
+        "romanization": "Suultyn khuudas"
+      },
+      "ms": {
+        "value": "Pas masuk pesawat"
+      },
+      "nb": {
+        "value": "Boardingkort",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Instapkaart",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Karta pokładowa"
+      },
+      "pt-BR": {
+        "value": "Cartão de embarque",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cartão de embarque",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Bilet de îmbarcare"
+      },
+      "ru": {
+        "value": "Посадочный талон",
+        "romanization": "Posadochnyy talon"
+      },
+      "sk": {
+        "value": "Palubný lístok"
+      },
+      "sl": {
+        "value": "Vkrcalna karta"
+      },
+      "sq": {
+        "value": "Kartë imbarkimi"
+      },
+      "sv": {
+        "value": "Boardingkort",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Tiketi ya kupanda ndege"
+      },
+      "th": {
+        "value": "บัตรโดยสารขึ้นเครื่อง",
+        "romanization": "bat doi san khuen khrueang"
+      },
+      "tr": {
+        "value": "Biniş kartı"
+      },
+      "uk": {
+        "value": "Посадковий талон",
+        "romanization": "Posadkovyy talon"
+      },
+      "ur": {
+        "value": "بورڈنگ پاس",
+        "romanization": "borḍing pās"
+      },
+      "uz": {
+        "value": "Bortga chiqish taloni"
+      },
+      "vi": {
+        "value": "Thẻ lên máy bay"
+      },
+      "zh": {
+        "value": "登机牌",
+        "romanization": "dēngjīpái"
+      }
+    },
+    "carry-on": {
+      "ar": {
+        "value": "حقيبة يد",
+        "romanization": "haqibat yad"
+      },
+      "az": {
+        "value": "Əl yükü"
+      },
+      "be": {
+        "value": "Ручная паклажа"
+      },
+      "bg": {
+        "value": "Ръчен багаж",
+        "romanization": "Rachen bagazh"
+      },
+      "bn": {
+        "value": "হ্যান্ড ব্যাগেজ",
+        "romanization": "hanḍ bagej"
+      },
+      "ca": {
+        "value": "Equipatge de mà",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Příruční zavazadlo"
+      },
+      "da": {
+        "value": "Håndbagage"
+      },
+      "de": {
+        "value": "Handgepäck",
+        "article": "das"
+      },
+      "el": {
+        "value": "Χειραποσκευή",
+        "article": "η",
+        "romanization": "Cheiraposkevi"
+      },
+      "en": {
+        "value": "Carry-on"
+      },
+      "es": {
+        "value": "Equipaje de mano",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بار دستی",
+        "romanization": "bar-e dasti"
+      },
+      "fi": {
+        "value": "Käsimatkatavara"
+      },
+      "fil": {
+        "value": "Hand carry"
+      },
+      "fr": {
+        "value": "Bagage à main",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bagáiste láimhe"
+      },
+      "ha": {
+        "value": "Kayan hannu"
+      },
+      "he": {
+        "value": "תיק עלייה למטוס",
+        "romanization": "tik aliya lematos"
+      },
+      "hi": {
+        "value": "हैंड बैगेज",
+        "romanization": "hainḍ baigej"
+      },
+      "hu": {
+        "value": "Kézipoggyász"
+      },
+      "hr": {
+        "value": "Ručna prtljaga"
+      },
+      "id": {
+        "value": "Bagasi kabin"
+      },
+      "is": {
+        "value": "Handfarangur"
+      },
+      "it": {
+        "value": "Bagaglio a mano",
+        "article": "il"
+      },
+      "ja": {
+        "value": "機内持ち込み手荷物",
+        "hiragana": "きないもちこみてにもつ",
+        "katakana": "キナイモチコミテニモツ",
+        "kanji": "機内持ち込み手荷物",
+        "romanization": "kinaimochikomitenimotsu"
+      },
+      "ko": {
+        "value": "기내 수하물",
+        "romanization": "ginae suhamul"
+      },
+      "lt": {
+        "value": "Rankinis bagažas"
+      },
+      "lv": {
+        "value": "Rokas bagāža"
+      },
+      "mn": {
+        "value": "Гар тээш",
+        "romanization": "Gar teesh"
+      },
+      "ms": {
+        "value": "Bagasi tangan"
+      },
+      "nb": {
+        "value": "Håndbagasje"
+      },
+      "nl": {
+        "value": "Handbagage",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Bagaż podręczny"
+      },
+      "pt-BR": {
+        "value": "Bagagem de mão",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bagagem de mão",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bagaj de mână"
+      },
+      "ru": {
+        "value": "Ручная кладь",
+        "romanization": "Ruchnaya klad"
+      },
+      "sk": {
+        "value": "Príručná batožina"
+      },
+      "sl": {
+        "value": "Ročna prtljaga"
+      },
+      "sq": {
+        "value": "Bagazh dore"
+      },
+      "sv": {
+        "value": "Handbagage"
+      },
+      "sw": {
+        "value": "Mzigo wa mkononi"
+      },
+      "th": {
+        "value": "กระเป๋าถือขึ้นเครื่อง",
+        "romanization": "krapao thue khuen khrueang"
+      },
+      "tr": {
+        "value": "El bagajı"
+      },
+      "uk": {
+        "value": "Ручна поклажа",
+        "romanization": "Ruchna poklazha"
+      },
+      "ur": {
+        "value": "ہینڈ بیگیج",
+        "romanization": "hainḍ baigej"
+      },
+      "uz": {
+        "value": "Qo‘l yuki"
+      },
+      "vi": {
+        "value": "Hành lý xách tay"
+      },
+      "zh": {
+        "value": "随身行李",
+        "romanization": "suíshēn xínglǐ"
+      }
+    },
+    "security_check": {
+      "ar": {
+        "value": "تفتيش أمني",
+        "romanization": "taftish amni"
+      },
+      "az": {
+        "value": "Təhlükəsizlik yoxlaması"
+      },
+      "be": {
+        "value": "Кантроль бяспекі"
+      },
+      "bg": {
+        "value": "Проверка за сигурност",
+        "romanization": "Proverka za sigurnost"
+      },
+      "bn": {
+        "value": "নিরাপত্তা পরীক্ষা",
+        "romanization": "nirapotta porikkha"
+      },
+      "ca": {
+        "value": "Control de seguretat",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bezpečnostní kontrola"
+      },
+      "da": {
+        "value": "Sikkerhedskontrol",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sicherheitskontrolle",
+        "article": "die"
+      },
+      "el": {
+        "value": "Έλεγχος ασφαλείας",
+        "article": "ο",
+        "romanization": "Elenchos asfaleias"
+      },
+      "en": {
+        "value": "Security check"
+      },
+      "es": {
+        "value": "Control de seguridad",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بازرسی امنیتی",
+        "romanization": "bazresi amniyati"
+      },
+      "fi": {
+        "value": "Turvatarkastus"
+      },
+      "fil": {
+        "value": "Security check"
+      },
+      "fr": {
+        "value": "Contrôle de sécurité",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Seiceáil slándála"
+      },
+      "ha": {
+        "value": "Dubawar tsaro"
+      },
+      "he": {
+        "value": "בידוק ביטחוני",
+        "romanization": "bidok bitkhoni"
+      },
+      "hi": {
+        "value": "सुरक्षा जाँच",
+        "romanization": "surakshā jānch"
+      },
+      "hu": {
+        "value": "Biztonsági ellenőrzés"
+      },
+      "hr": {
+        "value": "Sigurnosna kontrola"
+      },
+      "id": {
+        "value": "Pemeriksaan keamanan"
+      },
+      "is": {
+        "value": "Öryggisleit"
+      },
+      "it": {
+        "value": "Controllo di sicurezza",
+        "article": "il"
+      },
+      "ja": {
+        "value": "保安検査",
+        "hiragana": "ほあんけんさ",
+        "katakana": "ホアンケンサ",
+        "kanji": "保安検査",
+        "romanization": "hoankensa"
+      },
+      "ko": {
+        "value": "보안 검색",
+        "romanization": "boan geomsaek"
+      },
+      "lt": {
+        "value": "Saugumo patikra"
+      },
+      "lv": {
+        "value": "Drošības pārbaude"
+      },
+      "mn": {
+        "value": "Аюулгүй байдлын шалгалт",
+        "romanization": "Ayuulgüy baydlyn shalgalt"
+      },
+      "ms": {
+        "value": "Pemeriksaan keselamatan"
+      },
+      "nb": {
+        "value": "Sikkerhetskontroll",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Veiligheidscontrole",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kontrola bezpieczeństwa"
+      },
+      "pt-BR": {
+        "value": "Controle de segurança",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Controlo de segurança",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Control de securitate"
+      },
+      "ru": {
+        "value": "Контроль безопасности",
+        "romanization": "Kontrol bezopasnosti"
+      },
+      "sk": {
+        "value": "Bezpečnostná kontrola"
+      },
+      "sl": {
+        "value": "Varnostni pregled"
+      },
+      "sq": {
+        "value": "Kontroll sigurie"
+      },
+      "sv": {
+        "value": "Säkerhetskontroll",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ukaguzi wa usalama"
+      },
+      "th": {
+        "value": "จุดตรวจรักษาความปลอดภัย",
+        "romanization": "chut truat raksa khwam plot phai"
+      },
+      "tr": {
+        "value": "Güvenlik kontrolü"
+      },
+      "uk": {
+        "value": "Контроль безпеки",
+        "romanization": "Kontrol bezpeky"
+      },
+      "ur": {
+        "value": "سیکیورٹی چیک",
+        "romanization": "sekyūrṭī chek"
+      },
+      "uz": {
+        "value": "Xavfsizlik nazorati"
+      },
+      "vi": {
+        "value": "Kiểm tra an ninh"
+      },
+      "zh": {
+        "value": "安检",
+        "romanization": "ānjiǎn"
+      }
+    },
+    "customs": {
+      "ar": {
+        "value": "جمارك",
+        "romanization": "jamarik"
+      },
+      "az": {
+        "value": "Gömrük"
+      },
+      "be": {
+        "value": "Мытня"
+      },
+      "bg": {
+        "value": "Митница",
+        "romanization": "Mitnitsa"
+      },
+      "bn": {
+        "value": "কাস্টমস",
+        "romanization": "kasṭomos"
+      },
+      "ca": {
+        "value": "Aduana",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Celnice"
+      },
+      "da": {
+        "value": "Told"
+      },
+      "de": {
+        "value": "Zoll",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τελωνείο",
+        "article": "το",
+        "romanization": "Teloneio"
+      },
+      "en": {
+        "value": "Customs"
+      },
+      "es": {
+        "value": "Aduana",
+        "article": "la"
+      },
+      "fa": {
+        "value": "گمرک",
+        "romanization": "gomrok"
+      },
+      "fi": {
+        "value": "Tulli"
+      },
+      "fil": {
+        "value": "Adwana"
+      },
+      "fr": {
+        "value": "Douane",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Custaim"
+      },
+      "ha": {
+        "value": "Kwastan"
+      },
+      "he": {
+        "value": "מכס",
+        "romanization": "mekhes"
+      },
+      "hi": {
+        "value": "सीमा शुल्क",
+        "romanization": "sīmā shulk"
+      },
+      "hu": {
+        "value": "Vám"
+      },
+      "hr": {
+        "value": "Carina"
+      },
+      "id": {
+        "value": "Bea Cukai"
+      },
+      "is": {
+        "value": "Tollur"
+      },
+      "it": {
+        "value": "Dogana",
+        "article": "la"
+      },
+      "ja": {
+        "value": "税関",
+        "hiragana": "ぜいかん",
+        "katakana": "ゼイカン",
+        "kanji": "税関",
+        "romanization": "zeikan"
+      },
+      "ko": {
+        "value": "세관",
+        "romanization": "segwan"
+      },
+      "lt": {
+        "value": "Muitinė"
+      },
+      "lv": {
+        "value": "Muita"
+      },
+      "mn": {
+        "value": "Гааль",
+        "romanization": "Gaali"
+      },
+      "ms": {
+        "value": "Kastam"
+      },
+      "nb": {
+        "value": "Toll"
+      },
+      "nl": {
+        "value": "Douane",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kontrola celna"
+      },
+      "pt-BR": {
+        "value": "Alfândega",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Alfândega",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Vamă"
+      },
+      "ru": {
+        "value": "Таможня",
+        "romanization": "Tamozhnya"
+      },
+      "sk": {
+        "value": "Colnica"
+      },
+      "sl": {
+        "value": "Carina"
+      },
+      "sq": {
+        "value": "Doganë"
+      },
+      "sv": {
+        "value": "Tull"
+      },
+      "sw": {
+        "value": "Forodha"
+      },
+      "th": {
+        "value": "ศุลกากร",
+        "romanization": "sunlakakon"
+      },
+      "tr": {
+        "value": "Gümrük"
+      },
+      "uk": {
+        "value": "Митниця",
+        "romanization": "Mytnytsya"
+      },
+      "ur": {
+        "value": "کسٹمز",
+        "romanization": "kasṭamz"
+      },
+      "uz": {
+        "value": "Bojxona"
+      },
+      "vi": {
+        "value": "Hải quan"
+      },
+      "zh": {
+        "value": "海关",
+        "romanization": "hǎiguān"
+      }
+    },
+    "departure_lounge": {
+      "ar": {
+        "value": "صالة المغادرة",
+        "romanization": "salat al-mughadara"
+      },
+      "az": {
+        "value": "Gözləmə zalı"
+      },
+      "be": {
+        "value": "Зала адпраўлення"
+      },
+      "bg": {
+        "value": "Зала за заминаващи",
+        "romanization": "Zala za zaminavashti"
+      },
+      "bn": {
+        "value": "ডিপারচার লাউঞ্জ",
+        "romanization": "ḍiparchar launj"
+      },
+      "ca": {
+        "value": "Sala d’embarcament",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Odletová hala"
+      },
+      "da": {
+        "value": "Afgangshal",
+        "article": "en"
+      },
+      "de": {
+        "value": "Abflughalle",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αίθουσα αναχωρήσεων",
+        "article": "η",
+        "romanization": "Aithousa anachoriseon"
+      },
+      "en": {
+        "value": "Departure lounge"
+      },
+      "es": {
+        "value": "Sala de embarque",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سالن انتظار پرواز",
+        "romanization": "salon-e entezar-e parvaz"
+      },
+      "fi": {
+        "value": "Lähtöaula"
+      },
+      "fil": {
+        "value": "Departure lounge"
+      },
+      "fr": {
+        "value": "Salle d’embarquement",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Seomra imeachta"
+      },
+      "ha": {
+        "value": "Dakin tashi"
+      },
+      "he": {
+        "value": "אולם יציאות",
+        "romanization": "ulam yetsiot"
+      },
+      "hi": {
+        "value": "प्रस्थान लाउंज",
+        "romanization": "prasthān lāunj"
+      },
+      "hu": {
+        "value": "Tranzitváró"
+      },
+      "hr": {
+        "value": "Dvorana za polaske"
+      },
+      "id": {
+        "value": "Ruang tunggu keberangkatan"
+      },
+      "is": {
+        "value": "Brottfararsalur"
+      },
+      "it": {
+        "value": "Sala partenze",
+        "article": "la"
+      },
+      "ja": {
+        "value": "出発ロビー",
+        "hiragana": "しゅっぱつろびー",
+        "katakana": "シュッパツロビー",
+        "kanji": "出発ロビー",
+        "romanization": "shuppatsurobī"
+      },
+      "ko": {
+        "value": "탑승 대기실",
+        "romanization": "tapseung daegisil"
+      },
+      "lt": {
+        "value": "Išvykimo salė"
+      },
+      "lv": {
+        "value": "Izlidošanas zāle"
+      },
+      "mn": {
+        "value": "Хүлээлгийн танхим",
+        "romanization": "Khüleelgiyn tankhim"
+      },
+      "ms": {
+        "value": "Ruang berlepas"
+      },
+      "nb": {
+        "value": "Avgangshall",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vertrekhal",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Hala odlotów"
+      },
+      "pt-BR": {
+        "value": "Sala de embarque",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Sala de embarque",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sală de plecări"
+      },
+      "ru": {
+        "value": "Зал вылета",
+        "romanization": "Zal vyleta"
+      },
+      "sk": {
+        "value": "Odletová hala"
+      },
+      "sl": {
+        "value": "Odhodna čakalnica"
+      },
+      "sq": {
+        "value": "Sallë nisjesh"
+      },
+      "sv": {
+        "value": "Avgångshall",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ukumbi wa kuondoka"
+      },
+      "th": {
+        "value": "ห้องพักรอเที่ยวบิน",
+        "romanization": "hong phak ro thiao bin"
+      },
+      "tr": {
+        "value": "Giden yolcu salonu"
+      },
+      "uk": {
+        "value": "Зал вильоту",
+        "romanization": "Zal vylotu"
+      },
+      "ur": {
+        "value": "ڈیپارچر لاؤنج",
+        "romanization": "ḍepārchar lāunj"
+      },
+      "uz": {
+        "value": "Jo‘nab ketish zali"
+      },
+      "vi": {
+        "value": "Phòng chờ khởi hành"
+      },
+      "zh": {
+        "value": "候机厅",
+        "romanization": "hòujītīng"
+      }
+    },
+    "gate": {
+      "ar": {
+        "value": "بوابة الصعود",
+        "romanization": "bawwabat as-su'ud"
+      },
+      "az": {
+        "value": "Minik qapısı"
+      },
+      "be": {
+        "value": "Выхад на пасадку"
+      },
+      "bg": {
+        "value": "Изход за качване",
+        "romanization": "Izhod za kachvane"
+      },
+      "bn": {
+        "value": "গেট",
+        "romanization": "geṭ"
+      },
+      "ca": {
+        "value": "Porta d’embarcament",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Nástupní brána"
+      },
+      "da": {
+        "value": "Gate",
+        "article": "en"
+      },
+      "de": {
+        "value": "Flugsteig",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πύλη επιβίβασης",
+        "article": "η",
+        "romanization": "Pyli epivivasis"
+      },
+      "en": {
+        "value": "Gate"
+      },
+      "es": {
+        "value": "Puerta de embarque",
+        "article": "la"
+      },
+      "fa": {
+        "value": "گیت",
+        "romanization": "git"
+      },
+      "fi": {
+        "value": "Lähtöportti"
+      },
+      "fil": {
+        "value": "Gate"
+      },
+      "fr": {
+        "value": "Porte d’embarquement",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Geata bordála"
+      },
+      "ha": {
+        "value": "Ƙofa shiga jirgi"
+      },
+      "he": {
+        "value": "שער עלייה למטוס",
+        "romanization": "sha'ar aliya lematos"
+      },
+      "hi": {
+        "value": "बोर्डिंग गेट",
+        "romanization": "borḍing geṭ"
+      },
+      "hu": {
+        "value": "Beszállókapu"
+      },
+      "hr": {
+        "value": "Izlaz na ukrcaj"
+      },
+      "id": {
+        "value": "Gate"
+      },
+      "is": {
+        "value": "Brottfararhlið"
+      },
+      "it": {
+        "value": "Gate d’imbarco",
+        "article": "il"
+      },
+      "ja": {
+        "value": "搭乗口",
+        "hiragana": "とうじょうぐち",
+        "katakana": "トウジョウグチ",
+        "kanji": "搭乗口",
+        "romanization": "tōjōguchi"
+      },
+      "ko": {
+        "value": "탑승구",
+        "romanization": "tapseunggu"
+      },
+      "lt": {
+        "value": "Išvykimo vartai"
+      },
+      "lv": {
+        "value": "Iekāpšanas izeja"
+      },
+      "mn": {
+        "value": "Гарц",
+        "romanization": "Garts"
+      },
+      "ms": {
+        "value": "Pintu berlepas"
+      },
+      "nb": {
+        "value": "Gate",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Gate",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Bramka"
+      },
+      "pt-BR": {
+        "value": "Portão de embarque",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Porta de embarque",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Poartă de îmbarcare"
+      },
+      "ru": {
+        "value": "Выход на посадку",
+        "romanization": "Vykhod na posadku"
+      },
+      "sk": {
+        "value": "Nástupná brána"
+      },
+      "sl": {
+        "value": "Izhod"
+      },
+      "sq": {
+        "value": "Portë imbarkimi"
+      },
+      "sv": {
+        "value": "Gate",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Lango la kupandia"
+      },
+      "th": {
+        "value": "ประตูขึ้นเครื่อง",
+        "romanization": "pratu khuen khrueang"
+      },
+      "tr": {
+        "value": "Biniş kapısı"
+      },
+      "uk": {
+        "value": "Вихід на посадку",
+        "romanization": "Vykhid na posadku"
+      },
+      "ur": {
+        "value": "گیٹ",
+        "romanization": "geṭ"
+      },
+      "uz": {
+        "value": "Chiqish darvozasi"
+      },
+      "vi": {
+        "value": "Cổng lên máy bay"
+      },
+      "zh": {
+        "value": "登机口",
+        "romanization": "dēngjīkǒu"
+      }
+    },
+    "boarding": {
+      "ar": {
+        "value": "صعود",
+        "romanization": "su'ud"
+      },
+      "az": {
+        "value": "Minik"
+      },
+      "be": {
+        "value": "Пасадка"
+      },
+      "bg": {
+        "value": "Качване",
+        "romanization": "Kachvane"
+      },
+      "bn": {
+        "value": "বোর্ডিং",
+        "romanization": "borḍing"
+      },
+      "ca": {
+        "value": "Embarcament",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Nástup do letadla"
+      },
+      "da": {
+        "value": "Ombordstigning",
+        "article": "en"
+      },
+      "de": {
+        "value": "Boarding",
+        "article": "das"
+      },
+      "el": {
+        "value": "Επιβίβαση",
+        "article": "η",
+        "romanization": "Epivivasi"
+      },
+      "en": {
+        "value": "Boarding"
+      },
+      "es": {
+        "value": "Embarque",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سوار شدن",
+        "romanization": "savar shodan"
+      },
+      "fi": {
+        "value": "Koneeseen nousu"
+      },
+      "fil": {
+        "value": "Boarding"
+      },
+      "fr": {
+        "value": "Embarquement",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Bordáil"
+      },
+      "ha": {
+        "value": "Shiga jirgi"
+      },
+      "he": {
+        "value": "עלייה למטוס",
+        "romanization": "aliya lematos"
+      },
+      "hi": {
+        "value": "बोर्डिंग",
+        "romanization": "borḍing"
+      },
+      "hu": {
+        "value": "Beszállás"
+      },
+      "hr": {
+        "value": "Ukrcaj"
+      },
+      "id": {
+        "value": "Boarding"
+      },
+      "is": {
+        "value": "Að fara um borð"
+      },
+      "it": {
+        "value": "Imbarco",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "搭乗",
+        "hiragana": "とうじょう",
+        "katakana": "トウジョウ",
+        "kanji": "搭乗",
+        "romanization": "tōjō"
+      },
+      "ko": {
+        "value": "탑승",
+        "romanization": "tapseung"
+      },
+      "lt": {
+        "value": "Įlaipinimas"
+      },
+      "lv": {
+        "value": "Iekāpšana"
+      },
+      "mn": {
+        "value": "Онгоцонд суух",
+        "romanization": "Ongotsond suukh"
+      },
+      "ms": {
+        "value": "Naik pesawat"
+      },
+      "nb": {
+        "value": "Ombordstigning"
+      },
+      "nl": {
+        "value": "Boarding",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wejście na pokład"
+      },
+      "pt-BR": {
+        "value": "Embarque",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Embarque",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Îmbarcare"
+      },
+      "ru": {
+        "value": "Посадка",
+        "romanization": "Posadka"
+      },
+      "sk": {
+        "value": "Nástup"
+      },
+      "sl": {
+        "value": "Vkrcanje"
+      },
+      "sq": {
+        "value": "Imbarkim"
+      },
+      "sv": {
+        "value": "Ombordstigning"
+      },
+      "sw": {
+        "value": "Kupanda ndege"
+      },
+      "th": {
+        "value": "การขึ้นเครื่อง",
+        "romanization": "kan khuen khrueang"
+      },
+      "tr": {
+        "value": "Biniş"
+      },
+      "uk": {
+        "value": "Посадка",
+        "romanization": "Posadka"
+      },
+      "ur": {
+        "value": "بورڈنگ",
+        "romanization": "borḍing"
+      },
+      "uz": {
+        "value": "Bortga chiqish"
+      },
+      "vi": {
+        "value": "Lên máy bay"
+      },
+      "zh": {
+        "value": "登机",
+        "romanization": "dēngjī"
+      }
+    },
+    "baggage_claim": {
+      "ar": {
+        "value": "استلام الأمتعة",
+        "romanization": "istilam al-amti'a"
+      },
+      "az": {
+        "value": "Baqajın götürülməsi"
+      },
+      "be": {
+        "value": "Атрыманне багажу"
+      },
+      "bg": {
+        "value": "Получаване на багаж",
+        "romanization": "Poluchavane na bagazh"
+      },
+      "bn": {
+        "value": "ব্যাগেজ ক্লেইম",
+        "romanization": "bagej kleim"
+      },
+      "ca": {
+        "value": "Recollida d’equipatge",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Výdej zavazadel"
+      },
+      "da": {
+        "value": "Bagageudlevering",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gepäckausgabe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Παραλαβή αποσκευών",
+        "article": "η",
+        "romanization": "Paralavi aposkevon"
+      },
+      "en": {
+        "value": "Baggage claim"
+      },
+      "es": {
+        "value": "Recogida de equipaje",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تحویل بار",
+        "romanization": "tahvil-e bar"
+      },
+      "fi": {
+        "value": "Matkatavaroiden nouto"
+      },
+      "fil": {
+        "value": "Baggage claim"
+      },
+      "fr": {
+        "value": "Récupération des bagages",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Éileamh bagáiste"
+      },
+      "ha": {
+        "value": "Karɓar kaya"
+      },
+      "he": {
+        "value": "איסוף מזוודות",
+        "romanization": "isuf mizvadot"
+      },
+      "hi": {
+        "value": "सामान प्राप्ति",
+        "romanization": "sāmān prāpti"
+      },
+      "hu": {
+        "value": "Poggyászkiadás"
+      },
+      "hr": {
+        "value": "Preuzimanje prtljage"
+      },
+      "id": {
+        "value": "Pengambilan bagasi"
+      },
+      "is": {
+        "value": "Farangursmóttaka"
+      },
+      "it": {
+        "value": "Ritiro bagagli",
+        "article": "il"
+      },
+      "ja": {
+        "value": "手荷物受取所",
+        "hiragana": "てにもつうけとりじょ",
+        "katakana": "テニモツウケトリジョ",
+        "kanji": "手荷物受取所",
+        "romanization": "tenimotsuuketorijo"
+      },
+      "ko": {
+        "value": "수하물 찾는 곳",
+        "romanization": "suhamul channeun got"
+      },
+      "lt": {
+        "value": "Bagažo atsiėmimas"
+      },
+      "lv": {
+        "value": "Bagāžas izsniegšana"
+      },
+      "mn": {
+        "value": "Тээш авах хэсэг",
+        "romanization": "Teesh avakh kheseg"
+      },
+      "ms": {
+        "value": "Tuntutan bagasi"
+      },
+      "nb": {
+        "value": "Bagasjeutlevering",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bagageband",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Odbiór bagażu"
+      },
+      "pt-BR": {
+        "value": "Retirada de bagagem",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Recolha de bagagem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Ridicare bagaje"
+      },
+      "ru": {
+        "value": "Получение багажа",
+        "romanization": "Polucheniye bagazha"
+      },
+      "sk": {
+        "value": "Výdaj batožiny"
+      },
+      "sl": {
+        "value": "Prevzem prtljage"
+      },
+      "sq": {
+        "value": "Marrja e bagazheve"
+      },
+      "sv": {
+        "value": "Bagageutlämning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sehemu ya kuchukua mizigo"
+      },
+      "th": {
+        "value": "จุดรับสัมภาระ",
+        "romanization": "chut rap samphara"
+      },
+      "tr": {
+        "value": "Bagaj alım"
+      },
+      "uk": {
+        "value": "Отримання багажу",
+        "romanization": "Otrymannya bahazhu"
+      },
+      "ur": {
+        "value": "بیگیج کلیم",
+        "romanization": "baigej klem"
+      },
+      "uz": {
+        "value": "Yuk olish joyi"
+      },
+      "vi": {
+        "value": "Nhận hành lý"
+      },
+      "zh": {
+        "value": "行李提取",
+        "romanization": "xínglǐ tíqǔ"
+      }
+    }
+  }
+}

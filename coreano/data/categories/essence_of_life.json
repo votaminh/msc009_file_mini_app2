@@ -1,0 +1,1813 @@
+{
+  "default": {
+    "life": {
+      "ar": {
+        "value": "حياة",
+        "romanization": "haya"
+      },
+      "az": {
+        "value": "Həyat"
+      },
+      "be": {
+        "value": "Жыццё"
+      },
+      "bg": {
+        "value": "Живот",
+        "romanization": "Zhivot"
+      },
+      "bn": {
+        "value": "জীবন",
+        "romanization": "jibon"
+      },
+      "ca": {
+        "value": "Vida",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Život"
+      },
+      "da": {
+        "value": "Liv",
+        "article": "et"
+      },
+      "de": {
+        "value": "Leben",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ζωή",
+        "article": "η",
+        "romanization": "Zoi"
+      },
+      "en": {
+        "value": "Life"
+      },
+      "es": {
+        "value": "Vida",
+        "article": "la"
+      },
+      "fa": {
+        "value": "زندگی",
+        "romanization": "zendegi"
+      },
+      "fi": {
+        "value": "Elämä"
+      },
+      "fil": {
+        "value": "Buhay"
+      },
+      "fr": {
+        "value": "Vie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Saol"
+      },
+      "ha": {
+        "value": "Rayuwa"
+      },
+      "he": {
+        "value": "חיים",
+        "romanization": "khayim"
+      },
+      "hi": {
+        "value": "जीवन",
+        "romanization": "jīvan"
+      },
+      "hu": {
+        "value": "Élet"
+      },
+      "hr": {
+        "value": "Život"
+      },
+      "id": {
+        "value": "Kehidupan"
+      },
+      "is": {
+        "value": "Líf"
+      },
+      "it": {
+        "value": "Vita",
+        "article": "la"
+      },
+      "ja": {
+        "value": "命",
+        "hiragana": "いのち",
+        "katakana": "イノチ",
+        "kanji": "命",
+        "romanization": "inochi"
+      },
+      "ko": {
+        "value": "생명",
+        "romanization": "saengmyeong"
+      },
+      "lt": {
+        "value": "Gyvenimas"
+      },
+      "lv": {
+        "value": "Dzīve"
+      },
+      "mn": {
+        "value": "Амьдрал",
+        "romanization": "Amidral"
+      },
+      "ms": {
+        "value": "Kehidupan"
+      },
+      "nb": {
+        "value": "Liv",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Leven",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Życie"
+      },
+      "pt-BR": {
+        "value": "Vida",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Vida",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Viață"
+      },
+      "ru": {
+        "value": "Жизнь",
+        "romanization": "Zhizn"
+      },
+      "sk": {
+        "value": "Život"
+      },
+      "sl": {
+        "value": "Življenje"
+      },
+      "sq": {
+        "value": "Jetë"
+      },
+      "sv": {
+        "value": "Liv",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Maisha"
+      },
+      "th": {
+        "value": "ชีวิต",
+        "romanization": "chiwit"
+      },
+      "tr": {
+        "value": "Yaşam"
+      },
+      "uk": {
+        "value": "Життя",
+        "romanization": "Zhyttya"
+      },
+      "ur": {
+        "value": "زندگی",
+        "romanization": "zindagī"
+      },
+      "uz": {
+        "value": "Hayot"
+      },
+      "vi": {
+        "value": "Cuộc sống"
+      },
+      "zh": {
+        "value": "生命",
+        "romanization": "shēngmìng"
+      }
+    },
+    "love": {
+      "ar": {
+        "value": "حب",
+        "romanization": "hubb"
+      },
+      "az": {
+        "value": "Sevgi"
+      },
+      "be": {
+        "value": "Каханне"
+      },
+      "bg": {
+        "value": "Любов",
+        "romanization": "Lyubov"
+      },
+      "bn": {
+        "value": "ভালোবাসা",
+        "romanization": "bhalobasa"
+      },
+      "ca": {
+        "value": "Amor",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Láska"
+      },
+      "da": {
+        "value": "Kærlighed"
+      },
+      "de": {
+        "value": "Liebe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αγάπη",
+        "article": "η",
+        "romanization": "Agapi"
+      },
+      "en": {
+        "value": "Love"
+      },
+      "es": {
+        "value": "Amor",
+        "article": "el"
+      },
+      "fa": {
+        "value": "عشق",
+        "romanization": "eshgh"
+      },
+      "fi": {
+        "value": "Rakkaus"
+      },
+      "fil": {
+        "value": "Pag-ibig"
+      },
+      "fr": {
+        "value": "Amour",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Grá"
+      },
+      "ha": {
+        "value": "Soyayya"
+      },
+      "he": {
+        "value": "אהבה",
+        "romanization": "ahava"
+      },
+      "hi": {
+        "value": "प्रेम",
+        "romanization": "prem"
+      },
+      "hu": {
+        "value": "Szeretet"
+      },
+      "hr": {
+        "value": "Ljubav"
+      },
+      "id": {
+        "value": "Cinta"
+      },
+      "is": {
+        "value": "Ást"
+      },
+      "it": {
+        "value": "Amore",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "愛",
+        "hiragana": "あい",
+        "katakana": "アイ",
+        "kanji": "愛",
+        "romanization": "ai"
+      },
+      "ko": {
+        "value": "사랑",
+        "romanization": "sarang"
+      },
+      "lt": {
+        "value": "Meilė"
+      },
+      "lv": {
+        "value": "Mīlestība"
+      },
+      "mn": {
+        "value": "Хайр",
+        "romanization": "Khayr"
+      },
+      "ms": {
+        "value": "Cinta"
+      },
+      "nb": {
+        "value": "Kjærlighet"
+      },
+      "nl": {
+        "value": "Liefde",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Miłość"
+      },
+      "pt-BR": {
+        "value": "Amor",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Amor",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Iubire"
+      },
+      "ru": {
+        "value": "Любовь",
+        "romanization": "Lyubov"
+      },
+      "sk": {
+        "value": "Láska"
+      },
+      "sl": {
+        "value": "Ljubezen"
+      },
+      "sq": {
+        "value": "Dashuri"
+      },
+      "sv": {
+        "value": "Kärlek"
+      },
+      "sw": {
+        "value": "Upendo"
+      },
+      "th": {
+        "value": "ความรัก",
+        "romanization": "khwam rak"
+      },
+      "tr": {
+        "value": "Sevgi"
+      },
+      "uk": {
+        "value": "Любов",
+        "romanization": "Lyubov"
+      },
+      "ur": {
+        "value": "محبت",
+        "romanization": "mohabbat"
+      },
+      "uz": {
+        "value": "Sevgi"
+      },
+      "vi": {
+        "value": "Tình yêu"
+      },
+      "zh": {
+        "value": "爱",
+        "romanization": "ài"
+      }
+    },
+    "family": {
+      "ar": {
+        "value": "أسرة",
+        "romanization": "usra"
+      },
+      "az": {
+        "value": "Ailə"
+      },
+      "be": {
+        "value": "Сям’я"
+      },
+      "bg": {
+        "value": "Семейство",
+        "romanization": "Semeystvo"
+      },
+      "bn": {
+        "value": "পরিবার",
+        "romanization": "poribar"
+      },
+      "ca": {
+        "value": "Família",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Rodina"
+      },
+      "da": {
+        "value": "Familie",
+        "article": "en"
+      },
+      "de": {
+        "value": "Familie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Οικογένεια",
+        "article": "η",
+        "romanization": "Oikogeneia"
+      },
+      "en": {
+        "value": "Family"
+      },
+      "es": {
+        "value": "Familia",
+        "article": "la"
+      },
+      "fa": {
+        "value": "خانواده",
+        "romanization": "khanevadeh"
+      },
+      "fi": {
+        "value": "Perhe"
+      },
+      "fil": {
+        "value": "Pamilya"
+      },
+      "fr": {
+        "value": "Famille",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Teaghlach"
+      },
+      "ha": {
+        "value": "Iyali"
+      },
+      "he": {
+        "value": "משפחה",
+        "romanization": "mishpakha"
+      },
+      "hi": {
+        "value": "परिवार",
+        "romanization": "parivār"
+      },
+      "hu": {
+        "value": "Család"
+      },
+      "hr": {
+        "value": "Obitelj"
+      },
+      "id": {
+        "value": "Keluarga"
+      },
+      "is": {
+        "value": "Fjölskylda"
+      },
+      "it": {
+        "value": "Famiglia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "家族",
+        "hiragana": "かぞく",
+        "katakana": "カゾク",
+        "kanji": "家族",
+        "romanization": "kazoku"
+      },
+      "ko": {
+        "value": "가족",
+        "romanization": "gajok"
+      },
+      "lt": {
+        "value": "Šeima"
+      },
+      "lv": {
+        "value": "Ģimene"
+      },
+      "mn": {
+        "value": "Гэр бүл",
+        "romanization": "Ger bül"
+      },
+      "ms": {
+        "value": "Keluarga"
+      },
+      "nb": {
+        "value": "Familie",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Familie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Rodzina"
+      },
+      "pt-BR": {
+        "value": "Família",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Família",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Familie"
+      },
+      "ru": {
+        "value": "Семья",
+        "romanization": "Semya"
+      },
+      "sk": {
+        "value": "Rodina"
+      },
+      "sl": {
+        "value": "Družina"
+      },
+      "sq": {
+        "value": "Familje"
+      },
+      "sv": {
+        "value": "Familj",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Familia"
+      },
+      "th": {
+        "value": "ครอบครัว",
+        "romanization": "khropkhrua"
+      },
+      "tr": {
+        "value": "Aile"
+      },
+      "uk": {
+        "value": "Сім’я",
+        "romanization": "Simya"
+      },
+      "ur": {
+        "value": "خاندان",
+        "romanization": "khāndān"
+      },
+      "uz": {
+        "value": "Oila"
+      },
+      "vi": {
+        "value": "Gia đình"
+      },
+      "zh": {
+        "value": "家庭",
+        "romanization": "jiātíng"
+      }
+    },
+    "friendship": {
+      "ar": {
+        "value": "صداقة",
+        "romanization": "sadaqa"
+      },
+      "az": {
+        "value": "Dostluq"
+      },
+      "be": {
+        "value": "Сяброўства"
+      },
+      "bg": {
+        "value": "Приятелство",
+        "romanization": "Priyatelstvo"
+      },
+      "bn": {
+        "value": "বন্ধুত্ব",
+        "romanization": "bondhutto"
+      },
+      "ca": {
+        "value": "Amistat",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Přátelství"
+      },
+      "da": {
+        "value": "Venskab",
+        "article": "et"
+      },
+      "de": {
+        "value": "Freundschaft",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φιλία",
+        "article": "η",
+        "romanization": "Filia"
+      },
+      "en": {
+        "value": "Friendship"
+      },
+      "es": {
+        "value": "Amistad",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دوستی",
+        "romanization": "dusti"
+      },
+      "fi": {
+        "value": "Ystävyys"
+      },
+      "fil": {
+        "value": "Pagkakaibigan"
+      },
+      "fr": {
+        "value": "Amitié",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Cairdeas"
+      },
+      "ha": {
+        "value": "Abota"
+      },
+      "he": {
+        "value": "חברות",
+        "romanization": "khaverut"
+      },
+      "hi": {
+        "value": "दोस्ती",
+        "romanization": "dostī"
+      },
+      "hu": {
+        "value": "Barátság"
+      },
+      "hr": {
+        "value": "Prijateljstvo"
+      },
+      "id": {
+        "value": "Persahabatan"
+      },
+      "is": {
+        "value": "Vinátta"
+      },
+      "it": {
+        "value": "Amicizia",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "友情",
+        "hiragana": "ゆうじょう",
+        "katakana": "ユウジョウ",
+        "kanji": "友情",
+        "romanization": "yūjō"
+      },
+      "ko": {
+        "value": "우정",
+        "romanization": "ujeong"
+      },
+      "lt": {
+        "value": "Draugystė"
+      },
+      "lv": {
+        "value": "Draudzība"
+      },
+      "mn": {
+        "value": "Нөхөрлөл",
+        "romanization": "Nökhörlöl"
+      },
+      "ms": {
+        "value": "Persahabatan"
+      },
+      "nb": {
+        "value": "Vennskap",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Vriendschap",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przyjaźń"
+      },
+      "pt-BR": {
+        "value": "Amizade",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Amizade",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Prietenie"
+      },
+      "ru": {
+        "value": "Дружба",
+        "romanization": "Druzhba"
+      },
+      "sk": {
+        "value": "Priateľstvo"
+      },
+      "sl": {
+        "value": "Prijateljstvo"
+      },
+      "sq": {
+        "value": "Miqësi"
+      },
+      "sv": {
+        "value": "Vänskap",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Urafiki"
+      },
+      "th": {
+        "value": "มิตรภาพ",
+        "romanization": "mitraphap"
+      },
+      "tr": {
+        "value": "Arkadaşlık"
+      },
+      "uk": {
+        "value": "Дружба",
+        "romanization": "Druzhba"
+      },
+      "ur": {
+        "value": "دوستی",
+        "romanization": "dostī"
+      },
+      "uz": {
+        "value": "Do‘stlik"
+      },
+      "vi": {
+        "value": "Tình bạn"
+      },
+      "zh": {
+        "value": "友谊",
+        "romanization": "yǒuyì"
+      }
+    },
+    "peace": {
+      "ar": {
+        "value": "سلام",
+        "romanization": "salam"
+      },
+      "az": {
+        "value": "Sülh"
+      },
+      "be": {
+        "value": "Мір"
+      },
+      "bg": {
+        "value": "Мир",
+        "romanization": "Mir"
+      },
+      "bn": {
+        "value": "শান্তি",
+        "romanization": "shanti"
+      },
+      "ca": {
+        "value": "Pau",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Mír"
+      },
+      "da": {
+        "value": "Fred"
+      },
+      "de": {
+        "value": "Frieden",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ειρήνη",
+        "article": "η",
+        "romanization": "Eirini"
+      },
+      "en": {
+        "value": "Peace"
+      },
+      "es": {
+        "value": "Paz",
+        "article": "la"
+      },
+      "fa": {
+        "value": "صلح",
+        "romanization": "solh"
+      },
+      "fi": {
+        "value": "Rauha"
+      },
+      "fil": {
+        "value": "Kapayapaan"
+      },
+      "fr": {
+        "value": "Paix",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Síocháin"
+      },
+      "ha": {
+        "value": "Zaman lafiya"
+      },
+      "he": {
+        "value": "שלום",
+        "romanization": "shalom"
+      },
+      "hi": {
+        "value": "शांति",
+        "romanization": "shānti"
+      },
+      "hu": {
+        "value": "Béke"
+      },
+      "hr": {
+        "value": "Mir"
+      },
+      "id": {
+        "value": "Perdamaian"
+      },
+      "is": {
+        "value": "Friður"
+      },
+      "it": {
+        "value": "Pace",
+        "article": "la"
+      },
+      "ja": {
+        "value": "平和",
+        "hiragana": "へいわ",
+        "katakana": "ヘイワ",
+        "kanji": "平和",
+        "romanization": "heiwa"
+      },
+      "ko": {
+        "value": "평화",
+        "romanization": "pyeonghwa"
+      },
+      "lt": {
+        "value": "Taika"
+      },
+      "lv": {
+        "value": "Miers"
+      },
+      "mn": {
+        "value": "Энх тайван",
+        "romanization": "Enkh tayvan"
+      },
+      "ms": {
+        "value": "Keamanan"
+      },
+      "nb": {
+        "value": "Fred"
+      },
+      "nl": {
+        "value": "Vrede",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pokój"
+      },
+      "pt-BR": {
+        "value": "Paz",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Paz",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pace"
+      },
+      "ru": {
+        "value": "Мир",
+        "romanization": "Mir"
+      },
+      "sk": {
+        "value": "Mier"
+      },
+      "sl": {
+        "value": "Mir"
+      },
+      "sq": {
+        "value": "Paqe"
+      },
+      "sv": {
+        "value": "Fred"
+      },
+      "sw": {
+        "value": "Amani"
+      },
+      "th": {
+        "value": "ความสงบสุข",
+        "romanization": "khwam sangopsuk"
+      },
+      "tr": {
+        "value": "Barış"
+      },
+      "uk": {
+        "value": "Мир",
+        "romanization": "Myr"
+      },
+      "ur": {
+        "value": "امن",
+        "romanization": "aman"
+      },
+      "uz": {
+        "value": "Tinchlik"
+      },
+      "vi": {
+        "value": "Hòa bình"
+      },
+      "zh": {
+        "value": "和平",
+        "romanization": "hépíng"
+      }
+    },
+    "dream": {
+      "ar": {
+        "value": "حلم",
+        "romanization": "hulm"
+      },
+      "az": {
+        "value": "Xəyal"
+      },
+      "be": {
+        "value": "Мара"
+      },
+      "bg": {
+        "value": "Мечта",
+        "romanization": "Mechta"
+      },
+      "bn": {
+        "value": "স্বপ্ন",
+        "romanization": "shopno"
+      },
+      "ca": {
+        "value": "Somni",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sen"
+      },
+      "da": {
+        "value": "Drøm",
+        "article": "en"
+      },
+      "de": {
+        "value": "Traum",
+        "article": "der"
+      },
+      "el": {
+        "value": "Όνειρο",
+        "article": "το",
+        "romanization": "Oneiro"
+      },
+      "en": {
+        "value": "Dream"
+      },
+      "es": {
+        "value": "Sueño",
+        "article": "el"
+      },
+      "fa": {
+        "value": "رؤیا",
+        "romanization": "roya"
+      },
+      "fi": {
+        "value": "Unelma"
+      },
+      "fil": {
+        "value": "Pangarap"
+      },
+      "fr": {
+        "value": "Rêve",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Aisling"
+      },
+      "ha": {
+        "value": "Mafarki"
+      },
+      "he": {
+        "value": "חלום",
+        "romanization": "khalom"
+      },
+      "hi": {
+        "value": "सपना",
+        "romanization": "sapnā"
+      },
+      "hu": {
+        "value": "Álom"
+      },
+      "hr": {
+        "value": "San"
+      },
+      "id": {
+        "value": "Mimpi"
+      },
+      "is": {
+        "value": "Draumur"
+      },
+      "it": {
+        "value": "Sogno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "夢",
+        "hiragana": "ゆめ",
+        "katakana": "ユメ",
+        "kanji": "夢",
+        "romanization": "yume"
+      },
+      "ko": {
+        "value": "꿈",
+        "romanization": "kkum"
+      },
+      "lt": {
+        "value": "Svajonė"
+      },
+      "lv": {
+        "value": "Sapnis"
+      },
+      "mn": {
+        "value": "Мөрөөдөл",
+        "romanization": "Möröödöl"
+      },
+      "ms": {
+        "value": "Impian"
+      },
+      "nb": {
+        "value": "Drøm",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Droom",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Marzenie"
+      },
+      "pt-BR": {
+        "value": "Sonho",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Sonho",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Vis"
+      },
+      "ru": {
+        "value": "Мечта",
+        "romanization": "Mechta"
+      },
+      "sk": {
+        "value": "Sen"
+      },
+      "sl": {
+        "value": "Sanje"
+      },
+      "sq": {
+        "value": "Ëndërr"
+      },
+      "sv": {
+        "value": "Dröm",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ndoto"
+      },
+      "th": {
+        "value": "ความฝัน",
+        "romanization": "khwam fan"
+      },
+      "tr": {
+        "value": "Hayal"
+      },
+      "uk": {
+        "value": "Мрія",
+        "romanization": "Mriya"
+      },
+      "ur": {
+        "value": "خواب",
+        "romanization": "khwāb"
+      },
+      "uz": {
+        "value": "Orzu"
+      },
+      "vi": {
+        "value": "Giấc mơ"
+      },
+      "zh": {
+        "value": "梦",
+        "romanization": "mèng"
+      }
+    },
+    "success": {
+      "ar": {
+        "value": "نجاح",
+        "romanization": "najah"
+      },
+      "az": {
+        "value": "Müvəffəqiyyət"
+      },
+      "be": {
+        "value": "Поспех"
+      },
+      "bg": {
+        "value": "Успех",
+        "romanization": "Uspeh"
+      },
+      "bn": {
+        "value": "সাফল্য",
+        "romanization": "saphollo"
+      },
+      "ca": {
+        "value": "Èxit",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Úspěch"
+      },
+      "da": {
+        "value": "Succes",
+        "article": "en"
+      },
+      "de": {
+        "value": "Erfolg",
+        "article": "der"
+      },
+      "el": {
+        "value": "Επιτυχία",
+        "article": "η",
+        "romanization": "Epitychia"
+      },
+      "en": {
+        "value": "Success"
+      },
+      "es": {
+        "value": "Éxito",
+        "article": "el"
+      },
+      "fa": {
+        "value": "موفقیت",
+        "romanization": "movafaghiyat"
+      },
+      "fi": {
+        "value": "Menestys"
+      },
+      "fil": {
+        "value": "Tagumpay"
+      },
+      "fr": {
+        "value": "Succès",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Rath"
+      },
+      "ha": {
+        "value": "Nasara"
+      },
+      "he": {
+        "value": "הצלחה",
+        "romanization": "hatslakha"
+      },
+      "hi": {
+        "value": "सफलता",
+        "romanization": "saphaltā"
+      },
+      "hu": {
+        "value": "Siker"
+      },
+      "hr": {
+        "value": "Uspjeh"
+      },
+      "id": {
+        "value": "Keberhasilan"
+      },
+      "is": {
+        "value": "Árangur"
+      },
+      "it": {
+        "value": "Successo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "成功",
+        "hiragana": "せいこう",
+        "katakana": "セイコウ",
+        "kanji": "成功",
+        "romanization": "seikō"
+      },
+      "ko": {
+        "value": "성공",
+        "romanization": "seonggong"
+      },
+      "lt": {
+        "value": "Sėkmė",
+        "description": "pasiektas rezultatas / laimėjimas"
+      },
+      "lv": {
+        "value": "Panākumi"
+      },
+      "mn": {
+        "value": "Амжилт",
+        "romanization": "Amjilt"
+      },
+      "ms": {
+        "value": "Kejayaan"
+      },
+      "nb": {
+        "value": "Suksess",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Succes",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Sukces"
+      },
+      "pt-BR": {
+        "value": "Sucesso",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Sucesso",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Succes"
+      },
+      "ru": {
+        "value": "Успех",
+        "romanization": "Uspekh"
+      },
+      "sk": {
+        "value": "Úspech"
+      },
+      "sl": {
+        "value": "Uspeh"
+      },
+      "sq": {
+        "value": "Sukses"
+      },
+      "sv": {
+        "value": "Framgång",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mafanikio"
+      },
+      "th": {
+        "value": "ความสำเร็จ",
+        "romanization": "khwam samret"
+      },
+      "tr": {
+        "value": "Başarı"
+      },
+      "uk": {
+        "value": "Успіх",
+        "romanization": "Uspikh"
+      },
+      "ur": {
+        "value": "کامیابی",
+        "romanization": "kāmyābī"
+      },
+      "uz": {
+        "value": "Muvaffaqiyat"
+      },
+      "vi": {
+        "value": "Thành công"
+      },
+      "zh": {
+        "value": "成功",
+        "romanization": "chénggōng"
+      }
+    },
+    "luck": {
+      "ar": {
+        "value": "حظ",
+        "romanization": "hazz"
+      },
+      "az": {
+        "value": "Şans"
+      },
+      "be": {
+        "value": "Удача"
+      },
+      "bg": {
+        "value": "Късмет",
+        "romanization": "Kasmet"
+      },
+      "bn": {
+        "value": "ভাগ্য",
+        "romanization": "bhaggo"
+      },
+      "ca": {
+        "value": "Sort",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Štěstí"
+      },
+      "da": {
+        "value": "Held"
+      },
+      "de": {
+        "value": "Glück",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τύχη",
+        "article": "η",
+        "romanization": "Tychi"
+      },
+      "en": {
+        "value": "Luck"
+      },
+      "es": {
+        "value": "Suerte",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شانس",
+        "romanization": "shans"
+      },
+      "fi": {
+        "value": "Onni"
+      },
+      "fil": {
+        "value": "Suwerte"
+      },
+      "fr": {
+        "value": "Chance",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Ádh"
+      },
+      "ha": {
+        "value": "Sa’a"
+      },
+      "he": {
+        "value": "מזל",
+        "romanization": "mazal"
+      },
+      "hi": {
+        "value": "भाग्य",
+        "romanization": "bhāgya"
+      },
+      "hu": {
+        "value": "Szerencse"
+      },
+      "hr": {
+        "value": "Sreća"
+      },
+      "id": {
+        "value": "Keberuntungan"
+      },
+      "is": {
+        "value": "Heppni"
+      },
+      "it": {
+        "value": "Fortuna",
+        "article": "la"
+      },
+      "ja": {
+        "value": "幸運",
+        "hiragana": "こううん",
+        "katakana": "コウウン",
+        "kanji": "幸運",
+        "romanization": "kōun"
+      },
+      "ko": {
+        "value": "운",
+        "romanization": "un"
+      },
+      "lt": {
+        "value": "Sėkmė"
+      },
+      "lv": {
+        "value": "Veiksme"
+      },
+      "mn": {
+        "value": "Аз",
+        "romanization": "Az"
+      },
+      "ms": {
+        "value": "Nasib"
+      },
+      "nb": {
+        "value": "Flaks"
+      },
+      "nl": {
+        "value": "Geluk",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Szczęście"
+      },
+      "pt-BR": {
+        "value": "Sorte",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Sorte",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Noroc"
+      },
+      "ru": {
+        "value": "Удача",
+        "romanization": "Udacha"
+      },
+      "sk": {
+        "value": "Šťastie"
+      },
+      "sl": {
+        "value": "Sreča"
+      },
+      "sq": {
+        "value": "Fat"
+      },
+      "sv": {
+        "value": "Tur"
+      },
+      "sw": {
+        "value": "Bahati"
+      },
+      "th": {
+        "value": "โชค",
+        "romanization": "chok"
+      },
+      "tr": {
+        "value": "Şans"
+      },
+      "uk": {
+        "value": "Удача",
+        "romanization": "Udacha"
+      },
+      "ur": {
+        "value": "قسمت",
+        "romanization": "qismat"
+      },
+      "uz": {
+        "value": "Omad"
+      },
+      "vi": {
+        "value": "Vận may"
+      },
+      "zh": {
+        "value": "运气",
+        "romanization": "yùnqì"
+      },
+      "not_applicable_to": [
+        "lt"
+      ]
+    },
+    "beauty": {
+      "ar": {
+        "value": "جمال",
+        "romanization": "jamal"
+      },
+      "az": {
+        "value": "Gözəllik"
+      },
+      "be": {
+        "value": "Прыгажосць"
+      },
+      "bg": {
+        "value": "Красота",
+        "romanization": "Krasota"
+      },
+      "bn": {
+        "value": "সৌন্দর্য",
+        "romanization": "soundorjo"
+      },
+      "ca": {
+        "value": "Bellesa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Krása"
+      },
+      "da": {
+        "value": "Skønhed"
+      },
+      "de": {
+        "value": "Schönheit",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ομορφιά",
+        "article": "η",
+        "romanization": "Omorfia"
+      },
+      "en": {
+        "value": "Beauty"
+      },
+      "es": {
+        "value": "Belleza",
+        "article": "la"
+      },
+      "fa": {
+        "value": "زیبایی",
+        "romanization": "zibayi"
+      },
+      "fi": {
+        "value": "Kauneus"
+      },
+      "fil": {
+        "value": "Kagandahan"
+      },
+      "fr": {
+        "value": "Beauté",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Áilleacht"
+      },
+      "ha": {
+        "value": "Kyau"
+      },
+      "he": {
+        "value": "יופי",
+        "romanization": "yofi"
+      },
+      "hi": {
+        "value": "सुंदरता",
+        "romanization": "sundartā"
+      },
+      "hu": {
+        "value": "Szépség"
+      },
+      "hr": {
+        "value": "Ljepota"
+      },
+      "id": {
+        "value": "Kecantikan"
+      },
+      "is": {
+        "value": "Fegurð"
+      },
+      "it": {
+        "value": "Bellezza",
+        "article": "la"
+      },
+      "ja": {
+        "value": "美しさ",
+        "hiragana": "うつくしさ",
+        "katakana": "ウツクシサ",
+        "kanji": "美しさ",
+        "romanization": "utsukushisa"
+      },
+      "ko": {
+        "value": "아름다움",
+        "romanization": "areumdaum"
+      },
+      "lt": {
+        "value": "Grožis"
+      },
+      "lv": {
+        "value": "Skaistums"
+      },
+      "mn": {
+        "value": "Гоо сайхан",
+        "romanization": "Goo saykhan"
+      },
+      "ms": {
+        "value": "Kecantikan"
+      },
+      "nb": {
+        "value": "Skjønnhet"
+      },
+      "nl": {
+        "value": "Schoonheid",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Uroda"
+      },
+      "pt-BR": {
+        "value": "Beleza",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Beleza",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Frumusețe"
+      },
+      "ru": {
+        "value": "Красота",
+        "romanization": "Krasota"
+      },
+      "sk": {
+        "value": "Krása"
+      },
+      "sl": {
+        "value": "Lepota"
+      },
+      "sq": {
+        "value": "Bukuri"
+      },
+      "sv": {
+        "value": "Skönhet"
+      },
+      "sw": {
+        "value": "Uzuri"
+      },
+      "th": {
+        "value": "ความงาม",
+        "romanization": "khwam ngam"
+      },
+      "tr": {
+        "value": "Güzellik"
+      },
+      "uk": {
+        "value": "Краса",
+        "romanization": "Krasa"
+      },
+      "ur": {
+        "value": "خوبصورتی",
+        "romanization": "khūbsūratī"
+      },
+      "uz": {
+        "value": "Go‘zallik"
+      },
+      "vi": {
+        "value": "Sắc đẹp"
+      },
+      "zh": {
+        "value": "美丽",
+        "romanization": "měilì"
+      }
+    },
+    "wisdom": {
+      "ar": {
+        "value": "حكمة",
+        "romanization": "hikma"
+      },
+      "az": {
+        "value": "Müdriklik"
+      },
+      "be": {
+        "value": "Мудрасць"
+      },
+      "bg": {
+        "value": "Мъдрост",
+        "romanization": "Madrost"
+      },
+      "bn": {
+        "value": "প্রজ্ঞা",
+        "romanization": "progga"
+      },
+      "ca": {
+        "value": "Saviesa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Moudrost"
+      },
+      "da": {
+        "value": "Visdom"
+      },
+      "de": {
+        "value": "Weisheit",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σοφία",
+        "article": "η",
+        "romanization": "Sofia"
+      },
+      "en": {
+        "value": "Wisdom"
+      },
+      "es": {
+        "value": "Sabiduría",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دانایی",
+        "romanization": "danayi"
+      },
+      "fi": {
+        "value": "Viisaus"
+      },
+      "fil": {
+        "value": "Karunungan"
+      },
+      "fr": {
+        "value": "Sagesse",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Gaois"
+      },
+      "ha": {
+        "value": "Hikima"
+      },
+      "he": {
+        "value": "חוכמה",
+        "romanization": "khokhma"
+      },
+      "hi": {
+        "value": "बुद्धिमत्ता",
+        "romanization": "buddhimattā"
+      },
+      "hu": {
+        "value": "Bölcsesség"
+      },
+      "hr": {
+        "value": "Mudrost"
+      },
+      "id": {
+        "value": "Kebijaksanaan"
+      },
+      "is": {
+        "value": "Speki"
+      },
+      "it": {
+        "value": "Saggezza",
+        "article": "la"
+      },
+      "ja": {
+        "value": "知恵",
+        "hiragana": "ちえ",
+        "katakana": "チエ",
+        "kanji": "知恵",
+        "romanization": "chie"
+      },
+      "ko": {
+        "value": "지혜",
+        "romanization": "jihye"
+      },
+      "lt": {
+        "value": "Išmintis"
+      },
+      "lv": {
+        "value": "Gudrība"
+      },
+      "mn": {
+        "value": "Мэргэн ухаан",
+        "romanization": "Mergen ukhaan"
+      },
+      "ms": {
+        "value": "Kebijaksanaan"
+      },
+      "nb": {
+        "value": "Visdom"
+      },
+      "nl": {
+        "value": "Wijsheid",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Mądrość"
+      },
+      "pt-BR": {
+        "value": "Sabedoria",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Sabedoria",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Înțelepciune"
+      },
+      "ru": {
+        "value": "Мудрость",
+        "romanization": "Mudrost"
+      },
+      "sk": {
+        "value": "Múdrosť"
+      },
+      "sl": {
+        "value": "Modrost"
+      },
+      "sq": {
+        "value": "Urtësi"
+      },
+      "sv": {
+        "value": "Visdom"
+      },
+      "sw": {
+        "value": "Hekima"
+      },
+      "th": {
+        "value": "ปัญญา",
+        "romanization": "panya"
+      },
+      "tr": {
+        "value": "Bilgelik"
+      },
+      "uk": {
+        "value": "Мудрість",
+        "romanization": "Mudrist"
+      },
+      "ur": {
+        "value": "حکمت",
+        "romanization": "hikmat"
+      },
+      "uz": {
+        "value": "Donolik"
+      },
+      "vi": {
+        "value": "Khôn ngoan"
+      },
+      "zh": {
+        "value": "智慧",
+        "romanization": "zhìhuì"
+      }
+    }
+  }
+}

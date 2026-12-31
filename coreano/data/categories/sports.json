@@ -1,0 +1,2333 @@
+{
+  "default": {
+    "soccer": {
+      "with_image": true,
+      "ar": {
+        "value": "كرة القدم",
+        "romanization": "kurat al-qadam"
+      },
+      "az": {
+        "value": "Futbol"
+      },
+      "be": {
+        "value": "Футбол"
+      },
+      "bg": {
+        "value": "Футбол",
+        "romanization": "Futbol"
+      },
+      "bn": {
+        "value": "ফুটবল",
+        "romanization": "phuṭbol"
+      },
+      "ca": {
+        "value": "Futbol",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Fotbal"
+      },
+      "da": {
+        "value": "Fodbold"
+      },
+      "de": {
+        "value": "Fußball",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ποδόσφαιρο",
+        "article": "το",
+        "romanization": "Podosfairo"
+      },
+      "en": {
+        "value": "Soccer"
+      },
+      "es": {
+        "value": "Fútbol",
+        "article": "el"
+      },
+      "fa": {
+        "value": "فوتبال",
+        "romanization": "futbal"
+      },
+      "fi": {
+        "value": "Jalkapallo"
+      },
+      "fil": {
+        "value": "Soccer"
+      },
+      "fr": {
+        "value": "Football",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Sacar"
+      },
+      "ha": {
+        "value": "Ƙwallon ƙafa"
+      },
+      "he": {
+        "value": "כדורגל",
+        "romanization": "kaduregel"
+      },
+      "hi": {
+        "value": "फ़ुटबॉल",
+        "romanization": "fuṭbol"
+      },
+      "hu": {
+        "value": "Foci"
+      },
+      "hr": {
+        "value": "Nogomet"
+      },
+      "id": {
+        "value": "Sepak bola"
+      },
+      "is": {
+        "value": "Fótbolti"
+      },
+      "it": {
+        "value": "Calcio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "サッカー",
+        "hiragana": "さっかー",
+        "katakana": "サッカー",
+        "romanization": "sakkā"
+      },
+      "ko": {
+        "value": "축구",
+        "romanization": "chukgu"
+      },
+      "lt": {
+        "value": "Futbolas"
+      },
+      "lv": {
+        "value": "Futbols"
+      },
+      "mn": {
+        "value": "Хөлбөмбөг",
+        "romanization": "Khölbömbög"
+      },
+      "ms": {
+        "value": "Bola sepak"
+      },
+      "nb": {
+        "value": "Fotball"
+      },
+      "nl": {
+        "value": "Voetbal",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Piłka nożna"
+      },
+      "pt-BR": {
+        "value": "Futebol",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Futebol",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Fotbal"
+      },
+      "ru": {
+        "value": "Футбол",
+        "romanization": "Futbol"
+      },
+      "sk": {
+        "value": "Futbal"
+      },
+      "sl": {
+        "value": "Nogomet"
+      },
+      "sq": {
+        "value": "Futboll"
+      },
+      "sv": {
+        "value": "Fotboll"
+      },
+      "sw": {
+        "value": "Soka"
+      },
+      "th": {
+        "value": "ฟุตบอล",
+        "romanization": "futbon"
+      },
+      "tr": {
+        "value": "Futbol"
+      },
+      "uk": {
+        "value": "Футбол",
+        "romanization": "Futbol"
+      },
+      "ur": {
+        "value": "فٹ بال",
+        "romanization": "fuṭ bāl"
+      },
+      "uz": {
+        "value": "Futbol"
+      },
+      "vi": {
+        "value": "Bóng đá"
+      },
+      "zh": {
+        "value": "足球",
+        "romanization": "zúqiú"
+      }
+    },
+    "basketball": {
+      "with_image": true,
+      "ar": {
+        "value": "كرة السلة",
+        "romanization": "kurat as-salla"
+      },
+      "az": {
+        "value": "Basketbol"
+      },
+      "be": {
+        "value": "Баскетбол"
+      },
+      "bg": {
+        "value": "Баскетбол",
+        "romanization": "Basketbol"
+      },
+      "bn": {
+        "value": "বাস্কেটবল",
+        "romanization": "baskeṭbol"
+      },
+      "ca": {
+        "value": "Bàsquet",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Basketbal"
+      },
+      "da": {
+        "value": "Basketball"
+      },
+      "de": {
+        "value": "Basketball",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μπάσκετ",
+        "article": "το",
+        "romanization": "Basket"
+      },
+      "en": {
+        "value": "Basketball"
+      },
+      "es": {
+        "value": "Baloncesto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بسکتبال",
+        "romanization": "basketbal"
+      },
+      "fi": {
+        "value": "Koripallo"
+      },
+      "fil": {
+        "value": "Basketbol"
+      },
+      "fr": {
+        "value": "Basketball",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cispheil"
+      },
+      "ha": {
+        "value": "Wasan ƙwallon kwando"
+      },
+      "he": {
+        "value": "כדורסל",
+        "romanization": "kadursal"
+      },
+      "hi": {
+        "value": "बास्केटबॉल",
+        "romanization": "bāskeṭbol"
+      },
+      "hu": {
+        "value": "Kosárlabda"
+      },
+      "hr": {
+        "value": "Košarka"
+      },
+      "id": {
+        "value": "Bola basket"
+      },
+      "is": {
+        "value": "Körfubolti"
+      },
+      "it": {
+        "value": "Pallacanestro",
+        "article": "la"
+      },
+      "ja": {
+        "value": "バスケットボール",
+        "hiragana": "ばすけっとぼーる",
+        "katakana": "バスケットボール",
+        "romanization": "basukettobōru"
+      },
+      "ko": {
+        "value": "농구",
+        "romanization": "nonggu"
+      },
+      "lt": {
+        "value": "Krepšinis"
+      },
+      "lv": {
+        "value": "Basketbols"
+      },
+      "mn": {
+        "value": "Сагсан бөмбөг",
+        "romanization": "Sagsan bömbög"
+      },
+      "ms": {
+        "value": "Bola keranjang"
+      },
+      "nb": {
+        "value": "Basketball"
+      },
+      "nl": {
+        "value": "Basketbal",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Koszykówka"
+      },
+      "pt-BR": {
+        "value": "Basquetebol",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Basquetebol",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Baschet"
+      },
+      "ru": {
+        "value": "Баскетбол",
+        "romanization": "Basketbol"
+      },
+      "sk": {
+        "value": "Basketbal"
+      },
+      "sl": {
+        "value": "Košarka"
+      },
+      "sq": {
+        "value": "Basketboll"
+      },
+      "sv": {
+        "value": "Basket"
+      },
+      "sw": {
+        "value": "Mpira wa kikapu"
+      },
+      "th": {
+        "value": "บาสเกตบอล",
+        "romanization": "batketbon"
+      },
+      "tr": {
+        "value": "Basketbol"
+      },
+      "uk": {
+        "value": "Баскетбол",
+        "romanization": "Basketbol"
+      },
+      "ur": {
+        "value": "باسکٹ بال",
+        "romanization": "bāskeṭ bāl"
+      },
+      "uz": {
+        "value": "Basketbol"
+      },
+      "vi": {
+        "value": "Bóng rổ"
+      },
+      "zh": {
+        "value": "篮球",
+        "romanization": "lánqiú"
+      }
+    },
+    "volleyball": {
+      "with_image": true,
+      "ar": {
+        "value": "كرة طائرة",
+        "romanization": "kura ta'ira"
+      },
+      "az": {
+        "value": "Voleybol"
+      },
+      "be": {
+        "value": "Валейбол"
+      },
+      "bg": {
+        "value": "Волейбол",
+        "romanization": "Voleybol"
+      },
+      "bn": {
+        "value": "ভলিবল",
+        "romanization": "bholibol"
+      },
+      "ca": {
+        "value": "Voleibol",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Volejbal"
+      },
+      "da": {
+        "value": "Volleyball"
+      },
+      "de": {
+        "value": "Volleyball",
+        "article": "der"
+      },
+      "el": {
+        "value": "Βόλεϊ",
+        "article": "το",
+        "romanization": "Volei"
+      },
+      "en": {
+        "value": "Volleyball"
+      },
+      "es": {
+        "value": "Voleibol",
+        "article": "el"
+      },
+      "fa": {
+        "value": "والیبال",
+        "romanization": "valibal"
+      },
+      "fi": {
+        "value": "Lentopallo"
+      },
+      "fil": {
+        "value": "Bolibol"
+      },
+      "fr": {
+        "value": "Volleyball",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Eitpheil"
+      },
+      "ha": {
+        "value": "Wasan ƙwallon raga"
+      },
+      "he": {
+        "value": "כדורעף",
+        "romanization": "kaduraf"
+      },
+      "hi": {
+        "value": "वॉलीबॉल",
+        "romanization": "volībol"
+      },
+      "hu": {
+        "value": "Röplabda"
+      },
+      "hr": {
+        "value": "Odbojka"
+      },
+      "id": {
+        "value": "Bola voli"
+      },
+      "is": {
+        "value": "Blak"
+      },
+      "it": {
+        "value": "Pallavolo",
+        "article": "la"
+      },
+      "ja": {
+        "value": "バレーボール",
+        "hiragana": "ばれーぼーる",
+        "katakana": "バレーボール",
+        "romanization": "barēbōru"
+      },
+      "ko": {
+        "value": "배구",
+        "romanization": "baegu"
+      },
+      "lt": {
+        "value": "Tinklinis"
+      },
+      "lv": {
+        "value": "Volejbols"
+      },
+      "mn": {
+        "value": "Гар бөмбөг",
+        "romanization": "Gar bömbög"
+      },
+      "ms": {
+        "value": "Bola tampar"
+      },
+      "nb": {
+        "value": "Volleyball"
+      },
+      "nl": {
+        "value": "Volleybal",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Siatkówka"
+      },
+      "pt-BR": {
+        "value": "Voleibol",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Voleibol",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Volei"
+      },
+      "ru": {
+        "value": "Волейбол",
+        "romanization": "Voleybol"
+      },
+      "sk": {
+        "value": "Volejbal"
+      },
+      "sl": {
+        "value": "Odbojka"
+      },
+      "sq": {
+        "value": "Volejboll"
+      },
+      "sv": {
+        "value": "Volleyboll"
+      },
+      "sw": {
+        "value": "Voliboli"
+      },
+      "th": {
+        "value": "วอลเล่ย์บอล",
+        "romanization": "wonlebon"
+      },
+      "tr": {
+        "value": "Voleybol"
+      },
+      "uk": {
+        "value": "Волейбол",
+        "romanization": "Voleybol"
+      },
+      "ur": {
+        "value": "والی بال",
+        "romanization": "wālī bāl"
+      },
+      "uz": {
+        "value": "Voleybol"
+      },
+      "vi": {
+        "value": "Bóng chuyền"
+      },
+      "zh": {
+        "value": "排球",
+        "romanization": "páiqiú"
+      }
+    },
+    "tennis": {
+      "with_image": true,
+      "ar": {
+        "value": "تنس",
+        "romanization": "tanis"
+      },
+      "az": {
+        "value": "Tennis"
+      },
+      "be": {
+        "value": "Тэніс"
+      },
+      "bg": {
+        "value": "Тенис",
+        "romanization": "Tenis"
+      },
+      "bn": {
+        "value": "টেনিস",
+        "romanization": "ṭenis"
+      },
+      "ca": {
+        "value": "Tennis",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Tenis"
+      },
+      "da": {
+        "value": "Tennis"
+      },
+      "de": {
+        "value": "Tennis",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τένις",
+        "article": "το",
+        "romanization": "Tenis"
+      },
+      "en": {
+        "value": "Tennis"
+      },
+      "es": {
+        "value": "Tenis",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تنیس",
+        "romanization": "tenis"
+      },
+      "fi": {
+        "value": "Tennis"
+      },
+      "fil": {
+        "value": "Tenis"
+      },
+      "fr": {
+        "value": "Tennis",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Leadóg"
+      },
+      "ha": {
+        "value": "Wasan tanis"
+      },
+      "he": {
+        "value": "טניס",
+        "romanization": "tenis"
+      },
+      "hi": {
+        "value": "टेनिस",
+        "romanization": "ṭenis"
+      },
+      "hu": {
+        "value": "Tenisz"
+      },
+      "hr": {
+        "value": "Tenis"
+      },
+      "id": {
+        "value": "Tenis"
+      },
+      "is": {
+        "value": "Tennis"
+      },
+      "it": {
+        "value": "Tennis",
+        "article": "il"
+      },
+      "ja": {
+        "value": "テニス",
+        "hiragana": "てにす",
+        "katakana": "テニス",
+        "romanization": "tenisu"
+      },
+      "ko": {
+        "value": "테니스",
+        "romanization": "teniseu"
+      },
+      "lt": {
+        "value": "Tenisas"
+      },
+      "lv": {
+        "value": "Teniss"
+      },
+      "mn": {
+        "value": "Теннис",
+        "romanization": "Tennis"
+      },
+      "ms": {
+        "value": "Tenis"
+      },
+      "nb": {
+        "value": "Tennis"
+      },
+      "nl": {
+        "value": "Tennis",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Tenis"
+      },
+      "pt-BR": {
+        "value": "Tênis",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ténis",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tenis"
+      },
+      "ru": {
+        "value": "Теннис",
+        "romanization": "Tennis"
+      },
+      "sk": {
+        "value": "Tenis"
+      },
+      "sl": {
+        "value": "Tenis"
+      },
+      "sq": {
+        "value": "Tenis"
+      },
+      "sv": {
+        "value": "Tennis"
+      },
+      "sw": {
+        "value": "Tenisi"
+      },
+      "th": {
+        "value": "เทนนิส",
+        "romanization": "thennit"
+      },
+      "tr": {
+        "value": "Tenis"
+      },
+      "uk": {
+        "value": "Теніс",
+        "romanization": "Tenis"
+      },
+      "ur": {
+        "value": "ٹینس",
+        "romanization": "ṭenis"
+      },
+      "uz": {
+        "value": "Tennis"
+      },
+      "vi": {
+        "value": "Quần vợt"
+      },
+      "zh": {
+        "value": "网球",
+        "romanization": "wǎngqiú"
+      }
+    },
+    "swimming": {
+      "ar": {
+        "value": "سباحة",
+        "romanization": "sibaha"
+      },
+      "az": {
+        "value": "Üzgüçülük"
+      },
+      "be": {
+        "value": "Плаванне"
+      },
+      "bg": {
+        "value": "Плуване",
+        "romanization": "Pluvane"
+      },
+      "bn": {
+        "value": "সাঁতার",
+        "romanization": "santar"
+      },
+      "ca": {
+        "value": "Natació",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Plavání"
+      },
+      "da": {
+        "value": "Svømning"
+      },
+      "de": {
+        "value": "Schwimmen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κολύμβηση",
+        "article": "η",
+        "romanization": "Kolymvisi"
+      },
+      "en": {
+        "value": "Swimming"
+      },
+      "es": {
+        "value": "Natación",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شنا",
+        "romanization": "shena"
+      },
+      "fi": {
+        "value": "Uinti"
+      },
+      "fil": {
+        "value": "Paglangoy"
+      },
+      "fr": {
+        "value": "Natation",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Snámh"
+      },
+      "ha": {
+        "value": "Iyo"
+      },
+      "he": {
+        "value": "שחייה",
+        "romanization": "skhiya"
+      },
+      "hi": {
+        "value": "तैराकी",
+        "romanization": "tairākī"
+      },
+      "hu": {
+        "value": "Úszás"
+      },
+      "hr": {
+        "value": "Plivanje"
+      },
+      "id": {
+        "value": "Renang"
+      },
+      "is": {
+        "value": "Sund"
+      },
+      "it": {
+        "value": "Nuoto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "水泳",
+        "hiragana": "すいえい",
+        "katakana": "スイエイ",
+        "kanji": "水泳",
+        "romanization": "suiei"
+      },
+      "ko": {
+        "value": "수영",
+        "romanization": "suyeong"
+      },
+      "lt": {
+        "value": "Plaukimas"
+      },
+      "lv": {
+        "value": "Peldēšana"
+      },
+      "mn": {
+        "value": "Усанд сэлэлт",
+        "romanization": "Usand selelt"
+      },
+      "ms": {
+        "value": "Berenang"
+      },
+      "nb": {
+        "value": "Svømming"
+      },
+      "nl": {
+        "value": "Zwemmen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Pływanie"
+      },
+      "pt-BR": {
+        "value": "Natação",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Natação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Înot"
+      },
+      "ru": {
+        "value": "Плавание",
+        "romanization": "Plavaniye"
+      },
+      "sk": {
+        "value": "Plávanie"
+      },
+      "sl": {
+        "value": "Plavanje"
+      },
+      "sq": {
+        "value": "Not"
+      },
+      "sv": {
+        "value": "Simning"
+      },
+      "sw": {
+        "value": "Kuogelea"
+      },
+      "th": {
+        "value": "ว่ายน้ำ",
+        "romanization": "wai nam"
+      },
+      "tr": {
+        "value": "Yüzme"
+      },
+      "uk": {
+        "value": "Плавання",
+        "romanization": "Plavannya"
+      },
+      "ur": {
+        "value": "تیراکی",
+        "romanization": "tairākī"
+      },
+      "uz": {
+        "value": "Suzish"
+      },
+      "vi": {
+        "value": "Bơi lội"
+      },
+      "zh": {
+        "value": "游泳",
+        "romanization": "yóuyǒng"
+      }
+    },
+    "running": {
+      "with_image": true,
+      "ar": {
+        "value": "جري",
+        "romanization": "jary"
+      },
+      "az": {
+        "value": "Qaçış"
+      },
+      "be": {
+        "value": "Бег"
+      },
+      "bg": {
+        "value": "Бягане",
+        "romanization": "Byagane"
+      },
+      "bn": {
+        "value": "দৌড়",
+        "romanization": "douṛ"
+      },
+      "ca": {
+        "value": "Córrer"
+      },
+      "cs": {
+        "value": "Běh"
+      },
+      "da": {
+        "value": "Løb"
+      },
+      "de": {
+        "value": "Laufen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τρέξιμο",
+        "article": "το",
+        "romanization": "Treximo"
+      },
+      "en": {
+        "value": "Running"
+      },
+      "es": {
+        "value": "Carrera",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دو",
+        "romanization": "do"
+      },
+      "fi": {
+        "value": "Juoksu"
+      },
+      "fil": {
+        "value": "Pagtakbo"
+      },
+      "fr": {
+        "value": "Course à pied",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Rith"
+      },
+      "ha": {
+        "value": "Gudu"
+      },
+      "he": {
+        "value": "ריצה",
+        "romanization": "ritsa"
+      },
+      "hi": {
+        "value": "दौड़ना",
+        "romanization": "dauṛnā"
+      },
+      "hu": {
+        "value": "Futás"
+      },
+      "hr": {
+        "value": "Trčanje"
+      },
+      "id": {
+        "value": "Lari"
+      },
+      "is": {
+        "value": "Hlaup"
+      },
+      "it": {
+        "value": "Corsa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ランニング",
+        "hiragana": "らんにんぐ",
+        "katakana": "ランニング",
+        "romanization": "ranningu"
+      },
+      "ko": {
+        "value": "달리기",
+        "romanization": "dalligi"
+      },
+      "lt": {
+        "value": "Bėgimas"
+      },
+      "lv": {
+        "value": "Skriešana"
+      },
+      "mn": {
+        "value": "Гүйлт",
+        "romanization": "Güylt"
+      },
+      "ms": {
+        "value": "Berlari"
+      },
+      "nb": {
+        "value": "Løping"
+      },
+      "nl": {
+        "value": "Hardlopen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Bieganie"
+      },
+      "pt-BR": {
+        "value": "Corrida",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Corrida",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Alergare"
+      },
+      "ru": {
+        "value": "Бег",
+        "romanization": "Beg"
+      },
+      "sk": {
+        "value": "Beh"
+      },
+      "sl": {
+        "value": "Tek"
+      },
+      "sq": {
+        "value": "Vrapim"
+      },
+      "sv": {
+        "value": "Löpning"
+      },
+      "sw": {
+        "value": "Mbio"
+      },
+      "th": {
+        "value": "วิ่ง",
+        "romanization": "wing"
+      },
+      "tr": {
+        "value": "Koşu"
+      },
+      "uk": {
+        "value": "Біг",
+        "romanization": "Bih"
+      },
+      "ur": {
+        "value": "دوڑ",
+        "romanization": "dauṛ"
+      },
+      "uz": {
+        "value": "Yugurish"
+      },
+      "vi": {
+        "value": "Chạy bộ"
+      },
+      "zh": {
+        "value": "跑步",
+        "romanization": "pǎobù"
+      }
+    },
+    "cycling": {
+      "with_image": true,
+      "ar": {
+        "value": "ركوب الدراجات",
+        "romanization": "rukub ad-darrajat"
+      },
+      "az": {
+        "value": "Velosiped sürmə"
+      },
+      "be": {
+        "value": "Веласпорт"
+      },
+      "bg": {
+        "value": "Колоездене",
+        "romanization": "Koloezdene"
+      },
+      "bn": {
+        "value": "সাইক্লিং",
+        "romanization": "saikling"
+      },
+      "ca": {
+        "value": "Ciclisme",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Cyklistika"
+      },
+      "da": {
+        "value": "Cykling"
+      },
+      "de": {
+        "value": "Radsport",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ποδηλασία",
+        "article": "η",
+        "romanization": "Podilasia"
+      },
+      "en": {
+        "value": "Cycling"
+      },
+      "es": {
+        "value": "Ciclismo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دوچرخه‌سواری",
+        "romanization": "docharkheh-savari"
+      },
+      "fi": {
+        "value": "Pyöräily"
+      },
+      "fil": {
+        "value": "Pagbibisikleta"
+      },
+      "fr": {
+        "value": "Cyclisme",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Rothaíocht"
+      },
+      "ha": {
+        "value": "Hawan keke"
+      },
+      "he": {
+        "value": "רכיבה על אופניים",
+        "romanization": "rekhiva al ofanayim"
+      },
+      "hi": {
+        "value": "साइकिल चलाना",
+        "romanization": "sāikil chalānā"
+      },
+      "hu": {
+        "value": "Kerékpározás"
+      },
+      "hr": {
+        "value": "Biciklizam"
+      },
+      "id": {
+        "value": "Bersepeda"
+      },
+      "is": {
+        "value": "Hjólreiðar"
+      },
+      "it": {
+        "value": "Ciclismo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "自転車競技",
+        "hiragana": "じてんしゃきょうぎ",
+        "katakana": "ジテンシャキョウギ",
+        "kanji": "自転車競技",
+        "romanization": "jitenshakyōgi"
+      },
+      "ko": {
+        "value": "사이클링",
+        "romanization": "saikeulling"
+      },
+      "lt": {
+        "value": "Dviračių sportas"
+      },
+      "lv": {
+        "value": "Riteņbraukšana"
+      },
+      "mn": {
+        "value": "Дугуйн спорт",
+        "romanization": "Duguyn sport"
+      },
+      "ms": {
+        "value": "Berbasikal"
+      },
+      "nb": {
+        "value": "Sykling"
+      },
+      "nl": {
+        "value": "Wielrennen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Jazda na rowerze"
+      },
+      "pt-BR": {
+        "value": "Ciclismo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ciclismo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ciclism"
+      },
+      "ru": {
+        "value": "Велоспорт",
+        "romanization": "Velosport"
+      },
+      "sk": {
+        "value": "Cyklistika"
+      },
+      "sl": {
+        "value": "Kolesarjenje"
+      },
+      "sq": {
+        "value": "Çiklizëm"
+      },
+      "sv": {
+        "value": "Cykling"
+      },
+      "sw": {
+        "value": "Kuendesha baiskeli"
+      },
+      "th": {
+        "value": "ปั่นจักรยาน",
+        "romanization": "pan chakkrayan"
+      },
+      "tr": {
+        "value": "Bisiklet sürme"
+      },
+      "uk": {
+        "value": "Велоспорт",
+        "romanization": "Velosport"
+      },
+      "ur": {
+        "value": "سائیکلنگ",
+        "romanization": "sāikling"
+      },
+      "uz": {
+        "value": "Velosport"
+      },
+      "vi": {
+        "value": "Đạp xe"
+      },
+      "zh": {
+        "value": "骑行",
+        "romanization": "qíxíng"
+      }
+    },
+    "football": {
+      "with_image": true,
+      "ar": {
+        "value": "كرة القدم الأمريكية",
+        "romanization": "kurat al-qadam al-amrikiyya"
+      },
+      "az": {
+        "value": "Amerika futbolu"
+      },
+      "be": {
+        "value": "Амерыканскі футбол"
+      },
+      "bg": {
+        "value": "Американски футбол",
+        "romanization": "Amerikanski futbol"
+      },
+      "bn": {
+        "value": "আমেরিকান ফুটবল",
+        "romanization": "amerikan phuṭbol"
+      },
+      "ca": {
+        "value": "Futbol americà",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Americký fotbal"
+      },
+      "da": {
+        "value": "Amerikansk fodbold"
+      },
+      "de": {
+        "value": "American Football",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αμερικανικό ποδόσφαιρο",
+        "article": "το",
+        "romanization": "Amerikaniko podosfairo"
+      },
+      "en": {
+        "value": "Football"
+      },
+      "es": {
+        "value": "Fútbol americano",
+        "article": "el"
+      },
+      "fa": {
+        "value": "فوتبال آمریکایی",
+        "romanization": "futbal-e amrikayi"
+      },
+      "fi": {
+        "value": "Amerikkalainen jalkapallo"
+      },
+      "fil": {
+        "value": "American football"
+      },
+      "fr": {
+        "value": "Football américain",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Peil Mheiriceánach"
+      },
+      "ha": {
+        "value": "Wasan ƙwallon ƙafa na Amurka"
+      },
+      "he": {
+        "value": "כדורגל אמריקאי",
+        "romanization": "kaduregel amerikai"
+      },
+      "hi": {
+        "value": "अमेरिकी फ़ुटबॉल",
+        "romanization": "amerikī fuṭbol"
+      },
+      "hu": {
+        "value": "Amerikai futball"
+      },
+      "hr": {
+        "value": "Američki nogomet"
+      },
+      "id": {
+        "value": "Sepak bola Amerika"
+      },
+      "is": {
+        "value": "Amerískur fótbolti"
+      },
+      "it": {
+        "value": "Football americano",
+        "article": "il"
+      },
+      "ja": {
+        "value": "アメリカンフットボール",
+        "hiragana": "あめりかんふっとぼーる",
+        "katakana": "アメリカンフットボール",
+        "romanization": "amerikanfuttobōru"
+      },
+      "ko": {
+        "value": "미식축구",
+        "romanization": "misikchukgu"
+      },
+      "lt": {
+        "value": "Amerikietiškas futbolas"
+      },
+      "lv": {
+        "value": "Amerikāņu futbols"
+      },
+      "mn": {
+        "value": "Америк хөлбөмбөг",
+        "romanization": "Amerik khölbömbög"
+      },
+      "ms": {
+        "value": "Bola sepak Amerika"
+      },
+      "nb": {
+        "value": "Amerikansk fotball"
+      },
+      "nl": {
+        "value": "Amerikaans voetbal",
+        "article": "het",
+        "word_with_article": "Amerikaans voetbal"
+      },
+      "pl": {
+        "value": "Futbol amerykański"
+      },
+      "pt-BR": {
+        "value": "Futebol americano",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Futebol americano",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Fotbal american"
+      },
+      "ru": {
+        "value": "Американский футбол",
+        "romanization": "Amerikanskiy futbol"
+      },
+      "sk": {
+        "value": "Americký futbal"
+      },
+      "sl": {
+        "value": "Ameriški nogomet"
+      },
+      "sq": {
+        "value": "Futboll amerikan"
+      },
+      "sv": {
+        "value": "Amerikansk fotboll"
+      },
+      "sw": {
+        "value": "Mpira wa miguu"
+      },
+      "th": {
+        "value": "อเมริกันฟุตบอล",
+        "romanization": "amerikan futbon"
+      },
+      "tr": {
+        "value": "Amerikan futbolu"
+      },
+      "uk": {
+        "value": "Американський футбол",
+        "romanization": "Amerykanskyy futbol"
+      },
+      "ur": {
+        "value": "امریکی فٹ بال",
+        "romanization": "amrīkī fuṭ bāl"
+      },
+      "uz": {
+        "value": "Amerika futboli"
+      },
+      "vi": {
+        "value": "Bóng bầu dục Mỹ"
+      },
+      "zh": {
+        "value": "美式橄榄球",
+        "romanization": "měishì gǎnlǎnqiú"
+      }
+    },
+    "baseball": {
+      "with_image": true,
+      "ar": {
+        "value": "بيسبول",
+        "romanization": "baysbul"
+      },
+      "az": {
+        "value": "Beysbol"
+      },
+      "be": {
+        "value": "Бейсбол"
+      },
+      "bg": {
+        "value": "Бейзбол",
+        "romanization": "Beyzbol"
+      },
+      "bn": {
+        "value": "বেসবল",
+        "romanization": "besbol"
+      },
+      "ca": {
+        "value": "Beisbol",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Baseball"
+      },
+      "da": {
+        "value": "Baseball"
+      },
+      "de": {
+        "value": "Baseball",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μπέιζμπολ",
+        "article": "το",
+        "romanization": "Beizbol"
+      },
+      "en": {
+        "value": "Baseball"
+      },
+      "es": {
+        "value": "Béisbol",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بیسبال",
+        "romanization": "beysbal"
+      },
+      "fi": {
+        "value": "Baseball"
+      },
+      "fil": {
+        "value": "Beisbol"
+      },
+      "fr": {
+        "value": "Baseball",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Daorchluiche"
+      },
+      "ha": {
+        "value": "Wasan ƙwallon baseball"
+      },
+      "he": {
+        "value": "בייסבול",
+        "romanization": "beisbol"
+      },
+      "hi": {
+        "value": "बेसबॉल",
+        "romanization": "besbol"
+      },
+      "hu": {
+        "value": "Baseball"
+      },
+      "hr": {
+        "value": "Bejzbol"
+      },
+      "id": {
+        "value": "Bisbol"
+      },
+      "is": {
+        "value": "Hafnabolti"
+      },
+      "it": {
+        "value": "Baseball",
+        "article": "il"
+      },
+      "ja": {
+        "value": "野球",
+        "hiragana": "やきゅう",
+        "katakana": "ヤキュウ",
+        "kanji": "野球",
+        "romanization": "yakyū"
+      },
+      "ko": {
+        "value": "야구",
+        "romanization": "yagu"
+      },
+      "lt": {
+        "value": "Beisbolas"
+      },
+      "lv": {
+        "value": "Beisbols"
+      },
+      "mn": {
+        "value": "Бейсбол",
+        "romanization": "Beysbol"
+      },
+      "ms": {
+        "value": "Besbol"
+      },
+      "nb": {
+        "value": "Baseball"
+      },
+      "nl": {
+        "value": "Honkbal",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Baseball"
+      },
+      "pt-BR": {
+        "value": "Beisebol",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Basebol",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Baseball"
+      },
+      "ru": {
+        "value": "Бейсбол",
+        "romanization": "Beysbol"
+      },
+      "sk": {
+        "value": "Bejzbal"
+      },
+      "sl": {
+        "value": "Bejzbol"
+      },
+      "sq": {
+        "value": "Bejsboll"
+      },
+      "sv": {
+        "value": "Baseboll"
+      },
+      "sw": {
+        "value": "Besiboli"
+      },
+      "th": {
+        "value": "เบสบอล",
+        "romanization": "betbon"
+      },
+      "tr": {
+        "value": "Beyzbol"
+      },
+      "uk": {
+        "value": "Бейсбол",
+        "romanization": "Beysbol"
+      },
+      "ur": {
+        "value": "بیس بال",
+        "romanization": "bes bāl"
+      },
+      "uz": {
+        "value": "Beysbol"
+      },
+      "vi": {
+        "value": "Bóng chày"
+      },
+      "zh": {
+        "value": "棒球",
+        "romanization": "bàngqiú"
+      }
+    },
+    "boxing": {
+      "with_image": true,
+      "ar": {
+        "value": "ملاكمة",
+        "romanization": "mulakama"
+      },
+      "az": {
+        "value": "Boks"
+      },
+      "be": {
+        "value": "Бокс"
+      },
+      "bg": {
+        "value": "Бокс",
+        "romanization": "Boks"
+      },
+      "bn": {
+        "value": "বক্সিং",
+        "romanization": "boksing"
+      },
+      "ca": {
+        "value": "Boxa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Box"
+      },
+      "da": {
+        "value": "Boksning"
+      },
+      "de": {
+        "value": "Boxen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πυγμαχία",
+        "article": "η",
+        "romanization": "Pygmachia"
+      },
+      "en": {
+        "value": "Boxing"
+      },
+      "es": {
+        "value": "Boxeo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بوکس",
+        "romanization": "boks"
+      },
+      "fi": {
+        "value": "Nyrkkeily"
+      },
+      "fil": {
+        "value": "Boksing"
+      },
+      "fr": {
+        "value": "Boxe",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Dornálaíocht"
+      },
+      "ha": {
+        "value": "Dambe"
+      },
+      "he": {
+        "value": "אגרוף",
+        "romanization": "agrof"
+      },
+      "hi": {
+        "value": "मुक्केबाज़ी",
+        "romanization": "mukkebāzī"
+      },
+      "hu": {
+        "value": "Ökölvívás"
+      },
+      "hr": {
+        "value": "Boks"
+      },
+      "id": {
+        "value": "Tinju"
+      },
+      "is": {
+        "value": "Hnefaleikar"
+      },
+      "it": {
+        "value": "Boxe",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ボクシング",
+        "hiragana": "ぼくしんぐ",
+        "katakana": "ボクシング",
+        "romanization": "bokushingu"
+      },
+      "ko": {
+        "value": "권투",
+        "romanization": "gwontu"
+      },
+      "lt": {
+        "value": "Boksas"
+      },
+      "lv": {
+        "value": "Bokss"
+      },
+      "mn": {
+        "value": "Бокс",
+        "romanization": "Boks"
+      },
+      "ms": {
+        "value": "Tinju"
+      },
+      "nb": {
+        "value": "Boksing"
+      },
+      "nl": {
+        "value": "Boksen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Boks"
+      },
+      "pt-BR": {
+        "value": "Boxe",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Boxe",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Box"
+      },
+      "ru": {
+        "value": "Бокс",
+        "romanization": "Boks"
+      },
+      "sk": {
+        "value": "Box"
+      },
+      "sl": {
+        "value": "Boks"
+      },
+      "sq": {
+        "value": "Boks"
+      },
+      "sv": {
+        "value": "Boxning"
+      },
+      "sw": {
+        "value": "Ndondi"
+      },
+      "th": {
+        "value": "มวย",
+        "romanization": "muai"
+      },
+      "tr": {
+        "value": "Boks"
+      },
+      "uk": {
+        "value": "Бокс",
+        "romanization": "Boks"
+      },
+      "ur": {
+        "value": "باکسنگ",
+        "romanization": "bāksing"
+      },
+      "uz": {
+        "value": "Boks"
+      },
+      "vi": {
+        "value": "Đấm bốc"
+      },
+      "zh": {
+        "value": "拳击",
+        "romanization": "quánjī"
+      }
+    },
+    "golf": {
+      "with_image": true,
+      "ar": {
+        "value": "جولف",
+        "romanization": "julf"
+      },
+      "az": {
+        "value": "Qolf"
+      },
+      "be": {
+        "value": "Гольф"
+      },
+      "bg": {
+        "value": "Голф",
+        "romanization": "Golf"
+      },
+      "bn": {
+        "value": "গলফ",
+        "romanization": "golph"
+      },
+      "ca": {
+        "value": "Golf",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Golf"
+      },
+      "da": {
+        "value": "Golf"
+      },
+      "de": {
+        "value": "Golf",
+        "article": "das"
+      },
+      "el": {
+        "value": "Γκολφ",
+        "article": "το",
+        "romanization": "Golf"
+      },
+      "en": {
+        "value": "Golf"
+      },
+      "es": {
+        "value": "Golf",
+        "article": "el"
+      },
+      "fa": {
+        "value": "گلف",
+        "romanization": "golf"
+      },
+      "fi": {
+        "value": "Golf"
+      },
+      "fil": {
+        "value": "Golf"
+      },
+      "fr": {
+        "value": "Golf",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Galf"
+      },
+      "ha": {
+        "value": "Wasan golf"
+      },
+      "he": {
+        "value": "גולף",
+        "romanization": "golf"
+      },
+      "hi": {
+        "value": "गोल्फ़",
+        "romanization": "golf"
+      },
+      "hu": {
+        "value": "Golf"
+      },
+      "hr": {
+        "value": "Golf"
+      },
+      "id": {
+        "value": "Golf"
+      },
+      "is": {
+        "value": "Golf"
+      },
+      "it": {
+        "value": "Golf",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ゴルフ",
+        "hiragana": "ごるふ",
+        "katakana": "ゴルフ",
+        "romanization": "gorufu"
+      },
+      "ko": {
+        "value": "골프",
+        "romanization": "golpeu"
+      },
+      "lt": {
+        "value": "Golfas"
+      },
+      "lv": {
+        "value": "Golfs"
+      },
+      "mn": {
+        "value": "Гольф",
+        "romanization": "Golif"
+      },
+      "ms": {
+        "value": "Golf"
+      },
+      "nb": {
+        "value": "Golf"
+      },
+      "nl": {
+        "value": "Golf",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Golf"
+      },
+      "pt-BR": {
+        "value": "Golfe",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Golfe",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Golf"
+      },
+      "ru": {
+        "value": "Гольф",
+        "romanization": "Golf"
+      },
+      "sk": {
+        "value": "Golf"
+      },
+      "sl": {
+        "value": "Golf"
+      },
+      "sq": {
+        "value": "Golf"
+      },
+      "sv": {
+        "value": "Golf"
+      },
+      "sw": {
+        "value": "Gofu"
+      },
+      "th": {
+        "value": "กอล์ฟ",
+        "romanization": "kop"
+      },
+      "tr": {
+        "value": "Golf"
+      },
+      "uk": {
+        "value": "Гольф",
+        "romanization": "Holf"
+      },
+      "ur": {
+        "value": "گالف",
+        "romanization": "gālf"
+      },
+      "uz": {
+        "value": "Golf"
+      },
+      "vi": {
+        "value": "Golf"
+      },
+      "zh": {
+        "value": "高尔夫球",
+        "romanization": "gāo'ěrfūqiú"
+      }
+    },
+    "surfing": {
+      "with_image": true,
+      "ar": {
+        "value": "ركوب الأمواج",
+        "romanization": "rukub al-amwaj"
+      },
+      "az": {
+        "value": "Sörfinq"
+      },
+      "be": {
+        "value": "Серфінг"
+      },
+      "bg": {
+        "value": "Сърфиране",
+        "romanization": "Sarfirane"
+      },
+      "bn": {
+        "value": "সার্ফিং",
+        "romanization": "sarphing"
+      },
+      "ca": {
+        "value": "Surf",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Surfování"
+      },
+      "da": {
+        "value": "Surfing"
+      },
+      "de": {
+        "value": "Surfen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σερφ",
+        "article": "το",
+        "romanization": "Serf"
+      },
+      "en": {
+        "value": "Surfing"
+      },
+      "es": {
+        "value": "Surf",
+        "article": "el"
+      },
+      "fa": {
+        "value": "موج‌سواری",
+        "romanization": "mouj savari"
+      },
+      "fi": {
+        "value": "Surffaus"
+      },
+      "fil": {
+        "value": "Surfing"
+      },
+      "fr": {
+        "value": "Surf",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tonnmharcaíocht"
+      },
+      "ha": {
+        "value": "Hawan igiyar ruwa"
+      },
+      "he": {
+        "value": "גלישת גלים",
+        "romanization": "glishat galim"
+      },
+      "hi": {
+        "value": "सर्फ़िंग",
+        "romanization": "sarfing"
+      },
+      "hu": {
+        "value": "Szörfözés"
+      },
+      "hr": {
+        "value": "Surfanje"
+      },
+      "id": {
+        "value": "Berselancar"
+      },
+      "is": {
+        "value": "Brimbrettabrun"
+      },
+      "it": {
+        "value": "Surf",
+        "article": "il"
+      },
+      "ja": {
+        "value": "サーフィン",
+        "hiragana": "さーふぃん",
+        "katakana": "サーフィン",
+        "romanization": "sāfin"
+      },
+      "ko": {
+        "value": "서핑",
+        "romanization": "seoping"
+      },
+      "lt": {
+        "value": "Banglenčių sportas"
+      },
+      "lv": {
+        "value": "Sērfošana"
+      },
+      "mn": {
+        "value": "Серфинг",
+        "romanization": "Serfing"
+      },
+      "ms": {
+        "value": "Selancar"
+      },
+      "nb": {
+        "value": "Surfing"
+      },
+      "nl": {
+        "value": "Surfen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Surfing"
+      },
+      "pt-BR": {
+        "value": "Surfe",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Surf",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Surf"
+      },
+      "ru": {
+        "value": "Серфинг",
+        "romanization": "Serfing"
+      },
+      "sk": {
+        "value": "Surfovanie"
+      },
+      "sl": {
+        "value": "Deskanje"
+      },
+      "sq": {
+        "value": "Sërf"
+      },
+      "sv": {
+        "value": "Surfing"
+      },
+      "sw": {
+        "value": "Kuteleza kwenye mawimbi"
+      },
+      "th": {
+        "value": "โต้คลื่น",
+        "romanization": "to khluen"
+      },
+      "tr": {
+        "value": "Sörf"
+      },
+      "uk": {
+        "value": "Серфінг",
+        "romanization": "Serfinh"
+      },
+      "ur": {
+        "value": "سرفنگ",
+        "romanization": "sarfing"
+      },
+      "uz": {
+        "value": "Serfing"
+      },
+      "vi": {
+        "value": "Lướt sóng"
+      },
+      "zh": {
+        "value": "冲浪",
+        "romanization": "chōnglàng"
+      }
+    },
+    "chess": {
+      "with_image": true,
+      "ar": {
+        "value": "شطرنج",
+        "romanization": "shatranj"
+      },
+      "az": {
+        "value": "Şahmat"
+      },
+      "be": {
+        "value": "Шахматы"
+      },
+      "bg": {
+        "value": "Шах",
+        "romanization": "Shah"
+      },
+      "bn": {
+        "value": "দাবা",
+        "romanization": "daba"
+      },
+      "ca": {
+        "value": "Escacs",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Šachy"
+      },
+      "da": {
+        "value": "Skak"
+      },
+      "de": {
+        "value": "Schach",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σκάκι",
+        "article": "το",
+        "romanization": "Skaki"
+      },
+      "en": {
+        "value": "Chess"
+      },
+      "es": {
+        "value": "Ajedrez",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شطرنج",
+        "romanization": "shatranj"
+      },
+      "fi": {
+        "value": "Shakki"
+      },
+      "fil": {
+        "value": "Ahedres"
+      },
+      "fr": {
+        "value": "Échecs",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Ficheall"
+      },
+      "ha": {
+        "value": "Shataranj"
+      },
+      "he": {
+        "value": "שחמט",
+        "romanization": "shakhmat"
+      },
+      "hi": {
+        "value": "शतरंज",
+        "romanization": "shatranj"
+      },
+      "hu": {
+        "value": "Sakk"
+      },
+      "hr": {
+        "value": "Šah"
+      },
+      "id": {
+        "value": "Catur"
+      },
+      "is": {
+        "value": "Skák"
+      },
+      "it": {
+        "value": "Scacchi",
+        "article": "gli"
+      },
+      "ja": {
+        "value": "チェス",
+        "hiragana": "ちぇす",
+        "katakana": "チェス",
+        "romanization": "chesu"
+      },
+      "ko": {
+        "value": "체스",
+        "romanization": "cheseu"
+      },
+      "lt": {
+        "value": "Šachmatai"
+      },
+      "lv": {
+        "value": "Šahs"
+      },
+      "mn": {
+        "value": "Шатар",
+        "romanization": "Shatar"
+      },
+      "ms": {
+        "value": "Catur"
+      },
+      "nb": {
+        "value": "Sjakk"
+      },
+      "nl": {
+        "value": "Schaken",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Szachy"
+      },
+      "pt-BR": {
+        "value": "Xadrez",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Xadrez",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Șah"
+      },
+      "ru": {
+        "value": "Шахматы",
+        "romanization": "Shakhmaty"
+      },
+      "sk": {
+        "value": "Šach"
+      },
+      "sl": {
+        "value": "Šah"
+      },
+      "sq": {
+        "value": "Shah"
+      },
+      "sv": {
+        "value": "Schack"
+      },
+      "sw": {
+        "value": "Chesi"
+      },
+      "th": {
+        "value": "หมากรุก",
+        "romanization": "mak ruk"
+      },
+      "tr": {
+        "value": "Satranç"
+      },
+      "uk": {
+        "value": "Шахи",
+        "romanization": "Shakhy"
+      },
+      "ur": {
+        "value": "شطرنج",
+        "romanization": "shatranj"
+      },
+      "uz": {
+        "value": "Shaxmat"
+      },
+      "vi": {
+        "value": "Cờ vua"
+      },
+      "zh": {
+        "value": "国际象棋",
+        "romanization": "guójì xiàngqí"
+      }
+    }
+  }
+}

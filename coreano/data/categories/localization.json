@@ -1,0 +1,3547 @@
+{
+  "default": {
+    "here": {
+      "ar": {
+        "value": "هنا",
+        "romanization": "huna"
+      },
+      "az": {
+        "value": "Burada"
+      },
+      "be": {
+        "value": "Тут"
+      },
+      "bg": {
+        "value": "Тук",
+        "romanization": "Tuk"
+      },
+      "bn": {
+        "value": "এখানে",
+        "romanization": "ekhane"
+      },
+      "ca": {
+        "value": "Aquí"
+      },
+      "cs": {
+        "value": "Tady"
+      },
+      "da": {
+        "value": "Her"
+      },
+      "de": {
+        "value": "Hier"
+      },
+      "el": {
+        "value": "Εδώ",
+        "romanization": "Edo"
+      },
+      "en": {
+        "value": "Here"
+      },
+      "es": {
+        "value": "Aquí"
+      },
+      "fa": {
+        "value": "اینجا",
+        "romanization": "inja"
+      },
+      "fi": {
+        "value": "Täällä"
+      },
+      "fil": {
+        "value": "Dito"
+      },
+      "fr": {
+        "value": "Ici"
+      },
+      "ga": {
+        "value": "Anseo"
+      },
+      "ha": {
+        "value": "Anan"
+      },
+      "he": {
+        "value": "כאן",
+        "romanization": "kan"
+      },
+      "hi": {
+        "value": "यहाँ",
+        "romanization": "yahān"
+      },
+      "hu": {
+        "value": "Itt"
+      },
+      "hr": {
+        "value": "Ovdje"
+      },
+      "id": {
+        "value": "Di sini"
+      },
+      "is": {
+        "value": "Hér"
+      },
+      "it": {
+        "value": "Qui"
+      },
+      "ja": {
+        "value": "ここ",
+        "hiragana": "ここ",
+        "katakana": "ココ",
+        "romanization": "koko"
+      },
+      "ko": {
+        "value": "여기",
+        "romanization": "yeogi"
+      },
+      "lt": {
+        "value": "Čia"
+      },
+      "lv": {
+        "value": "Šeit"
+      },
+      "mn": {
+        "value": "Энд",
+        "romanization": "End"
+      },
+      "ms": {
+        "value": "Sini"
+      },
+      "nb": {
+        "value": "Her"
+      },
+      "nl": {
+        "value": "Hier"
+      },
+      "pl": {
+        "value": "Tutaj"
+      },
+      "pt-BR": {
+        "value": "Aqui"
+      },
+      "pt-PT": {
+        "value": "Aqui"
+      },
+      "ro": {
+        "value": "Aici"
+      },
+      "ru": {
+        "value": "Здесь",
+        "romanization": "Zdes"
+      },
+      "sk": {
+        "value": "Tu"
+      },
+      "sl": {
+        "value": "Tukaj"
+      },
+      "sq": {
+        "value": "Këtu"
+      },
+      "sv": {
+        "value": "Här"
+      },
+      "sw": {
+        "value": "Hapa"
+      },
+      "th": {
+        "value": "ตรงนี้",
+        "romanization": "trong ni"
+      },
+      "tr": {
+        "value": "Burada"
+      },
+      "uk": {
+        "value": "Тут",
+        "romanization": "Tut"
+      },
+      "ur": {
+        "value": "یہاں",
+        "romanization": "yahān"
+      },
+      "uz": {
+        "value": "Bu yerda"
+      },
+      "vi": {
+        "value": "Đây"
+      },
+      "zh": {
+        "value": "这里",
+        "romanization": "zhèlǐ"
+      }
+    },
+    "there": {
+      "ar": {
+        "value": "هناك",
+        "romanization": "hunak"
+      },
+      "az": {
+        "value": "Orada"
+      },
+      "be": {
+        "value": "Там"
+      },
+      "bg": {
+        "value": "Там",
+        "romanization": "Tam"
+      },
+      "bn": {
+        "value": "সেখানে",
+        "romanization": "sekhane"
+      },
+      "ca": {
+        "value": "Allà"
+      },
+      "cs": {
+        "value": "Tam"
+      },
+      "da": {
+        "value": "Der"
+      },
+      "de": {
+        "value": "Dort"
+      },
+      "el": {
+        "value": "Εκεί",
+        "romanization": "Ekei"
+      },
+      "en": {
+        "value": "There"
+      },
+      "es": {
+        "value": "Allí"
+      },
+      "fa": {
+        "value": "آنجا",
+        "romanization": "anja"
+      },
+      "fi": {
+        "value": "Siellä"
+      },
+      "fil": {
+        "value": "Doon"
+      },
+      "fr": {
+        "value": "Là-bas"
+      },
+      "ga": {
+        "value": "Ansin"
+      },
+      "ha": {
+        "value": "Can"
+      },
+      "he": {
+        "value": "שם",
+        "romanization": "sham"
+      },
+      "hi": {
+        "value": "वहाँ",
+        "romanization": "vahān"
+      },
+      "hu": {
+        "value": "Ott"
+      },
+      "hr": {
+        "value": "Tamo"
+      },
+      "id": {
+        "value": "Di sana"
+      },
+      "is": {
+        "value": "Þar"
+      },
+      "it": {
+        "value": "Lì"
+      },
+      "ja": {
+        "value": "あそこ",
+        "hiragana": "あそこ",
+        "katakana": "アソコ",
+        "romanization": "asoko"
+      },
+      "ko": {
+        "value": "거기",
+        "romanization": "geogi"
+      },
+      "lt": {
+        "value": "Ten"
+      },
+      "lv": {
+        "value": "Tur"
+      },
+      "mn": {
+        "value": "Тэнд",
+        "romanization": "Tend"
+      },
+      "ms": {
+        "value": "Sana"
+      },
+      "nb": {
+        "value": "Der"
+      },
+      "nl": {
+        "value": "Daar"
+      },
+      "pl": {
+        "value": "Tam"
+      },
+      "pt-BR": {
+        "value": "Lá"
+      },
+      "pt-PT": {
+        "value": "Lá"
+      },
+      "ro": {
+        "value": "Acolo"
+      },
+      "ru": {
+        "value": "Там",
+        "romanization": "Tam"
+      },
+      "sk": {
+        "value": "Tam"
+      },
+      "sl": {
+        "value": "Tam"
+      },
+      "sq": {
+        "value": "Atje"
+      },
+      "sv": {
+        "value": "Där"
+      },
+      "sw": {
+        "value": "Pale"
+      },
+      "th": {
+        "value": "ที่นั่น",
+        "romanization": "thi nan"
+      },
+      "tr": {
+        "value": "Orada"
+      },
+      "uk": {
+        "value": "Там",
+        "romanization": "Tam"
+      },
+      "ur": {
+        "value": "وہاں",
+        "romanization": "wahān"
+      },
+      "uz": {
+        "value": "U yerda"
+      },
+      "vi": {
+        "value": "Ở đó"
+      },
+      "zh": {
+        "value": "那里",
+        "romanization": "nàlǐ"
+      }
+    },
+    "left": {
+      "with_image": true,
+      "ar": {
+        "value": "يسار",
+        "romanization": "yasar"
+      },
+      "az": {
+        "value": "Sol"
+      },
+      "be": {
+        "value": "Злева"
+      },
+      "bg": {
+        "value": "Ляво",
+        "romanization": "Lyavo"
+      },
+      "bn": {
+        "value": "বাম",
+        "romanization": "bam"
+      },
+      "ca": {
+        "value": "Esquerra"
+      },
+      "cs": {
+        "value": "Vlevo"
+      },
+      "da": {
+        "value": "Venstre"
+      },
+      "de": {
+        "value": "Links"
+      },
+      "el": {
+        "value": "Αριστερά",
+        "romanization": "Aristera"
+      },
+      "en": {
+        "value": "Left"
+      },
+      "es": {
+        "value": "Izquierda"
+      },
+      "fa": {
+        "value": "چپ",
+        "romanization": "chap"
+      },
+      "fi": {
+        "value": "Vasen"
+      },
+      "fil": {
+        "value": "Kaliwa"
+      },
+      "fr": {
+        "value": "Gauche"
+      },
+      "ga": {
+        "value": "Clé"
+      },
+      "ha": {
+        "value": "Hagu"
+      },
+      "he": {
+        "value": "שמאל",
+        "romanization": "smol"
+      },
+      "hi": {
+        "value": "बाएँ",
+        "romanization": "bāen"
+      },
+      "hu": {
+        "value": "Bal"
+      },
+      "hr": {
+        "value": "Lijevo"
+      },
+      "id": {
+        "value": "Kiri"
+      },
+      "is": {
+        "value": "Vinstri"
+      },
+      "it": {
+        "value": "Sinistra"
+      },
+      "ja": {
+        "value": "左",
+        "hiragana": "ひだり",
+        "katakana": "ヒダリ",
+        "kanji": "左",
+        "romanization": "hidari"
+      },
+      "ko": {
+        "value": "왼쪽",
+        "romanization": "oenjjok"
+      },
+      "lt": {
+        "value": "Kairė"
+      },
+      "lv": {
+        "value": "Pa kreisi"
+      },
+      "mn": {
+        "value": "Зүүн",
+        "description": "байрлал, эсрэг тал баруунаас",
+        "romanization": "Züün"
+      },
+      "ms": {
+        "value": "Kiri"
+      },
+      "nb": {
+        "value": "Venstre"
+      },
+      "nl": {
+        "value": "Links"
+      },
+      "pl": {
+        "value": "Lewy"
+      },
+      "pt-BR": {
+        "value": "Esquerda"
+      },
+      "pt-PT": {
+        "value": "Esquerda"
+      },
+      "ro": {
+        "value": "Stânga"
+      },
+      "ru": {
+        "value": "Левый",
+        "romanization": "Levyy"
+      },
+      "sk": {
+        "value": "Vľavo"
+      },
+      "sl": {
+        "value": "Levo"
+      },
+      "sq": {
+        "value": "Majtas"
+      },
+      "sv": {
+        "value": "Vänster"
+      },
+      "sw": {
+        "value": "Kushoto"
+      },
+      "th": {
+        "value": "ซ้าย",
+        "romanization": "sai"
+      },
+      "tr": {
+        "value": "Sol"
+      },
+      "uk": {
+        "value": "Ліворуч",
+        "romanization": "Livoruch"
+      },
+      "ur": {
+        "value": "بائیں",
+        "romanization": "bāen"
+      },
+      "uz": {
+        "value": "Chap"
+      },
+      "vi": {
+        "value": "Bên trái"
+      },
+      "zh": {
+        "value": "左",
+        "romanization": "zuǒ"
+      }
+    },
+    "right": {
+      "with_image": true,
+      "ar": {
+        "value": "يمين",
+        "romanization": "yamin"
+      },
+      "az": {
+        "value": "Sağ"
+      },
+      "be": {
+        "value": "Зправа"
+      },
+      "bg": {
+        "value": "Дясно",
+        "romanization": "Dyasno"
+      },
+      "bn": {
+        "value": "ডান",
+        "romanization": "ḍan"
+      },
+      "ca": {
+        "value": "Dreta"
+      },
+      "cs": {
+        "value": "Vpravo"
+      },
+      "da": {
+        "value": "Højre"
+      },
+      "de": {
+        "value": "Rechts"
+      },
+      "el": {
+        "value": "Δεξιά",
+        "romanization": "Dexia"
+      },
+      "en": {
+        "value": "Right"
+      },
+      "es": {
+        "value": "Derecha"
+      },
+      "fa": {
+        "value": "راست",
+        "romanization": "rast"
+      },
+      "fi": {
+        "value": "Oikea"
+      },
+      "fil": {
+        "value": "Kanan"
+      },
+      "fr": {
+        "value": "Droite"
+      },
+      "ga": {
+        "value": "Deas"
+      },
+      "ha": {
+        "value": "Dama"
+      },
+      "he": {
+        "value": "ימין",
+        "romanization": "yamin"
+      },
+      "hi": {
+        "value": "दाएँ",
+        "romanization": "dāen"
+      },
+      "hu": {
+        "value": "Jobb"
+      },
+      "hr": {
+        "value": "Desno"
+      },
+      "id": {
+        "value": "Kanan"
+      },
+      "is": {
+        "value": "Hægri"
+      },
+      "it": {
+        "value": "Destra"
+      },
+      "ja": {
+        "value": "右",
+        "hiragana": "みぎ",
+        "katakana": "ミギ",
+        "kanji": "右",
+        "romanization": "migi"
+      },
+      "ko": {
+        "value": "오른쪽",
+        "romanization": "oreunjjok"
+      },
+      "lt": {
+        "value": "Dešinė"
+      },
+      "lv": {
+        "value": "Pa labi"
+      },
+      "mn": {
+        "value": "Баруун",
+        "description": "байрлал, эсрэг тал зүүнээс",
+        "romanization": "Baruun"
+      },
+      "ms": {
+        "value": "Kanan"
+      },
+      "nb": {
+        "value": "Høyre"
+      },
+      "nl": {
+        "value": "Rechts"
+      },
+      "pl": {
+        "value": "Prawy"
+      },
+      "pt-BR": {
+        "value": "Direita"
+      },
+      "pt-PT": {
+        "value": "Direita"
+      },
+      "ro": {
+        "value": "Dreapta"
+      },
+      "ru": {
+        "value": "Правый",
+        "romanization": "Pravyy"
+      },
+      "sk": {
+        "value": "Vpravo"
+      },
+      "sl": {
+        "value": "Desno"
+      },
+      "sq": {
+        "value": "Djathtas"
+      },
+      "sv": {
+        "value": "Höger"
+      },
+      "sw": {
+        "value": "Kulia"
+      },
+      "th": {
+        "value": "ขวา",
+        "romanization": "khwa"
+      },
+      "tr": {
+        "value": "Sağ"
+      },
+      "uk": {
+        "value": "Праворуч",
+        "romanization": "Pravoruch"
+      },
+      "ur": {
+        "value": "دائیں",
+        "romanization": "dāen"
+      },
+      "uz": {
+        "value": "O‘ng"
+      },
+      "vi": {
+        "value": "Phải"
+      },
+      "zh": {
+        "value": "右",
+        "romanization": "yòu"
+      }
+    },
+    "near": {
+      "ar": {
+        "value": "قريب",
+        "romanization": "qarib"
+      },
+      "az": {
+        "value": "Yaxın"
+      },
+      "be": {
+        "value": "Побач"
+      },
+      "bg": {
+        "value": "Близо",
+        "romanization": "Blizo"
+      },
+      "bn": {
+        "value": "কাছাকাছি",
+        "romanization": "kachhakachhi"
+      },
+      "ca": {
+        "value": "A prop"
+      },
+      "cs": {
+        "value": "Blízko"
+      },
+      "da": {
+        "value": "Nær"
+      },
+      "de": {
+        "value": "Nahe"
+      },
+      "el": {
+        "value": "Κοντά",
+        "romanization": "Konda"
+      },
+      "en": {
+        "value": "Near"
+      },
+      "es": {
+        "value": "Cerca"
+      },
+      "fa": {
+        "value": "نزدیک",
+        "romanization": "nazdik"
+      },
+      "fi": {
+        "value": "Lähellä"
+      },
+      "fil": {
+        "value": "Malapit"
+      },
+      "fr": {
+        "value": "Près"
+      },
+      "ga": {
+        "value": "Cóngarach"
+      },
+      "ha": {
+        "value": "Kusa"
+      },
+      "he": {
+        "value": "קרוב",
+        "romanization": "karov"
+      },
+      "hi": {
+        "value": "पास में",
+        "romanization": "pās men"
+      },
+      "hu": {
+        "value": "Közel"
+      },
+      "hr": {
+        "value": "Blizu"
+      },
+      "id": {
+        "value": "Dekat"
+      },
+      "is": {
+        "value": "Nálægt"
+      },
+      "it": {
+        "value": "Vicino"
+      },
+      "ja": {
+        "value": "近い",
+        "hiragana": "ちかい",
+        "katakana": "チカイ",
+        "kanji": "近い",
+        "romanization": "chikai"
+      },
+      "ko": {
+        "value": "가깝다",
+        "romanization": "gakkapda"
+      },
+      "lt": {
+        "value": "Netoli"
+      },
+      "lv": {
+        "value": "Tuvu"
+      },
+      "mn": {
+        "value": "Ойр",
+        "romanization": "Oyr"
+      },
+      "ms": {
+        "value": "Dekat"
+      },
+      "nb": {
+        "value": "Nær"
+      },
+      "nl": {
+        "value": "Dichtbij"
+      },
+      "pl": {
+        "value": "W pobliżu"
+      },
+      "pt-BR": {
+        "value": "Perto"
+      },
+      "pt-PT": {
+        "value": "Perto"
+      },
+      "ro": {
+        "value": "Aproape"
+      },
+      "ru": {
+        "value": "Близко",
+        "romanization": "Blizko"
+      },
+      "sk": {
+        "value": "Blízko"
+      },
+      "sl": {
+        "value": "Blizu"
+      },
+      "sq": {
+        "value": "Afër"
+      },
+      "sv": {
+        "value": "Nära"
+      },
+      "sw": {
+        "value": "Karibu"
+      },
+      "th": {
+        "value": "ใกล้",
+        "romanization": "klai"
+      },
+      "tr": {
+        "value": "Yakın"
+      },
+      "uk": {
+        "value": "Близько",
+        "romanization": "Blyzko"
+      },
+      "ur": {
+        "value": "قریب",
+        "romanization": "qarīb"
+      },
+      "uz": {
+        "value": "Yaqin"
+      },
+      "vi": {
+        "value": "Gần"
+      },
+      "zh": {
+        "value": "近",
+        "romanization": "jìn"
+      }
+    },
+    "far": {
+      "ar": {
+        "value": "بعيد",
+        "romanization": "ba'id"
+      },
+      "az": {
+        "value": "Uzaq"
+      },
+      "be": {
+        "value": "Далёкі"
+      },
+      "bg": {
+        "value": "Далеч",
+        "romanization": "Dalech"
+      },
+      "bn": {
+        "value": "দূরে",
+        "romanization": "dure"
+      },
+      "ca": {
+        "value": "Lluny"
+      },
+      "cs": {
+        "value": "Daleko"
+      },
+      "da": {
+        "value": "Langt væk"
+      },
+      "de": {
+        "value": "Weit"
+      },
+      "el": {
+        "value": "Μακριά",
+        "romanization": "Makria"
+      },
+      "en": {
+        "value": "Far"
+      },
+      "es": {
+        "value": "Lejos"
+      },
+      "fa": {
+        "value": "دور",
+        "romanization": "dur"
+      },
+      "fi": {
+        "value": "Kaukana"
+      },
+      "fil": {
+        "value": "Malayo"
+      },
+      "fr": {
+        "value": "Loin"
+      },
+      "ga": {
+        "value": "I bhfad"
+      },
+      "ha": {
+        "value": "Nesa"
+      },
+      "he": {
+        "value": "רחוק",
+        "romanization": "rakhok"
+      },
+      "hi": {
+        "value": "दूर",
+        "romanization": "dūr"
+      },
+      "hu": {
+        "value": "Messze"
+      },
+      "hr": {
+        "value": "Daleko"
+      },
+      "id": {
+        "value": "Jauh"
+      },
+      "is": {
+        "value": "Langt"
+      },
+      "it": {
+        "value": "Lontano"
+      },
+      "ja": {
+        "value": "遠い",
+        "hiragana": "とおい",
+        "katakana": "トオイ",
+        "kanji": "遠い",
+        "romanization": "tōi"
+      },
+      "ko": {
+        "value": "멀다",
+        "romanization": "meolda"
+      },
+      "lt": {
+        "value": "Toli"
+      },
+      "lv": {
+        "value": "Tālu"
+      },
+      "mn": {
+        "value": "Хол",
+        "romanization": "Khol"
+      },
+      "ms": {
+        "value": "Jauh"
+      },
+      "nb": {
+        "value": "Langt"
+      },
+      "nl": {
+        "value": "Ver"
+      },
+      "pl": {
+        "value": "Daleko"
+      },
+      "pt-BR": {
+        "value": "Longe"
+      },
+      "pt-PT": {
+        "value": "Longe"
+      },
+      "ro": {
+        "value": "Departe"
+      },
+      "ru": {
+        "value": "Далеко",
+        "romanization": "Daleko"
+      },
+      "sk": {
+        "value": "Ďaleko"
+      },
+      "sl": {
+        "value": "Daleč"
+      },
+      "sq": {
+        "value": "Larg"
+      },
+      "sv": {
+        "value": "Långt bort"
+      },
+      "sw": {
+        "value": "Mbali"
+      },
+      "th": {
+        "value": "ไกล",
+        "romanization": "klai"
+      },
+      "tr": {
+        "value": "Uzak"
+      },
+      "uk": {
+        "value": "Далеко",
+        "romanization": "Daleko"
+      },
+      "ur": {
+        "value": "دور",
+        "romanization": "dūr"
+      },
+      "uz": {
+        "value": "Uzoq"
+      },
+      "vi": {
+        "value": "Xa"
+      },
+      "zh": {
+        "value": "远",
+        "romanization": "yuǎn"
+      }
+    },
+    "inside": {
+      "ar": {
+        "value": "داخل",
+        "romanization": "dakhil"
+      },
+      "az": {
+        "value": "İçəridə"
+      },
+      "be": {
+        "value": "Унутры"
+      },
+      "bg": {
+        "value": "Вътре",
+        "romanization": "Vatre"
+      },
+      "bn": {
+        "value": "ভেতরে",
+        "romanization": "bhetore"
+      },
+      "ca": {
+        "value": "Dins"
+      },
+      "cs": {
+        "value": "Uvnitř"
+      },
+      "da": {
+        "value": "Indenfor"
+      },
+      "de": {
+        "value": "Drinnen"
+      },
+      "el": {
+        "value": "Μέσα",
+        "romanization": "Mesa"
+      },
+      "en": {
+        "value": "Inside"
+      },
+      "es": {
+        "value": "Dentro"
+      },
+      "fa": {
+        "value": "داخل",
+        "romanization": "dakhel"
+      },
+      "fi": {
+        "value": "Sisällä"
+      },
+      "fil": {
+        "value": "Loob"
+      },
+      "fr": {
+        "value": "Dedans"
+      },
+      "ga": {
+        "value": "Laistigh"
+      },
+      "ha": {
+        "value": "Ciki"
+      },
+      "he": {
+        "value": "בפנים",
+        "romanization": "bifnim"
+      },
+      "hi": {
+        "value": "भीतर",
+        "romanization": "bhītar"
+      },
+      "hu": {
+        "value": "Bent"
+      },
+      "hr": {
+        "value": "Unutra"
+      },
+      "id": {
+        "value": "Di dalam"
+      },
+      "is": {
+        "value": "Inni"
+      },
+      "it": {
+        "value": "Dentro"
+      },
+      "ja": {
+        "value": "中",
+        "hiragana": "なか",
+        "katakana": "ナカ",
+        "kanji": "中",
+        "romanization": "naka"
+      },
+      "ko": {
+        "value": "안",
+        "romanization": "an"
+      },
+      "lt": {
+        "value": "Viduje"
+      },
+      "lv": {
+        "value": "Iekšā"
+      },
+      "mn": {
+        "value": "Дотор",
+        "romanization": "Dotor"
+      },
+      "ms": {
+        "value": "Dalam"
+      },
+      "nb": {
+        "value": "Inne"
+      },
+      "nl": {
+        "value": "Binnen"
+      },
+      "pl": {
+        "value": "Wewnątrz"
+      },
+      "pt-BR": {
+        "value": "Dentro"
+      },
+      "pt-PT": {
+        "value": "Dentro"
+      },
+      "ro": {
+        "value": "Înăuntru"
+      },
+      "ru": {
+        "value": "Внутри",
+        "romanization": "Vnutri"
+      },
+      "sk": {
+        "value": "Vnútri"
+      },
+      "sl": {
+        "value": "Znotraj"
+      },
+      "sq": {
+        "value": "Brenda"
+      },
+      "sv": {
+        "value": "Inuti"
+      },
+      "sw": {
+        "value": "Ndani"
+      },
+      "th": {
+        "value": "ด้านใน",
+        "romanization": "dan nai"
+      },
+      "tr": {
+        "value": "İçeride"
+      },
+      "uk": {
+        "value": "Всередині",
+        "romanization": "Vseredyni"
+      },
+      "ur": {
+        "value": "اندر",
+        "romanization": "andar"
+      },
+      "uz": {
+        "value": "Ichkarida"
+      },
+      "vi": {
+        "value": "Ở trong"
+      },
+      "zh": {
+        "value": "里面",
+        "romanization": "lǐmiàn"
+      }
+    },
+    "outside": {
+      "ar": {
+        "value": "خارج",
+        "romanization": "kharij"
+      },
+      "az": {
+        "value": "Çöldə"
+      },
+      "be": {
+        "value": "Звонку"
+      },
+      "bg": {
+        "value": "Отвън",
+        "romanization": "Otvan"
+      },
+      "bn": {
+        "value": "বাইরে",
+        "romanization": "baire"
+      },
+      "ca": {
+        "value": "Fora"
+      },
+      "cs": {
+        "value": "Venku"
+      },
+      "da": {
+        "value": "Udenfor"
+      },
+      "de": {
+        "value": "Draußen"
+      },
+      "el": {
+        "value": "Έξω",
+        "romanization": "Exo"
+      },
+      "en": {
+        "value": "Outside"
+      },
+      "es": {
+        "value": "Fuera"
+      },
+      "fa": {
+        "value": "بیرون",
+        "romanization": "birun"
+      },
+      "fi": {
+        "value": "Ulkona"
+      },
+      "fil": {
+        "value": "Labas"
+      },
+      "fr": {
+        "value": "Dehors"
+      },
+      "ga": {
+        "value": "Lasmuigh"
+      },
+      "ha": {
+        "value": "Waje"
+      },
+      "he": {
+        "value": "בחוץ",
+        "romanization": "bakhuts"
+      },
+      "hi": {
+        "value": "बाहर",
+        "romanization": "bāhar"
+      },
+      "hu": {
+        "value": "Kint"
+      },
+      "hr": {
+        "value": "Vani"
+      },
+      "id": {
+        "value": "Di luar"
+      },
+      "is": {
+        "value": "Úti"
+      },
+      "it": {
+        "value": "Fuori"
+      },
+      "ja": {
+        "value": "外",
+        "hiragana": "そと",
+        "katakana": "ソト",
+        "kanji": "外",
+        "romanization": "soto"
+      },
+      "ko": {
+        "value": "밖",
+        "romanization": "bak"
+      },
+      "lt": {
+        "value": "Lauke"
+      },
+      "lv": {
+        "value": "Ārā"
+      },
+      "mn": {
+        "value": "Гадаа",
+        "romanization": "Gadaa"
+      },
+      "ms": {
+        "value": "Luar"
+      },
+      "nb": {
+        "value": "Utenfor"
+      },
+      "nl": {
+        "value": "Buiten"
+      },
+      "pl": {
+        "value": "Na zewnątrz"
+      },
+      "pt-BR": {
+        "value": "Fora"
+      },
+      "pt-PT": {
+        "value": "Fora"
+      },
+      "ro": {
+        "value": "Afară"
+      },
+      "ru": {
+        "value": "Снаружи",
+        "romanization": "Snaruzhi"
+      },
+      "sk": {
+        "value": "Vonku"
+      },
+      "sl": {
+        "value": "Zunaj"
+      },
+      "sq": {
+        "value": "Jashtë"
+      },
+      "sv": {
+        "value": "Utanför"
+      },
+      "sw": {
+        "value": "Nje"
+      },
+      "th": {
+        "value": "ด้านนอก",
+        "romanization": "dan nok"
+      },
+      "tr": {
+        "value": "Dışarıda"
+      },
+      "uk": {
+        "value": "Зовні",
+        "romanization": "Zovni"
+      },
+      "ur": {
+        "value": "باہر",
+        "romanization": "bāhar"
+      },
+      "uz": {
+        "value": "Tashqarida"
+      },
+      "vi": {
+        "value": "Ngoài"
+      },
+      "zh": {
+        "value": "外面",
+        "romanization": "wàimiàn"
+      }
+    },
+    "north": {
+      "with_image": true,
+      "ar": {
+        "value": "شمال",
+        "romanization": "shamal"
+      },
+      "az": {
+        "value": "Şimal"
+      },
+      "be": {
+        "value": "Поўнач"
+      },
+      "bg": {
+        "value": "Север",
+        "romanization": "Sever"
+      },
+      "bn": {
+        "value": "উত্তর",
+        "romanization": "uttor"
+      },
+      "ca": {
+        "value": "Nord",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sever"
+      },
+      "da": {
+        "value": "Nord"
+      },
+      "de": {
+        "value": "Norden",
+        "article": "der"
+      },
+      "el": {
+        "value": "Βορράς",
+        "article": "ο",
+        "romanization": "Vorras"
+      },
+      "en": {
+        "value": "North"
+      },
+      "es": {
+        "value": "Norte",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شمال",
+        "romanization": "shomal"
+      },
+      "fi": {
+        "value": "Pohjoinen"
+      },
+      "fil": {
+        "value": "Hilaga"
+      },
+      "fr": {
+        "value": "Nord",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tuaisceart"
+      },
+      "ha": {
+        "value": "Arewa"
+      },
+      "he": {
+        "value": "צפון",
+        "romanization": "tsafon"
+      },
+      "hi": {
+        "value": "उत्तर",
+        "romanization": "uttar"
+      },
+      "hu": {
+        "value": "Észak"
+      },
+      "hr": {
+        "value": "Sjever"
+      },
+      "id": {
+        "value": "Utara"
+      },
+      "is": {
+        "value": "Norður"
+      },
+      "it": {
+        "value": "Nord",
+        "article": "il"
+      },
+      "ja": {
+        "value": "北",
+        "hiragana": "きた",
+        "katakana": "キタ",
+        "kanji": "北",
+        "romanization": "kita"
+      },
+      "ko": {
+        "value": "북쪽",
+        "romanization": "bukjjok"
+      },
+      "lt": {
+        "value": "Šiaurė"
+      },
+      "lv": {
+        "value": "Ziemeļi"
+      },
+      "mn": {
+        "value": "Хойд",
+        "romanization": "Khoyd"
+      },
+      "ms": {
+        "value": "Utara"
+      },
+      "nb": {
+        "value": "Nord"
+      },
+      "nl": {
+        "value": "Noorden",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Północ"
+      },
+      "pt-BR": {
+        "value": "Norte",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Norte",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Nord"
+      },
+      "ru": {
+        "value": "Север",
+        "romanization": "Sever"
+      },
+      "sk": {
+        "value": "Sever"
+      },
+      "sl": {
+        "value": "Sever"
+      },
+      "sq": {
+        "value": "Veri"
+      },
+      "sv": {
+        "value": "Norr"
+      },
+      "sw": {
+        "value": "Kaskazini"
+      },
+      "th": {
+        "value": "ทิศเหนือ",
+        "romanization": "thit nuea"
+      },
+      "tr": {
+        "value": "Kuzey"
+      },
+      "uk": {
+        "value": "Північ",
+        "romanization": "Pivnich"
+      },
+      "ur": {
+        "value": "شمال",
+        "romanization": "shumāl"
+      },
+      "uz": {
+        "value": "Shimol"
+      },
+      "vi": {
+        "value": "Bắc"
+      },
+      "zh": {
+        "value": "北",
+        "romanization": "běi"
+      }
+    },
+    "south": {
+      "with_image": true,
+      "ar": {
+        "value": "جنوب",
+        "romanization": "janub"
+      },
+      "az": {
+        "value": "Cənub"
+      },
+      "be": {
+        "value": "Поўдзень"
+      },
+      "bg": {
+        "value": "Юг",
+        "romanization": "Yug"
+      },
+      "bn": {
+        "value": "দক্ষিণ",
+        "romanization": "dokkhin"
+      },
+      "ca": {
+        "value": "Sud",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Jih"
+      },
+      "da": {
+        "value": "Syd"
+      },
+      "de": {
+        "value": "Süden",
+        "article": "der"
+      },
+      "el": {
+        "value": "Νότος",
+        "article": "ο",
+        "romanization": "Notos"
+      },
+      "en": {
+        "value": "South"
+      },
+      "es": {
+        "value": "Sur",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جنوب",
+        "romanization": "jonub"
+      },
+      "fi": {
+        "value": "Etelä"
+      },
+      "fil": {
+        "value": "Timog"
+      },
+      "fr": {
+        "value": "Sud",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Deisceart"
+      },
+      "ha": {
+        "value": "Kudu"
+      },
+      "he": {
+        "value": "דרום",
+        "romanization": "darom"
+      },
+      "hi": {
+        "value": "दक्षिण",
+        "romanization": "dakshiṇ"
+      },
+      "hu": {
+        "value": "Dél"
+      },
+      "hr": {
+        "value": "Jug"
+      },
+      "id": {
+        "value": "Selatan"
+      },
+      "is": {
+        "value": "Suður"
+      },
+      "it": {
+        "value": "Sud",
+        "article": "il"
+      },
+      "ja": {
+        "value": "南",
+        "hiragana": "みなみ",
+        "katakana": "ミナミ",
+        "kanji": "南",
+        "romanization": "minami"
+      },
+      "ko": {
+        "value": "남쪽",
+        "romanization": "namjjok"
+      },
+      "lt": {
+        "value": "Pietūs"
+      },
+      "lv": {
+        "value": "Dienvidi"
+      },
+      "mn": {
+        "value": "Өмнөд",
+        "romanization": "Ömnöd"
+      },
+      "ms": {
+        "value": "Selatan"
+      },
+      "nb": {
+        "value": "Sør"
+      },
+      "nl": {
+        "value": "Zuiden",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Południe"
+      },
+      "pt-BR": {
+        "value": "Sul",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Sul",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sud"
+      },
+      "ru": {
+        "value": "Юг",
+        "romanization": "Yug"
+      },
+      "sk": {
+        "value": "Juh"
+      },
+      "sl": {
+        "value": "Jug"
+      },
+      "sq": {
+        "value": "Jug"
+      },
+      "sv": {
+        "value": "Söder"
+      },
+      "sw": {
+        "value": "Kusini"
+      },
+      "th": {
+        "value": "ทิศใต้",
+        "romanization": "thit tai"
+      },
+      "tr": {
+        "value": "Güney"
+      },
+      "uk": {
+        "value": "Південь",
+        "romanization": "Pivden"
+      },
+      "ur": {
+        "value": "جنوب",
+        "romanization": "junūb"
+      },
+      "uz": {
+        "value": "Janub"
+      },
+      "vi": {
+        "value": "Nam"
+      },
+      "zh": {
+        "value": "南",
+        "romanization": "nán"
+      }
+    },
+    "east": {
+      "with_image": true,
+      "ar": {
+        "value": "شرق",
+        "romanization": "sharq"
+      },
+      "az": {
+        "value": "Şərq"
+      },
+      "be": {
+        "value": "Усход"
+      },
+      "bg": {
+        "value": "Изток",
+        "romanization": "Iztok"
+      },
+      "bn": {
+        "value": "পূর্ব",
+        "romanization": "purbo"
+      },
+      "ca": {
+        "value": "Est",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Východ"
+      },
+      "da": {
+        "value": "Øst"
+      },
+      "de": {
+        "value": "Osten",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ανατολή",
+        "article": "η",
+        "romanization": "Anatoli"
+      },
+      "en": {
+        "value": "East"
+      },
+      "es": {
+        "value": "Este",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شرق",
+        "romanization": "shargh"
+      },
+      "fi": {
+        "value": "Itä"
+      },
+      "fil": {
+        "value": "Silangan"
+      },
+      "fr": {
+        "value": "Est",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Oirthear"
+      },
+      "ha": {
+        "value": "Gabas"
+      },
+      "he": {
+        "value": "מזרח",
+        "romanization": "mizrakh"
+      },
+      "hi": {
+        "value": "पूर्व",
+        "romanization": "pūrv"
+      },
+      "hu": {
+        "value": "Kelet"
+      },
+      "hr": {
+        "value": "Istok"
+      },
+      "id": {
+        "value": "Timur"
+      },
+      "is": {
+        "value": "Austur"
+      },
+      "it": {
+        "value": "Est",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "東",
+        "hiragana": "ひがし",
+        "katakana": "ヒガシ",
+        "kanji": "東",
+        "romanization": "higashi"
+      },
+      "ko": {
+        "value": "동쪽",
+        "romanization": "dongjjok"
+      },
+      "lt": {
+        "value": "Rytai"
+      },
+      "lv": {
+        "value": "Austrumi"
+      },
+      "mn": {
+        "value": "Зүүн",
+        "description": "зүг чиг, нар мандах тал",
+        "romanization": "Züün"
+      },
+      "ms": {
+        "value": "Timur"
+      },
+      "nb": {
+        "value": "Øst"
+      },
+      "nl": {
+        "value": "Oosten",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Wschód"
+      },
+      "pt-BR": {
+        "value": "Leste",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Este",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Est"
+      },
+      "ru": {
+        "value": "Восток",
+        "romanization": "Vostok"
+      },
+      "sk": {
+        "value": "Východ"
+      },
+      "sl": {
+        "value": "Vzhod"
+      },
+      "sq": {
+        "value": "Lindje"
+      },
+      "sv": {
+        "value": "Öster"
+      },
+      "sw": {
+        "value": "Mashariki"
+      },
+      "th": {
+        "value": "ทิศตะวันออก",
+        "romanization": "thit tawan ok"
+      },
+      "tr": {
+        "value": "Doğu"
+      },
+      "uk": {
+        "value": "Схід",
+        "romanization": "Skhid"
+      },
+      "ur": {
+        "value": "مشرق",
+        "romanization": "mashriq"
+      },
+      "uz": {
+        "value": "Sharq"
+      },
+      "vi": {
+        "value": "Phía đông"
+      },
+      "zh": {
+        "value": "东",
+        "romanization": "dōng"
+      }
+    },
+    "west": {
+      "with_image": true,
+      "ar": {
+        "value": "غرب",
+        "romanization": "gharb"
+      },
+      "az": {
+        "value": "Qərb"
+      },
+      "be": {
+        "value": "Захад"
+      },
+      "bg": {
+        "value": "Запад",
+        "romanization": "Zapad"
+      },
+      "bn": {
+        "value": "পশ্চিম",
+        "romanization": "poshchim"
+      },
+      "ca": {
+        "value": "Oest",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Západ"
+      },
+      "da": {
+        "value": "Vest"
+      },
+      "de": {
+        "value": "Westen",
+        "article": "der"
+      },
+      "el": {
+        "value": "Δύση",
+        "article": "η",
+        "romanization": "Dysi"
+      },
+      "en": {
+        "value": "West"
+      },
+      "es": {
+        "value": "Oeste",
+        "article": "el"
+      },
+      "fa": {
+        "value": "غرب",
+        "romanization": "gharb"
+      },
+      "fi": {
+        "value": "Länsi"
+      },
+      "fil": {
+        "value": "Kanluran"
+      },
+      "fr": {
+        "value": "Ouest",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Iarthar"
+      },
+      "ha": {
+        "value": "Yamma"
+      },
+      "he": {
+        "value": "מערב",
+        "romanization": "ma'arav"
+      },
+      "hi": {
+        "value": "पश्चिम",
+        "romanization": "pashchim"
+      },
+      "hu": {
+        "value": "Nyugat"
+      },
+      "hr": {
+        "value": "Zapad"
+      },
+      "id": {
+        "value": "Barat"
+      },
+      "is": {
+        "value": "Vestur"
+      },
+      "it": {
+        "value": "Ovest",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "西",
+        "hiragana": "にし",
+        "katakana": "ニシ",
+        "kanji": "西",
+        "romanization": "nishi"
+      },
+      "ko": {
+        "value": "서쪽",
+        "romanization": "seojjok"
+      },
+      "lt": {
+        "value": "Vakarai"
+      },
+      "lv": {
+        "value": "Rietumi"
+      },
+      "mn": {
+        "value": "Баруун",
+        "description": "зүг чиг, нар жаргах тал",
+        "romanization": "Baruun"
+      },
+      "ms": {
+        "value": "Barat"
+      },
+      "nb": {
+        "value": "Vest"
+      },
+      "nl": {
+        "value": "Westen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Zachód"
+      },
+      "pt-BR": {
+        "value": "Oeste",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Oeste",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Vest"
+      },
+      "ru": {
+        "value": "Запад",
+        "romanization": "Zapad"
+      },
+      "sk": {
+        "value": "Západ"
+      },
+      "sl": {
+        "value": "Zahod"
+      },
+      "sq": {
+        "value": "Perëndim"
+      },
+      "sv": {
+        "value": "Väster"
+      },
+      "sw": {
+        "value": "Magharibi"
+      },
+      "th": {
+        "value": "ทิศตะวันตก",
+        "romanization": "thit tawan tok"
+      },
+      "tr": {
+        "value": "Batı"
+      },
+      "uk": {
+        "value": "Захід",
+        "romanization": "Zakhid"
+      },
+      "ur": {
+        "value": "مغرب",
+        "romanization": "maghrib"
+      },
+      "uz": {
+        "value": "G‘arb"
+      },
+      "vi": {
+        "value": "Phía tây"
+      },
+      "zh": {
+        "value": "西",
+        "romanization": "xī"
+      }
+    },
+    "street": {
+      "ar": {
+        "value": "شارع",
+        "romanization": "shari'"
+      },
+      "az": {
+        "value": "Küçə"
+      },
+      "be": {
+        "value": "Вуліца"
+      },
+      "bg": {
+        "value": "Улица",
+        "romanization": "Ulitsa"
+      },
+      "bn": {
+        "value": "রাস্তা",
+        "romanization": "rasta"
+      },
+      "ca": {
+        "value": "Carrer",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Ulice"
+      },
+      "da": {
+        "value": "Gade",
+        "article": "en"
+      },
+      "de": {
+        "value": "Straße",
+        "article": "die"
+      },
+      "el": {
+        "value": "Οδός",
+        "article": "η",
+        "romanization": "Odos"
+      },
+      "en": {
+        "value": "Street"
+      },
+      "es": {
+        "value": "Calle",
+        "article": "la"
+      },
+      "fa": {
+        "value": "خیابان",
+        "romanization": "khiaban"
+      },
+      "fi": {
+        "value": "Katu"
+      },
+      "fil": {
+        "value": "Kalye"
+      },
+      "fr": {
+        "value": "Rue",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Sráid"
+      },
+      "ha": {
+        "value": "Titi"
+      },
+      "he": {
+        "value": "רחוב",
+        "romanization": "rekhov"
+      },
+      "hi": {
+        "value": "गली",
+        "romanization": "galī"
+      },
+      "hu": {
+        "value": "Utca"
+      },
+      "hr": {
+        "value": "Ulica"
+      },
+      "id": {
+        "value": "Jalan"
+      },
+      "is": {
+        "value": "Gata"
+      },
+      "it": {
+        "value": "Via",
+        "article": "la"
+      },
+      "ja": {
+        "value": "通り",
+        "hiragana": "とおり",
+        "katakana": "トオリ",
+        "kanji": "通り",
+        "romanization": "tōri"
+      },
+      "ko": {
+        "value": "거리",
+        "romanization": "geori"
+      },
+      "lt": {
+        "value": "Gatvė"
+      },
+      "lv": {
+        "value": "Iela"
+      },
+      "mn": {
+        "value": "Гудамж",
+        "romanization": "Gudamj"
+      },
+      "ms": {
+        "value": "Jalan"
+      },
+      "nb": {
+        "value": "Gate",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Straat",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ulica"
+      },
+      "pt-BR": {
+        "value": "Rua",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Rua",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Stradă"
+      },
+      "ru": {
+        "value": "Улица",
+        "romanization": "Ulitsa"
+      },
+      "sk": {
+        "value": "Ulica"
+      },
+      "sl": {
+        "value": "Ulica"
+      },
+      "sq": {
+        "value": "Rrugë"
+      },
+      "sv": {
+        "value": "Gata",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mtaa"
+      },
+      "th": {
+        "value": "ถนน",
+        "romanization": "thanon"
+      },
+      "tr": {
+        "value": "Sokak"
+      },
+      "uk": {
+        "value": "Вулиця",
+        "romanization": "Vulytsya"
+      },
+      "ur": {
+        "value": "سڑک",
+        "romanization": "saṛak"
+      },
+      "uz": {
+        "value": "Ko‘cha"
+      },
+      "vi": {
+        "value": "Đường"
+      },
+      "zh": {
+        "value": "街道",
+        "romanization": "jiēdào"
+      }
+    },
+    "avenue": {
+      "ar": {
+        "value": "جادة",
+        "romanization": "jadda"
+      },
+      "az": {
+        "value": "Prospekt"
+      },
+      "be": {
+        "value": "Праспект"
+      },
+      "bg": {
+        "value": "Булевард",
+        "romanization": "Bulevard"
+      },
+      "bn": {
+        "value": "এভিনিউ",
+        "romanization": "ebhiniu"
+      },
+      "ca": {
+        "value": "Avinguda",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Třída"
+      },
+      "da": {
+        "value": "Allé",
+        "article": "en"
+      },
+      "de": {
+        "value": "Allee",
+        "article": "die"
+      },
+      "el": {
+        "value": "Λεωφόρος",
+        "article": "η",
+        "romanization": "Leoforos"
+      },
+      "en": {
+        "value": "Avenue"
+      },
+      "es": {
+        "value": "Avenida",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بلوار",
+        "romanization": "bolvar"
+      },
+      "fi": {
+        "value": "Puistokatu"
+      },
+      "fil": {
+        "value": "Abenida"
+      },
+      "fr": {
+        "value": "Avenue",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ascaill"
+      },
+      "ha": {
+        "value": "Babban titi"
+      },
+      "he": {
+        "value": "שדרות",
+        "romanization": "sderot"
+      },
+      "hi": {
+        "value": "मार्ग",
+        "romanization": "mārg"
+      },
+      "hu": {
+        "value": "Sugárút"
+      },
+      "hr": {
+        "value": "Avenija"
+      },
+      "id": {
+        "value": "Jalan raya"
+      },
+      "is": {
+        "value": "Breiðgata"
+      },
+      "it": {
+        "value": "Viale",
+        "article": "il"
+      },
+      "ja": {
+        "value": "大通り",
+        "hiragana": "おおどおり",
+        "katakana": "オオドオリ",
+        "kanji": "大通り",
+        "romanization": "ōdōri"
+      },
+      "ko": {
+        "value": "큰길",
+        "romanization": "keungil"
+      },
+      "lt": {
+        "value": "Prospektas"
+      },
+      "lv": {
+        "value": "Prospekts"
+      },
+      "mn": {
+        "value": "Өргөн чөлөө",
+        "romanization": "Örgön chölöö"
+      },
+      "ms": {
+        "value": "Lebuh"
+      },
+      "nb": {
+        "value": "Allé",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Laan",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Aleja"
+      },
+      "pt-BR": {
+        "value": "Avenida",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Avenida",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bulevard"
+      },
+      "ru": {
+        "value": "Проспект",
+        "romanization": "Prospekt"
+      },
+      "sk": {
+        "value": "Trieda"
+      },
+      "sl": {
+        "value": "Avenija"
+      },
+      "sq": {
+        "value": "Bulevard"
+      },
+      "sv": {
+        "value": "Aveny",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Barabara"
+      },
+      "th": {
+        "value": "อเวนิว",
+        "romanization": "awenio"
+      },
+      "tr": {
+        "value": "Cadde"
+      },
+      "uk": {
+        "value": "Проспект",
+        "romanization": "Prospekt"
+      },
+      "ur": {
+        "value": "شارع",
+        "romanization": "shāri'"
+      },
+      "uz": {
+        "value": "Prospekt"
+      },
+      "vi": {
+        "value": "Đại lộ"
+      },
+      "zh": {
+        "value": "大街",
+        "romanization": "dàjiē"
+      }
+    },
+    "address": {
+      "ar": {
+        "value": "عنوان",
+        "romanization": "unwan"
+      },
+      "az": {
+        "value": "Ünvan"
+      },
+      "be": {
+        "value": "Адрас"
+      },
+      "bg": {
+        "value": "Адрес",
+        "romanization": "Adres"
+      },
+      "bn": {
+        "value": "ঠিকানা",
+        "romanization": "ṭhikana"
+      },
+      "ca": {
+        "value": "Adreça",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Adresa"
+      },
+      "da": {
+        "value": "Adresse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Adresse",
+        "article": "die"
+      },
+      "el": {
+        "value": "Διεύθυνση",
+        "article": "η",
+        "romanization": "Diefthynsi"
+      },
+      "en": {
+        "value": "Address"
+      },
+      "es": {
+        "value": "Dirección",
+        "article": "la"
+      },
+      "fa": {
+        "value": "آدرس",
+        "romanization": "adres"
+      },
+      "fi": {
+        "value": "Osoite"
+      },
+      "fil": {
+        "value": "Address"
+      },
+      "fr": {
+        "value": "Adresse",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Seoladh"
+      },
+      "ha": {
+        "value": "Adireshi"
+      },
+      "he": {
+        "value": "כתובת",
+        "romanization": "ktovet"
+      },
+      "hi": {
+        "value": "पता",
+        "romanization": "patā"
+      },
+      "hu": {
+        "value": "Cím"
+      },
+      "hr": {
+        "value": "Adresa"
+      },
+      "id": {
+        "value": "Alamat"
+      },
+      "is": {
+        "value": "Heimilisfang"
+      },
+      "it": {
+        "value": "Indirizzo",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "住所",
+        "hiragana": "じゅうしょ",
+        "katakana": "ジュウショ",
+        "kanji": "住所",
+        "romanization": "jūsho"
+      },
+      "ko": {
+        "value": "주소",
+        "romanization": "juso"
+      },
+      "lt": {
+        "value": "Adresas"
+      },
+      "lv": {
+        "value": "Adrese"
+      },
+      "mn": {
+        "value": "Хаяг",
+        "romanization": "Khayag"
+      },
+      "ms": {
+        "value": "Alamat"
+      },
+      "nb": {
+        "value": "Adresse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Adres",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Adres"
+      },
+      "pt-BR": {
+        "value": "Endereço",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Morada",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Adresă"
+      },
+      "ru": {
+        "value": "Адрес",
+        "romanization": "Adres"
+      },
+      "sk": {
+        "value": "Adresa"
+      },
+      "sl": {
+        "value": "Naslov"
+      },
+      "sq": {
+        "value": "Adresë"
+      },
+      "sv": {
+        "value": "Adress",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Anwani"
+      },
+      "th": {
+        "value": "ที่อยู่",
+        "romanization": "thi yu"
+      },
+      "tr": {
+        "value": "Adres"
+      },
+      "uk": {
+        "value": "Адреса",
+        "romanization": "Adresa"
+      },
+      "ur": {
+        "value": "پتہ",
+        "romanization": "patā"
+      },
+      "uz": {
+        "value": "Manzil"
+      },
+      "vi": {
+        "value": "Địa chỉ"
+      },
+      "zh": {
+        "value": "地址",
+        "romanization": "dìzhǐ"
+      }
+    },
+    "corner": {
+      "ar": {
+        "value": "ناصية",
+        "romanization": "nasiya"
+      },
+      "az": {
+        "value": "Künc"
+      },
+      "be": {
+        "value": "Рог"
+      },
+      "bg": {
+        "value": "Ъгъл",
+        "romanization": "Agal"
+      },
+      "bn": {
+        "value": "মোড়",
+        "romanization": "moṛ"
+      },
+      "ca": {
+        "value": "Cantonada",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Roh"
+      },
+      "da": {
+        "value": "Gadehjørne",
+        "article": "et"
+      },
+      "de": {
+        "value": "Straßenecke",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γωνία",
+        "article": "η",
+        "romanization": "Gonia"
+      },
+      "en": {
+        "value": "Street corner"
+      },
+      "es": {
+        "value": "Esquina",
+        "article": "la"
+      },
+      "fa": {
+        "value": "نبش",
+        "romanization": "nabsh"
+      },
+      "fi": {
+        "value": "Kadunkulma"
+      },
+      "fil": {
+        "value": "Kanto"
+      },
+      "fr": {
+        "value": "Coin de rue",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cúinne"
+      },
+      "ha": {
+        "value": "Kusurwa"
+      },
+      "he": {
+        "value": "פינה",
+        "romanization": "pina"
+      },
+      "hi": {
+        "value": "कोना",
+        "romanization": "konā"
+      },
+      "hu": {
+        "value": "Utcasarok"
+      },
+      "hr": {
+        "value": "Ugao"
+      },
+      "id": {
+        "value": "Pojok"
+      },
+      "is": {
+        "value": "Götuhorn"
+      },
+      "it": {
+        "value": "Angolo della strada",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "角",
+        "hiragana": "かど",
+        "katakana": "カド",
+        "kanji": "角",
+        "romanization": "kado"
+      },
+      "ko": {
+        "value": "길모퉁이",
+        "romanization": "gilmotungi"
+      },
+      "lt": {
+        "value": "Kampas"
+      },
+      "lv": {
+        "value": "Stūris"
+      },
+      "mn": {
+        "value": "Булан",
+        "romanization": "Bulan"
+      },
+      "ms": {
+        "value": "Selekoh"
+      },
+      "nb": {
+        "value": "Gatehjørne",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Hoek",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Róg"
+      },
+      "pt-BR": {
+        "value": "Esquina",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Esquina",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Colț de stradă"
+      },
+      "ru": {
+        "value": "Угол",
+        "romanization": "Ugol"
+      },
+      "sk": {
+        "value": "Roh"
+      },
+      "sl": {
+        "value": "Vogal"
+      },
+      "sq": {
+        "value": "Qoshe"
+      },
+      "sv": {
+        "value": "Gathörn",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kona"
+      },
+      "th": {
+        "value": "มุม",
+        "romanization": "mum"
+      },
+      "tr": {
+        "value": "Köşe"
+      },
+      "uk": {
+        "value": "Ріг",
+        "romanization": "Rih"
+      },
+      "ur": {
+        "value": "کونا",
+        "romanization": "konā"
+      },
+      "uz": {
+        "value": "Burchak"
+      },
+      "vi": {
+        "value": "Góc"
+      },
+      "zh": {
+        "value": "街角",
+        "romanization": "jiējiǎo"
+      }
+    },
+    "city": {
+      "ar": {
+        "value": "مدينة",
+        "romanization": "madina"
+      },
+      "az": {
+        "value": "Şəhər"
+      },
+      "be": {
+        "value": "Горад"
+      },
+      "bg": {
+        "value": "Град",
+        "romanization": "Grad"
+      },
+      "bn": {
+        "value": "শহর",
+        "romanization": "shohor"
+      },
+      "ca": {
+        "value": "Ciutat",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Město"
+      },
+      "da": {
+        "value": "By",
+        "article": "en"
+      },
+      "de": {
+        "value": "Stadt",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πόλη",
+        "article": "η",
+        "romanization": "Poli"
+      },
+      "en": {
+        "value": "City"
+      },
+      "es": {
+        "value": "Ciudad",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شهر",
+        "romanization": "shahr"
+      },
+      "fi": {
+        "value": "Kaupunki"
+      },
+      "fil": {
+        "value": "Lungsod"
+      },
+      "fr": {
+        "value": "Ville",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cathair"
+      },
+      "ha": {
+        "value": "Birni"
+      },
+      "he": {
+        "value": "עיר",
+        "romanization": "ir"
+      },
+      "hi": {
+        "value": "शहर",
+        "romanization": "shahar"
+      },
+      "hu": {
+        "value": "Város"
+      },
+      "hr": {
+        "value": "Grad"
+      },
+      "id": {
+        "value": "Kota"
+      },
+      "is": {
+        "value": "Borg"
+      },
+      "it": {
+        "value": "Città",
+        "article": "la"
+      },
+      "ja": {
+        "value": "都市",
+        "hiragana": "とし",
+        "katakana": "トシ",
+        "kanji": "都市",
+        "romanization": "toshi"
+      },
+      "ko": {
+        "value": "도시",
+        "romanization": "dosi"
+      },
+      "lt": {
+        "value": "Miestas"
+      },
+      "lv": {
+        "value": "Pilsēta"
+      },
+      "mn": {
+        "value": "Хот",
+        "romanization": "Khot"
+      },
+      "ms": {
+        "value": "Bandar"
+      },
+      "nb": {
+        "value": "By",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Stad",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Miasto"
+      },
+      "pt-BR": {
+        "value": "Cidade",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cidade",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Oraș"
+      },
+      "ru": {
+        "value": "Город",
+        "romanization": "Gorod"
+      },
+      "sk": {
+        "value": "Mesto"
+      },
+      "sl": {
+        "value": "Mesto"
+      },
+      "sq": {
+        "value": "Qytet"
+      },
+      "sv": {
+        "value": "Stad",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jiji"
+      },
+      "th": {
+        "value": "เมือง",
+        "romanization": "mueang"
+      },
+      "tr": {
+        "value": "Şehir"
+      },
+      "uk": {
+        "value": "Місто",
+        "romanization": "Misto"
+      },
+      "ur": {
+        "value": "شہر",
+        "romanization": "shahar"
+      },
+      "uz": {
+        "value": "Shahar"
+      },
+      "vi": {
+        "value": "Thành phố"
+      },
+      "zh": {
+        "value": "城市",
+        "romanization": "chéngshì"
+      }
+    },
+    "state": {
+      "ar": {
+        "value": "ولاية",
+        "romanization": "wilaya"
+      },
+      "az": {
+        "value": "Ştat"
+      },
+      "be": {
+        "value": "Штат"
+      },
+      "bg": {
+        "value": "Щат",
+        "romanization": "Shtat"
+      },
+      "bn": {
+        "value": "রাজ্য",
+        "romanization": "rajjo"
+      },
+      "ca": {
+        "value": "Estat",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Stát"
+      },
+      "da": {
+        "value": "Delstat",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bundesland",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πολιτεία",
+        "article": "η",
+        "romanization": "Politeia"
+      },
+      "en": {
+        "value": "State"
+      },
+      "es": {
+        "value": "Estado",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ایالت",
+        "romanization": "eyalat"
+      },
+      "fi": {
+        "value": "Osavaltio"
+      },
+      "fil": {
+        "value": "Estado"
+      },
+      "fr": {
+        "value": "État",
+        "article": "l'",
+        "word_with_article": "État"
+      },
+      "ga": {
+        "value": "Stát"
+      },
+      "ha": {
+        "value": "Jiha"
+      },
+      "he": {
+        "value": "מדינה",
+        "romanization": "medina"
+      },
+      "hi": {
+        "value": "राज्य",
+        "romanization": "rājya"
+      },
+      "hu": {
+        "value": "Állam"
+      },
+      "hr": {
+        "value": "Država"
+      },
+      "id": {
+        "value": "Negara bagian"
+      },
+      "is": {
+        "value": "Fylki"
+      },
+      "it": {
+        "value": "Stato",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "州",
+        "hiragana": "しゅう",
+        "katakana": "シュウ",
+        "kanji": "州",
+        "romanization": "shū"
+      },
+      "ko": {
+        "value": "주",
+        "romanization": "ju"
+      },
+      "lt": {
+        "value": "Valstija"
+      },
+      "lv": {
+        "value": "Štats"
+      },
+      "mn": {
+        "value": "Муж",
+        "romanization": "Muj"
+      },
+      "ms": {
+        "value": "Negeri"
+      },
+      "nb": {
+        "value": "Stat",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Staat",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Stan"
+      },
+      "pt-BR": {
+        "value": "Estado",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Estado",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Stat"
+      },
+      "ru": {
+        "value": "Штат",
+        "romanization": "Shtat"
+      },
+      "sk": {
+        "value": "Štát"
+      },
+      "sl": {
+        "value": "Zvezna država"
+      },
+      "sq": {
+        "value": "Shtet"
+      },
+      "sv": {
+        "value": "Delstat",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jimbo"
+      },
+      "th": {
+        "value": "รัฐ",
+        "romanization": "rat"
+      },
+      "tr": {
+        "value": "İl"
+      },
+      "uk": {
+        "value": "Область",
+        "romanization": "Oblast"
+      },
+      "ur": {
+        "value": "ریاست",
+        "romanization": "riyāsat"
+      },
+      "uz": {
+        "value": "Shtat"
+      },
+      "vi": {
+        "value": "Tiểu bang"
+      },
+      "zh": {
+        "value": "州",
+        "romanization": "zhōu"
+      }
+    },
+    "country": {
+      "ar": {
+        "value": "بلد",
+        "romanization": "balad"
+      },
+      "az": {
+        "value": "Ölkə"
+      },
+      "be": {
+        "value": "Краіна"
+      },
+      "bg": {
+        "value": "Държава",
+        "romanization": "Darzhava"
+      },
+      "bn": {
+        "value": "দেশ",
+        "romanization": "desh"
+      },
+      "ca": {
+        "value": "País",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Země"
+      },
+      "da": {
+        "value": "Land",
+        "article": "et"
+      },
+      "de": {
+        "value": "Land",
+        "article": "das"
+      },
+      "el": {
+        "value": "Χώρα",
+        "article": "η",
+        "romanization": "Chora"
+      },
+      "en": {
+        "value": "Country"
+      },
+      "es": {
+        "value": "País",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کشور",
+        "romanization": "keshvar"
+      },
+      "fi": {
+        "value": "Maa"
+      },
+      "fil": {
+        "value": "Bansa"
+      },
+      "fr": {
+        "value": "Pays",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tír"
+      },
+      "ha": {
+        "value": "Ƙasa"
+      },
+      "he": {
+        "value": "ארץ",
+        "romanization": "erets"
+      },
+      "hi": {
+        "value": "देश",
+        "romanization": "desh"
+      },
+      "hu": {
+        "value": "Ország"
+      },
+      "hr": {
+        "value": "Zemlja"
+      },
+      "id": {
+        "value": "Negara"
+      },
+      "is": {
+        "value": "Land"
+      },
+      "it": {
+        "value": "Paese",
+        "article": "il"
+      },
+      "ja": {
+        "value": "国",
+        "hiragana": "くに",
+        "katakana": "クニ",
+        "kanji": "国",
+        "romanization": "kuni"
+      },
+      "ko": {
+        "value": "나라",
+        "romanization": "nara"
+      },
+      "lt": {
+        "value": "Šalis"
+      },
+      "lv": {
+        "value": "Valsts"
+      },
+      "mn": {
+        "value": "Улс",
+        "romanization": "Uls"
+      },
+      "ms": {
+        "value": "Negara"
+      },
+      "nb": {
+        "value": "Land",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Land",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kraj"
+      },
+      "pt-BR": {
+        "value": "País",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "País",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Țară"
+      },
+      "ru": {
+        "value": "Страна",
+        "romanization": "Strana"
+      },
+      "sk": {
+        "value": "Krajina"
+      },
+      "sl": {
+        "value": "Država"
+      },
+      "sq": {
+        "value": "Vend"
+      },
+      "sv": {
+        "value": "Land",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Nchi"
+      },
+      "th": {
+        "value": "ประเทศ",
+        "romanization": "prathet"
+      },
+      "tr": {
+        "value": "Ülke"
+      },
+      "uk": {
+        "value": "Країна",
+        "romanization": "Krayina"
+      },
+      "ur": {
+        "value": "ملک",
+        "romanization": "mulk"
+      },
+      "uz": {
+        "value": "Mamlakat"
+      },
+      "vi": {
+        "value": "Quốc gia"
+      },
+      "zh": {
+        "value": "国家",
+        "romanization": "guójiā"
+      }
+    },
+    "zip": {
+      "ar": {
+        "value": "رمز بريدي",
+        "romanization": "ramz baridi"
+      },
+      "az": {
+        "value": "Poçt indeksi"
+      },
+      "be": {
+        "value": "Паштовы індэкс"
+      },
+      "bg": {
+        "value": "Пощенски код",
+        "romanization": "Poshtenski kod"
+      },
+      "bn": {
+        "value": "পোস্ট কোড",
+        "romanization": "posṭ koḍ"
+      },
+      "ca": {
+        "value": "Codi postal",
+        "article": "el"
+      },
+      "cs": {
+        "value": "PSČ"
+      },
+      "da": {
+        "value": "Postnummer",
+        "article": "et"
+      },
+      "de": {
+        "value": "Postleitzahl",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ταχυδρομικός κώδικας",
+        "article": "ο",
+        "romanization": "Tachydromikos kodikas"
+      },
+      "en": {
+        "value": "Zip code"
+      },
+      "es": {
+        "value": "Código postal",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کد پستی",
+        "romanization": "kod-e posti"
+      },
+      "fi": {
+        "value": "Postinumero"
+      },
+      "fil": {
+        "value": "Zip code"
+      },
+      "fr": {
+        "value": "Code postal",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cód poist"
+      },
+      "ha": {
+        "value": "Lambar gidan waya"
+      },
+      "he": {
+        "value": "מיקוד",
+        "romanization": "mikud"
+      },
+      "hi": {
+        "value": "पिन कोड",
+        "romanization": "pin koḍ"
+      },
+      "hu": {
+        "value": "Irányítószám"
+      },
+      "hr": {
+        "value": "Poštanski broj"
+      },
+      "id": {
+        "value": "Kode pos"
+      },
+      "is": {
+        "value": "Póstnúmer"
+      },
+      "it": {
+        "value": "CAP",
+        "article": "il",
+        "word_with_article": "CAP"
+      },
+      "ja": {
+        "value": "郵便番号",
+        "hiragana": "ゆうびんばんごう",
+        "katakana": "ユウビンバンゴウ",
+        "kanji": "郵便番号",
+        "romanization": "yūbinbangō"
+      },
+      "ko": {
+        "value": "우편번호",
+        "romanization": "upyeonbeonho"
+      },
+      "lt": {
+        "value": "Pašto kodas"
+      },
+      "lv": {
+        "value": "Pasta indekss"
+      },
+      "mn": {
+        "value": "Шуудангийн код",
+        "romanization": "Shuudangiyn kod"
+      },
+      "ms": {
+        "value": "Poskod"
+      },
+      "nb": {
+        "value": "Postkode",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Postcode",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kod pocztowy"
+      },
+      "pt-BR": {
+        "value": "CEP",
+        "article": "o",
+        "word_with_article": "CEP"
+      },
+      "pt-PT": {
+        "value": "Código postal",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cod poștal"
+      },
+      "ru": {
+        "value": "Индекс",
+        "romanization": "Indeks"
+      },
+      "sk": {
+        "value": "PSČ"
+      },
+      "sl": {
+        "value": "Poštna številka"
+      },
+      "sq": {
+        "value": "Kodi postar"
+      },
+      "sv": {
+        "value": "Postnummer",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Msimbo wa posta"
+      },
+      "th": {
+        "value": "รหัสไปรษณีย์",
+        "romanization": "rahat praisani"
+      },
+      "tr": {
+        "value": "Posta kodu"
+      },
+      "uk": {
+        "value": "Індекс",
+        "romanization": "Indeks"
+      },
+      "ur": {
+        "value": "پوسٹ کوڈ",
+        "romanization": "posṭ koḍ"
+      },
+      "uz": {
+        "value": "Pochta indeksi"
+      },
+      "vi": {
+        "value": "Mã bưu điện"
+      },
+      "zh": {
+        "value": "邮政编码",
+        "romanization": "yóuzhèng biānmǎ"
+      }
+    }
+  }
+}

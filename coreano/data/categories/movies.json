@@ -1,0 +1,2713 @@
+{
+  "default": {
+    "movie": {
+      "ar": {
+        "value": "فيلم",
+        "romanization": "film"
+      },
+      "az": {
+        "value": "Film"
+      },
+      "be": {
+        "value": "Фільм"
+      },
+      "bg": {
+        "value": "Филм",
+        "romanization": "Film"
+      },
+      "bn": {
+        "value": "চলচ্চিত্র",
+        "romanization": "cholochchitro"
+      },
+      "ca": {
+        "value": "Pel·lícula",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Film"
+      },
+      "da": {
+        "value": "Film",
+        "article": "en"
+      },
+      "de": {
+        "value": "Film",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ταινία",
+        "article": "η",
+        "romanization": "Tainia"
+      },
+      "en": {
+        "value": "Movie"
+      },
+      "es": {
+        "value": "Película",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فیلم",
+        "romanization": "film"
+      },
+      "fi": {
+        "value": "Elokuva"
+      },
+      "fil": {
+        "value": "Pelikula"
+      },
+      "fr": {
+        "value": "Film",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Scannán"
+      },
+      "ha": {
+        "value": "Fim"
+      },
+      "he": {
+        "value": "סרט",
+        "romanization": "seret"
+      },
+      "hi": {
+        "value": "फ़िल्म",
+        "romanization": "film"
+      },
+      "hu": {
+        "value": "Film"
+      },
+      "hr": {
+        "value": "Film"
+      },
+      "id": {
+        "value": "Film"
+      },
+      "is": {
+        "value": "Kvikmynd"
+      },
+      "it": {
+        "value": "Film",
+        "article": "il"
+      },
+      "ja": {
+        "value": "映画",
+        "hiragana": "えいが",
+        "katakana": "エイガ",
+        "kanji": "映画",
+        "romanization": "eiga"
+      },
+      "ko": {
+        "value": "영화",
+        "romanization": "yeonghwa"
+      },
+      "lt": {
+        "value": "Filmas"
+      },
+      "lv": {
+        "value": "Filma"
+      },
+      "mn": {
+        "value": "Кино",
+        "romanization": "Kino"
+      },
+      "ms": {
+        "value": "Filem"
+      },
+      "nb": {
+        "value": "Film",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Film",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Film"
+      },
+      "pt-BR": {
+        "value": "Filme",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Filme",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Film"
+      },
+      "ru": {
+        "value": "Фильм",
+        "romanization": "Film"
+      },
+      "sk": {
+        "value": "Film"
+      },
+      "sl": {
+        "value": "Film"
+      },
+      "sq": {
+        "value": "Film"
+      },
+      "sv": {
+        "value": "Film",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Filamu"
+      },
+      "th": {
+        "value": "ภาพยนตร์",
+        "romanization": "phapphayon"
+      },
+      "tr": {
+        "value": "Film"
+      },
+      "uk": {
+        "value": "Фільм",
+        "romanization": "Film"
+      },
+      "ur": {
+        "value": "فلم",
+        "romanization": "film"
+      },
+      "uz": {
+        "value": "Film"
+      },
+      "vi": {
+        "value": "Bộ phim"
+      },
+      "zh": {
+        "value": "电影",
+        "romanization": "diànyǐng"
+      }
+    },
+    "comedy": {
+      "ar": {
+        "value": "كوميديا",
+        "romanization": "kumidya"
+      },
+      "az": {
+        "value": "Komediya"
+      },
+      "be": {
+        "value": "Камедыя"
+      },
+      "bg": {
+        "value": "Комедия",
+        "romanization": "Komediya"
+      },
+      "bn": {
+        "value": "কমেডি",
+        "romanization": "komeḍi"
+      },
+      "ca": {
+        "value": "Comèdia",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Komedie"
+      },
+      "da": {
+        "value": "Komedie",
+        "article": "en"
+      },
+      "de": {
+        "value": "Komödie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κωμωδία",
+        "article": "η",
+        "romanization": "Komodia"
+      },
+      "en": {
+        "value": "Comedy"
+      },
+      "es": {
+        "value": "Comedia",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کمدی",
+        "romanization": "komedi"
+      },
+      "fi": {
+        "value": "Komedia"
+      },
+      "fil": {
+        "value": "Komedya"
+      },
+      "fr": {
+        "value": "Comédie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Greann"
+      },
+      "ha": {
+        "value": "Fim na barkwanci"
+      },
+      "he": {
+        "value": "קומדיה",
+        "romanization": "komedya"
+      },
+      "hi": {
+        "value": "कॉमेडी",
+        "romanization": "komeḍī"
+      },
+      "hu": {
+        "value": "Vígjáték"
+      },
+      "hr": {
+        "value": "Komedija"
+      },
+      "id": {
+        "value": "Komedi"
+      },
+      "is": {
+        "value": "Gamanmynd"
+      },
+      "it": {
+        "value": "Commedia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "コメディ",
+        "hiragana": "こめでぃ",
+        "katakana": "コメディ",
+        "romanization": "komedi"
+      },
+      "ko": {
+        "value": "코미디",
+        "romanization": "komidi"
+      },
+      "lt": {
+        "value": "Komedija"
+      },
+      "lv": {
+        "value": "Komēdija"
+      },
+      "mn": {
+        "value": "Инээдмийн кино",
+        "romanization": "Ineedmiyn kino"
+      },
+      "ms": {
+        "value": "Komedi"
+      },
+      "nb": {
+        "value": "Komedie",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Komedie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Komedia"
+      },
+      "pt-BR": {
+        "value": "Comédia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Comédia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Comedie"
+      },
+      "ru": {
+        "value": "Комедия",
+        "romanization": "Komediya"
+      },
+      "sk": {
+        "value": "Komédia"
+      },
+      "sl": {
+        "value": "Komedija"
+      },
+      "sq": {
+        "value": "Komedi"
+      },
+      "sv": {
+        "value": "Komedi",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Vichekesho"
+      },
+      "th": {
+        "value": "ตลก",
+        "romanization": "talok"
+      },
+      "tr": {
+        "value": "Komedi"
+      },
+      "uk": {
+        "value": "Комедія",
+        "romanization": "Komediya"
+      },
+      "ur": {
+        "value": "کامیڈی",
+        "romanization": "kāmeḍī"
+      },
+      "uz": {
+        "value": "Komediya"
+      },
+      "vi": {
+        "value": "Hài kịch"
+      },
+      "zh": {
+        "value": "喜剧片",
+        "romanization": "xǐjùpiàn"
+      }
+    },
+    "action": {
+      "ar": {
+        "value": "أكشن",
+        "romanization": "akshan"
+      },
+      "az": {
+        "value": "Ekşn"
+      },
+      "be": {
+        "value": "Экшн"
+      },
+      "bg": {
+        "value": "Екшън",
+        "romanization": "Ekshan"
+      },
+      "bn": {
+        "value": "অ্যাকশন",
+        "romanization": "akshon"
+      },
+      "ca": {
+        "value": "Acció",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Akční film"
+      },
+      "da": {
+        "value": "Action"
+      },
+      "de": {
+        "value": "Action",
+        "article": "die"
+      },
+      "el": {
+        "value": "Δράση",
+        "article": "η",
+        "romanization": "Drasi"
+      },
+      "en": {
+        "value": "Action"
+      },
+      "es": {
+        "value": "Acción",
+        "article": "la"
+      },
+      "fa": {
+        "value": "اکشن",
+        "romanization": "akshen"
+      },
+      "fi": {
+        "value": "Toimintaelokuva"
+      },
+      "fil": {
+        "value": "Aksyon"
+      },
+      "fr": {
+        "value": "Action",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Aicsean"
+      },
+      "ha": {
+        "value": "Fim na faɗa"
+      },
+      "he": {
+        "value": "פעולה",
+        "romanization": "pe'ula"
+      },
+      "hi": {
+        "value": "एक्शन",
+        "romanization": "ekshan"
+      },
+      "hu": {
+        "value": "Akciófilm"
+      },
+      "hr": {
+        "value": "Akcijski film"
+      },
+      "id": {
+        "value": "Aksi"
+      },
+      "is": {
+        "value": "Hasarmynd"
+      },
+      "it": {
+        "value": "Azione",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "アクション",
+        "hiragana": "あくしょん",
+        "katakana": "アクション",
+        "romanization": "akushon"
+      },
+      "ko": {
+        "value": "액션",
+        "romanization": "aeksyeon"
+      },
+      "lt": {
+        "value": "Veiksmas"
+      },
+      "lv": {
+        "value": "Asa sižeta filma"
+      },
+      "mn": {
+        "value": "Тулаант кино",
+        "romanization": "Tulaant kino"
+      },
+      "ms": {
+        "value": "Aksi"
+      },
+      "nb": {
+        "value": "Action"
+      },
+      "nl": {
+        "value": "Actie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Film akcji"
+      },
+      "pt-BR": {
+        "value": "Ação",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Ação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Acțiune"
+      },
+      "ru": {
+        "value": "Боевик",
+        "romanization": "Boyevik"
+      },
+      "sk": {
+        "value": "Akčný film"
+      },
+      "sl": {
+        "value": "Akcija"
+      },
+      "sq": {
+        "value": "Aksion"
+      },
+      "sv": {
+        "value": "Action"
+      },
+      "sw": {
+        "value": "Aksheni"
+      },
+      "th": {
+        "value": "แอ็กชัน",
+        "romanization": "aekchan"
+      },
+      "tr": {
+        "value": "Aksiyon"
+      },
+      "uk": {
+        "value": "Бойовик",
+        "romanization": "Boyovyk"
+      },
+      "ur": {
+        "value": "ایکشن",
+        "romanization": "ekshan"
+      },
+      "uz": {
+        "value": "Jangari"
+      },
+      "vi": {
+        "value": "Hành động"
+      },
+      "zh": {
+        "value": "动作片",
+        "romanization": "dòngzuòpiàn"
+      }
+    },
+    "romance": {
+      "ar": {
+        "value": "رومانسية",
+        "romanization": "rumansiya"
+      },
+      "az": {
+        "value": "Romantik film"
+      },
+      "be": {
+        "value": "Рамантычны фільм"
+      },
+      "bg": {
+        "value": "Романтика",
+        "romanization": "Romantika"
+      },
+      "bn": {
+        "value": "রোমান্স",
+        "romanization": "romans"
+      },
+      "ca": {
+        "value": "Romanç",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Romantický film"
+      },
+      "da": {
+        "value": "Romantik"
+      },
+      "de": {
+        "value": "Liebesfilm",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ρομάντζο",
+        "article": "το",
+        "romanization": "Romandzo"
+      },
+      "en": {
+        "value": "Romance"
+      },
+      "es": {
+        "value": "Romance",
+        "article": "el"
+      },
+      "fa": {
+        "value": "عاشقانه",
+        "romanization": "asheghane"
+      },
+      "fi": {
+        "value": "Romanttinen elokuva"
+      },
+      "fil": {
+        "value": "Romansa"
+      },
+      "fr": {
+        "value": "Romance",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Rómánsaíocht"
+      },
+      "ha": {
+        "value": "Fim na soyayya"
+      },
+      "he": {
+        "value": "רומנטיקה",
+        "romanization": "romantika"
+      },
+      "hi": {
+        "value": "रोमांस",
+        "romanization": "romāns"
+      },
+      "hu": {
+        "value": "Romantikus film"
+      },
+      "hr": {
+        "value": "Ljubavni film"
+      },
+      "id": {
+        "value": "Percintaan"
+      },
+      "is": {
+        "value": "Ástarmynd"
+      },
+      "it": {
+        "value": "Film romantico",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ロマンス",
+        "hiragana": "ろまんす",
+        "katakana": "ロマンス",
+        "romanization": "romansu"
+      },
+      "ko": {
+        "value": "로맨스",
+        "romanization": "romaenseu"
+      },
+      "lt": {
+        "value": "Romantika"
+      },
+      "lv": {
+        "value": "Romantiska filma"
+      },
+      "mn": {
+        "value": "Романтик кино",
+        "romanization": "Romantik kino"
+      },
+      "ms": {
+        "value": "Romantik"
+      },
+      "nb": {
+        "value": "Romanse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Romantiek",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Romans"
+      },
+      "pt-BR": {
+        "value": "Romance",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Romance",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Romantic"
+      },
+      "ru": {
+        "value": "Мелодрама",
+        "romanization": "Melodrama"
+      },
+      "sk": {
+        "value": "Romantický film"
+      },
+      "sl": {
+        "value": "Romanca"
+      },
+      "sq": {
+        "value": "Romancë"
+      },
+      "sv": {
+        "value": "Romantik"
+      },
+      "sw": {
+        "value": "Mapenzi"
+      },
+      "th": {
+        "value": "โรแมนติก",
+        "romanization": "romaentik"
+      },
+      "tr": {
+        "value": "Romantik"
+      },
+      "uk": {
+        "value": "Мелодрама",
+        "romanization": "Melodrama"
+      },
+      "ur": {
+        "value": "رومانس",
+        "romanization": "romāns"
+      },
+      "uz": {
+        "value": "Romantika"
+      },
+      "vi": {
+        "value": "Lãng mạn"
+      },
+      "zh": {
+        "value": "爱情片",
+        "romanization": "àiqíngpiàn"
+      }
+    },
+    "drama": {
+      "ar": {
+        "value": "دراما",
+        "romanization": "drama"
+      },
+      "az": {
+        "value": "Dram"
+      },
+      "be": {
+        "value": "Драма"
+      },
+      "bg": {
+        "value": "Драма",
+        "romanization": "Drama"
+      },
+      "bn": {
+        "value": "ড্রামা",
+        "romanization": "ḍrama"
+      },
+      "ca": {
+        "value": "Drama",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Drama"
+      },
+      "da": {
+        "value": "Drama",
+        "article": "et"
+      },
+      "de": {
+        "value": "Drama",
+        "article": "das"
+      },
+      "el": {
+        "value": "Δράμα",
+        "article": "το",
+        "romanization": "Drama"
+      },
+      "en": {
+        "value": "Drama"
+      },
+      "es": {
+        "value": "Drama",
+        "article": "el"
+      },
+      "fa": {
+        "value": "درام",
+        "romanization": "deram"
+      },
+      "fi": {
+        "value": "Draama"
+      },
+      "fil": {
+        "value": "Drama"
+      },
+      "fr": {
+        "value": "Drame",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Dráma"
+      },
+      "ha": {
+        "value": "Fim na wasan kwaikwayo"
+      },
+      "he": {
+        "value": "דרמה",
+        "romanization": "drama"
+      },
+      "hi": {
+        "value": "ड्रामा",
+        "romanization": "ḍrāmā"
+      },
+      "hu": {
+        "value": "Dráma"
+      },
+      "hr": {
+        "value": "Drama"
+      },
+      "id": {
+        "value": "Drama"
+      },
+      "is": {
+        "value": "Drama"
+      },
+      "it": {
+        "value": "Dramma",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ドラマ",
+        "hiragana": "どらま",
+        "katakana": "ドラマ",
+        "romanization": "dorama"
+      },
+      "ko": {
+        "value": "드라마",
+        "romanization": "deurama"
+      },
+      "lt": {
+        "value": "Drama"
+      },
+      "lv": {
+        "value": "Drāma"
+      },
+      "mn": {
+        "value": "Драм",
+        "romanization": "Dram"
+      },
+      "ms": {
+        "value": "Drama"
+      },
+      "nb": {
+        "value": "Drama",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Drama",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Dramat"
+      },
+      "pt-BR": {
+        "value": "Drama",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Drama",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Dramă"
+      },
+      "ru": {
+        "value": "Драма",
+        "romanization": "Drama"
+      },
+      "sk": {
+        "value": "Dráma"
+      },
+      "sl": {
+        "value": "Drama"
+      },
+      "sq": {
+        "value": "Dramë"
+      },
+      "sv": {
+        "value": "Drama",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Tamthilia"
+      },
+      "th": {
+        "value": "ดราม่า",
+        "romanization": "drama"
+      },
+      "tr": {
+        "value": "Dram"
+      },
+      "uk": {
+        "value": "Драма",
+        "romanization": "Drama"
+      },
+      "ur": {
+        "value": "ڈرامہ",
+        "romanization": "ḍrāma"
+      },
+      "uz": {
+        "value": "Drama"
+      },
+      "vi": {
+        "value": "Chính kịch"
+      },
+      "zh": {
+        "value": "剧情片",
+        "romanization": "jùqíngpiàn"
+      }
+    },
+    "horror": {
+      "ar": {
+        "value": "رعب",
+        "romanization": "ru'b"
+      },
+      "az": {
+        "value": "Qorxu filmi"
+      },
+      "be": {
+        "value": "Жахі"
+      },
+      "bg": {
+        "value": "Ужаси",
+        "romanization": "Uzhasi"
+      },
+      "bn": {
+        "value": "হরর",
+        "romanization": "horor"
+      },
+      "ca": {
+        "value": "Terror",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Horor"
+      },
+      "da": {
+        "value": "Gyser",
+        "article": "en"
+      },
+      "de": {
+        "value": "Horror",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τρόμος",
+        "article": "ο",
+        "romanization": "Tromos"
+      },
+      "en": {
+        "value": "Horror"
+      },
+      "es": {
+        "value": "Terror",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ترسناک",
+        "romanization": "tarsnak"
+      },
+      "fi": {
+        "value": "Kauhu"
+      },
+      "fil": {
+        "value": "Horror"
+      },
+      "fr": {
+        "value": "Horreur",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Uafás"
+      },
+      "ha": {
+        "value": "Fim na tsoro"
+      },
+      "he": {
+        "value": "אימה",
+        "romanization": "eima"
+      },
+      "hi": {
+        "value": "हॉरर",
+        "romanization": "horar"
+      },
+      "hu": {
+        "value": "Horror"
+      },
+      "hr": {
+        "value": "Horor"
+      },
+      "id": {
+        "value": "Horor"
+      },
+      "is": {
+        "value": "Hryllingsmynd"
+      },
+      "it": {
+        "value": "Horror",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ホラー",
+        "hiragana": "ほらー",
+        "katakana": "ホラー",
+        "romanization": "horā"
+      },
+      "ko": {
+        "value": "호러",
+        "romanization": "horeo"
+      },
+      "lt": {
+        "value": "Siaubas"
+      },
+      "lv": {
+        "value": "Šausmu filma"
+      },
+      "mn": {
+        "value": "Аймшгийн кино",
+        "romanization": "Aymshgiyn kino"
+      },
+      "ms": {
+        "value": "Seram"
+      },
+      "nb": {
+        "value": "Skrekkfilm",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Horror",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Horror"
+      },
+      "pt-BR": {
+        "value": "Terror",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Terror",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Groază"
+      },
+      "ru": {
+        "value": "Ужасы",
+        "romanization": "Uzhasy"
+      },
+      "sk": {
+        "value": "Horor"
+      },
+      "sl": {
+        "value": "Grozljivka"
+      },
+      "sq": {
+        "value": "Horror"
+      },
+      "sv": {
+        "value": "Skräck"
+      },
+      "sw": {
+        "value": "Ya kutisha"
+      },
+      "th": {
+        "value": "สยองขวัญ",
+        "romanization": "sayong khwan"
+      },
+      "tr": {
+        "value": "Korku"
+      },
+      "uk": {
+        "value": "Жахи",
+        "romanization": "Zhakhy"
+      },
+      "ur": {
+        "value": "ہارر",
+        "romanization": "hārar"
+      },
+      "uz": {
+        "value": "Qo‘rqinchli film"
+      },
+      "vi": {
+        "value": "Kinh dị"
+      },
+      "zh": {
+        "value": "恐怖片",
+        "romanization": "kǒngbùpiàn"
+      }
+    },
+    "documentary": {
+      "ar": {
+        "value": "وثائقي",
+        "romanization": "watha'iqi"
+      },
+      "az": {
+        "value": "Sənədli film"
+      },
+      "be": {
+        "value": "Дакументальны фільм"
+      },
+      "bg": {
+        "value": "Документален филм",
+        "romanization": "Dokumentalen film"
+      },
+      "bn": {
+        "value": "ডকুমেন্টারি",
+        "romanization": "ḍokumenṭari"
+      },
+      "ca": {
+        "value": "Documental",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Dokumentární film"
+      },
+      "da": {
+        "value": "Dokumentar",
+        "article": "en"
+      },
+      "de": {
+        "value": "Dokumentarfilm",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ντοκιμαντέρ",
+        "article": "το",
+        "romanization": "Dokimader"
+      },
+      "en": {
+        "value": "Documentary"
+      },
+      "es": {
+        "value": "Documental",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مستند",
+        "romanization": "mostanad"
+      },
+      "fi": {
+        "value": "Dokumentti"
+      },
+      "fil": {
+        "value": "Dokumentaryo"
+      },
+      "fr": {
+        "value": "Documentaire",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Clár faisnéise"
+      },
+      "ha": {
+        "value": "Shirin bayanai"
+      },
+      "he": {
+        "value": "סרט תיעודי",
+        "romanization": "seret ti'udi"
+      },
+      "hi": {
+        "value": "वृत्तचित्र",
+        "romanization": "vrittachitra"
+      },
+      "hu": {
+        "value": "Dokumentumfilm"
+      },
+      "hr": {
+        "value": "Dokumentarni film"
+      },
+      "id": {
+        "value": "Dokumenter"
+      },
+      "is": {
+        "value": "Heimildarmynd"
+      },
+      "it": {
+        "value": "Documentario",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ドキュメンタリー",
+        "hiragana": "どきゅめんたりー",
+        "katakana": "ドキュメンタリー",
+        "romanization": "dokyumentarī"
+      },
+      "ko": {
+        "value": "다큐멘터리",
+        "romanization": "dakyumenteori"
+      },
+      "lt": {
+        "value": "Dokumentinis filmas"
+      },
+      "lv": {
+        "value": "Dokumentālā filma"
+      },
+      "mn": {
+        "value": "Баримтат кино",
+        "romanization": "Barimtat kino"
+      },
+      "ms": {
+        "value": "Dokumentari"
+      },
+      "nb": {
+        "value": "Dokumentar",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Documentaire",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Film dokumentalny"
+      },
+      "pt-BR": {
+        "value": "Documentário",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Documentário",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Documentar"
+      },
+      "ru": {
+        "value": "Документальный фильм",
+        "romanization": "Dokumentalnyy film"
+      },
+      "sk": {
+        "value": "Dokumentárny film"
+      },
+      "sl": {
+        "value": "Dokumentarec"
+      },
+      "sq": {
+        "value": "Dokumentar"
+      },
+      "sv": {
+        "value": "Dokumentär",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Filamu ya uhalisia"
+      },
+      "th": {
+        "value": "สารคดี",
+        "romanization": "sarakhadi"
+      },
+      "tr": {
+        "value": "Belgesel"
+      },
+      "uk": {
+        "value": "Документальний фільм",
+        "romanization": "Dokumentalnyy film"
+      },
+      "ur": {
+        "value": "دستاویزی فلم",
+        "romanization": "dastāwezī film"
+      },
+      "uz": {
+        "value": "Hujjatli film"
+      },
+      "vi": {
+        "value": "Phim tài liệu"
+      },
+      "zh": {
+        "value": "纪录片",
+        "romanization": "jìlùpiàn"
+      }
+    },
+    "animated_movie": {
+      "ar": {
+        "value": "فيلم رسوم متحركة",
+        "romanization": "film rusum mutaharrika"
+      },
+      "az": {
+        "value": "Animasiya filmi"
+      },
+      "be": {
+        "value": "Мультфільм"
+      },
+      "bg": {
+        "value": "Анимационен филм",
+        "romanization": "Animatsionen film"
+      },
+      "bn": {
+        "value": "অ্যানিমেটেড মুভি",
+        "romanization": "animeṭeḍ mubhi"
+      },
+      "ca": {
+        "value": "Pel·lícula d’animació",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Animovaný film"
+      },
+      "da": {
+        "value": "Animationsfilm",
+        "article": "en"
+      },
+      "de": {
+        "value": "Animationsfilm",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ταινία κινουμένων σχεδίων",
+        "article": "η",
+        "romanization": "Tainia kinoumenon schedion"
+      },
+      "en": {
+        "value": "Animated movie"
+      },
+      "es": {
+        "value": "Película de animación",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فیلم انیمیشن",
+        "romanization": "film-e animeyshen"
+      },
+      "fi": {
+        "value": "Animaatio"
+      },
+      "fil": {
+        "value": "Pelikulang animasyon"
+      },
+      "fr": {
+        "value": "Film d’animation",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Scannán beochana"
+      },
+      "ha": {
+        "value": "Fim na rai-rayi"
+      },
+      "he": {
+        "value": "סרט אנימציה",
+        "romanization": "seret animatsya"
+      },
+      "hi": {
+        "value": "एनिमेटेड फ़िल्म",
+        "romanization": "enimeṭeḍ film"
+      },
+      "hu": {
+        "value": "Animációs film"
+      },
+      "hr": {
+        "value": "Animirani film"
+      },
+      "id": {
+        "value": "Film animasi"
+      },
+      "is": {
+        "value": "Teiknimynd"
+      },
+      "it": {
+        "value": "Film d’animazione",
+        "article": "il"
+      },
+      "ja": {
+        "value": "アニメ映画",
+        "hiragana": "あにめえいが",
+        "katakana": "アニメエイガ",
+        "kanji": "アニメ映画",
+        "romanization": "anime eiga"
+      },
+      "ko": {
+        "value": "애니메이션 영화",
+        "romanization": "aenimeisyeon yeonghwa"
+      },
+      "lt": {
+        "value": "Animacinis filmas"
+      },
+      "lv": {
+        "value": "Animācijas filma"
+      },
+      "mn": {
+        "value": "Хүүхэлдэйн кино",
+        "romanization": "Khüükheldeyn kino"
+      },
+      "ms": {
+        "value": "Filem animasi"
+      },
+      "nb": {
+        "value": "Animasjonsfilm",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Animatiefilm",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Film animowany"
+      },
+      "pt-BR": {
+        "value": "Filme de animação",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Filme de animação",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Film de animație"
+      },
+      "ru": {
+        "value": "Мультфильм",
+        "romanization": "Multfilm"
+      },
+      "sk": {
+        "value": "Animovaný film"
+      },
+      "sl": {
+        "value": "Animirani film"
+      },
+      "sq": {
+        "value": "Film i animuar"
+      },
+      "sv": {
+        "value": "Animerad film",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Filamu ya katuni"
+      },
+      "th": {
+        "value": "ภาพยนตร์แอนิเมชั่น",
+        "romanization": "phaphayon aenimechan"
+      },
+      "tr": {
+        "value": "Animasyon filmi"
+      },
+      "uk": {
+        "value": "Анімаційний фільм",
+        "romanization": "Animatsiynyy film"
+      },
+      "ur": {
+        "value": "انیمیٹڈ فلم",
+        "romanization": "enimeṭeḍ film"
+      },
+      "uz": {
+        "value": "Multfilm"
+      },
+      "vi": {
+        "value": "Phim hoạt hình"
+      },
+      "zh": {
+        "value": "动画片",
+        "romanization": "dònghuàpiàn"
+      }
+    },
+    "thriller": {
+      "ar": {
+        "value": "تشويق",
+        "romanization": "tashwiq"
+      },
+      "az": {
+        "value": "Triller"
+      },
+      "be": {
+        "value": "Трылер"
+      },
+      "bg": {
+        "value": "Трилър",
+        "romanization": "Trilar"
+      },
+      "bn": {
+        "value": "থ্রিলার",
+        "romanization": "thrilar"
+      },
+      "ca": {
+        "value": "Thriller",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Thriller"
+      },
+      "da": {
+        "value": "Thriller",
+        "article": "en"
+      },
+      "de": {
+        "value": "Thriller",
+        "article": "der"
+      },
+      "el": {
+        "value": "Θρίλερ",
+        "article": "το",
+        "romanization": "Thriler"
+      },
+      "en": {
+        "value": "Thriller"
+      },
+      "es": {
+        "value": "Suspense",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دلهره‌آور",
+        "romanization": "delhore-avar"
+      },
+      "fi": {
+        "value": "Trilleri"
+      },
+      "fil": {
+        "value": "Thriller"
+      },
+      "fr": {
+        "value": "Thriller",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Scéinséir"
+      },
+      "ha": {
+        "value": "Fim mai ban tsoro"
+      },
+      "he": {
+        "value": "מותחן",
+        "romanization": "motkhan"
+      },
+      "hi": {
+        "value": "थ्रिलर",
+        "romanization": "thrilar"
+      },
+      "hu": {
+        "value": "Thriller"
+      },
+      "hr": {
+        "value": "Triler"
+      },
+      "id": {
+        "value": "Thriller"
+      },
+      "is": {
+        "value": "Spennumynd"
+      },
+      "it": {
+        "value": "Thriller",
+        "article": "il"
+      },
+      "ja": {
+        "value": "サスペンス",
+        "hiragana": "さすぺんす",
+        "katakana": "サスペンス",
+        "romanization": "sasupensu"
+      },
+      "ko": {
+        "value": "스릴러",
+        "romanization": "seurilleo"
+      },
+      "lt": {
+        "value": "Trileris"
+      },
+      "lv": {
+        "value": "Trilleris"
+      },
+      "mn": {
+        "value": "Триллер",
+        "romanization": "Triller"
+      },
+      "ms": {
+        "value": "Thriller"
+      },
+      "nb": {
+        "value": "Thriller",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Thriller",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Thriller"
+      },
+      "pt-BR": {
+        "value": "Suspense",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Suspense",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Thriller"
+      },
+      "ru": {
+        "value": "Триллер",
+        "romanization": "Triller"
+      },
+      "sk": {
+        "value": "Triler"
+      },
+      "sl": {
+        "value": "Triler"
+      },
+      "sq": {
+        "value": "Thriller"
+      },
+      "sv": {
+        "value": "Thriller",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Msisimko"
+      },
+      "th": {
+        "value": "ระทึกขวัญ",
+        "romanization": "rathuek khwan"
+      },
+      "tr": {
+        "value": "Gerilim"
+      },
+      "uk": {
+        "value": "Трилер",
+        "romanization": "Tryler"
+      },
+      "ur": {
+        "value": "تھرلر",
+        "romanization": "thrilar"
+      },
+      "uz": {
+        "value": "Triller"
+      },
+      "vi": {
+        "value": "Giật gân"
+      },
+      "zh": {
+        "value": "惊悚片",
+        "romanization": "jīngsǒngpiàn"
+      }
+    },
+    "subtitles": {
+      "ar": {
+        "value": "ترجمة",
+        "romanization": "tarjama"
+      },
+      "az": {
+        "value": "Altyazılar"
+      },
+      "be": {
+        "value": "Субтытры"
+      },
+      "bg": {
+        "value": "Субтитри",
+        "romanization": "Subtitri"
+      },
+      "bn": {
+        "value": "সাবটাইটেল",
+        "romanization": "sabṭaiṭel"
+      },
+      "ca": {
+        "value": "Subtítols",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Titulky"
+      },
+      "da": {
+        "value": "Undertekster"
+      },
+      "de": {
+        "value": "Untertitel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Υπότιτλοι",
+        "article": "οι",
+        "romanization": "Ypotitloi"
+      },
+      "en": {
+        "value": "Subtitles"
+      },
+      "es": {
+        "value": "Subtítulos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "زیرنویس",
+        "romanization": "zirnevis"
+      },
+      "fi": {
+        "value": "Tekstitys"
+      },
+      "fil": {
+        "value": "Subtitle"
+      },
+      "fr": {
+        "value": "Sous-titres",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Fotheidil"
+      },
+      "ha": {
+        "value": "Rubutun ƙasa"
+      },
+      "he": {
+        "value": "כתוביות",
+        "romanization": "ketuviyot"
+      },
+      "hi": {
+        "value": "उपशीर्षक",
+        "romanization": "upshīrshak"
+      },
+      "hu": {
+        "value": "Feliratok"
+      },
+      "hr": {
+        "value": "Titlovi"
+      },
+      "id": {
+        "value": "Subtitle"
+      },
+      "is": {
+        "value": "Texti"
+      },
+      "it": {
+        "value": "Sottotitoli",
+        "article": "i"
+      },
+      "ja": {
+        "value": "字幕",
+        "hiragana": "じまく",
+        "katakana": "ジマク",
+        "kanji": "字幕",
+        "romanization": "jimaku"
+      },
+      "ko": {
+        "value": "자막",
+        "romanization": "jamak"
+      },
+      "lt": {
+        "value": "Subtitrai"
+      },
+      "lv": {
+        "value": "Subtitri"
+      },
+      "mn": {
+        "value": "Хадмал орчуулга",
+        "romanization": "Khadmal orchuulga"
+      },
+      "ms": {
+        "value": "Sarikata"
+      },
+      "nb": {
+        "value": "Undertekster"
+      },
+      "nl": {
+        "value": "Ondertiteling",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Napisy"
+      },
+      "pt-BR": {
+        "value": "Legendas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Legendas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Subtitrări"
+      },
+      "ru": {
+        "value": "Субтитры",
+        "romanization": "Subtitry"
+      },
+      "sk": {
+        "value": "Titulky"
+      },
+      "sl": {
+        "value": "Podnapisi"
+      },
+      "sq": {
+        "value": "Titra"
+      },
+      "sv": {
+        "value": "Textning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Manukuu"
+      },
+      "th": {
+        "value": "คำบรรยาย",
+        "romanization": "kham banyai"
+      },
+      "tr": {
+        "value": "Altyazı"
+      },
+      "uk": {
+        "value": "Субтитри",
+        "romanization": "Subtytry"
+      },
+      "ur": {
+        "value": "سب ٹائٹلز",
+        "romanization": "sab ṭāiṭalz"
+      },
+      "uz": {
+        "value": "Subtitrlar"
+      },
+      "vi": {
+        "value": "Phụ đề"
+      },
+      "zh": {
+        "value": "字幕",
+        "romanization": "zìmù"
+      }
+    },
+    "dubbing": {
+      "ar": {
+        "value": "دوبلاج",
+        "romanization": "dublaj"
+      },
+      "az": {
+        "value": "Dublyaj"
+      },
+      "be": {
+        "value": "Дубляж"
+      },
+      "bg": {
+        "value": "Дублаж",
+        "romanization": "Dublazh"
+      },
+      "bn": {
+        "value": "ডাবিং",
+        "romanization": "ḍabing"
+      },
+      "ca": {
+        "value": "Doblatge",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Dabing"
+      },
+      "da": {
+        "value": "Dubbing"
+      },
+      "de": {
+        "value": "Synchronisation",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μεταγλώττιση",
+        "article": "η",
+        "romanization": "Metaglottisi"
+      },
+      "en": {
+        "value": "Dubbing"
+      },
+      "es": {
+        "value": "Doblaje",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دوبله",
+        "romanization": "duble"
+      },
+      "fi": {
+        "value": "Dubbaus"
+      },
+      "fil": {
+        "value": "Dubbing"
+      },
+      "fr": {
+        "value": "Doublage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Dubáil"
+      },
+      "ha": {
+        "value": "Sauya murya"
+      },
+      "he": {
+        "value": "דיבוב",
+        "romanization": "dibuv"
+      },
+      "hi": {
+        "value": "डबिंग",
+        "romanization": "ḍabing"
+      },
+      "hu": {
+        "value": "Szinkron"
+      },
+      "hr": {
+        "value": "Sinkronizacija"
+      },
+      "id": {
+        "value": "Sulih suara"
+      },
+      "is": {
+        "value": "Talsetning"
+      },
+      "it": {
+        "value": "Doppiaggio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "吹き替え",
+        "hiragana": "ふきかえ",
+        "katakana": "フキカエ",
+        "kanji": "吹き替え",
+        "romanization": "fukikae"
+      },
+      "ko": {
+        "value": "더빙",
+        "romanization": "deobing"
+      },
+      "lt": {
+        "value": "Dubliavimas"
+      },
+      "lv": {
+        "value": "Dublēšana"
+      },
+      "mn": {
+        "value": "Дубляж",
+        "romanization": "Dublyaj"
+      },
+      "ms": {
+        "value": "Alih suara"
+      },
+      "nb": {
+        "value": "Dubbing"
+      },
+      "nl": {
+        "value": "Nasynchronisatie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Dubbing"
+      },
+      "pt-BR": {
+        "value": "Dublagem",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Dobragem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Dublaj"
+      },
+      "ru": {
+        "value": "Дубляж",
+        "romanization": "Dublyazh"
+      },
+      "sk": {
+        "value": "Dabing"
+      },
+      "sl": {
+        "value": "Sinhronizacija"
+      },
+      "sq": {
+        "value": "Dublim"
+      },
+      "sv": {
+        "value": "Dubbning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Dubing"
+      },
+      "th": {
+        "value": "การพากย์",
+        "romanization": "kan phak"
+      },
+      "tr": {
+        "value": "Dublaj"
+      },
+      "uk": {
+        "value": "Дублювання",
+        "romanization": "Dublyuvannya"
+      },
+      "ur": {
+        "value": "ڈبنگ",
+        "romanization": "ḍabing"
+      },
+      "uz": {
+        "value": "Dublyaj"
+      },
+      "vi": {
+        "value": "Lồng tiếng"
+      },
+      "zh": {
+        "value": "配音",
+        "romanization": "pèiyīn"
+      }
+    },
+    "trailer": {
+      "ar": {
+        "value": "إعلان تشويقي",
+        "romanization": "i'lan tashwiqi"
+      },
+      "az": {
+        "value": "Treyler"
+      },
+      "be": {
+        "value": "Трэйлер"
+      },
+      "bg": {
+        "value": "Трейлър",
+        "romanization": "Treylar"
+      },
+      "bn": {
+        "value": "ট্রেইলার",
+        "romanization": "ṭreilar"
+      },
+      "ca": {
+        "value": "Tràiler",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Trailer"
+      },
+      "da": {
+        "value": "Trailer",
+        "article": "en"
+      },
+      "de": {
+        "value": "Trailer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τρέιλερ",
+        "article": "το",
+        "romanization": "Treiler"
+      },
+      "en": {
+        "value": "Trailer"
+      },
+      "es": {
+        "value": "Tráiler",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تریلر",
+        "romanization": "teriler"
+      },
+      "fi": {
+        "value": "Traileri"
+      },
+      "fil": {
+        "value": "Trailer"
+      },
+      "fr": {
+        "value": "Bande-annonce",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Tréiléar"
+      },
+      "ha": {
+        "value": "Gwajin fim"
+      },
+      "he": {
+        "value": "טריילר",
+        "romanization": "treyler"
+      },
+      "hi": {
+        "value": "ट्रेलर",
+        "romanization": "ṭrelar"
+      },
+      "hu": {
+        "value": "Előzetes"
+      },
+      "hr": {
+        "value": "Trailer"
+      },
+      "id": {
+        "value": "Trailer"
+      },
+      "is": {
+        "value": "Stikla"
+      },
+      "it": {
+        "value": "Trailer",
+        "article": "il"
+      },
+      "ja": {
+        "value": "予告編",
+        "hiragana": "よこくへん",
+        "katakana": "ヨコクヘン",
+        "kanji": "予告編",
+        "romanization": "yokokuhen"
+      },
+      "ko": {
+        "value": "예고편",
+        "romanization": "yegopyeon"
+      },
+      "lt": {
+        "value": "Anonsas"
+      },
+      "lv": {
+        "value": "Treileris"
+      },
+      "mn": {
+        "value": "Трэйлэр",
+        "romanization": "Treyler"
+      },
+      "ms": {
+        "value": "Treler"
+      },
+      "nb": {
+        "value": "Trailer",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Trailer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zwiastun"
+      },
+      "pt-BR": {
+        "value": "Trailer",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Trailer",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Trailer"
+      },
+      "ru": {
+        "value": "Трейлер",
+        "romanization": "Treyler"
+      },
+      "sk": {
+        "value": "Upútavka"
+      },
+      "sl": {
+        "value": "Napovednik"
+      },
+      "sq": {
+        "value": "Trailer"
+      },
+      "sv": {
+        "value": "Trailer",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Trela"
+      },
+      "th": {
+        "value": "ตัวอย่างภาพยนตร์",
+        "romanization": "tuayang phapphayon"
+      },
+      "tr": {
+        "value": "Fragman"
+      },
+      "uk": {
+        "value": "Трейлер",
+        "romanization": "Treyler"
+      },
+      "ur": {
+        "value": "ٹریلر",
+        "romanization": "ṭrelar"
+      },
+      "uz": {
+        "value": "Treyler"
+      },
+      "vi": {
+        "value": "Đoạn giới thiệu"
+      },
+      "zh": {
+        "value": "预告片",
+        "romanization": "yùgàopiàn"
+      }
+    },
+    "soundtrack": {
+      "ar": {
+        "value": "موسيقى تصويرية",
+        "romanization": "musiqa taswiriyya"
+      },
+      "az": {
+        "value": "Saundtrek"
+      },
+      "be": {
+        "value": "Саўндтрэк"
+      },
+      "bg": {
+        "value": "Саундтрак",
+        "romanization": "Saundtrak"
+      },
+      "bn": {
+        "value": "সাউন্ডট্র্যাক",
+        "romanization": "saunḍṭrak"
+      },
+      "ca": {
+        "value": "Banda sonora",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Soundtrack"
+      },
+      "da": {
+        "value": "Soundtrack",
+        "article": "et"
+      },
+      "de": {
+        "value": "Soundtrack",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σάουντρακ",
+        "article": "το",
+        "romanization": "Saoundrak"
+      },
+      "en": {
+        "value": "Soundtrack"
+      },
+      "es": {
+        "value": "Banda sonora",
+        "article": "la"
+      },
+      "fa": {
+        "value": "موسیقی متن",
+        "romanization": "musighi-ye matn"
+      },
+      "fi": {
+        "value": "Elokuvamusiikki"
+      },
+      "fil": {
+        "value": "Soundtrack"
+      },
+      "fr": {
+        "value": "Bande originale",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Fuaimrian"
+      },
+      "ha": {
+        "value": "Kiɗan fim"
+      },
+      "he": {
+        "value": "פסקול",
+        "romanization": "paskol"
+      },
+      "hi": {
+        "value": "साउंडट्रैक",
+        "romanization": "sāunḍṭraik"
+      },
+      "hu": {
+        "value": "Filmzene"
+      },
+      "hr": {
+        "value": "Filmska glazba"
+      },
+      "id": {
+        "value": "Soundtrack"
+      },
+      "is": {
+        "value": "Kvikmyndatónlist"
+      },
+      "it": {
+        "value": "Colonna sonora",
+        "article": "la"
+      },
+      "ja": {
+        "value": "サウンドトラック",
+        "hiragana": "さうんどとらっく",
+        "katakana": "サウンドトラック",
+        "romanization": "saundotorakku"
+      },
+      "ko": {
+        "value": "사운드트랙",
+        "romanization": "saundeuteuraek"
+      },
+      "lt": {
+        "value": "Garso takelis"
+      },
+      "lv": {
+        "value": "Skaņu celiņš"
+      },
+      "mn": {
+        "value": "Киноны хөгжим",
+        "romanization": "Kinony khögjim"
+      },
+      "ms": {
+        "value": "Runut bunyi"
+      },
+      "nb": {
+        "value": "Soundtrack",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Soundtrack",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ścieżka dźwiękowa"
+      },
+      "pt-BR": {
+        "value": "Trilha sonora",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Banda sonora",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Coloană sonoră"
+      },
+      "ru": {
+        "value": "Саундтрек",
+        "romanization": "Saundtrek"
+      },
+      "sk": {
+        "value": "Filmová hudba"
+      },
+      "sl": {
+        "value": "Filmska glasba"
+      },
+      "sq": {
+        "value": "Kolonë zanore"
+      },
+      "sv": {
+        "value": "Soundtrack",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Muziki wa filamu"
+      },
+      "th": {
+        "value": "เพลงประกอบ",
+        "romanization": "phleng prakop"
+      },
+      "tr": {
+        "value": "Film müziği"
+      },
+      "uk": {
+        "value": "Саундтрек",
+        "romanization": "Saundtrek"
+      },
+      "ur": {
+        "value": "ساؤنڈ ٹریک",
+        "romanization": "sāunḍ ṭraik"
+      },
+      "uz": {
+        "value": "Saundtrek"
+      },
+      "vi": {
+        "value": "Nhạc nền"
+      },
+      "zh": {
+        "value": "原声带",
+        "romanization": "yuánshēngdài"
+      }
+    },
+    "screenplay": {
+      "ar": {
+        "value": "سيناريو",
+        "romanization": "sinaryu"
+      },
+      "az": {
+        "value": "Ssenari"
+      },
+      "be": {
+        "value": "Сцэнарый"
+      },
+      "bg": {
+        "value": "Сценарий",
+        "romanization": "Stsenariy"
+      },
+      "bn": {
+        "value": "চিত্রনাট্য",
+        "romanization": "chitronaṭṭo"
+      },
+      "ca": {
+        "value": "Guió",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Scénář"
+      },
+      "da": {
+        "value": "Manuskript",
+        "article": "et"
+      },
+      "de": {
+        "value": "Drehbuch",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σενάριο",
+        "article": "το",
+        "romanization": "Senario"
+      },
+      "en": {
+        "value": "Screenplay"
+      },
+      "es": {
+        "value": "Guion",
+        "article": "el"
+      },
+      "fa": {
+        "value": "فیلمنامه",
+        "romanization": "filmname"
+      },
+      "fi": {
+        "value": "Käsikirjoitus"
+      },
+      "fil": {
+        "value": "Iskrip"
+      },
+      "fr": {
+        "value": "Scénario",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Script scannáin"
+      },
+      "ha": {
+        "value": "Rubutun allo"
+      },
+      "he": {
+        "value": "תסריט",
+        "romanization": "tasrit"
+      },
+      "hi": {
+        "value": "पटकथा",
+        "romanization": "paṭkathā"
+      },
+      "hu": {
+        "value": "Forgatókönyv"
+      },
+      "hr": {
+        "value": "Scenarij"
+      },
+      "id": {
+        "value": "Skenario"
+      },
+      "is": {
+        "value": "Handrit"
+      },
+      "it": {
+        "value": "Sceneggiatura",
+        "article": "la"
+      },
+      "ja": {
+        "value": "脚本",
+        "hiragana": "きゃくほん",
+        "katakana": "キャクホン",
+        "kanji": "脚本",
+        "romanization": "kyakuhon"
+      },
+      "ko": {
+        "value": "각본",
+        "romanization": "gakbon"
+      },
+      "lt": {
+        "value": "Scenarijus"
+      },
+      "lv": {
+        "value": "Scenārijs"
+      },
+      "mn": {
+        "value": "Кино зохиол",
+        "romanization": "Kino zokhiol"
+      },
+      "ms": {
+        "value": "Lakon layar"
+      },
+      "nb": {
+        "value": "Manus",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Scenario",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Scenariusz"
+      },
+      "pt-BR": {
+        "value": "Roteiro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Argumento",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Scenariu"
+      },
+      "ru": {
+        "value": "Сценарий",
+        "romanization": "Stsenariy"
+      },
+      "sk": {
+        "value": "Scenár"
+      },
+      "sl": {
+        "value": "Scenarij"
+      },
+      "sq": {
+        "value": "Skenar"
+      },
+      "sv": {
+        "value": "Manus",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Skripti"
+      },
+      "th": {
+        "value": "บทภาพยนตร์",
+        "romanization": "bot phaphayon"
+      },
+      "tr": {
+        "value": "Senaryo"
+      },
+      "uk": {
+        "value": "Сценарій",
+        "romanization": "Stsenariy"
+      },
+      "ur": {
+        "value": "اسکرین پلے",
+        "romanization": "iskrīn ple"
+      },
+      "uz": {
+        "value": "Ssenariy"
+      },
+      "vi": {
+        "value": "Kịch bản"
+      },
+      "zh": {
+        "value": "剧本",
+        "romanization": "jùběn"
+      }
+    },
+    "special_effects": {
+      "ar": {
+        "value": "مؤثرات خاصة",
+        "romanization": "mu'aththirat khassa"
+      },
+      "az": {
+        "value": "Xüsusi effektlər"
+      },
+      "be": {
+        "value": "Спецэфекты"
+      },
+      "bg": {
+        "value": "Специални ефекти",
+        "romanization": "Spetsialni efekti"
+      },
+      "bn": {
+        "value": "স্পেশাল ইফেক্টস",
+        "romanization": "speshal iphekṭs"
+      },
+      "ca": {
+        "value": "Efectes especials",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Speciální efekty"
+      },
+      "da": {
+        "value": "Specialeffekter"
+      },
+      "de": {
+        "value": "Spezialeffekte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ειδικά εφέ",
+        "article": "τα",
+        "romanization": "Eidika efe"
+      },
+      "en": {
+        "value": "Special effects"
+      },
+      "es": {
+        "value": "Efectos especiales",
+        "article": "los"
+      },
+      "fa": {
+        "value": "جلوه‌های ویژه",
+        "romanization": "jelve-ha-ye vizhe"
+      },
+      "fi": {
+        "value": "Erikoistehosteet"
+      },
+      "fil": {
+        "value": "Espesyal na epekto"
+      },
+      "fr": {
+        "value": "Effets spéciaux",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Éifeachtaí speisialta"
+      },
+      "ha": {
+        "value": "Tasirin musamman"
+      },
+      "he": {
+        "value": "אפקטים מיוחדים",
+        "romanization": "efektim meyukhadim"
+      },
+      "hi": {
+        "value": "विशेष प्रभाव",
+        "romanization": "vishesh prabhāv"
+      },
+      "hu": {
+        "value": "Speciális effektek"
+      },
+      "hr": {
+        "value": "Specijalni efekti"
+      },
+      "id": {
+        "value": "Efek khusus"
+      },
+      "is": {
+        "value": "Tæknibrellur"
+      },
+      "it": {
+        "value": "Effetti speciali",
+        "article": "gli"
+      },
+      "ja": {
+        "value": "特殊効果",
+        "hiragana": "とくしゅこうか",
+        "katakana": "トクシュコウカ",
+        "kanji": "特殊効果",
+        "romanization": "tokushukōka"
+      },
+      "ko": {
+        "value": "특수 효과",
+        "romanization": "teuksu hyogwa"
+      },
+      "lt": {
+        "value": "Specialieji efektai"
+      },
+      "lv": {
+        "value": "Speciālie efekti"
+      },
+      "mn": {
+        "value": "Тусгай эффектүүд",
+        "romanization": "Tusgay effektüüd"
+      },
+      "ms": {
+        "value": "Kesan khas"
+      },
+      "nb": {
+        "value": "Spesialeffekter"
+      },
+      "nl": {
+        "value": "Speciale effecten",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Efekty specjalne"
+      },
+      "pt-BR": {
+        "value": "Efeitos especiais",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Efeitos especiais",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Efecte speciale"
+      },
+      "ru": {
+        "value": "Спецэффекты",
+        "romanization": "Spetseffekty"
+      },
+      "sk": {
+        "value": "Špeciálne efekty"
+      },
+      "sl": {
+        "value": "Posebni učinki"
+      },
+      "sq": {
+        "value": "Efekte speciale"
+      },
+      "sv": {
+        "value": "Specialeffekter"
+      },
+      "sw": {
+        "value": "Athari maalum"
+      },
+      "th": {
+        "value": "เอฟเฟกต์พิเศษ",
+        "romanization": "effek phiset"
+      },
+      "tr": {
+        "value": "Özel efektler"
+      },
+      "uk": {
+        "value": "Спецефекти",
+        "romanization": "Spetsefekty"
+      },
+      "ur": {
+        "value": "خصوصی اثرات",
+        "romanization": "khusūsī asarāt"
+      },
+      "uz": {
+        "value": "Maxsus effektlar"
+      },
+      "vi": {
+        "value": "Hiệu ứng đặc biệt"
+      },
+      "zh": {
+        "value": "特效",
+        "romanization": "tèxiào"
+      }
+    }
+  }
+}

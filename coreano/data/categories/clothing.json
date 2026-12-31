@@ -1,0 +1,1834 @@
+{
+  "default": {
+    "shirt": {
+      "with_image": true,
+      "ar": {
+        "value": "قميص",
+        "romanization": "qamis"
+      },
+      "az": {
+        "value": "Köynək"
+      },
+      "be": {
+        "value": "Кашуля"
+      },
+      "bg": {
+        "value": "Риза",
+        "romanization": "Riza"
+      },
+      "bn": {
+        "value": "শার্ট",
+        "romanization": "sharṭ"
+      },
+      "ca": {
+        "value": "Camisa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Košile"
+      },
+      "da": {
+        "value": "Skjorte",
+        "article": "en"
+      },
+      "de": {
+        "value": "Hemd",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πουκάμισο",
+        "article": "το",
+        "romanization": "Poukamiso"
+      },
+      "en": {
+        "value": "Shirt"
+      },
+      "es": {
+        "value": "Camisa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پیراهن",
+        "romanization": "pirahan"
+      },
+      "fi": {
+        "value": "Paita"
+      },
+      "fil": {
+        "value": "Polo"
+      },
+      "fr": {
+        "value": "Chemise",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Léine"
+      },
+      "ha": {
+        "value": "Riga"
+      },
+      "he": {
+        "value": "חולצה",
+        "romanization": "khultsa"
+      },
+      "hi": {
+        "value": "कमीज़",
+        "romanization": "kamīz"
+      },
+      "hu": {
+        "value": "Ing"
+      },
+      "hr": {
+        "value": "Košulja"
+      },
+      "id": {
+        "value": "Kemeja"
+      },
+      "is": {
+        "value": "Skyrta"
+      },
+      "it": {
+        "value": "Camicia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "シャツ",
+        "hiragana": "しゃつ",
+        "katakana": "シャツ",
+        "romanization": "shatsu"
+      },
+      "ko": {
+        "value": "셔츠",
+        "romanization": "syeocheu"
+      },
+      "lt": {
+        "value": "Marškiniai"
+      },
+      "lv": {
+        "value": "Krekls"
+      },
+      "mn": {
+        "value": "Цамц",
+        "romanization": "Tsamts"
+      },
+      "ms": {
+        "value": "Kemeja"
+      },
+      "nb": {
+        "value": "Skjorte",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Overhemd",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Koszula"
+      },
+      "pt-BR": {
+        "value": "Camisa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Camisa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cămașă"
+      },
+      "ru": {
+        "value": "Рубашка",
+        "romanization": "Rubashka"
+      },
+      "sk": {
+        "value": "Košeľa"
+      },
+      "sl": {
+        "value": "Srajca"
+      },
+      "sq": {
+        "value": "Këmishë"
+      },
+      "sv": {
+        "value": "Skjorta",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Shati"
+      },
+      "th": {
+        "value": "เสื้อเชิ้ต",
+        "romanization": "suea choet"
+      },
+      "tr": {
+        "value": "Gömlek"
+      },
+      "uk": {
+        "value": "Сорочка",
+        "romanization": "Sorochka"
+      },
+      "ur": {
+        "value": "قمیض",
+        "romanization": "qamīz"
+      },
+      "uz": {
+        "value": "Ko‘ylak",
+        "description": "Erkaklar ko‘ylagi"
+      },
+      "vi": {
+        "value": "Áo sơ mi"
+      },
+      "zh": {
+        "value": "衬衫",
+        "romanization": "chènshān"
+      }
+    },
+    "pants": {
+      "with_image": true,
+      "ar": {
+        "value": "بنطال",
+        "romanization": "bantal"
+      },
+      "az": {
+        "value": "Şalvar"
+      },
+      "be": {
+        "value": "Штаны"
+      },
+      "bg": {
+        "value": "Панталони",
+        "romanization": "Pantaloni"
+      },
+      "bn": {
+        "value": "প্যান্ট",
+        "romanization": "panṭ"
+      },
+      "ca": {
+        "value": "Pantalons",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Kalhoty"
+      },
+      "da": {
+        "value": "Bukser"
+      },
+      "de": {
+        "value": "Hose",
+        "article": "die"
+      },
+      "el": {
+        "value": "Παντελόνι",
+        "article": "το",
+        "romanization": "Pandeloni"
+      },
+      "en": {
+        "value": "Pants"
+      },
+      "es": {
+        "value": "Pantalones",
+        "article": "los"
+      },
+      "fa": {
+        "value": "شلوار",
+        "romanization": "shalvar"
+      },
+      "fi": {
+        "value": "Housut"
+      },
+      "fil": {
+        "value": "Pantalon"
+      },
+      "fr": {
+        "value": "Pantalon",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bríste"
+      },
+      "ha": {
+        "value": "Wando"
+      },
+      "he": {
+        "value": "מכנסיים",
+        "romanization": "mikhnasayim"
+      },
+      "hi": {
+        "value": "पैंट",
+        "romanization": "painṭ"
+      },
+      "hu": {
+        "value": "Nadrág"
+      },
+      "hr": {
+        "value": "Hlače"
+      },
+      "id": {
+        "value": "Celana"
+      },
+      "is": {
+        "value": "Buxur"
+      },
+      "it": {
+        "value": "Pantaloni",
+        "article": "i"
+      },
+      "ja": {
+        "value": "ズボン",
+        "hiragana": "ずぼん",
+        "katakana": "ズボン",
+        "romanization": "zubon"
+      },
+      "ko": {
+        "value": "바지",
+        "romanization": "baji"
+      },
+      "lt": {
+        "value": "Kelnės"
+      },
+      "lv": {
+        "value": "Bikses"
+      },
+      "mn": {
+        "value": "Өмд",
+        "romanization": "Ömd"
+      },
+      "ms": {
+        "value": "Seluar"
+      },
+      "nb": {
+        "value": "Bukser"
+      },
+      "nl": {
+        "value": "Broek",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Spodnie"
+      },
+      "pt-BR": {
+        "value": "Calça",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Calças",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Pantaloni"
+      },
+      "ru": {
+        "value": "Брюки",
+        "romanization": "Bryuki"
+      },
+      "sk": {
+        "value": "Nohavice"
+      },
+      "sl": {
+        "value": "Hlače"
+      },
+      "sq": {
+        "value": "Pantallona"
+      },
+      "sv": {
+        "value": "Byxor"
+      },
+      "sw": {
+        "value": "Suruali"
+      },
+      "th": {
+        "value": "กางเกง",
+        "romanization": "kangkeng"
+      },
+      "tr": {
+        "value": "Pantolon"
+      },
+      "uk": {
+        "value": "Штани",
+        "romanization": "Shtany"
+      },
+      "ur": {
+        "value": "پتلون",
+        "romanization": "patlūn"
+      },
+      "uz": {
+        "value": "Shim"
+      },
+      "vi": {
+        "value": "Quần"
+      },
+      "zh": {
+        "value": "裤子",
+        "romanization": "kùzi"
+      }
+    },
+    "dress": {
+      "with_image": true,
+      "ar": {
+        "value": "فستان",
+        "romanization": "fustan"
+      },
+      "az": {
+        "value": "Don"
+      },
+      "be": {
+        "value": "Сукенка"
+      },
+      "bg": {
+        "value": "Рокля",
+        "romanization": "Roklya"
+      },
+      "bn": {
+        "value": "ড্রেস",
+        "romanization": "ḍres"
+      },
+      "ca": {
+        "value": "Vestit",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Šaty"
+      },
+      "da": {
+        "value": "Kjole",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kleid",
+        "article": "das"
+      },
+      "el": {
+        "value": "Φόρεμα",
+        "article": "το",
+        "romanization": "Forema"
+      },
+      "en": {
+        "value": "Dress"
+      },
+      "es": {
+        "value": "Vestido",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پیراهن زنانه",
+        "romanization": "pirahan-e zananeh"
+      },
+      "fi": {
+        "value": "Mekko"
+      },
+      "fil": {
+        "value": "Bestida"
+      },
+      "fr": {
+        "value": "Robe",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Gúna"
+      },
+      "ha": {
+        "value": "Riga ta mata"
+      },
+      "he": {
+        "value": "שמלה",
+        "romanization": "simla"
+      },
+      "hi": {
+        "value": "ड्रेस",
+        "romanization": "ḍres"
+      },
+      "hu": {
+        "value": "Ruha"
+      },
+      "hr": {
+        "value": "Haljina"
+      },
+      "id": {
+        "value": "Gaun"
+      },
+      "is": {
+        "value": "Kjóll"
+      },
+      "it": {
+        "value": "Vestito",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ワンピース",
+        "hiragana": "わんぴーす",
+        "katakana": "ワンピース",
+        "romanization": "wanpīsu"
+      },
+      "ko": {
+        "value": "원피스",
+        "romanization": "wonpiseu"
+      },
+      "lt": {
+        "value": "Suknelė"
+      },
+      "lv": {
+        "value": "Kleita"
+      },
+      "mn": {
+        "value": "Даашинз",
+        "romanization": "Daashinz"
+      },
+      "ms": {
+        "value": "Gaun"
+      },
+      "nb": {
+        "value": "Kjole",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Jurk",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sukienka"
+      },
+      "pt-BR": {
+        "value": "Vestido",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Vestido",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Rochie"
+      },
+      "ru": {
+        "value": "Платье",
+        "romanization": "Platye"
+      },
+      "sk": {
+        "value": "Šaty"
+      },
+      "sl": {
+        "value": "Obleka",
+        "description": "ženska obleka"
+      },
+      "sq": {
+        "value": "Fustan"
+      },
+      "sv": {
+        "value": "Klänning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Gauni"
+      },
+      "th": {
+        "value": "ชุดเดรส",
+        "romanization": "chut deret"
+      },
+      "tr": {
+        "value": "Elbise"
+      },
+      "uk": {
+        "value": "Сукня",
+        "romanization": "Suknya"
+      },
+      "ur": {
+        "value": "لباس",
+        "romanization": "libās"
+      },
+      "uz": {
+        "value": "Ko‘ylak",
+        "description": "Ayollar ko‘ylagi"
+      },
+      "vi": {
+        "value": "Váy liền"
+      },
+      "zh": {
+        "value": "连衣裙",
+        "romanization": "liányīqún"
+      },
+      "not_applicable_to": [
+        "uz"
+      ]
+    },
+    "skirt": {
+      "with_image": true,
+      "ar": {
+        "value": "تنورة",
+        "romanization": "tannura"
+      },
+      "az": {
+        "value": "Ətək"
+      },
+      "be": {
+        "value": "Спадніца"
+      },
+      "bg": {
+        "value": "Пола",
+        "romanization": "Pola"
+      },
+      "bn": {
+        "value": "স্কার্ট",
+        "romanization": "skarṭ"
+      },
+      "ca": {
+        "value": "Faldilla",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Sukně"
+      },
+      "da": {
+        "value": "Nederdel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Rock",
+        "article": "der"
+      },
+      "el": {
+        "value": "Φούστα",
+        "article": "η",
+        "romanization": "Fousta"
+      },
+      "en": {
+        "value": "Skirt"
+      },
+      "es": {
+        "value": "Falda",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دامن",
+        "romanization": "daman"
+      },
+      "fi": {
+        "value": "Hame"
+      },
+      "fil": {
+        "value": "Palda"
+      },
+      "fr": {
+        "value": "Jupe",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Sciorta"
+      },
+      "ha": {
+        "value": "Siket"
+      },
+      "he": {
+        "value": "חצאית",
+        "romanization": "khatsait"
+      },
+      "hi": {
+        "value": "स्कर्ट",
+        "romanization": "skarṭ"
+      },
+      "hu": {
+        "value": "Szoknya"
+      },
+      "hr": {
+        "value": "Suknja"
+      },
+      "id": {
+        "value": "Rok"
+      },
+      "is": {
+        "value": "Pils"
+      },
+      "it": {
+        "value": "Gonna",
+        "article": "la"
+      },
+      "ja": {
+        "value": "スカート",
+        "hiragana": "すかーと",
+        "katakana": "スカート",
+        "romanization": "sukāto"
+      },
+      "ko": {
+        "value": "치마",
+        "romanization": "chima"
+      },
+      "lt": {
+        "value": "Sijonas"
+      },
+      "lv": {
+        "value": "Svārki"
+      },
+      "mn": {
+        "value": "Банзал",
+        "romanization": "Banzal"
+      },
+      "ms": {
+        "value": "Skirt"
+      },
+      "nb": {
+        "value": "Skjørt",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Rok",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Spódnica"
+      },
+      "pt-BR": {
+        "value": "Saia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Saia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Fustă"
+      },
+      "ru": {
+        "value": "Юбка",
+        "romanization": "Yubka"
+      },
+      "sk": {
+        "value": "Sukňa"
+      },
+      "sl": {
+        "value": "Krilo"
+      },
+      "sq": {
+        "value": "Fund"
+      },
+      "sv": {
+        "value": "Kjol",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sketi"
+      },
+      "th": {
+        "value": "กระโปรง",
+        "romanization": "kraprong"
+      },
+      "tr": {
+        "value": "Etek"
+      },
+      "uk": {
+        "value": "Спідниця",
+        "romanization": "Spidnytsya"
+      },
+      "ur": {
+        "value": "سکرٹ",
+        "romanization": "skarṭ"
+      },
+      "uz": {
+        "value": "Yubka"
+      },
+      "vi": {
+        "value": "Chân váy"
+      },
+      "zh": {
+        "value": "裙子",
+        "romanization": "qúnzi"
+      }
+    },
+    "shorts": {
+      "with_image": true,
+      "ar": {
+        "value": "سروال قصير",
+        "romanization": "sirwal qasir"
+      },
+      "az": {
+        "value": "Şort"
+      },
+      "be": {
+        "value": "Шорты"
+      },
+      "bg": {
+        "value": "Шорти",
+        "romanization": "Shorti"
+      },
+      "bn": {
+        "value": "শর্টস",
+        "romanization": "shorṭs"
+      },
+      "ca": {
+        "value": "Pantalons curts",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Šortky"
+      },
+      "da": {
+        "value": "Shorts"
+      },
+      "de": {
+        "value": "Kurze Hose",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σορτς",
+        "article": "το",
+        "romanization": "Sorts"
+      },
+      "en": {
+        "value": "Shorts"
+      },
+      "es": {
+        "value": "Pantalones cortos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "شلوارک",
+        "romanization": "shalvarak"
+      },
+      "fi": {
+        "value": "Shortsit"
+      },
+      "fil": {
+        "value": "Shorts"
+      },
+      "fr": {
+        "value": "Short",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bríste gearr"
+      },
+      "ha": {
+        "value": "Wando gajere"
+      },
+      "he": {
+        "value": "מכנסיים קצרים",
+        "romanization": "mikhnasayim ktsarim"
+      },
+      "hi": {
+        "value": "शॉर्ट्स",
+        "romanization": "shorṭs"
+      },
+      "hu": {
+        "value": "Rövidnadrág"
+      },
+      "hr": {
+        "value": "Kratke hlače"
+      },
+      "id": {
+        "value": "Celana pendek"
+      },
+      "is": {
+        "value": "Stuttbuxur"
+      },
+      "it": {
+        "value": "Pantaloncini",
+        "article": "i"
+      },
+      "ja": {
+        "value": "短パン",
+        "hiragana": "たんぱん",
+        "katakana": "タンパン",
+        "kanji": "短パン",
+        "romanization": "tanpan"
+      },
+      "ko": {
+        "value": "반바지",
+        "romanization": "banbaji"
+      },
+      "lt": {
+        "value": "Šortai"
+      },
+      "lv": {
+        "value": "Šorti"
+      },
+      "mn": {
+        "value": "Богино өмд",
+        "romanization": "Bogino ömd"
+      },
+      "ms": {
+        "value": "Seluar pendek"
+      },
+      "nb": {
+        "value": "Shorts"
+      },
+      "nl": {
+        "value": "Korte broek",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Spodenki"
+      },
+      "pt-BR": {
+        "value": "Calção",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Calções",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Pantaloni scurți"
+      },
+      "ru": {
+        "value": "Шорты",
+        "romanization": "Shorty"
+      },
+      "sk": {
+        "value": "Šortky"
+      },
+      "sl": {
+        "value": "Kratke hlače"
+      },
+      "sq": {
+        "value": "Pantallona të shkurtra"
+      },
+      "sv": {
+        "value": "Kortbyxor"
+      },
+      "sw": {
+        "value": "Shorti"
+      },
+      "th": {
+        "value": "กางเกงขาสั้น",
+        "romanization": "kangkeng kha san"
+      },
+      "tr": {
+        "value": "Şort"
+      },
+      "uk": {
+        "value": "Шорти",
+        "romanization": "Shorty"
+      },
+      "ur": {
+        "value": "شارٹس",
+        "romanization": "shārṭs"
+      },
+      "uz": {
+        "value": "Shortik"
+      },
+      "vi": {
+        "value": "Quần đùi"
+      },
+      "zh": {
+        "value": "短裤",
+        "romanization": "duǎnkù"
+      }
+    },
+    "jacket": {
+      "with_image": true,
+      "ar": {
+        "value": "سترة",
+        "romanization": "sutra"
+      },
+      "az": {
+        "value": "Gödəkçə"
+      },
+      "be": {
+        "value": "Куртка"
+      },
+      "bg": {
+        "value": "Яке",
+        "romanization": "Yake"
+      },
+      "bn": {
+        "value": "জ্যাকেট",
+        "romanization": "jakeṭ"
+      },
+      "ca": {
+        "value": "Jaqueta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Bunda"
+      },
+      "da": {
+        "value": "Jakke",
+        "article": "en"
+      },
+      "de": {
+        "value": "Jacke",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μπουφάν",
+        "article": "το",
+        "romanization": "Boufan"
+      },
+      "en": {
+        "value": "Jacket"
+      },
+      "es": {
+        "value": "Chaqueta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کاپشن",
+        "romanization": "kapshen"
+      },
+      "fi": {
+        "value": "Takki",
+        "description": "kevyempi vaate, jota käytetään kaikkina vuodenaikoina"
+      },
+      "fil": {
+        "value": "Dyaket"
+      },
+      "fr": {
+        "value": "Veste",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Seaicéad"
+      },
+      "ha": {
+        "value": "Jaket"
+      },
+      "he": {
+        "value": "ז׳קט",
+        "romanization": "zhaket"
+      },
+      "hi": {
+        "value": "जैकेट",
+        "romanization": "jaikeṭ"
+      },
+      "hu": {
+        "value": "Dzseki"
+      },
+      "hr": {
+        "value": "Jakna"
+      },
+      "id": {
+        "value": "Jaket"
+      },
+      "is": {
+        "value": "Jakki"
+      },
+      "it": {
+        "value": "Giacca",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ジャケット",
+        "hiragana": "じゃけっと",
+        "katakana": "ジャケット",
+        "romanization": "jaketto"
+      },
+      "ko": {
+        "value": "재킷",
+        "romanization": "jaekit"
+      },
+      "lt": {
+        "value": "Striukė"
+      },
+      "lv": {
+        "value": "Jaka"
+      },
+      "mn": {
+        "value": "Хүрэм",
+        "romanization": "Khürem"
+      },
+      "ms": {
+        "value": "Jaket"
+      },
+      "nb": {
+        "value": "Jakke",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Jack",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kurtka"
+      },
+      "pt-BR": {
+        "value": "Jaqueta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Blusão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Geacă"
+      },
+      "ru": {
+        "value": "Куртка",
+        "romanization": "Kurtka"
+      },
+      "sk": {
+        "value": "Bunda"
+      },
+      "sl": {
+        "value": "Jakna"
+      },
+      "sq": {
+        "value": "Xhaketë"
+      },
+      "sv": {
+        "value": "Jacka",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jaketi"
+      },
+      "th": {
+        "value": "แจ็กเก็ต",
+        "romanization": "chaekket"
+      },
+      "tr": {
+        "value": "Ceket"
+      },
+      "uk": {
+        "value": "Куртка",
+        "romanization": "Kurtka"
+      },
+      "ur": {
+        "value": "جیکٹ",
+        "romanization": "jaikeṭ"
+      },
+      "uz": {
+        "value": "Kurtka"
+      },
+      "vi": {
+        "value": "Áo khoác"
+      },
+      "zh": {
+        "value": "夹克",
+        "romanization": "jiákè"
+      },
+      "not_applicable_to": [
+        "fi"
+      ]
+    },
+    "coat": {
+      "with_image": true,
+      "ar": {
+        "value": "معطف",
+        "romanization": "mi'taf"
+      },
+      "az": {
+        "value": "Palto"
+      },
+      "be": {
+        "value": "Паліто"
+      },
+      "bg": {
+        "value": "Палто",
+        "romanization": "Palto"
+      },
+      "bn": {
+        "value": "কোট",
+        "romanization": "koṭ"
+      },
+      "ca": {
+        "value": "Abric",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Kabát"
+      },
+      "da": {
+        "value": "Frakke",
+        "article": "en"
+      },
+      "de": {
+        "value": "Mantel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Παλτό",
+        "article": "το",
+        "romanization": "Palto"
+      },
+      "en": {
+        "value": "Coat"
+      },
+      "es": {
+        "value": "Abrigo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پالتو",
+        "romanization": "palto"
+      },
+      "fi": {
+        "value": "Takki",
+        "description": "raskaampi vaate, jota käytetään kylmimpinä vuodenaikoina"
+      },
+      "fil": {
+        "value": "Coat"
+      },
+      "fr": {
+        "value": "Manteau",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cóta"
+      },
+      "ha": {
+        "value": "Riga mai kauri"
+      },
+      "he": {
+        "value": "מעיל",
+        "romanization": "me'il"
+      },
+      "hi": {
+        "value": "कोट",
+        "romanization": "koṭ"
+      },
+      "hu": {
+        "value": "Kabát"
+      },
+      "hr": {
+        "value": "Kaput"
+      },
+      "id": {
+        "value": "Mantel"
+      },
+      "is": {
+        "value": "Frakki"
+      },
+      "it": {
+        "value": "Cappotto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "コート",
+        "hiragana": "こーと",
+        "katakana": "コート",
+        "romanization": "kōto"
+      },
+      "ko": {
+        "value": "코트",
+        "romanization": "koteu"
+      },
+      "lt": {
+        "value": "Paltas"
+      },
+      "lv": {
+        "value": "Mētelis"
+      },
+      "mn": {
+        "value": "Пальто",
+        "romanization": "Palito"
+      },
+      "ms": {
+        "value": "Kot"
+      },
+      "nb": {
+        "value": "Frakk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Jas",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Płaszcz"
+      },
+      "pt-BR": {
+        "value": "Casaco",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Casaco",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Palton"
+      },
+      "ru": {
+        "value": "Пальто",
+        "romanization": "Palto"
+      },
+      "sk": {
+        "value": "Kabát"
+      },
+      "sl": {
+        "value": "Plašč"
+      },
+      "sq": {
+        "value": "Pallto"
+      },
+      "sv": {
+        "value": "Rock",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Koti"
+      },
+      "th": {
+        "value": "เสื้อโค้ท",
+        "romanization": "suea khot"
+      },
+      "tr": {
+        "value": "Palto"
+      },
+      "uk": {
+        "value": "Пальто",
+        "romanization": "Palto"
+      },
+      "ur": {
+        "value": "کوٹ",
+        "romanization": "koṭ"
+      },
+      "uz": {
+        "value": "Palto"
+      },
+      "vi": {
+        "value": "Áo choàng"
+      },
+      "zh": {
+        "value": "外套",
+        "romanization": "wàitào"
+      }
+    },
+    "sweater": {
+      "with_image": true,
+      "ar": {
+        "value": "كنزة",
+        "romanization": "kanza"
+      },
+      "az": {
+        "value": "Sviter"
+      },
+      "be": {
+        "value": "Світар"
+      },
+      "bg": {
+        "value": "Пуловер",
+        "romanization": "Pulover"
+      },
+      "bn": {
+        "value": "সোয়েটার",
+        "romanization": "soyeṭar"
+      },
+      "ca": {
+        "value": "Jersei",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Svetr"
+      },
+      "da": {
+        "value": "Sweater",
+        "article": "en"
+      },
+      "de": {
+        "value": "Pullover",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πουλόβερ",
+        "article": "το",
+        "romanization": "Poulover"
+      },
+      "en": {
+        "value": "Sweater"
+      },
+      "es": {
+        "value": "Jersey",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پلیور",
+        "romanization": "poliver"
+      },
+      "fi": {
+        "value": "Villapaita"
+      },
+      "fil": {
+        "value": "Suwiter"
+      },
+      "fr": {
+        "value": "Pull",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Geansaí"
+      },
+      "ha": {
+        "value": "Sweta"
+      },
+      "he": {
+        "value": "סוודר",
+        "romanization": "sveder"
+      },
+      "hi": {
+        "value": "स्वेटर",
+        "romanization": "sveṭar"
+      },
+      "hu": {
+        "value": "Pulóver"
+      },
+      "hr": {
+        "value": "Pulover"
+      },
+      "id": {
+        "value": "Sweter"
+      },
+      "is": {
+        "value": "Peysa"
+      },
+      "it": {
+        "value": "Maglione",
+        "article": "il"
+      },
+      "ja": {
+        "value": "セーター",
+        "hiragana": "せーたー",
+        "katakana": "セーター",
+        "romanization": "sētā"
+      },
+      "ko": {
+        "value": "스웨터",
+        "romanization": "seuweteo"
+      },
+      "lt": {
+        "value": "Megztinis"
+      },
+      "lv": {
+        "value": "Džemperis"
+      },
+      "mn": {
+        "value": "Ноосон цамц",
+        "romanization": "Nooson tsamts"
+      },
+      "ms": {
+        "value": "Baju sejuk"
+      },
+      "nb": {
+        "value": "Genser",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Trui",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sweter"
+      },
+      "pt-BR": {
+        "value": "Suéter",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Camisola",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pulover"
+      },
+      "ru": {
+        "value": "Свитер",
+        "romanization": "Sviter"
+      },
+      "sk": {
+        "value": "Sveter"
+      },
+      "sl": {
+        "value": "Pulover"
+      },
+      "sq": {
+        "value": "Triko"
+      },
+      "sv": {
+        "value": "Tröja",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sweta"
+      },
+      "th": {
+        "value": "เสื้อสเวตเตอร์",
+        "romanization": "suea sawettoe"
+      },
+      "tr": {
+        "value": "Kazak"
+      },
+      "uk": {
+        "value": "Светр",
+        "romanization": "Svetr"
+      },
+      "ur": {
+        "value": "سویٹر",
+        "romanization": "sveṭar"
+      },
+      "uz": {
+        "value": "Sviter"
+      },
+      "vi": {
+        "value": "Áo len"
+      },
+      "zh": {
+        "value": "毛衣",
+        "romanization": "máoyī"
+      }
+    },
+    "blouse": {
+      "with_image": true,
+      "ar": {
+        "value": "بلوزة",
+        "romanization": "bluza"
+      },
+      "az": {
+        "value": "Bluza"
+      },
+      "be": {
+        "value": "Блуза"
+      },
+      "bg": {
+        "value": "Блуза",
+        "romanization": "Bluza"
+      },
+      "bn": {
+        "value": "ব্লাউজ",
+        "romanization": "blauj"
+      },
+      "ca": {
+        "value": "Brusa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Halenka"
+      },
+      "da": {
+        "value": "Bluse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bluse",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μπλούζα",
+        "article": "η",
+        "romanization": "Blouza"
+      },
+      "en": {
+        "value": "Blouse"
+      },
+      "es": {
+        "value": "Blusa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بلوز",
+        "romanization": "boluz"
+      },
+      "fi": {
+        "value": "Pusero"
+      },
+      "fil": {
+        "value": "Blusa"
+      },
+      "fr": {
+        "value": "Chemisier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Blús"
+      },
+      "ha": {
+        "value": "Bulus"
+      },
+      "he": {
+        "value": "בלוזה",
+        "romanization": "bluza"
+      },
+      "hi": {
+        "value": "ब्लाउज़",
+        "romanization": "blāuz"
+      },
+      "hu": {
+        "value": "Blúz"
+      },
+      "hr": {
+        "value": "Bluza"
+      },
+      "id": {
+        "value": "Blus"
+      },
+      "is": {
+        "value": "Blússa"
+      },
+      "it": {
+        "value": "Camicetta",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ブラウス",
+        "hiragana": "ぶらうす",
+        "katakana": "ブラウス",
+        "romanization": "burausu"
+      },
+      "ko": {
+        "value": "블라우스",
+        "romanization": "beullauseu"
+      },
+      "lt": {
+        "value": "Palaidinė"
+      },
+      "lv": {
+        "value": "Blūze"
+      },
+      "mn": {
+        "value": "Эмэгтэй цамц",
+        "romanization": "Emegtey tsamts"
+      },
+      "ms": {
+        "value": "Blaus"
+      },
+      "nb": {
+        "value": "Bluse",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Blouse",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Bluzka"
+      },
+      "pt-BR": {
+        "value": "Blusa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Blusa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bluză"
+      },
+      "ru": {
+        "value": "Блузка",
+        "romanization": "Bluzka"
+      },
+      "sk": {
+        "value": "Blúzka"
+      },
+      "sl": {
+        "value": "Bluza"
+      },
+      "sq": {
+        "value": "Bluzë"
+      },
+      "sv": {
+        "value": "Blus",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Blauzi"
+      },
+      "th": {
+        "value": "เสื้อเบลาส์",
+        "romanization": "suea blao"
+      },
+      "tr": {
+        "value": "Bluz"
+      },
+      "uk": {
+        "value": "Блузка",
+        "romanization": "Bluzka"
+      },
+      "ur": {
+        "value": "بلاؤز",
+        "romanization": "blāuz"
+      },
+      "uz": {
+        "value": "Bluzka"
+      },
+      "vi": {
+        "value": "Áo cánh"
+      },
+      "zh": {
+        "value": "女式衬衫",
+        "romanization": "nǚshì chènshān"
+      }
+    },
+    "suit": {
+      "with_image": true,
+      "ar": {
+        "value": "بدلة",
+        "romanization": "badla"
+      },
+      "az": {
+        "value": "Kostyum"
+      },
+      "be": {
+        "value": "Касцюм"
+      },
+      "bg": {
+        "value": "Костюм",
+        "romanization": "Kostyum"
+      },
+      "bn": {
+        "value": "স্যুট",
+        "romanization": "suṭ"
+      },
+      "ca": {
+        "value": "Complet",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Oblek"
+      },
+      "da": {
+        "value": "Jakkesæt",
+        "article": "et"
+      },
+      "de": {
+        "value": "Anzug",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κοστούμι",
+        "article": "το",
+        "romanization": "Kostoumi"
+      },
+      "en": {
+        "value": "Suit"
+      },
+      "es": {
+        "value": "Traje",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کت و شلوار",
+        "romanization": "kot-o-shalvar"
+      },
+      "fi": {
+        "value": "Puku"
+      },
+      "fil": {
+        "value": "Amerikana"
+      },
+      "fr": {
+        "value": "Costume",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Culaith"
+      },
+      "ha": {
+        "value": "Tufafin kwalliya"
+      },
+      "he": {
+        "value": "חליפה",
+        "romanization": "khalifa"
+      },
+      "hi": {
+        "value": "सूट",
+        "romanization": "sūṭ"
+      },
+      "hu": {
+        "value": "Öltöny"
+      },
+      "hr": {
+        "value": "Odijelo"
+      },
+      "id": {
+        "value": "Setelan"
+      },
+      "is": {
+        "value": "Jakkaföt"
+      },
+      "it": {
+        "value": "Completo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "スーツ",
+        "hiragana": "すーつ",
+        "katakana": "スーツ",
+        "romanization": "sūtsu"
+      },
+      "ko": {
+        "value": "양복",
+        "romanization": "yangbok"
+      },
+      "lt": {
+        "value": "Kostiumas"
+      },
+      "lv": {
+        "value": "Uzvalks"
+      },
+      "mn": {
+        "value": "Хослол",
+        "romanization": "Khoslol"
+      },
+      "ms": {
+        "value": "Sut"
+      },
+      "nb": {
+        "value": "Dress",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Pak",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Garnitur"
+      },
+      "pt-BR": {
+        "value": "Terno",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Fato",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Costum"
+      },
+      "ru": {
+        "value": "Костюм",
+        "romanization": "Kostyum"
+      },
+      "sk": {
+        "value": "Oblek"
+      },
+      "sl": {
+        "value": "Obleka",
+        "description": "moška obleka"
+      },
+      "sq": {
+        "value": "Kostum"
+      },
+      "sv": {
+        "value": "Kostym",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Suti"
+      },
+      "th": {
+        "value": "ชุดสูท",
+        "romanization": "chut sut"
+      },
+      "tr": {
+        "value": "Takım elbise"
+      },
+      "uk": {
+        "value": "Костюм",
+        "romanization": "Kostyum"
+      },
+      "ur": {
+        "value": "سوٹ",
+        "romanization": "sūṭ"
+      },
+      "uz": {
+        "value": "Kostyum"
+      },
+      "vi": {
+        "value": "Com lê"
+      },
+      "zh": {
+        "value": "西装",
+        "romanization": "xīzhuāng"
+      },
+      "not_applicable_to": [
+        "sl"
+      ]
+    }
+  }
+}

@@ -1,0 +1,2009 @@
+{
+  "default": {
+    "solar_system": {
+      "with_image": true,
+      "ar": {
+        "value": "مجموعة شمسية",
+        "romanization": "majmu'a shamsiya"
+      },
+      "az": {
+        "value": "Günəş sistemi"
+      },
+      "be": {
+        "value": "Сонечная сістэма"
+      },
+      "bg": {
+        "value": "Слънчева система",
+        "romanization": "Slancheva sistema"
+      },
+      "bn": {
+        "value": "সৌরজগৎ",
+        "romanization": "sourojogot"
+      },
+      "ca": {
+        "value": "Sistema solar",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sluneční soustava"
+      },
+      "da": {
+        "value": "Solsystem",
+        "article": "et"
+      },
+      "de": {
+        "value": "Sonnensystem",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ηλιακό σύστημα",
+        "article": "το",
+        "romanization": "Iliako systima"
+      },
+      "en": {
+        "value": "Solar system"
+      },
+      "es": {
+        "value": "Sistema solar",
+        "article": "el"
+      },
+      "fa": {
+        "value": "منظومه شمسی",
+        "romanization": "manzumeh shamsi"
+      },
+      "fi": {
+        "value": "Aurinkokunta"
+      },
+      "fil": {
+        "value": "Sistemang solar"
+      },
+      "fr": {
+        "value": "Système solaire",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Grianchóras"
+      },
+      "ha": {
+        "value": "Tsarin rana"
+      },
+      "he": {
+        "value": "מערכת השמש",
+        "romanization": "ma'arekhet hashemesh"
+      },
+      "hi": {
+        "value": "सौर मंडल",
+        "romanization": "saur manḍal"
+      },
+      "hu": {
+        "value": "Naprendszer"
+      },
+      "hr": {
+        "value": "Sunčev sustav"
+      },
+      "id": {
+        "value": "Tata surya"
+      },
+      "is": {
+        "value": "Sólkerfið"
+      },
+      "it": {
+        "value": "Sistema solare",
+        "article": "il"
+      },
+      "ja": {
+        "value": "太陽系",
+        "hiragana": "たいようけい",
+        "katakana": "タイヨウケイ",
+        "kanji": "太陽系",
+        "romanization": "taiyōkei"
+      },
+      "ko": {
+        "value": "태양계",
+        "romanization": "taeyanggye"
+      },
+      "lt": {
+        "value": "Saulės sistema"
+      },
+      "lv": {
+        "value": "Saules sistēma"
+      },
+      "mn": {
+        "value": "Нарны аймаг",
+        "romanization": "Narny aymag"
+      },
+      "ms": {
+        "value": "Sistem suria"
+      },
+      "nb": {
+        "value": "Solsystem",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Zonnestelsel",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Układ słoneczny"
+      },
+      "pt-BR": {
+        "value": "Sistema solar",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Sistema solar",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sistem solar"
+      },
+      "ru": {
+        "value": "Солнечная система",
+        "romanization": "Solnechnaya sistema"
+      },
+      "sk": {
+        "value": "Slnečná sústava"
+      },
+      "sl": {
+        "value": "Osončje"
+      },
+      "sq": {
+        "value": "Sistem diellor"
+      },
+      "sv": {
+        "value": "Solsystemet"
+      },
+      "sw": {
+        "value": "Mfumo wa jua"
+      },
+      "th": {
+        "value": "ระบบสุริยะ",
+        "romanization": "rabop suriya"
+      },
+      "tr": {
+        "value": "Güneş sistemi"
+      },
+      "uk": {
+        "value": "Сонячна система",
+        "romanization": "Sonyachna systema"
+      },
+      "ur": {
+        "value": "نظام شمسی",
+        "romanization": "nizām-e-shamsī"
+      },
+      "uz": {
+        "value": "Quyosh tizimi"
+      },
+      "vi": {
+        "value": "Hệ Mặt Trời"
+      },
+      "zh": {
+        "value": "太阳系",
+        "romanization": "tàiyángxì"
+      }
+    },
+    "milky_way": {
+      "ar": {
+        "value": "درب التبانة",
+        "romanization": "darb at-tabbana"
+      },
+      "az": {
+        "value": "Saman yolu"
+      },
+      "be": {
+        "value": "Млечны Шлях"
+      },
+      "bg": {
+        "value": "Млечен път",
+        "romanization": "Mlechen pat"
+      },
+      "bn": {
+        "value": "আকাশগঙ্গা",
+        "romanization": "akashganga"
+      },
+      "ca": {
+        "value": "Via Làctia",
+        "article": "la",
+        "word_with_article": "Via Làctia"
+      },
+      "cs": {
+        "value": "Mléčná dráha"
+      },
+      "da": {
+        "value": "Mælkevejen"
+      },
+      "de": {
+        "value": "Milchstraße",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γαλαξίας του Γάλακτος",
+        "article": "ο",
+        "word_with_article": "Γαλαξίας του Γάλακτος",
+        "romanization": "Galaxias tou Galaktos"
+      },
+      "en": {
+        "value": "Milky Way"
+      },
+      "es": {
+        "value": "Vía Láctea",
+        "article": "la",
+        "word_with_article": "Vía Láctea"
+      },
+      "fa": {
+        "value": "کهکشان راه شیری",
+        "romanization": "kahkeshan-e rah-e shiri"
+      },
+      "fi": {
+        "value": "Linnunrata"
+      },
+      "fil": {
+        "value": "Daang Magatas"
+      },
+      "fr": {
+        "value": "Voie lactée",
+        "article": "la",
+        "word_with_article": "Voie lactée"
+      },
+      "ga": {
+        "value": "Bealach na Bó Finne"
+      },
+      "ha": {
+        "value": "Hanyar madara"
+      },
+      "he": {
+        "value": "שביל החלב",
+        "romanization": "shvil hakhalav"
+      },
+      "hi": {
+        "value": "आकाशगंगा",
+        "romanization": "ākāshgangā"
+      },
+      "hu": {
+        "value": "Tejút"
+      },
+      "hr": {
+        "value": "Mliječni put"
+      },
+      "id": {
+        "value": "Bima Sakti"
+      },
+      "is": {
+        "value": "Vetrarbrautin"
+      },
+      "it": {
+        "value": "Via Lattea",
+        "article": "la",
+        "word_with_article": "Via Lattea"
+      },
+      "ja": {
+        "value": "天の川",
+        "hiragana": "あまのがわ",
+        "katakana": "アマノガワ",
+        "kanji": "天の川",
+        "romanization": "amanogawa"
+      },
+      "ko": {
+        "value": "은하수",
+        "romanization": "eunhasu"
+      },
+      "lt": {
+        "value": "Paukščių Takas"
+      },
+      "lv": {
+        "value": "Piena Ceļš"
+      },
+      "mn": {
+        "value": "Сүүн зам",
+        "romanization": "Süün zam"
+      },
+      "ms": {
+        "value": "Bima Sakti"
+      },
+      "nb": {
+        "value": "Melkeveien"
+      },
+      "nl": {
+        "value": "Melkweg",
+        "article": "de",
+        "word_with_article": "Melkweg"
+      },
+      "pl": {
+        "value": "Droga Mleczna"
+      },
+      "pt-BR": {
+        "value": "Via Láctea",
+        "article": "a",
+        "word_with_article": "Via Láctea"
+      },
+      "pt-PT": {
+        "value": "Via Láctea",
+        "article": "a",
+        "word_with_article": "Via Láctea"
+      },
+      "ro": {
+        "value": "Calea Lactee"
+      },
+      "ru": {
+        "value": "Млечный Путь",
+        "romanization": "Mlechnyy Put"
+      },
+      "sk": {
+        "value": "Mliečna dráha"
+      },
+      "sl": {
+        "value": "Rimska cesta"
+      },
+      "sq": {
+        "value": "Rruga e Qumështit"
+      },
+      "sv": {
+        "value": "Vintergatan"
+      },
+      "sw": {
+        "value": "Njia ya maziwa"
+      },
+      "th": {
+        "value": "ทางช้างเผือก",
+        "romanization": "thang chang phueak"
+      },
+      "tr": {
+        "value": "Samanyolu"
+      },
+      "uk": {
+        "value": "Чумацький Шлях",
+        "romanization": "Chumatskyy Shlyakh"
+      },
+      "ur": {
+        "value": "کہکشاں",
+        "romanization": "kahkashān"
+      },
+      "uz": {
+        "value": "Somon yo‘li"
+      },
+      "vi": {
+        "value": "Dải Ngân hà"
+      },
+      "zh": {
+        "value": "银河",
+        "romanization": "yínhé"
+      }
+    },
+    "black_hole": {
+      "with_image": true,
+      "ar": {
+        "value": "ثقب أسود",
+        "romanization": "thaqb aswad"
+      },
+      "az": {
+        "value": "Qara dəlik"
+      },
+      "be": {
+        "value": "Чорная дзіра"
+      },
+      "bg": {
+        "value": "Черна дупка",
+        "romanization": "Cherna dupka"
+      },
+      "bn": {
+        "value": "কৃষ্ণগহ্বর",
+        "romanization": "krishnogohbor"
+      },
+      "ca": {
+        "value": "Forat negre",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Černá díra"
+      },
+      "da": {
+        "value": "Sort hul",
+        "article": "et"
+      },
+      "de": {
+        "value": "Schwarzes Loch",
+        "article": "das",
+        "word_with_article": "Schwarze Loch"
+      },
+      "el": {
+        "value": "Μαύρη τρύπα",
+        "article": "η",
+        "romanization": "Mavri trypa"
+      },
+      "en": {
+        "value": "Black hole"
+      },
+      "es": {
+        "value": "Agujero negro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سیاه‌چاله",
+        "romanization": "siyah-chaleh"
+      },
+      "fi": {
+        "value": "Musta aukko"
+      },
+      "fil": {
+        "value": "Itim na butas"
+      },
+      "fr": {
+        "value": "Trou noir",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Poll dubh"
+      },
+      "ha": {
+        "value": "Baƙar rami"
+      },
+      "he": {
+        "value": "חור שחור",
+        "romanization": "khor shakhor"
+      },
+      "hi": {
+        "value": "ब्लैक होल",
+        "romanization": "blaik hol"
+      },
+      "hu": {
+        "value": "Fekete lyuk"
+      },
+      "hr": {
+        "value": "Crna rupa"
+      },
+      "id": {
+        "value": "Lubang hitam"
+      },
+      "is": {
+        "value": "Svarthol"
+      },
+      "it": {
+        "value": "Buco nero",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ブラックホール",
+        "hiragana": "ぶらっくほーる",
+        "katakana": "ブラックホール",
+        "romanization": "burakkuhōru"
+      },
+      "ko": {
+        "value": "블랙홀",
+        "romanization": "beullaekol"
+      },
+      "lt": {
+        "value": "Juodoji skylė"
+      },
+      "lv": {
+        "value": "Melnais caurums"
+      },
+      "mn": {
+        "value": "Хар нүх",
+        "romanization": "Khar nükh"
+      },
+      "ms": {
+        "value": "Lubang hitam"
+      },
+      "nb": {
+        "value": "Svart hull",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Zwart gat",
+        "article": "het",
+        "word_with_article": "zwarte gat"
+      },
+      "pl": {
+        "value": "Czarna dziura"
+      },
+      "pt-BR": {
+        "value": "Buraco negro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Buraco negro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Gaură neagră"
+      },
+      "ru": {
+        "value": "Чёрная дыра",
+        "romanization": "Chërnaya dyra"
+      },
+      "sk": {
+        "value": "Čierna diera"
+      },
+      "sl": {
+        "value": "Črna luknja"
+      },
+      "sq": {
+        "value": "Vrimë e zezë"
+      },
+      "sv": {
+        "value": "Svart hål",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Shimo jeusi"
+      },
+      "th": {
+        "value": "หลุมดำ",
+        "romanization": "lum dam"
+      },
+      "tr": {
+        "value": "Kara delik"
+      },
+      "uk": {
+        "value": "Чорна діра",
+        "romanization": "Chorna dira"
+      },
+      "ur": {
+        "value": "بلیک ہول",
+        "romanization": "blaik hol"
+      },
+      "uz": {
+        "value": "Qora tuynuk"
+      },
+      "vi": {
+        "value": "Hố đen"
+      },
+      "zh": {
+        "value": "黑洞",
+        "romanization": "hēidòng"
+      }
+    },
+    "space_station": {
+      "ar": {
+        "value": "محطة فضائية",
+        "romanization": "mahatta fada'iya"
+      },
+      "az": {
+        "value": "Kosmik stansiya"
+      },
+      "be": {
+        "value": "Касмічная станцыя"
+      },
+      "bg": {
+        "value": "Космическа станция",
+        "romanization": "Kosmicheska stantsiya"
+      },
+      "bn": {
+        "value": "মহাকাশ স্টেশন",
+        "romanization": "mohakash sṭeshon"
+      },
+      "ca": {
+        "value": "Estació espacial",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Vesmírná stanice"
+      },
+      "da": {
+        "value": "Rumstation",
+        "article": "en"
+      },
+      "de": {
+        "value": "Raumstation",
+        "article": "die"
+      },
+      "el": {
+        "value": "Διαστημικός σταθμός",
+        "article": "ο",
+        "romanization": "Diastimikos stathmos"
+      },
+      "en": {
+        "value": "Space station"
+      },
+      "es": {
+        "value": "Estación espacial",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ایستگاه فضایی",
+        "romanization": "istgah-e faza'i"
+      },
+      "fi": {
+        "value": "Avaruusasema"
+      },
+      "fil": {
+        "value": "Istasyon ng kalawakan"
+      },
+      "fr": {
+        "value": "Station spatiale",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Stáisiún spáis"
+      },
+      "ha": {
+        "value": "Tashar sararin samaniya"
+      },
+      "he": {
+        "value": "תחנת חלל",
+        "romanization": "takhanat khalal"
+      },
+      "hi": {
+        "value": "अंतरिक्ष स्टेशन",
+        "romanization": "antariksh sṭeshan"
+      },
+      "hu": {
+        "value": "Űrállomás"
+      },
+      "hr": {
+        "value": "Svemirska stanica"
+      },
+      "id": {
+        "value": "Stasiun luar angkasa"
+      },
+      "is": {
+        "value": "Geimstöð"
+      },
+      "it": {
+        "value": "Stazione spaziale",
+        "article": "la"
+      },
+      "ja": {
+        "value": "宇宙ステーション",
+        "hiragana": "うちゅうすてーしょん",
+        "katakana": "ウチュウステーション",
+        "kanji": "宇宙ステーション",
+        "romanization": "uchūsutēshon"
+      },
+      "ko": {
+        "value": "우주 정거장",
+        "romanization": "uju jeonggeojang"
+      },
+      "lt": {
+        "value": "Kosminė stotis"
+      },
+      "lv": {
+        "value": "Kosmosa stacija"
+      },
+      "mn": {
+        "value": "Сансрын станц",
+        "romanization": "Sansryn stants"
+      },
+      "ms": {
+        "value": "Stesen angkasa"
+      },
+      "nb": {
+        "value": "Romstasjon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Ruimtestation",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Stacja kosmiczna"
+      },
+      "pt-BR": {
+        "value": "Estação espacial",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Estação espacial",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Stație spațială"
+      },
+      "ru": {
+        "value": "Космическая станция",
+        "romanization": "Kosmicheskaya stantsiya"
+      },
+      "sk": {
+        "value": "Vesmírna stanica"
+      },
+      "sl": {
+        "value": "Vesoljska postaja"
+      },
+      "sq": {
+        "value": "Stacion hapësinor"
+      },
+      "sv": {
+        "value": "Rymdstation",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kituo cha anga"
+      },
+      "th": {
+        "value": "สถานีอวกาศ",
+        "romanization": "sathani awakat"
+      },
+      "tr": {
+        "value": "Uzay istasyonu"
+      },
+      "uk": {
+        "value": "Космічна станція",
+        "romanization": "Kosmichna stantsiya"
+      },
+      "ur": {
+        "value": "خلائی اسٹیشن",
+        "romanization": "khalāī isṭeshan"
+      },
+      "uz": {
+        "value": "Kosmik stansiya"
+      },
+      "vi": {
+        "value": "Trạm vũ trụ"
+      },
+      "zh": {
+        "value": "空间站",
+        "romanization": "kōngjiānzhàn"
+      }
+    },
+    "telescope": {
+      "with_image": true,
+      "ar": {
+        "value": "تلسكوب",
+        "romanization": "tiliskub"
+      },
+      "az": {
+        "value": "Teleskop"
+      },
+      "be": {
+        "value": "Тэлескоп"
+      },
+      "bg": {
+        "value": "Телескоп",
+        "romanization": "Teleskop"
+      },
+      "bn": {
+        "value": "টেলিস্কোপ",
+        "romanization": "ṭeliskop"
+      },
+      "ca": {
+        "value": "Telescopi",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Teleskop"
+      },
+      "da": {
+        "value": "Teleskop",
+        "article": "et"
+      },
+      "de": {
+        "value": "Teleskop",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τηλεσκόπιο",
+        "article": "το",
+        "romanization": "Tileskopio"
+      },
+      "en": {
+        "value": "Telescope"
+      },
+      "es": {
+        "value": "Telescopio",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تلسکوپ",
+        "romanization": "teleskop"
+      },
+      "fi": {
+        "value": "Kaukoputki"
+      },
+      "fil": {
+        "value": "Teleskopyo"
+      },
+      "fr": {
+        "value": "Télescope",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Teileascóp"
+      },
+      "ha": {
+        "value": "Na’urar hangen nesa"
+      },
+      "he": {
+        "value": "טלסקופ",
+        "romanization": "teleskop"
+      },
+      "hi": {
+        "value": "दूरबीन",
+        "romanization": "dūrbīn"
+      },
+      "hu": {
+        "value": "Távcső"
+      },
+      "hr": {
+        "value": "Teleskop"
+      },
+      "id": {
+        "value": "Teleskop"
+      },
+      "is": {
+        "value": "Sjónauki"
+      },
+      "it": {
+        "value": "Telescopio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "望遠鏡",
+        "hiragana": "ぼうえんきょう",
+        "katakana": "ボウエンキョウ",
+        "kanji": "望遠鏡",
+        "romanization": "bōenkyō"
+      },
+      "ko": {
+        "value": "망원경",
+        "romanization": "mangwongyeong"
+      },
+      "lt": {
+        "value": "Teleskopas"
+      },
+      "lv": {
+        "value": "Teleskops"
+      },
+      "mn": {
+        "value": "Дуран авай",
+        "romanization": "Duran avay"
+      },
+      "ms": {
+        "value": "Teleskop"
+      },
+      "nb": {
+        "value": "Teleskop",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Telescoop",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Teleskop"
+      },
+      "pt-BR": {
+        "value": "Telescópio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Telescópio",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Telescop"
+      },
+      "ru": {
+        "value": "Телескоп",
+        "romanization": "Teleskop"
+      },
+      "sk": {
+        "value": "Ďalekohľad"
+      },
+      "sl": {
+        "value": "Teleskop"
+      },
+      "sq": {
+        "value": "Teleskop"
+      },
+      "sv": {
+        "value": "Teleskop",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Darubini"
+      },
+      "th": {
+        "value": "กล้องโทรทรรศน์",
+        "romanization": "klong thorathat"
+      },
+      "tr": {
+        "value": "Teleskop"
+      },
+      "uk": {
+        "value": "Телескоп",
+        "romanization": "Teleskop"
+      },
+      "ur": {
+        "value": "دوربین",
+        "romanization": "dūrbīn"
+      },
+      "uz": {
+        "value": "Teleskop"
+      },
+      "vi": {
+        "value": "Kính thiên văn"
+      },
+      "zh": {
+        "value": "望远镜",
+        "romanization": "wàngyuǎnjìng"
+      }
+    },
+    "shooting_star": {
+      "with_image": true,
+      "ar": {
+        "value": "شهاب",
+        "romanization": "shihab"
+      },
+      "az": {
+        "value": "Axan ulduz"
+      },
+      "be": {
+        "value": "Падаючая зорка"
+      },
+      "bg": {
+        "value": "Падаща звезда",
+        "romanization": "Padashta zvezda"
+      },
+      "bn": {
+        "value": "তারা খসা",
+        "romanization": "tara khosa"
+      },
+      "ca": {
+        "value": "Estrella fugaç",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Padající hvězda"
+      },
+      "da": {
+        "value": "Stjerneskud",
+        "article": "et"
+      },
+      "de": {
+        "value": "Sternschnuppe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πεφταστέρι",
+        "article": "το",
+        "romanization": "Peftasteri"
+      },
+      "en": {
+        "value": "Shooting star"
+      },
+      "es": {
+        "value": "Estrella fugaz",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شهاب",
+        "romanization": "shahab"
+      },
+      "fi": {
+        "value": "Tähdenlento"
+      },
+      "fil": {
+        "value": "Bulalakaw"
+      },
+      "fr": {
+        "value": "Étoile filante",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Réalta reatha"
+      },
+      "ha": {
+        "value": "Tauraron harbi"
+      },
+      "he": {
+        "value": "כוכב נופל",
+        "romanization": "kokhav nofel"
+      },
+      "hi": {
+        "value": "टूटता तारा",
+        "romanization": "ṭūṭtā tārā"
+      },
+      "hu": {
+        "value": "Hullócsillag"
+      },
+      "hr": {
+        "value": "Zvijezda padalica"
+      },
+      "id": {
+        "value": "Bintang jatuh"
+      },
+      "is": {
+        "value": "Stjörnuhrap"
+      },
+      "it": {
+        "value": "Stella cadente",
+        "article": "la"
+      },
+      "ja": {
+        "value": "流れ星",
+        "hiragana": "ながれぼし",
+        "katakana": "ナガレボシ",
+        "kanji": "流れ星",
+        "romanization": "nagareboshi"
+      },
+      "ko": {
+        "value": "별똥별",
+        "romanization": "byeolttongbyeol"
+      },
+      "lt": {
+        "value": "Krentanti žvaigždė"
+      },
+      "lv": {
+        "value": "Krītoša zvaigzne"
+      },
+      "mn": {
+        "value": "Харвасан од",
+        "romanization": "Kharvasan od"
+      },
+      "ms": {
+        "value": "Bintang jatuh"
+      },
+      "nb": {
+        "value": "Stjerneskudd",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Vallende ster",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Spadająca gwiazda"
+      },
+      "pt-BR": {
+        "value": "Estrela cadente",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Estrela cadente",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Stea căzătoare"
+      },
+      "ru": {
+        "value": "Падающая звезда",
+        "romanization": "Padayushchaya zvezda"
+      },
+      "sk": {
+        "value": "Padajúca hviezda"
+      },
+      "sl": {
+        "value": "Utrinek"
+      },
+      "sq": {
+        "value": "Yll që bie"
+      },
+      "sv": {
+        "value": "Stjärnfall",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kimondo"
+      },
+      "th": {
+        "value": "ดาวตก",
+        "romanization": "dao tok"
+      },
+      "tr": {
+        "value": "Kayan yıldız"
+      },
+      "uk": {
+        "value": "Падуча зірка",
+        "romanization": "Paducha zirka"
+      },
+      "ur": {
+        "value": "ٹوٹتا ہوا ستارہ",
+        "romanization": "ṭūṭtā huā sitārā"
+      },
+      "uz": {
+        "value": "Yulduz otishi"
+      },
+      "vi": {
+        "value": "Sao băng"
+      },
+      "zh": {
+        "value": "流星",
+        "romanization": "liúxīng"
+      }
+    },
+    "moonlight": {
+      "ar": {
+        "value": "ضوء القمر",
+        "romanization": "daw' al-qamar"
+      },
+      "az": {
+        "value": "Ay işığı"
+      },
+      "be": {
+        "value": "Месячны свет"
+      },
+      "bg": {
+        "value": "Лунна светлина",
+        "romanization": "Lunna svetlina"
+      },
+      "bn": {
+        "value": "চাঁদনি",
+        "romanization": "chandni"
+      },
+      "ca": {
+        "value": "Llum de lluna",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Měsíční svit"
+      },
+      "da": {
+        "value": "Måneskin"
+      },
+      "de": {
+        "value": "Mondlicht",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σεληνόφως",
+        "article": "το",
+        "romanization": "Selinofos"
+      },
+      "en": {
+        "value": "Moonlight"
+      },
+      "es": {
+        "value": "Luz de luna",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مهتاب",
+        "romanization": "mahtab"
+      },
+      "fi": {
+        "value": "Kuutamo"
+      },
+      "fil": {
+        "value": "Liwanag ng buwan"
+      },
+      "fr": {
+        "value": "Clair de lune",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Solas na gealaí"
+      },
+      "ha": {
+        "value": "Hasken wata"
+      },
+      "he": {
+        "value": "אור ירח",
+        "romanization": "or yareakh"
+      },
+      "hi": {
+        "value": "चाँदनी",
+        "romanization": "chāndnī"
+      },
+      "hu": {
+        "value": "Holdfény"
+      },
+      "hr": {
+        "value": "Mjesečina"
+      },
+      "id": {
+        "value": "Cahaya bulan"
+      },
+      "is": {
+        "value": "Tunglskin"
+      },
+      "it": {
+        "value": "Chiaro di luna",
+        "article": "il"
+      },
+      "ja": {
+        "value": "月明かり",
+        "hiragana": "つきあかり",
+        "katakana": "ツキアカリ",
+        "kanji": "月明かり",
+        "romanization": "tsukiakari"
+      },
+      "ko": {
+        "value": "달빛",
+        "romanization": "dalbit"
+      },
+      "lt": {
+        "value": "Mėnesiena"
+      },
+      "lv": {
+        "value": "Mēnessgaisma"
+      },
+      "mn": {
+        "value": "Сарны гэрэл",
+        "romanization": "Sarny gerel"
+      },
+      "ms": {
+        "value": "Cahaya bulan"
+      },
+      "nb": {
+        "value": "Måneskinn"
+      },
+      "nl": {
+        "value": "Maanlicht",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Światło księżycowe"
+      },
+      "pt-BR": {
+        "value": "Luar",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Luar",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Lumina lunii"
+      },
+      "ru": {
+        "value": "Лунный свет",
+        "romanization": "Lunnyy svet"
+      },
+      "sk": {
+        "value": "Mesačné svetlo"
+      },
+      "sl": {
+        "value": "Mesečina"
+      },
+      "sq": {
+        "value": "Dritë hëne"
+      },
+      "sv": {
+        "value": "Månsken"
+      },
+      "sw": {
+        "value": "Mwanga wa mwezi"
+      },
+      "th": {
+        "value": "แสงจันทร์",
+        "romanization": "saeng chan"
+      },
+      "tr": {
+        "value": "Ay ışığı"
+      },
+      "uk": {
+        "value": "Місячне світло",
+        "romanization": "Misyachne svitlo"
+      },
+      "ur": {
+        "value": "چاندنی",
+        "romanization": "chāndnī"
+      },
+      "uz": {
+        "value": "Oy nuri"
+      },
+      "vi": {
+        "value": "Ánh trăng"
+      },
+      "zh": {
+        "value": "月光",
+        "romanization": "yuèguāng"
+      }
+    },
+    "new_moon": {
+      "ar": {
+        "value": "محاق",
+        "romanization": "muhaq"
+      },
+      "az": {
+        "value": "Yeni ay"
+      },
+      "be": {
+        "value": "Новы месяц"
+      },
+      "bg": {
+        "value": "Новолуние",
+        "romanization": "Novolunie"
+      },
+      "bn": {
+        "value": "অমাবস্যা",
+        "romanization": "omabossa"
+      },
+      "ca": {
+        "value": "Lluna nova",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Nov"
+      },
+      "da": {
+        "value": "Nymåne",
+        "article": "en"
+      },
+      "de": {
+        "value": "Neumond",
+        "article": "der"
+      },
+      "el": {
+        "value": "Νέα σελήνη",
+        "article": "η",
+        "romanization": "Nea selini"
+      },
+      "en": {
+        "value": "New moon"
+      },
+      "es": {
+        "value": "Luna nueva",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ماه نو",
+        "romanization": "mah-e no"
+      },
+      "fi": {
+        "value": "Uusikuu"
+      },
+      "fil": {
+        "value": "Bagong buwan"
+      },
+      "fr": {
+        "value": "Nouvelle lune",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Gealach úr"
+      },
+      "ha": {
+        "value": "Sabon wata"
+      },
+      "he": {
+        "value": "ירח חדש",
+        "romanization": "yareakh khadash"
+      },
+      "hi": {
+        "value": "अमावस्या",
+        "romanization": "amāvasyā"
+      },
+      "hu": {
+        "value": "Újhold"
+      },
+      "hr": {
+        "value": "Mladi mjesec"
+      },
+      "id": {
+        "value": "Bulan baru"
+      },
+      "is": {
+        "value": "Nýtt tungl"
+      },
+      "it": {
+        "value": "Luna nuova",
+        "article": "la"
+      },
+      "ja": {
+        "value": "新月",
+        "hiragana": "しんげつ",
+        "katakana": "シンゲツ",
+        "kanji": "新月",
+        "romanization": "shingetsu"
+      },
+      "ko": {
+        "value": "신월",
+        "romanization": "sinwol"
+      },
+      "lt": {
+        "value": "Jaunatis"
+      },
+      "lv": {
+        "value": "Jauns mēness"
+      },
+      "mn": {
+        "value": "Шинэ сар",
+        "romanization": "Shine sar"
+      },
+      "ms": {
+        "value": "Bulan baru"
+      },
+      "nb": {
+        "value": "Nymåne",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Nieuwe maan",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Nów"
+      },
+      "pt-BR": {
+        "value": "Lua nova",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Lua nova",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Lună nouă"
+      },
+      "ru": {
+        "value": "Новолуние",
+        "romanization": "Novoluniye"
+      },
+      "sk": {
+        "value": "Nov"
+      },
+      "sl": {
+        "value": "Mlaj"
+      },
+      "sq": {
+        "value": "Hënë e re"
+      },
+      "sv": {
+        "value": "Nymåne",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mwezi mpya"
+      },
+      "th": {
+        "value": "เดือนมืด",
+        "romanization": "duean muet"
+      },
+      "tr": {
+        "value": "Yeni ay"
+      },
+      "uk": {
+        "value": "Новий місяць",
+        "romanization": "Novyy misyats"
+      },
+      "ur": {
+        "value": "نیا چاند",
+        "romanization": "nayā chānd"
+      },
+      "uz": {
+        "value": "Yangi oy"
+      },
+      "vi": {
+        "value": "Trăng non"
+      },
+      "zh": {
+        "value": "新月",
+        "romanization": "xīnyuè"
+      }
+    },
+    "first_quarter": {
+      "ar": {
+        "value": "التربيع الأول",
+        "romanization": "at-tarbi' al-awwal"
+      },
+      "az": {
+        "value": "İlk dörddə bir"
+      },
+      "be": {
+        "value": "Першая чвэрць"
+      },
+      "bg": {
+        "value": "Първа четвърт",
+        "romanization": "Parva chetvart"
+      },
+      "bn": {
+        "value": "প্রথম চতুর্থাংশ",
+        "romanization": "prothom choturthangsho"
+      },
+      "ca": {
+        "value": "Quart creixent",
+        "article": "el"
+      },
+      "cs": {
+        "value": "První čtvrt"
+      },
+      "da": {
+        "value": "Første kvarter"
+      },
+      "de": {
+        "value": "Erstes Viertel",
+        "article": "das",
+        "word_with_article": "erste Viertel"
+      },
+      "el": {
+        "value": "Πρώτο τέταρτο",
+        "article": "το",
+        "romanization": "Proto tetarto"
+      },
+      "en": {
+        "value": "First quarter"
+      },
+      "es": {
+        "value": "Cuarto creciente",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تربیع اول",
+        "romanization": "tarbi'-e avval"
+      },
+      "fi": {
+        "value": "Kasvava kuu"
+      },
+      "fil": {
+        "value": "Unang kwarter"
+      },
+      "fr": {
+        "value": "Premier quartier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "An chéad cheathrú"
+      },
+      "ha": {
+        "value": "Kwata na farko"
+      },
+      "he": {
+        "value": "רבע ראשון",
+        "romanization": "reva rishon"
+      },
+      "hi": {
+        "value": "प्रथम चतुर्थांश",
+        "romanization": "pratham chaturthānsh"
+      },
+      "hu": {
+        "value": "Első negyed"
+      },
+      "hr": {
+        "value": "Prva četvrt"
+      },
+      "id": {
+        "value": "Bulan perbani awal"
+      },
+      "is": {
+        "value": "Vaxandi hálfmáni"
+      },
+      "it": {
+        "value": "Primo quarto di luna",
+        "article": "il"
+      },
+      "ja": {
+        "value": "上弦の月",
+        "hiragana": "じょうげんのつき",
+        "katakana": "ジョウゲンノツキ",
+        "kanji": "上弦の月",
+        "romanization": "jōgen no tsuki"
+      },
+      "ko": {
+        "value": "상현달",
+        "romanization": "sanghyeondal"
+      },
+      "lt": {
+        "value": "Priešpilnis"
+      },
+      "lv": {
+        "value": "Pirmais ceturksnis"
+      },
+      "mn": {
+        "value": "Хагас сар",
+        "romanization": "Khagas sar"
+      },
+      "ms": {
+        "value": "Bulan suku pertama"
+      },
+      "nb": {
+        "value": "Første kvarter"
+      },
+      "nl": {
+        "value": "Eerste kwartier",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Pierwsza kwadra"
+      },
+      "pt-BR": {
+        "value": "Lua crescente",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Quarto crescente",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Primul pătrar"
+      },
+      "ru": {
+        "value": "Первая четверть",
+        "romanization": "Pervaya chetvert"
+      },
+      "sk": {
+        "value": "Prvá štvrť"
+      },
+      "sl": {
+        "value": "Prvi krajec"
+      },
+      "sq": {
+        "value": "Çerek i parë"
+      },
+      "sv": {
+        "value": "Första kvarteret"
+      },
+      "sw": {
+        "value": "Robo ya kwanza"
+      },
+      "th": {
+        "value": "ข้างขึ้น",
+        "romanization": "khang khuen"
+      },
+      "tr": {
+        "value": "İlk dördün"
+      },
+      "uk": {
+        "value": "Перша чверть",
+        "romanization": "Persha chvert"
+      },
+      "ur": {
+        "value": "بڑھتا ہوا چاند",
+        "romanization": "baṛhtā huā chānd"
+      },
+      "uz": {
+        "value": "Birinchi chorak"
+      },
+      "vi": {
+        "value": "Trăng bán nguyệt đầu"
+      },
+      "zh": {
+        "value": "上弦月",
+        "romanization": "shàngxiányuè"
+      }
+    },
+    "full_moon": {
+      "with_image": true,
+      "ar": {
+        "value": "بدر",
+        "romanization": "badr"
+      },
+      "az": {
+        "value": "Dolunay"
+      },
+      "be": {
+        "value": "Поўны месяц"
+      },
+      "bg": {
+        "value": "Пълнолуние",
+        "romanization": "Palnolunie"
+      },
+      "bn": {
+        "value": "পূর্ণিমা",
+        "romanization": "purnima"
+      },
+      "ca": {
+        "value": "Lluna plena",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Úplněk"
+      },
+      "da": {
+        "value": "Fuldmåne",
+        "article": "en"
+      },
+      "de": {
+        "value": "Vollmond",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πανσέληνος",
+        "article": "η",
+        "romanization": "Panselinos"
+      },
+      "en": {
+        "value": "Full moon"
+      },
+      "es": {
+        "value": "Luna llena",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ماه کامل",
+        "romanization": "mah-e kamel"
+      },
+      "fi": {
+        "value": "Täysikuu"
+      },
+      "fil": {
+        "value": "Kabilugan ng buwan"
+      },
+      "fr": {
+        "value": "Pleine lune",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Gealach lán"
+      },
+      "ha": {
+        "value": "Cikakken wata"
+      },
+      "he": {
+        "value": "ירח מלא",
+        "romanization": "yareakh male"
+      },
+      "hi": {
+        "value": "पूर्णिमा",
+        "romanization": "pūrṇimā"
+      },
+      "hu": {
+        "value": "Telihold"
+      },
+      "hr": {
+        "value": "Pun mjesec"
+      },
+      "id": {
+        "value": "Bulan purnama"
+      },
+      "is": {
+        "value": "Fullt tungl"
+      },
+      "it": {
+        "value": "Luna piena",
+        "article": "la"
+      },
+      "ja": {
+        "value": "満月",
+        "hiragana": "まんげつ",
+        "katakana": "マンゲツ",
+        "kanji": "満月",
+        "romanization": "mangetsu"
+      },
+      "ko": {
+        "value": "보름달",
+        "romanization": "boreumdal"
+      },
+      "lt": {
+        "value": "Pilnatis"
+      },
+      "lv": {
+        "value": "Pilnmēness"
+      },
+      "mn": {
+        "value": "Тэргэл сар",
+        "romanization": "Tergel sar"
+      },
+      "ms": {
+        "value": "Bulan penuh"
+      },
+      "nb": {
+        "value": "Fullmåne",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Volle maan",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pełnia księżyca"
+      },
+      "pt-BR": {
+        "value": "Lua cheia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Lua cheia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Lună plină"
+      },
+      "ru": {
+        "value": "Полнолуние",
+        "romanization": "Polnoluniye"
+      },
+      "sk": {
+        "value": "Úplnok"
+      },
+      "sl": {
+        "value": "Polna luna"
+      },
+      "sq": {
+        "value": "Hënë e plotë"
+      },
+      "sv": {
+        "value": "Fullmåne",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mwezi mpevu"
+      },
+      "th": {
+        "value": "พระจันทร์เต็มดวง",
+        "romanization": "phra chan tem duang"
+      },
+      "tr": {
+        "value": "Dolunay"
+      },
+      "uk": {
+        "value": "Повний місяць",
+        "romanization": "Povnyy misyats"
+      },
+      "ur": {
+        "value": "پورا چاند",
+        "romanization": "pūrā chānd"
+      },
+      "uz": {
+        "value": "To‘liq oy"
+      },
+      "vi": {
+        "value": "Trăng tròn"
+      },
+      "zh": {
+        "value": "满月",
+        "romanization": "mǎnyuè"
+      }
+    },
+    "last_quarter": {
+      "ar": {
+        "value": "التربيع الأخير",
+        "romanization": "at-tarbi' al-akhir"
+      },
+      "az": {
+        "value": "Son dörddə bir"
+      },
+      "be": {
+        "value": "Апошняя чвэрць"
+      },
+      "bg": {
+        "value": "Последна четвърт",
+        "romanization": "Posledna chetvart"
+      },
+      "bn": {
+        "value": "শেষ চতুর্থাংশ",
+        "romanization": "shesh choturthangsho"
+      },
+      "ca": {
+        "value": "Quart minvant",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Poslední čtvrt"
+      },
+      "da": {
+        "value": "Sidste kvarter"
+      },
+      "de": {
+        "value": "Letztes Viertel",
+        "article": "das",
+        "word_with_article": "letzte Viertel"
+      },
+      "el": {
+        "value": "Τελευταίο τέταρτο",
+        "article": "το",
+        "romanization": "Teleftaio tetarto"
+      },
+      "en": {
+        "value": "Last quarter"
+      },
+      "es": {
+        "value": "Cuarto menguante",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تربیع دوم",
+        "romanization": "tarbi'-e dovvom"
+      },
+      "fi": {
+        "value": "Vähenevä kuu"
+      },
+      "fil": {
+        "value": "Huling kwarter"
+      },
+      "fr": {
+        "value": "Dernier quartier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "An cheathrú dheireanach"
+      },
+      "ha": {
+        "value": "Kwata na ƙarshe"
+      },
+      "he": {
+        "value": "רבע אחרון",
+        "romanization": "reva akharon"
+      },
+      "hi": {
+        "value": "अंतिम चतुर्थांश",
+        "romanization": "antim chaturthānsh"
+      },
+      "hu": {
+        "value": "Utolsó negyed"
+      },
+      "hr": {
+        "value": "Zadnja četvrt"
+      },
+      "id": {
+        "value": "Bulan perbani akhir"
+      },
+      "is": {
+        "value": "Minnkandi hálfmáni"
+      },
+      "it": {
+        "value": "Ultimo quarto di luna",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "下弦の月",
+        "hiragana": "かげんのつき",
+        "katakana": "カゲンノツキ",
+        "kanji": "下弦の月",
+        "romanization": "kagen no tsuki"
+      },
+      "ko": {
+        "value": "하현달",
+        "romanization": "hahyeondal"
+      },
+      "lt": {
+        "value": "Delčia"
+      },
+      "lv": {
+        "value": "Pēdējais ceturksnis"
+      },
+      "mn": {
+        "value": "Хуучирсан сар",
+        "romanization": "Khuuchirsan sar"
+      },
+      "ms": {
+        "value": "Bulan suku akhir"
+      },
+      "nb": {
+        "value": "Siste kvarter"
+      },
+      "nl": {
+        "value": "Laatste kwartier",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Ostatnia kwadra"
+      },
+      "pt-BR": {
+        "value": "Lua minguante",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Quarto minguante",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ultimul pătrar"
+      },
+      "ru": {
+        "value": "Последняя четверть",
+        "romanization": "Poslednyaya chetvert"
+      },
+      "sk": {
+        "value": "Posledná štvrť"
+      },
+      "sl": {
+        "value": "Zadnji krajec"
+      },
+      "sq": {
+        "value": "Çerek i fundit"
+      },
+      "sv": {
+        "value": "Sista kvarteret"
+      },
+      "sw": {
+        "value": "Robo ya mwisho"
+      },
+      "th": {
+        "value": "ข้างแรม",
+        "romanization": "khang raem"
+      },
+      "tr": {
+        "value": "Son dördün"
+      },
+      "uk": {
+        "value": "Остання чверть",
+        "romanization": "Ostannya chvert"
+      },
+      "ur": {
+        "value": "گھٹتا ہوا چاند",
+        "romanization": "ghaṭtā huā chānd"
+      },
+      "uz": {
+        "value": "Oxirgi chorak"
+      },
+      "vi": {
+        "value": "Trăng hạ huyền"
+      },
+      "zh": {
+        "value": "下弦月",
+        "romanization": "xiàxiányuè"
+      }
+    }
+  }
+}

@@ -1,0 +1,2537 @@
+{
+  "default": {
+    "health": {
+      "ar": {
+        "value": "صحة",
+        "romanization": "sihha"
+      },
+      "az": {
+        "value": "Sağlamlıq"
+      },
+      "be": {
+        "value": "Здароўе"
+      },
+      "bg": {
+        "value": "Здраве",
+        "romanization": "Zdrave"
+      },
+      "bn": {
+        "value": "স্বাস্থ্য",
+        "romanization": "sbasthyo"
+      },
+      "ca": {
+        "value": "Salut",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Zdraví"
+      },
+      "da": {
+        "value": "Helbred"
+      },
+      "de": {
+        "value": "Gesundheit",
+        "article": "die"
+      },
+      "el": {
+        "value": "Υγεία",
+        "article": "η",
+        "romanization": "Ygeia"
+      },
+      "en": {
+        "value": "Health"
+      },
+      "es": {
+        "value": "Salud",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سلامتی",
+        "romanization": "salamati"
+      },
+      "fi": {
+        "value": "Terveys"
+      },
+      "fil": {
+        "value": "Kalusugan"
+      },
+      "fr": {
+        "value": "Santé",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Sláinte"
+      },
+      "ha": {
+        "value": "Lafiya"
+      },
+      "he": {
+        "value": "בריאות",
+        "romanization": "briut"
+      },
+      "hi": {
+        "value": "स्वास्थ्य",
+        "romanization": "svāsthya"
+      },
+      "hu": {
+        "value": "Egészség"
+      },
+      "hr": {
+        "value": "Zdravlje"
+      },
+      "id": {
+        "value": "Kesehatan"
+      },
+      "is": {
+        "value": "Heilsa"
+      },
+      "it": {
+        "value": "Salute",
+        "article": "la"
+      },
+      "ja": {
+        "value": "健康",
+        "hiragana": "けんこう",
+        "katakana": "ケンコウ",
+        "kanji": "健康",
+        "romanization": "kenkō"
+      },
+      "ko": {
+        "value": "건강",
+        "romanization": "geongang"
+      },
+      "lt": {
+        "value": "Sveikata"
+      },
+      "lv": {
+        "value": "Veselība"
+      },
+      "mn": {
+        "value": "Эрүүл мэнд",
+        "romanization": "Erüül mend"
+      },
+      "ms": {
+        "value": "Kesihatan"
+      },
+      "nb": {
+        "value": "Helse"
+      },
+      "nl": {
+        "value": "Gezondheid",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zdrowie"
+      },
+      "pt-BR": {
+        "value": "Saúde",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Saúde",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sănătate"
+      },
+      "ru": {
+        "value": "Здоровье",
+        "romanization": "Zdorovye"
+      },
+      "sk": {
+        "value": "Zdravie"
+      },
+      "sl": {
+        "value": "Zdravje"
+      },
+      "sq": {
+        "value": "Shëndet"
+      },
+      "sv": {
+        "value": "Hälsa"
+      },
+      "sw": {
+        "value": "Afya"
+      },
+      "th": {
+        "value": "สุขภาพ",
+        "romanization": "sukkhaphap"
+      },
+      "tr": {
+        "value": "Sağlık"
+      },
+      "uk": {
+        "value": "Здоров’я",
+        "romanization": "Zdorovya"
+      },
+      "ur": {
+        "value": "صحت",
+        "romanization": "sehat"
+      },
+      "uz": {
+        "value": "Salomatlik"
+      },
+      "vi": {
+        "value": "Sức khỏe"
+      },
+      "zh": {
+        "value": "健康",
+        "romanization": "jiànkāng"
+      }
+    },
+    "illness": {
+      "ar": {
+        "value": "مرض",
+        "romanization": "marad"
+      },
+      "az": {
+        "value": "Xəstəlik"
+      },
+      "be": {
+        "value": "Хвароба"
+      },
+      "bg": {
+        "value": "Болест",
+        "romanization": "Bolest"
+      },
+      "bn": {
+        "value": "রোগ",
+        "romanization": "rog"
+      },
+      "ca": {
+        "value": "Malaltia",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Onemocnění"
+      },
+      "da": {
+        "value": "Sygdom",
+        "article": "en"
+      },
+      "de": {
+        "value": "Krankheit",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ασθένεια",
+        "article": "η",
+        "romanization": "Astheneia"
+      },
+      "en": {
+        "value": "Illness"
+      },
+      "es": {
+        "value": "Enfermedad",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بیماری",
+        "romanization": "bimari"
+      },
+      "fi": {
+        "value": "Sairaus"
+      },
+      "fil": {
+        "value": "Karamdaman"
+      },
+      "fr": {
+        "value": "Maladie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Tinneas"
+      },
+      "ha": {
+        "value": "Cuta"
+      },
+      "he": {
+        "value": "מחלה",
+        "romanization": "makhala"
+      },
+      "hi": {
+        "value": "बीमारी",
+        "romanization": "bīmārī"
+      },
+      "hu": {
+        "value": "Betegség"
+      },
+      "hr": {
+        "value": "Bolest"
+      },
+      "id": {
+        "value": "Penyakit"
+      },
+      "is": {
+        "value": "Veikindi"
+      },
+      "it": {
+        "value": "Malattia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "病気",
+        "hiragana": "びょうき",
+        "katakana": "ビョウキ",
+        "kanji": "病気",
+        "romanization": "byōki"
+      },
+      "ko": {
+        "value": "질병",
+        "romanization": "jilbyeong"
+      },
+      "lt": {
+        "value": "Liga"
+      },
+      "lv": {
+        "value": "Slimība"
+      },
+      "mn": {
+        "value": "Өвчин",
+        "romanization": "Övchin"
+      },
+      "ms": {
+        "value": "Penyakit"
+      },
+      "nb": {
+        "value": "Sykdom",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Ziekte",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Choroba"
+      },
+      "pt-BR": {
+        "value": "Doença",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Doença",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Boală"
+      },
+      "ru": {
+        "value": "Болезнь",
+        "romanization": "Bolezn"
+      },
+      "sk": {
+        "value": "Choroba"
+      },
+      "sl": {
+        "value": "Bolezen"
+      },
+      "sq": {
+        "value": "Sëmundje"
+      },
+      "sv": {
+        "value": "Sjukdom",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ugonjwa"
+      },
+      "th": {
+        "value": "การเจ็บป่วย",
+        "romanization": "kan chep puai"
+      },
+      "tr": {
+        "value": "Hastalık"
+      },
+      "uk": {
+        "value": "Захворювання",
+        "romanization": "Zakhvoryuvannya"
+      },
+      "ur": {
+        "value": "بیماری",
+        "romanization": "bīmārī"
+      },
+      "uz": {
+        "value": "Kasallik"
+      },
+      "vi": {
+        "value": "Bệnh"
+      },
+      "zh": {
+        "value": "疾病",
+        "romanization": "jíbìng"
+      }
+    },
+    "sick": {
+      "ar": {
+        "value": "مريض",
+        "romanization": "marid"
+      },
+      "az": {
+        "value": "Xəstə"
+      },
+      "be": {
+        "value": "Хворы"
+      },
+      "bg": {
+        "value": "Болен",
+        "romanization": "Bolen"
+      },
+      "bn": {
+        "value": "অসুস্থ",
+        "romanization": "osustho"
+      },
+      "ca": {
+        "value": "Malalt"
+      },
+      "cs": {
+        "value": "Nemocný"
+      },
+      "da": {
+        "value": "Syg"
+      },
+      "de": {
+        "value": "Krank"
+      },
+      "el": {
+        "value": "Άρρωστος",
+        "romanization": "Arrostos"
+      },
+      "en": {
+        "value": "Sick"
+      },
+      "es": {
+        "value": "Enfermo"
+      },
+      "fa": {
+        "value": "بیمار",
+        "romanization": "bimar"
+      },
+      "fi": {
+        "value": "Sairas"
+      },
+      "fil": {
+        "value": "May sakit"
+      },
+      "fr": {
+        "value": "Malade"
+      },
+      "ga": {
+        "value": "Breoite"
+      },
+      "ha": {
+        "value": "Mara lafiya"
+      },
+      "he": {
+        "value": "חולה",
+        "romanization": "khole"
+      },
+      "hi": {
+        "value": "बीमार",
+        "romanization": "bīmār"
+      },
+      "hu": {
+        "value": "Beteg"
+      },
+      "hr": {
+        "value": "Bolestan"
+      },
+      "id": {
+        "value": "Sakit"
+      },
+      "is": {
+        "value": "Veikur"
+      },
+      "it": {
+        "value": "Malato"
+      },
+      "ja": {
+        "value": "病気の",
+        "hiragana": "びょうきの",
+        "katakana": "ビョウキノ",
+        "kanji": "病気の",
+        "romanization": "byōki no"
+      },
+      "ko": {
+        "value": "아프다",
+        "romanization": "apeuda"
+      },
+      "lt": {
+        "value": "Sergantis"
+      },
+      "lv": {
+        "value": "Slims"
+      },
+      "mn": {
+        "value": "Өвчтэй",
+        "romanization": "Övchtey"
+      },
+      "ms": {
+        "value": "Sakit"
+      },
+      "nb": {
+        "value": "Syk"
+      },
+      "nl": {
+        "value": "Ziek"
+      },
+      "pl": {
+        "value": "Chory"
+      },
+      "pt-BR": {
+        "value": "Doente"
+      },
+      "pt-PT": {
+        "value": "Doente"
+      },
+      "ro": {
+        "value": "Bolnav"
+      },
+      "ru": {
+        "value": "Больной",
+        "romanization": "Bolnoy"
+      },
+      "sk": {
+        "value": "Chorý"
+      },
+      "sl": {
+        "value": "Bolan"
+      },
+      "sq": {
+        "value": "I sëmurë"
+      },
+      "sv": {
+        "value": "Sjuk"
+      },
+      "sw": {
+        "value": "Mgonjwa"
+      },
+      "th": {
+        "value": "ป่วย",
+        "romanization": "puai"
+      },
+      "tr": {
+        "value": "Hasta"
+      },
+      "uk": {
+        "value": "Хворий",
+        "romanization": "Khvoryy"
+      },
+      "ur": {
+        "value": "بیمار",
+        "romanization": "bīmār"
+      },
+      "uz": {
+        "value": "Kasal"
+      },
+      "vi": {
+        "value": "Ốm"
+      },
+      "zh": {
+        "value": "生病",
+        "romanization": "shēngbìng"
+      }
+    },
+    "wound": {
+      "ar": {
+        "value": "جرح",
+        "romanization": "jurh"
+      },
+      "az": {
+        "value": "Yara"
+      },
+      "be": {
+        "value": "Рана"
+      },
+      "bg": {
+        "value": "Рана",
+        "romanization": "Rana"
+      },
+      "bn": {
+        "value": "ক্ষত",
+        "romanization": "khoto"
+      },
+      "ca": {
+        "value": "Ferida",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Rána"
+      },
+      "da": {
+        "value": "Sår",
+        "article": "et"
+      },
+      "de": {
+        "value": "Wunde",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τραύμα",
+        "article": "το",
+        "romanization": "Travma"
+      },
+      "en": {
+        "value": "Wound"
+      },
+      "es": {
+        "value": "Herida",
+        "article": "la"
+      },
+      "fa": {
+        "value": "زخم",
+        "romanization": "zakhm"
+      },
+      "fi": {
+        "value": "Haava"
+      },
+      "fil": {
+        "value": "Sugat"
+      },
+      "fr": {
+        "value": "Plaie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Créacht"
+      },
+      "ha": {
+        "value": "Rauni"
+      },
+      "he": {
+        "value": "פצע",
+        "romanization": "petsa"
+      },
+      "hi": {
+        "value": "घाव",
+        "romanization": "ghāv"
+      },
+      "hu": {
+        "value": "Seb"
+      },
+      "hr": {
+        "value": "Rana"
+      },
+      "id": {
+        "value": "Luka"
+      },
+      "is": {
+        "value": "Sár"
+      },
+      "it": {
+        "value": "Ferita",
+        "article": "la"
+      },
+      "ja": {
+        "value": "傷",
+        "hiragana": "きず",
+        "katakana": "キズ",
+        "kanji": "傷",
+        "romanization": "kizu"
+      },
+      "ko": {
+        "value": "상처",
+        "romanization": "sangcheo"
+      },
+      "lt": {
+        "value": "Žaizda"
+      },
+      "lv": {
+        "value": "Brūce"
+      },
+      "mn": {
+        "value": "Шарх",
+        "romanization": "Sharkh"
+      },
+      "ms": {
+        "value": "Luka"
+      },
+      "nb": {
+        "value": "Sår",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Wond",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Rana"
+      },
+      "pt-BR": {
+        "value": "Ferida",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Ferida",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Rană"
+      },
+      "ru": {
+        "value": "Рана",
+        "romanization": "Rana"
+      },
+      "sk": {
+        "value": "Rana"
+      },
+      "sl": {
+        "value": "Rana"
+      },
+      "sq": {
+        "value": "Plagë"
+      },
+      "sv": {
+        "value": "Sår",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Jeraha"
+      },
+      "th": {
+        "value": "บาดแผล",
+        "romanization": "bat phlae"
+      },
+      "tr": {
+        "value": "Yara"
+      },
+      "uk": {
+        "value": "Рана",
+        "romanization": "Rana"
+      },
+      "ur": {
+        "value": "زخم",
+        "romanization": "zakhm"
+      },
+      "uz": {
+        "value": "Yara"
+      },
+      "vi": {
+        "value": "Vết thương"
+      },
+      "zh": {
+        "value": "伤口",
+        "romanization": "shāngkǒu"
+      }
+    },
+    "burn": {
+      "ar": {
+        "value": "حرق",
+        "romanization": "harq"
+      },
+      "az": {
+        "value": "Yanıq"
+      },
+      "be": {
+        "value": "Апёк"
+      },
+      "bg": {
+        "value": "Изгаряне",
+        "romanization": "Izgaryane"
+      },
+      "bn": {
+        "value": "পোড়া",
+        "romanization": "poṛa"
+      },
+      "ca": {
+        "value": "Cremada",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Popálenina"
+      },
+      "da": {
+        "value": "Brandsår",
+        "article": "et"
+      },
+      "de": {
+        "value": "Verbrennung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Έγκαυμα",
+        "article": "το",
+        "romanization": "Engavma"
+      },
+      "en": {
+        "value": "Burn"
+      },
+      "es": {
+        "value": "Quemadura",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سوختگی",
+        "romanization": "sukhtegi"
+      },
+      "fi": {
+        "value": "Palovamma"
+      },
+      "fil": {
+        "value": "Paso"
+      },
+      "fr": {
+        "value": "Brûlure",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Dó"
+      },
+      "ha": {
+        "value": "Ƙonewa"
+      },
+      "he": {
+        "value": "כוויה",
+        "romanization": "kviya"
+      },
+      "hi": {
+        "value": "जलने का घाव",
+        "romanization": "jalne kā ghāv"
+      },
+      "hu": {
+        "value": "Égés"
+      },
+      "hr": {
+        "value": "Opeklina"
+      },
+      "id": {
+        "value": "Luka bakar"
+      },
+      "is": {
+        "value": "Bruni"
+      },
+      "it": {
+        "value": "Ustione",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "やけど",
+        "hiragana": "やけど",
+        "katakana": "ヤケド",
+        "kanji": "火傷",
+        "romanization": "yakedo"
+      },
+      "ko": {
+        "value": "화상",
+        "romanization": "hwasang"
+      },
+      "lt": {
+        "value": "Nudegimas"
+      },
+      "lv": {
+        "value": "Apdegums"
+      },
+      "mn": {
+        "value": "Түлэгдэлт",
+        "romanization": "Tülegdelt"
+      },
+      "ms": {
+        "value": "Lecur"
+      },
+      "nb": {
+        "value": "Brannsår",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Brandwond",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Oparzenie"
+      },
+      "pt-BR": {
+        "value": "Queimadura",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Queimadura",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Arsură"
+      },
+      "ru": {
+        "value": "Ожог",
+        "romanization": "Ozhog"
+      },
+      "sk": {
+        "value": "Popálenina"
+      },
+      "sl": {
+        "value": "Opeklina"
+      },
+      "sq": {
+        "value": "Djegie"
+      },
+      "sv": {
+        "value": "Brännskada",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kuungua"
+      },
+      "th": {
+        "value": "แผลไหม้",
+        "romanization": "phlae mai"
+      },
+      "tr": {
+        "value": "Yanık"
+      },
+      "uk": {
+        "value": "Опік",
+        "romanization": "Opik"
+      },
+      "ur": {
+        "value": "جلنے کا زخم",
+        "romanization": "jalne kā zakhm"
+      },
+      "uz": {
+        "value": "Kuyish"
+      },
+      "vi": {
+        "value": "Bỏng"
+      },
+      "zh": {
+        "value": "烧伤",
+        "romanization": "shāoshāng"
+      }
+    },
+    "fracture": {
+      "ar": {
+        "value": "كسر",
+        "romanization": "kasr"
+      },
+      "az": {
+        "value": "Sınıq"
+      },
+      "be": {
+        "value": "Пералом"
+      },
+      "bg": {
+        "value": "Фрактура",
+        "romanization": "Fraktura"
+      },
+      "bn": {
+        "value": "হাড় ভাঙা",
+        "romanization": "haṛ bhanga"
+      },
+      "ca": {
+        "value": "Fractura",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Zlomenina"
+      },
+      "da": {
+        "value": "Knoglebrud",
+        "article": "et"
+      },
+      "de": {
+        "value": "Fraktur",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κάταγμα",
+        "article": "το",
+        "romanization": "Katagma"
+      },
+      "en": {
+        "value": "Fracture"
+      },
+      "es": {
+        "value": "Fractura",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شکستگی",
+        "romanization": "shekastegi"
+      },
+      "fi": {
+        "value": "Murtuma"
+      },
+      "fil": {
+        "value": "Bali"
+      },
+      "fr": {
+        "value": "Fracture",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Briseadh"
+      },
+      "ha": {
+        "value": "Karaya"
+      },
+      "he": {
+        "value": "שבר",
+        "romanization": "shever"
+      },
+      "hi": {
+        "value": "फ़्रैक्चर",
+        "romanization": "fraikchar"
+      },
+      "hu": {
+        "value": "Törés"
+      },
+      "hr": {
+        "value": "Prijelom"
+      },
+      "id": {
+        "value": "Patah tulang"
+      },
+      "is": {
+        "value": "Beinbrot"
+      },
+      "it": {
+        "value": "Frattura",
+        "article": "la"
+      },
+      "ja": {
+        "value": "骨折",
+        "hiragana": "こっせつ",
+        "katakana": "コッセツ",
+        "kanji": "骨折",
+        "romanization": "kossetsu"
+      },
+      "ko": {
+        "value": "골절",
+        "romanization": "goljeol"
+      },
+      "lt": {
+        "value": "Lūžis"
+      },
+      "lv": {
+        "value": "Lūzums"
+      },
+      "mn": {
+        "value": "Хугарал",
+        "romanization": "Khugaral"
+      },
+      "ms": {
+        "value": "Patah"
+      },
+      "nb": {
+        "value": "Brudd",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Botbreuk",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Złamanie"
+      },
+      "pt-BR": {
+        "value": "Fratura",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Fratura",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Fractură"
+      },
+      "ru": {
+        "value": "Перелом",
+        "romanization": "Perelom"
+      },
+      "sk": {
+        "value": "Zlomenina"
+      },
+      "sl": {
+        "value": "Zlom"
+      },
+      "sq": {
+        "value": "Thyerje"
+      },
+      "sv": {
+        "value": "Fraktur",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mvunjiko wa mfupa"
+      },
+      "th": {
+        "value": "กระดูกหัก",
+        "romanization": "kraduk hak"
+      },
+      "tr": {
+        "value": "Kırık"
+      },
+      "uk": {
+        "value": "Перелом",
+        "romanization": "Perelom"
+      },
+      "ur": {
+        "value": "فریکچر",
+        "romanization": "fraikchar"
+      },
+      "uz": {
+        "value": "Siniq"
+      },
+      "vi": {
+        "value": "Gãy xương"
+      },
+      "zh": {
+        "value": "骨折",
+        "romanization": "gǔzhé"
+      }
+    },
+    "surgery": {
+      "ar": {
+        "value": "جراحة",
+        "romanization": "jiraha"
+      },
+      "az": {
+        "value": "Cərrahiyyə əməliyyatı"
+      },
+      "be": {
+        "value": "Хірургічная аперацыя"
+      },
+      "bg": {
+        "value": "Операция",
+        "romanization": "Operatsiya"
+      },
+      "bn": {
+        "value": "সার্জারি",
+        "romanization": "sarjari"
+      },
+      "ca": {
+        "value": "Cirurgia",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Operace"
+      },
+      "da": {
+        "value": "Operation",
+        "article": "en"
+      },
+      "de": {
+        "value": "Operation",
+        "article": "die"
+      },
+      "el": {
+        "value": "Εγχείρηση",
+        "article": "η",
+        "romanization": "Encheirisi"
+      },
+      "en": {
+        "value": "Surgery"
+      },
+      "es": {
+        "value": "Operación",
+        "article": "la"
+      },
+      "fa": {
+        "value": "جراحی",
+        "romanization": "jarahi"
+      },
+      "fi": {
+        "value": "Leikkaus"
+      },
+      "fil": {
+        "value": "Operasyon"
+      },
+      "fr": {
+        "value": "Chirurgie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Máinliacht"
+      },
+      "ha": {
+        "value": "Tiyata"
+      },
+      "he": {
+        "value": "ניתוח",
+        "romanization": "nituakh"
+      },
+      "hi": {
+        "value": "ऑपरेशन",
+        "romanization": "opareshan"
+      },
+      "hu": {
+        "value": "Műtét"
+      },
+      "hr": {
+        "value": "Operacija"
+      },
+      "id": {
+        "value": "Pembedahan"
+      },
+      "is": {
+        "value": "Skurðaðgerð"
+      },
+      "it": {
+        "value": "Operazione",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "手術",
+        "hiragana": "しゅじゅつ",
+        "katakana": "シュジュツ",
+        "kanji": "手術",
+        "romanization": "shujutsu"
+      },
+      "ko": {
+        "value": "수술",
+        "romanization": "susul"
+      },
+      "lt": {
+        "value": "Operacija"
+      },
+      "lv": {
+        "value": "Operācija"
+      },
+      "mn": {
+        "value": "Мэс засал",
+        "romanization": "Mes zasal"
+      },
+      "ms": {
+        "value": "Pembedahan"
+      },
+      "nb": {
+        "value": "Kirurgi"
+      },
+      "nl": {
+        "value": "Operatie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Operacja"
+      },
+      "pt-BR": {
+        "value": "Cirurgia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cirurgia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Intervenție chirurgicală"
+      },
+      "ru": {
+        "value": "Хирургическая операция",
+        "romanization": "Khirurgicheskaya operatsiya"
+      },
+      "sk": {
+        "value": "Operácia"
+      },
+      "sl": {
+        "value": "Operacija"
+      },
+      "sq": {
+        "value": "Operacion"
+      },
+      "sv": {
+        "value": "Operation",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Upasuaji"
+      },
+      "th": {
+        "value": "การผ่าตัด",
+        "romanization": "kan phatat"
+      },
+      "tr": {
+        "value": "Ameliyat"
+      },
+      "uk": {
+        "value": "Операція",
+        "romanization": "Operatsiya"
+      },
+      "ur": {
+        "value": "سرجری",
+        "romanization": "sarjarī"
+      },
+      "uz": {
+        "value": "Jarrohlik"
+      },
+      "vi": {
+        "value": "Phẫu thuật"
+      },
+      "zh": {
+        "value": "手术",
+        "romanization": "shǒushù"
+      }
+    },
+    "injection": {
+      "with_image": true,
+      "ar": {
+        "value": "حقنة",
+        "romanization": "huqna"
+      },
+      "az": {
+        "value": "İnyeksiya"
+      },
+      "be": {
+        "value": "Ін’екцыя"
+      },
+      "bg": {
+        "value": "Инжекция",
+        "romanization": "Inzhektsiya"
+      },
+      "bn": {
+        "value": "ইনজেকশন",
+        "romanization": "injekshon"
+      },
+      "ca": {
+        "value": "Injecció",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Injekce"
+      },
+      "da": {
+        "value": "Indsprøjtning",
+        "article": "en"
+      },
+      "de": {
+        "value": "Injektion",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ένεση",
+        "article": "η",
+        "romanization": "Enesi"
+      },
+      "en": {
+        "value": "Injection"
+      },
+      "es": {
+        "value": "Inyección",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تزریق",
+        "romanization": "tazrigh"
+      },
+      "fi": {
+        "value": "Injektio"
+      },
+      "fil": {
+        "value": "Iniksyon"
+      },
+      "fr": {
+        "value": "Injection",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Instealladh"
+      },
+      "ha": {
+        "value": "Allura"
+      },
+      "he": {
+        "value": "זריקה",
+        "romanization": "zrika"
+      },
+      "hi": {
+        "value": "इंजेक्शन",
+        "romanization": "injekshan"
+      },
+      "hu": {
+        "value": "Injekció"
+      },
+      "hr": {
+        "value": "Injekcija"
+      },
+      "id": {
+        "value": "Suntikan"
+      },
+      "is": {
+        "value": "Sprauta"
+      },
+      "it": {
+        "value": "Iniezione",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "注射",
+        "hiragana": "ちゅうしゃ",
+        "katakana": "チュウシャ",
+        "kanji": "注射",
+        "romanization": "chūsha"
+      },
+      "ko": {
+        "value": "주사",
+        "romanization": "jusa"
+      },
+      "lt": {
+        "value": "Injekcija"
+      },
+      "lv": {
+        "value": "Injekcija"
+      },
+      "mn": {
+        "value": "Тарилга",
+        "romanization": "Tarilga"
+      },
+      "ms": {
+        "value": "Suntikan"
+      },
+      "nb": {
+        "value": "Injeksjon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Injectie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zastrzyk"
+      },
+      "pt-BR": {
+        "value": "Injeção",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Injeção",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Injecție"
+      },
+      "ru": {
+        "value": "Инъекция",
+        "romanization": "Inyektsiya"
+      },
+      "sk": {
+        "value": "Injekcia"
+      },
+      "sl": {
+        "value": "Injekcija"
+      },
+      "sq": {
+        "value": "Injeksion"
+      },
+      "sv": {
+        "value": "Injektion",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sindano"
+      },
+      "th": {
+        "value": "การฉีดยา",
+        "romanization": "kan chit ya"
+      },
+      "tr": {
+        "value": "Enjeksiyon"
+      },
+      "uk": {
+        "value": "Ін’єкція",
+        "romanization": "Inyektsiya"
+      },
+      "ur": {
+        "value": "انجکشن",
+        "romanization": "injekshan"
+      },
+      "uz": {
+        "value": "Ukol"
+      },
+      "vi": {
+        "value": "Tiêm"
+      },
+      "zh": {
+        "value": "注射",
+        "romanization": "zhùshè"
+      }
+    },
+    "pregnancy": {
+      "with_image": true,
+      "ar": {
+        "value": "حمل",
+        "romanization": "haml"
+      },
+      "az": {
+        "value": "Hamiləlik"
+      },
+      "be": {
+        "value": "Цяжарнасць"
+      },
+      "bg": {
+        "value": "Бременност",
+        "romanization": "Bremennost"
+      },
+      "bn": {
+        "value": "গর্ভাবস্থা",
+        "romanization": "gorbhabostha"
+      },
+      "ca": {
+        "value": "Embaràs",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Těhotenství"
+      },
+      "da": {
+        "value": "Graviditet",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schwangerschaft",
+        "article": "die"
+      },
+      "el": {
+        "value": "Εγκυμοσύνη",
+        "article": "η",
+        "romanization": "Engymosyni"
+      },
+      "en": {
+        "value": "Pregnancy"
+      },
+      "es": {
+        "value": "Embarazo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بارداری",
+        "romanization": "bardari"
+      },
+      "fi": {
+        "value": "Raskaus"
+      },
+      "fil": {
+        "value": "Pagbubuntis"
+      },
+      "fr": {
+        "value": "Grossesse",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Toircheas"
+      },
+      "ha": {
+        "value": "Ciki"
+      },
+      "he": {
+        "value": "הריון",
+        "romanization": "herayon"
+      },
+      "hi": {
+        "value": "गर्भावस्था",
+        "romanization": "garbhāvasthā"
+      },
+      "hu": {
+        "value": "Terhesség"
+      },
+      "hr": {
+        "value": "Trudnoća"
+      },
+      "id": {
+        "value": "Kehamilan"
+      },
+      "is": {
+        "value": "Meðganga"
+      },
+      "it": {
+        "value": "Gravidanza",
+        "article": "la"
+      },
+      "ja": {
+        "value": "妊娠",
+        "hiragana": "にんしん",
+        "katakana": "ニンシン",
+        "kanji": "妊娠",
+        "romanization": "ninshin"
+      },
+      "ko": {
+        "value": "임신",
+        "romanization": "imsin"
+      },
+      "lt": {
+        "value": "Nėštumas"
+      },
+      "lv": {
+        "value": "Grūtniecība"
+      },
+      "mn": {
+        "value": "Жирэмслэлт",
+        "romanization": "Jiremslelt"
+      },
+      "ms": {
+        "value": "Kehamilan"
+      },
+      "nb": {
+        "value": "Svangerskap",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Zwangerschap",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ciąża"
+      },
+      "pt-BR": {
+        "value": "Gravidez",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Gravidez",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sarcină"
+      },
+      "ru": {
+        "value": "Беременность",
+        "romanization": "Beremennost"
+      },
+      "sk": {
+        "value": "Tehotenstvo"
+      },
+      "sl": {
+        "value": "Nosečnost"
+      },
+      "sq": {
+        "value": "Shtatzëni"
+      },
+      "sv": {
+        "value": "Graviditet",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ujauzito"
+      },
+      "th": {
+        "value": "การตั้งครรภ์",
+        "romanization": "kan tang khan"
+      },
+      "tr": {
+        "value": "Gebelik"
+      },
+      "uk": {
+        "value": "Вагітність",
+        "romanization": "Vahitnist"
+      },
+      "ur": {
+        "value": "حمل",
+        "romanization": "hamal"
+      },
+      "uz": {
+        "value": "Homiladorlik"
+      },
+      "vi": {
+        "value": "Thai kỳ"
+      },
+      "zh": {
+        "value": "怀孕",
+        "romanization": "huáiyùn"
+      }
+    },
+    "virus": {
+      "with_image": true,
+      "ar": {
+        "value": "فيروس",
+        "romanization": "fayrus"
+      },
+      "az": {
+        "value": "Virus"
+      },
+      "be": {
+        "value": "Вірус"
+      },
+      "bg": {
+        "value": "Вирус",
+        "romanization": "Virus"
+      },
+      "bn": {
+        "value": "ভাইরাস",
+        "romanization": "bhairas"
+      },
+      "ca": {
+        "value": "Virus",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Virus"
+      },
+      "da": {
+        "value": "Virus",
+        "article": "et"
+      },
+      "de": {
+        "value": "Virus",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ιός",
+        "article": "ο",
+        "romanization": "Ios"
+      },
+      "en": {
+        "value": "Virus"
+      },
+      "es": {
+        "value": "Virus",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ویروس",
+        "romanization": "virus"
+      },
+      "fi": {
+        "value": "Virus"
+      },
+      "fil": {
+        "value": "Birus"
+      },
+      "fr": {
+        "value": "Virus",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Víreas"
+      },
+      "ha": {
+        "value": "Ƙwayar cuta"
+      },
+      "he": {
+        "value": "נגיף",
+        "romanization": "nagif"
+      },
+      "hi": {
+        "value": "वायरस",
+        "romanization": "vāyras"
+      },
+      "hu": {
+        "value": "Vírus"
+      },
+      "hr": {
+        "value": "Virus"
+      },
+      "id": {
+        "value": "Virus"
+      },
+      "is": {
+        "value": "Veira"
+      },
+      "it": {
+        "value": "Virus",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ウイルス",
+        "hiragana": "ういるす",
+        "katakana": "ウイルス",
+        "romanization": "uirusu"
+      },
+      "ko": {
+        "value": "바이러스",
+        "romanization": "baireoseu"
+      },
+      "lt": {
+        "value": "Virusas"
+      },
+      "lv": {
+        "value": "Vīruss"
+      },
+      "mn": {
+        "value": "Вирус",
+        "romanization": "Virus"
+      },
+      "ms": {
+        "value": "Virus"
+      },
+      "nb": {
+        "value": "Virus",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Virus",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Wirus"
+      },
+      "pt-BR": {
+        "value": "Vírus",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Vírus",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Virus"
+      },
+      "ru": {
+        "value": "Вирус",
+        "romanization": "Virus"
+      },
+      "sk": {
+        "value": "Vírus"
+      },
+      "sl": {
+        "value": "Virus"
+      },
+      "sq": {
+        "value": "Virus"
+      },
+      "sv": {
+        "value": "Virus",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Virusi"
+      },
+      "th": {
+        "value": "ไวรัส",
+        "romanization": "wairat"
+      },
+      "tr": {
+        "value": "Virüs"
+      },
+      "uk": {
+        "value": "Вірус",
+        "romanization": "Virus"
+      },
+      "ur": {
+        "value": "وائرس",
+        "romanization": "wāiras"
+      },
+      "uz": {
+        "value": "Virus"
+      },
+      "vi": {
+        "value": "Vi-rút"
+      },
+      "zh": {
+        "value": "病毒",
+        "romanization": "bìngdú"
+      }
+    },
+    "bacteria": {
+      "ar": {
+        "value": "بكتيريا",
+        "romanization": "baktiriya"
+      },
+      "az": {
+        "value": "Bakteriya"
+      },
+      "be": {
+        "value": "Бактэрыі"
+      },
+      "bg": {
+        "value": "Бактерии",
+        "romanization": "Bakterii"
+      },
+      "bn": {
+        "value": "ব্যাকটেরিয়া",
+        "romanization": "bakṭeriya"
+      },
+      "ca": {
+        "value": "Bacteris",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Bakterie"
+      },
+      "da": {
+        "value": "Bakterier"
+      },
+      "de": {
+        "value": "Bakterien",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βακτήρια",
+        "article": "τα",
+        "romanization": "Vaktiria"
+      },
+      "en": {
+        "value": "Bacteria"
+      },
+      "es": {
+        "value": "Bacterias",
+        "article": "las"
+      },
+      "fa": {
+        "value": "باکتری",
+        "romanization": "bakteri"
+      },
+      "fi": {
+        "value": "Bakteerit"
+      },
+      "fil": {
+        "value": "Bakterya"
+      },
+      "fr": {
+        "value": "Bactéries",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Baictéir"
+      },
+      "ha": {
+        "value": "Ƙwayoyin cuta"
+      },
+      "he": {
+        "value": "חיידק",
+        "romanization": "khaydak"
+      },
+      "hi": {
+        "value": "जीवाणु",
+        "romanization": "jīvāṇu"
+      },
+      "hu": {
+        "value": "Baktériumok"
+      },
+      "hr": {
+        "value": "Bakterije"
+      },
+      "id": {
+        "value": "Bakteri"
+      },
+      "is": {
+        "value": "Bakteríur"
+      },
+      "it": {
+        "value": "Batteri",
+        "article": "i"
+      },
+      "ja": {
+        "value": "細菌",
+        "hiragana": "さいきん",
+        "katakana": "サイキン",
+        "kanji": "細菌",
+        "romanization": "saikin"
+      },
+      "ko": {
+        "value": "박테리아",
+        "romanization": "bakteria"
+      },
+      "lt": {
+        "value": "Bakterijos"
+      },
+      "lv": {
+        "value": "Baktērijas"
+      },
+      "mn": {
+        "value": "Бактери",
+        "romanization": "Bakteri"
+      },
+      "ms": {
+        "value": "Bakteria"
+      },
+      "nb": {
+        "value": "Bakterier"
+      },
+      "nl": {
+        "value": "Bacteriën",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Bakterie"
+      },
+      "pt-BR": {
+        "value": "Bactérias",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Bactéria",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bacterii"
+      },
+      "ru": {
+        "value": "Бактерия",
+        "romanization": "Bakteriya"
+      },
+      "sk": {
+        "value": "Baktérie"
+      },
+      "sl": {
+        "value": "Bakterija"
+      },
+      "sq": {
+        "value": "Bakterie"
+      },
+      "sv": {
+        "value": "Bakterier"
+      },
+      "sw": {
+        "value": "Bakteria"
+      },
+      "th": {
+        "value": "แบคทีเรีย",
+        "romanization": "baekthiria"
+      },
+      "tr": {
+        "value": "Bakteri"
+      },
+      "uk": {
+        "value": "Бактерії",
+        "romanization": "Bakteriyi"
+      },
+      "ur": {
+        "value": "بیکٹیریا",
+        "romanization": "baikṭīriyā"
+      },
+      "uz": {
+        "value": "Bakteriya"
+      },
+      "vi": {
+        "value": "Vi khuẩn"
+      },
+      "zh": {
+        "value": "细菌",
+        "romanization": "xìjūn"
+      }
+    },
+    "wheelchair": {
+      "with_image": true,
+      "ar": {
+        "value": "كرسي متحرك",
+        "romanization": "kursi mutaharrik"
+      },
+      "az": {
+        "value": "Əlil arabası"
+      },
+      "be": {
+        "value": "Інвалідны вазок"
+      },
+      "bg": {
+        "value": "Инвалидна количка",
+        "romanization": "Invalidna kolichka"
+      },
+      "bn": {
+        "value": "হুইলচেয়ার",
+        "romanization": "huilcheyar"
+      },
+      "ca": {
+        "value": "Cadira de rodes",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Invalidní vozík"
+      },
+      "da": {
+        "value": "Kørestol",
+        "article": "en"
+      },
+      "de": {
+        "value": "Rollstuhl",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αναπηρικό αμαξίδιο",
+        "article": "το",
+        "romanization": "Anapiriko amaxidio"
+      },
+      "en": {
+        "value": "Wheelchair"
+      },
+      "es": {
+        "value": "Silla de ruedas",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ویلچر",
+        "romanization": "vilcher"
+      },
+      "fi": {
+        "value": "Pyörätuoli"
+      },
+      "fil": {
+        "value": "Silyang de gulong"
+      },
+      "fr": {
+        "value": "Fauteuil roulant",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cathaoir rothaí"
+      },
+      "ha": {
+        "value": "Kujerar guragu"
+      },
+      "he": {
+        "value": "כסא גלגלים",
+        "romanization": "kise galgalim"
+      },
+      "hi": {
+        "value": "व्हीलचेयर",
+        "romanization": "vhīlcheyar"
+      },
+      "hu": {
+        "value": "Kerekesszék"
+      },
+      "hr": {
+        "value": "Invalidska kolica"
+      },
+      "id": {
+        "value": "Kursi roda"
+      },
+      "is": {
+        "value": "Hjólastóll"
+      },
+      "it": {
+        "value": "Sedia a rotelle",
+        "article": "la"
+      },
+      "ja": {
+        "value": "車椅子",
+        "hiragana": "くるまいす",
+        "katakana": "クルマイス",
+        "kanji": "車椅子",
+        "romanization": "kurumaisu"
+      },
+      "ko": {
+        "value": "휠체어",
+        "romanization": "hwilcheeo"
+      },
+      "lt": {
+        "value": "Neįgaliojo vežimėlis"
+      },
+      "lv": {
+        "value": "Ratiņkrēsls"
+      },
+      "mn": {
+        "value": "Тэргэнцэр",
+        "romanization": "Tergentser"
+      },
+      "ms": {
+        "value": "Kerusi roda"
+      },
+      "nb": {
+        "value": "Rullestol",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Rolstoel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wózek inwalidzki"
+      },
+      "pt-BR": {
+        "value": "Cadeira de rodas",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cadeira de rodas",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Scaun cu rotile"
+      },
+      "ru": {
+        "value": "Инвалидное кресло",
+        "romanization": "Invalidnoye kreslo"
+      },
+      "sk": {
+        "value": "Invalidný vozík"
+      },
+      "sl": {
+        "value": "Invalidski voziček"
+      },
+      "sq": {
+        "value": "Karrige me rrota"
+      },
+      "sv": {
+        "value": "Rullstol",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiti cha magurudumu"
+      },
+      "th": {
+        "value": "วีลแชร์",
+        "romanization": "winchae"
+      },
+      "tr": {
+        "value": "Tekerlekli sandalye"
+      },
+      "uk": {
+        "value": "Інвалідний візок",
+        "romanization": "Invalidnyy vizok"
+      },
+      "ur": {
+        "value": "وہیل چیئر",
+        "romanization": "whīl cheyar"
+      },
+      "uz": {
+        "value": "Nogironlar aravachasi"
+      },
+      "vi": {
+        "value": "Xe lăn"
+      },
+      "zh": {
+        "value": "轮椅",
+        "romanization": "lúnyǐ"
+      }
+    },
+    "crutch": {
+      "with_image": true,
+      "ar": {
+        "value": "عكاز",
+        "romanization": "ukkaz"
+      },
+      "az": {
+        "value": "Qoltuq ağacı"
+      },
+      "be": {
+        "value": "Кастыль"
+      },
+      "bg": {
+        "value": "Патерица",
+        "romanization": "Pateritsa"
+      },
+      "bn": {
+        "value": "ক্রাচ",
+        "romanization": "krach"
+      },
+      "ca": {
+        "value": "Crossa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Berle"
+      },
+      "da": {
+        "value": "Krykke",
+        "article": "en"
+      },
+      "de": {
+        "value": "Krücke",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πατερίτσα",
+        "article": "η",
+        "romanization": "Pateritsa"
+      },
+      "en": {
+        "value": "Crutch"
+      },
+      "es": {
+        "value": "Muleta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "عصای زیر بغل",
+        "romanization": "asa-ye zir-e baghal"
+      },
+      "fi": {
+        "value": "Kainalosauva"
+      },
+      "fil": {
+        "value": "Saklay"
+      },
+      "fr": {
+        "value": "Béquille",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Maide croise"
+      },
+      "ha": {
+        "value": "Sandar tafiya"
+      },
+      "he": {
+        "value": "קב",
+        "romanization": "kav"
+      },
+      "hi": {
+        "value": "बैसाखी",
+        "romanization": "baisākhī"
+      },
+      "hu": {
+        "value": "Mankó"
+      },
+      "hr": {
+        "value": "Štaka"
+      },
+      "id": {
+        "value": "Kruk"
+      },
+      "is": {
+        "value": "Hækja"
+      },
+      "it": {
+        "value": "Stampella",
+        "article": "la"
+      },
+      "ja": {
+        "value": "松葉杖",
+        "hiragana": "まつばづえ",
+        "katakana": "マツバヅエ",
+        "kanji": "松葉杖",
+        "romanization": "matsubazue"
+      },
+      "ko": {
+        "value": "목발",
+        "romanization": "mokbal"
+      },
+      "lt": {
+        "value": "Ramentas"
+      },
+      "lv": {
+        "value": "Kruķis"
+      },
+      "mn": {
+        "value": "Суга таяг",
+        "romanization": "Suga tayag"
+      },
+      "ms": {
+        "value": "Topang ketiak"
+      },
+      "nb": {
+        "value": "Krykke",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Kruk",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kula inwalidzka"
+      },
+      "pt-BR": {
+        "value": "Muleta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Muleta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cârjă"
+      },
+      "ru": {
+        "value": "Костыль",
+        "romanization": "Kostyl"
+      },
+      "sk": {
+        "value": "Barla"
+      },
+      "sl": {
+        "value": "Bergla"
+      },
+      "sq": {
+        "value": "Patericë"
+      },
+      "sv": {
+        "value": "Krycka",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mkongojo"
+      },
+      "th": {
+        "value": "ไม้ค้ำยัน",
+        "romanization": "mai kham yan"
+      },
+      "tr": {
+        "value": "Koltuk değneği"
+      },
+      "uk": {
+        "value": "Милиця",
+        "romanization": "Mylytsya"
+      },
+      "ur": {
+        "value": "بیساکھی",
+        "romanization": "baisākhī"
+      },
+      "uz": {
+        "value": "Qo‘ltiqtayoq"
+      },
+      "vi": {
+        "value": "Cái nạng"
+      },
+      "zh": {
+        "value": "拐杖",
+        "romanization": "guǎizhàng"
+      }
+    },
+    "stretcher": {
+      "with_image": true,
+      "ar": {
+        "value": "نقالة",
+        "romanization": "naqqala"
+      },
+      "az": {
+        "value": "Xərək"
+      },
+      "be": {
+        "value": "Насілкі"
+      },
+      "bg": {
+        "value": "Носилка",
+        "romanization": "Nosilka"
+      },
+      "bn": {
+        "value": "স্ট্রেচার",
+        "romanization": "sṭrechar"
+      },
+      "ca": {
+        "value": "Llitera",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Nosítka"
+      },
+      "da": {
+        "value": "Båre",
+        "article": "en"
+      },
+      "de": {
+        "value": "Krankentrage",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φορείο",
+        "article": "το",
+        "romanization": "Foreio"
+      },
+      "en": {
+        "value": "Stretcher"
+      },
+      "es": {
+        "value": "Camilla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "برانکارد",
+        "romanization": "barankard"
+      },
+      "fi": {
+        "value": "Paarit"
+      },
+      "fil": {
+        "value": "Istretser"
+      },
+      "fr": {
+        "value": "Brancard",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Sínteán"
+      },
+      "ha": {
+        "value": "Gadon asibiti"
+      },
+      "he": {
+        "value": "אלונקה",
+        "romanization": "alunka"
+      },
+      "hi": {
+        "value": "स्ट्रेचर",
+        "romanization": "sṭrechar"
+      },
+      "hu": {
+        "value": "Hordágy"
+      },
+      "hr": {
+        "value": "Nosila"
+      },
+      "id": {
+        "value": "Tandu"
+      },
+      "is": {
+        "value": "Börur"
+      },
+      "it": {
+        "value": "Barella",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ストレッチャー",
+        "hiragana": "すとれっちゃー",
+        "katakana": "ストレッチャー",
+        "romanization": "sutoretchā"
+      },
+      "ko": {
+        "value": "들것",
+        "romanization": "deulgeot"
+      },
+      "lt": {
+        "value": "Neštuvai"
+      },
+      "lv": {
+        "value": "Nestuves"
+      },
+      "mn": {
+        "value": "Дамнуурга",
+        "romanization": "Damnuurga"
+      },
+      "ms": {
+        "value": "Pengusung"
+      },
+      "nb": {
+        "value": "Båre",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Brancard",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Nosze"
+      },
+      "pt-BR": {
+        "value": "Maca",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Maca",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Targă"
+      },
+      "ru": {
+        "value": "Носилки",
+        "romanization": "Nosilki"
+      },
+      "sk": {
+        "value": "Nosidlá"
+      },
+      "sl": {
+        "value": "Nosila"
+      },
+      "sq": {
+        "value": "Barrelë"
+      },
+      "sv": {
+        "value": "Bår",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Machela"
+      },
+      "th": {
+        "value": "เปลหาม",
+        "romanization": "ple ham"
+      },
+      "tr": {
+        "value": "Sedye"
+      },
+      "uk": {
+        "value": "Ноші",
+        "romanization": "Noshi"
+      },
+      "ur": {
+        "value": "اسٹریچر",
+        "romanization": "sṭrechar"
+      },
+      "uz": {
+        "value": "Nosilka"
+      },
+      "vi": {
+        "value": "Cáng"
+      },
+      "zh": {
+        "value": "担架",
+        "romanization": "dānjià"
+      }
+    }
+  }
+}

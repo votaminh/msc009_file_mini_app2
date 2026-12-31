@@ -1,0 +1,2371 @@
+{
+  "default": {
+    "flower": {
+      "ar": {
+        "value": "زهرة",
+        "romanization": "zahra"
+      },
+      "az": {
+        "value": "Çiçək"
+      },
+      "be": {
+        "value": "Кветка"
+      },
+      "bg": {
+        "value": "Цвете",
+        "romanization": "Tsvete"
+      },
+      "bn": {
+        "value": "ফুল",
+        "romanization": "phul"
+      },
+      "ca": {
+        "value": "Flor",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Květina"
+      },
+      "da": {
+        "value": "Blomst",
+        "article": "en"
+      },
+      "de": {
+        "value": "Blume",
+        "article": "die"
+      },
+      "el": {
+        "value": "Λουλούδι",
+        "article": "το",
+        "romanization": "Louloudi"
+      },
+      "en": {
+        "value": "Flower"
+      },
+      "es": {
+        "value": "Flor",
+        "article": "la"
+      },
+      "fa": {
+        "value": "گل",
+        "romanization": "gol"
+      },
+      "fi": {
+        "value": "Kukka"
+      },
+      "fil": {
+        "value": "Bulaklak"
+      },
+      "fr": {
+        "value": "Fleur",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Bláth"
+      },
+      "ha": {
+        "value": "Fure"
+      },
+      "he": {
+        "value": "פרח",
+        "romanization": "perakh"
+      },
+      "hi": {
+        "value": "फूल",
+        "romanization": "phūl"
+      },
+      "hu": {
+        "value": "Virág"
+      },
+      "hr": {
+        "value": "Cvijet"
+      },
+      "id": {
+        "value": "Bunga"
+      },
+      "is": {
+        "value": "Blóm"
+      },
+      "it": {
+        "value": "Fiore",
+        "article": "il"
+      },
+      "ja": {
+        "value": "花",
+        "hiragana": "はな",
+        "katakana": "ハナ",
+        "kanji": "花",
+        "romanization": "hana"
+      },
+      "ko": {
+        "value": "꽃",
+        "romanization": "kkot"
+      },
+      "lt": {
+        "value": "Gėlė"
+      },
+      "lv": {
+        "value": "Puķe"
+      },
+      "mn": {
+        "value": "Цэцэг",
+        "romanization": "Tsetseg"
+      },
+      "ms": {
+        "value": "Bunga"
+      },
+      "nb": {
+        "value": "Blomst",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bloem",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kwiat"
+      },
+      "pt-BR": {
+        "value": "Flor",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Flor",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Floare"
+      },
+      "ru": {
+        "value": "Цветок",
+        "romanization": "Tsvetok"
+      },
+      "sk": {
+        "value": "Kvet"
+      },
+      "sl": {
+        "value": "Cvet"
+      },
+      "sq": {
+        "value": "Lule"
+      },
+      "sv": {
+        "value": "Blomma",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Maua"
+      },
+      "th": {
+        "value": "ดอกไม้",
+        "romanization": "dokmai"
+      },
+      "tr": {
+        "value": "Çiçek"
+      },
+      "uk": {
+        "value": "Квітка",
+        "romanization": "Kvitka"
+      },
+      "ur": {
+        "value": "پھول",
+        "romanization": "phūl"
+      },
+      "uz": {
+        "value": "Gul"
+      },
+      "vi": {
+        "value": "Hoa"
+      },
+      "zh": {
+        "value": "花",
+        "romanization": "huā"
+      }
+    },
+    "rose": {
+      "with_image": true,
+      "ar": {
+        "value": "وردة",
+        "romanization": "warda"
+      },
+      "az": {
+        "value": "Qızılgül"
+      },
+      "be": {
+        "value": "Ружа"
+      },
+      "bg": {
+        "value": "Роза",
+        "romanization": "Roza"
+      },
+      "bn": {
+        "value": "গোলাপ",
+        "romanization": "golap"
+      },
+      "ca": {
+        "value": "Rosa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Růže"
+      },
+      "da": {
+        "value": "Rose",
+        "article": "en"
+      },
+      "de": {
+        "value": "Rose",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τριαντάφυλλο",
+        "article": "το",
+        "romanization": "Triandafyllo"
+      },
+      "en": {
+        "value": "Rose"
+      },
+      "es": {
+        "value": "Rosa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "گل سرخ",
+        "romanization": "gol-e sorkh"
+      },
+      "fi": {
+        "value": "Ruusu"
+      },
+      "fil": {
+        "value": "Rosas"
+      },
+      "fr": {
+        "value": "Rose",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Rós"
+      },
+      "ha": {
+        "value": "Wardi"
+      },
+      "he": {
+        "value": "ורד",
+        "romanization": "vered"
+      },
+      "hi": {
+        "value": "गुलाब",
+        "romanization": "gulāb"
+      },
+      "hu": {
+        "value": "Rózsa"
+      },
+      "hr": {
+        "value": "Ruža"
+      },
+      "id": {
+        "value": "Mawar"
+      },
+      "is": {
+        "value": "Rós"
+      },
+      "it": {
+        "value": "Rosa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "バラ",
+        "hiragana": "ばら",
+        "katakana": "バラ",
+        "kanji": "薔薇",
+        "romanization": "bara"
+      },
+      "ko": {
+        "value": "장미",
+        "romanization": "jangmi"
+      },
+      "lt": {
+        "value": "Rožė"
+      },
+      "lv": {
+        "value": "Roze"
+      },
+      "mn": {
+        "value": "Сарнай",
+        "romanization": "Sarnay"
+      },
+      "ms": {
+        "value": "Bunga mawar"
+      },
+      "nb": {
+        "value": "Rose",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Roos",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Róża"
+      },
+      "pt-BR": {
+        "value": "Rosa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Rosa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Trandafir"
+      },
+      "ru": {
+        "value": "Роза",
+        "romanization": "Roza"
+      },
+      "sk": {
+        "value": "Ruža"
+      },
+      "sl": {
+        "value": "Vrtnica"
+      },
+      "sq": {
+        "value": "Trëndafil"
+      },
+      "sv": {
+        "value": "Ros",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Waridi"
+      },
+      "th": {
+        "value": "กุหลาบ",
+        "romanization": "kulap"
+      },
+      "tr": {
+        "value": "Gül"
+      },
+      "uk": {
+        "value": "Троянда",
+        "romanization": "Troyanda"
+      },
+      "ur": {
+        "value": "گلاب",
+        "romanization": "gulāb"
+      },
+      "uz": {
+        "value": "Atirgul"
+      },
+      "vi": {
+        "value": "Hoa hồng"
+      },
+      "zh": {
+        "value": "玫瑰",
+        "romanization": "méiguī"
+      }
+    },
+    "sunflower": {
+      "with_image": true,
+      "ar": {
+        "value": "عباد الشمس",
+        "romanization": "abbad ash-shams"
+      },
+      "az": {
+        "value": "Günəbaxan"
+      },
+      "be": {
+        "value": "Сланечнік"
+      },
+      "bg": {
+        "value": "Слънчоглед",
+        "romanization": "Slanchogled"
+      },
+      "bn": {
+        "value": "সূর্যমুখী",
+        "romanization": "surjomukhi"
+      },
+      "ca": {
+        "value": "Gira-sol",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Slunečnice"
+      },
+      "da": {
+        "value": "Solsikke",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sonnenblume",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ηλιοτρόπιο",
+        "article": "το",
+        "romanization": "Iliotropio"
+      },
+      "en": {
+        "value": "Sunflower"
+      },
+      "es": {
+        "value": "Girasol",
+        "article": "el"
+      },
+      "fa": {
+        "value": "گل آفتابگردان",
+        "romanization": "gol-e aftabgardan"
+      },
+      "fi": {
+        "value": "Auringonkukka"
+      },
+      "fil": {
+        "value": "Mirasol"
+      },
+      "fr": {
+        "value": "Tournesol",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Lus na gréine"
+      },
+      "ha": {
+        "value": "Furen rana"
+      },
+      "he": {
+        "value": "חמנייה",
+        "romanization": "khamaniya"
+      },
+      "hi": {
+        "value": "सूरजमुखी",
+        "romanization": "sūrajmukhī"
+      },
+      "hu": {
+        "value": "Napraforgó"
+      },
+      "hr": {
+        "value": "Suncokret"
+      },
+      "id": {
+        "value": "Bunga matahari"
+      },
+      "is": {
+        "value": "Sólblóm"
+      },
+      "it": {
+        "value": "Girasole",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ひまわり",
+        "hiragana": "ひまわり",
+        "katakana": "ヒマワリ",
+        "kanji": "向日葵",
+        "romanization": "himawari"
+      },
+      "ko": {
+        "value": "해바라기",
+        "romanization": "haebaragi"
+      },
+      "lt": {
+        "value": "Saulėgrąža"
+      },
+      "lv": {
+        "value": "Saulespuķe"
+      },
+      "mn": {
+        "value": "Наранцэцэг",
+        "romanization": "Narantsetseg"
+      },
+      "ms": {
+        "value": "Bunga matahari"
+      },
+      "nb": {
+        "value": "Solsikke",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Zonnebloem",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Słonecznik"
+      },
+      "pt-BR": {
+        "value": "Girassol",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Girassol",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Floarea-soarelui"
+      },
+      "ru": {
+        "value": "Подсолнух",
+        "romanization": "Podsolnukh"
+      },
+      "sk": {
+        "value": "Slnečnica"
+      },
+      "sl": {
+        "value": "Sončnica"
+      },
+      "sq": {
+        "value": "Luledielli"
+      },
+      "sv": {
+        "value": "Solros",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Alizeti"
+      },
+      "th": {
+        "value": "ทานตะวัน",
+        "romanization": "thantawan"
+      },
+      "tr": {
+        "value": "Ayçiçeği"
+      },
+      "uk": {
+        "value": "Соняшник",
+        "romanization": "Sonyashnyk"
+      },
+      "ur": {
+        "value": "سورج مکھی",
+        "romanization": "sūraj mukhī"
+      },
+      "uz": {
+        "value": "Kungaboqar"
+      },
+      "vi": {
+        "value": "Hoa hướng dương"
+      },
+      "zh": {
+        "value": "向日葵",
+        "romanization": "xiàngrìkuí"
+      }
+    },
+    "tulip": {
+      "with_image": true,
+      "ar": {
+        "value": "توليب",
+        "romanization": "tulib"
+      },
+      "az": {
+        "value": "Lalə"
+      },
+      "be": {
+        "value": "Цюльпан"
+      },
+      "bg": {
+        "value": "Лале",
+        "romanization": "Lale"
+      },
+      "bn": {
+        "value": "টিউলিপ",
+        "romanization": "ṭiulip"
+      },
+      "ca": {
+        "value": "Tulipa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Tulipán"
+      },
+      "da": {
+        "value": "Tulipan",
+        "article": "en"
+      },
+      "de": {
+        "value": "Tulpe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τουλίπα",
+        "article": "η",
+        "romanization": "Toulipa"
+      },
+      "en": {
+        "value": "Tulip"
+      },
+      "es": {
+        "value": "Tulipán",
+        "article": "el"
+      },
+      "fa": {
+        "value": "لاله",
+        "romanization": "laleh"
+      },
+      "fi": {
+        "value": "Tulppaani"
+      },
+      "fil": {
+        "value": "Tulip"
+      },
+      "fr": {
+        "value": "Tulipe",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Tiúilip"
+      },
+      "ha": {
+        "value": "Tulif"
+      },
+      "he": {
+        "value": "צבעוני",
+        "romanization": "tsiv'oni"
+      },
+      "hi": {
+        "value": "ट्यूलिप",
+        "romanization": "ṭyūlip"
+      },
+      "hu": {
+        "value": "Tulipán"
+      },
+      "hr": {
+        "value": "Tulipan"
+      },
+      "id": {
+        "value": "Bunga tulip"
+      },
+      "is": {
+        "value": "Túlipani"
+      },
+      "it": {
+        "value": "Tulipano",
+        "article": "il"
+      },
+      "ja": {
+        "value": "チューリップ",
+        "hiragana": "ちゅーりっぷ",
+        "katakana": "チューリップ",
+        "romanization": "chūrippu"
+      },
+      "ko": {
+        "value": "튤립",
+        "romanization": "tyullip"
+      },
+      "lt": {
+        "value": "Tulpė"
+      },
+      "lv": {
+        "value": "Tulpe"
+      },
+      "mn": {
+        "value": "Алтанзул",
+        "romanization": "Altanzul"
+      },
+      "ms": {
+        "value": "Bunga tulip"
+      },
+      "nb": {
+        "value": "Tulipan",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Tulp",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Tulipan"
+      },
+      "pt-BR": {
+        "value": "Tulipa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Tulipa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Lalea"
+      },
+      "ru": {
+        "value": "Тюльпан",
+        "romanization": "Tyulpan"
+      },
+      "sk": {
+        "value": "Tulipán"
+      },
+      "sl": {
+        "value": "Tulipan"
+      },
+      "sq": {
+        "value": "Tulipan"
+      },
+      "sv": {
+        "value": "Tulpan",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tulipu"
+      },
+      "th": {
+        "value": "ทิวลิป",
+        "romanization": "thiolip"
+      },
+      "tr": {
+        "value": "Lale"
+      },
+      "uk": {
+        "value": "Тюльпан",
+        "romanization": "Tyulpan"
+      },
+      "ur": {
+        "value": "ٹیولپ",
+        "romanization": "ṭyūlip"
+      },
+      "uz": {
+        "value": "Lola"
+      },
+      "vi": {
+        "value": "Hoa tulip"
+      },
+      "zh": {
+        "value": "郁金香",
+        "romanization": "yùjīnxiāng"
+      }
+    },
+    "daisy": {
+      "with_image": true,
+      "ar": {
+        "value": "أقحوان",
+        "romanization": "uqhuwan"
+      },
+      "az": {
+        "value": "Çobanyastığı"
+      },
+      "be": {
+        "value": "Маргарытка"
+      },
+      "bg": {
+        "value": "Маргаритка",
+        "romanization": "Margaritka"
+      },
+      "bn": {
+        "value": "ডেইজি",
+        "romanization": "ḍeiji"
+      },
+      "ca": {
+        "value": "Margarida",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Sedmikráska"
+      },
+      "da": {
+        "value": "Tusindfryd",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gänseblümchen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μαργαρίτα",
+        "article": "η",
+        "romanization": "Margarita"
+      },
+      "en": {
+        "value": "Daisy"
+      },
+      "es": {
+        "value": "Margarita",
+        "article": "la"
+      },
+      "fa": {
+        "value": "گل مینا",
+        "romanization": "gol-e mina"
+      },
+      "fi": {
+        "value": "Päivänkakkara"
+      },
+      "fil": {
+        "value": "Margarita"
+      },
+      "fr": {
+        "value": "Pâquerette",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Nóinín"
+      },
+      "ha": {
+        "value": "Deji"
+      },
+      "he": {
+        "value": "חיננית",
+        "romanization": "khinanit"
+      },
+      "hi": {
+        "value": "गुलबहार",
+        "romanization": "gulbahār"
+      },
+      "hu": {
+        "value": "Százszorszép"
+      },
+      "hr": {
+        "value": "Tratinčica"
+      },
+      "id": {
+        "value": "Bunga aster"
+      },
+      "is": {
+        "value": "Fagurfífill"
+      },
+      "it": {
+        "value": "Margherita",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ヒナギク",
+        "hiragana": "ひなぎく",
+        "katakana": "ヒナギク",
+        "kanji": "雛菊",
+        "romanization": "hinagiku"
+      },
+      "ko": {
+        "value": "데이지",
+        "romanization": "deiji"
+      },
+      "lt": {
+        "value": "Ramunė"
+      },
+      "lv": {
+        "value": "Margrietiņa"
+      },
+      "mn": {
+        "value": "Ромашка",
+        "romanization": "Romashka"
+      },
+      "ms": {
+        "value": "Bunga daisi"
+      },
+      "nb": {
+        "value": "Tusenfryd",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Madeliefje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Stokrotka"
+      },
+      "pt-BR": {
+        "value": "Margarida",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Margarida",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Margaretă"
+      },
+      "ru": {
+        "value": "Маргаритка",
+        "romanization": "Margaritka"
+      },
+      "sk": {
+        "value": "Sedmokráska"
+      },
+      "sl": {
+        "value": "Marjetica"
+      },
+      "sq": {
+        "value": "Margaritë"
+      },
+      "sv": {
+        "value": "Tusensköna",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Daisy"
+      },
+      "th": {
+        "value": "เดซี่",
+        "romanization": "desi"
+      },
+      "tr": {
+        "value": "Papatya"
+      },
+      "uk": {
+        "value": "Ромашка",
+        "romanization": "Romashka"
+      },
+      "ur": {
+        "value": "گلِ بہار",
+        "romanization": "gul-e-bahār"
+      },
+      "uz": {
+        "value": "Margaritka"
+      },
+      "vi": {
+        "value": "Hoa cúc"
+      },
+      "zh": {
+        "value": "雏菊",
+        "romanization": "chújú"
+      }
+    },
+    "lily": {
+      "ar": {
+        "value": "زنبق",
+        "romanization": "zanbaq"
+      },
+      "az": {
+        "value": "Zanbaq"
+      },
+      "be": {
+        "value": "Лілія"
+      },
+      "bg": {
+        "value": "Лилия",
+        "romanization": "Liliya"
+      },
+      "bn": {
+        "value": "লিলি",
+        "romanization": "lili"
+      },
+      "ca": {
+        "value": "Lliri",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Lilie"
+      },
+      "da": {
+        "value": "Lilje",
+        "article": "en"
+      },
+      "de": {
+        "value": "Lilie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κρίνο",
+        "article": "το",
+        "romanization": "Krino"
+      },
+      "en": {
+        "value": "Lily"
+      },
+      "es": {
+        "value": "Lirio",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سوسن",
+        "romanization": "susan"
+      },
+      "fi": {
+        "value": "Lilja"
+      },
+      "fil": {
+        "value": "Liryo"
+      },
+      "fr": {
+        "value": "Lys",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Lile"
+      },
+      "ha": {
+        "value": "Lili"
+      },
+      "he": {
+        "value": "שושן",
+        "romanization": "shoshan"
+      },
+      "hi": {
+        "value": "लिली",
+        "romanization": "lilī"
+      },
+      "hu": {
+        "value": "Liliom"
+      },
+      "hr": {
+        "value": "Ljiljan"
+      },
+      "id": {
+        "value": "Bunga bakung"
+      },
+      "is": {
+        "value": "Lilja"
+      },
+      "it": {
+        "value": "Giglio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ユリ",
+        "hiragana": "ゆり",
+        "katakana": "ユリ",
+        "kanji": "百合",
+        "romanization": "yuri"
+      },
+      "ko": {
+        "value": "백합",
+        "romanization": "baekap"
+      },
+      "lt": {
+        "value": "Lelija"
+      },
+      "lv": {
+        "value": "Lilija"
+      },
+      "mn": {
+        "value": "Сараана",
+        "romanization": "Saraana"
+      },
+      "ms": {
+        "value": "Bunga lili"
+      },
+      "nb": {
+        "value": "Lilje",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Lelie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lilia"
+      },
+      "pt-BR": {
+        "value": "Lírio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Lírio",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Crin"
+      },
+      "ru": {
+        "value": "Лилия",
+        "romanization": "Liliya"
+      },
+      "sk": {
+        "value": "Ľalia"
+      },
+      "sl": {
+        "value": "Lilija"
+      },
+      "sq": {
+        "value": "Zambak"
+      },
+      "sv": {
+        "value": "Lilja",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Lili"
+      },
+      "th": {
+        "value": "ลิลลี่",
+        "romanization": "linli"
+      },
+      "tr": {
+        "value": "Zambak"
+      },
+      "uk": {
+        "value": "Лілія",
+        "romanization": "Liliya"
+      },
+      "ur": {
+        "value": "للی",
+        "romanization": "lilī"
+      },
+      "uz": {
+        "value": "Liliya"
+      },
+      "vi": {
+        "value": "Hoa loa kèn"
+      },
+      "zh": {
+        "value": "百合",
+        "romanization": "bǎihé"
+      }
+    },
+    "orchid": {
+      "with_image": true,
+      "ar": {
+        "value": "زهرة الأوركيد",
+        "romanization": "zahrat al-urkid"
+      },
+      "az": {
+        "value": "Orxideya"
+      },
+      "be": {
+        "value": "Архідэя"
+      },
+      "bg": {
+        "value": "Орхидея",
+        "romanization": "Orhideya"
+      },
+      "bn": {
+        "value": "অর্কিড",
+        "romanization": "orkiḍ"
+      },
+      "ca": {
+        "value": "Orquídia",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Orchidej"
+      },
+      "da": {
+        "value": "Orkide",
+        "article": "en"
+      },
+      "de": {
+        "value": "Orchidee",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ορχιδέα",
+        "article": "η",
+        "romanization": "Orchidea"
+      },
+      "en": {
+        "value": "Orchid"
+      },
+      "es": {
+        "value": "Orquídea",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ارکیده",
+        "romanization": "orkideh"
+      },
+      "fi": {
+        "value": "Orkidea"
+      },
+      "fil": {
+        "value": "Orkidya"
+      },
+      "fr": {
+        "value": "Orchidée",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Magairlín"
+      },
+      "ha": {
+        "value": "Okid"
+      },
+      "he": {
+        "value": "אורכידאה",
+        "romanization": "orkhide'a"
+      },
+      "hi": {
+        "value": "आर्किड",
+        "romanization": "ārkiḍ"
+      },
+      "hu": {
+        "value": "Orchidea"
+      },
+      "hr": {
+        "value": "Orhideja"
+      },
+      "id": {
+        "value": "Anggrek"
+      },
+      "is": {
+        "value": "Orkídea"
+      },
+      "it": {
+        "value": "Orchidea",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "蘭",
+        "hiragana": "らん",
+        "katakana": "ラン",
+        "kanji": "蘭",
+        "romanization": "ran"
+      },
+      "ko": {
+        "value": "난초",
+        "romanization": "nancho"
+      },
+      "lt": {
+        "value": "Orchidėja"
+      },
+      "lv": {
+        "value": "Orhideja"
+      },
+      "mn": {
+        "value": "Цахирмаа",
+        "romanization": "Tsakhirmaa"
+      },
+      "ms": {
+        "value": "Bunga anggerik"
+      },
+      "nb": {
+        "value": "Orkidé",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Orchidee",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Orchidea"
+      },
+      "pt-BR": {
+        "value": "Orquídea",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Orquídea",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Orhidee"
+      },
+      "ru": {
+        "value": "Орхидея",
+        "romanization": "Orkhideya"
+      },
+      "sk": {
+        "value": "Orchidea"
+      },
+      "sl": {
+        "value": "Orhideja"
+      },
+      "sq": {
+        "value": "Orkide"
+      },
+      "sv": {
+        "value": "Orkidé",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Orkidi"
+      },
+      "th": {
+        "value": "กล้วยไม้",
+        "romanization": "kluai mai"
+      },
+      "tr": {
+        "value": "Orkide"
+      },
+      "uk": {
+        "value": "Орхідея",
+        "romanization": "Orkhideya"
+      },
+      "ur": {
+        "value": "آرکڈ",
+        "romanization": "ārkiḍ"
+      },
+      "uz": {
+        "value": "Orxideya"
+      },
+      "vi": {
+        "value": "Hoa lan"
+      },
+      "zh": {
+        "value": "兰花",
+        "romanization": "lánhuā"
+      }
+    },
+    "violet": {
+      "ar": {
+        "value": "بنفسج",
+        "romanization": "banafsaj"
+      },
+      "az": {
+        "value": "Bənövşə"
+      },
+      "be": {
+        "value": "Фіялка"
+      },
+      "bg": {
+        "value": "Теменужка",
+        "romanization": "Temenuzhka"
+      },
+      "bn": {
+        "value": "ভায়োলেট",
+        "romanization": "bhayoleṭ"
+      },
+      "ca": {
+        "value": "Violeta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Fialka"
+      },
+      "da": {
+        "value": "Viol",
+        "article": "en"
+      },
+      "de": {
+        "value": "Veilchen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Βιολέτα",
+        "article": "η",
+        "romanization": "Violeta"
+      },
+      "en": {
+        "value": "Violet"
+      },
+      "es": {
+        "value": "Violeta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بنفشه",
+        "romanization": "banafsheh"
+      },
+      "fi": {
+        "value": "Orvokki"
+      },
+      "fil": {
+        "value": "Biyoleta"
+      },
+      "fr": {
+        "value": "Violette",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Sailchuach"
+      },
+      "ha": {
+        "value": "Fure mai shunayya"
+      },
+      "he": {
+        "value": "סיגלית",
+        "romanization": "sigalit"
+      },
+      "hi": {
+        "value": "बनफ़शा",
+        "romanization": "banafshā"
+      },
+      "hu": {
+        "value": "Ibolya"
+      },
+      "hr": {
+        "value": "Ljubičica"
+      },
+      "id": {
+        "value": "Violet"
+      },
+      "is": {
+        "value": "Fjóla"
+      },
+      "it": {
+        "value": "Violetta",
+        "article": "la"
+      },
+      "ja": {
+        "value": "すみれ",
+        "hiragana": "すみれ",
+        "katakana": "スミレ",
+        "kanji": "菫",
+        "romanization": "sumire"
+      },
+      "ko": {
+        "value": "제비꽃",
+        "romanization": "jebikkot"
+      },
+      "lt": {
+        "value": "Našlaitė"
+      },
+      "lv": {
+        "value": "Vijolīte"
+      },
+      "mn": {
+        "value": "Нил цэцэг",
+        "romanization": "Nil tsetseg"
+      },
+      "ms": {
+        "value": "Violet"
+      },
+      "nb": {
+        "value": "Fiol",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Viooltje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Fiołek"
+      },
+      "pt-BR": {
+        "value": "Violeta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Violeta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Violetă"
+      },
+      "ru": {
+        "value": "Фиалка",
+        "romanization": "Fialka"
+      },
+      "sk": {
+        "value": "Fialka"
+      },
+      "sl": {
+        "value": "Vijolica"
+      },
+      "sq": {
+        "value": "Vjollcë"
+      },
+      "sv": {
+        "value": "Viol",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Violeti"
+      },
+      "th": {
+        "value": "ไวโอเลต",
+        "romanization": "waiolet"
+      },
+      "tr": {
+        "value": "Menekşe"
+      },
+      "uk": {
+        "value": "Фіалка",
+        "romanization": "Fialka"
+      },
+      "ur": {
+        "value": "بنفشہ",
+        "romanization": "banafsha"
+      },
+      "uz": {
+        "value": "Binafsha"
+      },
+      "vi": {
+        "value": "Hoa tím"
+      },
+      "zh": {
+        "value": "紫罗兰",
+        "romanization": "zǐluólán"
+      }
+    },
+    "carnation": {
+      "ar": {
+        "value": "قرنفل",
+        "romanization": "qaranful"
+      },
+      "az": {
+        "value": "Qərənfil"
+      },
+      "be": {
+        "value": "Гваздзік"
+      },
+      "bg": {
+        "value": "Карамфил",
+        "romanization": "Karamfil"
+      },
+      "bn": {
+        "value": "কার্নেশন",
+        "romanization": "karneshon"
+      },
+      "ca": {
+        "value": "Clavell",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Karafiát"
+      },
+      "da": {
+        "value": "Nellike",
+        "article": "en"
+      },
+      "de": {
+        "value": "Nelke",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γαρίφαλο",
+        "article": "το",
+        "romanization": "Garifalo"
+      },
+      "en": {
+        "value": "Carnation"
+      },
+      "es": {
+        "value": "Clavel",
+        "article": "el"
+      },
+      "fa": {
+        "value": "میخک",
+        "romanization": "mikhak"
+      },
+      "fi": {
+        "value": "Neilikka"
+      },
+      "fil": {
+        "value": "Carnation"
+      },
+      "fr": {
+        "value": "Œillet",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Coróineach"
+      },
+      "ha": {
+        "value": "Karnashan"
+      },
+      "he": {
+        "value": "ציפורן",
+        "romanization": "tsiporen"
+      },
+      "hi": {
+        "value": "कार्नेशन",
+        "romanization": "kārneshan"
+      },
+      "hu": {
+        "value": "Szegfű"
+      },
+      "hr": {
+        "value": "Karanfil"
+      },
+      "id": {
+        "value": "Anyelir"
+      },
+      "is": {
+        "value": "Nellika"
+      },
+      "it": {
+        "value": "Garofano",
+        "article": "il"
+      },
+      "ja": {
+        "value": "カーネーション",
+        "hiragana": "かーねーしょん",
+        "katakana": "カーネーション",
+        "romanization": "kānēshon"
+      },
+      "ko": {
+        "value": "카네이션",
+        "romanization": "kaneisyeon"
+      },
+      "lt": {
+        "value": "Gvazdikas"
+      },
+      "lv": {
+        "value": "Neļķe"
+      },
+      "mn": {
+        "value": "Гвоздика",
+        "romanization": "Gvozdika"
+      },
+      "ms": {
+        "value": "Bunga teluki"
+      },
+      "nb": {
+        "value": "Nellik",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Anjer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Goździk"
+      },
+      "pt-BR": {
+        "value": "Cravo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cravo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Garoafă"
+      },
+      "ru": {
+        "value": "Гвоздика",
+        "romanization": "Gvozdika"
+      },
+      "sk": {
+        "value": "Klinček"
+      },
+      "sl": {
+        "value": "Nagelj"
+      },
+      "sq": {
+        "value": "Karafil"
+      },
+      "sv": {
+        "value": "Nejlika",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Karanesheni"
+      },
+      "th": {
+        "value": "คาร์เนชั่น",
+        "romanization": "khanechan"
+      },
+      "tr": {
+        "value": "Karanfil"
+      },
+      "uk": {
+        "value": "Гвоздика",
+        "romanization": "Hvozdyka"
+      },
+      "ur": {
+        "value": "کارنیشن",
+        "romanization": "kārneshan"
+      },
+      "uz": {
+        "value": "Chinnigul"
+      },
+      "vi": {
+        "value": "Hoa cẩm chướng"
+      },
+      "zh": {
+        "value": "康乃馨",
+        "romanization": "kāngnǎixīn"
+      }
+    },
+    "lotus": {
+      "ar": {
+        "value": "لوتس",
+        "romanization": "lutus"
+      },
+      "az": {
+        "value": "Şanagüllə"
+      },
+      "be": {
+        "value": "Лотас"
+      },
+      "bg": {
+        "value": "Лотос",
+        "romanization": "Lotos"
+      },
+      "bn": {
+        "value": "পদ্ম",
+        "romanization": "podmo"
+      },
+      "ca": {
+        "value": "Lotus",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Lotos"
+      },
+      "da": {
+        "value": "Lotus",
+        "article": "en"
+      },
+      "de": {
+        "value": "Lotus",
+        "article": "der"
+      },
+      "el": {
+        "value": "Λωτός",
+        "article": "ο",
+        "romanization": "Lotos"
+      },
+      "en": {
+        "value": "Lotus"
+      },
+      "es": {
+        "value": "Loto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "نیلوفر آبی",
+        "romanization": "nilufar-e abi"
+      },
+      "fi": {
+        "value": "Lootus"
+      },
+      "fil": {
+        "value": "Lotus"
+      },
+      "fr": {
+        "value": "Lotus",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Lóiteog"
+      },
+      "ha": {
+        "value": "Lotas"
+      },
+      "he": {
+        "value": "לוטוס",
+        "romanization": "lotus"
+      },
+      "hi": {
+        "value": "कमल",
+        "romanization": "kamal"
+      },
+      "hu": {
+        "value": "Lótusz"
+      },
+      "hr": {
+        "value": "Lotos"
+      },
+      "id": {
+        "value": "Teratai"
+      },
+      "is": {
+        "value": "Lótus"
+      },
+      "it": {
+        "value": "Loto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "蓮",
+        "hiragana": "はす",
+        "katakana": "ハス",
+        "kanji": "蓮",
+        "romanization": "hasu"
+      },
+      "ko": {
+        "value": "연꽃",
+        "romanization": "yeonkkot"
+      },
+      "lt": {
+        "value": "Lotosas"
+      },
+      "lv": {
+        "value": "Lotoss"
+      },
+      "mn": {
+        "value": "Бадамлянхуа",
+        "romanization": "Badamlyankhua"
+      },
+      "ms": {
+        "value": "Teratai"
+      },
+      "nb": {
+        "value": "Lotus",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Lotus",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lotos"
+      },
+      "pt-BR": {
+        "value": "Lótus",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Lótus",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Lotus"
+      },
+      "ru": {
+        "value": "Лотос",
+        "romanization": "Lotos"
+      },
+      "sk": {
+        "value": "Lotos"
+      },
+      "sl": {
+        "value": "Lotos"
+      },
+      "sq": {
+        "value": "Lotus"
+      },
+      "sv": {
+        "value": "Lotus",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Lotasi"
+      },
+      "th": {
+        "value": "บัว",
+        "romanization": "bua"
+      },
+      "tr": {
+        "value": "Nilüfer"
+      },
+      "uk": {
+        "value": "Лотос",
+        "romanization": "Lotos"
+      },
+      "ur": {
+        "value": "کنول",
+        "romanization": "kanwal"
+      },
+      "uz": {
+        "value": "Lotus"
+      },
+      "vi": {
+        "value": "Hoa sen"
+      },
+      "zh": {
+        "value": "莲花",
+        "romanization": "liánhuā"
+      }
+    },
+    "iris": {
+      "ar": {
+        "value": "سوسن",
+        "romanization": "sawsan"
+      },
+      "az": {
+        "value": "Süsən"
+      },
+      "be": {
+        "value": "Касач"
+      },
+      "bg": {
+        "value": "Ирис",
+        "romanization": "Iris"
+      },
+      "bn": {
+        "value": "আইরিস",
+        "romanization": "airis"
+      },
+      "ca": {
+        "value": "Iris",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Kosatec"
+      },
+      "da": {
+        "value": "Iris",
+        "article": "en"
+      },
+      "de": {
+        "value": "Iris",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ίριδα",
+        "article": "η",
+        "romanization": "Irida"
+      },
+      "en": {
+        "value": "Iris"
+      },
+      "es": {
+        "value": "Iris",
+        "article": "el"
+      },
+      "fa": {
+        "value": "زنبق",
+        "romanization": "zanbagh"
+      },
+      "fi": {
+        "value": "Kurjenmiekka"
+      },
+      "fil": {
+        "value": "Iris"
+      },
+      "fr": {
+        "value": "Iris",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Feileastram"
+      },
+      "ha": {
+        "value": "Ayiris"
+      },
+      "he": {
+        "value": "איריס",
+        "romanization": "iris"
+      },
+      "hi": {
+        "value": "आइरिस",
+        "romanization": "āiris"
+      },
+      "hu": {
+        "value": "Írisz"
+      },
+      "hr": {
+        "value": "Perunika"
+      },
+      "id": {
+        "value": "Iris"
+      },
+      "is": {
+        "value": "Íris"
+      },
+      "it": {
+        "value": "Iris",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "アイリス",
+        "hiragana": "あいりす",
+        "katakana": "アイリス",
+        "romanization": "airisu"
+      },
+      "ko": {
+        "value": "붓꽃",
+        "romanization": "butkkot"
+      },
+      "lt": {
+        "value": "Vilkdalgis"
+      },
+      "lv": {
+        "value": "Īriss"
+      },
+      "mn": {
+        "value": "Цахилдаг",
+        "romanization": "Tsakhildag"
+      },
+      "ms": {
+        "value": "Iris"
+      },
+      "nb": {
+        "value": "Iris",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Iris",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Irys"
+      },
+      "pt-BR": {
+        "value": "Íris",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Íris",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Iris"
+      },
+      "ru": {
+        "value": "Ирис",
+        "romanization": "Iris"
+      },
+      "sk": {
+        "value": "Kosatec"
+      },
+      "sl": {
+        "value": "Perunika"
+      },
+      "sq": {
+        "value": "Iris"
+      },
+      "sv": {
+        "value": "Iris",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Iris"
+      },
+      "th": {
+        "value": "ไอริส",
+        "romanization": "airit"
+      },
+      "tr": {
+        "value": "Süsen"
+      },
+      "uk": {
+        "value": "Півники",
+        "romanization": "Pivnyky"
+      },
+      "ur": {
+        "value": "آئرس",
+        "romanization": "āiris"
+      },
+      "uz": {
+        "value": "Savsan"
+      },
+      "vi": {
+        "value": "Hoa diên vĩ"
+      },
+      "zh": {
+        "value": "鸢尾花",
+        "romanization": "yuānwěihuā"
+      }
+    },
+    "cherry_blossom": {
+      "with_image": true,
+      "ar": {
+        "value": "زهر الكرز",
+        "romanization": "zahr al-karaz"
+      },
+      "az": {
+        "value": "Sakura çiçəyi"
+      },
+      "be": {
+        "value": "Кветка вішні"
+      },
+      "bg": {
+        "value": "Черешов цвят",
+        "romanization": "Chereshov tsvyat"
+      },
+      "bn": {
+        "value": "চেরি ব্লসম",
+        "romanization": "cheri blosom"
+      },
+      "ca": {
+        "value": "Flor de cirerer",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Třešňový květ"
+      },
+      "da": {
+        "value": "Kirsebærblomst",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kirschblüte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Άνθος κερασιάς",
+        "article": "το",
+        "romanization": "Anthos kerasias"
+      },
+      "en": {
+        "value": "Cherry blossom"
+      },
+      "es": {
+        "value": "Flor de cerezo",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شکوفه گیلاس",
+        "romanization": "shokufeh-ye gilas"
+      },
+      "fi": {
+        "value": "Kirsikankukka"
+      },
+      "fil": {
+        "value": "Cherry blossom"
+      },
+      "fr": {
+        "value": "Fleur de cerisier",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Bláth an chrainn silíní"
+      },
+      "ha": {
+        "value": "Furannin ceri"
+      },
+      "he": {
+        "value": "פריחת דובדבן",
+        "romanization": "prikhat duvdevan"
+      },
+      "hi": {
+        "value": "चेरी का फूल",
+        "romanization": "cherī kā phūl"
+      },
+      "hu": {
+        "value": "Cseresznyevirág"
+      },
+      "hr": {
+        "value": "Trešnjin cvijet"
+      },
+      "id": {
+        "value": "Bunga sakura"
+      },
+      "is": {
+        "value": "Kirsuberjablóm"
+      },
+      "it": {
+        "value": "Fiore di ciliegio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "桜",
+        "hiragana": "さくら",
+        "katakana": "サクラ",
+        "kanji": "桜",
+        "romanization": "sakura"
+      },
+      "ko": {
+        "value": "벚꽃",
+        "romanization": "beotkkot"
+      },
+      "lt": {
+        "value": "Vyšnių žiedas"
+      },
+      "lv": {
+        "value": "Ķiršu zieds"
+      },
+      "mn": {
+        "value": "Интоорын цэцэг",
+        "romanization": "Intooryn tsetseg"
+      },
+      "ms": {
+        "value": "Bunga sakura"
+      },
+      "nb": {
+        "value": "Kirsebærblomst",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kersenbloesem",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kwiat wiśni"
+      },
+      "pt-BR": {
+        "value": "Flor de cerejeira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Flor de cerejeira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Floare de cireș"
+      },
+      "ru": {
+        "value": "Вишня в цвету",
+        "romanization": "Vishnya v tsvetu"
+      },
+      "sk": {
+        "value": "Čerešňový kvet"
+      },
+      "sl": {
+        "value": "Češnjev cvet"
+      },
+      "sq": {
+        "value": "Lule qershie"
+      },
+      "sv": {
+        "value": "Körsbärsblom"
+      },
+      "sw": {
+        "value": "Maua ya mcheri"
+      },
+      "th": {
+        "value": "ซากุระ",
+        "romanization": "sakura"
+      },
+      "tr": {
+        "value": "Kiraz çiçeği"
+      },
+      "uk": {
+        "value": "Сакура",
+        "romanization": "Sakura"
+      },
+      "ur": {
+        "value": "چیری بلاسم",
+        "romanization": "cherī blāsam"
+      },
+      "uz": {
+        "value": "Gilos gullari"
+      },
+      "vi": {
+        "value": "Hoa anh đào"
+      },
+      "zh": {
+        "value": "樱花",
+        "romanization": "yīnghuā"
+      }
+    },
+    "begonia": {
+      "ar": {
+        "value": "بيجونيا",
+        "romanization": "bijuniya"
+      },
+      "az": {
+        "value": "Begoniya"
+      },
+      "be": {
+        "value": "Бегонія"
+      },
+      "bg": {
+        "value": "Бегония",
+        "romanization": "Begoniya"
+      },
+      "bn": {
+        "value": "বেগোনিয়া",
+        "romanization": "begoniya"
+      },
+      "ca": {
+        "value": "Begònia",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Begonie"
+      },
+      "da": {
+        "value": "Begonia",
+        "article": "en"
+      },
+      "de": {
+        "value": "Begonie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βεγόνια",
+        "article": "η",
+        "romanization": "Vegonia"
+      },
+      "en": {
+        "value": "Begonia"
+      },
+      "es": {
+        "value": "Begonia",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بگونیا",
+        "romanization": "begonia"
+      },
+      "fi": {
+        "value": "Begonia"
+      },
+      "fil": {
+        "value": "Begonia"
+      },
+      "fr": {
+        "value": "Bégonia",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Beagóinia"
+      },
+      "ha": {
+        "value": "Bigoniya"
+      },
+      "he": {
+        "value": "בגוניה",
+        "romanization": "begonia"
+      },
+      "hi": {
+        "value": "बेगोनिया",
+        "romanization": "begoniyā"
+      },
+      "hu": {
+        "value": "Begónia"
+      },
+      "hr": {
+        "value": "Begonija"
+      },
+      "id": {
+        "value": "Begonia"
+      },
+      "is": {
+        "value": "Begónía"
+      },
+      "it": {
+        "value": "Begonia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ベゴニア",
+        "hiragana": "べごにあ",
+        "katakana": "ベゴニア",
+        "romanization": "begonia"
+      },
+      "ko": {
+        "value": "베고니아",
+        "romanization": "begonia"
+      },
+      "lt": {
+        "value": "Begonija"
+      },
+      "lv": {
+        "value": "Begonija"
+      },
+      "mn": {
+        "value": "Бегония",
+        "romanization": "Begoniya"
+      },
+      "ms": {
+        "value": "Begonia"
+      },
+      "nb": {
+        "value": "Begonia",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Begonia",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Begonia"
+      },
+      "pt-BR": {
+        "value": "Begônia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Begónia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Begonie"
+      },
+      "ru": {
+        "value": "Бегония",
+        "romanization": "Begoniya"
+      },
+      "sk": {
+        "value": "Begónia"
+      },
+      "sl": {
+        "value": "Begonija"
+      },
+      "sq": {
+        "value": "Begonia"
+      },
+      "sv": {
+        "value": "Begonia",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Begonia"
+      },
+      "th": {
+        "value": "เบโกเนีย",
+        "romanization": "bekonia"
+      },
+      "tr": {
+        "value": "Begonya"
+      },
+      "uk": {
+        "value": "Бегонія",
+        "romanization": "Behoniya"
+      },
+      "ur": {
+        "value": "بیگونیا",
+        "romanization": "begoniyā"
+      },
+      "uz": {
+        "value": "Begoniya"
+      },
+      "vi": {
+        "value": "Hoa thu hải đường"
+      },
+      "zh": {
+        "value": "秋海棠",
+        "romanization": "qiūhǎitáng"
+      }
+    }
+  }
+}

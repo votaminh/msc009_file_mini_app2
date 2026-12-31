@@ -1,0 +1,2016 @@
+{
+  "default": {
+    "highway": {
+      "ar": {
+        "value": "طريق سريع",
+        "romanization": "tariq sari'"
+      },
+      "az": {
+        "value": "Avtomagistral"
+      },
+      "be": {
+        "value": "Аўтастрада"
+      },
+      "bg": {
+        "value": "Автомагистрала",
+        "romanization": "Avtomagistrala"
+      },
+      "bn": {
+        "value": "হাইওয়ে",
+        "romanization": "haioye"
+      },
+      "ca": {
+        "value": "Autopista",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Dálnice"
+      },
+      "da": {
+        "value": "Motorvej",
+        "article": "en"
+      },
+      "de": {
+        "value": "Autobahn",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αυτοκινητόδρομος",
+        "article": "ο",
+        "romanization": "Aftokinitodromos"
+      },
+      "en": {
+        "value": "Highway"
+      },
+      "es": {
+        "value": "Autopista",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بزرگراه",
+        "romanization": "bozorgrah"
+      },
+      "fi": {
+        "value": "Moottoritie"
+      },
+      "fil": {
+        "value": "Highway"
+      },
+      "fr": {
+        "value": "Autoroute",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Mótarbhealach"
+      },
+      "ha": {
+        "value": "Babbar hanya"
+      },
+      "he": {
+        "value": "כביש מהיר",
+        "romanization": "kvish mahir"
+      },
+      "hi": {
+        "value": "हाईवे",
+        "romanization": "hāīve"
+      },
+      "hu": {
+        "value": "Autópálya"
+      },
+      "hr": {
+        "value": "Autocesta"
+      },
+      "id": {
+        "value": "Jalan bebas hambatan"
+      },
+      "is": {
+        "value": "Hraðbraut"
+      },
+      "it": {
+        "value": "Autostrada",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "高速道路",
+        "hiragana": "こうそくどうろ",
+        "katakana": "コウソクドウロ",
+        "kanji": "高速道路",
+        "romanization": "kōsokudōro"
+      },
+      "ko": {
+        "value": "고속도로",
+        "romanization": "gosokdoro"
+      },
+      "lt": {
+        "value": "Greitkelis"
+      },
+      "lv": {
+        "value": "Šoseja"
+      },
+      "mn": {
+        "value": "Хурдны зам",
+        "romanization": "Khurdny zam"
+      },
+      "ms": {
+        "value": "Lebuhraya"
+      },
+      "nb": {
+        "value": "Motorvei",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Snelweg",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Autostrada"
+      },
+      "pt-BR": {
+        "value": "Rodovia",
+        "article": "a",
+        "description": "pista dupla"
+      },
+      "pt-PT": {
+        "value": "Autoestrada",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Autostradă"
+      },
+      "ru": {
+        "value": "Шоссе",
+        "romanization": "Shosse"
+      },
+      "sk": {
+        "value": "Diaľnica"
+      },
+      "sl": {
+        "value": "Avtocesta"
+      },
+      "sq": {
+        "value": "Autostradë"
+      },
+      "sv": {
+        "value": "Motorväg",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Barabara kuu"
+      },
+      "th": {
+        "value": "ทางหลวง",
+        "romanization": "thang luang"
+      },
+      "tr": {
+        "value": "Otoyol"
+      },
+      "uk": {
+        "value": "Автомагістраль",
+        "romanization": "Avtomahistral"
+      },
+      "ur": {
+        "value": "ہائی وے",
+        "romanization": "hāī we"
+      },
+      "uz": {
+        "value": "Avtomagistral"
+      },
+      "vi": {
+        "value": "Đường cao tốc"
+      },
+      "zh": {
+        "value": "高速公路",
+        "romanization": "gāosù gōnglù"
+      }
+    },
+    "road": {
+      "ar": {
+        "value": "طريق",
+        "romanization": "tariq"
+      },
+      "az": {
+        "value": "Yol"
+      },
+      "be": {
+        "value": "Дарога"
+      },
+      "bg": {
+        "value": "Път",
+        "romanization": "Pat"
+      },
+      "bn": {
+        "value": "রাস্তা",
+        "romanization": "rasta"
+      },
+      "ca": {
+        "value": "Carretera",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Silnice"
+      },
+      "da": {
+        "value": "Vej",
+        "article": "en"
+      },
+      "de": {
+        "value": "Landstraße",
+        "article": "die"
+      },
+      "el": {
+        "value": "Δρόμος",
+        "article": "ο",
+        "romanization": "Dromos"
+      },
+      "en": {
+        "value": "Road"
+      },
+      "es": {
+        "value": "Carretera",
+        "article": "la"
+      },
+      "fa": {
+        "value": "جاده",
+        "romanization": "jadeh"
+      },
+      "fi": {
+        "value": "Tie"
+      },
+      "fil": {
+        "value": "Kalsada"
+      },
+      "fr": {
+        "value": "Route",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Bóthar"
+      },
+      "ha": {
+        "value": "Hanya"
+      },
+      "he": {
+        "value": "כביש",
+        "romanization": "kvish"
+      },
+      "hi": {
+        "value": "सड़क",
+        "romanization": "saṛak"
+      },
+      "hu": {
+        "value": "Út"
+      },
+      "hr": {
+        "value": "Cesta"
+      },
+      "id": {
+        "value": "Jalan"
+      },
+      "is": {
+        "value": "Vegur"
+      },
+      "it": {
+        "value": "Strada",
+        "article": "la"
+      },
+      "ja": {
+        "value": "道路",
+        "hiragana": "どうろ",
+        "katakana": "ドウロ",
+        "kanji": "道路",
+        "romanization": "dōro"
+      },
+      "ko": {
+        "value": "도로",
+        "romanization": "doro"
+      },
+      "lt": {
+        "value": "Kelias"
+      },
+      "lv": {
+        "value": "Ceļš"
+      },
+      "mn": {
+        "value": "Зам",
+        "romanization": "Zam"
+      },
+      "ms": {
+        "value": "Jalan"
+      },
+      "nb": {
+        "value": "Vei",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Weg",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Droga"
+      },
+      "pt-BR": {
+        "value": "Estrada",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Estrada",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Drum"
+      },
+      "ru": {
+        "value": "Дорога",
+        "romanization": "Doroga"
+      },
+      "sk": {
+        "value": "Cesta"
+      },
+      "sl": {
+        "value": "Cesta"
+      },
+      "sq": {
+        "value": "Rrugë"
+      },
+      "sv": {
+        "value": "Väg",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Barabara"
+      },
+      "th": {
+        "value": "ถนน",
+        "romanization": "thanon"
+      },
+      "tr": {
+        "value": "Yol"
+      },
+      "uk": {
+        "value": "Дорога",
+        "romanization": "Doroha"
+      },
+      "ur": {
+        "value": "سڑک",
+        "romanization": "saṛak"
+      },
+      "uz": {
+        "value": "Yo‘l"
+      },
+      "vi": {
+        "value": "Đường"
+      },
+      "zh": {
+        "value": "道路",
+        "romanization": "dàolù"
+      }
+    },
+    "lane": {
+      "ar": {
+        "value": "مسرب",
+        "romanization": "masrab"
+      },
+      "az": {
+        "value": "Zolaq"
+      },
+      "be": {
+        "value": "Паласа"
+      },
+      "bg": {
+        "value": "Лента",
+        "romanization": "Lenta"
+      },
+      "bn": {
+        "value": "লেন",
+        "romanization": "len"
+      },
+      "ca": {
+        "value": "Carril",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Jízdní pruh"
+      },
+      "da": {
+        "value": "Vognbane",
+        "article": "en"
+      },
+      "de": {
+        "value": "Fahrspur",
+        "article": "die"
+      },
+      "el": {
+        "value": "Λωρίδα",
+        "article": "η",
+        "romanization": "Lorida"
+      },
+      "en": {
+        "value": "Lane"
+      },
+      "es": {
+        "value": "Carril",
+        "article": "el"
+      },
+      "fa": {
+        "value": "لاین",
+        "romanization": "layn"
+      },
+      "fi": {
+        "value": "Kaista"
+      },
+      "fil": {
+        "value": "Lane"
+      },
+      "fr": {
+        "value": "Voie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Lána"
+      },
+      "ha": {
+        "value": "Layi"
+      },
+      "he": {
+        "value": "נתיב",
+        "romanization": "nativ"
+      },
+      "hi": {
+        "value": "लेन",
+        "romanization": "len"
+      },
+      "hu": {
+        "value": "Sáv"
+      },
+      "hr": {
+        "value": "Traka"
+      },
+      "id": {
+        "value": "Lajur"
+      },
+      "is": {
+        "value": "Akrein"
+      },
+      "it": {
+        "value": "Corsia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "車線",
+        "hiragana": "しゃせん",
+        "katakana": "シャセン",
+        "kanji": "車線",
+        "romanization": "shasen"
+      },
+      "ko": {
+        "value": "차선",
+        "romanization": "chaseon"
+      },
+      "lt": {
+        "value": "Juosta"
+      },
+      "lv": {
+        "value": "Josla"
+      },
+      "mn": {
+        "value": "Эгнээ",
+        "romanization": "Egnee"
+      },
+      "ms": {
+        "value": "Lorong"
+      },
+      "nb": {
+        "value": "Kjørefelt",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Rijstrook",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pas ruchu"
+      },
+      "pt-BR": {
+        "value": "Faixa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Faixa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bandă"
+      },
+      "ru": {
+        "value": "Полоса",
+        "romanization": "Polosa"
+      },
+      "sk": {
+        "value": "Jazdný pruh"
+      },
+      "sl": {
+        "value": "Pas"
+      },
+      "sq": {
+        "value": "Korsi"
+      },
+      "sv": {
+        "value": "Körfält",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Njia"
+      },
+      "th": {
+        "value": "ช่องทาง",
+        "romanization": "chong thang"
+      },
+      "tr": {
+        "value": "Şerit"
+      },
+      "uk": {
+        "value": "Смуга",
+        "romanization": "Smuha"
+      },
+      "ur": {
+        "value": "لین",
+        "romanization": "len"
+      },
+      "uz": {
+        "value": "Harakatlanish bo‘lagi"
+      },
+      "vi": {
+        "value": "Làn đường"
+      },
+      "zh": {
+        "value": "车道",
+        "romanization": "chēdào"
+      }
+    },
+    "tunnel": {
+      "ar": {
+        "value": "نفق",
+        "romanization": "nafaq"
+      },
+      "az": {
+        "value": "Tunel"
+      },
+      "be": {
+        "value": "Тунэль"
+      },
+      "bg": {
+        "value": "Тунел",
+        "romanization": "Tunel"
+      },
+      "bn": {
+        "value": "সুড়ঙ্গ",
+        "romanization": "suṛongo"
+      },
+      "ca": {
+        "value": "Túnel",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Tunel"
+      },
+      "da": {
+        "value": "Tunnel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Tunnel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σήραγγα",
+        "article": "η",
+        "romanization": "Siranga"
+      },
+      "en": {
+        "value": "Tunnel"
+      },
+      "es": {
+        "value": "Túnel",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تونل",
+        "romanization": "tunel"
+      },
+      "fi": {
+        "value": "Tunneli"
+      },
+      "fil": {
+        "value": "Tunel"
+      },
+      "fr": {
+        "value": "Tunnel",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tollán"
+      },
+      "ha": {
+        "value": "Rami"
+      },
+      "he": {
+        "value": "מנהרה",
+        "romanization": "minhara"
+      },
+      "hi": {
+        "value": "सुरंग",
+        "romanization": "surang"
+      },
+      "hu": {
+        "value": "Alagút"
+      },
+      "hr": {
+        "value": "Tunel"
+      },
+      "id": {
+        "value": "Terowongan"
+      },
+      "is": {
+        "value": "Göng"
+      },
+      "it": {
+        "value": "Tunnel",
+        "article": "il"
+      },
+      "ja": {
+        "value": "トンネル",
+        "hiragana": "とんねる",
+        "katakana": "トンネル",
+        "romanization": "tonneru"
+      },
+      "ko": {
+        "value": "터널",
+        "romanization": "teoneol"
+      },
+      "lt": {
+        "value": "Tunelis"
+      },
+      "lv": {
+        "value": "Tunelis"
+      },
+      "mn": {
+        "value": "Хонгил",
+        "romanization": "Khongil"
+      },
+      "ms": {
+        "value": "Terowong"
+      },
+      "nb": {
+        "value": "Tunnel",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Tunnel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Tunel"
+      },
+      "pt-BR": {
+        "value": "Túnel",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Túnel",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tunel"
+      },
+      "ru": {
+        "value": "Тоннель",
+        "romanization": "Tonnel"
+      },
+      "sk": {
+        "value": "Tunel"
+      },
+      "sl": {
+        "value": "Predor"
+      },
+      "sq": {
+        "value": "Tunel"
+      },
+      "sv": {
+        "value": "Tunnel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Handaki"
+      },
+      "th": {
+        "value": "อุโมงค์",
+        "romanization": "umong"
+      },
+      "tr": {
+        "value": "Tünel"
+      },
+      "uk": {
+        "value": "Тунель",
+        "romanization": "Tunel"
+      },
+      "ur": {
+        "value": "سرنگ",
+        "romanization": "surang"
+      },
+      "uz": {
+        "value": "Tonnel"
+      },
+      "vi": {
+        "value": "Đường hầm"
+      },
+      "zh": {
+        "value": "隧道",
+        "romanization": "suìdào"
+      }
+    },
+    "toll": {
+      "with_image": true,
+      "ar": {
+        "value": "رسوم الطريق",
+        "romanization": "rusum at-tariq"
+      },
+      "az": {
+        "value": "Yol haqqı"
+      },
+      "be": {
+        "value": "Плата за праезд"
+      },
+      "bg": {
+        "value": "Пътна такса",
+        "romanization": "Patna taksa"
+      },
+      "bn": {
+        "value": "টোল",
+        "romanization": "ṭol"
+      },
+      "ca": {
+        "value": "Peatge",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Mýtné"
+      },
+      "da": {
+        "value": "Bompenge"
+      },
+      "de": {
+        "value": "Maut",
+        "article": "die"
+      },
+      "el": {
+        "value": "Διόδια",
+        "article": "τα",
+        "romanization": "Diodia"
+      },
+      "en": {
+        "value": "Toll"
+      },
+      "es": {
+        "value": "Peaje",
+        "article": "el"
+      },
+      "fa": {
+        "value": "عوارض",
+        "romanization": "avarez"
+      },
+      "fi": {
+        "value": "Tietulli"
+      },
+      "fil": {
+        "value": "Toll"
+      },
+      "fr": {
+        "value": "Péage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Dola"
+      },
+      "ha": {
+        "value": "Kudin hanya"
+      },
+      "he": {
+        "value": "אגרה",
+        "romanization": "agra"
+      },
+      "hi": {
+        "value": "टोल",
+        "romanization": "ṭol"
+      },
+      "hu": {
+        "value": "Útdíj"
+      },
+      "hr": {
+        "value": "Cestarina"
+      },
+      "id": {
+        "value": "Tol"
+      },
+      "is": {
+        "value": "Veggjald"
+      },
+      "it": {
+        "value": "Pedaggio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "通行料金",
+        "hiragana": "つうこうりょうきん",
+        "katakana": "ツウコウリョウキン",
+        "kanji": "通行料金",
+        "romanization": "tsūkōryōkin"
+      },
+      "ko": {
+        "value": "통행료",
+        "romanization": "tonghaengnyo"
+      },
+      "lt": {
+        "value": "Kelių mokestis"
+      },
+      "lv": {
+        "value": "Ceļa nodeva"
+      },
+      "mn": {
+        "value": "Замын хураамж",
+        "romanization": "Zamyn khuraamj"
+      },
+      "ms": {
+        "value": "Tol"
+      },
+      "nb": {
+        "value": "Bompenger"
+      },
+      "nl": {
+        "value": "Tol",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Opłata drogowa"
+      },
+      "pt-BR": {
+        "value": "Pedágio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Portagem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Taxă de drum"
+      },
+      "ru": {
+        "value": "Плата за проезд",
+        "romanization": "Plata za proyezd"
+      },
+      "sk": {
+        "value": "Mýto"
+      },
+      "sl": {
+        "value": "Cestnina"
+      },
+      "sq": {
+        "value": "Taksë rruge"
+      },
+      "sv": {
+        "value": "Vägavgift",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ada ya barabara"
+      },
+      "th": {
+        "value": "ค่าผ่านทาง",
+        "romanization": "kha phan thang"
+      },
+      "tr": {
+        "value": "Geçiş ücreti"
+      },
+      "uk": {
+        "value": "Плата за проїзд",
+        "romanization": "Plata za proyizd"
+      },
+      "ur": {
+        "value": "ٹول",
+        "romanization": "ṭol"
+      },
+      "uz": {
+        "value": "Yo‘l to‘lovi"
+      },
+      "vi": {
+        "value": "Phí đường bộ"
+      },
+      "zh": {
+        "value": "过路费",
+        "romanization": "guòlùfèi"
+      }
+    },
+    "traffic": {
+      "ar": {
+        "value": "حركة المرور",
+        "romanization": "harakat al-murur"
+      },
+      "az": {
+        "value": "Yol hərəkəti"
+      },
+      "be": {
+        "value": "Дарожны рух"
+      },
+      "bg": {
+        "value": "Трафик",
+        "romanization": "Trafik"
+      },
+      "bn": {
+        "value": "ট্রাফিক",
+        "romanization": "ṭraphik"
+      },
+      "ca": {
+        "value": "Trànsit",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Provoz"
+      },
+      "da": {
+        "value": "Trafik"
+      },
+      "de": {
+        "value": "Verkehr",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κυκλοφορία",
+        "article": "η",
+        "romanization": "Kykloforia"
+      },
+      "en": {
+        "value": "Traffic"
+      },
+      "es": {
+        "value": "Tráfico",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ترافیک",
+        "romanization": "terafik"
+      },
+      "fi": {
+        "value": "Liikenne"
+      },
+      "fil": {
+        "value": "Trapiko"
+      },
+      "fr": {
+        "value": "Circulation",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Trácht"
+      },
+      "ha": {
+        "value": "Cunkoso"
+      },
+      "he": {
+        "value": "תנועה",
+        "romanization": "tenu'a"
+      },
+      "hi": {
+        "value": "यातायात",
+        "romanization": "yātāyāt"
+      },
+      "hu": {
+        "value": "Forgalom"
+      },
+      "hr": {
+        "value": "Promet"
+      },
+      "id": {
+        "value": "Lalu lintas"
+      },
+      "is": {
+        "value": "Umferð"
+      },
+      "it": {
+        "value": "Traffico",
+        "article": "il"
+      },
+      "ja": {
+        "value": "交通",
+        "hiragana": "こうつう",
+        "katakana": "コウツウ",
+        "kanji": "交通",
+        "romanization": "kōtsū"
+      },
+      "ko": {
+        "value": "교통",
+        "romanization": "gyotong"
+      },
+      "lt": {
+        "value": "Eismas"
+      },
+      "lv": {
+        "value": "Satiksme"
+      },
+      "mn": {
+        "value": "Замын хөдөлгөөн",
+        "romanization": "Zamyn khödölgöön"
+      },
+      "ms": {
+        "value": "Lalu lintas"
+      },
+      "nb": {
+        "value": "Trafikk"
+      },
+      "nl": {
+        "value": "Verkeer",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Ruch"
+      },
+      "pt-BR": {
+        "value": "Trânsito",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Trânsito",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Trafic"
+      },
+      "ru": {
+        "value": "Дорожное движение",
+        "romanization": "Dorozhnoye dvizheniye"
+      },
+      "sk": {
+        "value": "Premávka"
+      },
+      "sl": {
+        "value": "Promet"
+      },
+      "sq": {
+        "value": "Trafik"
+      },
+      "sv": {
+        "value": "Trafik"
+      },
+      "sw": {
+        "value": "Trafiki"
+      },
+      "th": {
+        "value": "การจราจร",
+        "romanization": "kan charachon"
+      },
+      "tr": {
+        "value": "Trafik"
+      },
+      "uk": {
+        "value": "Дорожній рух",
+        "romanization": "Dorozhniy rukh"
+      },
+      "ur": {
+        "value": "ٹریفک",
+        "romanization": "ṭrefik"
+      },
+      "uz": {
+        "value": "Yo‘l harakati"
+      },
+      "vi": {
+        "value": "Giao thông"
+      },
+      "zh": {
+        "value": "交通",
+        "romanization": "jiāotōng"
+      }
+    },
+    "traffic_jam": {
+      "ar": {
+        "value": "ازدحام مروري",
+        "romanization": "izdiham mururi"
+      },
+      "az": {
+        "value": "Tıxac"
+      },
+      "be": {
+        "value": "Затор"
+      },
+      "bg": {
+        "value": "Задръстване",
+        "romanization": "Zadrastvane"
+      },
+      "bn": {
+        "value": "যানজট",
+        "romanization": "janjoṭ"
+      },
+      "ca": {
+        "value": "Embús",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Dopravní zácpa"
+      },
+      "da": {
+        "value": "Trafikprop",
+        "article": "en"
+      },
+      "de": {
+        "value": "Stau",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μποτιλιάρισμα",
+        "article": "το",
+        "romanization": "Botiliarisma"
+      },
+      "en": {
+        "value": "Traffic jam"
+      },
+      "es": {
+        "value": "Atasco",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ترافیک سنگین",
+        "romanization": "terafik-e sangin"
+      },
+      "fi": {
+        "value": "Liikenneruuhka"
+      },
+      "fil": {
+        "value": "Traffic jam"
+      },
+      "fr": {
+        "value": "Embouteillage",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Plód tráchta"
+      },
+      "ha": {
+        "value": "Cunkoson ababen hawa"
+      },
+      "he": {
+        "value": "פקק תנועה",
+        "romanization": "pkak tenu'a"
+      },
+      "hi": {
+        "value": "जाम",
+        "romanization": "jām"
+      },
+      "hu": {
+        "value": "Forgalmi dugó"
+      },
+      "hr": {
+        "value": "Prometna gužva"
+      },
+      "id": {
+        "value": "Kemacetan"
+      },
+      "is": {
+        "value": "Umferðarteppa"
+      },
+      "it": {
+        "value": "Ingorgo",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "渋滞",
+        "hiragana": "じゅうたい",
+        "katakana": "ジュウタイ",
+        "kanji": "渋滞",
+        "romanization": "jūtai"
+      },
+      "ko": {
+        "value": "교통 체증",
+        "romanization": "gyotong chejeung"
+      },
+      "lt": {
+        "value": "Spūstis"
+      },
+      "lv": {
+        "value": "Sastrēgums"
+      },
+      "mn": {
+        "value": "Замын түгжрэл",
+        "romanization": "Zamyn tügjrel"
+      },
+      "ms": {
+        "value": "Kesesakan lalu lintas"
+      },
+      "nb": {
+        "value": "Trafikkork",
+        "article": "en"
+      },
+      "nl": {
+        "value": "File",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Korek"
+      },
+      "pt-BR": {
+        "value": "Engarrafamento",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Engarrafamento",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ambuteiaj"
+      },
+      "ru": {
+        "value": "Пробка",
+        "romanization": "Probka"
+      },
+      "sk": {
+        "value": "Dopravná zápcha"
+      },
+      "sl": {
+        "value": "Prometni zastoj"
+      },
+      "sq": {
+        "value": "Bllokim trafiku"
+      },
+      "sv": {
+        "value": "Trafikstockning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Msongamano wa magari"
+      },
+      "th": {
+        "value": "รถติด",
+        "romanization": "rot tit"
+      },
+      "tr": {
+        "value": "Trafik sıkışıklığı"
+      },
+      "uk": {
+        "value": "Затор",
+        "romanization": "Zator"
+      },
+      "ur": {
+        "value": "ٹریفک جام",
+        "romanization": "ṭrefik jām"
+      },
+      "uz": {
+        "value": "Tiqilinch"
+      },
+      "vi": {
+        "value": "Tắc đường"
+      },
+      "zh": {
+        "value": "交通堵塞",
+        "romanization": "jiāotōng dǔsè"
+      }
+    },
+    "gps": {
+      "with_image": true,
+      "ar": {
+        "value": "نظام تحديد المواقع",
+        "romanization": "nizam tahdid al-mawaqi'"
+      },
+      "az": {
+        "value": "GPS"
+      },
+      "be": {
+        "value": "GPS"
+      },
+      "bg": {
+        "value": "GPS",
+        "romanization": "Dzhi-pi-es"
+      },
+      "bn": {
+        "value": "জিপিএস",
+        "romanization": "jipies"
+      },
+      "ca": {
+        "value": "GPS",
+        "article": "el",
+        "word_with_article": "GPS"
+      },
+      "cs": {
+        "value": "GPS"
+      },
+      "da": {
+        "value": "GPS",
+        "article": "en",
+        "word_with_article": "GPS"
+      },
+      "de": {
+        "value": "GPS",
+        "article": "das"
+      },
+      "el": {
+        "value": "GPS",
+        "article": "το",
+        "word_with_article": "GPS",
+        "romanization": "Tzi-pi-es"
+      },
+      "en": {
+        "value": "GPS"
+      },
+      "es": {
+        "value": "GPS",
+        "article": "el",
+        "word_with_article": "GPS"
+      },
+      "fa": {
+        "value": "جی‌پی‌اس",
+        "romanization": "ji-pi-es"
+      },
+      "fi": {
+        "value": "GPS"
+      },
+      "fil": {
+        "value": "GPS"
+      },
+      "fr": {
+        "value": "GPS",
+        "article": "le",
+        "word_with_article": "GPS"
+      },
+      "ga": {
+        "value": "GPS"
+      },
+      "ha": {
+        "value": "GPS"
+      },
+      "he": {
+        "value": "GPS",
+        "romanization": "ji pi es"
+      },
+      "hi": {
+        "value": "जीपीएस",
+        "romanization": "jīpīes"
+      },
+      "hu": {
+        "value": "GPS"
+      },
+      "hr": {
+        "value": "GPS"
+      },
+      "id": {
+        "value": "GPS"
+      },
+      "is": {
+        "value": "GPS"
+      },
+      "it": {
+        "value": "GPS",
+        "article": "il",
+        "word_with_article": "GPS"
+      },
+      "ja": {
+        "value": "GPS",
+        "hiragana": "じーぴーえす",
+        "katakana": "ジーピーエス",
+        "romanization": "jīpīesu"
+      },
+      "ko": {
+        "value": "GPS",
+        "romanization": "jipieseu"
+      },
+      "lt": {
+        "value": "GPS"
+      },
+      "lv": {
+        "value": "GPS"
+      },
+      "mn": {
+        "value": "GPS",
+        "romanization": "Ji-pi-es"
+      },
+      "ms": {
+        "value": "GPS"
+      },
+      "nb": {
+        "value": "GPS",
+        "article": "en",
+        "word_with_article": "GPS"
+      },
+      "nl": {
+        "value": "GPS",
+        "article": "de",
+        "word_with_article": "GPS"
+      },
+      "pl": {
+        "value": "GPS"
+      },
+      "pt-BR": {
+        "value": "GPS",
+        "article": "o",
+        "word_with_article": "GPS"
+      },
+      "pt-PT": {
+        "value": "GPS",
+        "article": "o",
+        "word_with_article": "GPS"
+      },
+      "ro": {
+        "value": "GPS"
+      },
+      "ru": {
+        "value": "GPS",
+        "romanization": "Dzhi-pi-es"
+      },
+      "sk": {
+        "value": "GPS"
+      },
+      "sl": {
+        "value": "GPS"
+      },
+      "sq": {
+        "value": "GPS"
+      },
+      "sv": {
+        "value": "GPS",
+        "article": "en",
+        "word_with_article": "GPS"
+      },
+      "sw": {
+        "value": "GPS"
+      },
+      "th": {
+        "value": "จีพีเอส",
+        "romanization": "chi phi et"
+      },
+      "tr": {
+        "value": "GPS"
+      },
+      "uk": {
+        "value": "GPS",
+        "romanization": "Dzhi-pi-es"
+      },
+      "ur": {
+        "value": "جی پی ایس",
+        "romanization": "jī pī es"
+      },
+      "uz": {
+        "value": "GPS"
+      },
+      "vi": {
+        "value": "GPS"
+      },
+      "zh": {
+        "value": "GPS",
+        "romanization": "GPS"
+      }
+    },
+    "first_aid_kit": {
+      "with_image": true,
+      "ar": {
+        "value": "حقيبة الإسعافات الأولية",
+        "romanization": "haqibat al-is'afat al-awwaliya"
+      },
+      "az": {
+        "value": "İlk yardım dəsti"
+      },
+      "be": {
+        "value": "Аптэчка"
+      },
+      "bg": {
+        "value": "Аптечка",
+        "romanization": "Aptechka"
+      },
+      "bn": {
+        "value": "প্রাথমিক চিকিৎসা বাক্স",
+        "romanization": "prathomik chikitsa bakso"
+      },
+      "ca": {
+        "value": "Farmaciola",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Lékárnička"
+      },
+      "da": {
+        "value": "Førstehjælpskasse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Erste-Hilfe-Set",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κιτ πρώτων βοηθειών",
+        "article": "το",
+        "romanization": "Kit proton voitheion"
+      },
+      "en": {
+        "value": "First aid kit"
+      },
+      "es": {
+        "value": "Botiquín de primeros auxilios",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جعبه کمک‌های اولیه",
+        "romanization": "ja'beh komak-haye avvaliyeh"
+      },
+      "fi": {
+        "value": "Ensiapupakkaus"
+      },
+      "fil": {
+        "value": "First aid kit"
+      },
+      "fr": {
+        "value": "Trousse de premiers secours",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Trealamh garchabhrach"
+      },
+      "ha": {
+        "value": "Akwatin taimakon gaggawa"
+      },
+      "he": {
+        "value": "ערכת עזרה ראשונה",
+        "romanization": "arkat ezra rishona"
+      },
+      "hi": {
+        "value": "प्राथमिक उपचार किट",
+        "romanization": "prāthamik upchār kiṭ"
+      },
+      "hu": {
+        "value": "Elsősegélydoboz"
+      },
+      "hr": {
+        "value": "Kutija prve pomoći"
+      },
+      "id": {
+        "value": "Kotak P3K"
+      },
+      "is": {
+        "value": "Sjúkrakassi"
+      },
+      "it": {
+        "value": "Kit di pronto soccorso",
+        "article": "il"
+      },
+      "ja": {
+        "value": "救急箱",
+        "hiragana": "きゅうきゅうばこ",
+        "katakana": "キュウキュウバコ",
+        "kanji": "救急箱",
+        "romanization": "kyūkyūbako"
+      },
+      "ko": {
+        "value": "구급상자",
+        "romanization": "gugeupsangja"
+      },
+      "lt": {
+        "value": "Pirmosios pagalbos vaistinėlė"
+      },
+      "lv": {
+        "value": "Pirmās palīdzības aptieciņa"
+      },
+      "mn": {
+        "value": "Анхны тусламжийн хэрэгсэл",
+        "romanization": "Ankhny tuslamjiyn kheregsel"
+      },
+      "ms": {
+        "value": "Kotak pertolongan cemas"
+      },
+      "nb": {
+        "value": "Førstehjelpsskrin",
+        "article": "et"
+      },
+      "nl": {
+        "value": "EHBO-doos",
+        "article": "de",
+        "word_with_article": "EHBO-doos"
+      },
+      "pl": {
+        "value": "Apteczka"
+      },
+      "pt-BR": {
+        "value": "Kit de primeiros socorros",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Kit de primeiros socorros",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Trusă de prim ajutor"
+      },
+      "ru": {
+        "value": "Аптечка",
+        "romanization": "Aptechka"
+      },
+      "sk": {
+        "value": "Lekárnička"
+      },
+      "sl": {
+        "value": "Komplet prve pomoči"
+      },
+      "sq": {
+        "value": "Kutia e ndihmës së parë"
+      },
+      "sv": {
+        "value": "Första hjälpen-kit",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Sanduku la huduma ya kwanza"
+      },
+      "th": {
+        "value": "ชุดปฐมพยาบาล",
+        "romanization": "chut pathom phayaban"
+      },
+      "tr": {
+        "value": "İlk yardım çantası"
+      },
+      "uk": {
+        "value": "Аптечка",
+        "romanization": "Aptechka"
+      },
+      "ur": {
+        "value": "فرسٹ ایڈ کٹ",
+        "romanization": "farsṭ eḍ kiṭ"
+      },
+      "uz": {
+        "value": "Birinchi yordam to‘plami"
+      },
+      "vi": {
+        "value": "Bộ sơ cứu"
+      },
+      "zh": {
+        "value": "急救箱",
+        "romanization": "jíjiùxiāng"
+      }
+    },
+    "music_playlist": {
+      "with_image": true,
+      "ar": {
+        "value": "قائمة تشغيل الموسيقى",
+        "romanization": "qa'imat tashghil al-musiqa"
+      },
+      "az": {
+        "value": "Musiqi siyahısı"
+      },
+      "be": {
+        "value": "Музычны плэйліст"
+      },
+      "bg": {
+        "value": "Музикален плейлист",
+        "romanization": "Muzikalen pleylist"
+      },
+      "bn": {
+        "value": "সংগীত প্লেলিস্ট",
+        "romanization": "songgit plelisṭ"
+      },
+      "ca": {
+        "value": "Llista de reproducció",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Hudební playlist"
+      },
+      "da": {
+        "value": "Playliste",
+        "article": "en"
+      },
+      "de": {
+        "value": "Musik-Playlist",
+        "article": "die"
+      },
+      "el": {
+        "value": "Λίστα αναπαραγωγής",
+        "article": "η",
+        "romanization": "Lista anaparagogis"
+      },
+      "en": {
+        "value": "Music playlist"
+      },
+      "es": {
+        "value": "Lista de reproducción",
+        "article": "la"
+      },
+      "fa": {
+        "value": "لیست پخش موسیقی",
+        "romanization": "list-e pakhsh-e musighi"
+      },
+      "fi": {
+        "value": "Soittolista"
+      },
+      "fil": {
+        "value": "Playlist ng musika"
+      },
+      "fr": {
+        "value": "Liste de lecture",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Seinmliosta"
+      },
+      "ha": {
+        "value": "Jerin waƙoƙi"
+      },
+      "he": {
+        "value": "פלייליסט",
+        "romanization": "pleylist"
+      },
+      "hi": {
+        "value": "संगीत प्लेलिस्ट",
+        "romanization": "sangīt plelisṭ"
+      },
+      "hu": {
+        "value": "Zenei lejátszási lista"
+      },
+      "hr": {
+        "value": "Popis pjesama"
+      },
+      "id": {
+        "value": "Daftar putar"
+      },
+      "is": {
+        "value": "Lagalisti"
+      },
+      "it": {
+        "value": "Playlist musicale",
+        "article": "la"
+      },
+      "ja": {
+        "value": "音楽プレイリスト",
+        "hiragana": "おんがくぷれいりすと",
+        "katakana": "オンガクプレイリスト",
+        "kanji": "音楽プレイリスト",
+        "romanization": "ongakupureirisuto"
+      },
+      "ko": {
+        "value": "음악 재생 목록",
+        "romanization": "eumak jaesaeng mongnok"
+      },
+      "lt": {
+        "value": "Muzikos grojaraštis"
+      },
+      "lv": {
+        "value": "Mūzikas atskaņošanas saraksts"
+      },
+      "mn": {
+        "value": "Дууны жагсаалт",
+        "romanization": "Duuny jagsaalt"
+      },
+      "ms": {
+        "value": "Senarai main muzik"
+      },
+      "nb": {
+        "value": "Spilleliste",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Muziekafspeellijst",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lista odtwarzania"
+      },
+      "pt-BR": {
+        "value": "Lista de músicas",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Lista de reprodução",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Listă de redare"
+      },
+      "ru": {
+        "value": "Плейлист",
+        "romanization": "Pleylist"
+      },
+      "sk": {
+        "value": "Zoznam skladieb"
+      },
+      "sl": {
+        "value": "Seznam predvajanja glasbe"
+      },
+      "sq": {
+        "value": "Lista e muzikës"
+      },
+      "sv": {
+        "value": "Spellista",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Orodha ya nyimbo"
+      },
+      "th": {
+        "value": "เพลย์ลิสต์เพลง",
+        "romanization": "phlelit phleng"
+      },
+      "tr": {
+        "value": "Çalma listesi"
+      },
+      "uk": {
+        "value": "Музичний плейлист",
+        "romanization": "Muzychnyy pleylyst"
+      },
+      "ur": {
+        "value": "موسیقی پلے لسٹ",
+        "romanization": "mausīqī ple lisṭ"
+      },
+      "uz": {
+        "value": "Musiqa pleylisti"
+      },
+      "vi": {
+        "value": "Danh sách phát nhạc"
+      },
+      "zh": {
+        "value": "音乐播放列表",
+        "romanization": "yīnyuè bōfàng lièbiǎo"
+      }
+    },
+    "destination": {
+      "ar": {
+        "value": "وجهة",
+        "romanization": "wijha"
+      },
+      "az": {
+        "value": "Təyinat yeri"
+      },
+      "be": {
+        "value": "Пункт прызначэння"
+      },
+      "bg": {
+        "value": "Дестинация",
+        "romanization": "Destinatsiya"
+      },
+      "bn": {
+        "value": "গন্তব্য",
+        "romanization": "gontobbo"
+      },
+      "ca": {
+        "value": "Destinació",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Cíl"
+      },
+      "da": {
+        "value": "Destination",
+        "article": "en"
+      },
+      "de": {
+        "value": "Reiseziel",
+        "article": "das"
+      },
+      "el": {
+        "value": "Προορισμός",
+        "article": "ο",
+        "romanization": "Proorismos"
+      },
+      "en": {
+        "value": "Destination"
+      },
+      "es": {
+        "value": "Destino",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مقصد",
+        "romanization": "maghsad"
+      },
+      "fi": {
+        "value": "Määränpää"
+      },
+      "fil": {
+        "value": "Destinasyon"
+      },
+      "fr": {
+        "value": "Destination",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Ceann scríbe"
+      },
+      "ha": {
+        "value": "Makoma"
+      },
+      "he": {
+        "value": "יעד",
+        "romanization": "yaad"
+      },
+      "hi": {
+        "value": "गंतव्य",
+        "romanization": "gantavya"
+      },
+      "hu": {
+        "value": "Úticél"
+      },
+      "hr": {
+        "value": "Odredište"
+      },
+      "id": {
+        "value": "Tujuan"
+      },
+      "is": {
+        "value": "Áfangastaður"
+      },
+      "it": {
+        "value": "Destinazione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "目的地",
+        "hiragana": "もくてきち",
+        "katakana": "モクテキチ",
+        "kanji": "目的地",
+        "romanization": "mokutekichi"
+      },
+      "ko": {
+        "value": "목적지",
+        "romanization": "mokjeokji"
+      },
+      "lt": {
+        "value": "Paskirties vieta"
+      },
+      "lv": {
+        "value": "Galamērķis"
+      },
+      "mn": {
+        "value": "Очих газар",
+        "romanization": "Ochikh gazar"
+      },
+      "ms": {
+        "value": "Destinasi"
+      },
+      "nb": {
+        "value": "Destinasjon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bestemming",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Cel podróży"
+      },
+      "pt-BR": {
+        "value": "Destino",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Destino",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Destinație"
+      },
+      "ru": {
+        "value": "Пункт назначения",
+        "romanization": "Punkt naznacheniya"
+      },
+      "sk": {
+        "value": "Destinácia"
+      },
+      "sl": {
+        "value": "Destinacija"
+      },
+      "sq": {
+        "value": "Destinacion"
+      },
+      "sv": {
+        "value": "Destination",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mahali pa kwenda"
+      },
+      "th": {
+        "value": "จุดหมายปลายทาง",
+        "romanization": "chut mai plai thang"
+      },
+      "tr": {
+        "value": "Varış noktası"
+      },
+      "uk": {
+        "value": "Пункт призначення",
+        "romanization": "Punkt pryznachennya"
+      },
+      "ur": {
+        "value": "منزل",
+        "romanization": "manzil"
+      },
+      "uz": {
+        "value": "Manzil"
+      },
+      "vi": {
+        "value": "Điểm đến"
+      },
+      "zh": {
+        "value": "目的地",
+        "romanization": "mùdìdì"
+      }
+    }
+  }
+}

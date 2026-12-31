@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <linearGradient id="SVGID_1_" x1="100" x2="100" y1="35" y2="77" gradientTransform="matrix(4.1291,0,0,4.1291,-8.2707,-4.1353)" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#f1f2f2" offset="0"/>
+    <stop stop-color="#eeefef" offset=".2289"/>
+    <stop stop-color="#e6e7e8" offset="1"/>
+  </linearGradient>
+  <linearGradient id="lg1">
+    <stop stop-color="#f1f2f2" offset="0"/>
+    <stop stop-color="#eceded" offset=".3323"/>
+    <stop stop-color="#e6e7e8" offset="1"/>
+  </linearGradient>
+  <linearGradient id="SVGID_2_" x1="42" x2="42" y1="27" y2="77" gradientTransform="matrix(4.1291,0,0,4.1291,-8.2707,-4.1353)" gradientUnits="userSpaceOnUse" xlink:href="#lg1"/>
+  <linearGradient id="SVGID_3_" x1="60.5" x2="60.5" y1="66" y2="68" gradientTransform="matrix(4.1291,0,0,4.1291,-8.2707,-4.1353)" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#e4556d" offset="0"/>
+    <stop stop-color="#e4556d" offset="1"/>
+  </linearGradient>
+  <linearGradient id="lg2">
+    <stop stop-color="#e4556d" offset="0"/>
+    <stop stop-color="#cf4357" offset="1"/>
+  </linearGradient>
+  <linearGradient id="SVGID_4_" x1="64" x2="64" y1="77" y2="87" gradientTransform="matrix(4.1291,0,0,4.1291,-8.2707,-4.1353)" gradientUnits="userSpaceOnUse" xlink:href="#lg2"/>
+  <linearGradient id="SVGID_5_" x1="97" x2="111" y1="89" y2="89" gradientTransform="matrix(4.1291,0,0,4.1291,-8.2707,-4.1353)" gradientUnits="userSpaceOnUse" xlink:href="#lg1"/>
+  <linearGradient id="lg3">
+    <stop stop-color="#dee1e1" offset="0"/>
+    <stop stop-color="#dbdddd" offset=".2917"/>
+    <stop stop-color="#d6d7d8" offset="1"/>
+  </linearGradient>
+  <linearGradient id="SVGID_6_" x1="104" x2="104" y1="92" y2="86" gradientTransform="matrix(4.1291,0,0,4.1291,-8.2707,-4.1353)" gradientUnits="userSpaceOnUse" xlink:href="#lg3"/>
+  <linearGradient id="SVGID_7_" x1="17" x2="31" y1="89" y2="89" gradientTransform="matrix(4.1291,0,0,4.1291,-8.2707,-4.1353)" gradientUnits="userSpaceOnUse" xlink:href="#lg1"/>
+  <linearGradient id="SVGID_8_" x1="24" x2="24" y1="92" y2="86" gradientTransform="matrix(4.1291,0,0,4.1291,-8.2707,-4.1353)" gradientUnits="userSpaceOnUse" xlink:href="#lg3"/>
+  <linearGradient id="lg4">
+    <stop stop-color="#ffc863" offset="0"/>
+    <stop stop-color="#ffb76a" offset="1"/>
+  </linearGradient>
+  <linearGradient id="SVGID_9_" x1="6" x2="10" y1="74" y2="74" gradientTransform="matrix(4.1291,0,0,4.1291,-8.2707,-4.1353)" gradientUnits="userSpaceOnUse" xlink:href="#lg4"/>
+  <linearGradient id="SVGID_10_" x1="122" x2="118" y1="67.196" y2="67.196" gradientTransform="matrix(4.1291,0,0,4.1291,-8.2707,-4.1353)" gradientUnits="userSpaceOnUse" xlink:href="#lg4"/>
+  <linearGradient id="SVGID_11_" x1="89" x2="89" y1="25" y2="31" gradientTransform="matrix(4.1291,0,0,4.1291,-8.2707,-4.1353)" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#74d3f6" offset="0"/>
+    <stop stop-color="#72d2f6" offset=".5328"/>
+    <stop stop-color="#6bd0f6" offset=".7247"/>
+    <stop stop-color="#60ccf5" offset=".8615"/>
+    <stop stop-color="#4fc7f4" offset=".9713"/>
+    <stop stop-color="#49c5f4" offset="1"/>
+  </linearGradient>
+  <linearGradient id="SVGID_12_" x1="84" x2="94" y1="33" y2="33" gradientTransform="matrix(4.1291,0,0,4.1291,-8.2707,-4.1353)" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#e7e9e9" offset="0"/>
+    <stop stop-color="#e4e5e6" offset="1"/>
+  </linearGradient>
+  <linearGradient id="SVGID_13_" x1="45" x2="45" y1="32" y2="62" gradientTransform="matrix(4.1291,0,0,4.1291,-8.2707,-4.1353)" gradientUnits="userSpaceOnUse" xlink:href="#lg2"/>
+  <path d="m436.31 218.84-25.353-78.454h-97.175v173.42h181.68v-86.712z" fill="url(#SVGID_1_)" stroke-width=".24218"/>
+  <path d="m16.504 107.35h297.3v206.46h-297.3z" fill="url(#SVGID_2_)" stroke-width=".24218"/>
+  <path d="m16.504 268.39h450.08v8.2583h-450.08z" fill="url(#SVGID_3_)" stroke-width=".24218"/>
+  <path d="m512 344.81c0 5.6817-4.8765 10.286-10.893 10.286h-490.21c-6.0203 0-10.897-4.604-10.897-10.286v-20.716c0-5.6817 4.8765-10.29 10.897-10.29h490.21c6.0162 0 10.893 4.6081 10.893 10.286z" fill="url(#SVGID_4_)" stroke-width=".24218"/>
+  <path d="m326.19 235.35h8.2583v24.775h-8.2583z" fill="#b3c2c7" stroke-width=".24218"/>
+  <path d="m470.71 363.36c0 27.368-22.178 49.545-49.545 49.545-27.368 0-49.554-22.182-49.554-49.545 0-27.368 22.186-49.554 49.554-49.554s49.545 22.186 49.545 49.554z" fill="#231f00" stroke-width=".24218"/>
+  <path d="m450.06 363.36c0 15.963-12.937 28.904-28.9 28.904-15.967 0-28.908-12.941-28.908-28.904s12.941-28.904 28.908-28.904c15.963 0 28.9 12.941 28.9 28.904z" fill="url(#SVGID_5_)" stroke-width=".24218"/>
+  <path d="m433.55 363.36c0 6.842-5.5454 12.387-12.387 12.387-6.842 0-12.387-5.5454-12.387-12.387s5.5454-12.387 12.387-12.387c6.842 0 12.387 5.5454 12.387 12.387z" fill="url(#SVGID_6_)" stroke-width=".24218"/>
+  <path d="m140.38 363.36c0 27.364-22.178 49.545-49.545 49.545-27.368 0-49.554-22.182-49.554-49.545 0-27.368 22.186-49.554 49.554-49.554s49.545 22.186 49.545 49.554z" fill="#231f00" stroke-width=".24218"/>
+  <path d="m119.73 363.36c0 15.963-12.937 28.904-28.9 28.904-15.967 0-28.908-12.941-28.908-28.904s12.941-28.904 28.908-28.904c15.963 0 28.9 12.941 28.9 28.904z" fill="url(#SVGID_7_)" stroke-width=".24218"/>
+  <path d="m103.22 363.36c0 6.842-5.5454 12.387-12.387 12.387s-12.387-5.5454-12.387-12.387 5.5454-12.387 12.387-12.387 12.387 5.5454 12.387 12.387z" fill="url(#SVGID_8_)" stroke-width=".24218"/>
+  <path d="m392.95 165.16h-54.372v53.679h71.719z" fill="#698a93" stroke-width=".24218"/>
+  <path d="m16.504 289.03h16.517v24.775h-16.517z" fill="url(#SVGID_9_)" stroke-width=".24218"/>
+  <path d="m478.97 252.68h16.517v41.291h-16.517z" fill="url(#SVGID_10_)" stroke-width=".24218"/>
+  <path d="m346.83 123.87v-12.123c0-6.9576 5.5743-12.652 12.387-12.652s12.387 5.6941 12.387 12.652v12.123z" fill="url(#SVGID_11_)" stroke-width=".24218"/>
+  <path d="m338.58 123.87h41.291v16.517h-41.291z" fill="url(#SVGID_12_)" stroke-width=".24218"/>
+  <circle cx="177.54" cy="189.93" r="61.937" fill="url(#SVGID_13_)" stroke-width=".24218"/>
+  <g transform="matrix(4.1291,0,0,4.1291,-8.2707,-4.1353)" fill="#f1f2f2" stroke-width=".24218">
+    <path d="m36 44h18v6h-18z"/>
+    <path d="m42 38h6v18h-6z"/>
+  </g>
+</svg>

@@ -1,0 +1,1629 @@
+{
+  "default": {
+    "money": {
+      "with_image": true,
+      "ar": {
+        "value": "مال",
+        "romanization": "mal"
+      },
+      "az": {
+        "value": "Pul"
+      },
+      "be": {
+        "value": "Грошы"
+      },
+      "bg": {
+        "value": "Пари",
+        "romanization": "Pari"
+      },
+      "bn": {
+        "value": "টাকা",
+        "romanization": "ṭaka"
+      },
+      "ca": {
+        "value": "Diners",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Peníze"
+      },
+      "da": {
+        "value": "Penge"
+      },
+      "de": {
+        "value": "Geld",
+        "article": "das"
+      },
+      "el": {
+        "value": "Χρήματα",
+        "article": "τα",
+        "romanization": "Chrimata"
+      },
+      "en": {
+        "value": "Money"
+      },
+      "es": {
+        "value": "Dinero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پول",
+        "romanization": "pul"
+      },
+      "fi": {
+        "value": "Raha"
+      },
+      "fil": {
+        "value": "Pera"
+      },
+      "fr": {
+        "value": "Argent",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Airgead"
+      },
+      "ha": {
+        "value": "Kuɗi"
+      },
+      "he": {
+        "value": "כסף",
+        "romanization": "kesef"
+      },
+      "hi": {
+        "value": "पैसे",
+        "romanization": "paise"
+      },
+      "hu": {
+        "value": "Pénz"
+      },
+      "hr": {
+        "value": "Novac"
+      },
+      "id": {
+        "value": "Uang"
+      },
+      "is": {
+        "value": "Peningar"
+      },
+      "it": {
+        "value": "Soldi",
+        "article": "i"
+      },
+      "ja": {
+        "value": "お金",
+        "hiragana": "おかね",
+        "katakana": "オカネ",
+        "kanji": "お金",
+        "romanization": "okane"
+      },
+      "ko": {
+        "value": "돈",
+        "romanization": "don"
+      },
+      "lt": {
+        "value": "Pinigai"
+      },
+      "lv": {
+        "value": "Nauda"
+      },
+      "mn": {
+        "value": "Мөнгө",
+        "romanization": "Möngö"
+      },
+      "ms": {
+        "value": "Wang"
+      },
+      "nb": {
+        "value": "Penger"
+      },
+      "nl": {
+        "value": "Geld",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Pieniądze"
+      },
+      "pt-BR": {
+        "value": "Dinheiro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Dinheiro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Bani"
+      },
+      "ru": {
+        "value": "Деньги",
+        "romanization": "Dengi"
+      },
+      "sk": {
+        "value": "Peniaze"
+      },
+      "sl": {
+        "value": "Denar"
+      },
+      "sq": {
+        "value": "Para"
+      },
+      "sv": {
+        "value": "Pengar"
+      },
+      "sw": {
+        "value": "Pesa"
+      },
+      "th": {
+        "value": "เงิน",
+        "romanization": "ngoen"
+      },
+      "tr": {
+        "value": "Para"
+      },
+      "uk": {
+        "value": "Гроші",
+        "romanization": "Hroshi"
+      },
+      "ur": {
+        "value": "پیسہ",
+        "romanization": "paisa"
+      },
+      "uz": {
+        "value": "Pul"
+      },
+      "vi": {
+        "value": "Tiền"
+      },
+      "zh": {
+        "value": "钱",
+        "romanization": "qián"
+      }
+    },
+    "stock": {
+      "ar": {
+        "value": "سهم",
+        "romanization": "sahm"
+      },
+      "az": {
+        "value": "Səhm"
+      },
+      "be": {
+        "value": "Акцыі"
+      },
+      "bg": {
+        "value": "Акция",
+        "romanization": "Aktsiya"
+      },
+      "bn": {
+        "value": "শেয়ার",
+        "romanization": "sheyar"
+      },
+      "ca": {
+        "value": "Acció",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Akcie"
+      },
+      "da": {
+        "value": "Aktie",
+        "article": "en"
+      },
+      "de": {
+        "value": "Aktie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μετοχή",
+        "article": "η",
+        "romanization": "Metochi"
+      },
+      "en": {
+        "value": "Stock"
+      },
+      "es": {
+        "value": "Acción",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سهم",
+        "romanization": "sahm"
+      },
+      "fi": {
+        "value": "Osake"
+      },
+      "fil": {
+        "value": "Sapi"
+      },
+      "fr": {
+        "value": "Action",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Stoc"
+      },
+      "ha": {
+        "value": "Hannun jari"
+      },
+      "he": {
+        "value": "מנייה",
+        "romanization": "menaya"
+      },
+      "hi": {
+        "value": "शेयर",
+        "romanization": "sheyar"
+      },
+      "hu": {
+        "value": "Részvény"
+      },
+      "hr": {
+        "value": "Dionica"
+      },
+      "id": {
+        "value": "Saham"
+      },
+      "is": {
+        "value": "Hlutabréf"
+      },
+      "it": {
+        "value": "Azione",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "株式",
+        "hiragana": "かぶしき",
+        "katakana": "カブシキ",
+        "kanji": "株式",
+        "romanization": "kabushiki"
+      },
+      "ko": {
+        "value": "주식",
+        "romanization": "jusik"
+      },
+      "lt": {
+        "value": "Akcija"
+      },
+      "lv": {
+        "value": "Akcija"
+      },
+      "mn": {
+        "value": "Хувьцаа",
+        "romanization": "Khuvitsaa"
+      },
+      "ms": {
+        "value": "Saham"
+      },
+      "nb": {
+        "value": "Aksje",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Aandeel",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Akcje"
+      },
+      "pt-BR": {
+        "value": "Ação",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Ação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Acțiune"
+      },
+      "ru": {
+        "value": "Акция",
+        "romanization": "Aktsiya"
+      },
+      "sk": {
+        "value": "Akcie"
+      },
+      "sl": {
+        "value": "Delnica"
+      },
+      "sq": {
+        "value": "Aksion"
+      },
+      "sv": {
+        "value": "Aktie",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Hisa"
+      },
+      "th": {
+        "value": "หุ้น",
+        "romanization": "hun"
+      },
+      "tr": {
+        "value": "Hisse senedi"
+      },
+      "uk": {
+        "value": "Акція",
+        "romanization": "Aktsiya"
+      },
+      "ur": {
+        "value": "حصص",
+        "romanization": "hisas"
+      },
+      "uz": {
+        "value": "Aksiya"
+      },
+      "vi": {
+        "value": "Cổ phiếu"
+      },
+      "zh": {
+        "value": "股票",
+        "romanization": "gǔpiào"
+      }
+    },
+    "risk": {
+      "ar": {
+        "value": "مخاطر",
+        "romanization": "makhatir"
+      },
+      "az": {
+        "value": "Risk"
+      },
+      "be": {
+        "value": "Рызыка"
+      },
+      "bg": {
+        "value": "Риск",
+        "romanization": "Risk"
+      },
+      "bn": {
+        "value": "ঝুঁকি",
+        "romanization": "jhunki"
+      },
+      "ca": {
+        "value": "Risc",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Riziko"
+      },
+      "da": {
+        "value": "Risiko",
+        "article": "en"
+      },
+      "de": {
+        "value": "Risiko",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κίνδυνος",
+        "article": "ο",
+        "romanization": "Kindynos"
+      },
+      "en": {
+        "value": "Risk"
+      },
+      "es": {
+        "value": "Riesgo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ریسک",
+        "romanization": "risk"
+      },
+      "fi": {
+        "value": "Riski"
+      },
+      "fil": {
+        "value": "Panganib"
+      },
+      "fr": {
+        "value": "Risque",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Riosca"
+      },
+      "ha": {
+        "value": "Haɗari"
+      },
+      "he": {
+        "value": "סיכון",
+        "romanization": "sikun"
+      },
+      "hi": {
+        "value": "जोखिम",
+        "romanization": "jokhim"
+      },
+      "hu": {
+        "value": "Kockázat"
+      },
+      "hr": {
+        "value": "Rizik"
+      },
+      "id": {
+        "value": "Risiko"
+      },
+      "is": {
+        "value": "Áhætta"
+      },
+      "it": {
+        "value": "Rischio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "リスク",
+        "hiragana": "りすく",
+        "katakana": "リスク",
+        "romanization": "risuku"
+      },
+      "ko": {
+        "value": "위험",
+        "romanization": "wiheom"
+      },
+      "lt": {
+        "value": "Rizika"
+      },
+      "lv": {
+        "value": "Risks"
+      },
+      "mn": {
+        "value": "Эрсдэл",
+        "romanization": "Ersdel"
+      },
+      "ms": {
+        "value": "Risiko"
+      },
+      "nb": {
+        "value": "Risiko",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Risico",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Ryzyko"
+      },
+      "pt-BR": {
+        "value": "Risco",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Risco",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Risc"
+      },
+      "ru": {
+        "value": "Риск",
+        "romanization": "Risk"
+      },
+      "sk": {
+        "value": "Riziko"
+      },
+      "sl": {
+        "value": "Tveganje"
+      },
+      "sq": {
+        "value": "Rrezik"
+      },
+      "sv": {
+        "value": "Risk",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Hatari"
+      },
+      "th": {
+        "value": "ความเสี่ยง",
+        "romanization": "khwam siang"
+      },
+      "tr": {
+        "value": "Risk"
+      },
+      "uk": {
+        "value": "Ризик",
+        "romanization": "Ryzyk"
+      },
+      "ur": {
+        "value": "خطرہ",
+        "romanization": "khatra"
+      },
+      "uz": {
+        "value": "Xavf"
+      },
+      "vi": {
+        "value": "Rủi ro"
+      },
+      "zh": {
+        "value": "风险",
+        "romanization": "fēngxiǎn"
+      }
+    },
+    "sales": {
+      "ar": {
+        "value": "مبيعات",
+        "romanization": "mabi'at"
+      },
+      "az": {
+        "value": "Satış"
+      },
+      "be": {
+        "value": "Продаж"
+      },
+      "bg": {
+        "value": "Продажби",
+        "romanization": "Prodazhbi"
+      },
+      "bn": {
+        "value": "বিক্রয়",
+        "romanization": "bikroy"
+      },
+      "ca": {
+        "value": "Vendes",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Tržby"
+      },
+      "da": {
+        "value": "Salg"
+      },
+      "de": {
+        "value": "Umsatz",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πωλήσεις",
+        "article": "οι",
+        "romanization": "Poliseis"
+      },
+      "en": {
+        "value": "Sales"
+      },
+      "es": {
+        "value": "Ventas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "فروش",
+        "romanization": "forush"
+      },
+      "fi": {
+        "value": "Myynti"
+      },
+      "fil": {
+        "value": "Benta"
+      },
+      "fr": {
+        "value": "Ventes",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Díolachán"
+      },
+      "ha": {
+        "value": "Sayarwa"
+      },
+      "he": {
+        "value": "מכירות",
+        "romanization": "mekhirot"
+      },
+      "hi": {
+        "value": "बिक्री",
+        "romanization": "bikrī"
+      },
+      "hu": {
+        "value": "Értékesítés"
+      },
+      "hr": {
+        "value": "Prodaja"
+      },
+      "id": {
+        "value": "Penjualan"
+      },
+      "is": {
+        "value": "Sala"
+      },
+      "it": {
+        "value": "Vendite",
+        "article": "le"
+      },
+      "ja": {
+        "value": "売上",
+        "hiragana": "うりあげ",
+        "katakana": "ウリアゲ",
+        "kanji": "売上",
+        "romanization": "uriage"
+      },
+      "ko": {
+        "value": "매출",
+        "romanization": "maechul"
+      },
+      "lt": {
+        "value": "Pardavimai"
+      },
+      "lv": {
+        "value": "Pārdošana"
+      },
+      "mn": {
+        "value": "Борлуулалт",
+        "romanization": "Borluulalt"
+      },
+      "ms": {
+        "value": "Jualan"
+      },
+      "nb": {
+        "value": "Salg"
+      },
+      "nl": {
+        "value": "Omzet",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sprzedaż"
+      },
+      "pt-BR": {
+        "value": "Vendas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Vendas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Vânzări"
+      },
+      "ru": {
+        "value": "Продажи",
+        "romanization": "Prodazhi"
+      },
+      "sk": {
+        "value": "Predaj"
+      },
+      "sl": {
+        "value": "Prodaja"
+      },
+      "sq": {
+        "value": "Shitje"
+      },
+      "sv": {
+        "value": "Försäljning"
+      },
+      "sw": {
+        "value": "Mauzo"
+      },
+      "th": {
+        "value": "การขาย",
+        "romanization": "kan khai"
+      },
+      "tr": {
+        "value": "Satış"
+      },
+      "uk": {
+        "value": "Продажі",
+        "romanization": "Prodazhi"
+      },
+      "ur": {
+        "value": "فروخت",
+        "romanization": "farokht"
+      },
+      "uz": {
+        "value": "Sotuv"
+      },
+      "vi": {
+        "value": "Bán hàng"
+      },
+      "zh": {
+        "value": "销售额",
+        "romanization": "xiāoshòu'é"
+      }
+    },
+    "broker": {
+      "ar": {
+        "value": "وسيط",
+        "romanization": "wasit"
+      },
+      "az": {
+        "value": "Broker"
+      },
+      "be": {
+        "value": "Брокер"
+      },
+      "bg": {
+        "value": "Брокер",
+        "romanization": "Broker"
+      },
+      "bn": {
+        "value": "ব্রোকার",
+        "romanization": "brokar"
+      },
+      "ca": {
+        "value": "Corredor de borsa",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Makléř"
+      },
+      "da": {
+        "value": "Mægler",
+        "article": "en"
+      },
+      "de": {
+        "value": "Börsenmakler",
+        "article": "der"
+      },
+      "el": {
+        "value": "Χρηματιστής",
+        "article": "ο",
+        "romanization": "Chrimatistis"
+      },
+      "en": {
+        "value": "Broker"
+      },
+      "es": {
+        "value": "Corredor de bolsa",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کارگزار",
+        "romanization": "kargozar"
+      },
+      "fi": {
+        "value": "Meklari"
+      },
+      "fil": {
+        "value": "Broker"
+      },
+      "fr": {
+        "value": "Courtier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bróicéir"
+      },
+      "ha": {
+        "value": "Dillali"
+      },
+      "he": {
+        "value": "ברוקר",
+        "romanization": "broker"
+      },
+      "hi": {
+        "value": "ब्रोकर",
+        "romanization": "brokar"
+      },
+      "hu": {
+        "value": "Bróker"
+      },
+      "hr": {
+        "value": "Broker"
+      },
+      "id": {
+        "value": "Pialang"
+      },
+      "is": {
+        "value": "Miðlari"
+      },
+      "it": {
+        "value": "Broker",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ブローカー",
+        "hiragana": "ぶろーかー",
+        "katakana": "ブローカー",
+        "romanization": "burōkā"
+      },
+      "ko": {
+        "value": "중개인",
+        "romanization": "junggaein"
+      },
+      "lt": {
+        "value": "Makleris"
+      },
+      "lv": {
+        "value": "Brokeris"
+      },
+      "mn": {
+        "value": "Брокер",
+        "romanization": "Broker"
+      },
+      "ms": {
+        "value": "Broker"
+      },
+      "nb": {
+        "value": "Megler",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Broker",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Makler"
+      },
+      "pt-BR": {
+        "value": "Corretor",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Corretor",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Broker"
+      },
+      "ru": {
+        "value": "Брокер",
+        "romanization": "Broker"
+      },
+      "sk": {
+        "value": "Maklér"
+      },
+      "sl": {
+        "value": "Posrednik"
+      },
+      "sq": {
+        "value": "Ndërmjetës"
+      },
+      "sv": {
+        "value": "Aktiemäklare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Dalali"
+      },
+      "th": {
+        "value": "นายหน้า",
+        "romanization": "nai na"
+      },
+      "tr": {
+        "value": "Borsacı"
+      },
+      "uk": {
+        "value": "Брокер",
+        "romanization": "Broker"
+      },
+      "ur": {
+        "value": "بروکر",
+        "romanization": "brokar"
+      },
+      "uz": {
+        "value": "Broker"
+      },
+      "vi": {
+        "value": "Môi giới"
+      },
+      "zh": {
+        "value": "经纪人",
+        "romanization": "jīngjìrén"
+      }
+    },
+    "portfolio": {
+      "ar": {
+        "value": "محفظة",
+        "romanization": "mihfaza"
+      },
+      "az": {
+        "value": "Portfel"
+      },
+      "be": {
+        "value": "Партфель"
+      },
+      "bg": {
+        "value": "Портфейл",
+        "romanization": "Portfeyl"
+      },
+      "bn": {
+        "value": "পোর্টফোলিও",
+        "romanization": "porṭpholio"
+      },
+      "ca": {
+        "value": "Cartera",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Portfolio"
+      },
+      "da": {
+        "value": "Portefølje",
+        "article": "en"
+      },
+      "de": {
+        "value": "Portfolio",
+        "article": "das"
+      },
+      "el": {
+        "value": "Χαρτοφυλάκιο",
+        "article": "το",
+        "romanization": "Chartofylakio"
+      },
+      "en": {
+        "value": "Portfolio"
+      },
+      "es": {
+        "value": "Cartera de inversión",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سبد سرمایه‌گذاری",
+        "romanization": "sabad-e sarmayeh gozari"
+      },
+      "fi": {
+        "value": "Salkku"
+      },
+      "fil": {
+        "value": "Portpolyo"
+      },
+      "fr": {
+        "value": "Portefeuille",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Punann"
+      },
+      "ha": {
+        "value": "Tarin jari"
+      },
+      "he": {
+        "value": "תיק השקעות",
+        "romanization": "tik hashka'ot"
+      },
+      "hi": {
+        "value": "पोर्टफ़ोलियो",
+        "romanization": "porṭfoliyo"
+      },
+      "hu": {
+        "value": "Portfólió"
+      },
+      "hr": {
+        "value": "Portfelj"
+      },
+      "id": {
+        "value": "Portofolio"
+      },
+      "is": {
+        "value": "Eignasafn"
+      },
+      "it": {
+        "value": "Portafoglio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ポートフォリオ",
+        "hiragana": "ぽーとふぉりお",
+        "katakana": "ポートフォリオ",
+        "romanization": "pōtoforio"
+      },
+      "ko": {
+        "value": "포트폴리오",
+        "romanization": "poteupollio"
+      },
+      "lt": {
+        "value": "Portfelis"
+      },
+      "lv": {
+        "value": "Portfelis"
+      },
+      "mn": {
+        "value": "Багц",
+        "romanization": "Bagts"
+      },
+      "ms": {
+        "value": "Portfolio"
+      },
+      "nb": {
+        "value": "Portefølje",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Portefeuille",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Portfel"
+      },
+      "pt-BR": {
+        "value": "Portfólio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Portefólio",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Portofoliu"
+      },
+      "ru": {
+        "value": "Портфель",
+        "romanization": "Portfel"
+      },
+      "sk": {
+        "value": "Portfólio"
+      },
+      "sl": {
+        "value": "Portfelj"
+      },
+      "sq": {
+        "value": "Portofol"
+      },
+      "sv": {
+        "value": "Portfölj",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mfuko wa uwekezaji"
+      },
+      "th": {
+        "value": "พอร์ตการลงทุน",
+        "romanization": "phot kan long thun"
+      },
+      "tr": {
+        "value": "Portföy"
+      },
+      "uk": {
+        "value": "Портфель",
+        "romanization": "Portfel"
+      },
+      "ur": {
+        "value": "پورٹ فولیو",
+        "romanization": "porṭ foliyo"
+      },
+      "uz": {
+        "value": "Investitsiya portfeli"
+      },
+      "vi": {
+        "value": "Danh mục đầu tư"
+      },
+      "zh": {
+        "value": "投资组合",
+        "romanization": "tóuzī zǔhé"
+      }
+    },
+    "dividend": {
+      "ar": {
+        "value": "توزيعات الأرباح",
+        "romanization": "tawzi'at al-arbah"
+      },
+      "az": {
+        "value": "Dividend"
+      },
+      "be": {
+        "value": "Дывідэнды"
+      },
+      "bg": {
+        "value": "Дивидент",
+        "romanization": "Divident"
+      },
+      "bn": {
+        "value": "লভ্যাংশ",
+        "romanization": "lobbhangsho"
+      },
+      "ca": {
+        "value": "Dividend",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Dividenda"
+      },
+      "da": {
+        "value": "Udbytte",
+        "article": "et"
+      },
+      "de": {
+        "value": "Dividende",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μέρισμα",
+        "article": "το",
+        "romanization": "Merisma"
+      },
+      "en": {
+        "value": "Dividend"
+      },
+      "es": {
+        "value": "Dividendo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سود سهام",
+        "romanization": "sud-e saham"
+      },
+      "fi": {
+        "value": "Osinko"
+      },
+      "fil": {
+        "value": "Dibidendo"
+      },
+      "fr": {
+        "value": "Dividende",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Díbhinn"
+      },
+      "ha": {
+        "value": "Rabo"
+      },
+      "he": {
+        "value": "דיבידנד",
+        "romanization": "dividend"
+      },
+      "hi": {
+        "value": "लाभांश",
+        "romanization": "lābhānsh"
+      },
+      "hu": {
+        "value": "Osztalék"
+      },
+      "hr": {
+        "value": "Dividenda"
+      },
+      "id": {
+        "value": "Dividen"
+      },
+      "is": {
+        "value": "Arður"
+      },
+      "it": {
+        "value": "Dividendo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "配当",
+        "hiragana": "はいとう",
+        "katakana": "ハイトウ",
+        "kanji": "配当",
+        "romanization": "haitō"
+      },
+      "ko": {
+        "value": "배당금",
+        "romanization": "baedanggeum"
+      },
+      "lt": {
+        "value": "Dividendas"
+      },
+      "lv": {
+        "value": "Dividende"
+      },
+      "mn": {
+        "value": "Ногдол ашиг",
+        "romanization": "Nogdol ashig"
+      },
+      "ms": {
+        "value": "Dividen"
+      },
+      "nb": {
+        "value": "Utbytte",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Dividend",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Dywidenda"
+      },
+      "pt-BR": {
+        "value": "Dividendo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Dividendo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Dividend"
+      },
+      "ru": {
+        "value": "Дивиденд",
+        "romanization": "Dividend"
+      },
+      "sk": {
+        "value": "Dividenda"
+      },
+      "sl": {
+        "value": "Dividenda"
+      },
+      "sq": {
+        "value": "Divident"
+      },
+      "sv": {
+        "value": "Utdelning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mgawo wa faida"
+      },
+      "th": {
+        "value": "เงินปันผล",
+        "romanization": "ngoen pan phon"
+      },
+      "tr": {
+        "value": "Temettü"
+      },
+      "uk": {
+        "value": "Дивіденд",
+        "romanization": "Dyvidend"
+      },
+      "ur": {
+        "value": "منافع",
+        "romanization": "munāfa"
+      },
+      "uz": {
+        "value": "Dividend"
+      },
+      "vi": {
+        "value": "Cổ tức"
+      },
+      "zh": {
+        "value": "股息",
+        "romanization": "gǔxī"
+      }
+    },
+    "equity": {
+      "ar": {
+        "value": "حق الملكية",
+        "romanization": "haqq al-milkiya"
+      },
+      "az": {
+        "value": "Kapital"
+      },
+      "be": {
+        "value": "Капітал"
+      },
+      "bg": {
+        "value": "Собствен капитал",
+        "romanization": "Sobstven kapital"
+      },
+      "bn": {
+        "value": "ইক্যুইটি",
+        "romanization": "ikuiṭi"
+      },
+      "ca": {
+        "value": "Accions",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Vlastní kapitál"
+      },
+      "da": {
+        "value": "Egenkapital"
+      },
+      "de": {
+        "value": "Eigenkapital",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ίδια κεφάλαια",
+        "article": "τα",
+        "romanization": "Idia kefalaia"
+      },
+      "en": {
+        "value": "Equity"
+      },
+      "es": {
+        "value": "Patrimonio",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سهام",
+        "romanization": "saham"
+      },
+      "fi": {
+        "value": "Oma pääoma"
+      },
+      "fil": {
+        "value": "Equity"
+      },
+      "fr": {
+        "value": "Capitaux propres",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Cothromas"
+      },
+      "ha": {
+        "value": "Jari"
+      },
+      "he": {
+        "value": "הון עצמי",
+        "romanization": "hon atsmi"
+      },
+      "hi": {
+        "value": "इक्विटी",
+        "romanization": "ikviṭī"
+      },
+      "hu": {
+        "value": "Saját tőke"
+      },
+      "hr": {
+        "value": "Vlasnički kapital"
+      },
+      "id": {
+        "value": "Ekuitas"
+      },
+      "is": {
+        "value": "Eigið fé"
+      },
+      "it": {
+        "value": "Patrimonio netto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "株主資本",
+        "hiragana": "かぶぬししほん",
+        "katakana": "カブヌシシホン",
+        "kanji": "株主資本",
+        "romanization": "kabunushishihon"
+      },
+      "ko": {
+        "value": "자기자본",
+        "romanization": "jagijabon"
+      },
+      "lt": {
+        "value": "Nuosavas kapitalas"
+      },
+      "lv": {
+        "value": "Pašu kapitāls"
+      },
+      "mn": {
+        "value": "Өөрийн хөрөнгө",
+        "romanization": "Ööriyn khöröngö"
+      },
+      "ms": {
+        "value": "Ekuiti"
+      },
+      "nb": {
+        "value": "Egenkapital"
+      },
+      "nl": {
+        "value": "Eigen vermogen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kapitał własny"
+      },
+      "pt-BR": {
+        "value": "Patrimônio líquido",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Património",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Capital propriu"
+      },
+      "ru": {
+        "value": "Собственный капитал",
+        "romanization": "Sobstvennyy kapital"
+      },
+      "sk": {
+        "value": "Vlastný kapitál"
+      },
+      "sl": {
+        "value": "Lastniški kapital"
+      },
+      "sq": {
+        "value": "Kapital neto"
+      },
+      "sv": {
+        "value": "Eget kapital"
+      },
+      "sw": {
+        "value": "Mtaji"
+      },
+      "th": {
+        "value": "ส่วนของผู้ถือหุ้น",
+        "romanization": "suan khong phu thue hun"
+      },
+      "tr": {
+        "value": "Özsermaye"
+      },
+      "uk": {
+        "value": "Власний капітал",
+        "romanization": "Vlasnyy kapital"
+      },
+      "ur": {
+        "value": "اکوئٹی",
+        "romanization": "ikviṭī"
+      },
+      "uz": {
+        "value": "Ulush"
+      },
+      "vi": {
+        "value": "Vốn chủ sở hữu"
+      },
+      "zh": {
+        "value": "股权",
+        "romanization": "gǔquán"
+      }
+    },
+    "yield": {
+      "ar": {
+        "value": "عائد",
+        "romanization": "a'id"
+      },
+      "az": {
+        "value": "Gəlirlilik"
+      },
+      "be": {
+        "value": "Даход"
+      },
+      "bg": {
+        "value": "Доходност",
+        "romanization": "Dohodnost"
+      },
+      "bn": {
+        "value": "মুনাফা",
+        "romanization": "munapha"
+      },
+      "ca": {
+        "value": "Rendibilitat",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Výnos"
+      },
+      "da": {
+        "value": "Afkast",
+        "article": "et"
+      },
+      "de": {
+        "value": "Rendite",
+        "article": "die"
+      },
+      "el": {
+        "value": "Απόδοση",
+        "article": "η",
+        "romanization": "Apodosi"
+      },
+      "en": {
+        "value": "Yield"
+      },
+      "es": {
+        "value": "Rendimiento",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بازده",
+        "romanization": "bazdeh"
+      },
+      "fi": {
+        "value": "Tuotto"
+      },
+      "fil": {
+        "value": "Yield"
+      },
+      "fr": {
+        "value": "Rendement",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Toradh"
+      },
+      "ha": {
+        "value": "Ribar jari"
+      },
+      "he": {
+        "value": "תשואה",
+        "romanization": "teshua"
+      },
+      "hi": {
+        "value": "प्रतिफल",
+        "romanization": "pratiphal"
+      },
+      "hu": {
+        "value": "Hozam"
+      },
+      "hr": {
+        "value": "Prinos"
+      },
+      "id": {
+        "value": "Imbal hasil"
+      },
+      "is": {
+        "value": "Ávöxtun"
+      },
+      "it": {
+        "value": "Rendimento",
+        "article": "il"
+      },
+      "ja": {
+        "value": "利回り",
+        "hiragana": "りまわり",
+        "katakana": "リマワリ",
+        "kanji": "利回り",
+        "romanization": "rimawari"
+      },
+      "ko": {
+        "value": "수익률",
+        "romanization": "suingnyul"
+      },
+      "lt": {
+        "value": "Pajamingumas"
+      },
+      "lv": {
+        "value": "Ienesīgums"
+      },
+      "mn": {
+        "value": "Өгөөж",
+        "romanization": "Ögööj"
+      },
+      "ms": {
+        "value": "Hasil"
+      },
+      "nb": {
+        "value": "Avkastning"
+      },
+      "nl": {
+        "value": "Rendement",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Rentowność"
+      },
+      "pt-BR": {
+        "value": "Rendimento",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Rendimento",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Randament"
+      },
+      "ru": {
+        "value": "Доходность",
+        "romanization": "Dokhodnost"
+      },
+      "sk": {
+        "value": "Výnosnosť"
+      },
+      "sl": {
+        "value": "Donosnost"
+      },
+      "sq": {
+        "value": "Rendiment"
+      },
+      "sv": {
+        "value": "Avkastning"
+      },
+      "sw": {
+        "value": "Mapato"
+      },
+      "th": {
+        "value": "ผลตอบแทน",
+        "romanization": "phon topthaen"
+      },
+      "tr": {
+        "value": "Getiri"
+      },
+      "uk": {
+        "value": "Дохідність",
+        "romanization": "Dokhidnist"
+      },
+      "ur": {
+        "value": "شرح منافع",
+        "romanization": "sharah munāfa"
+      },
+      "uz": {
+        "value": "Daromadlilik"
+      },
+      "vi": {
+        "value": "Thu nhập"
+      },
+      "zh": {
+        "value": "收益率",
+        "romanization": "shōuyìlǜ"
+      }
+    }
+  }
+}

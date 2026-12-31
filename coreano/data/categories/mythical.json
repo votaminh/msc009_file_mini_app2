@@ -1,0 +1,1835 @@
+{
+  "default": {
+    "ghost": {
+      "with_image": true,
+      "ar": {
+        "value": "شبح",
+        "romanization": "shabah"
+      },
+      "az": {
+        "value": "Ruh"
+      },
+      "be": {
+        "value": "Прывід"
+      },
+      "bg": {
+        "value": "Призрак",
+        "romanization": "Prizrak"
+      },
+      "bn": {
+        "value": "ভূত",
+        "romanization": "bhut"
+      },
+      "ca": {
+        "value": "Fantasma",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Duch"
+      },
+      "da": {
+        "value": "Spøgelse",
+        "article": "et"
+      },
+      "de": {
+        "value": "Geist",
+        "article": "der"
+      },
+      "el": {
+        "value": "Φάντασμα",
+        "article": "το",
+        "romanization": "Fandasma"
+      },
+      "en": {
+        "value": "Ghost"
+      },
+      "es": {
+        "value": "Fantasma",
+        "article": "el"
+      },
+      "fa": {
+        "value": "روح",
+        "romanization": "ruh"
+      },
+      "fi": {
+        "value": "Aave"
+      },
+      "fil": {
+        "value": "Multo"
+      },
+      "fr": {
+        "value": "Fantôme",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Taibhse"
+      },
+      "ha": {
+        "value": "Fatalwa"
+      },
+      "he": {
+        "value": "רוח רפאים",
+        "romanization": "ruakh refa'im"
+      },
+      "hi": {
+        "value": "भूत",
+        "romanization": "bhūt"
+      },
+      "hu": {
+        "value": "Szellem"
+      },
+      "hr": {
+        "value": "Duh"
+      },
+      "id": {
+        "value": "Hantu"
+      },
+      "is": {
+        "value": "Draugur"
+      },
+      "it": {
+        "value": "Fantasma",
+        "article": "il"
+      },
+      "ja": {
+        "value": "お化け",
+        "hiragana": "おばけ",
+        "katakana": "オバケ",
+        "kanji": "お化け",
+        "romanization": "obake"
+      },
+      "ko": {
+        "value": "유령",
+        "romanization": "yuryeong"
+      },
+      "lt": {
+        "value": "Vaiduoklis"
+      },
+      "lv": {
+        "value": "Spoks"
+      },
+      "mn": {
+        "value": "Сүнс",
+        "romanization": "Süns"
+      },
+      "ms": {
+        "value": "Hantu"
+      },
+      "nb": {
+        "value": "Spøkelse",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Spook",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Duch"
+      },
+      "pt-BR": {
+        "value": "Fantasma",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Fantasma",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Stafie"
+      },
+      "ru": {
+        "value": "Привидение",
+        "romanization": "Privideniye"
+      },
+      "sk": {
+        "value": "Duch"
+      },
+      "sl": {
+        "value": "Duh"
+      },
+      "sq": {
+        "value": "Fantazmë"
+      },
+      "sv": {
+        "value": "Spöke",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mzimu"
+      },
+      "th": {
+        "value": "ผี",
+        "romanization": "phi"
+      },
+      "tr": {
+        "value": "Hayalet"
+      },
+      "uk": {
+        "value": "Привид",
+        "romanization": "Pryvyd"
+      },
+      "ur": {
+        "value": "بھوت",
+        "romanization": "bhūt"
+      },
+      "uz": {
+        "value": "Arvoh"
+      },
+      "vi": {
+        "value": "Ma"
+      },
+      "zh": {
+        "value": "鬼",
+        "romanization": "guǐ"
+      }
+    },
+    "monster": {
+      "with_image": true,
+      "ar": {
+        "value": "وحش",
+        "romanization": "wahsh"
+      },
+      "az": {
+        "value": "Bədheybət"
+      },
+      "be": {
+        "value": "Пачвара"
+      },
+      "bg": {
+        "value": "Чудовище",
+        "romanization": "Chudovishte"
+      },
+      "bn": {
+        "value": "দানব",
+        "romanization": "danob"
+      },
+      "ca": {
+        "value": "Monstre",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Příšera"
+      },
+      "da": {
+        "value": "Uhyre",
+        "article": "et"
+      },
+      "de": {
+        "value": "Monster",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τέρας",
+        "article": "το",
+        "romanization": "Teras"
+      },
+      "en": {
+        "value": "Monster"
+      },
+      "es": {
+        "value": "Monstruo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "هیولا",
+        "romanization": "hayula"
+      },
+      "fi": {
+        "value": "Hirviö"
+      },
+      "fil": {
+        "value": "Halimaw"
+      },
+      "fr": {
+        "value": "Monstre",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Arracht"
+      },
+      "ha": {
+        "value": "Dodo"
+      },
+      "he": {
+        "value": "מפלצת",
+        "romanization": "mifletset"
+      },
+      "hi": {
+        "value": "राक्षस",
+        "romanization": "rākshas"
+      },
+      "hu": {
+        "value": "Szörny"
+      },
+      "hr": {
+        "value": "Čudovište"
+      },
+      "id": {
+        "value": "Monster"
+      },
+      "is": {
+        "value": "Skrímsli"
+      },
+      "it": {
+        "value": "Mostro",
+        "article": "il"
+      },
+      "ja": {
+        "value": "怪物",
+        "hiragana": "かいぶつ",
+        "katakana": "カイブツ",
+        "kanji": "怪物",
+        "romanization": "kaibutsu"
+      },
+      "ko": {
+        "value": "괴물",
+        "romanization": "goemul"
+      },
+      "lt": {
+        "value": "Monstras"
+      },
+      "lv": {
+        "value": "Briesmonis"
+      },
+      "mn": {
+        "value": "Мангас",
+        "romanization": "Mangas"
+      },
+      "ms": {
+        "value": "Raksasa"
+      },
+      "nb": {
+        "value": "Uhyre",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Monster",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Potwór"
+      },
+      "pt-BR": {
+        "value": "Monstro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Monstro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Monstru"
+      },
+      "ru": {
+        "value": "Монстр",
+        "romanization": "Monstr"
+      },
+      "sk": {
+        "value": "Príšera"
+      },
+      "sl": {
+        "value": "Pošast"
+      },
+      "sq": {
+        "value": "Përbindësh"
+      },
+      "sv": {
+        "value": "Monster",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Jitu la kutisha"
+      },
+      "th": {
+        "value": "สัตว์ประหลาด",
+        "romanization": "sat pralat"
+      },
+      "tr": {
+        "value": "Canavar"
+      },
+      "uk": {
+        "value": "Монстр",
+        "romanization": "Monstr"
+      },
+      "ur": {
+        "value": "مونسٹر",
+        "romanization": "monsṭar"
+      },
+      "uz": {
+        "value": "Maxluq"
+      },
+      "vi": {
+        "value": "Quái vật"
+      },
+      "zh": {
+        "value": "怪物",
+        "romanization": "guàiwù"
+      }
+    },
+    "witch": {
+      "with_image": true,
+      "ar": {
+        "value": "ساحرة",
+        "romanization": "sahira"
+      },
+      "az": {
+        "value": "Cadugər"
+      },
+      "be": {
+        "value": "Ведзьма"
+      },
+      "bg": {
+        "value": "Вещица",
+        "romanization": "Veshtitsa"
+      },
+      "bn": {
+        "value": "ডাইনি",
+        "romanization": "ḍaini"
+      },
+      "ca": {
+        "value": "Bruixa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Čarodějnice"
+      },
+      "da": {
+        "value": "Heks",
+        "article": "en"
+      },
+      "de": {
+        "value": "Hexe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μάγισσα",
+        "article": "η",
+        "romanization": "Magissa"
+      },
+      "en": {
+        "value": "Witch"
+      },
+      "es": {
+        "value": "Bruja",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ساحره",
+        "romanization": "sahereh"
+      },
+      "fi": {
+        "value": "Noita"
+      },
+      "fil": {
+        "value": "Mangkukulam"
+      },
+      "fr": {
+        "value": "Sorcière",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cailleach"
+      },
+      "ha": {
+        "value": "Mayya"
+      },
+      "he": {
+        "value": "מכשפה",
+        "romanization": "makhshefa"
+      },
+      "hi": {
+        "value": "चुड़ैल",
+        "romanization": "chuṛail"
+      },
+      "hu": {
+        "value": "Boszorkány"
+      },
+      "hr": {
+        "value": "Vještica"
+      },
+      "id": {
+        "value": "Penyihir wanita"
+      },
+      "is": {
+        "value": "Norn"
+      },
+      "it": {
+        "value": "Strega",
+        "article": "la"
+      },
+      "ja": {
+        "value": "魔女",
+        "hiragana": "まじょ",
+        "katakana": "マジョ",
+        "kanji": "魔女",
+        "romanization": "majo"
+      },
+      "ko": {
+        "value": "마녀",
+        "romanization": "manyeo"
+      },
+      "lt": {
+        "value": "Ragana"
+      },
+      "lv": {
+        "value": "Ragana"
+      },
+      "mn": {
+        "value": "Шулам",
+        "romanization": "Shulam"
+      },
+      "ms": {
+        "value": "Nenek sihir"
+      },
+      "nb": {
+        "value": "Heks",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Heks",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wiedźma"
+      },
+      "pt-BR": {
+        "value": "Bruxa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bruxa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Vrăjitoare"
+      },
+      "ru": {
+        "value": "Ведьма",
+        "romanization": "Vedma"
+      },
+      "sk": {
+        "value": "Čarodejnica"
+      },
+      "sl": {
+        "value": "Čarovnica"
+      },
+      "sq": {
+        "value": "Shtrigë"
+      },
+      "sv": {
+        "value": "Häxa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mchawi"
+      },
+      "th": {
+        "value": "แม่มด",
+        "romanization": "mae mot"
+      },
+      "tr": {
+        "value": "Cadı"
+      },
+      "uk": {
+        "value": "Відьма",
+        "romanization": "Vidma"
+      },
+      "ur": {
+        "value": "چڑیل",
+        "romanization": "chuṛail"
+      },
+      "uz": {
+        "value": "Jodugar"
+      },
+      "vi": {
+        "value": "Phù thủy"
+      },
+      "zh": {
+        "value": "女巫",
+        "romanization": "nǚwū"
+      }
+    },
+    "dragon": {
+      "with_image": true,
+      "ar": {
+        "value": "تنين",
+        "romanization": "tinnin"
+      },
+      "az": {
+        "value": "Əjdaha"
+      },
+      "be": {
+        "value": "Дракон"
+      },
+      "bg": {
+        "value": "Дракон",
+        "romanization": "Drakon"
+      },
+      "bn": {
+        "value": "ড্রাগন",
+        "romanization": "ḍragon"
+      },
+      "ca": {
+        "value": "Drac",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Drak"
+      },
+      "da": {
+        "value": "Drage",
+        "article": "en"
+      },
+      "de": {
+        "value": "Drache",
+        "article": "der"
+      },
+      "el": {
+        "value": "Δράκος",
+        "article": "ο",
+        "romanization": "Drakos"
+      },
+      "en": {
+        "value": "Dragon"
+      },
+      "es": {
+        "value": "Dragón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اژدها",
+        "romanization": "ezhdeha"
+      },
+      "fi": {
+        "value": "Lohikäärme"
+      },
+      "fil": {
+        "value": "Dragon"
+      },
+      "fr": {
+        "value": "Dragon",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Dragún"
+      },
+      "ha": {
+        "value": "Dodon zaki"
+      },
+      "he": {
+        "value": "דרקון",
+        "romanization": "drakon"
+      },
+      "hi": {
+        "value": "ड्रैगन",
+        "romanization": "ḍraigan"
+      },
+      "hu": {
+        "value": "Sárkány"
+      },
+      "hr": {
+        "value": "Zmaj"
+      },
+      "id": {
+        "value": "Naga"
+      },
+      "is": {
+        "value": "Dreki"
+      },
+      "it": {
+        "value": "Drago",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ドラゴン",
+        "hiragana": "どらごん",
+        "katakana": "ドラゴン",
+        "romanization": "doragon"
+      },
+      "ko": {
+        "value": "용",
+        "romanization": "yong"
+      },
+      "lt": {
+        "value": "Drakonas"
+      },
+      "lv": {
+        "value": "Pūķis"
+      },
+      "mn": {
+        "value": "Луу",
+        "romanization": "Luu"
+      },
+      "ms": {
+        "value": "Naga"
+      },
+      "nb": {
+        "value": "Drage",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Draak",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Smok"
+      },
+      "pt-BR": {
+        "value": "Dragão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Dragão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Dragon"
+      },
+      "ru": {
+        "value": "Дракон",
+        "romanization": "Drakon"
+      },
+      "sk": {
+        "value": "Drak"
+      },
+      "sl": {
+        "value": "Zmaj"
+      },
+      "sq": {
+        "value": "Dragua"
+      },
+      "sv": {
+        "value": "Drake",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Joka"
+      },
+      "th": {
+        "value": "มังกร",
+        "romanization": "mangkon"
+      },
+      "tr": {
+        "value": "Ejderha"
+      },
+      "uk": {
+        "value": "Дракон",
+        "romanization": "Drakon"
+      },
+      "ur": {
+        "value": "ڈریگن",
+        "romanization": "ḍraigan"
+      },
+      "uz": {
+        "value": "Ajdarho"
+      },
+      "vi": {
+        "value": "Rồng"
+      },
+      "zh": {
+        "value": "龙",
+        "romanization": "lóng"
+      }
+    },
+    "fairy": {
+      "with_image": true,
+      "ar": {
+        "value": "جنية",
+        "romanization": "jinniya"
+      },
+      "az": {
+        "value": "Pəri"
+      },
+      "be": {
+        "value": "Фея"
+      },
+      "bg": {
+        "value": "Фея",
+        "romanization": "Feya"
+      },
+      "bn": {
+        "value": "পরী",
+        "romanization": "pori"
+      },
+      "ca": {
+        "value": "Fada",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Víla"
+      },
+      "da": {
+        "value": "Fe",
+        "article": "en"
+      },
+      "de": {
+        "value": "Fee",
+        "article": "die"
+      },
+      "el": {
+        "value": "Νεράιδα",
+        "article": "η",
+        "romanization": "Neraida"
+      },
+      "en": {
+        "value": "Fairy"
+      },
+      "es": {
+        "value": "Hada",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پری",
+        "romanization": "pari"
+      },
+      "fi": {
+        "value": "Keiju"
+      },
+      "fil": {
+        "value": "Diwata"
+      },
+      "fr": {
+        "value": "Fée",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Sióg"
+      },
+      "ha": {
+        "value": "Aljana"
+      },
+      "he": {
+        "value": "פיה",
+        "romanization": "feya"
+      },
+      "hi": {
+        "value": "परी",
+        "romanization": "parī"
+      },
+      "hu": {
+        "value": "Tündér"
+      },
+      "hr": {
+        "value": "Vila"
+      },
+      "id": {
+        "value": "Peri"
+      },
+      "is": {
+        "value": "Álfkona"
+      },
+      "it": {
+        "value": "Fata",
+        "article": "la"
+      },
+      "ja": {
+        "value": "妖精",
+        "hiragana": "ようせい",
+        "katakana": "ヨウセイ",
+        "kanji": "妖精",
+        "romanization": "yōsei"
+      },
+      "ko": {
+        "value": "요정",
+        "romanization": "yojeong"
+      },
+      "lt": {
+        "value": "Fėja"
+      },
+      "lv": {
+        "value": "Feja"
+      },
+      "mn": {
+        "value": "Үлгэрийн дагина",
+        "romanization": "Ülgeriyn dagina"
+      },
+      "ms": {
+        "value": "Pari-pari"
+      },
+      "nb": {
+        "value": "Fe",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Fee",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wróżka"
+      },
+      "pt-BR": {
+        "value": "Fada",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Fada",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Zână"
+      },
+      "ru": {
+        "value": "Фея",
+        "romanization": "Feya"
+      },
+      "sk": {
+        "value": "Víla"
+      },
+      "sl": {
+        "value": "Vila"
+      },
+      "sq": {
+        "value": "Zanë"
+      },
+      "sv": {
+        "value": "Fe",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Fairi"
+      },
+      "th": {
+        "value": "นางฟ้า",
+        "romanization": "nangfa"
+      },
+      "tr": {
+        "value": "Peri"
+      },
+      "uk": {
+        "value": "Фея",
+        "romanization": "Feya"
+      },
+      "ur": {
+        "value": "پری",
+        "romanization": "parī"
+      },
+      "uz": {
+        "value": "Pari"
+      },
+      "vi": {
+        "value": "Tiên"
+      },
+      "zh": {
+        "value": "仙女",
+        "romanization": "xiānnǚ"
+      },
+      "not_applicable_to": [
+        "sw"
+      ]
+    },
+    "mermaid": {
+      "with_image": true,
+      "ar": {
+        "value": "حورية البحر",
+        "romanization": "huriyyat al-bahr"
+      },
+      "az": {
+        "value": "Su pərisi"
+      },
+      "be": {
+        "value": "Русалка"
+      },
+      "bg": {
+        "value": "Русалка",
+        "romanization": "Rusalka"
+      },
+      "bn": {
+        "value": "মৎস্যকন্যা",
+        "romanization": "motsokonna"
+      },
+      "ca": {
+        "value": "Sirena",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Mořská panna"
+      },
+      "da": {
+        "value": "Havfrue",
+        "article": "en"
+      },
+      "de": {
+        "value": "Meerjungfrau",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γοργόνα",
+        "article": "η",
+        "romanization": "Gorgona"
+      },
+      "en": {
+        "value": "Mermaid"
+      },
+      "es": {
+        "value": "Sirena",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پری دریایی",
+        "romanization": "pari-ye daryayi"
+      },
+      "fi": {
+        "value": "Merenneito"
+      },
+      "fil": {
+        "value": "Sirena"
+      },
+      "fr": {
+        "value": "Sirène",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Maighdean mhara"
+      },
+      "ha": {
+        "value": "Sireniya"
+      },
+      "he": {
+        "value": "בת ים",
+        "romanization": "bat yam"
+      },
+      "hi": {
+        "value": "जलपरी",
+        "romanization": "jalparī"
+      },
+      "hu": {
+        "value": "Sellő"
+      },
+      "hr": {
+        "value": "Sirena"
+      },
+      "id": {
+        "value": "Putri duyung"
+      },
+      "is": {
+        "value": "Hafmeyja"
+      },
+      "it": {
+        "value": "Sirena",
+        "article": "la"
+      },
+      "ja": {
+        "value": "人魚",
+        "hiragana": "にんぎょ",
+        "katakana": "ニンギョ",
+        "kanji": "人魚",
+        "romanization": "ningyo"
+      },
+      "ko": {
+        "value": "인어",
+        "romanization": "ineo"
+      },
+      "lt": {
+        "value": "Undinė"
+      },
+      "lv": {
+        "value": "Nāra"
+      },
+      "mn": {
+        "value": "Лусын дагина",
+        "romanization": "Lusyn dagina"
+      },
+      "ms": {
+        "value": "Puteri duyung"
+      },
+      "nb": {
+        "value": "Havfrue",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Zeemeermin",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Syrena"
+      },
+      "pt-BR": {
+        "value": "Sereia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Sereia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sirenă"
+      },
+      "ru": {
+        "value": "Русалка",
+        "romanization": "Rusalka"
+      },
+      "sk": {
+        "value": "Morská panna"
+      },
+      "sl": {
+        "value": "Morska deklica"
+      },
+      "sq": {
+        "value": "Sirenë"
+      },
+      "sv": {
+        "value": "Sjöjungfru",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Nguva"
+      },
+      "th": {
+        "value": "นางเงือก",
+        "romanization": "nang ngueak"
+      },
+      "tr": {
+        "value": "Denizkızı"
+      },
+      "uk": {
+        "value": "Русалка",
+        "romanization": "Rusalka"
+      },
+      "ur": {
+        "value": "جل پری",
+        "romanization": "jal parī"
+      },
+      "uz": {
+        "value": "Suv parisi"
+      },
+      "vi": {
+        "value": "Nàng tiên cá"
+      },
+      "zh": {
+        "value": "美人鱼",
+        "romanization": "měirényú"
+      }
+    },
+    "unicorn": {
+      "with_image": true,
+      "ar": {
+        "value": "يونيكورن",
+        "romanization": "yunikurn"
+      },
+      "az": {
+        "value": "Təkbuynuzlu"
+      },
+      "be": {
+        "value": "Аднорог"
+      },
+      "bg": {
+        "value": "Еднорог",
+        "romanization": "Ednorog"
+      },
+      "bn": {
+        "value": "ইউনিকর্ন",
+        "romanization": "iunikorn"
+      },
+      "ca": {
+        "value": "Unicorn",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Jednorožec"
+      },
+      "da": {
+        "value": "Enhjørning",
+        "article": "en"
+      },
+      "de": {
+        "value": "Einhorn",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μονόκερος",
+        "article": "ο",
+        "romanization": "Monokeros"
+      },
+      "en": {
+        "value": "Unicorn"
+      },
+      "es": {
+        "value": "Unicornio",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تک‌شاخ",
+        "romanization": "tak-shakh"
+      },
+      "fi": {
+        "value": "Yksisarvinen"
+      },
+      "fil": {
+        "value": "Unikornyo"
+      },
+      "fr": {
+        "value": "Licorne",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Aonbheannach"
+      },
+      "ha": {
+        "value": "Unikaf"
+      },
+      "he": {
+        "value": "חד-קרן",
+        "romanization": "khad-keren"
+      },
+      "hi": {
+        "value": "यूनिकॉर्न",
+        "romanization": "yūnikorn"
+      },
+      "hu": {
+        "value": "Egyszarvú"
+      },
+      "hr": {
+        "value": "Jednorog"
+      },
+      "id": {
+        "value": "Unikorn"
+      },
+      "is": {
+        "value": "Einhyrningur"
+      },
+      "it": {
+        "value": "Unicorno",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ユニコーン",
+        "hiragana": "ゆにこーん",
+        "katakana": "ユニコーン",
+        "romanization": "yunikōn"
+      },
+      "ko": {
+        "value": "유니콘",
+        "romanization": "yunikon"
+      },
+      "lt": {
+        "value": "Vienaragis"
+      },
+      "lv": {
+        "value": "Vienradzis"
+      },
+      "mn": {
+        "value": "Ганц эвэрт морь",
+        "romanization": "Gants evert mori"
+      },
+      "ms": {
+        "value": "Unikorn"
+      },
+      "nb": {
+        "value": "Enhjørning",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Eenhoorn",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Jednorożec"
+      },
+      "pt-BR": {
+        "value": "Unicórnio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Unicórnio",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Unicorn"
+      },
+      "ru": {
+        "value": "Единорог",
+        "romanization": "Yedinorog"
+      },
+      "sk": {
+        "value": "Jednorožec"
+      },
+      "sl": {
+        "value": "Samorog"
+      },
+      "sq": {
+        "value": "Njëbrirësh"
+      },
+      "sv": {
+        "value": "Enhörning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Farasi mwenye pembe"
+      },
+      "th": {
+        "value": "ยูนิคอร์น",
+        "romanization": "yunikhon"
+      },
+      "tr": {
+        "value": "Tek boynuzlu at"
+      },
+      "uk": {
+        "value": "Єдиноріг",
+        "romanization": "Yedynorih"
+      },
+      "ur": {
+        "value": "یونی کارن",
+        "romanization": "yūnī kārn"
+      },
+      "uz": {
+        "value": "Yakkashox"
+      },
+      "vi": {
+        "value": "Kỳ lân"
+      },
+      "zh": {
+        "value": "独角兽",
+        "romanization": "dújiǎoshòu"
+      }
+    },
+    "vampire": {
+      "with_image": true,
+      "ar": {
+        "value": "مصاص الدماء",
+        "romanization": "massas ad-dima'"
+      },
+      "az": {
+        "value": "Vampir"
+      },
+      "be": {
+        "value": "Вампір"
+      },
+      "bg": {
+        "value": "Вампир",
+        "romanization": "Vampir"
+      },
+      "bn": {
+        "value": "ভ্যাম্পায়ার",
+        "romanization": "bhampayar"
+      },
+      "ca": {
+        "value": "Vampir",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Upír"
+      },
+      "da": {
+        "value": "Vampyr",
+        "article": "en"
+      },
+      "de": {
+        "value": "Vampir",
+        "article": "der"
+      },
+      "el": {
+        "value": "Βρικόλακας",
+        "article": "ο",
+        "romanization": "Vrikolakas"
+      },
+      "en": {
+        "value": "Vampire"
+      },
+      "es": {
+        "value": "Vampiro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "خون‌آشام",
+        "romanization": "khun-asham"
+      },
+      "fi": {
+        "value": "Vampyyri"
+      },
+      "fil": {
+        "value": "Bampira"
+      },
+      "fr": {
+        "value": "Vampire",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Vaimpír"
+      },
+      "ha": {
+        "value": "Bamfaya"
+      },
+      "he": {
+        "value": "ערפד",
+        "romanization": "arpad"
+      },
+      "hi": {
+        "value": "पिशाच",
+        "romanization": "pishāch"
+      },
+      "hu": {
+        "value": "Vámpír"
+      },
+      "hr": {
+        "value": "Vampir"
+      },
+      "id": {
+        "value": "Vampir"
+      },
+      "is": {
+        "value": "Vampíra"
+      },
+      "it": {
+        "value": "Vampiro",
+        "article": "il"
+      },
+      "ja": {
+        "value": "吸血鬼",
+        "hiragana": "きゅうけつき",
+        "katakana": "キュウケツキ",
+        "kanji": "吸血鬼",
+        "romanization": "kyūketsuki"
+      },
+      "ko": {
+        "value": "흡혈귀",
+        "romanization": "heupyeolgwi"
+      },
+      "lt": {
+        "value": "Vampyras"
+      },
+      "lv": {
+        "value": "Vampīrs"
+      },
+      "mn": {
+        "value": "Цус сорогч",
+        "romanization": "Tsus sorogch"
+      },
+      "ms": {
+        "value": "Vampir"
+      },
+      "nb": {
+        "value": "Vampyr",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vampier",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wampir"
+      },
+      "pt-BR": {
+        "value": "Vampiro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Vampiro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Vampir"
+      },
+      "ru": {
+        "value": "Вампир",
+        "romanization": "Vampir"
+      },
+      "sk": {
+        "value": "Upír"
+      },
+      "sl": {
+        "value": "Vampir"
+      },
+      "sq": {
+        "value": "Vampir"
+      },
+      "sv": {
+        "value": "Vampyr",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Vampaya"
+      },
+      "th": {
+        "value": "แวมไพร์",
+        "romanization": "waemphai"
+      },
+      "tr": {
+        "value": "Vampir"
+      },
+      "uk": {
+        "value": "Вампір",
+        "romanization": "Vampir"
+      },
+      "ur": {
+        "value": "خون آشام",
+        "romanization": "khūn āshām"
+      },
+      "uz": {
+        "value": "Vampir"
+      },
+      "vi": {
+        "value": "Ma cà rồng"
+      },
+      "zh": {
+        "value": "吸血鬼",
+        "romanization": "xīxuèguǐ"
+      }
+    },
+    "zombie": {
+      "ar": {
+        "value": "زومبي",
+        "romanization": "zumbi"
+      },
+      "az": {
+        "value": "Zombi"
+      },
+      "be": {
+        "value": "Зомбі"
+      },
+      "bg": {
+        "value": "Зомби",
+        "romanization": "Zombi"
+      },
+      "bn": {
+        "value": "জম্বি",
+        "romanization": "jombi"
+      },
+      "ca": {
+        "value": "Zombi",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Zombie"
+      },
+      "da": {
+        "value": "Zombie",
+        "article": "en"
+      },
+      "de": {
+        "value": "Zombie",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ζόμπι",
+        "article": "το",
+        "romanization": "Zobi"
+      },
+      "en": {
+        "value": "Zombie"
+      },
+      "es": {
+        "value": "Zombi",
+        "article": "el"
+      },
+      "fa": {
+        "value": "زامبی",
+        "romanization": "zambi"
+      },
+      "fi": {
+        "value": "Zombi"
+      },
+      "fil": {
+        "value": "Zombi"
+      },
+      "fr": {
+        "value": "Zombie",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Zombaí"
+      },
+      "ha": {
+        "value": "Zombi"
+      },
+      "he": {
+        "value": "זומבי",
+        "romanization": "zombi"
+      },
+      "hi": {
+        "value": "ज़ॉम्बी",
+        "romanization": "zombī"
+      },
+      "hu": {
+        "value": "Zombi"
+      },
+      "hr": {
+        "value": "Zombi"
+      },
+      "id": {
+        "value": "Zombi"
+      },
+      "is": {
+        "value": "Uppvakningur"
+      },
+      "it": {
+        "value": "Zombie",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "ゾンビ",
+        "hiragana": "ぞんび",
+        "katakana": "ゾンビ",
+        "romanization": "zonbi"
+      },
+      "ko": {
+        "value": "좀비",
+        "romanization": "jombi"
+      },
+      "lt": {
+        "value": "Zombis"
+      },
+      "lv": {
+        "value": "Zombijs"
+      },
+      "mn": {
+        "value": "Зомби",
+        "romanization": "Zombi"
+      },
+      "ms": {
+        "value": "Zombi"
+      },
+      "nb": {
+        "value": "Zombie",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Zombie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zombi"
+      },
+      "pt-BR": {
+        "value": "Zumbi",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Zombie",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Zombi"
+      },
+      "ru": {
+        "value": "Зомби",
+        "romanization": "Zombi"
+      },
+      "sk": {
+        "value": "Zombie"
+      },
+      "sl": {
+        "value": "Zombi"
+      },
+      "sq": {
+        "value": "Zombi"
+      },
+      "sv": {
+        "value": "Zombie",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Zombi"
+      },
+      "th": {
+        "value": "ซอมบี้",
+        "romanization": "sombi"
+      },
+      "tr": {
+        "value": "Zombi"
+      },
+      "uk": {
+        "value": "Зомбі",
+        "romanization": "Zombi"
+      },
+      "ur": {
+        "value": "زومبی",
+        "romanization": "zombī"
+      },
+      "uz": {
+        "value": "Zombi"
+      },
+      "vi": {
+        "value": "Thây ma"
+      },
+      "zh": {
+        "value": "僵尸",
+        "romanization": "jiāngshī"
+      }
+    },
+    "alien": {
+      "with_image": true,
+      "ar": {
+        "value": "كائن فضائي",
+        "romanization": "ka'in fada'i"
+      },
+      "az": {
+        "value": "Yadplanetli"
+      },
+      "be": {
+        "value": "Прышэлец"
+      },
+      "bg": {
+        "value": "Извънземно",
+        "romanization": "Izvanzemno"
+      },
+      "bn": {
+        "value": "এলিয়েন",
+        "romanization": "eliyen"
+      },
+      "ca": {
+        "value": "Alienígena",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Mimozemšťan"
+      },
+      "da": {
+        "value": "Rumvæsen",
+        "article": "et"
+      },
+      "de": {
+        "value": "Außerirdischer",
+        "article": "der",
+        "word_with_article": "Außerirdische"
+      },
+      "el": {
+        "value": "Εξωγήινος",
+        "article": "ο",
+        "romanization": "Exogiinos"
+      },
+      "en": {
+        "value": "Alien"
+      },
+      "es": {
+        "value": "Extraterrestre",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بیگانه",
+        "romanization": "bigane"
+      },
+      "fi": {
+        "value": "Avaruusolento"
+      },
+      "fil": {
+        "value": "Alien"
+      },
+      "fr": {
+        "value": "Extraterrestre",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Eachtrán"
+      },
+      "ha": {
+        "value": "Baƙon duniya"
+      },
+      "he": {
+        "value": "חייזר",
+        "romanization": "khayzar"
+      },
+      "hi": {
+        "value": "एलियन",
+        "romanization": "eliyan"
+      },
+      "hu": {
+        "value": "Földönkívüli"
+      },
+      "hr": {
+        "value": "Vanzemaljac"
+      },
+      "id": {
+        "value": "Alien"
+      },
+      "is": {
+        "value": "Geimvera"
+      },
+      "it": {
+        "value": "Alieno",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "宇宙人",
+        "hiragana": "うちゅうじん",
+        "katakana": "ウチュウジン",
+        "kanji": "宇宙人",
+        "romanization": "uchūjin"
+      },
+      "ko": {
+        "value": "외계인",
+        "romanization": "oegyein"
+      },
+      "lt": {
+        "value": "Ateivis"
+      },
+      "lv": {
+        "value": "Citplanētietis"
+      },
+      "mn": {
+        "value": "Харь гарагийн амьтан",
+        "romanization": "Khari garagiyn amitan"
+      },
+      "ms": {
+        "value": "Makhluk asing"
+      },
+      "nb": {
+        "value": "Romvesen",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Buitenaards wezen",
+        "article": "het",
+        "word_with_article": "buitenaardse wezen"
+      },
+      "pl": {
+        "value": "Obcy"
+      },
+      "pt-BR": {
+        "value": "Alienígena",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Extraterrestre",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Extraterestru"
+      },
+      "ru": {
+        "value": "Пришелец",
+        "romanization": "Prishelets"
+      },
+      "sk": {
+        "value": "Mimozemšťan"
+      },
+      "sl": {
+        "value": "Nezemljan"
+      },
+      "sq": {
+        "value": "Jashtëtokësor"
+      },
+      "sv": {
+        "value": "Utomjording",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mgeni kutoka angani"
+      },
+      "th": {
+        "value": "เอเลี่ยน",
+        "romanization": "elian"
+      },
+      "tr": {
+        "value": "Uzaylı"
+      },
+      "uk": {
+        "value": "Інопланетянин",
+        "romanization": "Inoplanetyanyn"
+      },
+      "ur": {
+        "value": "خلائی مخلوق",
+        "romanization": "khalāī makhlūq"
+      },
+      "uz": {
+        "value": "O‘zga sayyoralik"
+      },
+      "vi": {
+        "value": "Người ngoài hành tinh"
+      },
+      "zh": {
+        "value": "外星人",
+        "romanization": "wàixīngrén"
+      }
+    }
+  }
+}

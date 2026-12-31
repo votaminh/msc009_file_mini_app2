@@ -1,0 +1,1432 @@
+{
+  "default": {
+    "monday": {
+      "ar": {
+        "value": "الاثنين",
+        "romanization": "al-ithnayn"
+      },
+      "az": {
+        "value": "Bazar ertəsi"
+      },
+      "be": {
+        "value": "Панядзелак"
+      },
+      "bg": {
+        "value": "Понеделник",
+        "romanization": "Ponedelnik"
+      },
+      "bn": {
+        "value": "সোমবার",
+        "romanization": "sombar"
+      },
+      "ca": {
+        "value": "Dilluns",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Pondělí"
+      },
+      "da": {
+        "value": "Mandag"
+      },
+      "de": {
+        "value": "Montag",
+        "article": "der"
+      },
+      "el": {
+        "value": "Δευτέρα",
+        "article": "η",
+        "word_with_article": "Δευτέρα",
+        "romanization": "Deftera"
+      },
+      "en": {
+        "value": "Monday"
+      },
+      "es": {
+        "value": "Lunes",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دوشنبه",
+        "romanization": "do shanbeh"
+      },
+      "fi": {
+        "value": "Maanantai"
+      },
+      "fil": {
+        "value": "Lunes"
+      },
+      "fr": {
+        "value": "Lundi"
+      },
+      "ga": {
+        "value": "Dé Luain"
+      },
+      "ha": {
+        "value": "Litinin"
+      },
+      "he": {
+        "value": "יום שני",
+        "romanization": "yom sheni"
+      },
+      "hi": {
+        "value": "सोमवार",
+        "romanization": "somvār"
+      },
+      "hu": {
+        "value": "Hétfő"
+      },
+      "hr": {
+        "value": "Ponedjeljak"
+      },
+      "id": {
+        "value": "Senin"
+      },
+      "is": {
+        "value": "Mánudagur"
+      },
+      "it": {
+        "value": "Lunedì",
+        "article": "il"
+      },
+      "ja": {
+        "value": "月曜日",
+        "hiragana": "げつようび",
+        "katakana": "ゲツヨウビ",
+        "kanji": "月曜日",
+        "romanization": "getsuyōbi"
+      },
+      "ko": {
+        "value": "월요일",
+        "romanization": "woryoil"
+      },
+      "lt": {
+        "value": "Pirmadienis"
+      },
+      "lv": {
+        "value": "Pirmdiena"
+      },
+      "mn": {
+        "value": "Даваа гараг",
+        "romanization": "Davaa garag"
+      },
+      "ms": {
+        "value": "Isnin"
+      },
+      "nb": {
+        "value": "Mandag"
+      },
+      "nl": {
+        "value": "Maandag"
+      },
+      "pl": {
+        "value": "Poniedziałek"
+      },
+      "pt-BR": {
+        "value": "Segunda-feira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Segunda-feira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Luni"
+      },
+      "ru": {
+        "value": "Понедельник",
+        "romanization": "Ponedelnik"
+      },
+      "sk": {
+        "value": "Pondelok"
+      },
+      "sl": {
+        "value": "Ponedeljek"
+      },
+      "sq": {
+        "value": "E hënë"
+      },
+      "sv": {
+        "value": "Måndag"
+      },
+      "sw": {
+        "value": "Jumatatu"
+      },
+      "th": {
+        "value": "วันจันทร์",
+        "romanization": "wan chan"
+      },
+      "tr": {
+        "value": "Pazartesi"
+      },
+      "uk": {
+        "value": "Понеділок",
+        "romanization": "Ponedilok"
+      },
+      "ur": {
+        "value": "پیر",
+        "romanization": "pīr"
+      },
+      "uz": {
+        "value": "Dushanba"
+      },
+      "vi": {
+        "value": "Thứ hai"
+      },
+      "zh": {
+        "value": "星期一",
+        "romanization": "xīngqīyī"
+      }
+    },
+    "tuesday": {
+      "ar": {
+        "value": "الثلاثاء",
+        "romanization": "ath-thulatha"
+      },
+      "az": {
+        "value": "Çərşənbə axşamı"
+      },
+      "be": {
+        "value": "Аўторак"
+      },
+      "bg": {
+        "value": "Вторник",
+        "romanization": "Vtornik"
+      },
+      "bn": {
+        "value": "মঙ্গলবার",
+        "romanization": "monggolbar"
+      },
+      "ca": {
+        "value": "Dimarts",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Úterý"
+      },
+      "da": {
+        "value": "Tirsdag"
+      },
+      "de": {
+        "value": "Dienstag",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τρίτη",
+        "article": "η",
+        "word_with_article": "Τρίτη",
+        "romanization": "Triti"
+      },
+      "en": {
+        "value": "Tuesday"
+      },
+      "es": {
+        "value": "Martes",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سه‌شنبه",
+        "romanization": "se shanbeh"
+      },
+      "fi": {
+        "value": "Tiistai"
+      },
+      "fil": {
+        "value": "Martes"
+      },
+      "fr": {
+        "value": "Mardi"
+      },
+      "ga": {
+        "value": "Dé Máirt"
+      },
+      "ha": {
+        "value": "Talata"
+      },
+      "he": {
+        "value": "יום שלישי",
+        "romanization": "yom shlishi"
+      },
+      "hi": {
+        "value": "मंगलवार",
+        "romanization": "mangalvār"
+      },
+      "hu": {
+        "value": "Kedd"
+      },
+      "hr": {
+        "value": "Utorak"
+      },
+      "id": {
+        "value": "Selasa"
+      },
+      "is": {
+        "value": "Þriðjudagur"
+      },
+      "it": {
+        "value": "Martedì",
+        "article": "il"
+      },
+      "ja": {
+        "value": "火曜日",
+        "hiragana": "かようび",
+        "katakana": "カヨウビ",
+        "kanji": "火曜日",
+        "romanization": "kayōbi"
+      },
+      "ko": {
+        "value": "화요일",
+        "romanization": "hwayoil"
+      },
+      "lt": {
+        "value": "Antradienis"
+      },
+      "lv": {
+        "value": "Otrdiena"
+      },
+      "mn": {
+        "value": "Мягмар гараг",
+        "romanization": "Myagmar garag"
+      },
+      "ms": {
+        "value": "Selasa"
+      },
+      "nb": {
+        "value": "Tirsdag"
+      },
+      "nl": {
+        "value": "Dinsdag"
+      },
+      "pl": {
+        "value": "Wtorek"
+      },
+      "pt-BR": {
+        "value": "Terça-feira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Terça-feira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Marți"
+      },
+      "ru": {
+        "value": "Вторник",
+        "romanization": "Vtornik"
+      },
+      "sk": {
+        "value": "Utorok"
+      },
+      "sl": {
+        "value": "Torek"
+      },
+      "sq": {
+        "value": "E martë"
+      },
+      "sv": {
+        "value": "Tisdag"
+      },
+      "sw": {
+        "value": "Jumanne"
+      },
+      "th": {
+        "value": "วันอังคาร",
+        "romanization": "wan angkhan"
+      },
+      "tr": {
+        "value": "Salı"
+      },
+      "uk": {
+        "value": "Вівторок",
+        "romanization": "Vivtorok"
+      },
+      "ur": {
+        "value": "منگل",
+        "romanization": "mangal"
+      },
+      "uz": {
+        "value": "Seshanba"
+      },
+      "vi": {
+        "value": "Thứ ba"
+      },
+      "zh": {
+        "value": "星期二",
+        "romanization": "xīngqī'èr"
+      }
+    },
+    "wednesday": {
+      "ar": {
+        "value": "الأربعاء",
+        "romanization": "al-arbi'a"
+      },
+      "az": {
+        "value": "Çərşənbə"
+      },
+      "be": {
+        "value": "Серада"
+      },
+      "bg": {
+        "value": "Сряда",
+        "romanization": "Sryada"
+      },
+      "bn": {
+        "value": "বুধবার",
+        "romanization": "budhbar"
+      },
+      "ca": {
+        "value": "Dimecres",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Středa"
+      },
+      "da": {
+        "value": "Onsdag"
+      },
+      "de": {
+        "value": "Mittwoch",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τετάρτη",
+        "article": "η",
+        "word_with_article": "Τετάρτη",
+        "romanization": "Tetarti"
+      },
+      "en": {
+        "value": "Wednesday"
+      },
+      "es": {
+        "value": "Miércoles",
+        "article": "el"
+      },
+      "fa": {
+        "value": "چهارشنبه",
+        "romanization": "chahar shanbeh"
+      },
+      "fi": {
+        "value": "Keskiviikko"
+      },
+      "fil": {
+        "value": "Miyerkules"
+      },
+      "fr": {
+        "value": "Mercredi"
+      },
+      "ga": {
+        "value": "Dé Céadaoin"
+      },
+      "ha": {
+        "value": "Laraba"
+      },
+      "he": {
+        "value": "יום רביעי",
+        "romanization": "yom revi'i"
+      },
+      "hi": {
+        "value": "बुधवार",
+        "romanization": "budhvār"
+      },
+      "hu": {
+        "value": "Szerda"
+      },
+      "hr": {
+        "value": "Srijeda"
+      },
+      "id": {
+        "value": "Rabu"
+      },
+      "is": {
+        "value": "Miðvikudagur"
+      },
+      "it": {
+        "value": "Mercoledì",
+        "article": "il"
+      },
+      "ja": {
+        "value": "水曜日",
+        "hiragana": "すいようび",
+        "katakana": "スイヨウビ",
+        "kanji": "水曜日",
+        "romanization": "suiyōbi"
+      },
+      "ko": {
+        "value": "수요일",
+        "romanization": "suyoil"
+      },
+      "lt": {
+        "value": "Trečiadienis"
+      },
+      "lv": {
+        "value": "Trešdiena"
+      },
+      "mn": {
+        "value": "Лхагва гараг",
+        "romanization": "Lkhagva garag"
+      },
+      "ms": {
+        "value": "Rabu"
+      },
+      "nb": {
+        "value": "Onsdag"
+      },
+      "nl": {
+        "value": "Woensdag"
+      },
+      "pl": {
+        "value": "Środa"
+      },
+      "pt-BR": {
+        "value": "Quarta-feira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Quarta-feira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Miercuri"
+      },
+      "ru": {
+        "value": "Среда",
+        "romanization": "Sreda"
+      },
+      "sk": {
+        "value": "Streda"
+      },
+      "sl": {
+        "value": "Sreda"
+      },
+      "sq": {
+        "value": "E mërkurë"
+      },
+      "sv": {
+        "value": "Onsdag"
+      },
+      "sw": {
+        "value": "Jumatano"
+      },
+      "th": {
+        "value": "วันพุธ",
+        "romanization": "wan phut"
+      },
+      "tr": {
+        "value": "Çarşamba"
+      },
+      "uk": {
+        "value": "Середа",
+        "romanization": "Sereda"
+      },
+      "ur": {
+        "value": "بدھ",
+        "romanization": "budh"
+      },
+      "uz": {
+        "value": "Chorshanba"
+      },
+      "vi": {
+        "value": "Thứ tư"
+      },
+      "zh": {
+        "value": "星期三",
+        "romanization": "xīngqīsān"
+      }
+    },
+    "thursday": {
+      "ar": {
+        "value": "الخميس",
+        "romanization": "al-khamis"
+      },
+      "az": {
+        "value": "Cümə axşamı"
+      },
+      "be": {
+        "value": "Чацвер"
+      },
+      "bg": {
+        "value": "Четвъртък",
+        "romanization": "Chetvartak"
+      },
+      "bn": {
+        "value": "বৃহস্পতিবার",
+        "romanization": "brihospotibar"
+      },
+      "ca": {
+        "value": "Dijous",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Čtvrtek"
+      },
+      "da": {
+        "value": "Torsdag"
+      },
+      "de": {
+        "value": "Donnerstag",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πέμπτη",
+        "article": "η",
+        "word_with_article": "Πέμπτη",
+        "romanization": "Pembti"
+      },
+      "en": {
+        "value": "Thursday"
+      },
+      "es": {
+        "value": "Jueves",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پنجشنبه",
+        "romanization": "panj shanbeh"
+      },
+      "fi": {
+        "value": "Torstai"
+      },
+      "fil": {
+        "value": "Huwebes"
+      },
+      "fr": {
+        "value": "Jeudi"
+      },
+      "ga": {
+        "value": "Déardaoin"
+      },
+      "ha": {
+        "value": "Alhamis"
+      },
+      "he": {
+        "value": "יום חמישי",
+        "romanization": "yom khamishi"
+      },
+      "hi": {
+        "value": "गुरुवार",
+        "romanization": "guruvār"
+      },
+      "hu": {
+        "value": "Csütörtök"
+      },
+      "hr": {
+        "value": "Četvrtak"
+      },
+      "id": {
+        "value": "Kamis"
+      },
+      "is": {
+        "value": "Fimmtudagur"
+      },
+      "it": {
+        "value": "Giovedì",
+        "article": "il"
+      },
+      "ja": {
+        "value": "木曜日",
+        "hiragana": "もくようび",
+        "katakana": "モクヨウビ",
+        "kanji": "木曜日",
+        "romanization": "mokuyōbi"
+      },
+      "ko": {
+        "value": "목요일",
+        "romanization": "mogyoil"
+      },
+      "lt": {
+        "value": "Ketvirtadienis"
+      },
+      "lv": {
+        "value": "Ceturtdiena"
+      },
+      "mn": {
+        "value": "Пүрэв гараг",
+        "romanization": "Pürev garag"
+      },
+      "ms": {
+        "value": "Khamis"
+      },
+      "nb": {
+        "value": "Torsdag"
+      },
+      "nl": {
+        "value": "Donderdag"
+      },
+      "pl": {
+        "value": "Czwartek"
+      },
+      "pt-BR": {
+        "value": "Quinta-feira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Quinta-feira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Joi"
+      },
+      "ru": {
+        "value": "Четверг",
+        "romanization": "Chetverg"
+      },
+      "sk": {
+        "value": "Štvrtok"
+      },
+      "sl": {
+        "value": "Četrtek"
+      },
+      "sq": {
+        "value": "E enjte"
+      },
+      "sv": {
+        "value": "Torsdag"
+      },
+      "sw": {
+        "value": "Alhamisi"
+      },
+      "th": {
+        "value": "วันพฤหัสบดี",
+        "romanization": "wan phruehatsabodi"
+      },
+      "tr": {
+        "value": "Perşembe"
+      },
+      "uk": {
+        "value": "Четвер",
+        "romanization": "Chetver"
+      },
+      "ur": {
+        "value": "جمعرات",
+        "romanization": "jum'erāt"
+      },
+      "uz": {
+        "value": "Payshanba"
+      },
+      "vi": {
+        "value": "Thứ năm"
+      },
+      "zh": {
+        "value": "星期四",
+        "romanization": "xīngqīsì"
+      }
+    },
+    "friday": {
+      "ar": {
+        "value": "الجمعة",
+        "romanization": "al-jum'a"
+      },
+      "az": {
+        "value": "Cümə"
+      },
+      "be": {
+        "value": "Пятніца"
+      },
+      "bg": {
+        "value": "Петък",
+        "romanization": "Petak"
+      },
+      "bn": {
+        "value": "শুক্রবার",
+        "romanization": "shukrobar"
+      },
+      "ca": {
+        "value": "Divendres",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Pátek"
+      },
+      "da": {
+        "value": "Fredag"
+      },
+      "de": {
+        "value": "Freitag",
+        "article": "der"
+      },
+      "el": {
+        "value": "Παρασκευή",
+        "article": "η",
+        "word_with_article": "Παρασκευή",
+        "romanization": "Paraskevi"
+      },
+      "en": {
+        "value": "Friday"
+      },
+      "es": {
+        "value": "Viernes",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جمعه",
+        "romanization": "jom'eh"
+      },
+      "fi": {
+        "value": "Perjantai"
+      },
+      "fil": {
+        "value": "Biyernes"
+      },
+      "fr": {
+        "value": "Vendredi"
+      },
+      "ga": {
+        "value": "Dé hAoine"
+      },
+      "ha": {
+        "value": "Jumma’a"
+      },
+      "he": {
+        "value": "יום שישי",
+        "romanization": "yom shishi"
+      },
+      "hi": {
+        "value": "शुक्रवार",
+        "romanization": "shukravār"
+      },
+      "hu": {
+        "value": "Péntek"
+      },
+      "hr": {
+        "value": "Petak"
+      },
+      "id": {
+        "value": "Jumat"
+      },
+      "is": {
+        "value": "Föstudagur"
+      },
+      "it": {
+        "value": "Venerdì",
+        "article": "il"
+      },
+      "ja": {
+        "value": "金曜日",
+        "hiragana": "きんようび",
+        "katakana": "キンヨウビ",
+        "kanji": "金曜日",
+        "romanization": "kin'yōbi"
+      },
+      "ko": {
+        "value": "금요일",
+        "romanization": "geumyoil"
+      },
+      "lt": {
+        "value": "Penktadienis"
+      },
+      "lv": {
+        "value": "Piektdiena"
+      },
+      "mn": {
+        "value": "Баасан гараг",
+        "romanization": "Baasan garag"
+      },
+      "ms": {
+        "value": "Jumaat"
+      },
+      "nb": {
+        "value": "Fredag"
+      },
+      "nl": {
+        "value": "Vrijdag"
+      },
+      "pl": {
+        "value": "Piątek"
+      },
+      "pt-BR": {
+        "value": "Sexta-feira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Sexta-feira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Vineri"
+      },
+      "ru": {
+        "value": "Пятница",
+        "romanization": "Pyatnitsa"
+      },
+      "sk": {
+        "value": "Piatok"
+      },
+      "sl": {
+        "value": "Petek"
+      },
+      "sq": {
+        "value": "E premte"
+      },
+      "sv": {
+        "value": "Fredag"
+      },
+      "sw": {
+        "value": "Ijumaa"
+      },
+      "th": {
+        "value": "วันศุกร์",
+        "romanization": "wan suk"
+      },
+      "tr": {
+        "value": "Cuma"
+      },
+      "uk": {
+        "value": "П’ятниця",
+        "romanization": "Pyatnytsya"
+      },
+      "ur": {
+        "value": "جمعہ",
+        "romanization": "jum'a"
+      },
+      "uz": {
+        "value": "Juma"
+      },
+      "vi": {
+        "value": "Thứ sáu"
+      },
+      "zh": {
+        "value": "星期五",
+        "romanization": "xīngqīwǔ"
+      }
+    },
+    "saturday": {
+      "ar": {
+        "value": "السبت",
+        "romanization": "as-sabt"
+      },
+      "az": {
+        "value": "Şənbə"
+      },
+      "be": {
+        "value": "Субота"
+      },
+      "bg": {
+        "value": "Събота",
+        "romanization": "Sabota"
+      },
+      "bn": {
+        "value": "শনিবার",
+        "romanization": "shonibar"
+      },
+      "ca": {
+        "value": "Dissabte",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sobota"
+      },
+      "da": {
+        "value": "Lørdag"
+      },
+      "de": {
+        "value": "Samstag",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σάββατο",
+        "article": "το",
+        "word_with_article": "Σάββατο",
+        "romanization": "Savvato"
+      },
+      "en": {
+        "value": "Saturday"
+      },
+      "es": {
+        "value": "Sábado",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شنبه",
+        "romanization": "shanbeh"
+      },
+      "fi": {
+        "value": "Lauantai"
+      },
+      "fil": {
+        "value": "Sabado"
+      },
+      "fr": {
+        "value": "Samedi"
+      },
+      "ga": {
+        "value": "Dé Sathairn"
+      },
+      "ha": {
+        "value": "Asabar"
+      },
+      "he": {
+        "value": "שבת",
+        "romanization": "shabat"
+      },
+      "hi": {
+        "value": "शनिवार",
+        "romanization": "shanivār"
+      },
+      "hu": {
+        "value": "Szombat"
+      },
+      "hr": {
+        "value": "Subota"
+      },
+      "id": {
+        "value": "Sabtu"
+      },
+      "is": {
+        "value": "Laugardagur"
+      },
+      "it": {
+        "value": "Sabato",
+        "article": "il"
+      },
+      "ja": {
+        "value": "土曜日",
+        "hiragana": "どようび",
+        "katakana": "ドヨウビ",
+        "kanji": "土曜日",
+        "romanization": "doyōbi"
+      },
+      "ko": {
+        "value": "토요일",
+        "romanization": "toyoil"
+      },
+      "lt": {
+        "value": "Šeštadienis"
+      },
+      "lv": {
+        "value": "Sestdiena"
+      },
+      "mn": {
+        "value": "Бямба гараг",
+        "romanization": "Byamba garag"
+      },
+      "ms": {
+        "value": "Sabtu"
+      },
+      "nb": {
+        "value": "Lørdag"
+      },
+      "nl": {
+        "value": "Zaterdag"
+      },
+      "pl": {
+        "value": "Sobota"
+      },
+      "pt-BR": {
+        "value": "Sábado",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Sábado",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sâmbătă"
+      },
+      "ru": {
+        "value": "Суббота",
+        "romanization": "Subbota"
+      },
+      "sk": {
+        "value": "Sobota"
+      },
+      "sl": {
+        "value": "Sobota"
+      },
+      "sq": {
+        "value": "E shtunë"
+      },
+      "sv": {
+        "value": "Lördag"
+      },
+      "sw": {
+        "value": "Jumamosi"
+      },
+      "th": {
+        "value": "วันเสาร์",
+        "romanization": "wan sao"
+      },
+      "tr": {
+        "value": "Cumartesi"
+      },
+      "uk": {
+        "value": "Субота",
+        "romanization": "Subota"
+      },
+      "ur": {
+        "value": "ہفتہ",
+        "romanization": "hafta"
+      },
+      "uz": {
+        "value": "Shanba"
+      },
+      "vi": {
+        "value": "Thứ bảy"
+      },
+      "zh": {
+        "value": "星期六",
+        "romanization": "xīngqīliù"
+      }
+    },
+    "sunday": {
+      "ar": {
+        "value": "الأحد",
+        "romanization": "al-ahad"
+      },
+      "az": {
+        "value": "Bazar"
+      },
+      "be": {
+        "value": "Нядзеля"
+      },
+      "bg": {
+        "value": "Неделя",
+        "romanization": "Nedelya"
+      },
+      "bn": {
+        "value": "রবিবার",
+        "romanization": "robibar"
+      },
+      "ca": {
+        "value": "Diumenge",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Neděle"
+      },
+      "da": {
+        "value": "Søndag"
+      },
+      "de": {
+        "value": "Sonntag",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κυριακή",
+        "article": "η",
+        "word_with_article": "Κυριακή",
+        "romanization": "Kyriaki"
+      },
+      "en": {
+        "value": "Sunday"
+      },
+      "es": {
+        "value": "Domingo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "یکشنبه",
+        "romanization": "yek shanbeh"
+      },
+      "fi": {
+        "value": "Sunnuntai"
+      },
+      "fil": {
+        "value": "Linggo"
+      },
+      "fr": {
+        "value": "Dimanche"
+      },
+      "ga": {
+        "value": "Dé Domhnaigh"
+      },
+      "ha": {
+        "value": "Lahadi"
+      },
+      "he": {
+        "value": "יום ראשון",
+        "romanization": "yom rishon"
+      },
+      "hi": {
+        "value": "रविवार",
+        "romanization": "ravivār"
+      },
+      "hu": {
+        "value": "Vasárnap"
+      },
+      "hr": {
+        "value": "Nedjelja"
+      },
+      "id": {
+        "value": "Minggu"
+      },
+      "is": {
+        "value": "Sunnudagur"
+      },
+      "it": {
+        "value": "Domenica",
+        "article": "la"
+      },
+      "ja": {
+        "value": "日曜日",
+        "hiragana": "にちようび",
+        "katakana": "ニチヨウビ",
+        "kanji": "日曜日",
+        "romanization": "nichiyōbi"
+      },
+      "ko": {
+        "value": "일요일",
+        "romanization": "iryoil"
+      },
+      "lt": {
+        "value": "Sekmadienis"
+      },
+      "lv": {
+        "value": "Svētdiena"
+      },
+      "mn": {
+        "value": "Ням гараг",
+        "romanization": "Nyam garag"
+      },
+      "ms": {
+        "value": "Ahad"
+      },
+      "nb": {
+        "value": "Søndag"
+      },
+      "nl": {
+        "value": "Zondag"
+      },
+      "pl": {
+        "value": "Niedziela"
+      },
+      "pt-BR": {
+        "value": "Domingo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Domingo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Duminică"
+      },
+      "ru": {
+        "value": "Воскресенье",
+        "romanization": "Voskresenye"
+      },
+      "sk": {
+        "value": "Nedeľa"
+      },
+      "sl": {
+        "value": "Nedelja"
+      },
+      "sq": {
+        "value": "E diel"
+      },
+      "sv": {
+        "value": "Söndag"
+      },
+      "sw": {
+        "value": "Jumapili"
+      },
+      "th": {
+        "value": "วันอาทิตย์",
+        "romanization": "wan athit"
+      },
+      "tr": {
+        "value": "Pazar"
+      },
+      "uk": {
+        "value": "Неділя",
+        "romanization": "Nedilya"
+      },
+      "ur": {
+        "value": "اتوار",
+        "romanization": "itwār"
+      },
+      "uz": {
+        "value": "Yakshanba"
+      },
+      "vi": {
+        "value": "Chủ nhật"
+      },
+      "zh": {
+        "value": "星期日",
+        "romanization": "xīngqīrì"
+      }
+    },
+    "weekend": {
+      "ar": {
+        "value": "نهاية الأسبوع",
+        "romanization": "nihayat al-usbu'"
+      },
+      "az": {
+        "value": "Həftəsonu"
+      },
+      "be": {
+        "value": "Выходныя"
+      },
+      "bg": {
+        "value": "Уикенд",
+        "romanization": "Uikend"
+      },
+      "bn": {
+        "value": "সপ্তাহান্ত",
+        "romanization": "soptahanto"
+      },
+      "ca": {
+        "value": "Cap de setmana",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Víkend"
+      },
+      "da": {
+        "value": "Weekend",
+        "article": "en"
+      },
+      "de": {
+        "value": "Wochenende",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σαββατοκύριακο",
+        "article": "το",
+        "romanization": "Savvatokyriako"
+      },
+      "en": {
+        "value": "Weekend"
+      },
+      "es": {
+        "value": "Fin de semana",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آخر هفته",
+        "romanization": "akhar-e hafteh"
+      },
+      "fi": {
+        "value": "Viikonloppu"
+      },
+      "fil": {
+        "value": "Katapusan ng linggo"
+      },
+      "fr": {
+        "value": "Week-end",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Deireadh seachtaine"
+      },
+      "ha": {
+        "value": "Ƙarshen mako"
+      },
+      "he": {
+        "value": "סוף שבוע",
+        "romanization": "sof shavua"
+      },
+      "hi": {
+        "value": "सप्ताहांत",
+        "romanization": "saptāhānt"
+      },
+      "hu": {
+        "value": "Hétvége"
+      },
+      "hr": {
+        "value": "Vikend"
+      },
+      "id": {
+        "value": "Akhir pekan"
+      },
+      "is": {
+        "value": "Helgi"
+      },
+      "it": {
+        "value": "Fine settimana",
+        "article": "il"
+      },
+      "ja": {
+        "value": "週末",
+        "hiragana": "しゅうまつ",
+        "katakana": "シュウマツ",
+        "kanji": "週末",
+        "romanization": "shūmatsu"
+      },
+      "ko": {
+        "value": "주말",
+        "romanization": "jumal"
+      },
+      "lt": {
+        "value": "Savaitgalis"
+      },
+      "lv": {
+        "value": "Nedēļas nogale"
+      },
+      "mn": {
+        "value": "Амралтын өдрүүд",
+        "romanization": "Amraltyn ödrüüd"
+      },
+      "ms": {
+        "value": "Hujung minggu"
+      },
+      "nb": {
+        "value": "Helg",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Weekend",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Weekend"
+      },
+      "pt-BR": {
+        "value": "Fim de semana",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Fim de semana",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sfârșit de săptămână"
+      },
+      "ru": {
+        "value": "Выходные",
+        "romanization": "Vykhodnyye"
+      },
+      "sk": {
+        "value": "Víkend"
+      },
+      "sl": {
+        "value": "Vikend"
+      },
+      "sq": {
+        "value": "Fundjavë"
+      },
+      "sv": {
+        "value": "Helg",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mwisho wa wiki"
+      },
+      "th": {
+        "value": "สุดสัปดาห์",
+        "romanization": "sut sapda"
+      },
+      "tr": {
+        "value": "Hafta sonu"
+      },
+      "uk": {
+        "value": "Вихідні",
+        "romanization": "Vykhidni"
+      },
+      "ur": {
+        "value": "ویک اینڈ",
+        "romanization": "vīk enḍ"
+      },
+      "uz": {
+        "value": "Dam olish kunlari"
+      },
+      "vi": {
+        "value": "Cuối tuần"
+      },
+      "zh": {
+        "value": "周末",
+        "romanization": "zhōumò"
+      }
+    }
+  }
+}

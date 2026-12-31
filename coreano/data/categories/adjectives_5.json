@@ -1,0 +1,2557 @@
+{
+  "default": {
+    "honest": {
+      "ar": {
+        "value": "صادق",
+        "romanization": "sadiq"
+      },
+      "az": {
+        "value": "Dürüst"
+      },
+      "be": {
+        "value": "Сумленны"
+      },
+      "bg": {
+        "value": "Честен",
+        "romanization": "Chesten"
+      },
+      "bn": {
+        "value": "সৎ",
+        "romanization": "sot"
+      },
+      "ca": {
+        "value": "Honest"
+      },
+      "cs": {
+        "value": "Čestný"
+      },
+      "da": {
+        "value": "Ærlig"
+      },
+      "de": {
+        "value": "Ehrlich"
+      },
+      "el": {
+        "value": "Ειλικρινής",
+        "romanization": "Eilikrinis"
+      },
+      "en": {
+        "value": "Honest"
+      },
+      "es": {
+        "value": "Honesto"
+      },
+      "fa": {
+        "value": "صادق",
+        "romanization": "sadegh"
+      },
+      "fi": {
+        "value": "Rehellinen"
+      },
+      "fil": {
+        "value": "Matapat"
+      },
+      "fr": {
+        "value": "Honnête"
+      },
+      "ga": {
+        "value": "Macánta"
+      },
+      "ha": {
+        "value": "Mai gaskiya"
+      },
+      "he": {
+        "value": "ישר",
+        "romanization": "yashar"
+      },
+      "hi": {
+        "value": "ईमानदार",
+        "romanization": "īmāndār"
+      },
+      "hu": {
+        "value": "Becsületes"
+      },
+      "hr": {
+        "value": "Pošten"
+      },
+      "id": {
+        "value": "Jujur"
+      },
+      "is": {
+        "value": "Heiðarlegur"
+      },
+      "it": {
+        "value": "Onesto"
+      },
+      "ja": {
+        "value": "正直な",
+        "hiragana": "しょうじきな",
+        "katakana": "ショウジキナ",
+        "kanji": "正直な",
+        "romanization": "shōjiki na"
+      },
+      "ko": {
+        "value": "정직하다",
+        "romanization": "jeongjikada"
+      },
+      "lt": {
+        "value": "Sąžiningas"
+      },
+      "lv": {
+        "value": "Godīgs"
+      },
+      "mn": {
+        "value": "Шударга",
+        "romanization": "Shudarga"
+      },
+      "ms": {
+        "value": "Jujur"
+      },
+      "nb": {
+        "value": "Ærlig"
+      },
+      "nl": {
+        "value": "Eerlijk"
+      },
+      "pl": {
+        "value": "Szczery"
+      },
+      "pt-BR": {
+        "value": "Honesto"
+      },
+      "pt-PT": {
+        "value": "Honesto"
+      },
+      "ro": {
+        "value": "Onest"
+      },
+      "ru": {
+        "value": "Честный",
+        "romanization": "Chestnyy"
+      },
+      "sk": {
+        "value": "Poctivý"
+      },
+      "sl": {
+        "value": "Pošten"
+      },
+      "sq": {
+        "value": "I ndershëm"
+      },
+      "sv": {
+        "value": "Ärlig"
+      },
+      "sw": {
+        "value": "Mwaminifu"
+      },
+      "th": {
+        "value": "ซื่อสัตย์",
+        "romanization": "sue sat"
+      },
+      "tr": {
+        "value": "Dürüst"
+      },
+      "uk": {
+        "value": "Чесний",
+        "romanization": "Chesnyy"
+      },
+      "ur": {
+        "value": "ایماندار",
+        "romanization": "īmāndār"
+      },
+      "uz": {
+        "value": "Halol"
+      },
+      "vi": {
+        "value": "Thành thật"
+      },
+      "zh": {
+        "value": "诚实",
+        "romanization": "chéngshí"
+      }
+    },
+    "dishonest": {
+      "ar": {
+        "value": "غير صادق",
+        "romanization": "ghayr sadiq"
+      },
+      "az": {
+        "value": "Dürüst olmayan"
+      },
+      "be": {
+        "value": "Несумленны"
+      },
+      "bg": {
+        "value": "Нечестен",
+        "romanization": "Nechesten"
+      },
+      "bn": {
+        "value": "অসৎ",
+        "romanization": "osot"
+      },
+      "ca": {
+        "value": "Deshonest"
+      },
+      "cs": {
+        "value": "Nečestný"
+      },
+      "da": {
+        "value": "Uærlig"
+      },
+      "de": {
+        "value": "Unehrlich"
+      },
+      "el": {
+        "value": "Ανέντιμος",
+        "romanization": "Anendimos"
+      },
+      "en": {
+        "value": "Dishonest"
+      },
+      "es": {
+        "value": "Deshonesto"
+      },
+      "fa": {
+        "value": "متقلب",
+        "romanization": "motaghalleb"
+      },
+      "fi": {
+        "value": "Epärehellinen"
+      },
+      "fil": {
+        "value": "Hindi tapat"
+      },
+      "fr": {
+        "value": "Malhonnête"
+      },
+      "ga": {
+        "value": "Mímhacánta"
+      },
+      "ha": {
+        "value": "Maras gaskiya"
+      },
+      "he": {
+        "value": "לא ישר",
+        "romanization": "lo yashar"
+      },
+      "hi": {
+        "value": "बेईमान",
+        "romanization": "beīmān"
+      },
+      "hu": {
+        "value": "Tisztességtelen"
+      },
+      "hr": {
+        "value": "Nepošten"
+      },
+      "id": {
+        "value": "Tidak jujur"
+      },
+      "is": {
+        "value": "Óheiðarlegur"
+      },
+      "it": {
+        "value": "Disonesto"
+      },
+      "ja": {
+        "value": "不正直な",
+        "hiragana": "ふしょうじきな",
+        "katakana": "フショウジキナ",
+        "kanji": "不正直な",
+        "romanization": "fushōjiki na"
+      },
+      "ko": {
+        "value": "부정직하다",
+        "romanization": "bujeongjikada"
+      },
+      "lt": {
+        "value": "Nesąžiningas"
+      },
+      "lv": {
+        "value": "Negodīgs"
+      },
+      "mn": {
+        "value": "Шударга бус",
+        "romanization": "Shudarga bus"
+      },
+      "ms": {
+        "value": "Tidak jujur"
+      },
+      "nb": {
+        "value": "Uærlig"
+      },
+      "nl": {
+        "value": "Oneerlijk"
+      },
+      "pl": {
+        "value": "Nieszczery"
+      },
+      "pt-BR": {
+        "value": "Desonesto"
+      },
+      "pt-PT": {
+        "value": "Desonesto"
+      },
+      "ro": {
+        "value": "Necinstit"
+      },
+      "ru": {
+        "value": "Нечестный",
+        "romanization": "Nechestnyy"
+      },
+      "sk": {
+        "value": "Nečestný"
+      },
+      "sl": {
+        "value": "Nepošten"
+      },
+      "sq": {
+        "value": "I pandershëm"
+      },
+      "sv": {
+        "value": "Oärlig"
+      },
+      "sw": {
+        "value": "Mdanganyifu"
+      },
+      "th": {
+        "value": "ไม่ซื่อสัตย์",
+        "romanization": "mai sue sat"
+      },
+      "tr": {
+        "value": "Sahtekâr"
+      },
+      "uk": {
+        "value": "Нечесний",
+        "romanization": "Nechesnyy"
+      },
+      "ur": {
+        "value": "بے ایمان",
+        "romanization": "be īmān"
+      },
+      "uz": {
+        "value": "Nohalol"
+      },
+      "vi": {
+        "value": "Không trung thực"
+      },
+      "zh": {
+        "value": "不诚实",
+        "romanization": "bù chéngshí"
+      }
+    },
+    "brave": {
+      "ar": {
+        "value": "شجاع",
+        "romanization": "shuja'"
+      },
+      "az": {
+        "value": "Cəsur"
+      },
+      "be": {
+        "value": "Смелы"
+      },
+      "bg": {
+        "value": "Смел",
+        "romanization": "Smel"
+      },
+      "bn": {
+        "value": "সাহসী",
+        "romanization": "sahosi"
+      },
+      "ca": {
+        "value": "Valent"
+      },
+      "cs": {
+        "value": "Statečný"
+      },
+      "da": {
+        "value": "Modig"
+      },
+      "de": {
+        "value": "Mutig"
+      },
+      "el": {
+        "value": "Γενναίος",
+        "romanization": "Gennaios"
+      },
+      "en": {
+        "value": "Brave"
+      },
+      "es": {
+        "value": "Valiente"
+      },
+      "fa": {
+        "value": "شجاع",
+        "romanization": "shoja'"
+      },
+      "fi": {
+        "value": "Rohkea"
+      },
+      "fil": {
+        "value": "Matapang"
+      },
+      "fr": {
+        "value": "Courageux"
+      },
+      "ga": {
+        "value": "Cróga"
+      },
+      "ha": {
+        "value": "Jarumi"
+      },
+      "he": {
+        "value": "אמיץ",
+        "romanization": "amits"
+      },
+      "hi": {
+        "value": "बहादुर",
+        "romanization": "bahādur"
+      },
+      "hu": {
+        "value": "Bátor"
+      },
+      "hr": {
+        "value": "Hrabar"
+      },
+      "id": {
+        "value": "Berani"
+      },
+      "is": {
+        "value": "Hugrakkur"
+      },
+      "it": {
+        "value": "Coraggioso"
+      },
+      "ja": {
+        "value": "勇敢な",
+        "hiragana": "ゆうかんな",
+        "katakana": "ユウカンナ",
+        "kanji": "勇敢な",
+        "romanization": "yūkan na"
+      },
+      "ko": {
+        "value": "용감한",
+        "romanization": "yonggamhan"
+      },
+      "lt": {
+        "value": "Narsus"
+      },
+      "lv": {
+        "value": "Drosmīgs"
+      },
+      "mn": {
+        "value": "Зоригтой",
+        "description": "айдаггүй, зоригтой",
+        "romanization": "Zorigtoy"
+      },
+      "ms": {
+        "value": "Berani",
+        "description": "mempunyai keberanian"
+      },
+      "nb": {
+        "value": "Modig"
+      },
+      "nl": {
+        "value": "Moedig"
+      },
+      "pl": {
+        "value": "Odważny"
+      },
+      "pt-BR": {
+        "value": "Corajoso"
+      },
+      "pt-PT": {
+        "value": "Corajoso"
+      },
+      "ro": {
+        "value": "Curajos"
+      },
+      "ru": {
+        "value": "Храбрый",
+        "romanization": "Khrabryy"
+      },
+      "sk": {
+        "value": "Odvážny"
+      },
+      "sl": {
+        "value": "Pogumen"
+      },
+      "sq": {
+        "value": "Trim"
+      },
+      "sv": {
+        "value": "Modig"
+      },
+      "sw": {
+        "value": "Mwenye ujasiri"
+      },
+      "th": {
+        "value": "กล้าหาญ",
+        "romanization": "kla han"
+      },
+      "tr": {
+        "value": "Cesur"
+      },
+      "uk": {
+        "value": "Хоробрий",
+        "romanization": "Khorobryy"
+      },
+      "ur": {
+        "value": "بہادر",
+        "romanization": "bahādur"
+      },
+      "uz": {
+        "value": "Jasur"
+      },
+      "vi": {
+        "value": "Dũng cảm"
+      },
+      "zh": {
+        "value": "勇敢",
+        "romanization": "yǒnggǎn"
+      }
+    },
+    "generous": {
+      "ar": {
+        "value": "كريم",
+        "romanization": "karim"
+      },
+      "az": {
+        "value": "Səxavətli"
+      },
+      "be": {
+        "value": "Шчодры"
+      },
+      "bg": {
+        "value": "Щедър",
+        "romanization": "Shtedar"
+      },
+      "bn": {
+        "value": "উদার",
+        "romanization": "udar"
+      },
+      "ca": {
+        "value": "Generós"
+      },
+      "cs": {
+        "value": "Štědrý"
+      },
+      "da": {
+        "value": "Gavmild"
+      },
+      "de": {
+        "value": "Großzügig"
+      },
+      "el": {
+        "value": "Γενναιόδωρος",
+        "romanization": "Gennaiodoros"
+      },
+      "en": {
+        "value": "Generous"
+      },
+      "es": {
+        "value": "Generoso"
+      },
+      "fa": {
+        "value": "بخشنده",
+        "romanization": "bakhshandeh"
+      },
+      "fi": {
+        "value": "Antelias"
+      },
+      "fil": {
+        "value": "Mapagbigay"
+      },
+      "fr": {
+        "value": "Généreux"
+      },
+      "ga": {
+        "value": "Flaithiúil"
+      },
+      "ha": {
+        "value": "Mai karimci"
+      },
+      "he": {
+        "value": "נדיב",
+        "romanization": "nadiv"
+      },
+      "hi": {
+        "value": "उदार",
+        "romanization": "udār"
+      },
+      "hu": {
+        "value": "Nagyvonalú"
+      },
+      "hr": {
+        "value": "Velikodušan"
+      },
+      "id": {
+        "value": "Dermawan"
+      },
+      "is": {
+        "value": "Örlátur"
+      },
+      "it": {
+        "value": "Generoso"
+      },
+      "ja": {
+        "value": "気前のいい",
+        "hiragana": "きまえのいい",
+        "katakana": "キマエノイイ",
+        "kanji": "気前のいい",
+        "romanization": "kimae no ii"
+      },
+      "ko": {
+        "value": "관대하다",
+        "romanization": "gwandaehada"
+      },
+      "lt": {
+        "value": "Dosnus"
+      },
+      "lv": {
+        "value": "Dāsns"
+      },
+      "mn": {
+        "value": "Өгөөмөр",
+        "romanization": "Ögöömör"
+      },
+      "ms": {
+        "value": "Murah hati"
+      },
+      "nb": {
+        "value": "Gavmild"
+      },
+      "nl": {
+        "value": "Gul"
+      },
+      "pl": {
+        "value": "Hojny"
+      },
+      "pt-BR": {
+        "value": "Generoso"
+      },
+      "pt-PT": {
+        "value": "Generoso"
+      },
+      "ro": {
+        "value": "Generos"
+      },
+      "ru": {
+        "value": "Щедрый",
+        "romanization": "Shchedryy"
+      },
+      "sk": {
+        "value": "Štedrý"
+      },
+      "sl": {
+        "value": "Radodaren"
+      },
+      "sq": {
+        "value": "Bujar"
+      },
+      "sv": {
+        "value": "Generös"
+      },
+      "sw": {
+        "value": "Mkarimu"
+      },
+      "th": {
+        "value": "เอื้อเฟื้อ",
+        "romanization": "uea fuea"
+      },
+      "tr": {
+        "value": "Cömert"
+      },
+      "uk": {
+        "value": "Щедрий",
+        "romanization": "Shchedryy"
+      },
+      "ur": {
+        "value": "فراخ دل",
+        "romanization": "farākh dil"
+      },
+      "uz": {
+        "value": "Saxiy"
+      },
+      "vi": {
+        "value": "Hào phóng"
+      },
+      "zh": {
+        "value": "慷慨",
+        "romanization": "kāngkǎi"
+      }
+    },
+    "wise": {
+      "ar": {
+        "value": "حكيم",
+        "romanization": "hakim"
+      },
+      "az": {
+        "value": "Müdrik"
+      },
+      "be": {
+        "value": "Мудры"
+      },
+      "bg": {
+        "value": "Мъдър",
+        "romanization": "Madar"
+      },
+      "bn": {
+        "value": "বিজ্ঞ",
+        "romanization": "biggo"
+      },
+      "ca": {
+        "value": "Savi"
+      },
+      "cs": {
+        "value": "Moudrý"
+      },
+      "da": {
+        "value": "Vis"
+      },
+      "de": {
+        "value": "Weise"
+      },
+      "el": {
+        "value": "Σοφός",
+        "romanization": "Sofos"
+      },
+      "en": {
+        "value": "Wise"
+      },
+      "es": {
+        "value": "Sabio"
+      },
+      "fa": {
+        "value": "دانا",
+        "romanization": "dana"
+      },
+      "fi": {
+        "value": "Viisas"
+      },
+      "fil": {
+        "value": "Marunong"
+      },
+      "fr": {
+        "value": "Sage"
+      },
+      "ga": {
+        "value": "Críonna"
+      },
+      "ha": {
+        "value": "Mai hikima"
+      },
+      "he": {
+        "value": "חכם",
+        "romanization": "khakham"
+      },
+      "hi": {
+        "value": "बुद्धिमान",
+        "romanization": "buddhimān"
+      },
+      "hu": {
+        "value": "Bölcs"
+      },
+      "hr": {
+        "value": "Mudar"
+      },
+      "id": {
+        "value": "Bijaksana"
+      },
+      "is": {
+        "value": "Vitur"
+      },
+      "it": {
+        "value": "Saggio"
+      },
+      "ja": {
+        "value": "賢明な",
+        "hiragana": "けんめいな",
+        "katakana": "ケンメイナ",
+        "kanji": "賢明な",
+        "romanization": "kenmei na"
+      },
+      "ko": {
+        "value": "현명하다",
+        "romanization": "hyeonmyeonghada"
+      },
+      "lt": {
+        "value": "Išmintingas"
+      },
+      "lv": {
+        "value": "Gudrs"
+      },
+      "mn": {
+        "value": "Мэргэн",
+        "romanization": "Mergen"
+      },
+      "ms": {
+        "value": "Bijaksana"
+      },
+      "nb": {
+        "value": "Vis"
+      },
+      "nl": {
+        "value": "Wijs"
+      },
+      "pl": {
+        "value": "Mądry"
+      },
+      "pt-BR": {
+        "value": "Sábio"
+      },
+      "pt-PT": {
+        "value": "Sábio"
+      },
+      "ro": {
+        "value": "Înțelept"
+      },
+      "ru": {
+        "value": "Мудрый",
+        "romanization": "Mudryy"
+      },
+      "sk": {
+        "value": "Múdry"
+      },
+      "sl": {
+        "value": "Moder"
+      },
+      "sq": {
+        "value": "I mençur"
+      },
+      "sv": {
+        "value": "Vis"
+      },
+      "sw": {
+        "value": "Mwenye hekima"
+      },
+      "th": {
+        "value": "มีสติปัญญา",
+        "romanization": "mi satipanya"
+      },
+      "tr": {
+        "value": "Bilge"
+      },
+      "uk": {
+        "value": "Мудрий",
+        "romanization": "Mudryy"
+      },
+      "ur": {
+        "value": "دانا",
+        "romanization": "dānā"
+      },
+      "uz": {
+        "value": "Donishmand"
+      },
+      "vi": {
+        "value": "Khôn ngoan"
+      },
+      "zh": {
+        "value": "明智",
+        "romanization": "míngzhì"
+      }
+    },
+    "creative": {
+      "ar": {
+        "value": "مبدع",
+        "romanization": "mubdi'"
+      },
+      "az": {
+        "value": "Yaradıcı"
+      },
+      "be": {
+        "value": "Творчы"
+      },
+      "bg": {
+        "value": "Креативен",
+        "romanization": "Kreativen"
+      },
+      "bn": {
+        "value": "সৃজনশীল",
+        "romanization": "srijonshil"
+      },
+      "ca": {
+        "value": "Creatiu"
+      },
+      "cs": {
+        "value": "Kreativní"
+      },
+      "da": {
+        "value": "Kreativ"
+      },
+      "de": {
+        "value": "Kreativ"
+      },
+      "el": {
+        "value": "Δημιουργικός",
+        "romanization": "Dimiourgikos"
+      },
+      "en": {
+        "value": "Creative"
+      },
+      "es": {
+        "value": "Creativo"
+      },
+      "fa": {
+        "value": "خلاق",
+        "romanization": "khallagh"
+      },
+      "fi": {
+        "value": "Luova"
+      },
+      "fil": {
+        "value": "Malikhain"
+      },
+      "fr": {
+        "value": "Créatif"
+      },
+      "ga": {
+        "value": "Cruthaitheach"
+      },
+      "ha": {
+        "value": "Mai ƙirƙira"
+      },
+      "he": {
+        "value": "יצירתי",
+        "romanization": "yetsirati"
+      },
+      "hi": {
+        "value": "रचनात्मक",
+        "romanization": "rachnātmak"
+      },
+      "hu": {
+        "value": "Kreatív"
+      },
+      "hr": {
+        "value": "Kreativan"
+      },
+      "id": {
+        "value": "Kreatif"
+      },
+      "is": {
+        "value": "Skapandi"
+      },
+      "it": {
+        "value": "Creativo"
+      },
+      "ja": {
+        "value": "創造的な",
+        "hiragana": "そうぞうてきな",
+        "katakana": "ソウゾウテキナ",
+        "kanji": "創造的な",
+        "romanization": "sōzōteki na"
+      },
+      "ko": {
+        "value": "창의적이다",
+        "romanization": "changuijeogida"
+      },
+      "lt": {
+        "value": "Kūrybingas"
+      },
+      "lv": {
+        "value": "Radošs"
+      },
+      "mn": {
+        "value": "Бүтээлч",
+        "romanization": "Büteelch"
+      },
+      "ms": {
+        "value": "Kreatif"
+      },
+      "nb": {
+        "value": "Kreativ"
+      },
+      "nl": {
+        "value": "Creatief"
+      },
+      "pl": {
+        "value": "Kreatywny"
+      },
+      "pt-BR": {
+        "value": "Criativo"
+      },
+      "pt-PT": {
+        "value": "Criativo"
+      },
+      "ro": {
+        "value": "Creativ"
+      },
+      "ru": {
+        "value": "Творческий",
+        "romanization": "Tvorcheskiy"
+      },
+      "sk": {
+        "value": "Kreatívny"
+      },
+      "sl": {
+        "value": "Ustvarjalen"
+      },
+      "sq": {
+        "value": "Kreativ"
+      },
+      "sv": {
+        "value": "Kreativ"
+      },
+      "sw": {
+        "value": "Mbunifu"
+      },
+      "th": {
+        "value": "สร้างสรรค์",
+        "romanization": "sang san"
+      },
+      "tr": {
+        "value": "Yaratıcı"
+      },
+      "uk": {
+        "value": "Креативний",
+        "romanization": "Kreatyvnyy"
+      },
+      "ur": {
+        "value": "تخلیقی",
+        "romanization": "takhlīqī"
+      },
+      "uz": {
+        "value": "Ijodiy"
+      },
+      "vi": {
+        "value": "Sáng tạo"
+      },
+      "zh": {
+        "value": "有创意",
+        "romanization": "yǒu chuàngyì"
+      }
+    },
+    "curious": {
+      "ar": {
+        "value": "فضولي",
+        "romanization": "fuduli"
+      },
+      "az": {
+        "value": "Maraqcıl"
+      },
+      "be": {
+        "value": "Цікаўны"
+      },
+      "bg": {
+        "value": "Любопитен",
+        "romanization": "Lyubopiten"
+      },
+      "bn": {
+        "value": "কৌতূহলী",
+        "romanization": "koutuholi"
+      },
+      "ca": {
+        "value": "Curiós"
+      },
+      "cs": {
+        "value": "Zvědavý"
+      },
+      "da": {
+        "value": "Nysgerrig"
+      },
+      "de": {
+        "value": "Neugierig"
+      },
+      "el": {
+        "value": "Περίεργος",
+        "romanization": "Periergos"
+      },
+      "en": {
+        "value": "Curious"
+      },
+      "es": {
+        "value": "Curioso"
+      },
+      "fa": {
+        "value": "کنجکاو",
+        "romanization": "konjkav"
+      },
+      "fi": {
+        "value": "Utelias"
+      },
+      "fil": {
+        "value": "Mausisa"
+      },
+      "fr": {
+        "value": "Curieux"
+      },
+      "ga": {
+        "value": "Fiosrach"
+      },
+      "ha": {
+        "value": "Mai son sani"
+      },
+      "he": {
+        "value": "סקרן",
+        "romanization": "sakran"
+      },
+      "hi": {
+        "value": "जिज्ञासु",
+        "romanization": "jigyāsu"
+      },
+      "hu": {
+        "value": "Kíváncsi"
+      },
+      "hr": {
+        "value": "Znatiželjan"
+      },
+      "id": {
+        "value": "Penasaran"
+      },
+      "is": {
+        "value": "Forvitinn"
+      },
+      "it": {
+        "value": "Curioso"
+      },
+      "ja": {
+        "value": "好奇心旺盛な",
+        "hiragana": "こうきしんおうせいな",
+        "katakana": "コウキシンオウセイナ",
+        "kanji": "好奇心旺盛な",
+        "romanization": "kōkishin'ōsei na"
+      },
+      "ko": {
+        "value": "호기심 많다",
+        "romanization": "hogisim manta"
+      },
+      "lt": {
+        "value": "Smalsus"
+      },
+      "lv": {
+        "value": "Ziņkārīgs"
+      },
+      "mn": {
+        "value": "Сониуч",
+        "romanization": "Soniuch"
+      },
+      "ms": {
+        "value": "Ingin tahu"
+      },
+      "nb": {
+        "value": "Nysgjerrig"
+      },
+      "nl": {
+        "value": "Nieuwsgierig"
+      },
+      "pl": {
+        "value": "Ciekawy"
+      },
+      "pt-BR": {
+        "value": "Curioso"
+      },
+      "pt-PT": {
+        "value": "Curioso"
+      },
+      "ro": {
+        "value": "Curios"
+      },
+      "ru": {
+        "value": "Любопытный",
+        "romanization": "Lyubopytnyy"
+      },
+      "sk": {
+        "value": "Zvedavý"
+      },
+      "sl": {
+        "value": "Radoveden"
+      },
+      "sq": {
+        "value": "Kurioz"
+      },
+      "sv": {
+        "value": "Nyfiken"
+      },
+      "sw": {
+        "value": "Mdadisi"
+      },
+      "th": {
+        "value": "อยากรู้อยากเห็น",
+        "romanization": "yak ru yak hen"
+      },
+      "tr": {
+        "value": "Meraklı"
+      },
+      "uk": {
+        "value": "Допитливий",
+        "romanization": "Dopytlyvyy"
+      },
+      "ur": {
+        "value": "متجسس",
+        "romanization": "mutajassis"
+      },
+      "uz": {
+        "value": "Qiziquvchan"
+      },
+      "vi": {
+        "value": "Tò mò"
+      },
+      "zh": {
+        "value": "好奇",
+        "romanization": "hàoqí"
+      }
+    },
+    "useful": {
+      "ar": {
+        "value": "مفيد",
+        "romanization": "mufid"
+      },
+      "az": {
+        "value": "Faydalı"
+      },
+      "be": {
+        "value": "Карысны"
+      },
+      "bg": {
+        "value": "Полезен",
+        "romanization": "Polezen"
+      },
+      "bn": {
+        "value": "দরকারি",
+        "romanization": "dorkari"
+      },
+      "ca": {
+        "value": "Útil"
+      },
+      "cs": {
+        "value": "Užitečný"
+      },
+      "da": {
+        "value": "Nyttig"
+      },
+      "de": {
+        "value": "Nützlich"
+      },
+      "el": {
+        "value": "Χρήσιμος",
+        "romanization": "Chrisimos"
+      },
+      "en": {
+        "value": "Useful"
+      },
+      "es": {
+        "value": "Útil"
+      },
+      "fa": {
+        "value": "مفید",
+        "romanization": "mofid"
+      },
+      "fi": {
+        "value": "Hyödyllinen"
+      },
+      "fil": {
+        "value": "Kapaki-pakinabang"
+      },
+      "fr": {
+        "value": "Utile"
+      },
+      "ga": {
+        "value": "Áisiúil"
+      },
+      "ha": {
+        "value": "Mai amfani"
+      },
+      "he": {
+        "value": "שימושי",
+        "romanization": "shimushi"
+      },
+      "hi": {
+        "value": "उपयोगी",
+        "romanization": "upayogī"
+      },
+      "hu": {
+        "value": "Hasznos"
+      },
+      "hr": {
+        "value": "Koristan"
+      },
+      "id": {
+        "value": "Berguna"
+      },
+      "is": {
+        "value": "Gagnlegur"
+      },
+      "it": {
+        "value": "Utile"
+      },
+      "ja": {
+        "value": "役に立つ",
+        "hiragana": "やくにたつ",
+        "katakana": "ヤクニタツ",
+        "kanji": "役に立つ",
+        "romanization": "yaku ni tatsu"
+      },
+      "ko": {
+        "value": "유용하다",
+        "romanization": "yuyonghada"
+      },
+      "lt": {
+        "value": "Naudingas"
+      },
+      "lv": {
+        "value": "Noderīgs"
+      },
+      "mn": {
+        "value": "Хэрэгтэй",
+        "romanization": "Kheregtey"
+      },
+      "ms": {
+        "value": "Berguna"
+      },
+      "nb": {
+        "value": "Nyttig"
+      },
+      "nl": {
+        "value": "Nuttig"
+      },
+      "pl": {
+        "value": "Przydatny"
+      },
+      "pt-BR": {
+        "value": "Útil"
+      },
+      "pt-PT": {
+        "value": "Útil"
+      },
+      "ro": {
+        "value": "Util"
+      },
+      "ru": {
+        "value": "Полезный",
+        "romanization": "Poleznyy"
+      },
+      "sk": {
+        "value": "Užitočný"
+      },
+      "sl": {
+        "value": "Uporaben"
+      },
+      "sq": {
+        "value": "I dobishëm"
+      },
+      "sv": {
+        "value": "Användbar"
+      },
+      "sw": {
+        "value": "Mwenye manufaa"
+      },
+      "th": {
+        "value": "มีประโยชน์",
+        "romanization": "mi prayot"
+      },
+      "tr": {
+        "value": "Faydalı"
+      },
+      "uk": {
+        "value": "Корисний",
+        "romanization": "Korysnyy"
+      },
+      "ur": {
+        "value": "مفید",
+        "romanization": "mufīd"
+      },
+      "uz": {
+        "value": "Foydali"
+      },
+      "vi": {
+        "value": "Hữu ích"
+      },
+      "zh": {
+        "value": "有用",
+        "romanization": "yǒuyòng"
+      }
+    },
+    "bright": {
+      "ar": {
+        "value": "مشرق",
+        "romanization": "mushriq"
+      },
+      "az": {
+        "value": "Parlaq"
+      },
+      "be": {
+        "value": "Яркі"
+      },
+      "bg": {
+        "value": "Ярък",
+        "romanization": "Yarak"
+      },
+      "bn": {
+        "value": "উজ্জ্বল",
+        "romanization": "ujjbol"
+      },
+      "ca": {
+        "value": "Brillant"
+      },
+      "cs": {
+        "value": "Jasný"
+      },
+      "da": {
+        "value": "Lysende"
+      },
+      "de": {
+        "value": "Hell"
+      },
+      "el": {
+        "value": "Φωτεινός",
+        "romanization": "Foteinos"
+      },
+      "en": {
+        "value": "Bright"
+      },
+      "es": {
+        "value": "Brillante"
+      },
+      "fa": {
+        "value": "روشن",
+        "romanization": "roshan"
+      },
+      "fi": {
+        "value": "Kirkas"
+      },
+      "fil": {
+        "value": "Maliwanag"
+      },
+      "fr": {
+        "value": "Lumineux"
+      },
+      "ga": {
+        "value": "Geal"
+      },
+      "ha": {
+        "value": "Mai haske"
+      },
+      "he": {
+        "value": "בהיר",
+        "romanization": "bahir"
+      },
+      "hi": {
+        "value": "चमकीला",
+        "romanization": "chamkīlā"
+      },
+      "hu": {
+        "value": "Fényes"
+      },
+      "hr": {
+        "value": "Svijetao"
+      },
+      "id": {
+        "value": "Terang"
+      },
+      "is": {
+        "value": "Bjartur"
+      },
+      "it": {
+        "value": "Luminoso"
+      },
+      "ja": {
+        "value": "明るい",
+        "hiragana": "あかるい",
+        "katakana": "アカルイ",
+        "kanji": "明るい",
+        "romanization": "akarui"
+      },
+      "ko": {
+        "value": "밝다",
+        "romanization": "bakda"
+      },
+      "lt": {
+        "value": "Ryškus"
+      },
+      "lv": {
+        "value": "Spilgts"
+      },
+      "mn": {
+        "value": "Гэгээлэг",
+        "romanization": "Gegeeleg"
+      },
+      "ms": {
+        "value": "Cerah"
+      },
+      "nb": {
+        "value": "Lysende"
+      },
+      "nl": {
+        "value": "Helder"
+      },
+      "pl": {
+        "value": "Jasny"
+      },
+      "pt-BR": {
+        "value": "Brilhante"
+      },
+      "pt-PT": {
+        "value": "Brilhante"
+      },
+      "ro": {
+        "value": "Luminos"
+      },
+      "ru": {
+        "value": "Яркий",
+        "romanization": "Yarkiy"
+      },
+      "sk": {
+        "value": "Jasný"
+      },
+      "sl": {
+        "value": "Svetel"
+      },
+      "sq": {
+        "value": "I ndritshëm"
+      },
+      "sv": {
+        "value": "Lysande"
+      },
+      "sw": {
+        "value": "Angavu"
+      },
+      "th": {
+        "value": "สว่าง",
+        "romanization": "sawang"
+      },
+      "tr": {
+        "value": "Parlak"
+      },
+      "uk": {
+        "value": "Яскравий",
+        "romanization": "Yaskravyy"
+      },
+      "ur": {
+        "value": "روشن",
+        "romanization": "roshan"
+      },
+      "uz": {
+        "value": "Yorqin"
+      },
+      "vi": {
+        "value": "Sáng"
+      },
+      "zh": {
+        "value": "明亮",
+        "romanization": "míngliàng"
+      }
+    },
+    "silly": {
+      "ar": {
+        "value": "سخيف",
+        "romanization": "sakhif"
+      },
+      "az": {
+        "value": "Axmaq"
+      },
+      "be": {
+        "value": "Дурны"
+      },
+      "bg": {
+        "value": "Глупав",
+        "romanization": "Glupav"
+      },
+      "bn": {
+        "value": "নির্বোধ",
+        "romanization": "nirbodh"
+      },
+      "ca": {
+        "value": "Ximple"
+      },
+      "cs": {
+        "value": "Hloupý"
+      },
+      "da": {
+        "value": "Fjollet"
+      },
+      "de": {
+        "value": "Albern"
+      },
+      "el": {
+        "value": "Ανόητος",
+        "romanization": "Anoitos"
+      },
+      "en": {
+        "value": "Silly"
+      },
+      "es": {
+        "value": "Bobo"
+      },
+      "fa": {
+        "value": "احمق",
+        "romanization": "ahmagh"
+      },
+      "fi": {
+        "value": "Hölmö"
+      },
+      "fil": {
+        "value": "Loko-loko"
+      },
+      "fr": {
+        "value": "Foufou"
+      },
+      "ga": {
+        "value": "Amaideach"
+      },
+      "ha": {
+        "value": "Wawa"
+      },
+      "he": {
+        "value": "טיפשי",
+        "romanization": "tipshi"
+      },
+      "hi": {
+        "value": "मूर्ख",
+        "romanization": "mūrkh"
+      },
+      "hu": {
+        "value": "Bolondos"
+      },
+      "hr": {
+        "value": "Blesav"
+      },
+      "id": {
+        "value": "Konyol"
+      },
+      "is": {
+        "value": "Kjánalegur"
+      },
+      "it": {
+        "value": "Sciocco"
+      },
+      "ja": {
+        "value": "おどけた",
+        "hiragana": "おどけた",
+        "katakana": "オドケタ",
+        "romanization": "odoketa"
+      },
+      "ko": {
+        "value": "바보 같다",
+        "romanization": "babo gatda"
+      },
+      "lt": {
+        "value": "Kvailas"
+      },
+      "lv": {
+        "value": "Muļķīgs"
+      },
+      "mn": {
+        "value": "Тэнэгдүү",
+        "romanization": "Tenegdüü"
+      },
+      "ms": {
+        "value": "Bodoh"
+      },
+      "nb": {
+        "value": "Tøysete"
+      },
+      "nl": {
+        "value": "Mal"
+      },
+      "pl": {
+        "value": "Niemądry"
+      },
+      "pt-BR": {
+        "value": "Bobo"
+      },
+      "pt-PT": {
+        "value": "Tolo"
+      },
+      "ro": {
+        "value": "Prostuț"
+      },
+      "ru": {
+        "value": "Глупый",
+        "romanization": "Glupyy"
+      },
+      "sk": {
+        "value": "Hlúpy"
+      },
+      "sl": {
+        "value": "Trapast"
+      },
+      "sq": {
+        "value": "Budalla"
+      },
+      "sv": {
+        "value": "Tramsig"
+      },
+      "sw": {
+        "value": "Mpumbavu"
+      },
+      "th": {
+        "value": "งี่เง่า",
+        "romanization": "ngi ngao"
+      },
+      "tr": {
+        "value": "Şapşal"
+      },
+      "uk": {
+        "value": "Дурний",
+        "romanization": "Durnyy"
+      },
+      "ur": {
+        "value": "بے وقوف",
+        "romanization": "be waqūf"
+      },
+      "uz": {
+        "value": "Ahmoq"
+      },
+      "vi": {
+        "value": "Ngớ ngẩn"
+      },
+      "zh": {
+        "value": "傻",
+        "romanization": "shǎ"
+      }
+    },
+    "confused": {
+      "ar": {
+        "value": "حائر",
+        "romanization": "ha'ir"
+      },
+      "az": {
+        "value": "Çaşqın"
+      },
+      "be": {
+        "value": "Збянтэжаны"
+      },
+      "bg": {
+        "value": "Объркан",
+        "romanization": "Obarkan"
+      },
+      "bn": {
+        "value": "বিভ্রান্ত",
+        "romanization": "bibhranto"
+      },
+      "ca": {
+        "value": "Confós"
+      },
+      "cs": {
+        "value": "Zmatený"
+      },
+      "da": {
+        "value": "Forvirret"
+      },
+      "de": {
+        "value": "Verwirrt"
+      },
+      "el": {
+        "value": "Μπερδεμένος",
+        "romanization": "Berdemenos"
+      },
+      "en": {
+        "value": "Confused"
+      },
+      "es": {
+        "value": "Confundido"
+      },
+      "fa": {
+        "value": "سردرگم",
+        "romanization": "sardargom"
+      },
+      "fi": {
+        "value": "Hämmentynyt"
+      },
+      "fil": {
+        "value": "Nalilito"
+      },
+      "fr": {
+        "value": "Perdu",
+        "description": "Qui ne comprend pas"
+      },
+      "ga": {
+        "value": "Mearaithe"
+      },
+      "ha": {
+        "value": "Mai ruɗani"
+      },
+      "he": {
+        "value": "מבולבל",
+        "romanization": "mevulbal"
+      },
+      "hi": {
+        "value": "भ्रमित",
+        "romanization": "bhramit"
+      },
+      "hu": {
+        "value": "Zavarodott"
+      },
+      "hr": {
+        "value": "Zbunjen"
+      },
+      "id": {
+        "value": "Bingung"
+      },
+      "is": {
+        "value": "Ringlaður"
+      },
+      "it": {
+        "value": "Confuso"
+      },
+      "ja": {
+        "value": "混乱している",
+        "hiragana": "こんらんしている",
+        "katakana": "コンランシテイル",
+        "kanji": "混乱している",
+        "romanization": "konran shite iru"
+      },
+      "ko": {
+        "value": "혼란스럽다",
+        "romanization": "hollanseureopda"
+      },
+      "lt": {
+        "value": "Sutrikęs"
+      },
+      "lv": {
+        "value": "Apjucis"
+      },
+      "mn": {
+        "value": "Будилсан",
+        "romanization": "Budilsan"
+      },
+      "ms": {
+        "value": "Keliru"
+      },
+      "nb": {
+        "value": "Forvirret"
+      },
+      "nl": {
+        "value": "Verward"
+      },
+      "pl": {
+        "value": "Zdezorientowany"
+      },
+      "pt-BR": {
+        "value": "Confuso"
+      },
+      "pt-PT": {
+        "value": "Confuso"
+      },
+      "ro": {
+        "value": "Confuz"
+      },
+      "ru": {
+        "value": "Растерянный",
+        "romanization": "Rasteryannyy"
+      },
+      "sk": {
+        "value": "Zmätený"
+      },
+      "sl": {
+        "value": "Zmeden"
+      },
+      "sq": {
+        "value": "I hutuar"
+      },
+      "sv": {
+        "value": "Förvirrad"
+      },
+      "sw": {
+        "value": "Aliyechanganyikiwa"
+      },
+      "th": {
+        "value": "สับสน",
+        "romanization": "sap son"
+      },
+      "tr": {
+        "value": "Şaşkın"
+      },
+      "uk": {
+        "value": "Розгублений",
+        "romanization": "Rozghublenyy"
+      },
+      "ur": {
+        "value": "الجھا ہوا",
+        "romanization": "uljhā huā"
+      },
+      "uz": {
+        "value": "Chalkash"
+      },
+      "vi": {
+        "value": "Bối rối"
+      },
+      "zh": {
+        "value": "困惑",
+        "romanization": "kùnhuò"
+      }
+    },
+    "anxious": {
+      "ar": {
+        "value": "قلق",
+        "romanization": "qaliq"
+      },
+      "az": {
+        "value": "Narahat"
+      },
+      "be": {
+        "value": "Трывожны"
+      },
+      "bg": {
+        "value": "Тревожен",
+        "romanization": "Trevozhen"
+      },
+      "bn": {
+        "value": "উদ্বিগ্ন",
+        "romanization": "udbigno"
+      },
+      "ca": {
+        "value": "Ansiós"
+      },
+      "cs": {
+        "value": "Úzkostný"
+      },
+      "da": {
+        "value": "Ængstelig"
+      },
+      "de": {
+        "value": "Ängstlich"
+      },
+      "el": {
+        "value": "Ανήσυχος",
+        "romanization": "Anisychos"
+      },
+      "en": {
+        "value": "Anxious"
+      },
+      "es": {
+        "value": "Ansioso"
+      },
+      "fa": {
+        "value": "مضطرب",
+        "romanization": "moztareb"
+      },
+      "fi": {
+        "value": "Ahdistunut"
+      },
+      "fil": {
+        "value": "Balisa"
+      },
+      "fr": {
+        "value": "Anxieux"
+      },
+      "ga": {
+        "value": "Imníoch"
+      },
+      "ha": {
+        "value": "Mai tashin hankali"
+      },
+      "he": {
+        "value": "חרד",
+        "romanization": "khared"
+      },
+      "hi": {
+        "value": "चिंतित",
+        "romanization": "chintit"
+      },
+      "hu": {
+        "value": "Aggódó"
+      },
+      "hr": {
+        "value": "Tjeskoban"
+      },
+      "id": {
+        "value": "Cemas"
+      },
+      "is": {
+        "value": "Kvíðinn"
+      },
+      "it": {
+        "value": "Ansioso"
+      },
+      "ja": {
+        "value": "不安な",
+        "hiragana": "ふあんな",
+        "katakana": "フアンナ",
+        "kanji": "不安な",
+        "romanization": "fuan na"
+      },
+      "ko": {
+        "value": "불안하다",
+        "romanization": "buranhada"
+      },
+      "lt": {
+        "value": "Nerimastingas"
+      },
+      "lv": {
+        "value": "Noraizējies"
+      },
+      "mn": {
+        "value": "Сэтгэл түгшсэн",
+        "romanization": "Setgel tügshsen"
+      },
+      "ms": {
+        "value": "Bimbang"
+      },
+      "nb": {
+        "value": "Engstelig"
+      },
+      "nl": {
+        "value": "Angstig"
+      },
+      "pl": {
+        "value": "Niespokojny"
+      },
+      "pt-BR": {
+        "value": "Ansioso"
+      },
+      "pt-PT": {
+        "value": "Ansioso"
+      },
+      "ro": {
+        "value": "Anxios"
+      },
+      "ru": {
+        "value": "Тревожный",
+        "romanization": "Trevozhnyy"
+      },
+      "sk": {
+        "value": "Úzkostný"
+      },
+      "sl": {
+        "value": "Zaskrbljen"
+      },
+      "sq": {
+        "value": "Anksioz"
+      },
+      "sv": {
+        "value": "Ängslig"
+      },
+      "sw": {
+        "value": "Mwenye wasiwasi",
+        "description": "Mwenye kuhangaika na wasiwasi"
+      },
+      "th": {
+        "value": "กระวนกระวาย",
+        "romanization": "krawon krawai"
+      },
+      "tr": {
+        "value": "Kaygılı"
+      },
+      "uk": {
+        "value": "Тривожний",
+        "romanization": "Tryvozhnyy"
+      },
+      "ur": {
+        "value": "پریشان",
+        "romanization": "pareshān"
+      },
+      "uz": {
+        "value": "Tashvishli"
+      },
+      "vi": {
+        "value": "Lo lắng"
+      },
+      "zh": {
+        "value": "焦虑",
+        "romanization": "jiāolǜ"
+      }
+    },
+    "mean": {
+      "ar": {
+        "value": "شرير",
+        "romanization": "sharir"
+      },
+      "az": {
+        "value": "Pis niyyətli"
+      },
+      "be": {
+        "value": "Подлы"
+      },
+      "bg": {
+        "value": "Зъл",
+        "romanization": "Zal"
+      },
+      "bn": {
+        "value": "রূঢ়",
+        "romanization": "ruṛho"
+      },
+      "ca": {
+        "value": "Mesquí"
+      },
+      "cs": {
+        "value": "Zlý"
+      },
+      "da": {
+        "value": "Ondskabsfuld"
+      },
+      "de": {
+        "value": "Gemein"
+      },
+      "el": {
+        "value": "Μοχθηρός",
+        "romanization": "Mochthiros"
+      },
+      "en": {
+        "value": "Mean"
+      },
+      "es": {
+        "value": "Malvado"
+      },
+      "fa": {
+        "value": "بدجنس",
+        "romanization": "badjens"
+      },
+      "fi": {
+        "value": "Ilkeä"
+      },
+      "fil": {
+        "value": "Salbahe"
+      },
+      "fr": {
+        "value": "Méchant"
+      },
+      "ga": {
+        "value": "Suarach"
+      },
+      "ha": {
+        "value": "Mugun mutum"
+      },
+      "he": {
+        "value": "מרושע",
+        "romanization": "merusha"
+      },
+      "hi": {
+        "value": "मतलबी",
+        "romanization": "matlabī"
+      },
+      "hu": {
+        "value": "Gonosz"
+      },
+      "hr": {
+        "value": "Zloban"
+      },
+      "id": {
+        "value": "Jahat"
+      },
+      "is": {
+        "value": "Illgjarn"
+      },
+      "it": {
+        "value": "Crudele"
+      },
+      "ja": {
+        "value": "意地悪な",
+        "hiragana": "いじわるな",
+        "katakana": "イジワルナ",
+        "kanji": "意地悪な",
+        "romanization": "ijiwaru na"
+      },
+      "ko": {
+        "value": "못되다",
+        "romanization": "motdoeda"
+      },
+      "lt": {
+        "value": "Piktas"
+      },
+      "lv": {
+        "value": "Ļauns"
+      },
+      "mn": {
+        "value": "Хэрцгий",
+        "romanization": "Khertsgiy"
+      },
+      "ms": {
+        "value": "Jahat"
+      },
+      "nb": {
+        "value": "Slem"
+      },
+      "nl": {
+        "value": "Gemeen"
+      },
+      "pl": {
+        "value": "Złośliwy"
+      },
+      "pt-BR": {
+        "value": "Maldoso"
+      },
+      "pt-PT": {
+        "value": "Maldoso"
+      },
+      "ro": {
+        "value": "Răutăcios"
+      },
+      "ru": {
+        "value": "Злой",
+        "romanization": "Zloy"
+      },
+      "sk": {
+        "value": "Zlý"
+      },
+      "sl": {
+        "value": "Zloben"
+      },
+      "sq": {
+        "value": "I lig"
+      },
+      "sv": {
+        "value": "Elak"
+      },
+      "sw": {
+        "value": "Mkatili"
+      },
+      "th": {
+        "value": "ใจร้าย",
+        "romanization": "chai rai"
+      },
+      "tr": {
+        "value": "Zalim"
+      },
+      "uk": {
+        "value": "Злий",
+        "romanization": "Zlyy"
+      },
+      "ur": {
+        "value": "کمینہ",
+        "romanization": "kamīna"
+      },
+      "uz": {
+        "value": "Shafqatsiz"
+      },
+      "vi": {
+        "value": "Xấu tính"
+      },
+      "zh": {
+        "value": "刻薄",
+        "romanization": "kèbó"
+      }
+    },
+    "rude": {
+      "ar": {
+        "value": "فظ",
+        "romanization": "fazz"
+      },
+      "az": {
+        "value": "Kobud"
+      },
+      "be": {
+        "value": "Грубы"
+      },
+      "bg": {
+        "value": "Груб",
+        "romanization": "Grub"
+      },
+      "bn": {
+        "value": "অভদ্র",
+        "romanization": "obhodro"
+      },
+      "ca": {
+        "value": "Groller"
+      },
+      "cs": {
+        "value": "Nezdvořilý"
+      },
+      "da": {
+        "value": "Uhøflig"
+      },
+      "de": {
+        "value": "Unhöflich"
+      },
+      "el": {
+        "value": "Αγενής",
+        "romanization": "Agenis"
+      },
+      "en": {
+        "value": "Rude"
+      },
+      "es": {
+        "value": "Grosero"
+      },
+      "fa": {
+        "value": "بی‌ادب",
+        "romanization": "bi-adab"
+      },
+      "fi": {
+        "value": "Epäkohtelias"
+      },
+      "fil": {
+        "value": "Bastos"
+      },
+      "fr": {
+        "value": "Impoli"
+      },
+      "ga": {
+        "value": "Mímhúinte"
+      },
+      "ha": {
+        "value": "Marar kunya"
+      },
+      "he": {
+        "value": "גס רוח",
+        "romanization": "gas ruakh"
+      },
+      "hi": {
+        "value": "अशिष्ट",
+        "romanization": "ashishṭ"
+      },
+      "hu": {
+        "value": "Udvariatlan"
+      },
+      "hr": {
+        "value": "Grub"
+      },
+      "id": {
+        "value": "Kasar"
+      },
+      "is": {
+        "value": "Dónalegur"
+      },
+      "it": {
+        "value": "Maleducato"
+      },
+      "ja": {
+        "value": "無礼な",
+        "hiragana": "ぶれいな",
+        "katakana": "ブレイナ",
+        "kanji": "無礼な",
+        "romanization": "burei na"
+      },
+      "ko": {
+        "value": "무례하다",
+        "romanization": "muryehada"
+      },
+      "lt": {
+        "value": "Nemandagus"
+      },
+      "lv": {
+        "value": "Rupjš"
+      },
+      "mn": {
+        "value": "Бүдүүлэг",
+        "romanization": "Büdüüleg"
+      },
+      "ms": {
+        "value": "Kasar"
+      },
+      "nb": {
+        "value": "Uhøflig"
+      },
+      "nl": {
+        "value": "Onbeleefd"
+      },
+      "pl": {
+        "value": "Niegrzeczny"
+      },
+      "pt-BR": {
+        "value": "Grosseiro"
+      },
+      "pt-PT": {
+        "value": "Mal-educado"
+      },
+      "ro": {
+        "value": "Grosolan"
+      },
+      "ru": {
+        "value": "Грубый",
+        "romanization": "Grubyy"
+      },
+      "sk": {
+        "value": "Hrubý"
+      },
+      "sl": {
+        "value": "Nesramen"
+      },
+      "sq": {
+        "value": "I pasjellshëm"
+      },
+      "sv": {
+        "value": "Oförskämd"
+      },
+      "sw": {
+        "value": "Mjeuri"
+      },
+      "th": {
+        "value": "หยาบคาย",
+        "romanization": "yap khai"
+      },
+      "tr": {
+        "value": "Kaba"
+      },
+      "uk": {
+        "value": "Грубий",
+        "romanization": "Hrubyy"
+      },
+      "ur": {
+        "value": "بدتمیز",
+        "romanization": "badtamīz"
+      },
+      "uz": {
+        "value": "Qo‘pol"
+      },
+      "vi": {
+        "value": "Thô lỗ"
+      },
+      "zh": {
+        "value": "粗鲁",
+        "romanization": "cūlǔ"
+      }
+    },
+    "messy": {
+      "ar": {
+        "value": "فوضوي",
+        "romanization": "fawdawi"
+      },
+      "az": {
+        "value": "Dağınıq"
+      },
+      "be": {
+        "value": "Няўпарадкаваны"
+      },
+      "bg": {
+        "value": "Разхвърлян",
+        "romanization": "Razhvarlyan"
+      },
+      "bn": {
+        "value": "অগোছালো",
+        "romanization": "ogochhalo"
+      },
+      "ca": {
+        "value": "Desendreçat"
+      },
+      "cs": {
+        "value": "Nepořádný"
+      },
+      "da": {
+        "value": "Rodet"
+      },
+      "de": {
+        "value": "Unordentlich"
+      },
+      "el": {
+        "value": "Ακατάστατος",
+        "romanization": "Akatastatos"
+      },
+      "en": {
+        "value": "Messy"
+      },
+      "es": {
+        "value": "Desordenado"
+      },
+      "fa": {
+        "value": "به هم ریخته",
+        "romanization": "be ham rikhteh"
+      },
+      "fi": {
+        "value": "Sotkuinen"
+      },
+      "fil": {
+        "value": "Magulo"
+      },
+      "fr": {
+        "value": "Désordonné"
+      },
+      "ga": {
+        "value": "Trína chéile"
+      },
+      "ha": {
+        "value": "Barkatai"
+      },
+      "he": {
+        "value": "מבולגן",
+        "romanization": "mevulgan"
+      },
+      "hi": {
+        "value": "अव्यवस्थित",
+        "romanization": "avyavasthit"
+      },
+      "hu": {
+        "value": "Rendetlen"
+      },
+      "hr": {
+        "value": "Neuredan"
+      },
+      "id": {
+        "value": "Berantakan"
+      },
+      "is": {
+        "value": "Sóðalegur"
+      },
+      "it": {
+        "value": "Disordinato"
+      },
+      "ja": {
+        "value": "散らかった",
+        "hiragana": "ちらかった",
+        "katakana": "チラカッタ",
+        "kanji": "散らかった",
+        "romanization": "chirakatta"
+      },
+      "ko": {
+        "value": "지저분하다",
+        "romanization": "jijeobunhada"
+      },
+      "lt": {
+        "value": "Netvarkingas"
+      },
+      "lv": {
+        "value": "Nekārtīgs"
+      },
+      "mn": {
+        "value": "Эмх замбараагүй",
+        "romanization": "Emkh zambaraagüy"
+      },
+      "ms": {
+        "value": "Bersepah"
+      },
+      "nb": {
+        "value": "Rotete"
+      },
+      "nl": {
+        "value": "Rommelig"
+      },
+      "pl": {
+        "value": "Nieporządny"
+      },
+      "pt-BR": {
+        "value": "Bagunçado"
+      },
+      "pt-PT": {
+        "value": "Desarrumado"
+      },
+      "ro": {
+        "value": "Dezordonat"
+      },
+      "ru": {
+        "value": "Неряшливый",
+        "romanization": "Neryashlivyy"
+      },
+      "sk": {
+        "value": "Neporiadny"
+      },
+      "sl": {
+        "value": "Neurejen"
+      },
+      "sq": {
+        "value": "I çrregullt"
+      },
+      "sv": {
+        "value": "Rörig"
+      },
+      "sw": {
+        "value": "Mwenye fujo"
+      },
+      "th": {
+        "value": "รกรุงรัง",
+        "romanization": "rok rung rang"
+      },
+      "tr": {
+        "value": "Dağınık"
+      },
+      "uk": {
+        "value": "Неохайний",
+        "romanization": "Neokhaynyy"
+      },
+      "ur": {
+        "value": "بےترتیب",
+        "romanization": "betartīb"
+      },
+      "uz": {
+        "value": "Tartibsiz"
+      },
+      "vi": {
+        "value": "Bừa bộn"
+      },
+      "zh": {
+        "value": "凌乱",
+        "romanization": "língluàn"
+      }
+    }
+  }
+}

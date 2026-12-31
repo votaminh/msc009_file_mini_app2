@@ -1,0 +1,2367 @@
+{
+  "default": {
+    "plus": {
+      "ar": {
+        "value": "زائد",
+        "romanization": "za'id"
+      },
+      "az": {
+        "value": "Üstəgəl"
+      },
+      "be": {
+        "value": "Плюс"
+      },
+      "bg": {
+        "value": "Плюс",
+        "romanization": "Plyus"
+      },
+      "bn": {
+        "value": "প্লাস",
+        "romanization": "plas"
+      },
+      "ca": {
+        "value": "Més"
+      },
+      "cs": {
+        "value": "Plus"
+      },
+      "da": {
+        "value": "Plus"
+      },
+      "de": {
+        "value": "Plus",
+        "article": "das"
+      },
+      "el": {
+        "value": "Συν",
+        "romanization": "Syn"
+      },
+      "en": {
+        "value": "Plus"
+      },
+      "es": {
+        "value": "Más"
+      },
+      "fa": {
+        "value": "بعلاوه",
+        "romanization": "be'alave"
+      },
+      "fi": {
+        "value": "Plus"
+      },
+      "fil": {
+        "value": "Plus"
+      },
+      "fr": {
+        "value": "Plus",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Móide"
+      },
+      "ha": {
+        "value": "Ƙari"
+      },
+      "he": {
+        "value": "פלוס",
+        "romanization": "plus"
+      },
+      "hi": {
+        "value": "धन",
+        "romanization": "dhan"
+      },
+      "hu": {
+        "value": "Plusz"
+      },
+      "hr": {
+        "value": "Plus"
+      },
+      "id": {
+        "value": "Plus"
+      },
+      "is": {
+        "value": "Plús"
+      },
+      "it": {
+        "value": "Più"
+      },
+      "ja": {
+        "value": "プラス",
+        "hiragana": "ぷらす",
+        "katakana": "プラス",
+        "romanization": "purasu"
+      },
+      "ko": {
+        "value": "플러스",
+        "romanization": "peulleoseu"
+      },
+      "lt": {
+        "value": "Pliusas"
+      },
+      "lv": {
+        "value": "Pluss"
+      },
+      "mn": {
+        "value": "Нэмэх",
+        "description": "тэмдэг, “+”",
+        "romanization": "Nemekh"
+      },
+      "ms": {
+        "value": "Tambah"
+      },
+      "nb": {
+        "value": "Pluss"
+      },
+      "nl": {
+        "value": "Plus",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Plus"
+      },
+      "pt-BR": {
+        "value": "Mais"
+      },
+      "pt-PT": {
+        "value": "Mais"
+      },
+      "ro": {
+        "value": "Plus"
+      },
+      "ru": {
+        "value": "Плюс",
+        "romanization": "Plyus"
+      },
+      "sk": {
+        "value": "Plus"
+      },
+      "sl": {
+        "value": "Plus"
+      },
+      "sq": {
+        "value": "Plus"
+      },
+      "sv": {
+        "value": "Plus"
+      },
+      "sw": {
+        "value": "Jumlisha"
+      },
+      "th": {
+        "value": "บวก",
+        "romanization": "buak"
+      },
+      "tr": {
+        "value": "Artı"
+      },
+      "uk": {
+        "value": "Плюс",
+        "romanization": "Plyus"
+      },
+      "ur": {
+        "value": "مثبت",
+        "romanization": "musbat"
+      },
+      "uz": {
+        "value": "Plus"
+      },
+      "vi": {
+        "value": "Cộng"
+      },
+      "zh": {
+        "value": "加",
+        "romanization": "jiā"
+      }
+    },
+    "minus": {
+      "ar": {
+        "value": "ناقص",
+        "romanization": "naqis"
+      },
+      "az": {
+        "value": "Mənfi"
+      },
+      "be": {
+        "value": "Мінус"
+      },
+      "bg": {
+        "value": "Минус",
+        "romanization": "Minus"
+      },
+      "bn": {
+        "value": "মাইনাস",
+        "romanization": "mainas"
+      },
+      "ca": {
+        "value": "Menys"
+      },
+      "cs": {
+        "value": "Minus"
+      },
+      "da": {
+        "value": "Minus"
+      },
+      "de": {
+        "value": "Minus",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μείον",
+        "romanization": "Meion"
+      },
+      "en": {
+        "value": "Minus"
+      },
+      "es": {
+        "value": "Menos"
+      },
+      "fa": {
+        "value": "منها",
+        "romanization": "menha"
+      },
+      "fi": {
+        "value": "Miinus"
+      },
+      "fil": {
+        "value": "Minus"
+      },
+      "fr": {
+        "value": "Moins",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Lúide"
+      },
+      "ha": {
+        "value": "Rage"
+      },
+      "he": {
+        "value": "פחות",
+        "romanization": "pakhot"
+      },
+      "hi": {
+        "value": "ऋण",
+        "romanization": "riṇ"
+      },
+      "hu": {
+        "value": "Mínusz"
+      },
+      "hr": {
+        "value": "Minus"
+      },
+      "id": {
+        "value": "Minus"
+      },
+      "is": {
+        "value": "Mínus"
+      },
+      "it": {
+        "value": "Meno"
+      },
+      "ja": {
+        "value": "マイナス",
+        "hiragana": "まいなす",
+        "katakana": "マイナス",
+        "romanization": "mainasu"
+      },
+      "ko": {
+        "value": "마이너스",
+        "romanization": "maineoseu"
+      },
+      "lt": {
+        "value": "Minusas"
+      },
+      "lv": {
+        "value": "Mīnuss"
+      },
+      "mn": {
+        "value": "Хасах",
+        "description": "тэмдэг, “−”",
+        "romanization": "Khasakh"
+      },
+      "ms": {
+        "value": "Tolak"
+      },
+      "nb": {
+        "value": "Minus"
+      },
+      "nl": {
+        "value": "Min",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Minus"
+      },
+      "pt-BR": {
+        "value": "Menos"
+      },
+      "pt-PT": {
+        "value": "Menos"
+      },
+      "ro": {
+        "value": "Minus"
+      },
+      "ru": {
+        "value": "Минус",
+        "romanization": "Minus"
+      },
+      "sk": {
+        "value": "Mínus"
+      },
+      "sl": {
+        "value": "Minus"
+      },
+      "sq": {
+        "value": "Minus"
+      },
+      "sv": {
+        "value": "Minus"
+      },
+      "sw": {
+        "value": "Toa"
+      },
+      "th": {
+        "value": "ลบ",
+        "romanization": "lop"
+      },
+      "tr": {
+        "value": "Eksi"
+      },
+      "uk": {
+        "value": "Мінус",
+        "romanization": "Minus"
+      },
+      "ur": {
+        "value": "منفی",
+        "romanization": "manfī"
+      },
+      "uz": {
+        "value": "Minus"
+      },
+      "vi": {
+        "value": "Trừ"
+      },
+      "zh": {
+        "value": "减",
+        "romanization": "jiǎn"
+      }
+    },
+    "addition": {
+      "ar": {
+        "value": "جمع",
+        "romanization": "jam'"
+      },
+      "az": {
+        "value": "Toplama"
+      },
+      "be": {
+        "value": "Складанне"
+      },
+      "bg": {
+        "value": "Събиране",
+        "romanization": "Sabirane"
+      },
+      "bn": {
+        "value": "যোগ",
+        "romanization": "jog"
+      },
+      "ca": {
+        "value": "Suma",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Sčítání"
+      },
+      "da": {
+        "value": "Addition",
+        "article": "en"
+      },
+      "de": {
+        "value": "Addition",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πρόσθεση",
+        "article": "η",
+        "romanization": "Prosthesi"
+      },
+      "en": {
+        "value": "Addition"
+      },
+      "es": {
+        "value": "Suma",
+        "article": "la"
+      },
+      "fa": {
+        "value": "جمع",
+        "romanization": "jam'"
+      },
+      "fi": {
+        "value": "Yhteenlasku"
+      },
+      "fil": {
+        "value": "Pagdaragdag"
+      },
+      "fr": {
+        "value": "Addition",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Suimiú"
+      },
+      "ha": {
+        "value": "Haɗawa"
+      },
+      "he": {
+        "value": "חיבור",
+        "romanization": "khibur"
+      },
+      "hi": {
+        "value": "योग",
+        "romanization": "yog"
+      },
+      "hu": {
+        "value": "Összeadás"
+      },
+      "hr": {
+        "value": "Zbrajanje"
+      },
+      "id": {
+        "value": "Penjumlahan"
+      },
+      "is": {
+        "value": "Samlagning"
+      },
+      "it": {
+        "value": "Addizione",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "足し算",
+        "hiragana": "たしざん",
+        "katakana": "タシザン",
+        "kanji": "足し算",
+        "romanization": "tashizan"
+      },
+      "ko": {
+        "value": "덧셈",
+        "romanization": "deotsem"
+      },
+      "lt": {
+        "value": "Sudėtis"
+      },
+      "lv": {
+        "value": "Saskaitīšana"
+      },
+      "mn": {
+        "value": "Нэмэх",
+        "romanization": "Nemekh"
+      },
+      "ms": {
+        "value": "Penambahan"
+      },
+      "nb": {
+        "value": "Addisjon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Optelling",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Dodawanie"
+      },
+      "pt-BR": {
+        "value": "Adição",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Adição",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Adunare"
+      },
+      "ru": {
+        "value": "Сложение",
+        "romanization": "Slozheniye"
+      },
+      "sk": {
+        "value": "Sčítanie"
+      },
+      "sl": {
+        "value": "Seštevanje"
+      },
+      "sq": {
+        "value": "Mbledhje"
+      },
+      "sv": {
+        "value": "Addition",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ujumlishaji"
+      },
+      "th": {
+        "value": "การบวก",
+        "romanization": "kan buak"
+      },
+      "tr": {
+        "value": "Toplama"
+      },
+      "uk": {
+        "value": "Додавання",
+        "romanization": "Dodavannya"
+      },
+      "ur": {
+        "value": "جمع",
+        "romanization": "jama'"
+      },
+      "uz": {
+        "value": "Qo‘shish"
+      },
+      "vi": {
+        "value": "Phép cộng"
+      },
+      "zh": {
+        "value": "加法",
+        "romanization": "jiāfǎ"
+      },
+      "not_applicable_to": [
+        "mn"
+      ]
+    },
+    "subtraction": {
+      "ar": {
+        "value": "طرح",
+        "romanization": "tarh"
+      },
+      "az": {
+        "value": "Çıxma"
+      },
+      "be": {
+        "value": "Адніманне"
+      },
+      "bg": {
+        "value": "Изваждане",
+        "romanization": "Izvazhdane"
+      },
+      "bn": {
+        "value": "বিয়োগ",
+        "romanization": "biyog"
+      },
+      "ca": {
+        "value": "Resta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Odčítání"
+      },
+      "da": {
+        "value": "Subtraktion",
+        "article": "en"
+      },
+      "de": {
+        "value": "Subtraktion",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αφαίρεση",
+        "article": "η",
+        "romanization": "Afairesi"
+      },
+      "en": {
+        "value": "Subtraction"
+      },
+      "es": {
+        "value": "Resta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تفریق",
+        "romanization": "tafrigh"
+      },
+      "fi": {
+        "value": "Vähennyslasku"
+      },
+      "fil": {
+        "value": "Pagbabawas"
+      },
+      "fr": {
+        "value": "Soustraction",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Dealú"
+      },
+      "ha": {
+        "value": "Ragewa"
+      },
+      "he": {
+        "value": "חיסור",
+        "romanization": "khisur"
+      },
+      "hi": {
+        "value": "घटाव",
+        "romanization": "ghaṭāv"
+      },
+      "hu": {
+        "value": "Kivonás"
+      },
+      "hr": {
+        "value": "Oduzimanje"
+      },
+      "id": {
+        "value": "Pengurangan"
+      },
+      "is": {
+        "value": "Frádráttur"
+      },
+      "it": {
+        "value": "Sottrazione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "引き算",
+        "hiragana": "ひきざん",
+        "katakana": "ヒキザン",
+        "kanji": "引き算",
+        "romanization": "hikizan"
+      },
+      "ko": {
+        "value": "뺄셈",
+        "romanization": "ppaelsem"
+      },
+      "lt": {
+        "value": "Atimtis"
+      },
+      "lv": {
+        "value": "Atņemšana"
+      },
+      "mn": {
+        "value": "Хасах",
+        "romanization": "Khasakh"
+      },
+      "ms": {
+        "value": "Penolakan"
+      },
+      "nb": {
+        "value": "Subtraksjon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Aftrekking",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Odejmowanie"
+      },
+      "pt-BR": {
+        "value": "Subtração",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Subtração",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Scădere"
+      },
+      "ru": {
+        "value": "Вычитание",
+        "romanization": "Vychitaniye"
+      },
+      "sk": {
+        "value": "Odčítanie"
+      },
+      "sl": {
+        "value": "Odštevanje"
+      },
+      "sq": {
+        "value": "Zbritje"
+      },
+      "sv": {
+        "value": "Subtraktion",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Utoaji"
+      },
+      "th": {
+        "value": "การลบ",
+        "romanization": "kan lop"
+      },
+      "tr": {
+        "value": "Çıkarma"
+      },
+      "uk": {
+        "value": "Віднімання",
+        "romanization": "Vidnimannya"
+      },
+      "ur": {
+        "value": "تفریق",
+        "romanization": "tafrīq"
+      },
+      "uz": {
+        "value": "Ayirish"
+      },
+      "vi": {
+        "value": "Phép trừ"
+      },
+      "zh": {
+        "value": "减法",
+        "romanization": "jiǎnfǎ"
+      },
+      "not_applicable_to": [
+        "mn"
+      ]
+    },
+    "multiplication": {
+      "with_image": true,
+      "ar": {
+        "value": "ضرب",
+        "romanization": "darb"
+      },
+      "az": {
+        "value": "Vurma"
+      },
+      "be": {
+        "value": "Множанне"
+      },
+      "bg": {
+        "value": "Умножение",
+        "romanization": "Umnozhenie"
+      },
+      "bn": {
+        "value": "গুণ",
+        "romanization": "gun"
+      },
+      "ca": {
+        "value": "Multiplicació",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Násobení"
+      },
+      "da": {
+        "value": "Multiplikation",
+        "article": "en"
+      },
+      "de": {
+        "value": "Multiplikation",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πολλαπλασιασμός",
+        "article": "ο",
+        "romanization": "Pollaplasiasmos"
+      },
+      "en": {
+        "value": "Multiplication"
+      },
+      "es": {
+        "value": "Multiplicación",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ضرب",
+        "romanization": "zarb"
+      },
+      "fi": {
+        "value": "Kertolasku"
+      },
+      "fil": {
+        "value": "Multiplikasyon"
+      },
+      "fr": {
+        "value": "Multiplication",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Iolrú"
+      },
+      "ha": {
+        "value": "Ninkawa"
+      },
+      "he": {
+        "value": "כפל",
+        "romanization": "kefel"
+      },
+      "hi": {
+        "value": "गुणा",
+        "romanization": "guṇā"
+      },
+      "hu": {
+        "value": "Szorzás"
+      },
+      "hr": {
+        "value": "Množenje"
+      },
+      "id": {
+        "value": "Perkalian"
+      },
+      "is": {
+        "value": "Margföldun"
+      },
+      "it": {
+        "value": "Moltiplicazione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "掛け算",
+        "hiragana": "かけざん",
+        "katakana": "カケザン",
+        "kanji": "掛け算",
+        "romanization": "kakezan"
+      },
+      "ko": {
+        "value": "곱셈",
+        "romanization": "gopsem"
+      },
+      "lt": {
+        "value": "Daugyba"
+      },
+      "lv": {
+        "value": "Reizināšana"
+      },
+      "mn": {
+        "value": "Үржүүлэх",
+        "romanization": "Ürjüülekh"
+      },
+      "ms": {
+        "value": "Pendaraban"
+      },
+      "nb": {
+        "value": "Multiplikasjon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vermenigvuldiging",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Mnożenie"
+      },
+      "pt-BR": {
+        "value": "Multiplicação",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Multiplicação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Înmulțire"
+      },
+      "ru": {
+        "value": "Умножение",
+        "romanization": "Umnozheniye"
+      },
+      "sk": {
+        "value": "Násobenie"
+      },
+      "sl": {
+        "value": "Množenje"
+      },
+      "sq": {
+        "value": "Shumëzim"
+      },
+      "sv": {
+        "value": "Multiplikation",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kuzidisha"
+      },
+      "th": {
+        "value": "การคูณ",
+        "romanization": "kan khun"
+      },
+      "tr": {
+        "value": "Çarpma"
+      },
+      "uk": {
+        "value": "Множення",
+        "romanization": "Mnozhennya"
+      },
+      "ur": {
+        "value": "ضرب",
+        "romanization": "zarb"
+      },
+      "uz": {
+        "value": "Ko‘paytirish"
+      },
+      "vi": {
+        "value": "Phép nhân"
+      },
+      "zh": {
+        "value": "乘法",
+        "romanization": "chéngfǎ"
+      }
+    },
+    "division": {
+      "with_image": true,
+      "ar": {
+        "value": "قسمة",
+        "romanization": "qisma"
+      },
+      "az": {
+        "value": "Bölmə"
+      },
+      "be": {
+        "value": "Дзяленне"
+      },
+      "bg": {
+        "value": "Деление",
+        "romanization": "Delenie"
+      },
+      "bn": {
+        "value": "ভাগ",
+        "romanization": "bhag"
+      },
+      "ca": {
+        "value": "Divisió",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Dělení"
+      },
+      "da": {
+        "value": "Division",
+        "article": "en"
+      },
+      "de": {
+        "value": "Division",
+        "article": "die"
+      },
+      "el": {
+        "value": "Διαίρεση",
+        "article": "η",
+        "romanization": "Diairesi"
+      },
+      "en": {
+        "value": "Division"
+      },
+      "es": {
+        "value": "División",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تقسیم",
+        "romanization": "taghsim"
+      },
+      "fi": {
+        "value": "Jakolasku"
+      },
+      "fil": {
+        "value": "Dibisyon"
+      },
+      "fr": {
+        "value": "Division",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Roinnt"
+      },
+      "ha": {
+        "value": "Rarrabawa"
+      },
+      "he": {
+        "value": "חילוק",
+        "romanization": "khiluk"
+      },
+      "hi": {
+        "value": "विभाजन",
+        "romanization": "vibhājan"
+      },
+      "hu": {
+        "value": "Osztás"
+      },
+      "hr": {
+        "value": "Dijeljenje"
+      },
+      "id": {
+        "value": "Pembagian"
+      },
+      "is": {
+        "value": "Deiling"
+      },
+      "it": {
+        "value": "Divisione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "割り算",
+        "hiragana": "わりざん",
+        "katakana": "ワリザン",
+        "kanji": "割り算",
+        "romanization": "warizan"
+      },
+      "ko": {
+        "value": "나눗셈",
+        "romanization": "nanutsem"
+      },
+      "lt": {
+        "value": "Dalyba"
+      },
+      "lv": {
+        "value": "Dalīšana"
+      },
+      "mn": {
+        "value": "Хуваах",
+        "romanization": "Khuvaakh"
+      },
+      "ms": {
+        "value": "Pembahagian"
+      },
+      "nb": {
+        "value": "Divisjon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Deling",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Dzielenie"
+      },
+      "pt-BR": {
+        "value": "Divisão",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Divisão",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Împărțire"
+      },
+      "ru": {
+        "value": "Деление",
+        "romanization": "Deleniye"
+      },
+      "sk": {
+        "value": "Delenie"
+      },
+      "sl": {
+        "value": "Deljenje"
+      },
+      "sq": {
+        "value": "Pjesëtim"
+      },
+      "sv": {
+        "value": "Division",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mgawanyo"
+      },
+      "th": {
+        "value": "การหาร",
+        "romanization": "kan han"
+      },
+      "tr": {
+        "value": "Bölme"
+      },
+      "uk": {
+        "value": "Ділення",
+        "romanization": "Dilennya"
+      },
+      "ur": {
+        "value": "تقسیم",
+        "romanization": "taqsīm"
+      },
+      "uz": {
+        "value": "Bo‘lish"
+      },
+      "vi": {
+        "value": "Chia"
+      },
+      "zh": {
+        "value": "除法",
+        "romanization": "chúfǎ"
+      }
+    },
+    "circle": {
+      "with_image": true,
+      "ar": {
+        "value": "دائرة",
+        "romanization": "da'ira"
+      },
+      "az": {
+        "value": "Dairə"
+      },
+      "be": {
+        "value": "Акружнасць"
+      },
+      "bg": {
+        "value": "Кръг",
+        "romanization": "Krag"
+      },
+      "bn": {
+        "value": "বৃত্ত",
+        "romanization": "britto"
+      },
+      "ca": {
+        "value": "Cercle",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kruh"
+      },
+      "da": {
+        "value": "Cirkel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kreis",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κύκλος",
+        "article": "ο",
+        "romanization": "Kyklos"
+      },
+      "en": {
+        "value": "Circle"
+      },
+      "es": {
+        "value": "Círculo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دایره",
+        "romanization": "dayere"
+      },
+      "fi": {
+        "value": "Ympyrä"
+      },
+      "fil": {
+        "value": "Bilog"
+      },
+      "fr": {
+        "value": "Cercle",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ciorcal"
+      },
+      "ha": {
+        "value": "Da’ira"
+      },
+      "he": {
+        "value": "מעגל",
+        "romanization": "ma'agal"
+      },
+      "hi": {
+        "value": "वृत्त",
+        "romanization": "vritt"
+      },
+      "hu": {
+        "value": "Kör"
+      },
+      "hr": {
+        "value": "Krug"
+      },
+      "id": {
+        "value": "Lingkaran"
+      },
+      "is": {
+        "value": "Hringur"
+      },
+      "it": {
+        "value": "Cerchio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "円",
+        "hiragana": "えん",
+        "katakana": "エン",
+        "kanji": "円",
+        "romanization": "en"
+      },
+      "ko": {
+        "value": "원",
+        "romanization": "won"
+      },
+      "lt": {
+        "value": "Apskritimas"
+      },
+      "lv": {
+        "value": "Aplis"
+      },
+      "mn": {
+        "value": "Тойрог",
+        "romanization": "Toyrog"
+      },
+      "ms": {
+        "value": "Bulatan"
+      },
+      "nb": {
+        "value": "Sirkel",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Cirkel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Okrąg"
+      },
+      "pt-BR": {
+        "value": "Círculo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Círculo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cerc"
+      },
+      "ru": {
+        "value": "Круг",
+        "romanization": "Krug"
+      },
+      "sk": {
+        "value": "Kruh"
+      },
+      "sl": {
+        "value": "Krog"
+      },
+      "sq": {
+        "value": "Rreth"
+      },
+      "sv": {
+        "value": "Cirkel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Duara"
+      },
+      "th": {
+        "value": "วงกลม",
+        "romanization": "wong klom"
+      },
+      "tr": {
+        "value": "Daire"
+      },
+      "uk": {
+        "value": "Коло",
+        "romanization": "Kolo"
+      },
+      "ur": {
+        "value": "دائرہ",
+        "romanization": "dāira"
+      },
+      "uz": {
+        "value": "Doira"
+      },
+      "vi": {
+        "value": "Hình tròn"
+      },
+      "zh": {
+        "value": "圆形",
+        "romanization": "yuánxíng"
+      }
+    },
+    "square": {
+      "with_image": true,
+      "ar": {
+        "value": "مربع",
+        "romanization": "murabba'"
+      },
+      "az": {
+        "value": "Kvadrat"
+      },
+      "be": {
+        "value": "Квадрат"
+      },
+      "bg": {
+        "value": "Квадрат",
+        "romanization": "Kvadrat"
+      },
+      "bn": {
+        "value": "বর্গক্ষেত্র",
+        "romanization": "borgokkhetro"
+      },
+      "ca": {
+        "value": "Quadrat",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Čtverec"
+      },
+      "da": {
+        "value": "Kvadrat",
+        "article": "et"
+      },
+      "de": {
+        "value": "Quadrat",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τετράγωνο",
+        "article": "το",
+        "romanization": "Tetragono"
+      },
+      "en": {
+        "value": "Square"
+      },
+      "es": {
+        "value": "Cuadrado",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مربع",
+        "romanization": "moraba'"
+      },
+      "fi": {
+        "value": "Neliö"
+      },
+      "fil": {
+        "value": "Parisukat"
+      },
+      "fr": {
+        "value": "Carré",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cearnóg"
+      },
+      "ha": {
+        "value": "Murabba’i"
+      },
+      "he": {
+        "value": "ריבוע",
+        "romanization": "ribua"
+      },
+      "hi": {
+        "value": "वर्ग",
+        "romanization": "varg"
+      },
+      "hu": {
+        "value": "Négyzet"
+      },
+      "hr": {
+        "value": "Kvadrat"
+      },
+      "id": {
+        "value": "Persegi"
+      },
+      "is": {
+        "value": "Ferningur"
+      },
+      "it": {
+        "value": "Quadrato",
+        "article": "il"
+      },
+      "ja": {
+        "value": "正方形",
+        "hiragana": "せいほうけい",
+        "katakana": "セイホウケイ",
+        "kanji": "正方形",
+        "romanization": "seihōkei"
+      },
+      "ko": {
+        "value": "정사각형",
+        "romanization": "jeongsagakyeong"
+      },
+      "lt": {
+        "value": "Kvadratas"
+      },
+      "lv": {
+        "value": "Kvadrāts"
+      },
+      "mn": {
+        "value": "Дөрвөлжин",
+        "romanization": "Dörvöljin"
+      },
+      "ms": {
+        "value": "Segi empat sama"
+      },
+      "nb": {
+        "value": "Kvadrat",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Vierkant",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kwadrat"
+      },
+      "pt-BR": {
+        "value": "Quadrado",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Quadrado",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pătrat"
+      },
+      "ru": {
+        "value": "Квадрат",
+        "romanization": "Kvadrat"
+      },
+      "sk": {
+        "value": "Štvorec"
+      },
+      "sl": {
+        "value": "Kvadrat"
+      },
+      "sq": {
+        "value": "Katror"
+      },
+      "sv": {
+        "value": "Kvadrat",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mraba"
+      },
+      "th": {
+        "value": "สี่เหลี่ยมจัตุรัส",
+        "romanization": "si liam chaturat"
+      },
+      "tr": {
+        "value": "Kare"
+      },
+      "uk": {
+        "value": "Квадрат",
+        "romanization": "Kvadrat"
+      },
+      "ur": {
+        "value": "مربع",
+        "romanization": "murabba'"
+      },
+      "uz": {
+        "value": "Kvadrat"
+      },
+      "vi": {
+        "value": "Hình vuông"
+      },
+      "zh": {
+        "value": "正方形",
+        "romanization": "zhèngfāngxíng"
+      }
+    },
+    "triangle": {
+      "with_image": true,
+      "ar": {
+        "value": "مثلث",
+        "romanization": "muthallath"
+      },
+      "az": {
+        "value": "Üçbucaq"
+      },
+      "be": {
+        "value": "Трохвугольнік"
+      },
+      "bg": {
+        "value": "Триъгълник",
+        "romanization": "Triagalnik"
+      },
+      "bn": {
+        "value": "ত্রিভুজ",
+        "romanization": "tribhuj"
+      },
+      "ca": {
+        "value": "Triangle",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Trojúhelník"
+      },
+      "da": {
+        "value": "Trekant",
+        "article": "en"
+      },
+      "de": {
+        "value": "Dreieck",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τρίγωνο",
+        "article": "το",
+        "romanization": "Trigono"
+      },
+      "en": {
+        "value": "Triangle"
+      },
+      "es": {
+        "value": "Triángulo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مثلث",
+        "romanization": "mosallas"
+      },
+      "fi": {
+        "value": "Kolmio"
+      },
+      "fil": {
+        "value": "Tatsulok"
+      },
+      "fr": {
+        "value": "Triangle",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Triantán"
+      },
+      "ha": {
+        "value": "Alwatika"
+      },
+      "he": {
+        "value": "משולש",
+        "romanization": "meshulash"
+      },
+      "hi": {
+        "value": "त्रिभुज",
+        "romanization": "tribhuj"
+      },
+      "hu": {
+        "value": "Háromszög"
+      },
+      "hr": {
+        "value": "Trokut"
+      },
+      "id": {
+        "value": "Segitiga"
+      },
+      "is": {
+        "value": "Þríhyrningur"
+      },
+      "it": {
+        "value": "Triangolo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "三角形",
+        "hiragana": "さんかくけい",
+        "katakana": "サンカクケイ",
+        "kanji": "三角形",
+        "romanization": "sankakukei"
+      },
+      "ko": {
+        "value": "삼각형",
+        "romanization": "samgakyeong"
+      },
+      "lt": {
+        "value": "Trikampis"
+      },
+      "lv": {
+        "value": "Trīsstūris"
+      },
+      "mn": {
+        "value": "Гурвалжин",
+        "romanization": "Gurvaljin"
+      },
+      "ms": {
+        "value": "Segi tiga"
+      },
+      "nb": {
+        "value": "Trekant",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Driehoek",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Trójkąt"
+      },
+      "pt-BR": {
+        "value": "Triângulo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Triângulo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Triunghi"
+      },
+      "ru": {
+        "value": "Треугольник",
+        "romanization": "Treugolnik"
+      },
+      "sk": {
+        "value": "Trojuholník"
+      },
+      "sl": {
+        "value": "Trikotnik"
+      },
+      "sq": {
+        "value": "Trekëndësh"
+      },
+      "sv": {
+        "value": "Triangel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Pembetatu"
+      },
+      "th": {
+        "value": "สามเหลี่ยม",
+        "romanization": "sam liam"
+      },
+      "tr": {
+        "value": "Üçgen"
+      },
+      "uk": {
+        "value": "Трикутник",
+        "romanization": "Trykutnyk"
+      },
+      "ur": {
+        "value": "مثلث",
+        "romanization": "musallas"
+      },
+      "uz": {
+        "value": "Uchburchak"
+      },
+      "vi": {
+        "value": "Hình tam giác"
+      },
+      "zh": {
+        "value": "三角形",
+        "romanization": "sānjiǎoxíng"
+      }
+    },
+    "rectangle": {
+      "with_image": true,
+      "ar": {
+        "value": "مستطيل",
+        "romanization": "mustatil"
+      },
+      "az": {
+        "value": "Düzbucaqlı"
+      },
+      "be": {
+        "value": "Прамавугольнік"
+      },
+      "bg": {
+        "value": "Правоъгълник",
+        "romanization": "Pravoagalnik"
+      },
+      "bn": {
+        "value": "আয়তক্ষেত্র",
+        "romanization": "ayotokkhetro"
+      },
+      "ca": {
+        "value": "Rectangle",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Obdélník"
+      },
+      "da": {
+        "value": "Rektangel",
+        "article": "et"
+      },
+      "de": {
+        "value": "Rechteck",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ορθογώνιο",
+        "article": "το",
+        "romanization": "Orthogonio"
+      },
+      "en": {
+        "value": "Rectangle"
+      },
+      "es": {
+        "value": "Rectángulo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مستطیل",
+        "romanization": "mostatil"
+      },
+      "fi": {
+        "value": "Suorakulmio"
+      },
+      "fil": {
+        "value": "Parihaba"
+      },
+      "fr": {
+        "value": "Rectangle",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Dronuilleog"
+      },
+      "ha": {
+        "value": "Murabba’i mai tsawo"
+      },
+      "he": {
+        "value": "מלבן",
+        "romanization": "malben"
+      },
+      "hi": {
+        "value": "आयत",
+        "romanization": "āyat"
+      },
+      "hu": {
+        "value": "Téglalap"
+      },
+      "hr": {
+        "value": "Pravokutnik"
+      },
+      "id": {
+        "value": "Persegi panjang"
+      },
+      "is": {
+        "value": "Rétthyrningur"
+      },
+      "it": {
+        "value": "Rettangolo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "長方形",
+        "hiragana": "ちょうほうけい",
+        "katakana": "チョウホウケイ",
+        "kanji": "長方形",
+        "romanization": "chōhōkei"
+      },
+      "ko": {
+        "value": "직사각형",
+        "romanization": "jiksagakyeong"
+      },
+      "lt": {
+        "value": "Stačiakampis"
+      },
+      "lv": {
+        "value": "Taisnstūris"
+      },
+      "mn": {
+        "value": "Тэгш өнцөгт",
+        "romanization": "Tegsh öntsögt"
+      },
+      "ms": {
+        "value": "Segi empat tepat"
+      },
+      "nb": {
+        "value": "Rektangel",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Rechthoek",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Prostokąt"
+      },
+      "pt-BR": {
+        "value": "Retângulo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Retângulo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Dreptunghi"
+      },
+      "ru": {
+        "value": "Прямоугольник",
+        "romanization": "Pryamougolnik"
+      },
+      "sk": {
+        "value": "Obdĺžnik"
+      },
+      "sl": {
+        "value": "Pravokotnik"
+      },
+      "sq": {
+        "value": "Drejtkëndësh"
+      },
+      "sv": {
+        "value": "Rektangel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mstatili"
+      },
+      "th": {
+        "value": "สี่เหลี่ยมผืนผ้า",
+        "romanization": "si liam phuen pha"
+      },
+      "tr": {
+        "value": "Dikdörtgen"
+      },
+      "uk": {
+        "value": "Прямокутник",
+        "romanization": "Pryamokutnyk"
+      },
+      "ur": {
+        "value": "مستطیل",
+        "romanization": "mustatīl"
+      },
+      "uz": {
+        "value": "To‘rtburchak"
+      },
+      "vi": {
+        "value": "Hình chữ nhật"
+      },
+      "zh": {
+        "value": "长方形",
+        "romanization": "chángfāngxíng"
+      }
+    },
+    "cube": {
+      "with_image": true,
+      "ar": {
+        "value": "مكعب",
+        "romanization": "muka'ab"
+      },
+      "az": {
+        "value": "Kub"
+      },
+      "be": {
+        "value": "Куб"
+      },
+      "bg": {
+        "value": "Куб",
+        "romanization": "Kub"
+      },
+      "bn": {
+        "value": "ঘনক",
+        "romanization": "ghonok"
+      },
+      "ca": {
+        "value": "Cub",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Krychle"
+      },
+      "da": {
+        "value": "Kubus",
+        "article": "en"
+      },
+      "de": {
+        "value": "Würfel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κύβος",
+        "article": "ο",
+        "romanization": "Kyvos"
+      },
+      "en": {
+        "value": "Cube"
+      },
+      "es": {
+        "value": "Cubo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مکعب",
+        "romanization": "moka'ab"
+      },
+      "fi": {
+        "value": "Kuutio"
+      },
+      "fil": {
+        "value": "Kubo"
+      },
+      "fr": {
+        "value": "Cube",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ciúb"
+      },
+      "ha": {
+        "value": "Kubu"
+      },
+      "he": {
+        "value": "קובייה",
+        "romanization": "kubiya"
+      },
+      "hi": {
+        "value": "घन",
+        "romanization": "ghan"
+      },
+      "hu": {
+        "value": "Kocka"
+      },
+      "hr": {
+        "value": "Kocka"
+      },
+      "id": {
+        "value": "Kubus"
+      },
+      "is": {
+        "value": "Teningur"
+      },
+      "it": {
+        "value": "Cubo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "立方体",
+        "hiragana": "りっぽうたい",
+        "katakana": "リッポウタイ",
+        "kanji": "立方体",
+        "romanization": "rippōtai"
+      },
+      "ko": {
+        "value": "정육면체",
+        "romanization": "jeongnyungmyeonche"
+      },
+      "lt": {
+        "value": "Kubas"
+      },
+      "lv": {
+        "value": "Kubs"
+      },
+      "mn": {
+        "value": "Шоо",
+        "romanization": "Shoo"
+      },
+      "ms": {
+        "value": "Kubus"
+      },
+      "nb": {
+        "value": "Kube",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kubus",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sześcian"
+      },
+      "pt-BR": {
+        "value": "Cubo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cubo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cub"
+      },
+      "ru": {
+        "value": "Куб",
+        "romanization": "Kub"
+      },
+      "sk": {
+        "value": "Kocka"
+      },
+      "sl": {
+        "value": "Kocka"
+      },
+      "sq": {
+        "value": "Kub"
+      },
+      "sv": {
+        "value": "Kub",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mchemraba"
+      },
+      "th": {
+        "value": "ลูกบาศก์",
+        "romanization": "lukbat"
+      },
+      "tr": {
+        "value": "Küp"
+      },
+      "uk": {
+        "value": "Куб",
+        "romanization": "Kub"
+      },
+      "ur": {
+        "value": "مکعب",
+        "romanization": "muka'ab"
+      },
+      "uz": {
+        "value": "Kub"
+      },
+      "vi": {
+        "value": "Khối lập phương"
+      },
+      "zh": {
+        "value": "立方体",
+        "romanization": "lìfāngtǐ"
+      }
+    },
+    "cylinder": {
+      "with_image": true,
+      "ar": {
+        "value": "أسطوانة",
+        "romanization": "ustuwana"
+      },
+      "az": {
+        "value": "Silindr"
+      },
+      "be": {
+        "value": "Цыліндр"
+      },
+      "bg": {
+        "value": "Цилиндър",
+        "romanization": "Tsilindar"
+      },
+      "bn": {
+        "value": "সিলিন্ডার",
+        "romanization": "silinḍar"
+      },
+      "ca": {
+        "value": "Cilindre",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Válec"
+      },
+      "da": {
+        "value": "Cylinder",
+        "article": "en"
+      },
+      "de": {
+        "value": "Zylinder",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κύλινδρος",
+        "article": "ο",
+        "romanization": "Kylindros"
+      },
+      "en": {
+        "value": "Cylinder"
+      },
+      "es": {
+        "value": "Cilindro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "استوانه",
+        "romanization": "ostovane"
+      },
+      "fi": {
+        "value": "Sylinteri"
+      },
+      "fil": {
+        "value": "Silindro"
+      },
+      "fr": {
+        "value": "Cylindre",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Sorcóir"
+      },
+      "ha": {
+        "value": "Silinda"
+      },
+      "he": {
+        "value": "גליל",
+        "romanization": "galil"
+      },
+      "hi": {
+        "value": "सिलेंडर",
+        "romanization": "silenḍar"
+      },
+      "hu": {
+        "value": "Henger"
+      },
+      "hr": {
+        "value": "Valjak"
+      },
+      "id": {
+        "value": "Silinder"
+      },
+      "is": {
+        "value": "Sívalningur"
+      },
+      "it": {
+        "value": "Cilindro",
+        "article": "il"
+      },
+      "ja": {
+        "value": "円柱",
+        "hiragana": "えんちゅう",
+        "katakana": "エンチュウ",
+        "kanji": "円柱",
+        "romanization": "enchū"
+      },
+      "ko": {
+        "value": "원기둥",
+        "romanization": "wongidung"
+      },
+      "lt": {
+        "value": "Cilindras"
+      },
+      "lv": {
+        "value": "Cilindrs"
+      },
+      "mn": {
+        "value": "Цилиндр",
+        "romanization": "Tsilindr"
+      },
+      "ms": {
+        "value": "Silinder"
+      },
+      "nb": {
+        "value": "Sylinder",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Cilinder",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Cylinder"
+      },
+      "pt-BR": {
+        "value": "Cilindro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cilindro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cilindru"
+      },
+      "ru": {
+        "value": "Цилиндр",
+        "romanization": "Tsilindr"
+      },
+      "sk": {
+        "value": "Valec"
+      },
+      "sl": {
+        "value": "Valj"
+      },
+      "sq": {
+        "value": "Cilindër"
+      },
+      "sv": {
+        "value": "Cylinder",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Silinda"
+      },
+      "th": {
+        "value": "ทรงกระบอก",
+        "romanization": "song krabok"
+      },
+      "tr": {
+        "value": "Silindir"
+      },
+      "uk": {
+        "value": "Циліндр",
+        "romanization": "Tsylindr"
+      },
+      "ur": {
+        "value": "سلنڈر",
+        "romanization": "silenḍar"
+      },
+      "uz": {
+        "value": "Silindr"
+      },
+      "vi": {
+        "value": "Hình trụ"
+      },
+      "zh": {
+        "value": "圆柱体",
+        "romanization": "yuánzhùtǐ"
+      }
+    },
+    "cone": {
+      "with_image": true,
+      "ar": {
+        "value": "مخروط",
+        "romanization": "makhrut"
+      },
+      "az": {
+        "value": "Konus"
+      },
+      "be": {
+        "value": "Конус"
+      },
+      "bg": {
+        "value": "Конус",
+        "romanization": "Konus"
+      },
+      "bn": {
+        "value": "শঙ্কু",
+        "romanization": "shongku"
+      },
+      "ca": {
+        "value": "Con",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kužel"
+      },
+      "da": {
+        "value": "Kegle",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kegel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κώνος",
+        "article": "ο",
+        "romanization": "Konos"
+      },
+      "en": {
+        "value": "Cone"
+      },
+      "es": {
+        "value": "Cono",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مخروط",
+        "romanization": "makhrut"
+      },
+      "fi": {
+        "value": "Kartio"
+      },
+      "fil": {
+        "value": "Kono"
+      },
+      "fr": {
+        "value": "Cône",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cón"
+      },
+      "ha": {
+        "value": "Mazugi"
+      },
+      "he": {
+        "value": "חרוט",
+        "romanization": "kharut"
+      },
+      "hi": {
+        "value": "शंकु",
+        "romanization": "shanku"
+      },
+      "hu": {
+        "value": "Kúp"
+      },
+      "hr": {
+        "value": "Stožac"
+      },
+      "id": {
+        "value": "Kerucut"
+      },
+      "is": {
+        "value": "Keila"
+      },
+      "it": {
+        "value": "Cono",
+        "article": "il"
+      },
+      "ja": {
+        "value": "円錐",
+        "hiragana": "えんすい",
+        "katakana": "エンスイ",
+        "kanji": "円錐",
+        "romanization": "ensui"
+      },
+      "ko": {
+        "value": "원뿔",
+        "romanization": "wonppul"
+      },
+      "lt": {
+        "value": "Kūgis"
+      },
+      "lv": {
+        "value": "Konuss"
+      },
+      "mn": {
+        "value": "Конус",
+        "romanization": "Konus"
+      },
+      "ms": {
+        "value": "Kon"
+      },
+      "nb": {
+        "value": "Kjegle",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Kegel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Stożek"
+      },
+      "pt-BR": {
+        "value": "Cone",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cone",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Con"
+      },
+      "ru": {
+        "value": "Конус",
+        "romanization": "Konus"
+      },
+      "sk": {
+        "value": "Kužeľ"
+      },
+      "sl": {
+        "value": "Stožec"
+      },
+      "sq": {
+        "value": "Kon"
+      },
+      "sv": {
+        "value": "Kon",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Koni"
+      },
+      "th": {
+        "value": "กรวย",
+        "romanization": "kruai"
+      },
+      "tr": {
+        "value": "Koni"
+      },
+      "uk": {
+        "value": "Конус",
+        "romanization": "Konus"
+      },
+      "ur": {
+        "value": "مخروط",
+        "romanization": "makhrūt"
+      },
+      "uz": {
+        "value": "Konus"
+      },
+      "vi": {
+        "value": "Hình nón"
+      },
+      "zh": {
+        "value": "圆锥体",
+        "romanization": "yuánzhuītǐ"
+      }
+    }
+  }
+}

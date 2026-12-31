@@ -1,0 +1,3399 @@
+{
+  "default": {
+    "yesterday": {
+      "ar": {
+        "value": "أمس",
+        "romanization": "ams"
+      },
+      "az": {
+        "value": "Dünən"
+      },
+      "be": {
+        "value": "Учора"
+      },
+      "bg": {
+        "value": "Вчера",
+        "romanization": "Vchera"
+      },
+      "bn": {
+        "value": "গতকাল",
+        "romanization": "gotkal"
+      },
+      "ca": {
+        "value": "Ahir"
+      },
+      "cs": {
+        "value": "Včera"
+      },
+      "da": {
+        "value": "I går"
+      },
+      "de": {
+        "value": "Gestern"
+      },
+      "el": {
+        "value": "Χθες",
+        "romanization": "Chthes"
+      },
+      "en": {
+        "value": "Yesterday"
+      },
+      "es": {
+        "value": "Ayer"
+      },
+      "fa": {
+        "value": "دیروز",
+        "romanization": "diruz"
+      },
+      "fi": {
+        "value": "Eilen"
+      },
+      "fil": {
+        "value": "Kahapon"
+      },
+      "fr": {
+        "value": "Hier"
+      },
+      "ga": {
+        "value": "Inné"
+      },
+      "ha": {
+        "value": "Jiya"
+      },
+      "he": {
+        "value": "אתמול",
+        "romanization": "etmol"
+      },
+      "hi": {
+        "value": "बीता कल",
+        "romanization": "bītā kal"
+      },
+      "hu": {
+        "value": "Tegnap"
+      },
+      "hr": {
+        "value": "Jučer"
+      },
+      "id": {
+        "value": "Kemarin"
+      },
+      "is": {
+        "value": "Í gær"
+      },
+      "it": {
+        "value": "Ieri"
+      },
+      "ja": {
+        "value": "昨日",
+        "hiragana": "きのう",
+        "katakana": "キノウ",
+        "kanji": "昨日",
+        "romanization": "kinō"
+      },
+      "ko": {
+        "value": "어제",
+        "romanization": "eoje"
+      },
+      "lt": {
+        "value": "Vakar"
+      },
+      "lv": {
+        "value": "Vakar"
+      },
+      "mn": {
+        "value": "Өчигдөр",
+        "romanization": "Öchigdör"
+      },
+      "ms": {
+        "value": "Semalam"
+      },
+      "nb": {
+        "value": "I går"
+      },
+      "nl": {
+        "value": "Gisteren"
+      },
+      "pl": {
+        "value": "Wczoraj"
+      },
+      "pt-BR": {
+        "value": "Ontem"
+      },
+      "pt-PT": {
+        "value": "Ontem"
+      },
+      "ro": {
+        "value": "Ieri"
+      },
+      "ru": {
+        "value": "Вчера",
+        "romanization": "Vchera"
+      },
+      "sk": {
+        "value": "Včera"
+      },
+      "sl": {
+        "value": "Včeraj"
+      },
+      "sq": {
+        "value": "Dje"
+      },
+      "sv": {
+        "value": "Igår"
+      },
+      "sw": {
+        "value": "Jana"
+      },
+      "th": {
+        "value": "เมื่อวาน",
+        "romanization": "muea wan"
+      },
+      "tr": {
+        "value": "Dün"
+      },
+      "uk": {
+        "value": "Вчора",
+        "romanization": "Vchora"
+      },
+      "ur": {
+        "value": "گزرا ہوا کل",
+        "romanization": "guzrā huā kal"
+      },
+      "uz": {
+        "value": "Kecha"
+      },
+      "vi": {
+        "value": "Hôm qua"
+      },
+      "zh": {
+        "value": "昨天",
+        "romanization": "zuótiān"
+      }
+    },
+    "today": {
+      "ar": {
+        "value": "اليوم",
+        "romanization": "al-yawm"
+      },
+      "az": {
+        "value": "Bu gün"
+      },
+      "be": {
+        "value": "Сёння"
+      },
+      "bg": {
+        "value": "Днес",
+        "romanization": "Dnes"
+      },
+      "bn": {
+        "value": "আজ",
+        "romanization": "aj"
+      },
+      "ca": {
+        "value": "Avui"
+      },
+      "cs": {
+        "value": "Dnes"
+      },
+      "da": {
+        "value": "I dag"
+      },
+      "de": {
+        "value": "Heute"
+      },
+      "el": {
+        "value": "Σήμερα",
+        "romanization": "Simera"
+      },
+      "en": {
+        "value": "Today"
+      },
+      "es": {
+        "value": "Hoy"
+      },
+      "fa": {
+        "value": "امروز",
+        "romanization": "emruz"
+      },
+      "fi": {
+        "value": "Tänään"
+      },
+      "fil": {
+        "value": "Ngayon"
+      },
+      "fr": {
+        "value": "Aujourd’hui"
+      },
+      "ga": {
+        "value": "Inniu"
+      },
+      "ha": {
+        "value": "Yau"
+      },
+      "he": {
+        "value": "היום",
+        "romanization": "hayom"
+      },
+      "hi": {
+        "value": "आज",
+        "romanization": "āj"
+      },
+      "hu": {
+        "value": "Ma"
+      },
+      "hr": {
+        "value": "Danas"
+      },
+      "id": {
+        "value": "Hari ini"
+      },
+      "is": {
+        "value": "Í dag"
+      },
+      "it": {
+        "value": "Oggi"
+      },
+      "ja": {
+        "value": "今日",
+        "hiragana": "きょう",
+        "katakana": "キョウ",
+        "kanji": "今日",
+        "romanization": "kyō"
+      },
+      "ko": {
+        "value": "오늘",
+        "romanization": "oneul"
+      },
+      "lt": {
+        "value": "Šiandien"
+      },
+      "lv": {
+        "value": "Šodien"
+      },
+      "mn": {
+        "value": "Өнөөдөр",
+        "romanization": "Önöödör"
+      },
+      "ms": {
+        "value": "Hari ini"
+      },
+      "nb": {
+        "value": "I dag"
+      },
+      "nl": {
+        "value": "Vandaag"
+      },
+      "pl": {
+        "value": "Dziś"
+      },
+      "pt-BR": {
+        "value": "Hoje"
+      },
+      "pt-PT": {
+        "value": "Hoje"
+      },
+      "ro": {
+        "value": "Astăzi"
+      },
+      "ru": {
+        "value": "Сегодня",
+        "romanization": "Segodnya"
+      },
+      "sk": {
+        "value": "Dnes"
+      },
+      "sl": {
+        "value": "Danes"
+      },
+      "sq": {
+        "value": "Sot"
+      },
+      "sv": {
+        "value": "Idag"
+      },
+      "sw": {
+        "value": "Leo"
+      },
+      "th": {
+        "value": "วันนี้",
+        "romanization": "wan ni"
+      },
+      "tr": {
+        "value": "Bugün"
+      },
+      "uk": {
+        "value": "Сьогодні",
+        "romanization": "Sohodni"
+      },
+      "ur": {
+        "value": "آج",
+        "romanization": "āj"
+      },
+      "uz": {
+        "value": "Bugun"
+      },
+      "vi": {
+        "value": "Hôm nay"
+      },
+      "zh": {
+        "value": "今天",
+        "romanization": "jīntiān"
+      }
+    },
+    "tomorrow": {
+      "ar": {
+        "value": "غدا",
+        "romanization": "ghadan"
+      },
+      "az": {
+        "value": "Sabah"
+      },
+      "be": {
+        "value": "Заўтра"
+      },
+      "bg": {
+        "value": "Утре",
+        "romanization": "Utre"
+      },
+      "bn": {
+        "value": "আগামীকাল",
+        "romanization": "agamikal"
+      },
+      "ca": {
+        "value": "Demà"
+      },
+      "cs": {
+        "value": "Zítra"
+      },
+      "da": {
+        "value": "I morgen"
+      },
+      "de": {
+        "value": "Morgen",
+        "description": "Tag nach heute"
+      },
+      "el": {
+        "value": "Αύριο",
+        "romanization": "Avrio"
+      },
+      "en": {
+        "value": "Tomorrow"
+      },
+      "es": {
+        "value": "Mañana",
+        "description": "día después de hoy"
+      },
+      "fa": {
+        "value": "فردا",
+        "romanization": "farda"
+      },
+      "fi": {
+        "value": "Huomenna"
+      },
+      "fil": {
+        "value": "Bukas"
+      },
+      "fr": {
+        "value": "Demain"
+      },
+      "ga": {
+        "value": "Amárach"
+      },
+      "ha": {
+        "value": "Gobe"
+      },
+      "he": {
+        "value": "מחר",
+        "romanization": "makhar"
+      },
+      "hi": {
+        "value": "आने वाला कल",
+        "romanization": "āne vālā kal"
+      },
+      "hu": {
+        "value": "Holnap"
+      },
+      "hr": {
+        "value": "Sutra"
+      },
+      "id": {
+        "value": "Besok"
+      },
+      "is": {
+        "value": "Á morgun"
+      },
+      "it": {
+        "value": "Domani"
+      },
+      "ja": {
+        "value": "明日",
+        "hiragana": "あした",
+        "katakana": "アシタ",
+        "kanji": "明日",
+        "romanization": "ashita"
+      },
+      "ko": {
+        "value": "내일",
+        "romanization": "naeil"
+      },
+      "lt": {
+        "value": "Rytoj"
+      },
+      "lv": {
+        "value": "Rīt"
+      },
+      "mn": {
+        "value": "Маргааш",
+        "romanization": "Margaash"
+      },
+      "ms": {
+        "value": "Esok"
+      },
+      "nb": {
+        "value": "I morgen"
+      },
+      "nl": {
+        "value": "Morgen"
+      },
+      "pl": {
+        "value": "Jutro"
+      },
+      "pt-BR": {
+        "value": "Amanhã"
+      },
+      "pt-PT": {
+        "value": "Amanhã"
+      },
+      "ro": {
+        "value": "Mâine"
+      },
+      "ru": {
+        "value": "Завтра",
+        "romanization": "Zavtra"
+      },
+      "sk": {
+        "value": "Zajtra"
+      },
+      "sl": {
+        "value": "Jutri"
+      },
+      "sq": {
+        "value": "Nesër"
+      },
+      "sv": {
+        "value": "Imorgon"
+      },
+      "sw": {
+        "value": "Kesho"
+      },
+      "th": {
+        "value": "พรุ่งนี้",
+        "romanization": "phrung ni"
+      },
+      "tr": {
+        "value": "Yarın"
+      },
+      "uk": {
+        "value": "Завтра",
+        "romanization": "Zavtra"
+      },
+      "ur": {
+        "value": "آنے والا کل",
+        "romanization": "āne wālā kal"
+      },
+      "uz": {
+        "value": "Ertaga"
+      },
+      "vi": {
+        "value": "Ngày mai"
+      },
+      "zh": {
+        "value": "明天",
+        "romanization": "míngtiān"
+      }
+    },
+    "morning": {
+      "ar": {
+        "value": "صباح",
+        "romanization": "sabah"
+      },
+      "az": {
+        "value": "Səhər"
+      },
+      "be": {
+        "value": "Раніца"
+      },
+      "bg": {
+        "value": "Сутрин",
+        "romanization": "Sutrin"
+      },
+      "bn": {
+        "value": "সকাল",
+        "romanization": "sokal"
+      },
+      "ca": {
+        "value": "Matí",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Ráno"
+      },
+      "da": {
+        "value": "Morgen",
+        "article": "en"
+      },
+      "de": {
+        "value": "Morgen",
+        "article": "der",
+        "description": "erste Hälfte des Tages"
+      },
+      "el": {
+        "value": "Πρωί",
+        "article": "το",
+        "romanization": "Proi"
+      },
+      "en": {
+        "value": "Morning"
+      },
+      "es": {
+        "value": "Mañana",
+        "article": "la",
+        "description": "primera mitad del día"
+      },
+      "fa": {
+        "value": "صبح",
+        "romanization": "sobh"
+      },
+      "fi": {
+        "value": "Aamu"
+      },
+      "fil": {
+        "value": "Umaga"
+      },
+      "fr": {
+        "value": "Matin",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Maidin"
+      },
+      "ha": {
+        "value": "Safiya"
+      },
+      "he": {
+        "value": "בוקר",
+        "romanization": "boker"
+      },
+      "hi": {
+        "value": "सुबह",
+        "romanization": "subah"
+      },
+      "hu": {
+        "value": "Reggel"
+      },
+      "hr": {
+        "value": "Jutro"
+      },
+      "id": {
+        "value": "Pagi"
+      },
+      "is": {
+        "value": "Morgunn"
+      },
+      "it": {
+        "value": "Mattina",
+        "article": "la"
+      },
+      "ja": {
+        "value": "朝",
+        "hiragana": "あさ",
+        "katakana": "アサ",
+        "kanji": "朝",
+        "romanization": "asa"
+      },
+      "ko": {
+        "value": "아침",
+        "romanization": "achim"
+      },
+      "lt": {
+        "value": "Rytas"
+      },
+      "lv": {
+        "value": "Rīts"
+      },
+      "mn": {
+        "value": "Өглөө",
+        "romanization": "Öglöö"
+      },
+      "ms": {
+        "value": "Pagi"
+      },
+      "nb": {
+        "value": "Morgen",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Ochtend",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Poranek"
+      },
+      "pt-BR": {
+        "value": "Manhã",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Manhã",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Dimineață"
+      },
+      "ru": {
+        "value": "Утро",
+        "romanization": "Utro"
+      },
+      "sk": {
+        "value": "Ráno"
+      },
+      "sl": {
+        "value": "Jutro"
+      },
+      "sq": {
+        "value": "Mëngjes"
+      },
+      "sv": {
+        "value": "Morgon",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Asubuhi"
+      },
+      "th": {
+        "value": "ตอนเช้า",
+        "romanization": "ton chao"
+      },
+      "tr": {
+        "value": "Sabah"
+      },
+      "uk": {
+        "value": "Ранок",
+        "romanization": "Ranok"
+      },
+      "ur": {
+        "value": "صبح",
+        "romanization": "subah"
+      },
+      "uz": {
+        "value": "Ertalab"
+      },
+      "vi": {
+        "value": "Sáng"
+      },
+      "zh": {
+        "value": "早晨",
+        "romanization": "zǎochén"
+      }
+    },
+    "noon": {
+      "ar": {
+        "value": "ظهر",
+        "romanization": "zuhr"
+      },
+      "az": {
+        "value": "Günorta"
+      },
+      "be": {
+        "value": "Поўдзень"
+      },
+      "bg": {
+        "value": "Пладне",
+        "romanization": "Pladne"
+      },
+      "bn": {
+        "value": "দুপুর",
+        "romanization": "dupur"
+      },
+      "ca": {
+        "value": "Migdia",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Poledne"
+      },
+      "da": {
+        "value": "Midt på dagen"
+      },
+      "de": {
+        "value": "Mittag",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μεσημέρι",
+        "article": "το",
+        "romanization": "Mesimeri"
+      },
+      "en": {
+        "value": "Noon"
+      },
+      "es": {
+        "value": "Mediodía",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ظهر",
+        "romanization": "zohr"
+      },
+      "fi": {
+        "value": "Keskipäivä"
+      },
+      "fil": {
+        "value": "Tanghali"
+      },
+      "fr": {
+        "value": "Midi",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Meán lae"
+      },
+      "ha": {
+        "value": "Tsakiyar rana"
+      },
+      "he": {
+        "value": "צהריים",
+        "romanization": "tsohorayim"
+      },
+      "hi": {
+        "value": "मध्याह्न",
+        "romanization": "madhyāhn"
+      },
+      "hu": {
+        "value": "Dél"
+      },
+      "hr": {
+        "value": "Podne"
+      },
+      "id": {
+        "value": "Tengah hari"
+      },
+      "is": {
+        "value": "Hádegi"
+      },
+      "it": {
+        "value": "Mezzogiorno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "正午",
+        "hiragana": "しょうご",
+        "katakana": "ショウゴ",
+        "kanji": "正午",
+        "romanization": "shōgo"
+      },
+      "ko": {
+        "value": "정오",
+        "romanization": "jeongo"
+      },
+      "lt": {
+        "value": "Vidurdienis"
+      },
+      "lv": {
+        "value": "Pusdienlaiks"
+      },
+      "mn": {
+        "value": "Үд дунд",
+        "romanization": "Üd dund"
+      },
+      "ms": {
+        "value": "Tengah hari"
+      },
+      "nb": {
+        "value": "Midt på dagen"
+      },
+      "nl": {
+        "value": "Middaguur",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Południe"
+      },
+      "pt-BR": {
+        "value": "Meio-dia",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Meio-dia",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Amiază"
+      },
+      "ru": {
+        "value": "Полдень",
+        "romanization": "Polden"
+      },
+      "sk": {
+        "value": "Poludnie"
+      },
+      "sl": {
+        "value": "Poldne"
+      },
+      "sq": {
+        "value": "Mesditë"
+      },
+      "sv": {
+        "value": "Mitt på dagen"
+      },
+      "sw": {
+        "value": "Adhuhuri"
+      },
+      "th": {
+        "value": "เที่ยง",
+        "romanization": "thiang"
+      },
+      "tr": {
+        "value": "Öğlen"
+      },
+      "uk": {
+        "value": "Полудень",
+        "romanization": "Poluden"
+      },
+      "ur": {
+        "value": "ظہر",
+        "romanization": "zuhr"
+      },
+      "uz": {
+        "value": "Tush payti"
+      },
+      "vi": {
+        "value": "Trưa"
+      },
+      "zh": {
+        "value": "中午",
+        "romanization": "zhōngwǔ"
+      }
+    },
+    "afternoon": {
+      "ar": {
+        "value": "بعد الظهيرة",
+        "romanization": "ba'd az-zahira"
+      },
+      "az": {
+        "value": "Günortadan sonra"
+      },
+      "be": {
+        "value": "Пасля поўдня"
+      },
+      "bg": {
+        "value": "Следобед",
+        "romanization": "Sledobed"
+      },
+      "bn": {
+        "value": "বিকাল",
+        "romanization": "bikal"
+      },
+      "ca": {
+        "value": "Tarda",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Odpoledne"
+      },
+      "da": {
+        "value": "Eftermiddag",
+        "article": "en"
+      },
+      "de": {
+        "value": "Nachmittag",
+        "article": "der"
+      },
+      "el": {
+        "value": "Απόγευμα",
+        "article": "το",
+        "romanization": "Apogevma"
+      },
+      "en": {
+        "value": "Afternoon"
+      },
+      "es": {
+        "value": "Tarde",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بعد از ظهر",
+        "romanization": "ba'd az zohr"
+      },
+      "fi": {
+        "value": "Iltapäivä"
+      },
+      "fil": {
+        "value": "Hapon"
+      },
+      "fr": {
+        "value": "Après-midi",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Tráthnóna"
+      },
+      "ha": {
+        "value": "Tsakar rana"
+      },
+      "he": {
+        "value": "אחר הצהריים",
+        "romanization": "akhar hatsohorayim"
+      },
+      "hi": {
+        "value": "दोपहर",
+        "romanization": "dopahar"
+      },
+      "hu": {
+        "value": "Délután"
+      },
+      "hr": {
+        "value": "Poslijepodne"
+      },
+      "id": {
+        "value": "Sore"
+      },
+      "is": {
+        "value": "Síðdegi"
+      },
+      "it": {
+        "value": "Pomeriggio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "午後",
+        "hiragana": "ごご",
+        "katakana": "ゴゴ",
+        "kanji": "午後",
+        "romanization": "gogo"
+      },
+      "ko": {
+        "value": "오후",
+        "romanization": "ohu"
+      },
+      "lt": {
+        "value": "Popietė"
+      },
+      "lv": {
+        "value": "Pēcpusdiena"
+      },
+      "mn": {
+        "value": "Үдээс хойш",
+        "romanization": "Üdees khoysh"
+      },
+      "ms": {
+        "value": "Petang"
+      },
+      "nb": {
+        "value": "Ettermiddag",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Middag",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Popołudnie"
+      },
+      "pt-BR": {
+        "value": "Tarde",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Tarde",
+        "article": "a"
+      },
+      "ro": {
+        "value": "După-amiază"
+      },
+      "ru": {
+        "value": "Вторая половина дня",
+        "romanization": "Vtoraya polovina dnya"
+      },
+      "sk": {
+        "value": "Popoludnie"
+      },
+      "sl": {
+        "value": "Popoldne"
+      },
+      "sq": {
+        "value": "Pasdite"
+      },
+      "sv": {
+        "value": "Eftermiddag",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mchana"
+      },
+      "th": {
+        "value": "ตอนบ่าย",
+        "romanization": "ton bai"
+      },
+      "tr": {
+        "value": "Öğleden sonra"
+      },
+      "uk": {
+        "value": "Друга половина дня",
+        "romanization": "Druha polovyna dnya"
+      },
+      "ur": {
+        "value": "دوپہر",
+        "romanization": "dopahar"
+      },
+      "uz": {
+        "value": "Tushdan keyin"
+      },
+      "vi": {
+        "value": "Buổi chiều"
+      },
+      "zh": {
+        "value": "下午",
+        "romanization": "xiàwǔ"
+      }
+    },
+    "night": {
+      "ar": {
+        "value": "ليل",
+        "romanization": "layl"
+      },
+      "az": {
+        "value": "Gecə"
+      },
+      "be": {
+        "value": "Ноч"
+      },
+      "bg": {
+        "value": "Нощ",
+        "romanization": "Nosht"
+      },
+      "bn": {
+        "value": "রাত",
+        "romanization": "rat"
+      },
+      "ca": {
+        "value": "Nit",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Noc"
+      },
+      "da": {
+        "value": "Nat",
+        "article": "en"
+      },
+      "de": {
+        "value": "Nacht",
+        "article": "die"
+      },
+      "el": {
+        "value": "Νύχτα",
+        "article": "η",
+        "romanization": "Nychta"
+      },
+      "en": {
+        "value": "Night"
+      },
+      "es": {
+        "value": "Noche",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شب",
+        "romanization": "shab"
+      },
+      "fi": {
+        "value": "Yö"
+      },
+      "fil": {
+        "value": "Gabi"
+      },
+      "fr": {
+        "value": "Nuit",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Oíche"
+      },
+      "ha": {
+        "value": "Dare"
+      },
+      "he": {
+        "value": "לילה",
+        "romanization": "layla"
+      },
+      "hi": {
+        "value": "रात",
+        "romanization": "rāt"
+      },
+      "hu": {
+        "value": "Éjszaka"
+      },
+      "hr": {
+        "value": "Noć"
+      },
+      "id": {
+        "value": "Malam"
+      },
+      "is": {
+        "value": "Nótt"
+      },
+      "it": {
+        "value": "Notte",
+        "article": "la"
+      },
+      "ja": {
+        "value": "夜",
+        "hiragana": "よる",
+        "katakana": "ヨル",
+        "kanji": "夜",
+        "romanization": "yoru"
+      },
+      "ko": {
+        "value": "밤",
+        "romanization": "bam"
+      },
+      "lt": {
+        "value": "Naktis"
+      },
+      "lv": {
+        "value": "Nakts"
+      },
+      "mn": {
+        "value": "Шөнө",
+        "romanization": "Shönö"
+      },
+      "ms": {
+        "value": "Malam"
+      },
+      "nb": {
+        "value": "Natt",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Nacht",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Noc"
+      },
+      "pt-BR": {
+        "value": "Noite",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Noite",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Noapte"
+      },
+      "ru": {
+        "value": "Ночь",
+        "romanization": "Noch"
+      },
+      "sk": {
+        "value": "Noc"
+      },
+      "sl": {
+        "value": "Noč"
+      },
+      "sq": {
+        "value": "Natë"
+      },
+      "sv": {
+        "value": "Natt",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Usiku"
+      },
+      "th": {
+        "value": "กลางคืน",
+        "romanization": "klang khuen"
+      },
+      "tr": {
+        "value": "Gece"
+      },
+      "uk": {
+        "value": "Ніч",
+        "romanization": "Nich"
+      },
+      "ur": {
+        "value": "رات",
+        "romanization": "rāt"
+      },
+      "uz": {
+        "value": "Tun"
+      },
+      "vi": {
+        "value": "Đêm"
+      },
+      "zh": {
+        "value": "夜晚",
+        "romanization": "yèwǎn"
+      }
+    },
+    "midnight": {
+      "ar": {
+        "value": "منتصف الليل",
+        "romanization": "muntasaf al-layl"
+      },
+      "az": {
+        "value": "Gecə yarısı"
+      },
+      "be": {
+        "value": "Поўнач"
+      },
+      "bg": {
+        "value": "Полунощ",
+        "romanization": "Polunosht"
+      },
+      "bn": {
+        "value": "মধ্যরাত",
+        "romanization": "moddhorat"
+      },
+      "ca": {
+        "value": "Mitjanit",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Půlnoc"
+      },
+      "da": {
+        "value": "Midnat"
+      },
+      "de": {
+        "value": "Mitternacht",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μεσάνυχτα",
+        "article": "τα",
+        "romanization": "Mesanychta"
+      },
+      "en": {
+        "value": "Midnight"
+      },
+      "es": {
+        "value": "Medianoche",
+        "article": "la"
+      },
+      "fa": {
+        "value": "نیمه‌شب",
+        "romanization": "nime shab"
+      },
+      "fi": {
+        "value": "Keskiyö"
+      },
+      "fil": {
+        "value": "Hatinggabi"
+      },
+      "fr": {
+        "value": "Minuit"
+      },
+      "ga": {
+        "value": "Meán oíche"
+      },
+      "ha": {
+        "value": "Tsakar dare"
+      },
+      "he": {
+        "value": "חצות",
+        "romanization": "khatsot"
+      },
+      "hi": {
+        "value": "आधी रात",
+        "romanization": "ādhī rāt"
+      },
+      "hu": {
+        "value": "Éjfél"
+      },
+      "hr": {
+        "value": "Ponoć"
+      },
+      "id": {
+        "value": "Tengah malam"
+      },
+      "is": {
+        "value": "Miðnætti"
+      },
+      "it": {
+        "value": "Mezzanotte",
+        "article": "la"
+      },
+      "ja": {
+        "value": "真夜中",
+        "hiragana": "まよなか",
+        "katakana": "マヨナカ",
+        "kanji": "真夜中",
+        "romanization": "mayonaka"
+      },
+      "ko": {
+        "value": "자정",
+        "romanization": "jajeong"
+      },
+      "lt": {
+        "value": "Vidurnaktis"
+      },
+      "lv": {
+        "value": "Pusnakts"
+      },
+      "mn": {
+        "value": "Шөнө дунд",
+        "romanization": "Shönö dund"
+      },
+      "ms": {
+        "value": "Tengah malam"
+      },
+      "nb": {
+        "value": "Midnatt"
+      },
+      "nl": {
+        "value": "Middernacht",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Północ"
+      },
+      "pt-BR": {
+        "value": "Meia-noite",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Meia-noite",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Miezul nopții"
+      },
+      "ru": {
+        "value": "Полночь",
+        "romanization": "Polnoch"
+      },
+      "sk": {
+        "value": "Polnoc"
+      },
+      "sl": {
+        "value": "Polnoč"
+      },
+      "sq": {
+        "value": "Mesnatë"
+      },
+      "sv": {
+        "value": "Midnatt"
+      },
+      "sw": {
+        "value": "Usiku wa manane"
+      },
+      "th": {
+        "value": "เที่ยงคืน",
+        "romanization": "thiang khuen"
+      },
+      "tr": {
+        "value": "Gece yarısı"
+      },
+      "uk": {
+        "value": "Північ",
+        "romanization": "Pivnich"
+      },
+      "ur": {
+        "value": "آدھی رات",
+        "romanization": "ādhī rāt"
+      },
+      "uz": {
+        "value": "Yarim tun"
+      },
+      "vi": {
+        "value": "Nửa đêm"
+      },
+      "zh": {
+        "value": "午夜",
+        "romanization": "wǔyè"
+      }
+    },
+    "second": {
+      "ar": {
+        "value": "ثانية",
+        "romanization": "thaniya"
+      },
+      "az": {
+        "value": "Saniyə"
+      },
+      "be": {
+        "value": "Секунда"
+      },
+      "bg": {
+        "value": "Секунда",
+        "romanization": "Sekunda"
+      },
+      "bn": {
+        "value": "সেকেন্ড",
+        "romanization": "sekenḍ"
+      },
+      "ca": {
+        "value": "Segon",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sekunda"
+      },
+      "da": {
+        "value": "Sekund",
+        "article": "et"
+      },
+      "de": {
+        "value": "Sekunde",
+        "article": "die"
+      },
+      "el": {
+        "value": "Δευτερόλεπτο",
+        "article": "το",
+        "romanization": "Defterolepto"
+      },
+      "en": {
+        "value": "Second"
+      },
+      "es": {
+        "value": "Segundo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ثانیه",
+        "romanization": "saniyeh"
+      },
+      "fi": {
+        "value": "Sekunti"
+      },
+      "fil": {
+        "value": "Segundo"
+      },
+      "fr": {
+        "value": "Seconde",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Soicind"
+      },
+      "ha": {
+        "value": "Sakan"
+      },
+      "he": {
+        "value": "שנייה",
+        "romanization": "shniya"
+      },
+      "hi": {
+        "value": "सेकंड",
+        "romanization": "sekanḍ"
+      },
+      "hu": {
+        "value": "Másodperc"
+      },
+      "hr": {
+        "value": "Sekunda"
+      },
+      "id": {
+        "value": "Detik"
+      },
+      "is": {
+        "value": "Sekúnda"
+      },
+      "it": {
+        "value": "Secondo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "秒",
+        "hiragana": "びょう",
+        "katakana": "ビョウ",
+        "kanji": "秒",
+        "romanization": "byō"
+      },
+      "ko": {
+        "value": "초",
+        "romanization": "cho"
+      },
+      "lt": {
+        "value": "Sekundė"
+      },
+      "lv": {
+        "value": "Sekunde"
+      },
+      "mn": {
+        "value": "Секунд",
+        "romanization": "Sekund"
+      },
+      "ms": {
+        "value": "Saat"
+      },
+      "nb": {
+        "value": "Sekund",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Seconde",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sekunda"
+      },
+      "pt-BR": {
+        "value": "Segundo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Segundo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Secundă"
+      },
+      "ru": {
+        "value": "Секунда",
+        "romanization": "Sekunda"
+      },
+      "sk": {
+        "value": "Sekunda"
+      },
+      "sl": {
+        "value": "Sekunda"
+      },
+      "sq": {
+        "value": "Sekondë"
+      },
+      "sv": {
+        "value": "Sekund",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sekunde"
+      },
+      "th": {
+        "value": "วินาที",
+        "romanization": "winathi"
+      },
+      "tr": {
+        "value": "Saniye"
+      },
+      "uk": {
+        "value": "Секунда",
+        "romanization": "Sekunda"
+      },
+      "ur": {
+        "value": "سیکنڈ",
+        "romanization": "sekanḍ"
+      },
+      "uz": {
+        "value": "Soniya"
+      },
+      "vi": {
+        "value": "Giây"
+      },
+      "zh": {
+        "value": "秒",
+        "romanization": "miǎo"
+      }
+    },
+    "minute": {
+      "ar": {
+        "value": "دقيقة",
+        "romanization": "daqiqa"
+      },
+      "az": {
+        "value": "Dəqiqə"
+      },
+      "be": {
+        "value": "Хвіліна"
+      },
+      "bg": {
+        "value": "Минута",
+        "romanization": "Minuta"
+      },
+      "bn": {
+        "value": "মিনিট",
+        "romanization": "miniṭ"
+      },
+      "ca": {
+        "value": "Minut",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Minuta"
+      },
+      "da": {
+        "value": "Minut",
+        "article": "et"
+      },
+      "de": {
+        "value": "Minute",
+        "article": "die"
+      },
+      "el": {
+        "value": "Λεπτό",
+        "article": "το",
+        "romanization": "Lepto"
+      },
+      "en": {
+        "value": "Minute"
+      },
+      "es": {
+        "value": "Minuto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دقیقه",
+        "romanization": "daghigheh"
+      },
+      "fi": {
+        "value": "Minuutti"
+      },
+      "fil": {
+        "value": "Minuto"
+      },
+      "fr": {
+        "value": "Minute",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Nóiméad"
+      },
+      "ha": {
+        "value": "Minti"
+      },
+      "he": {
+        "value": "דקה",
+        "romanization": "daka"
+      },
+      "hi": {
+        "value": "मिनट",
+        "romanization": "minaṭ"
+      },
+      "hu": {
+        "value": "Perc"
+      },
+      "hr": {
+        "value": "Minuta"
+      },
+      "id": {
+        "value": "Menit"
+      },
+      "is": {
+        "value": "Mínúta"
+      },
+      "it": {
+        "value": "Minuto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "分",
+        "hiragana": "ふん",
+        "katakana": "フン",
+        "kanji": "分",
+        "romanization": "fun"
+      },
+      "ko": {
+        "value": "분",
+        "romanization": "bun"
+      },
+      "lt": {
+        "value": "Minutė"
+      },
+      "lv": {
+        "value": "Minūte"
+      },
+      "mn": {
+        "value": "Минут",
+        "romanization": "Minut"
+      },
+      "ms": {
+        "value": "Minit"
+      },
+      "nb": {
+        "value": "Minutt",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Minuut",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Minuta"
+      },
+      "pt-BR": {
+        "value": "Minuto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Minuto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Minut"
+      },
+      "ru": {
+        "value": "Минута",
+        "romanization": "Minuta"
+      },
+      "sk": {
+        "value": "Minúta"
+      },
+      "sl": {
+        "value": "Minuta"
+      },
+      "sq": {
+        "value": "Minutë"
+      },
+      "sv": {
+        "value": "Minut",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Dakika"
+      },
+      "th": {
+        "value": "นาที",
+        "romanization": "nathi"
+      },
+      "tr": {
+        "value": "Dakika"
+      },
+      "uk": {
+        "value": "Хвилина",
+        "romanization": "Khvylyna"
+      },
+      "ur": {
+        "value": "منٹ",
+        "romanization": "minaṭ"
+      },
+      "uz": {
+        "value": "Daqiqa"
+      },
+      "vi": {
+        "value": "Phút"
+      },
+      "zh": {
+        "value": "分钟",
+        "romanization": "fēnzhōng"
+      }
+    },
+    "hour": {
+      "ar": {
+        "value": "ساعة",
+        "romanization": "sa'a"
+      },
+      "az": {
+        "value": "Saat"
+      },
+      "be": {
+        "value": "Гадзіна"
+      },
+      "bg": {
+        "value": "Час",
+        "romanization": "Chas"
+      },
+      "bn": {
+        "value": "ঘণ্টা",
+        "romanization": "ghonṭa"
+      },
+      "ca": {
+        "value": "Hora",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Hodina"
+      },
+      "da": {
+        "value": "Time",
+        "article": "en"
+      },
+      "de": {
+        "value": "Stunde",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ώρα",
+        "article": "η",
+        "romanization": "Ora"
+      },
+      "en": {
+        "value": "Hour"
+      },
+      "es": {
+        "value": "Hora",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ساعت",
+        "romanization": "sa'at"
+      },
+      "fi": {
+        "value": "Tunti"
+      },
+      "fil": {
+        "value": "Oras"
+      },
+      "fr": {
+        "value": "Heure",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Uair"
+      },
+      "ha": {
+        "value": "Sa’a"
+      },
+      "he": {
+        "value": "שעה",
+        "romanization": "sha'a"
+      },
+      "hi": {
+        "value": "घंटा",
+        "romanization": "ghanṭā"
+      },
+      "hu": {
+        "value": "Óra"
+      },
+      "hr": {
+        "value": "Sat"
+      },
+      "id": {
+        "value": "Jam"
+      },
+      "is": {
+        "value": "Klukkustund"
+      },
+      "it": {
+        "value": "Ora",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "時間",
+        "hiragana": "じかん",
+        "katakana": "ジカン",
+        "kanji": "時間",
+        "romanization": "jikan"
+      },
+      "ko": {
+        "value": "시간",
+        "romanization": "sigan"
+      },
+      "lt": {
+        "value": "Valanda"
+      },
+      "lv": {
+        "value": "Stunda"
+      },
+      "mn": {
+        "value": "Цаг",
+        "romanization": "Tsag"
+      },
+      "ms": {
+        "value": "Jam"
+      },
+      "nb": {
+        "value": "Time",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Uur",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Godzina"
+      },
+      "pt-BR": {
+        "value": "Hora",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Hora",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Oră"
+      },
+      "ru": {
+        "value": "Час",
+        "romanization": "Chas"
+      },
+      "sk": {
+        "value": "Hodina"
+      },
+      "sl": {
+        "value": "Ura"
+      },
+      "sq": {
+        "value": "Orë"
+      },
+      "sv": {
+        "value": "Timme",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Saa"
+      },
+      "th": {
+        "value": "ชั่วโมง",
+        "romanization": "chua mong"
+      },
+      "tr": {
+        "value": "Saat"
+      },
+      "uk": {
+        "value": "Година",
+        "romanization": "Hodyna"
+      },
+      "ur": {
+        "value": "گھنٹہ",
+        "romanization": "ghanṭā"
+      },
+      "uz": {
+        "value": "Soat"
+      },
+      "vi": {
+        "value": "Giờ"
+      },
+      "zh": {
+        "value": "小时",
+        "romanization": "xiǎoshí"
+      }
+    },
+    "day": {
+      "ar": {
+        "value": "يوم",
+        "romanization": "yawm"
+      },
+      "az": {
+        "value": "Gün"
+      },
+      "be": {
+        "value": "Дзень"
+      },
+      "bg": {
+        "value": "Ден",
+        "romanization": "Den"
+      },
+      "bn": {
+        "value": "দিন",
+        "romanization": "din"
+      },
+      "ca": {
+        "value": "Dia",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Den"
+      },
+      "da": {
+        "value": "Dag",
+        "article": "en"
+      },
+      "de": {
+        "value": "Tag",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ημέρα",
+        "article": "η",
+        "romanization": "Imera"
+      },
+      "en": {
+        "value": "Day"
+      },
+      "es": {
+        "value": "Día",
+        "article": "el"
+      },
+      "fa": {
+        "value": "روز",
+        "romanization": "ruz"
+      },
+      "fi": {
+        "value": "Päivä"
+      },
+      "fil": {
+        "value": "Araw"
+      },
+      "fr": {
+        "value": "Jour",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Lá"
+      },
+      "ha": {
+        "value": "Rana"
+      },
+      "he": {
+        "value": "יום",
+        "romanization": "yom"
+      },
+      "hi": {
+        "value": "दिन",
+        "romanization": "din"
+      },
+      "hu": {
+        "value": "Nap"
+      },
+      "hr": {
+        "value": "Dan"
+      },
+      "id": {
+        "value": "Hari"
+      },
+      "is": {
+        "value": "Dagur"
+      },
+      "it": {
+        "value": "Giorno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "日",
+        "hiragana": "ひ",
+        "katakana": "ヒ",
+        "kanji": "日",
+        "romanization": "hi"
+      },
+      "ko": {
+        "value": "하루",
+        "romanization": "haru"
+      },
+      "lt": {
+        "value": "Diena"
+      },
+      "lv": {
+        "value": "Diena"
+      },
+      "mn": {
+        "value": "Өдөр",
+        "romanization": "Ödör"
+      },
+      "ms": {
+        "value": "Hari"
+      },
+      "nb": {
+        "value": "Dag",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Dag",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Dzień"
+      },
+      "pt-BR": {
+        "value": "Dia",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Dia",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Zi"
+      },
+      "ru": {
+        "value": "День",
+        "romanization": "Den"
+      },
+      "sk": {
+        "value": "Deň"
+      },
+      "sl": {
+        "value": "Dan"
+      },
+      "sq": {
+        "value": "Ditë"
+      },
+      "sv": {
+        "value": "Dag",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Siku"
+      },
+      "th": {
+        "value": "วัน",
+        "romanization": "wan"
+      },
+      "tr": {
+        "value": "Gün"
+      },
+      "uk": {
+        "value": "День",
+        "romanization": "Den"
+      },
+      "ur": {
+        "value": "دن",
+        "romanization": "din"
+      },
+      "uz": {
+        "value": "Kun"
+      },
+      "vi": {
+        "value": "Ngày"
+      },
+      "zh": {
+        "value": "天",
+        "romanization": "tiān"
+      }
+    },
+    "week": {
+      "ar": {
+        "value": "أسبوع",
+        "romanization": "usbu'"
+      },
+      "az": {
+        "value": "Həftə"
+      },
+      "be": {
+        "value": "Тыдзень"
+      },
+      "bg": {
+        "value": "Седмица",
+        "romanization": "Sedmitsa"
+      },
+      "bn": {
+        "value": "সপ্তাহ",
+        "romanization": "soptah"
+      },
+      "ca": {
+        "value": "Setmana",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Týden"
+      },
+      "da": {
+        "value": "Uge",
+        "article": "en"
+      },
+      "de": {
+        "value": "Woche",
+        "article": "die"
+      },
+      "el": {
+        "value": "Εβδομάδα",
+        "article": "η",
+        "romanization": "Evdomada"
+      },
+      "en": {
+        "value": "Week"
+      },
+      "es": {
+        "value": "Semana",
+        "article": "la"
+      },
+      "fa": {
+        "value": "هفته",
+        "romanization": "hafteh"
+      },
+      "fi": {
+        "value": "Viikko"
+      },
+      "fil": {
+        "value": "Linggo"
+      },
+      "fr": {
+        "value": "Semaine",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Seachtain"
+      },
+      "ha": {
+        "value": "Mako"
+      },
+      "he": {
+        "value": "שבוע",
+        "romanization": "shavua"
+      },
+      "hi": {
+        "value": "सप्ताह",
+        "romanization": "saptāh"
+      },
+      "hu": {
+        "value": "Hét"
+      },
+      "hr": {
+        "value": "Tjedan"
+      },
+      "id": {
+        "value": "Pekan"
+      },
+      "is": {
+        "value": "Vika"
+      },
+      "it": {
+        "value": "Settimana",
+        "article": "la"
+      },
+      "ja": {
+        "value": "週",
+        "hiragana": "しゅう",
+        "katakana": "シュウ",
+        "kanji": "週",
+        "romanization": "shū"
+      },
+      "ko": {
+        "value": "주",
+        "romanization": "ju"
+      },
+      "lt": {
+        "value": "Savaitė"
+      },
+      "lv": {
+        "value": "Nedēļa"
+      },
+      "mn": {
+        "value": "Долоо хоног",
+        "romanization": "Doloo khonog"
+      },
+      "ms": {
+        "value": "Minggu"
+      },
+      "nb": {
+        "value": "Uke",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Week",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Tydzień"
+      },
+      "pt-BR": {
+        "value": "Semana",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Semana",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Săptămână"
+      },
+      "ru": {
+        "value": "Неделя",
+        "romanization": "Nedelya"
+      },
+      "sk": {
+        "value": "Týždeň"
+      },
+      "sl": {
+        "value": "Teden"
+      },
+      "sq": {
+        "value": "Javë"
+      },
+      "sv": {
+        "value": "Vecka",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Wiki"
+      },
+      "th": {
+        "value": "สัปดาห์",
+        "romanization": "sapda"
+      },
+      "tr": {
+        "value": "Hafta"
+      },
+      "uk": {
+        "value": "Тиждень",
+        "romanization": "Tyzhden"
+      },
+      "ur": {
+        "value": "ہفتہ",
+        "romanization": "hafta"
+      },
+      "uz": {
+        "value": "Hafta"
+      },
+      "vi": {
+        "value": "Tuần"
+      },
+      "zh": {
+        "value": "星期",
+        "romanization": "xīngqī"
+      }
+    },
+    "month": {
+      "ar": {
+        "value": "شهر",
+        "romanization": "shahr"
+      },
+      "az": {
+        "value": "Ay"
+      },
+      "be": {
+        "value": "Месяц"
+      },
+      "bg": {
+        "value": "Месец",
+        "romanization": "Mesets"
+      },
+      "bn": {
+        "value": "মাস",
+        "romanization": "mas"
+      },
+      "ca": {
+        "value": "Mes",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Měsíc"
+      },
+      "da": {
+        "value": "Måned",
+        "article": "en"
+      },
+      "de": {
+        "value": "Monat",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μήνας",
+        "article": "ο",
+        "romanization": "Minas"
+      },
+      "en": {
+        "value": "Month"
+      },
+      "es": {
+        "value": "Mes",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ماه",
+        "romanization": "mah"
+      },
+      "fi": {
+        "value": "Kuukausi"
+      },
+      "fil": {
+        "value": "Buwan"
+      },
+      "fr": {
+        "value": "Mois",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Mí"
+      },
+      "ha": {
+        "value": "Wata"
+      },
+      "he": {
+        "value": "חודש",
+        "romanization": "khodesh"
+      },
+      "hi": {
+        "value": "महीना",
+        "romanization": "mahīnā"
+      },
+      "hu": {
+        "value": "Hónap"
+      },
+      "hr": {
+        "value": "Mjesec"
+      },
+      "id": {
+        "value": "Bulan"
+      },
+      "is": {
+        "value": "Mánuður"
+      },
+      "it": {
+        "value": "Mese",
+        "article": "il"
+      },
+      "ja": {
+        "value": "月",
+        "hiragana": "つき",
+        "katakana": "ツキ",
+        "kanji": "月",
+        "romanization": "tsuki"
+      },
+      "ko": {
+        "value": "달",
+        "romanization": "dal"
+      },
+      "lt": {
+        "value": "Mėnuo"
+      },
+      "lv": {
+        "value": "Mēnesis"
+      },
+      "mn": {
+        "value": "Сар",
+        "romanization": "Sar"
+      },
+      "ms": {
+        "value": "Bulan"
+      },
+      "nb": {
+        "value": "Måned",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Maand",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Miesiąc"
+      },
+      "pt-BR": {
+        "value": "Mês",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Mês",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Lună"
+      },
+      "ru": {
+        "value": "Месяц",
+        "romanization": "Mesyats"
+      },
+      "sk": {
+        "value": "Mesiac"
+      },
+      "sl": {
+        "value": "Mesec"
+      },
+      "sq": {
+        "value": "Muaj"
+      },
+      "sv": {
+        "value": "Månad",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mwezi"
+      },
+      "th": {
+        "value": "เดือน",
+        "romanization": "duean"
+      },
+      "tr": {
+        "value": "Ay"
+      },
+      "uk": {
+        "value": "Місяць",
+        "romanization": "Misyats"
+      },
+      "ur": {
+        "value": "مہینہ",
+        "romanization": "mahīnā"
+      },
+      "uz": {
+        "value": "Oy"
+      },
+      "vi": {
+        "value": "Tháng"
+      },
+      "zh": {
+        "value": "月",
+        "romanization": "yuè"
+      }
+    },
+    "year": {
+      "ar": {
+        "value": "عام",
+        "romanization": "am"
+      },
+      "az": {
+        "value": "İl"
+      },
+      "be": {
+        "value": "Год"
+      },
+      "bg": {
+        "value": "Година",
+        "romanization": "Godina"
+      },
+      "bn": {
+        "value": "বছর",
+        "romanization": "bochhor"
+      },
+      "ca": {
+        "value": "Any",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Rok"
+      },
+      "da": {
+        "value": "År",
+        "article": "et"
+      },
+      "de": {
+        "value": "Jahr",
+        "article": "das"
+      },
+      "el": {
+        "value": "Χρόνος",
+        "article": "ο",
+        "romanization": "Chronos"
+      },
+      "en": {
+        "value": "Year"
+      },
+      "es": {
+        "value": "Año",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سال",
+        "romanization": "sal"
+      },
+      "fi": {
+        "value": "Vuosi"
+      },
+      "fil": {
+        "value": "Taon"
+      },
+      "fr": {
+        "value": "Année",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Bliain"
+      },
+      "ha": {
+        "value": "Shekara"
+      },
+      "he": {
+        "value": "שנה",
+        "romanization": "shana"
+      },
+      "hi": {
+        "value": "साल",
+        "romanization": "sāl"
+      },
+      "hu": {
+        "value": "Év"
+      },
+      "hr": {
+        "value": "Godina"
+      },
+      "id": {
+        "value": "Tahun"
+      },
+      "is": {
+        "value": "Ár"
+      },
+      "it": {
+        "value": "Anno",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "年",
+        "hiragana": "とし",
+        "katakana": "トシ",
+        "kanji": "年",
+        "romanization": "toshi"
+      },
+      "ko": {
+        "value": "년",
+        "romanization": "nyeon"
+      },
+      "lt": {
+        "value": "Metai"
+      },
+      "lv": {
+        "value": "Gads"
+      },
+      "mn": {
+        "value": "Жил",
+        "romanization": "Jil"
+      },
+      "ms": {
+        "value": "Tahun"
+      },
+      "nb": {
+        "value": "År",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Jaar",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Rok"
+      },
+      "pt-BR": {
+        "value": "Ano",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ano",
+        "article": "o"
+      },
+      "ro": {
+        "value": "An"
+      },
+      "ru": {
+        "value": "Год",
+        "romanization": "God"
+      },
+      "sk": {
+        "value": "Rok"
+      },
+      "sl": {
+        "value": "Leto"
+      },
+      "sq": {
+        "value": "Vit"
+      },
+      "sv": {
+        "value": "År",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mwaka"
+      },
+      "th": {
+        "value": "ปี",
+        "romanization": "pi"
+      },
+      "tr": {
+        "value": "Yıl"
+      },
+      "uk": {
+        "value": "Рік",
+        "romanization": "Rik"
+      },
+      "ur": {
+        "value": "سال",
+        "romanization": "sāl"
+      },
+      "uz": {
+        "value": "Yil"
+      },
+      "vi": {
+        "value": "Năm"
+      },
+      "zh": {
+        "value": "年",
+        "romanization": "nián"
+      }
+    },
+    "decade": {
+      "ar": {
+        "value": "عقد",
+        "romanization": "aqd"
+      },
+      "az": {
+        "value": "Onillik"
+      },
+      "be": {
+        "value": "Дзесяцігоддзе"
+      },
+      "bg": {
+        "value": "Десетилетие",
+        "romanization": "Desetiletie"
+      },
+      "bn": {
+        "value": "দশক",
+        "romanization": "doshok"
+      },
+      "ca": {
+        "value": "Dècada",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Desetiletí"
+      },
+      "da": {
+        "value": "Årti",
+        "article": "et"
+      },
+      "de": {
+        "value": "Jahrzehnt",
+        "article": "das"
+      },
+      "el": {
+        "value": "Δεκαετία",
+        "article": "η",
+        "romanization": "Dekaetia"
+      },
+      "en": {
+        "value": "Decade"
+      },
+      "es": {
+        "value": "Década",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دهه",
+        "romanization": "daheh"
+      },
+      "fi": {
+        "value": "Vuosikymmen"
+      },
+      "fil": {
+        "value": "Dekada"
+      },
+      "fr": {
+        "value": "Décennie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Deich mbliana"
+      },
+      "ha": {
+        "value": "Shekaru goma"
+      },
+      "he": {
+        "value": "עשור",
+        "romanization": "asor"
+      },
+      "hi": {
+        "value": "दशक",
+        "romanization": "dashak"
+      },
+      "hu": {
+        "value": "Évtized"
+      },
+      "hr": {
+        "value": "Desetljeće"
+      },
+      "id": {
+        "value": "Dekade"
+      },
+      "is": {
+        "value": "Áratugur"
+      },
+      "it": {
+        "value": "Decennio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "十年",
+        "hiragana": "じゅうねん",
+        "katakana": "ジュウネン",
+        "kanji": "十年",
+        "romanization": "jūnen"
+      },
+      "ko": {
+        "value": "십 년",
+        "romanization": "sip nyeon"
+      },
+      "lt": {
+        "value": "Dešimtmetis"
+      },
+      "lv": {
+        "value": "Desmitgade"
+      },
+      "mn": {
+        "value": "Арван жил",
+        "romanization": "Arvan jil"
+      },
+      "ms": {
+        "value": "Dekad"
+      },
+      "nb": {
+        "value": "Tiår",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Decennium",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Dekada"
+      },
+      "pt-BR": {
+        "value": "Década",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Década",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Deceniu"
+      },
+      "ru": {
+        "value": "Десятилетие",
+        "romanization": "Desyatiletiye"
+      },
+      "sk": {
+        "value": "Desaťročie"
+      },
+      "sl": {
+        "value": "Desetletje"
+      },
+      "sq": {
+        "value": "Dekadë"
+      },
+      "sv": {
+        "value": "Årtionde",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Muongo"
+      },
+      "th": {
+        "value": "ทศวรรษ",
+        "romanization": "thotsawat"
+      },
+      "tr": {
+        "value": "On yıl"
+      },
+      "uk": {
+        "value": "Десятиліття",
+        "romanization": "Desyatylittya"
+      },
+      "ur": {
+        "value": "دہائی",
+        "romanization": "dahāī"
+      },
+      "uz": {
+        "value": "O‘n yillik"
+      },
+      "vi": {
+        "value": "Thập kỷ"
+      },
+      "zh": {
+        "value": "十年",
+        "romanization": "shínián"
+      }
+    },
+    "century": {
+      "ar": {
+        "value": "قرن",
+        "romanization": "qarn"
+      },
+      "az": {
+        "value": "Əsr"
+      },
+      "be": {
+        "value": "Стагоддзе"
+      },
+      "bg": {
+        "value": "Век",
+        "romanization": "Vek"
+      },
+      "bn": {
+        "value": "শতাব্দী",
+        "romanization": "shotabdi"
+      },
+      "ca": {
+        "value": "Segle",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Století"
+      },
+      "da": {
+        "value": "Århundrede",
+        "article": "et"
+      },
+      "de": {
+        "value": "Jahrhundert",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αιώνας",
+        "article": "ο",
+        "romanization": "Aionas"
+      },
+      "en": {
+        "value": "Century"
+      },
+      "es": {
+        "value": "Siglo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "قرن",
+        "romanization": "gharn"
+      },
+      "fi": {
+        "value": "Vuosisata"
+      },
+      "fil": {
+        "value": "Siglo"
+      },
+      "fr": {
+        "value": "Siècle",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Aois"
+      },
+      "ha": {
+        "value": "Ƙarni"
+      },
+      "he": {
+        "value": "מאה",
+        "romanization": "me'a"
+      },
+      "hi": {
+        "value": "शताब्दी",
+        "romanization": "shatābdī"
+      },
+      "hu": {
+        "value": "Század"
+      },
+      "hr": {
+        "value": "Stoljeće"
+      },
+      "id": {
+        "value": "Abad"
+      },
+      "is": {
+        "value": "Öld"
+      },
+      "it": {
+        "value": "Secolo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "世紀",
+        "hiragana": "せいき",
+        "katakana": "セイキ",
+        "kanji": "世紀",
+        "romanization": "seiki"
+      },
+      "ko": {
+        "value": "세기",
+        "romanization": "segi"
+      },
+      "lt": {
+        "value": "Šimtmetis"
+      },
+      "lv": {
+        "value": "Gadsimts"
+      },
+      "mn": {
+        "value": "Зуун",
+        "romanization": "Zuun"
+      },
+      "ms": {
+        "value": "Abad"
+      },
+      "nb": {
+        "value": "Århundre",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Eeuw",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wiek"
+      },
+      "pt-BR": {
+        "value": "Século",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Século",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Secol"
+      },
+      "ru": {
+        "value": "Столетие",
+        "romanization": "Stoletiye"
+      },
+      "sk": {
+        "value": "Storočie"
+      },
+      "sl": {
+        "value": "Stoletje"
+      },
+      "sq": {
+        "value": "Shekull"
+      },
+      "sv": {
+        "value": "Århundrade",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Karne"
+      },
+      "th": {
+        "value": "ศตวรรษ",
+        "romanization": "satawat"
+      },
+      "tr": {
+        "value": "Yüzyıl"
+      },
+      "uk": {
+        "value": "Століття",
+        "romanization": "Stolittya"
+      },
+      "ur": {
+        "value": "صدی",
+        "romanization": "sadī"
+      },
+      "uz": {
+        "value": "Asr"
+      },
+      "vi": {
+        "value": "Thế kỷ"
+      },
+      "zh": {
+        "value": "世纪",
+        "romanization": "shìjì"
+      }
+    },
+    "earlier": {
+      "ar": {
+        "value": "في وقت سابق",
+        "romanization": "fi waqt sabiq"
+      },
+      "az": {
+        "value": "Daha əvvəl"
+      },
+      "be": {
+        "value": "Раней"
+      },
+      "bg": {
+        "value": "По-рано",
+        "romanization": "Po-rano"
+      },
+      "bn": {
+        "value": "আগে",
+        "romanization": "age"
+      },
+      "ca": {
+        "value": "Abans"
+      },
+      "cs": {
+        "value": "Dříve"
+      },
+      "da": {
+        "value": "Tidligere"
+      },
+      "de": {
+        "value": "Früher"
+      },
+      "el": {
+        "value": "Νωρίτερα",
+        "romanization": "Noritera"
+      },
+      "en": {
+        "value": "Earlier"
+      },
+      "es": {
+        "value": "Más temprano"
+      },
+      "fa": {
+        "value": "زودتر",
+        "romanization": "zudtar"
+      },
+      "fi": {
+        "value": "Aikaisemmin"
+      },
+      "fil": {
+        "value": "Mas maaga"
+      },
+      "fr": {
+        "value": "Plus tôt"
+      },
+      "ga": {
+        "value": "Níos luaithe"
+      },
+      "ha": {
+        "value": "Da wuri"
+      },
+      "he": {
+        "value": "מוקדם יותר",
+        "romanization": "mukdam yoter"
+      },
+      "hi": {
+        "value": "पहले",
+        "romanization": "pahle"
+      },
+      "hu": {
+        "value": "Korábban"
+      },
+      "hr": {
+        "value": "Ranije"
+      },
+      "id": {
+        "value": "Lebih awal"
+      },
+      "is": {
+        "value": "Fyrr"
+      },
+      "it": {
+        "value": "Prima"
+      },
+      "ja": {
+        "value": "先ほど",
+        "hiragana": "さきほど",
+        "katakana": "サキホド",
+        "kanji": "先ほど",
+        "romanization": "sakihodo"
+      },
+      "ko": {
+        "value": "아까",
+        "romanization": "akka"
+      },
+      "lt": {
+        "value": "Anksčiau"
+      },
+      "lv": {
+        "value": "Agrāk"
+      },
+      "mn": {
+        "value": "Өмнө нь",
+        "romanization": "Ömnö ni"
+      },
+      "ms": {
+        "value": "Lebih awal"
+      },
+      "nb": {
+        "value": "Tidligere"
+      },
+      "nl": {
+        "value": "Eerder"
+      },
+      "pl": {
+        "value": "Wcześniej"
+      },
+      "pt-BR": {
+        "value": "Mais cedo"
+      },
+      "pt-PT": {
+        "value": "Mais cedo"
+      },
+      "ro": {
+        "value": "Mai devreme"
+      },
+      "ru": {
+        "value": "Раньше",
+        "romanization": "Ranshe"
+      },
+      "sk": {
+        "value": "Skôr"
+      },
+      "sl": {
+        "value": "Prej"
+      },
+      "sq": {
+        "value": "Më herët"
+      },
+      "sv": {
+        "value": "Tidigare"
+      },
+      "sw": {
+        "value": "Mapema"
+      },
+      "th": {
+        "value": "ก่อนหน้า",
+        "romanization": "kon na"
+      },
+      "tr": {
+        "value": "Daha önce"
+      },
+      "uk": {
+        "value": "Раніше",
+        "romanization": "Ranishe"
+      },
+      "ur": {
+        "value": "پہلے",
+        "romanization": "pahle"
+      },
+      "uz": {
+        "value": "Oldin"
+      },
+      "vi": {
+        "value": "Trước đó"
+      },
+      "zh": {
+        "value": "早些时候",
+        "romanization": "zǎoxiē shíhòu"
+      }
+    },
+    "later": {
+      "ar": {
+        "value": "في وقت لاحق",
+        "romanization": "fi waqt lahiq"
+      },
+      "az": {
+        "value": "Daha sonra"
+      },
+      "be": {
+        "value": "Пазней"
+      },
+      "bg": {
+        "value": "По-късно",
+        "romanization": "Po-kasno"
+      },
+      "bn": {
+        "value": "পরে",
+        "romanization": "pore"
+      },
+      "ca": {
+        "value": "Després"
+      },
+      "cs": {
+        "value": "Později"
+      },
+      "da": {
+        "value": "Senere"
+      },
+      "de": {
+        "value": "Später"
+      },
+      "el": {
+        "value": "Αργότερα",
+        "romanization": "Argotera"
+      },
+      "en": {
+        "value": "Later"
+      },
+      "es": {
+        "value": "Más tarde"
+      },
+      "fa": {
+        "value": "دیرتر",
+        "romanization": "dirtar"
+      },
+      "fi": {
+        "value": "Myöhemmin"
+      },
+      "fil": {
+        "value": "Mamaya"
+      },
+      "fr": {
+        "value": "Plus tard"
+      },
+      "ga": {
+        "value": "Níos déanaí"
+      },
+      "ha": {
+        "value": "Daga baya"
+      },
+      "he": {
+        "value": "מאוחר יותר",
+        "romanization": "me'ukhar yoter"
+      },
+      "hi": {
+        "value": "बाद में",
+        "romanization": "bād men"
+      },
+      "hu": {
+        "value": "Később"
+      },
+      "hr": {
+        "value": "Kasnije"
+      },
+      "id": {
+        "value": "Nanti"
+      },
+      "is": {
+        "value": "Seinna"
+      },
+      "it": {
+        "value": "Più tardi"
+      },
+      "ja": {
+        "value": "あとで",
+        "hiragana": "あとで",
+        "katakana": "アトデ",
+        "kanji": "後で",
+        "romanization": "atode"
+      },
+      "ko": {
+        "value": "나중에",
+        "romanization": "najunge"
+      },
+      "lt": {
+        "value": "Vėliau"
+      },
+      "lv": {
+        "value": "Vēlāk"
+      },
+      "mn": {
+        "value": "Дараа нь",
+        "romanization": "Daraa ni"
+      },
+      "ms": {
+        "value": "Kemudian"
+      },
+      "nb": {
+        "value": "Senere"
+      },
+      "nl": {
+        "value": "Later"
+      },
+      "pl": {
+        "value": "Później"
+      },
+      "pt-BR": {
+        "value": "Mais tarde"
+      },
+      "pt-PT": {
+        "value": "Mais tarde"
+      },
+      "ro": {
+        "value": "Mai târziu"
+      },
+      "ru": {
+        "value": "Позже",
+        "romanization": "Pozzhe"
+      },
+      "sk": {
+        "value": "Neskôr"
+      },
+      "sl": {
+        "value": "Kasneje"
+      },
+      "sq": {
+        "value": "Më vonë"
+      },
+      "sv": {
+        "value": "Senare"
+      },
+      "sw": {
+        "value": "Baadaye"
+      },
+      "th": {
+        "value": "ภายหลัง",
+        "romanization": "phai lang"
+      },
+      "tr": {
+        "value": "Daha sonra"
+      },
+      "uk": {
+        "value": "Пізніше",
+        "romanization": "Piznishe"
+      },
+      "ur": {
+        "value": "بعد میں",
+        "romanization": "bād men"
+      },
+      "uz": {
+        "value": "Keyin"
+      },
+      "vi": {
+        "value": "Sau đó"
+      },
+      "zh": {
+        "value": "后来",
+        "romanization": "hòulái"
+      }
+    }
+  }
+}

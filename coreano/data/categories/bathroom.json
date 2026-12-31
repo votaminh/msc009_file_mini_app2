@@ -1,0 +1,1830 @@
+{
+  "default": {
+    "toilet": {
+      "with_image": true,
+      "ar": {
+        "value": "مرحاض",
+        "romanization": "mirhad"
+      },
+      "az": {
+        "value": "Tualet"
+      },
+      "be": {
+        "value": "Туалет"
+      },
+      "bg": {
+        "value": "Тоалетна",
+        "romanization": "Toaletna"
+      },
+      "bn": {
+        "value": "টয়লেট",
+        "romanization": "ṭoyleṭ"
+      },
+      "ca": {
+        "value": "Vàter",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Záchod"
+      },
+      "da": {
+        "value": "Toilet",
+        "article": "et"
+      },
+      "de": {
+        "value": "Toilette",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τουαλέτα",
+        "article": "η",
+        "romanization": "Toualeta"
+      },
+      "en": {
+        "value": "Toilet"
+      },
+      "es": {
+        "value": "Inodoro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "توالت",
+        "romanization": "tuvalet"
+      },
+      "fi": {
+        "value": "WC-istuin"
+      },
+      "fil": {
+        "value": "Inidoro"
+      },
+      "fr": {
+        "value": "Toilettes",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Leithreas"
+      },
+      "ha": {
+        "value": "Kwanon bayan gida"
+      },
+      "he": {
+        "value": "אסלה",
+        "romanization": "asla"
+      },
+      "hi": {
+        "value": "शौचालय",
+        "romanization": "shauchālay"
+      },
+      "hu": {
+        "value": "WC"
+      },
+      "hr": {
+        "value": "Zahod"
+      },
+      "id": {
+        "value": "Toilet"
+      },
+      "is": {
+        "value": "Klósett"
+      },
+      "it": {
+        "value": "Water",
+        "article": "il"
+      },
+      "ja": {
+        "value": "トイレ",
+        "hiragana": "といれ",
+        "katakana": "トイレ",
+        "romanization": "toire"
+      },
+      "ko": {
+        "value": "변기",
+        "romanization": "byeongi"
+      },
+      "lt": {
+        "value": "Unitazas"
+      },
+      "lv": {
+        "value": "Tualetes pods"
+      },
+      "mn": {
+        "value": "Суултуур",
+        "romanization": "Suultuur"
+      },
+      "ms": {
+        "value": "Tandas"
+      },
+      "nb": {
+        "value": "Toalett",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Toilet",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Toaleta"
+      },
+      "pt-BR": {
+        "value": "Vaso sanitário",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Sanita",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Vas de toaletă"
+      },
+      "ru": {
+        "value": "Унитаз",
+        "romanization": "Unitaz"
+      },
+      "sk": {
+        "value": "Toaleta"
+      },
+      "sl": {
+        "value": "Stranišče"
+      },
+      "sq": {
+        "value": "Tualet"
+      },
+      "sv": {
+        "value": "Toalett",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Choo"
+      },
+      "th": {
+        "value": "ชักโครก",
+        "romanization": "chakkhrok"
+      },
+      "tr": {
+        "value": "Klozet"
+      },
+      "uk": {
+        "value": "Унітаз",
+        "romanization": "Unitaz"
+      },
+      "ur": {
+        "value": "بیت الخلا",
+        "romanization": "bait-ul-khalā"
+      },
+      "uz": {
+        "value": "Hojatxona"
+      },
+      "vi": {
+        "value": "Bồn cầu"
+      },
+      "zh": {
+        "value": "马桶",
+        "romanization": "mǎtǒng"
+      }
+    },
+    "shower": {
+      "with_image": true,
+      "ar": {
+        "value": "دش",
+        "romanization": "dush"
+      },
+      "az": {
+        "value": "Duş"
+      },
+      "be": {
+        "value": "Душ"
+      },
+      "bg": {
+        "value": "Душ",
+        "romanization": "Dush"
+      },
+      "bn": {
+        "value": "শাওয়ার",
+        "romanization": "shaoyar"
+      },
+      "ca": {
+        "value": "Dutxa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Sprcha"
+      },
+      "da": {
+        "value": "Bruser",
+        "article": "en"
+      },
+      "de": {
+        "value": "Dusche",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ντους",
+        "article": "το",
+        "romanization": "Dous"
+      },
+      "en": {
+        "value": "Shower"
+      },
+      "es": {
+        "value": "Ducha",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دوش",
+        "romanization": "dush"
+      },
+      "fi": {
+        "value": "Suihku"
+      },
+      "fil": {
+        "value": "Shower"
+      },
+      "fr": {
+        "value": "Douche",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cithfholcadán"
+      },
+      "ha": {
+        "value": "Shawa"
+      },
+      "he": {
+        "value": "מקלחת",
+        "romanization": "miklakhat"
+      },
+      "hi": {
+        "value": "शावर",
+        "romanization": "shāvar"
+      },
+      "hu": {
+        "value": "Zuhany"
+      },
+      "hr": {
+        "value": "Tuš"
+      },
+      "id": {
+        "value": "Shower"
+      },
+      "is": {
+        "value": "Sturta"
+      },
+      "it": {
+        "value": "Doccia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "シャワー",
+        "hiragana": "しゃわー",
+        "katakana": "シャワー",
+        "romanization": "shawā"
+      },
+      "ko": {
+        "value": "샤워기",
+        "romanization": "syawogi"
+      },
+      "lt": {
+        "value": "Dušas"
+      },
+      "lv": {
+        "value": "Duša"
+      },
+      "mn": {
+        "value": "Шүршүүр",
+        "romanization": "Shürshüür"
+      },
+      "ms": {
+        "value": "Pancuran mandi"
+      },
+      "nb": {
+        "value": "Dusj",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Douche",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Prysznic"
+      },
+      "pt-BR": {
+        "value": "Chuveiro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Duche",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Duș"
+      },
+      "ru": {
+        "value": "Душ",
+        "romanization": "Dush"
+      },
+      "sk": {
+        "value": "Sprcha"
+      },
+      "sl": {
+        "value": "Tuš"
+      },
+      "sq": {
+        "value": "Dush"
+      },
+      "sv": {
+        "value": "Dusch",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Shawa"
+      },
+      "th": {
+        "value": "ฝักบัว",
+        "romanization": "fak bua"
+      },
+      "tr": {
+        "value": "Duş"
+      },
+      "uk": {
+        "value": "Душ",
+        "romanization": "Dush"
+      },
+      "ur": {
+        "value": "شاور",
+        "romanization": "shāvar"
+      },
+      "uz": {
+        "value": "Dush"
+      },
+      "vi": {
+        "value": "Vòi sen"
+      },
+      "zh": {
+        "value": "淋浴",
+        "romanization": "línyù"
+      }
+    },
+    "mirror": {
+      "with_image": true,
+      "ar": {
+        "value": "مرآة",
+        "romanization": "mir'a"
+      },
+      "az": {
+        "value": "Güzgü"
+      },
+      "be": {
+        "value": "Люстэрка"
+      },
+      "bg": {
+        "value": "Огледало",
+        "romanization": "Ogledalo"
+      },
+      "bn": {
+        "value": "আয়না",
+        "romanization": "ayna"
+      },
+      "ca": {
+        "value": "Mirall",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Zrcadlo"
+      },
+      "da": {
+        "value": "Spejl",
+        "article": "et"
+      },
+      "de": {
+        "value": "Spiegel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Καθρέφτης",
+        "article": "ο",
+        "romanization": "Kathreftis"
+      },
+      "en": {
+        "value": "Mirror"
+      },
+      "es": {
+        "value": "Espejo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آینه",
+        "romanization": "ayneh"
+      },
+      "fi": {
+        "value": "Peili"
+      },
+      "fil": {
+        "value": "Salamin"
+      },
+      "fr": {
+        "value": "Miroir",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Scáthán"
+      },
+      "ha": {
+        "value": "Madubi"
+      },
+      "he": {
+        "value": "מראה",
+        "romanization": "mar'a"
+      },
+      "hi": {
+        "value": "दर्पण",
+        "romanization": "darpaṇ"
+      },
+      "hu": {
+        "value": "Tükör"
+      },
+      "hr": {
+        "value": "Ogledalo"
+      },
+      "id": {
+        "value": "Cermin"
+      },
+      "is": {
+        "value": "Spegill"
+      },
+      "it": {
+        "value": "Specchio",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "鏡",
+        "hiragana": "かがみ",
+        "katakana": "カガミ",
+        "kanji": "鏡",
+        "romanization": "kagami"
+      },
+      "ko": {
+        "value": "거울",
+        "romanization": "geoul"
+      },
+      "lt": {
+        "value": "Veidrodis"
+      },
+      "lv": {
+        "value": "Spogulis"
+      },
+      "mn": {
+        "value": "Толь",
+        "romanization": "Toli"
+      },
+      "ms": {
+        "value": "Cermin"
+      },
+      "nb": {
+        "value": "Speil",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Spiegel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lustro"
+      },
+      "pt-BR": {
+        "value": "Espelho",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Espelho",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Oglindă"
+      },
+      "ru": {
+        "value": "Зеркало",
+        "romanization": "Zerkalo"
+      },
+      "sk": {
+        "value": "Zrkadlo"
+      },
+      "sl": {
+        "value": "Ogledalo"
+      },
+      "sq": {
+        "value": "Pasqyrë"
+      },
+      "sv": {
+        "value": "Spegel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kioo"
+      },
+      "th": {
+        "value": "กระจก",
+        "romanization": "krachok"
+      },
+      "tr": {
+        "value": "Ayna"
+      },
+      "uk": {
+        "value": "Дзеркало",
+        "romanization": "Dzerkalo"
+      },
+      "ur": {
+        "value": "آئینہ",
+        "romanization": "āīna"
+      },
+      "uz": {
+        "value": "Oyna"
+      },
+      "vi": {
+        "value": "Gương"
+      },
+      "zh": {
+        "value": "镜子",
+        "romanization": "jìngzi"
+      }
+    },
+    "towel": {
+      "with_image": true,
+      "ar": {
+        "value": "منشفة",
+        "romanization": "manshafa"
+      },
+      "az": {
+        "value": "Dəsmal"
+      },
+      "be": {
+        "value": "Ручнік"
+      },
+      "bg": {
+        "value": "Хавлия",
+        "romanization": "Havliya"
+      },
+      "bn": {
+        "value": "তোয়ালে",
+        "romanization": "toyale"
+      },
+      "ca": {
+        "value": "Tovallola",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Osuška"
+      },
+      "da": {
+        "value": "Håndklæde",
+        "article": "et"
+      },
+      "de": {
+        "value": "Badetuch",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πετσέτα",
+        "article": "η",
+        "romanization": "Petseta"
+      },
+      "en": {
+        "value": "Towel"
+      },
+      "es": {
+        "value": "Toalla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "حوله",
+        "romanization": "holeh"
+      },
+      "fi": {
+        "value": "Pyyhe"
+      },
+      "fil": {
+        "value": "Tuwalya"
+      },
+      "fr": {
+        "value": "Serviette",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Tuáille"
+      },
+      "ha": {
+        "value": "Tawul"
+      },
+      "he": {
+        "value": "מגבת",
+        "romanization": "magevet"
+      },
+      "hi": {
+        "value": "तौलिया",
+        "romanization": "tauliyā"
+      },
+      "hu": {
+        "value": "Törölköző"
+      },
+      "hr": {
+        "value": "Ručnik"
+      },
+      "id": {
+        "value": "Handuk"
+      },
+      "is": {
+        "value": "Handklæði",
+        "description": "stórt, fyrir líkamann"
+      },
+      "it": {
+        "value": "Asciugamano da bagno",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "バスタオル",
+        "hiragana": "ばすたおる",
+        "katakana": "バスタオル",
+        "romanization": "basutaoru"
+      },
+      "ko": {
+        "value": "목욕 수건",
+        "romanization": "mogyok sugeon"
+      },
+      "lt": {
+        "value": "Rankšluostis"
+      },
+      "lv": {
+        "value": "Dvielis"
+      },
+      "mn": {
+        "value": "Алчуур",
+        "romanization": "Alchuur"
+      },
+      "ms": {
+        "value": "Tuala"
+      },
+      "nb": {
+        "value": "Badehåndkle",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Badhanddoek",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ręcznik"
+      },
+      "pt-BR": {
+        "value": "Toalha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Toalha",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Prosop"
+      },
+      "ru": {
+        "value": "Полотенце",
+        "romanization": "Polotentse"
+      },
+      "sk": {
+        "value": "Uterák"
+      },
+      "sl": {
+        "value": "Brisača"
+      },
+      "sq": {
+        "value": "Peshqir"
+      },
+      "sv": {
+        "value": "Badhandduk",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Taulo"
+      },
+      "th": {
+        "value": "ผ้าขนหนู",
+        "romanization": "pha khon nu"
+      },
+      "tr": {
+        "value": "Havlu"
+      },
+      "uk": {
+        "value": "Рушник",
+        "romanization": "Rushnyk"
+      },
+      "ur": {
+        "value": "تولیہ",
+        "romanization": "tauliyā"
+      },
+      "uz": {
+        "value": "Sochiq"
+      },
+      "vi": {
+        "value": "Khăn"
+      },
+      "zh": {
+        "value": "毛巾",
+        "romanization": "máojīn"
+      }
+    },
+    "bathtub": {
+      "with_image": true,
+      "ar": {
+        "value": "حوض الاستحمام",
+        "romanization": "hawd al-istihmam"
+      },
+      "az": {
+        "value": "Vanna"
+      },
+      "be": {
+        "value": "Ванна"
+      },
+      "bg": {
+        "value": "Вана",
+        "romanization": "Vana"
+      },
+      "bn": {
+        "value": "বাথটাব",
+        "romanization": "bathṭab"
+      },
+      "ca": {
+        "value": "Banyera",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Vana"
+      },
+      "da": {
+        "value": "Badekar",
+        "article": "et"
+      },
+      "de": {
+        "value": "Badewanne",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μπανιέρα",
+        "article": "η",
+        "romanization": "Baniera"
+      },
+      "en": {
+        "value": "Bathtub"
+      },
+      "es": {
+        "value": "Bañera",
+        "article": "la"
+      },
+      "fa": {
+        "value": "وان",
+        "romanization": "van"
+      },
+      "fi": {
+        "value": "Kylpyamme"
+      },
+      "fil": {
+        "value": "Banyera"
+      },
+      "fr": {
+        "value": "Baignoire",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Folcadán"
+      },
+      "ha": {
+        "value": "Baho"
+      },
+      "he": {
+        "value": "אמבטיה",
+        "romanization": "ambatya"
+      },
+      "hi": {
+        "value": "बाथटब",
+        "romanization": "bāthṭab"
+      },
+      "hu": {
+        "value": "Fürdőkád"
+      },
+      "hr": {
+        "value": "Kada"
+      },
+      "id": {
+        "value": "Bathtub"
+      },
+      "is": {
+        "value": "Baðkar"
+      },
+      "it": {
+        "value": "Vasca da bagno",
+        "article": "la"
+      },
+      "ja": {
+        "value": "バスタブ",
+        "hiragana": "ばすたぶ",
+        "katakana": "バスタブ",
+        "romanization": "basutabu"
+      },
+      "ko": {
+        "value": "욕조",
+        "romanization": "yokjo"
+      },
+      "lt": {
+        "value": "Vonia"
+      },
+      "lv": {
+        "value": "Vanna"
+      },
+      "mn": {
+        "value": "Ванн",
+        "romanization": "Vann"
+      },
+      "ms": {
+        "value": "Tab mandi"
+      },
+      "nb": {
+        "value": "Badekar",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Badkuip",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wanna"
+      },
+      "pt-BR": {
+        "value": "Banheira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Banheira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cadă"
+      },
+      "ru": {
+        "value": "Ванна",
+        "romanization": "Vanna"
+      },
+      "sk": {
+        "value": "Vaňa"
+      },
+      "sl": {
+        "value": "Kopalna kad"
+      },
+      "sq": {
+        "value": "Vaskë"
+      },
+      "sv": {
+        "value": "Badkar",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Bafu"
+      },
+      "th": {
+        "value": "อ่างอาบน้ำ",
+        "romanization": "ang ap nam"
+      },
+      "tr": {
+        "value": "Küvet"
+      },
+      "uk": {
+        "value": "Ванна",
+        "romanization": "Vanna"
+      },
+      "ur": {
+        "value": "باتھ ٹب",
+        "romanization": "bāth ṭab"
+      },
+      "uz": {
+        "value": "Vanna"
+      },
+      "vi": {
+        "value": "Bồn tắm"
+      },
+      "zh": {
+        "value": "浴缸",
+        "romanization": "yùgāng"
+      }
+    },
+    "hand_towel": {
+      "with_image": true,
+      "ar": {
+        "value": "منشفة يد",
+        "romanization": "manshafat yad"
+      },
+      "az": {
+        "value": "Əl dəsmalı"
+      },
+      "be": {
+        "value": "Ручнік для рук"
+      },
+      "bg": {
+        "value": "Кърпа за ръце",
+        "romanization": "Karpa za ratse"
+      },
+      "bn": {
+        "value": "হাতের তোয়ালে",
+        "romanization": "hater toyale"
+      },
+      "ca": {
+        "value": "Tovallola de mans",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Ručník"
+      },
+      "da": {
+        "value": "Gæstehåndklæde",
+        "article": "et"
+      },
+      "de": {
+        "value": "Handtuch",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πετσέτα χεριών",
+        "article": "η",
+        "romanization": "Petseta cherion"
+      },
+      "en": {
+        "value": "Hand towel"
+      },
+      "es": {
+        "value": "Toalla de mano",
+        "article": "la"
+      },
+      "fa": {
+        "value": "حوله دستی",
+        "romanization": "holeh dasti"
+      },
+      "fi": {
+        "value": "Käsipyyhe"
+      },
+      "fil": {
+        "value": "Tuwalyang pangkamay"
+      },
+      "fr": {
+        "value": "Essuie-mains",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Tuáille láimhe"
+      },
+      "ha": {
+        "value": "Tawul ɗin hannu"
+      },
+      "he": {
+        "value": "מגבת ידיים",
+        "romanization": "magevet yadayim"
+      },
+      "hi": {
+        "value": "हाथ का तौलिया",
+        "romanization": "hāth kā tauliyā"
+      },
+      "hu": {
+        "value": "Kéztörlő"
+      },
+      "hr": {
+        "value": "Ručnik za ruke"
+      },
+      "id": {
+        "value": "Handuk tangan"
+      },
+      "is": {
+        "value": "Handklæði",
+        "description": "lítið, fyrir hendur"
+      },
+      "it": {
+        "value": "Asciugamano",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ハンドタオル",
+        "hiragana": "はんどたおる",
+        "katakana": "ハンドタオル",
+        "romanization": "handotaoru"
+      },
+      "ko": {
+        "value": "핸드타월",
+        "romanization": "haendeutawol"
+      },
+      "lt": {
+        "value": "Rankšluostis rankoms"
+      },
+      "lv": {
+        "value": "Roku dvielis"
+      },
+      "mn": {
+        "value": "Гарын алчуур",
+        "romanization": "Garyn alchuur"
+      },
+      "ms": {
+        "value": "Tuala tangan"
+      },
+      "nb": {
+        "value": "Håndkle",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Handdoek",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ręcznik do rąk"
+      },
+      "pt-BR": {
+        "value": "Toalha de mão",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Toalha de mãos",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Prosop de mâini"
+      },
+      "ru": {
+        "value": "Полотенце для рук",
+        "romanization": "Polotentse dlya ruk"
+      },
+      "sk": {
+        "value": "Uterák na ruky"
+      },
+      "sl": {
+        "value": "Brisača za roke"
+      },
+      "sq": {
+        "value": "Peshqir dore"
+      },
+      "sv": {
+        "value": "Handduk",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Taulo la mikono"
+      },
+      "th": {
+        "value": "ผ้าเช็ดมือ",
+        "romanization": "pha chet mue"
+      },
+      "tr": {
+        "value": "El havlusu"
+      },
+      "uk": {
+        "value": "Рушник для рук",
+        "romanization": "Rushnyk dlya ruk"
+      },
+      "ur": {
+        "value": "ہاتھ کا تولیہ",
+        "romanization": "hāth kā tauliyā"
+      },
+      "uz": {
+        "value": "Qo‘l sochiq"
+      },
+      "vi": {
+        "value": "Khăn tay"
+      },
+      "zh": {
+        "value": "手巾",
+        "romanization": "shǒujīn"
+      },
+      "not_applicable_to": [
+        "is"
+      ]
+    },
+    "shower_curtain": {
+      "with_image": true,
+      "ar": {
+        "value": "ستارة الحمام",
+        "romanization": "sitarat al-hammam"
+      },
+      "az": {
+        "value": "Duş pərdəsi"
+      },
+      "be": {
+        "value": "Душавая фіранка"
+      },
+      "bg": {
+        "value": "Душ завеса",
+        "romanization": "Dush zavesa"
+      },
+      "bn": {
+        "value": "শাওয়ার পর্দা",
+        "romanization": "shaoyar porda"
+      },
+      "ca": {
+        "value": "Cortina de dutxa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Sprchový závěs"
+      },
+      "da": {
+        "value": "Badeforhæng",
+        "article": "et"
+      },
+      "de": {
+        "value": "Duschvorhang",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κουρτίνα μπάνιου",
+        "article": "η",
+        "romanization": "Kourtina baniou"
+      },
+      "en": {
+        "value": "Shower curtain"
+      },
+      "es": {
+        "value": "Cortina de ducha",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پرده حمام",
+        "romanization": "pardeh hammam"
+      },
+      "fi": {
+        "value": "Suihkuverho"
+      },
+      "fil": {
+        "value": "Kurtina ng paliguan"
+      },
+      "fr": {
+        "value": "Rideau de douche",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cuirtín cithfholcaidh"
+      },
+      "ha": {
+        "value": "Labulen shawa"
+      },
+      "he": {
+        "value": "וילון מקלחת",
+        "romanization": "vilon miklakhat"
+      },
+      "hi": {
+        "value": "शावर का पर्दा",
+        "romanization": "shāvar kā pardā"
+      },
+      "hu": {
+        "value": "Zuhanyfüggöny"
+      },
+      "hr": {
+        "value": "Zavjesa za tuš"
+      },
+      "id": {
+        "value": "Tirai shower"
+      },
+      "is": {
+        "value": "Sturtuhengi"
+      },
+      "it": {
+        "value": "Tenda da doccia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "シャワーカーテン",
+        "hiragana": "しゃわーかーてん",
+        "katakana": "シャワーカーテン",
+        "romanization": "shawākāten"
+      },
+      "ko": {
+        "value": "샤워 커튼",
+        "romanization": "syawo keoteun"
+      },
+      "lt": {
+        "value": "Dušo užuolaida"
+      },
+      "lv": {
+        "value": "Dušas aizkars"
+      },
+      "mn": {
+        "value": "Шүршүүрийн хөшиг",
+        "romanization": "Shürshüüriyn khöshig"
+      },
+      "ms": {
+        "value": "Langsir mandi"
+      },
+      "nb": {
+        "value": "Dusjforheng",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Douchegordijn",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Zasłona prysznicowa"
+      },
+      "pt-BR": {
+        "value": "Cortina de chuveiro",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cortina de duche",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Perdea de duș"
+      },
+      "ru": {
+        "value": "Занавеска для душа",
+        "romanization": "Zanaveska dlya dusha"
+      },
+      "sk": {
+        "value": "Sprchový záves"
+      },
+      "sl": {
+        "value": "Zavesa za tuš"
+      },
+      "sq": {
+        "value": "Perde dushi"
+      },
+      "sv": {
+        "value": "Duschdraperi",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Pazia la bafu"
+      },
+      "th": {
+        "value": "ม่านอาบน้ำ",
+        "romanization": "man ap nam"
+      },
+      "tr": {
+        "value": "Duş perdesi"
+      },
+      "uk": {
+        "value": "Шторка для душу",
+        "romanization": "Shtorka dlya dushu"
+      },
+      "ur": {
+        "value": "شاور کا پردہ",
+        "romanization": "shāvar kā parda"
+      },
+      "uz": {
+        "value": "Dush pardasi"
+      },
+      "vi": {
+        "value": "Rèm tắm"
+      },
+      "zh": {
+        "value": "浴帘",
+        "romanization": "yùlián"
+      }
+    },
+    "hairbrush": {
+      "with_image": true,
+      "ar": {
+        "value": "فرشاة شعر",
+        "romanization": "furshat sha'r"
+      },
+      "az": {
+        "value": "Saç fırçası"
+      },
+      "be": {
+        "value": "Шчотка для валасоў"
+      },
+      "bg": {
+        "value": "Четка за коса",
+        "romanization": "Chetka za kosa"
+      },
+      "bn": {
+        "value": "চুলের ব্রাশ",
+        "romanization": "chuler brash"
+      },
+      "ca": {
+        "value": "Raspall del cabell",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kartáč na vlasy"
+      },
+      "da": {
+        "value": "Hårbørste",
+        "article": "en"
+      },
+      "de": {
+        "value": "Haarbürste",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βούρτσα μαλλιών",
+        "article": "η",
+        "romanization": "Vourtsa mallion"
+      },
+      "en": {
+        "value": "Hairbrush"
+      },
+      "es": {
+        "value": "Cepillo para el pelo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "برس مو",
+        "romanization": "bores-e mu"
+      },
+      "fi": {
+        "value": "Hiusharja"
+      },
+      "fil": {
+        "value": "Hairbrush"
+      },
+      "fr": {
+        "value": "Brosse à cheveux",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Scuab gruaige"
+      },
+      "ha": {
+        "value": "Burushi na gashi"
+      },
+      "he": {
+        "value": "מברשת שיער",
+        "romanization": "mivreshet se'ar"
+      },
+      "hi": {
+        "value": "बालों का ब्रश",
+        "romanization": "bālon kā brash"
+      },
+      "hu": {
+        "value": "Hajkefe"
+      },
+      "hr": {
+        "value": "Četka za kosu"
+      },
+      "id": {
+        "value": "Sikat rambut"
+      },
+      "is": {
+        "value": "Hárbursti"
+      },
+      "it": {
+        "value": "Spazzola per capelli",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ヘアブラシ",
+        "hiragana": "へあぶらし",
+        "katakana": "ヘアブラシ",
+        "romanization": "heaburashi"
+      },
+      "ko": {
+        "value": "머리빗",
+        "romanization": "meoribit"
+      },
+      "lt": {
+        "value": "Plaukų šepetys"
+      },
+      "lv": {
+        "value": "Matu suka"
+      },
+      "mn": {
+        "value": "Үсний сойз",
+        "romanization": "Üsniy soyz"
+      },
+      "ms": {
+        "value": "Berus rambut"
+      },
+      "nb": {
+        "value": "Hårbørste",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Haarborstel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Szczotka do włosów"
+      },
+      "pt-BR": {
+        "value": "Escova de cabelo",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Escova de cabelo",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Perie de păr"
+      },
+      "ru": {
+        "value": "Щётка для волос",
+        "romanization": "Shchëtka dlya volos"
+      },
+      "sk": {
+        "value": "Kefa na vlasy"
+      },
+      "sl": {
+        "value": "Krtača za lase"
+      },
+      "sq": {
+        "value": "Furçë flokësh"
+      },
+      "sv": {
+        "value": "Hårborste",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Brashi ya nywele"
+      },
+      "th": {
+        "value": "แปรงผม",
+        "romanization": "praeng phom"
+      },
+      "tr": {
+        "value": "Saç fırçası"
+      },
+      "uk": {
+        "value": "Щітка для волосся",
+        "romanization": "Shchitka dlya volossya"
+      },
+      "ur": {
+        "value": "ہیئر برش",
+        "romanization": "heyar brash"
+      },
+      "uz": {
+        "value": "Soch cho‘tkasi"
+      },
+      "vi": {
+        "value": "Bàn chải tóc"
+      },
+      "zh": {
+        "value": "发刷",
+        "romanization": "fàshuā"
+      }
+    },
+    "hair_dryer": {
+      "with_image": true,
+      "ar": {
+        "value": "مجفف الشعر",
+        "romanization": "mujaffif ash-sha'r"
+      },
+      "az": {
+        "value": "Fen"
+      },
+      "be": {
+        "value": "Фен"
+      },
+      "bg": {
+        "value": "Сешоар",
+        "romanization": "Seshoar"
+      },
+      "bn": {
+        "value": "চুল শুকানোর মেশিন",
+        "romanization": "chul shukanor meshin"
+      },
+      "ca": {
+        "value": "Assecador de cabells",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Fén"
+      },
+      "da": {
+        "value": "Hårtørrer",
+        "article": "en"
+      },
+      "de": {
+        "value": "Föhn",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σεσουάρ",
+        "article": "το",
+        "romanization": "Sesouar"
+      },
+      "en": {
+        "value": "Hair dryer"
+      },
+      "es": {
+        "value": "Secador de pelo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سشوار",
+        "romanization": "seshvar"
+      },
+      "fi": {
+        "value": "Hiustenkuivaaja"
+      },
+      "fil": {
+        "value": "Pantuyo ng buhok"
+      },
+      "fr": {
+        "value": "Sèche-cheveux",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Triomadóir gruaige"
+      },
+      "ha": {
+        "value": "Na’urar busar gashi"
+      },
+      "he": {
+        "value": "מייבש שיער",
+        "romanization": "meyabesh se'ar"
+      },
+      "hi": {
+        "value": "हेयर ड्रायर",
+        "romanization": "heyar ḍrāyar"
+      },
+      "hu": {
+        "value": "Hajszárító"
+      },
+      "hr": {
+        "value": "Fen"
+      },
+      "id": {
+        "value": "Pengering rambut"
+      },
+      "is": {
+        "value": "Hárblásari"
+      },
+      "it": {
+        "value": "Asciugacapelli",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ヘアドライヤー",
+        "hiragana": "へあどらいやー",
+        "katakana": "ヘアドライヤー",
+        "romanization": "headoraiyā"
+      },
+      "ko": {
+        "value": "헤어 드라이기",
+        "romanization": "heeo deuraigi"
+      },
+      "lt": {
+        "value": "Plaukų džiovintuvas"
+      },
+      "lv": {
+        "value": "Fēns"
+      },
+      "mn": {
+        "value": "Үс хатаагч",
+        "romanization": "Üs khataagch"
+      },
+      "ms": {
+        "value": "Pengering rambut"
+      },
+      "nb": {
+        "value": "Hårføner",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Haardroger",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Suszarka do włosów"
+      },
+      "pt-BR": {
+        "value": "Secador de cabelo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Secador de cabelo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Uscător de păr"
+      },
+      "ru": {
+        "value": "Фен",
+        "romanization": "Fen"
+      },
+      "sk": {
+        "value": "Fén"
+      },
+      "sl": {
+        "value": "Sušilnik za lase"
+      },
+      "sq": {
+        "value": "Tharëse flokësh"
+      },
+      "sv": {
+        "value": "Hårtork",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kikausha nywele"
+      },
+      "th": {
+        "value": "ไดร์เป่าผม",
+        "romanization": "dai pao phom"
+      },
+      "tr": {
+        "value": "Saç kurutma makinesi"
+      },
+      "uk": {
+        "value": "Фен",
+        "romanization": "Fen"
+      },
+      "ur": {
+        "value": "ہیئر ڈرائر",
+        "romanization": "heyar ḍrāyar"
+      },
+      "uz": {
+        "value": "Soch quritgich"
+      },
+      "vi": {
+        "value": "Máy sấy tóc"
+      },
+      "zh": {
+        "value": "电吹风",
+        "romanization": "diànchuīfēng"
+      }
+    },
+    "bathrobe": {
+      "with_image": true,
+      "ar": {
+        "value": "روب حمام",
+        "romanization": "rub hammam"
+      },
+      "az": {
+        "value": "Hamam xalatı"
+      },
+      "be": {
+        "value": "Халат для ванны"
+      },
+      "bg": {
+        "value": "Халат",
+        "romanization": "Halat"
+      },
+      "bn": {
+        "value": "গোসলের গাউন",
+        "romanization": "gosler gaun"
+      },
+      "ca": {
+        "value": "Barnús",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Župan"
+      },
+      "da": {
+        "value": "Badekåbe",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bademantel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μπουρνούζι",
+        "article": "το",
+        "romanization": "Bournouzi"
+      },
+      "en": {
+        "value": "Bathrobe"
+      },
+      "es": {
+        "value": "Albornoz",
+        "article": "el"
+      },
+      "fa": {
+        "value": "حوله تن‌پوش",
+        "romanization": "holeh tan-push"
+      },
+      "fi": {
+        "value": "Kylpytakki"
+      },
+      "fil": {
+        "value": "Bata de banyo"
+      },
+      "fr": {
+        "value": "Peignoir",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Roba folctha"
+      },
+      "ha": {
+        "value": "Rigar wanka"
+      },
+      "he": {
+        "value": "חלוק רחצה",
+        "romanization": "khaluk rakhatsa"
+      },
+      "hi": {
+        "value": "बाथरोब",
+        "romanization": "bāthrob"
+      },
+      "hu": {
+        "value": "Fürdőköpeny"
+      },
+      "hr": {
+        "value": "Ogrtač"
+      },
+      "id": {
+        "value": "Jubah mandi"
+      },
+      "is": {
+        "value": "Baðsloppur"
+      },
+      "it": {
+        "value": "Accappatoio",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "バスローブ",
+        "hiragana": "ばすろーぶ",
+        "katakana": "バスローブ",
+        "romanization": "basurōbu"
+      },
+      "ko": {
+        "value": "목욕 가운",
+        "romanization": "mogyok gaun"
+      },
+      "lt": {
+        "value": "Chalatas"
+      },
+      "lv": {
+        "value": "Peldmētelis"
+      },
+      "mn": {
+        "value": "Халат",
+        "romanization": "Khalat"
+      },
+      "ms": {
+        "value": "Jubah mandi"
+      },
+      "nb": {
+        "value": "Badekåpe",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Badjas",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Szlafrok"
+      },
+      "pt-BR": {
+        "value": "Roupão de banho",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Roupão de banho",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Halat de baie"
+      },
+      "ru": {
+        "value": "Халат",
+        "romanization": "Khalat"
+      },
+      "sk": {
+        "value": "Župan"
+      },
+      "sl": {
+        "value": "Kopalni plašč"
+      },
+      "sq": {
+        "value": "Rrobë banjoje"
+      },
+      "sv": {
+        "value": "Badrock",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Joho la kuogea"
+      },
+      "th": {
+        "value": "เสื้อคลุมอาบน้ำ",
+        "romanization": "suea khlum ap nam"
+      },
+      "tr": {
+        "value": "Bornoz"
+      },
+      "uk": {
+        "value": "Халат",
+        "romanization": "Khalat"
+      },
+      "ur": {
+        "value": "غسل خانے کا گاؤن",
+        "romanization": "ghusal khāne kā gāun"
+      },
+      "uz": {
+        "value": "Xalat"
+      },
+      "vi": {
+        "value": "Áo choàng tắm"
+      },
+      "zh": {
+        "value": "浴袍",
+        "romanization": "yùpáo"
+      }
+    }
+  }
+}

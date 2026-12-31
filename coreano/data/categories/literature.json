@@ -1,0 +1,2557 @@
+{
+  "default": {
+    "book": {
+      "with_image": true,
+      "ar": {
+        "value": "كتاب",
+        "romanization": "kitab"
+      },
+      "az": {
+        "value": "Kitab"
+      },
+      "be": {
+        "value": "Кніга"
+      },
+      "bg": {
+        "value": "Книга",
+        "romanization": "Kniga"
+      },
+      "bn": {
+        "value": "বই",
+        "romanization": "boi"
+      },
+      "ca": {
+        "value": "Llibre",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kniha"
+      },
+      "da": {
+        "value": "Bog",
+        "article": "en"
+      },
+      "de": {
+        "value": "Buch",
+        "article": "das"
+      },
+      "el": {
+        "value": "Βιβλίο",
+        "article": "το",
+        "romanization": "Vivlio"
+      },
+      "en": {
+        "value": "Book"
+      },
+      "es": {
+        "value": "Libro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کتاب",
+        "romanization": "ketab"
+      },
+      "fi": {
+        "value": "Kirja"
+      },
+      "fil": {
+        "value": "Aklat"
+      },
+      "fr": {
+        "value": "Livre",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Leabhar"
+      },
+      "ha": {
+        "value": "Littafi"
+      },
+      "he": {
+        "value": "ספר",
+        "romanization": "sefer"
+      },
+      "hi": {
+        "value": "किताब",
+        "romanization": "kitāb"
+      },
+      "hu": {
+        "value": "Könyv"
+      },
+      "hr": {
+        "value": "Knjiga"
+      },
+      "id": {
+        "value": "Buku"
+      },
+      "is": {
+        "value": "Bók"
+      },
+      "it": {
+        "value": "Libro",
+        "article": "il"
+      },
+      "ja": {
+        "value": "本",
+        "hiragana": "ほん",
+        "katakana": "ホン",
+        "kanji": "本",
+        "romanization": "hon"
+      },
+      "ko": {
+        "value": "책",
+        "romanization": "chaek"
+      },
+      "lt": {
+        "value": "Knyga"
+      },
+      "lv": {
+        "value": "Grāmata"
+      },
+      "mn": {
+        "value": "Ном",
+        "romanization": "Nom"
+      },
+      "ms": {
+        "value": "Buku"
+      },
+      "nb": {
+        "value": "Bok",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Boek",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Książka"
+      },
+      "pt-BR": {
+        "value": "Livro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Livro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Carte"
+      },
+      "ru": {
+        "value": "Книга",
+        "romanization": "Kniga"
+      },
+      "sk": {
+        "value": "Kniha"
+      },
+      "sl": {
+        "value": "Knjiga"
+      },
+      "sq": {
+        "value": "Libër"
+      },
+      "sv": {
+        "value": "Bok",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kitabu"
+      },
+      "th": {
+        "value": "หนังสือ",
+        "romanization": "nang sue"
+      },
+      "tr": {
+        "value": "Kitap"
+      },
+      "uk": {
+        "value": "Книга",
+        "romanization": "Knyha"
+      },
+      "ur": {
+        "value": "کتاب",
+        "romanization": "kitāb"
+      },
+      "uz": {
+        "value": "Kitob"
+      },
+      "vi": {
+        "value": "Sách"
+      },
+      "zh": {
+        "value": "书",
+        "romanization": "shū"
+      }
+    },
+    "novel": {
+      "ar": {
+        "value": "رواية",
+        "romanization": "riwaya"
+      },
+      "az": {
+        "value": "Roman"
+      },
+      "be": {
+        "value": "Раман"
+      },
+      "bg": {
+        "value": "Роман",
+        "romanization": "Roman"
+      },
+      "bn": {
+        "value": "উপন্যাস",
+        "romanization": "uponnas"
+      },
+      "ca": {
+        "value": "Novel·la",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Román"
+      },
+      "da": {
+        "value": "Roman",
+        "article": "en"
+      },
+      "de": {
+        "value": "Roman",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μυθιστόρημα",
+        "article": "το",
+        "romanization": "Mythistorima"
+      },
+      "en": {
+        "value": "Novel"
+      },
+      "es": {
+        "value": "Novela",
+        "article": "la"
+      },
+      "fa": {
+        "value": "رمان",
+        "romanization": "roman"
+      },
+      "fi": {
+        "value": "Romaani"
+      },
+      "fil": {
+        "value": "Nobela"
+      },
+      "fr": {
+        "value": "Roman",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Úrscéal"
+      },
+      "ha": {
+        "value": "Littafi mai tsayi"
+      },
+      "he": {
+        "value": "רומן",
+        "romanization": "roman"
+      },
+      "hi": {
+        "value": "उपन्यास",
+        "romanization": "upanyās"
+      },
+      "hu": {
+        "value": "Regény"
+      },
+      "hr": {
+        "value": "Roman"
+      },
+      "id": {
+        "value": "Novel"
+      },
+      "is": {
+        "value": "Skáldsaga"
+      },
+      "it": {
+        "value": "Romanzo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "小説",
+        "hiragana": "しょうせつ",
+        "katakana": "ショウセツ",
+        "kanji": "小説",
+        "romanization": "shōsetsu"
+      },
+      "ko": {
+        "value": "소설",
+        "romanization": "soseol"
+      },
+      "lt": {
+        "value": "Romanas"
+      },
+      "lv": {
+        "value": "Romāns"
+      },
+      "mn": {
+        "value": "Роман",
+        "romanization": "Roman"
+      },
+      "ms": {
+        "value": "Novel"
+      },
+      "nb": {
+        "value": "Roman",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Roman",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Powieść"
+      },
+      "pt-BR": {
+        "value": "Romance",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Romance",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Roman"
+      },
+      "ru": {
+        "value": "Роман",
+        "romanization": "Roman"
+      },
+      "sk": {
+        "value": "Román"
+      },
+      "sl": {
+        "value": "Roman"
+      },
+      "sq": {
+        "value": "Roman"
+      },
+      "sv": {
+        "value": "Roman",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Riwaya"
+      },
+      "th": {
+        "value": "นวนิยาย",
+        "romanization": "nawaniyai"
+      },
+      "tr": {
+        "value": "Roman"
+      },
+      "uk": {
+        "value": "Роман",
+        "romanization": "Roman"
+      },
+      "ur": {
+        "value": "ناول",
+        "romanization": "nāval"
+      },
+      "uz": {
+        "value": "Roman"
+      },
+      "vi": {
+        "value": "Tiểu thuyết"
+      },
+      "zh": {
+        "value": "小说",
+        "romanization": "xiǎoshuō"
+      }
+    },
+    "poem": {
+      "ar": {
+        "value": "قصيدة",
+        "romanization": "qasida"
+      },
+      "az": {
+        "value": "Şeir"
+      },
+      "be": {
+        "value": "Верш"
+      },
+      "bg": {
+        "value": "Стихотворение",
+        "romanization": "Stihotvorenie"
+      },
+      "bn": {
+        "value": "কবিতা",
+        "romanization": "kobita"
+      },
+      "ca": {
+        "value": "Poema",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Báseň"
+      },
+      "da": {
+        "value": "Digt",
+        "article": "et"
+      },
+      "de": {
+        "value": "Gedicht",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ποίημα",
+        "article": "το",
+        "romanization": "Poiima"
+      },
+      "en": {
+        "value": "Poem"
+      },
+      "es": {
+        "value": "Poema",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شعر",
+        "romanization": "she'r"
+      },
+      "fi": {
+        "value": "Runo"
+      },
+      "fil": {
+        "value": "Tula"
+      },
+      "fr": {
+        "value": "Poème",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Dán"
+      },
+      "ha": {
+        "value": "Waƙa"
+      },
+      "he": {
+        "value": "שיר",
+        "romanization": "shir"
+      },
+      "hi": {
+        "value": "कविता",
+        "romanization": "kavitā"
+      },
+      "hu": {
+        "value": "Vers"
+      },
+      "hr": {
+        "value": "Pjesma"
+      },
+      "id": {
+        "value": "Sajak"
+      },
+      "is": {
+        "value": "Ljóð"
+      },
+      "it": {
+        "value": "Poesia",
+        "article": "la",
+        "description": "un singolo componimento in versi"
+      },
+      "ja": {
+        "value": "詩",
+        "hiragana": "し",
+        "katakana": "シ",
+        "kanji": "詩",
+        "romanization": "shi"
+      },
+      "ko": {
+        "value": "시",
+        "romanization": "si"
+      },
+      "lt": {
+        "value": "Eilėraštis"
+      },
+      "lv": {
+        "value": "Dzejolis"
+      },
+      "mn": {
+        "value": "Шүлэг",
+        "romanization": "Shüleg"
+      },
+      "ms": {
+        "value": "Sajak"
+      },
+      "nb": {
+        "value": "Dikt",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Gedicht",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Wiersz"
+      },
+      "pt-BR": {
+        "value": "Poema",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Poema",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Poem"
+      },
+      "ru": {
+        "value": "Стихотворение",
+        "romanization": "Stikhotvoreniye"
+      },
+      "sk": {
+        "value": "Báseň"
+      },
+      "sl": {
+        "value": "Pesem"
+      },
+      "sq": {
+        "value": "Vjershë"
+      },
+      "sv": {
+        "value": "Dikt",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Shairi"
+      },
+      "th": {
+        "value": "บทกวี",
+        "romanization": "bot kawi"
+      },
+      "tr": {
+        "value": "Şiir"
+      },
+      "uk": {
+        "value": "Вірш",
+        "romanization": "Virsh"
+      },
+      "ur": {
+        "value": "نظم",
+        "romanization": "nazm"
+      },
+      "uz": {
+        "value": "She’r"
+      },
+      "vi": {
+        "value": "Bài thơ"
+      },
+      "zh": {
+        "value": "诗",
+        "romanization": "shī"
+      }
+    },
+    "poetry": {
+      "ar": {
+        "value": "شعر",
+        "romanization": "shi'r"
+      },
+      "az": {
+        "value": "Poeziya"
+      },
+      "be": {
+        "value": "Паэзія"
+      },
+      "bg": {
+        "value": "Поезия",
+        "romanization": "Poeziya"
+      },
+      "bn": {
+        "value": "কাব্য",
+        "romanization": "kabbo"
+      },
+      "ca": {
+        "value": "Poesia",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Poezie"
+      },
+      "da": {
+        "value": "Poesi"
+      },
+      "de": {
+        "value": "Poesie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ποίηση",
+        "article": "η",
+        "romanization": "Poiisi"
+      },
+      "en": {
+        "value": "Poetry"
+      },
+      "es": {
+        "value": "Poesía",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شاعری",
+        "romanization": "sha'eri"
+      },
+      "fi": {
+        "value": "Runous"
+      },
+      "fil": {
+        "value": "Panulaan"
+      },
+      "fr": {
+        "value": "Poésie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Filíocht"
+      },
+      "ha": {
+        "value": "Waƙoƙi"
+      },
+      "he": {
+        "value": "שירה",
+        "romanization": "shira"
+      },
+      "hi": {
+        "value": "काव्य",
+        "romanization": "kāvya"
+      },
+      "hu": {
+        "value": "Költészet"
+      },
+      "hr": {
+        "value": "Poezija"
+      },
+      "id": {
+        "value": "Puisi"
+      },
+      "is": {
+        "value": "Ljóðlist"
+      },
+      "it": {
+        "value": "Poesia",
+        "article": "la",
+        "description": "l’arte di scrivere in versi"
+      },
+      "ja": {
+        "value": "詩歌",
+        "hiragana": "しいか",
+        "katakana": "シイカ",
+        "kanji": "詩歌",
+        "romanization": "shiika"
+      },
+      "ko": {
+        "value": "시문학",
+        "romanization": "simunhak"
+      },
+      "lt": {
+        "value": "Poezija"
+      },
+      "lv": {
+        "value": "Dzeja"
+      },
+      "mn": {
+        "value": "Яруу найраг",
+        "romanization": "Yaruu nayrag"
+      },
+      "ms": {
+        "value": "Puisi"
+      },
+      "nb": {
+        "value": "Poesi"
+      },
+      "nl": {
+        "value": "Poëzie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Poezja"
+      },
+      "pt-BR": {
+        "value": "Poesia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Poesia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Poezie"
+      },
+      "ru": {
+        "value": "Поэзия",
+        "romanization": "Poeziya"
+      },
+      "sk": {
+        "value": "Poézia"
+      },
+      "sl": {
+        "value": "Poezija"
+      },
+      "sq": {
+        "value": "Poezi"
+      },
+      "sv": {
+        "value": "Poesi"
+      },
+      "sw": {
+        "value": "Ushairi"
+      },
+      "th": {
+        "value": "กวีนิพนธ์",
+        "romanization": "kawi niphon"
+      },
+      "tr": {
+        "value": "Şiir sanatı"
+      },
+      "uk": {
+        "value": "Поезія",
+        "romanization": "Poeziya"
+      },
+      "ur": {
+        "value": "شاعری",
+        "romanization": "shā'irī"
+      },
+      "uz": {
+        "value": "She’riyat"
+      },
+      "vi": {
+        "value": "Thơ ca"
+      },
+      "zh": {
+        "value": "诗歌",
+        "romanization": "shīgē"
+      },
+      "not_applicable_to": [
+        "it"
+      ]
+    },
+    "short_story": {
+      "ar": {
+        "value": "قصة قصيرة",
+        "romanization": "qissa qasira"
+      },
+      "az": {
+        "value": "Qısa hekayə"
+      },
+      "be": {
+        "value": "Апавяданне"
+      },
+      "bg": {
+        "value": "Разказ",
+        "romanization": "Razkaz"
+      },
+      "bn": {
+        "value": "ছোটগল্প",
+        "romanization": "chhoṭogolpo"
+      },
+      "ca": {
+        "value": "Conte curt",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Povídka"
+      },
+      "da": {
+        "value": "Novelle",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kurzgeschichte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Διήγημα",
+        "article": "το",
+        "romanization": "Diigima"
+      },
+      "en": {
+        "value": "Short story"
+      },
+      "es": {
+        "value": "Cuento",
+        "article": "el"
+      },
+      "fa": {
+        "value": "داستان کوتاه",
+        "romanization": "dastan-e kutah"
+      },
+      "fi": {
+        "value": "Novelli"
+      },
+      "fil": {
+        "value": "Maikling kuwento"
+      },
+      "fr": {
+        "value": "Nouvelle",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Gearrscéal"
+      },
+      "ha": {
+        "value": "Gajeren labari"
+      },
+      "he": {
+        "value": "סיפור קצר",
+        "romanization": "sipur katsar"
+      },
+      "hi": {
+        "value": "लघु कथा",
+        "romanization": "laghu kathā"
+      },
+      "hu": {
+        "value": "Novella"
+      },
+      "hr": {
+        "value": "Kratka priča"
+      },
+      "id": {
+        "value": "Cerpen"
+      },
+      "is": {
+        "value": "Smásaga"
+      },
+      "it": {
+        "value": "Racconto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "短編小説",
+        "hiragana": "たんぺんしょうせつ",
+        "katakana": "タンペンショウセツ",
+        "kanji": "短編小説",
+        "romanization": "tanpenshōsetsu"
+      },
+      "ko": {
+        "value": "단편 소설",
+        "romanization": "danpyeon soseol"
+      },
+      "lt": {
+        "value": "Novelė"
+      },
+      "lv": {
+        "value": "Stāsts"
+      },
+      "mn": {
+        "value": "Өгүүллэг",
+        "romanization": "Ögüülleg"
+      },
+      "ms": {
+        "value": "Cerpen"
+      },
+      "nb": {
+        "value": "Novelle",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Kort verhaal",
+        "article": "het",
+        "word_with_article": "korte verhaal"
+      },
+      "pl": {
+        "value": "Opowiadanie"
+      },
+      "pt-BR": {
+        "value": "Conto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Conto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Povestire"
+      },
+      "ru": {
+        "value": "Рассказ",
+        "romanization": "Rasskaz"
+      },
+      "sk": {
+        "value": "Poviedka"
+      },
+      "sl": {
+        "value": "Kratka zgodba"
+      },
+      "sq": {
+        "value": "Tregim i shkurtër"
+      },
+      "sv": {
+        "value": "Novell",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Hadithi fupi"
+      },
+      "th": {
+        "value": "เรื่องสั้น",
+        "romanization": "rueang san"
+      },
+      "tr": {
+        "value": "Kısa öykü"
+      },
+      "uk": {
+        "value": "Оповідання",
+        "romanization": "Opovidannya"
+      },
+      "ur": {
+        "value": "افسانہ",
+        "romanization": "afsāna"
+      },
+      "uz": {
+        "value": "Hikoya"
+      },
+      "vi": {
+        "value": "Truyện ngắn"
+      },
+      "zh": {
+        "value": "短篇小说",
+        "romanization": "duǎnpiān xiǎoshuō"
+      }
+    },
+    "writer": {
+      "with_image": true,
+      "ar": {
+        "value": "كاتب",
+        "romanization": "katib"
+      },
+      "az": {
+        "value": "Yazıçı"
+      },
+      "be": {
+        "value": "Пісьменнік"
+      },
+      "bg": {
+        "value": "Писател",
+        "romanization": "Pisatel"
+      },
+      "bn": {
+        "value": "লেখক",
+        "romanization": "lekhok"
+      },
+      "ca": {
+        "value": "Escriptor",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Spisovatel"
+      },
+      "da": {
+        "value": "Forfatter",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schriftsteller",
+        "article": "der"
+      },
+      "el": {
+        "value": "Συγγραφέας",
+        "article": "ο",
+        "romanization": "Syngrafeas"
+      },
+      "en": {
+        "value": "Writer"
+      },
+      "es": {
+        "value": "Escritor",
+        "article": "el"
+      },
+      "fa": {
+        "value": "نویسنده",
+        "romanization": "nevisandeh"
+      },
+      "fi": {
+        "value": "Kirjailija"
+      },
+      "fil": {
+        "value": "Manunulat"
+      },
+      "fr": {
+        "value": "Écrivain",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Scríbhneoir"
+      },
+      "ha": {
+        "value": "Marubuci"
+      },
+      "he": {
+        "value": "סופר",
+        "romanization": "sofer"
+      },
+      "hi": {
+        "value": "लेखक",
+        "romanization": "lekhak"
+      },
+      "hu": {
+        "value": "Író"
+      },
+      "hr": {
+        "value": "Pisac"
+      },
+      "id": {
+        "value": "Penulis"
+      },
+      "is": {
+        "value": "Rithöfundur"
+      },
+      "it": {
+        "value": "Scrittore",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "作家",
+        "hiragana": "さっか",
+        "katakana": "サッカ",
+        "kanji": "作家",
+        "romanization": "sakka"
+      },
+      "ko": {
+        "value": "작가",
+        "romanization": "jakga"
+      },
+      "lt": {
+        "value": "Rašytojas"
+      },
+      "lv": {
+        "value": "Rakstnieks"
+      },
+      "mn": {
+        "value": "Зохиолч",
+        "romanization": "Zokhiolch"
+      },
+      "ms": {
+        "value": "Penulis"
+      },
+      "nb": {
+        "value": "Forfatter",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Schrijver",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pisarz"
+      },
+      "pt-BR": {
+        "value": "Escritor",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Escritor",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Scriitor"
+      },
+      "ru": {
+        "value": "Писатель",
+        "romanization": "Pisatel"
+      },
+      "sk": {
+        "value": "Spisovateľ"
+      },
+      "sl": {
+        "value": "Pisatelj"
+      },
+      "sq": {
+        "value": "Shkrimtar"
+      },
+      "sv": {
+        "value": "Författare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mwandishi"
+      },
+      "th": {
+        "value": "นักเขียน",
+        "romanization": "nak khian"
+      },
+      "tr": {
+        "value": "Yazar"
+      },
+      "uk": {
+        "value": "Письменник",
+        "romanization": "Pysmennyk"
+      },
+      "ur": {
+        "value": "مصنف",
+        "romanization": "musannif"
+      },
+      "uz": {
+        "value": "Yozuvchi"
+      },
+      "vi": {
+        "value": "Nhà văn"
+      },
+      "zh": {
+        "value": "作家",
+        "romanization": "zuòjiā"
+      }
+    },
+    "reader": {
+      "with_image": true,
+      "ar": {
+        "value": "قارئ",
+        "romanization": "qari'"
+      },
+      "az": {
+        "value": "Oxucu"
+      },
+      "be": {
+        "value": "Чытач"
+      },
+      "bg": {
+        "value": "Читател",
+        "romanization": "Chitatel"
+      },
+      "bn": {
+        "value": "পাঠক",
+        "romanization": "paṭhok"
+      },
+      "ca": {
+        "value": "Lector",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Čtenář"
+      },
+      "da": {
+        "value": "Læser",
+        "article": "en"
+      },
+      "de": {
+        "value": "Leser",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αναγνώστης",
+        "article": "ο",
+        "romanization": "Anagnostis"
+      },
+      "en": {
+        "value": "Reader"
+      },
+      "es": {
+        "value": "Lector",
+        "article": "el"
+      },
+      "fa": {
+        "value": "خواننده",
+        "romanization": "khanandeh"
+      },
+      "fi": {
+        "value": "Lukija"
+      },
+      "fil": {
+        "value": "Mambabasa"
+      },
+      "fr": {
+        "value": "Lecteur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Léitheoir"
+      },
+      "ha": {
+        "value": "Mai karatu"
+      },
+      "he": {
+        "value": "קורא",
+        "romanization": "kore"
+      },
+      "hi": {
+        "value": "पाठक",
+        "romanization": "pāṭhak"
+      },
+      "hu": {
+        "value": "Olvasó"
+      },
+      "hr": {
+        "value": "Čitatelj"
+      },
+      "id": {
+        "value": "Pembaca"
+      },
+      "is": {
+        "value": "Lesandi"
+      },
+      "it": {
+        "value": "Lettore",
+        "article": "il"
+      },
+      "ja": {
+        "value": "読者",
+        "hiragana": "どくしゃ",
+        "katakana": "ドクシャ",
+        "kanji": "読者",
+        "romanization": "dokusha"
+      },
+      "ko": {
+        "value": "독자",
+        "romanization": "dokja"
+      },
+      "lt": {
+        "value": "Skaitytojas"
+      },
+      "lv": {
+        "value": "Lasītājs"
+      },
+      "mn": {
+        "value": "Уншигч",
+        "romanization": "Unshigch"
+      },
+      "ms": {
+        "value": "Pembaca"
+      },
+      "nb": {
+        "value": "Leser",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Lezer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Czytelnik"
+      },
+      "pt-BR": {
+        "value": "Leitor",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Leitor",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cititor"
+      },
+      "ru": {
+        "value": "Читатель",
+        "romanization": "Chitatel"
+      },
+      "sk": {
+        "value": "Čitateľ"
+      },
+      "sl": {
+        "value": "Bralec"
+      },
+      "sq": {
+        "value": "Lexues"
+      },
+      "sv": {
+        "value": "Läsare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Msomaji"
+      },
+      "th": {
+        "value": "ผู้อ่าน",
+        "romanization": "phu an"
+      },
+      "tr": {
+        "value": "Okuyucu"
+      },
+      "uk": {
+        "value": "Читач",
+        "romanization": "Chytach"
+      },
+      "ur": {
+        "value": "قاری",
+        "romanization": "qārī"
+      },
+      "uz": {
+        "value": "Kitobxon"
+      },
+      "vi": {
+        "value": "Độc giả"
+      },
+      "zh": {
+        "value": "读者",
+        "romanization": "dúzhě"
+      }
+    },
+    "character": {
+      "ar": {
+        "value": "شخصية",
+        "romanization": "shakhsiyya"
+      },
+      "az": {
+        "value": "Personaj"
+      },
+      "be": {
+        "value": "Персанаж"
+      },
+      "bg": {
+        "value": "Персонаж",
+        "romanization": "Personazh"
+      },
+      "bn": {
+        "value": "চরিত্র",
+        "romanization": "choritro"
+      },
+      "ca": {
+        "value": "Personatge",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Postava"
+      },
+      "da": {
+        "value": "Figur",
+        "article": "en"
+      },
+      "de": {
+        "value": "Figur",
+        "article": "die"
+      },
+      "el": {
+        "value": "Χαρακτήρας",
+        "article": "ο",
+        "romanization": "Charaktiras"
+      },
+      "en": {
+        "value": "Character"
+      },
+      "es": {
+        "value": "Personaje",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شخصیت",
+        "romanization": "shakhsiyat"
+      },
+      "fi": {
+        "value": "Hahmo"
+      },
+      "fil": {
+        "value": "Tauhan"
+      },
+      "fr": {
+        "value": "Personnage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Carachtar"
+      },
+      "ha": {
+        "value": "Hali"
+      },
+      "he": {
+        "value": "דמות",
+        "romanization": "dmut"
+      },
+      "hi": {
+        "value": "पात्र",
+        "romanization": "pātra"
+      },
+      "hu": {
+        "value": "Szereplő"
+      },
+      "hr": {
+        "value": "Lik"
+      },
+      "id": {
+        "value": "Tokoh"
+      },
+      "is": {
+        "value": "Persóna"
+      },
+      "it": {
+        "value": "Personaggio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "登場人物",
+        "hiragana": "とうじょうじんぶつ",
+        "katakana": "トウジョウジンブツ",
+        "kanji": "登場人物",
+        "romanization": "tōjōjinbutsu"
+      },
+      "ko": {
+        "value": "등장인물",
+        "romanization": "deungjanginmul"
+      },
+      "lt": {
+        "value": "Veikėjas"
+      },
+      "lv": {
+        "value": "Personāžs"
+      },
+      "mn": {
+        "value": "Дүр",
+        "romanization": "Dür"
+      },
+      "ms": {
+        "value": "Watak"
+      },
+      "nb": {
+        "value": "Figur",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Personage",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Postać"
+      },
+      "pt-BR": {
+        "value": "Personagem",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Personagem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Personaj"
+      },
+      "ru": {
+        "value": "Персонаж",
+        "romanization": "Personazh"
+      },
+      "sk": {
+        "value": "Postava"
+      },
+      "sl": {
+        "value": "Lik"
+      },
+      "sq": {
+        "value": "Personazh"
+      },
+      "sv": {
+        "value": "Karaktär",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mhusika"
+      },
+      "th": {
+        "value": "ตัวละคร",
+        "romanization": "tua lakhon"
+      },
+      "tr": {
+        "value": "Karakter"
+      },
+      "uk": {
+        "value": "Персонаж",
+        "romanization": "Personazh"
+      },
+      "ur": {
+        "value": "کردار",
+        "romanization": "kirdār"
+      },
+      "uz": {
+        "value": "Personaj"
+      },
+      "vi": {
+        "value": "Nhân vật"
+      },
+      "zh": {
+        "value": "角色",
+        "romanization": "juésè"
+      }
+    },
+    "plot": {
+      "ar": {
+        "value": "حبكة",
+        "romanization": "habka"
+      },
+      "az": {
+        "value": "Süjet"
+      },
+      "be": {
+        "value": "Сюжэт"
+      },
+      "bg": {
+        "value": "Сюжет",
+        "romanization": "Syuzhet"
+      },
+      "bn": {
+        "value": "কাহিনি",
+        "romanization": "kahini"
+      },
+      "ca": {
+        "value": "Trama",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Děj"
+      },
+      "da": {
+        "value": "Handling",
+        "article": "en"
+      },
+      "de": {
+        "value": "Handlung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πλοκή",
+        "article": "η",
+        "romanization": "Ploki"
+      },
+      "en": {
+        "value": "Plot"
+      },
+      "es": {
+        "value": "Trama",
+        "article": "la"
+      },
+      "fa": {
+        "value": "طرح داستان",
+        "romanization": "tarh-e dastan"
+      },
+      "fi": {
+        "value": "Juoni"
+      },
+      "fil": {
+        "value": "Banghay"
+      },
+      "fr": {
+        "value": "Intrigue",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Plota"
+      },
+      "ha": {
+        "value": "Labari"
+      },
+      "he": {
+        "value": "עלילה",
+        "romanization": "alila"
+      },
+      "hi": {
+        "value": "कथानक",
+        "romanization": "kathānak"
+      },
+      "hu": {
+        "value": "Cselekmény"
+      },
+      "hr": {
+        "value": "Zaplet"
+      },
+      "id": {
+        "value": "Alur cerita"
+      },
+      "is": {
+        "value": "Söguþráður"
+      },
+      "it": {
+        "value": "Trama",
+        "article": "la"
+      },
+      "ja": {
+        "value": "プロット",
+        "hiragana": "ぷろっと",
+        "katakana": "プロット",
+        "romanization": "purotto"
+      },
+      "ko": {
+        "value": "줄거리",
+        "romanization": "julgeori"
+      },
+      "lt": {
+        "value": "Siužetas"
+      },
+      "lv": {
+        "value": "Sižets"
+      },
+      "mn": {
+        "value": "Үйл явдал",
+        "romanization": "Üyl yavdal"
+      },
+      "ms": {
+        "value": "Jalan cerita"
+      },
+      "nb": {
+        "value": "Handling",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Plot",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Fabuła"
+      },
+      "pt-BR": {
+        "value": "Enredo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Enredo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Intrigă"
+      },
+      "ru": {
+        "value": "Сюжет",
+        "romanization": "Syuzhet"
+      },
+      "sk": {
+        "value": "Dej"
+      },
+      "sl": {
+        "value": "Zaplet"
+      },
+      "sq": {
+        "value": "Subjekt"
+      },
+      "sv": {
+        "value": "Handling",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Msuko wa hadithi"
+      },
+      "th": {
+        "value": "โครงเรื่อง",
+        "romanization": "khrong rueang"
+      },
+      "tr": {
+        "value": "Olay örgüsü"
+      },
+      "uk": {
+        "value": "Сюжет",
+        "romanization": "Syuzhet"
+      },
+      "ur": {
+        "value": "پلاٹ",
+        "romanization": "plāṭ"
+      },
+      "uz": {
+        "value": "Syujet"
+      },
+      "vi": {
+        "value": "Cốt truyện"
+      },
+      "zh": {
+        "value": "情节",
+        "romanization": "qíngjié"
+      }
+    },
+    "chapter": {
+      "ar": {
+        "value": "فصل",
+        "romanization": "fasl"
+      },
+      "az": {
+        "value": "Fəsil"
+      },
+      "be": {
+        "value": "Раздзел"
+      },
+      "bg": {
+        "value": "Глава",
+        "romanization": "Glava"
+      },
+      "bn": {
+        "value": "অধ্যায়",
+        "romanization": "oddhay"
+      },
+      "ca": {
+        "value": "Capítol",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kapitola"
+      },
+      "da": {
+        "value": "Kapitel",
+        "article": "et"
+      },
+      "de": {
+        "value": "Kapitel",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κεφάλαιο",
+        "article": "το",
+        "romanization": "Kefalaio"
+      },
+      "en": {
+        "value": "Chapter"
+      },
+      "es": {
+        "value": "Capítulo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "فصل",
+        "romanization": "fasl"
+      },
+      "fi": {
+        "value": "Luku"
+      },
+      "fil": {
+        "value": "Kabanata"
+      },
+      "fr": {
+        "value": "Chapitre",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Caibidil"
+      },
+      "ha": {
+        "value": "Babi"
+      },
+      "he": {
+        "value": "פרק",
+        "romanization": "perek"
+      },
+      "hi": {
+        "value": "अध्याय",
+        "romanization": "adhyāy"
+      },
+      "hu": {
+        "value": "Fejezet"
+      },
+      "hr": {
+        "value": "Poglavlje"
+      },
+      "id": {
+        "value": "Bab"
+      },
+      "is": {
+        "value": "Kafli"
+      },
+      "it": {
+        "value": "Capitolo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "章",
+        "hiragana": "しょう",
+        "katakana": "ショウ",
+        "kanji": "章",
+        "romanization": "shō"
+      },
+      "ko": {
+        "value": "장",
+        "romanization": "jang"
+      },
+      "lt": {
+        "value": "Skyrius"
+      },
+      "lv": {
+        "value": "Nodaļa"
+      },
+      "mn": {
+        "value": "Бүлэг",
+        "romanization": "Büleg"
+      },
+      "ms": {
+        "value": "Bab"
+      },
+      "nb": {
+        "value": "Kapittel",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Hoofdstuk",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Rozdział"
+      },
+      "pt-BR": {
+        "value": "Capítulo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Capítulo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Capitol"
+      },
+      "ru": {
+        "value": "Глава",
+        "romanization": "Glava"
+      },
+      "sk": {
+        "value": "Kapitola"
+      },
+      "sl": {
+        "value": "Poglavje"
+      },
+      "sq": {
+        "value": "Kapitull"
+      },
+      "sv": {
+        "value": "Kapitel",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Sura"
+      },
+      "th": {
+        "value": "บท",
+        "romanization": "bot"
+      },
+      "tr": {
+        "value": "Bölüm"
+      },
+      "uk": {
+        "value": "Розділ",
+        "romanization": "Rozdil"
+      },
+      "ur": {
+        "value": "باب",
+        "romanization": "bāb"
+      },
+      "uz": {
+        "value": "Bob"
+      },
+      "vi": {
+        "value": "Chương"
+      },
+      "zh": {
+        "value": "章节",
+        "romanization": "zhāngjié"
+      }
+    },
+    "page": {
+      "with_image": true,
+      "ar": {
+        "value": "صفحة",
+        "romanization": "safha"
+      },
+      "az": {
+        "value": "Səhifə"
+      },
+      "be": {
+        "value": "Старонка"
+      },
+      "bg": {
+        "value": "Страница",
+        "romanization": "Stranitsa"
+      },
+      "bn": {
+        "value": "পৃষ্ঠা",
+        "romanization": "prishṭha"
+      },
+      "ca": {
+        "value": "Pàgina",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Stránka"
+      },
+      "da": {
+        "value": "Side",
+        "article": "en"
+      },
+      "de": {
+        "value": "Seite",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σελίδα",
+        "article": "η",
+        "romanization": "Selida"
+      },
+      "en": {
+        "value": "Page"
+      },
+      "es": {
+        "value": "Página",
+        "article": "la"
+      },
+      "fa": {
+        "value": "صفحه",
+        "romanization": "safheh"
+      },
+      "fi": {
+        "value": "Sivu"
+      },
+      "fil": {
+        "value": "Pahina"
+      },
+      "fr": {
+        "value": "Page",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Leathanach"
+      },
+      "ha": {
+        "value": "Shafi"
+      },
+      "he": {
+        "value": "עמוד",
+        "romanization": "amud"
+      },
+      "hi": {
+        "value": "पृष्ठ",
+        "romanization": "prishṭh"
+      },
+      "hu": {
+        "value": "Oldal"
+      },
+      "hr": {
+        "value": "Stranica"
+      },
+      "id": {
+        "value": "Halaman"
+      },
+      "is": {
+        "value": "Blaðsíða"
+      },
+      "it": {
+        "value": "Pagina",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ページ",
+        "hiragana": "ぺーじ",
+        "katakana": "ページ",
+        "romanization": "pēji"
+      },
+      "ko": {
+        "value": "페이지",
+        "romanization": "peiji"
+      },
+      "lt": {
+        "value": "Puslapis"
+      },
+      "lv": {
+        "value": "Lappuse"
+      },
+      "mn": {
+        "value": "Хуудас",
+        "romanization": "Khuudas"
+      },
+      "ms": {
+        "value": "Halaman"
+      },
+      "nb": {
+        "value": "Side",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Pagina",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Strona"
+      },
+      "pt-BR": {
+        "value": "Página",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Página",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pagină"
+      },
+      "ru": {
+        "value": "Страница",
+        "romanization": "Stranitsa"
+      },
+      "sk": {
+        "value": "Strana"
+      },
+      "sl": {
+        "value": "Stran"
+      },
+      "sq": {
+        "value": "Faqe"
+      },
+      "sv": {
+        "value": "Sida",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ukurasa"
+      },
+      "th": {
+        "value": "หน้า",
+        "romanization": "na"
+      },
+      "tr": {
+        "value": "Sayfa"
+      },
+      "uk": {
+        "value": "Сторінка",
+        "romanization": "Storinka"
+      },
+      "ur": {
+        "value": "صفحہ",
+        "romanization": "safha"
+      },
+      "uz": {
+        "value": "Sahifa"
+      },
+      "vi": {
+        "value": "Trang"
+      },
+      "zh": {
+        "value": "页",
+        "romanization": "yè"
+      }
+    },
+    "paragraph": {
+      "ar": {
+        "value": "فقرة",
+        "romanization": "fiqra"
+      },
+      "az": {
+        "value": "Abzas"
+      },
+      "be": {
+        "value": "Параграф"
+      },
+      "bg": {
+        "value": "Абзац",
+        "romanization": "Abzats"
+      },
+      "bn": {
+        "value": "অনুচ্ছেদ",
+        "romanization": "onuchchhed"
+      },
+      "ca": {
+        "value": "Paràgraf",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Odstavec"
+      },
+      "da": {
+        "value": "Afsnit",
+        "article": "et"
+      },
+      "de": {
+        "value": "Absatz",
+        "article": "der"
+      },
+      "el": {
+        "value": "Παράγραφος",
+        "article": "η",
+        "romanization": "Paragrafos"
+      },
+      "en": {
+        "value": "Paragraph"
+      },
+      "es": {
+        "value": "Párrafo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پاراگراف",
+        "romanization": "paragraf"
+      },
+      "fi": {
+        "value": "Kappale"
+      },
+      "fil": {
+        "value": "Talata"
+      },
+      "fr": {
+        "value": "Paragraphe",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Alt"
+      },
+      "ha": {
+        "value": "Sakin layi"
+      },
+      "he": {
+        "value": "פסקה",
+        "romanization": "piska"
+      },
+      "hi": {
+        "value": "अनुच्छेद",
+        "romanization": "anuchchhed"
+      },
+      "hu": {
+        "value": "Bekezdés"
+      },
+      "hr": {
+        "value": "Odlomak"
+      },
+      "id": {
+        "value": "Paragraf"
+      },
+      "is": {
+        "value": "Efnisgrein"
+      },
+      "it": {
+        "value": "Paragrafo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "段落",
+        "hiragana": "だんらく",
+        "katakana": "ダンラク",
+        "kanji": "段落",
+        "romanization": "danraku"
+      },
+      "ko": {
+        "value": "문단",
+        "romanization": "mundan"
+      },
+      "lt": {
+        "value": "Pastraipa"
+      },
+      "lv": {
+        "value": "Rindkopa"
+      },
+      "mn": {
+        "value": "Догол мөр",
+        "romanization": "Dogol mör"
+      },
+      "ms": {
+        "value": "Perenggan"
+      },
+      "nb": {
+        "value": "Avsnitt",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Alinea",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Akapit"
+      },
+      "pt-BR": {
+        "value": "Parágrafo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Parágrafo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Paragraf"
+      },
+      "ru": {
+        "value": "Абзац",
+        "romanization": "Abzats"
+      },
+      "sk": {
+        "value": "Odstavec"
+      },
+      "sl": {
+        "value": "Odstavek"
+      },
+      "sq": {
+        "value": "Paragraf"
+      },
+      "sv": {
+        "value": "Stycke",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Aya"
+      },
+      "th": {
+        "value": "ย่อหน้า",
+        "romanization": "yo na"
+      },
+      "tr": {
+        "value": "Paragraf"
+      },
+      "uk": {
+        "value": "Абзац",
+        "romanization": "Abzats"
+      },
+      "ur": {
+        "value": "پیرا",
+        "romanization": "pairā"
+      },
+      "uz": {
+        "value": "Paragraf"
+      },
+      "vi": {
+        "value": "Đoạn văn"
+      },
+      "zh": {
+        "value": "段落",
+        "romanization": "duànluò"
+      }
+    },
+    "biography": {
+      "ar": {
+        "value": "سيرة",
+        "romanization": "sira"
+      },
+      "az": {
+        "value": "Bioqrafiya"
+      },
+      "be": {
+        "value": "Біяграфія"
+      },
+      "bg": {
+        "value": "Биография",
+        "romanization": "Biografiya"
+      },
+      "bn": {
+        "value": "জীবনী",
+        "romanization": "jiboni"
+      },
+      "ca": {
+        "value": "Biografia",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Biografie"
+      },
+      "da": {
+        "value": "Biografi",
+        "article": "en"
+      },
+      "de": {
+        "value": "Biografie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βιογραφία",
+        "article": "η",
+        "romanization": "Viografia"
+      },
+      "en": {
+        "value": "Biography"
+      },
+      "es": {
+        "value": "Biografía",
+        "article": "la"
+      },
+      "fa": {
+        "value": "زندگینامه",
+        "romanization": "zendeginameh"
+      },
+      "fi": {
+        "value": "Elämäkerta"
+      },
+      "fil": {
+        "value": "Talambuhay"
+      },
+      "fr": {
+        "value": "Biographie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Beathaisnéis"
+      },
+      "ha": {
+        "value": "Tarihin rayuwa"
+      },
+      "he": {
+        "value": "ביוגרפיה",
+        "romanization": "biografia"
+      },
+      "hi": {
+        "value": "जीवनी",
+        "romanization": "jīvnī"
+      },
+      "hu": {
+        "value": "Életrajz"
+      },
+      "hr": {
+        "value": "Biografija"
+      },
+      "id": {
+        "value": "Biografi"
+      },
+      "is": {
+        "value": "Ævisaga"
+      },
+      "it": {
+        "value": "Biografia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "伝記",
+        "hiragana": "でんき",
+        "katakana": "デンキ",
+        "kanji": "伝記",
+        "romanization": "denki"
+      },
+      "ko": {
+        "value": "전기",
+        "romanization": "jeongi"
+      },
+      "lt": {
+        "value": "Biografija"
+      },
+      "lv": {
+        "value": "Biogrāfija"
+      },
+      "mn": {
+        "value": "Намтар",
+        "romanization": "Namtar"
+      },
+      "ms": {
+        "value": "Biografi"
+      },
+      "nb": {
+        "value": "Biografi",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Biografie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Biografia"
+      },
+      "pt-BR": {
+        "value": "Biografia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Biografia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Biografie"
+      },
+      "ru": {
+        "value": "Биография",
+        "romanization": "Biografiya"
+      },
+      "sk": {
+        "value": "Biografia"
+      },
+      "sl": {
+        "value": "Biografija"
+      },
+      "sq": {
+        "value": "Biografi"
+      },
+      "sv": {
+        "value": "Biografi",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Wasifu"
+      },
+      "th": {
+        "value": "ชีวประวัติ",
+        "romanization": "chiwaprawat"
+      },
+      "tr": {
+        "value": "Biyografi"
+      },
+      "uk": {
+        "value": "Біографія",
+        "romanization": "Biohrafiya"
+      },
+      "ur": {
+        "value": "سوانح عمری",
+        "romanization": "sawāneh umrī"
+      },
+      "uz": {
+        "value": "Tarjimai hol"
+      },
+      "vi": {
+        "value": "Tiểu sử"
+      },
+      "zh": {
+        "value": "传记",
+        "romanization": "zhuànjì"
+      }
+    },
+    "autobiography": {
+      "ar": {
+        "value": "سيرة ذاتية",
+        "romanization": "sira dhatiyya"
+      },
+      "az": {
+        "value": "Avtobioqrafiya"
+      },
+      "be": {
+        "value": "Аўтабіяграфія"
+      },
+      "bg": {
+        "value": "Автобиография",
+        "romanization": "Avtobiografiya"
+      },
+      "bn": {
+        "value": "আত্মজীবনী",
+        "romanization": "atmojiboni"
+      },
+      "ca": {
+        "value": "Autobiografia",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Autobiografie"
+      },
+      "da": {
+        "value": "Selvbiografi",
+        "article": "en"
+      },
+      "de": {
+        "value": "Autobiografie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αυτοβιογραφία",
+        "article": "η",
+        "romanization": "Aftoviografia"
+      },
+      "en": {
+        "value": "Autobiography"
+      },
+      "es": {
+        "value": "Autobiografía",
+        "article": "la"
+      },
+      "fa": {
+        "value": "خودزندگینامه",
+        "romanization": "khodzendeginameh"
+      },
+      "fi": {
+        "value": "Omaelämäkerta"
+      },
+      "fil": {
+        "value": "Awtobiyograpiya"
+      },
+      "fr": {
+        "value": "Autobiographie",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Féinbheathaisnéis"
+      },
+      "ha": {
+        "value": "Tarihin rayuwa na kai"
+      },
+      "he": {
+        "value": "אוטוביוגרפיה",
+        "romanization": "otobiografia"
+      },
+      "hi": {
+        "value": "आत्मकथा",
+        "romanization": "ātmakathā"
+      },
+      "hu": {
+        "value": "Önéletrajz"
+      },
+      "hr": {
+        "value": "Autobiografija"
+      },
+      "id": {
+        "value": "Autobiografi"
+      },
+      "is": {
+        "value": "Sjálfsævisaga"
+      },
+      "it": {
+        "value": "Autobiografia",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "自伝",
+        "hiragana": "じでん",
+        "katakana": "ジデン",
+        "kanji": "自伝",
+        "romanization": "jiden"
+      },
+      "ko": {
+        "value": "자서전",
+        "romanization": "jaseojeon"
+      },
+      "lt": {
+        "value": "Autobiografija"
+      },
+      "lv": {
+        "value": "Autobiogrāfija"
+      },
+      "mn": {
+        "value": "Өөрийн намтар",
+        "romanization": "Ööriyn namtar"
+      },
+      "ms": {
+        "value": "Autobiografi"
+      },
+      "nb": {
+        "value": "Selvbiografi",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Autobiografie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Autobiografia"
+      },
+      "pt-BR": {
+        "value": "Autobiografia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Autobiografia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Autobiografie"
+      },
+      "ru": {
+        "value": "Автобиография",
+        "romanization": "Avtobiografiya"
+      },
+      "sk": {
+        "value": "Autobiografia"
+      },
+      "sl": {
+        "value": "Avtobiografija"
+      },
+      "sq": {
+        "value": "Autobiografi"
+      },
+      "sv": {
+        "value": "Självbiografi",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tawasifu"
+      },
+      "th": {
+        "value": "อัตชีวประวัติ",
+        "romanization": "atchiwaprawat"
+      },
+      "tr": {
+        "value": "Otobiyografi"
+      },
+      "uk": {
+        "value": "Автобіографія",
+        "romanization": "Avtobiohrafiya"
+      },
+      "ur": {
+        "value": "آپ بیتی",
+        "romanization": "āp bītī"
+      },
+      "uz": {
+        "value": "Avtobiografiya"
+      },
+      "vi": {
+        "value": "Tự truyện"
+      },
+      "zh": {
+        "value": "自传",
+        "romanization": "zìzhuàn"
+      }
+    }
+  }
+}

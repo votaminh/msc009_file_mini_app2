@@ -1,0 +1,955 @@
+[
+  {
+    "name": "group_01",
+    "categories": [
+      {
+        "key": "hangul",
+        "requiredStars": 0
+      },
+      {
+        "key": "korean_number",
+        "requiredStars": 0
+      },
+      {
+        "key": "people",
+        "requiredStars": 0
+      },
+      {
+        "key": "colors",
+        "requiredStars": 0
+      }
+    ]
+  },
+  {
+    "name": "group_02",
+    "categories": [
+      {
+        "key": "greetings",
+        "requiredStars": 3
+      },
+      {
+        "key": "animals",
+        "requiredStars": 6
+      },
+      {
+        "key": "fruits",
+        "requiredStars": 9
+      },
+      {
+        "key": "beverages",
+        "requiredStars": 12
+      }
+    ]
+  },
+  {
+    "name": "group_03",
+    "categories": [
+      {
+        "key": "pronouns",
+        "requiredStars": 21
+      },
+      {
+        "key": "body",
+        "requiredStars": 24
+      },
+      {
+        "key": "week",
+        "requiredStars": 27
+      },
+      {
+        "key": "clothing",
+        "requiredStars": 30
+      }
+    ]
+  },
+  {
+    "name": "group_04",
+    "categories": [
+      {
+        "key": "greetings_2",
+        "requiredStars": 33
+      },
+      {
+        "key": "korean_number_2",
+        "requiredStars": 36
+      },
+      {
+        "key": "family",
+        "requiredStars": 39
+      },
+      {
+        "key": "house",
+        "requiredStars": 42
+      }
+    ]
+  },
+  {
+    "name": "group_05",
+    "categories": [
+      {
+        "key": "transport",
+        "requiredStars": 45
+      },
+      {
+        "key": "adjectives",
+        "requiredStars": 48
+      },
+      {
+        "key": "food",
+        "requiredStars": 51
+      },
+      {
+        "key": "living_room",
+        "requiredStars": 54
+      }
+    ]
+  },
+  {
+    "name": "group_06",
+    "categories": [
+      {
+        "key": "months",
+        "requiredStars": 57
+      },
+      {
+        "key": "professions",
+        "requiredStars": 60
+      },
+      {
+        "key": "time",
+        "requiredStars": 63
+      },
+      {
+        "key": "kitchen",
+        "requiredStars": 66
+      }
+    ]
+  },
+  {
+    "name": "group_07",
+    "categories": [
+      {
+        "key": "head",
+        "requiredStars": 69
+      },
+      {
+        "key": "breakfast",
+        "requiredStars": 72
+      },
+      {
+        "key": "korean_number_3",
+        "requiredStars": 75
+      },
+      {
+        "key": "accessories",
+        "requiredStars": 78
+      }
+    ]
+  },
+  {
+    "name": "group_08",
+    "categories": [
+      {
+        "key": "animals_2",
+        "requiredStars": 81
+      },
+      {
+        "key": "verbs",
+        "requiredStars": 84
+      },
+      {
+        "key": "bedroom",
+        "requiredStars": 87
+      },
+      {
+        "key": "place",
+        "requiredStars": 90
+      }
+    ]
+  },
+  {
+    "name": "group_09",
+    "categories": [
+      {
+        "key": "seasons",
+        "requiredStars": 93
+      },
+      {
+        "key": "office",
+        "requiredStars": 96
+      },
+      {
+        "key": "adjectives_2",
+        "requiredStars": 99
+      },
+      {
+        "key": "korean_number_4",
+        "requiredStars": 102
+      }
+    ]
+  },
+  {
+    "name": "group_10",
+    "categories": [
+      {
+        "key": "bathroom",
+        "requiredStars": 105
+      },
+      {
+        "key": "grammar",
+        "requiredStars": 108
+      },
+      {
+        "key": "sports",
+        "requiredStars": 111
+      },
+      {
+        "key": "vegetables",
+        "requiredStars": 114
+      }
+    ]
+  },
+  {
+    "name": "group_11",
+    "categories": [
+      {
+        "key": "family_2",
+        "requiredStars": 117
+      },
+      {
+        "key": "condiments",
+        "requiredStars": 120
+      },
+      {
+        "key": "verbs_2",
+        "requiredStars": 123
+      },
+      {
+        "key": "dessert",
+        "requiredStars": 126
+      }
+    ]
+  },
+  {
+    "name": "group_12",
+    "categories": [
+      {
+        "key": "localization",
+        "requiredStars": 129
+      },
+      {
+        "key": "professions_2",
+        "requiredStars": 132
+      },
+      {
+        "key": "clothing_2",
+        "requiredStars": 135
+      },
+      {
+        "key": "grammar_2",
+        "requiredStars": 138
+      }
+    ]
+  },
+  {
+    "name": "group_13",
+    "categories": [
+      {
+        "key": "house_2",
+        "requiredStars": 141
+      },
+      {
+        "key": "adjectives_3",
+        "requiredStars": 144
+      },
+      {
+        "key": "kitchen_2",
+        "requiredStars": 147
+      },
+      {
+        "key": "music",
+        "requiredStars": 150
+      }
+    ]
+  },
+  {
+    "name": "group_14",
+    "categories": [
+      {
+        "key": "body_2",
+        "requiredStars": 153
+      },
+      {
+        "key": "bathroom_2",
+        "requiredStars": 156
+      },
+      {
+        "key": "verbs_3",
+        "requiredStars": 159
+      },
+      {
+        "key": "accessories_2",
+        "requiredStars": 162
+      }
+    ]
+  },
+  {
+    "name": "group_15",
+    "categories": [
+      {
+        "key": "fruits_2",
+        "requiredStars": 165
+      },
+      {
+        "key": "people_2",
+        "requiredStars": 168
+      },
+      {
+        "key": "office_2",
+        "requiredStars": 171
+      },
+      {
+        "key": "essence_of_life",
+        "requiredStars": 174
+      }
+    ]
+  },
+  {
+    "name": "group_16",
+    "categories": [
+      {
+        "key": "sino_number",
+        "requiredStars": 177
+      },
+      {
+        "key": "place_2",
+        "requiredStars": 180
+      },
+      {
+        "key": "signs",
+        "requiredStars": 183
+      },
+      {
+        "key": "nature",
+        "requiredStars": 186
+      }
+    ]
+  },
+  {
+    "name": "group_17",
+    "categories": [
+      {
+        "key": "verbs_4",
+        "requiredStars": 189
+      },
+      {
+        "key": "aquatic",
+        "requiredStars": 192
+      },
+      {
+        "key": "transport_2",
+        "requiredStars": 195
+      },
+      {
+        "key": "drugstore",
+        "requiredStars": 198
+      }
+    ]
+  },
+  {
+    "name": "group_18",
+    "categories": [
+      {
+        "key": "feelings",
+        "requiredStars": 201
+      },
+      {
+        "key": "weather",
+        "requiredStars": 204
+      },
+      {
+        "key": "symptoms",
+        "requiredStars": 207
+      },
+      {
+        "key": "meat",
+        "requiredStars": 210
+      }
+    ]
+  },
+  {
+    "name": "group_19",
+    "categories": [
+      {
+        "key": "astronomy",
+        "requiredStars": 213
+      },
+      {
+        "key": "professions_3",
+        "requiredStars": 216
+      },
+      {
+        "key": "hobbies",
+        "requiredStars": 219
+      },
+      {
+        "key": "verbs_5",
+        "requiredStars": 222
+      }
+    ]
+  },
+  {
+    "name": "group_20",
+    "categories": [
+      {
+        "key": "holidays",
+        "requiredStars": 225
+      },
+      {
+        "key": "beach",
+        "requiredStars": 228
+      },
+      {
+        "key": "place_3",
+        "requiredStars": 231
+      },
+      {
+        "key": "shopping",
+        "requiredStars": 234
+      }
+    ]
+  },
+  {
+    "name": "group_21",
+    "categories": [
+      {
+        "key": "electronic",
+        "requiredStars": 237
+      },
+      {
+        "key": "sports_2",
+        "requiredStars": 240
+      },
+      {
+        "key": "travels",
+        "requiredStars": 243
+      },
+      {
+        "key": "vegetables_2",
+        "requiredStars": 246
+      }
+    ]
+  },
+  {
+    "name": "group_22",
+    "categories": [
+      {
+        "key": "celebrations",
+        "requiredStars": 249
+      },
+      {
+        "key": "insects",
+        "requiredStars": 252
+      },
+      {
+        "key": "materials",
+        "requiredStars": 255
+      },
+      {
+        "key": "supermarket",
+        "requiredStars": 258
+      }
+    ]
+  },
+  {
+    "name": "group_23",
+    "categories": [
+      {
+        "key": "laundry",
+        "requiredStars": 261
+      },
+      {
+        "key": "bank",
+        "requiredStars": 264
+      },
+      {
+        "key": "birds",
+        "requiredStars": 267
+      },
+      {
+        "key": "food_2",
+        "requiredStars": 270
+      }
+    ]
+  },
+  {
+    "name": "group_24",
+    "categories": [
+      {
+        "key": "school_subjects",
+        "requiredStars": 273
+      },
+      {
+        "key": "sino_number_2",
+        "requiredStars": 276
+      },
+      {
+        "key": "movies",
+        "requiredStars": 279
+      },
+      {
+        "key": "professions_4",
+        "requiredStars": 282
+      }
+    ]
+  },
+  {
+    "name": "group_25",
+    "categories": [
+      {
+        "key": "geography",
+        "requiredStars": 285
+      },
+      {
+        "key": "weather_2",
+        "requiredStars": 288
+      },
+      {
+        "key": "hospital",
+        "requiredStars": 291
+      },
+      {
+        "key": "nature_2",
+        "requiredStars": 294
+      }
+    ]
+  },
+  {
+    "name": "group_26",
+    "categories": [
+      {
+        "key": "adjectives_4",
+        "requiredStars": 297
+      },
+      {
+        "key": "math",
+        "requiredStars": 300
+      },
+      {
+        "key": "party_supplies",
+        "requiredStars": 303
+      },
+      {
+        "key": "feelings_2",
+        "requiredStars": 306
+      }
+    ]
+  },
+  {
+    "name": "group_27",
+    "categories": [
+      {
+        "key": "sports_equipment",
+        "requiredStars": 309
+      },
+      {
+        "key": "business",
+        "requiredStars": 312
+      },
+      {
+        "key": "plants",
+        "requiredStars": 315
+      },
+      {
+        "key": "internet",
+        "requiredStars": 318
+      }
+    ]
+  },
+  {
+    "name": "group_28",
+    "categories": [
+      {
+        "key": "garden",
+        "requiredStars": 321
+      },
+      {
+        "key": "supermarket_2",
+        "requiredStars": 324
+      },
+      {
+        "key": "flowers",
+        "requiredStars": 327
+      },
+      {
+        "key": "politic",
+        "requiredStars": 330
+      }
+    ]
+  },
+  {
+    "name": "group_29",
+    "categories": [
+      {
+        "key": "travels_2",
+        "requiredStars": 333
+      },
+      {
+        "key": "astronomy_2",
+        "requiredStars": 336
+      },
+      {
+        "key": "sino_number_3",
+        "requiredStars": 339
+      },
+      {
+        "key": "verbs_6",
+        "requiredStars": 342
+      }
+    ]
+  },
+  {
+    "name": "group_30",
+    "categories": [
+      {
+        "key": "social_media",
+        "requiredStars": 345
+      },
+      {
+        "key": "shopping_2",
+        "requiredStars": 348
+      },
+      {
+        "key": "travel_items",
+        "requiredStars": 351
+      },
+      {
+        "key": "adjectives_5",
+        "requiredStars": 354
+      }
+    ]
+  },
+  {
+    "name": "group_31",
+    "categories": [
+      {
+        "key": "tools",
+        "requiredStars": 357
+      },
+      {
+        "key": "travels_3",
+        "requiredStars": 360
+      },
+      {
+        "key": "verbs_7",
+        "requiredStars": 363
+      },
+      {
+        "key": "public_transport",
+        "requiredStars": 366
+      }
+    ]
+  },
+  {
+    "name": "group_32",
+    "categories": [
+      {
+        "key": "organs",
+        "requiredStars": 369
+      },
+      {
+        "key": "level_of_education",
+        "requiredStars": 372
+      },
+      {
+        "key": "politic_2",
+        "requiredStars": 375
+      },
+      {
+        "key": "diseases",
+        "requiredStars": 378
+      }
+    ]
+  },
+  {
+    "name": "group_33",
+    "categories": [
+      {
+        "key": "video_games",
+        "requiredStars": 381
+      },
+      {
+        "key": "gatherings",
+        "requiredStars": 384
+      },
+      {
+        "key": "adjectives_6",
+        "requiredStars": 387
+      },
+      {
+        "key": "sino_number_4",
+        "requiredStars": 390
+      }
+    ]
+  },
+  {
+    "name": "group_34",
+    "categories": [
+      {
+        "key": "camping",
+        "requiredStars": 393
+      },
+      {
+        "key": "verbs_8",
+        "requiredStars": 396
+      },
+      {
+        "key": "literature",
+        "requiredStars": 399
+      },
+      {
+        "key": "car",
+        "requiredStars": 402
+      }
+    ]
+  },
+  {
+    "name": "group_35",
+    "categories": [
+      {
+        "key": "exercises",
+        "requiredStars": 405
+      },
+      {
+        "key": "virtues",
+        "requiredStars": 408
+      },
+      {
+        "key": "stadium",
+        "requiredStars": 411
+      },
+      {
+        "key": "adjectives_7",
+        "requiredStars": 414
+      }
+    ]
+  },
+  {
+    "name": "group_36",
+    "categories": [
+      {
+        "key": "gatherings_2",
+        "requiredStars": 417
+      },
+      {
+        "key": "sports_equipment_2",
+        "requiredStars": 420
+      },
+      {
+        "key": "makeup",
+        "requiredStars": 423
+      },
+      {
+        "key": "business_2",
+        "requiredStars": 426
+      }
+    ]
+  },
+  {
+    "name": "group_37",
+    "categories": [
+      {
+        "key": "board_games",
+        "requiredStars": 429
+      },
+      {
+        "key": "pasta",
+        "requiredStars": 432
+      },
+      {
+        "key": "kids",
+        "requiredStars": 435
+      },
+      {
+        "key": "dances",
+        "requiredStars": 438
+      }
+    ]
+  },
+  {
+    "name": "group_38",
+    "categories": [
+      {
+        "key": "circus",
+        "requiredStars": 441
+      },
+      {
+        "key": "car_2",
+        "requiredStars": 444
+      },
+      {
+        "key": "art",
+        "requiredStars": 447
+      },
+      {
+        "key": "amusement_park",
+        "requiredStars": 450
+      }
+    ]
+  },
+  {
+    "name": "group_39",
+    "categories": [
+      {
+        "key": "verbs_9",
+        "requiredStars": 453
+      },
+      {
+        "key": "materials_2",
+        "requiredStars": 456
+      },
+      {
+        "key": "zodiac",
+        "requiredStars": 459
+      },
+      {
+        "key": "punctuation_marks",
+        "requiredStars": 462
+      }
+    ]
+  },
+  {
+    "name": "group_40",
+    "categories": [
+      {
+        "key": "animals_3",
+        "requiredStars": 465
+      },
+      {
+        "key": "mythical",
+        "requiredStars": 468
+      },
+      {
+        "key": "physics",
+        "requiredStars": 471
+      },
+      {
+        "key": "birds_2",
+        "requiredStars": 474
+      }
+    ]
+  },
+  {
+    "name": "group_41",
+    "categories": [
+      {
+        "key": "water_park",
+        "requiredStars": 477
+      },
+      {
+        "key": "wellness",
+        "requiredStars": 480
+      },
+      {
+        "key": "museum",
+        "requiredStars": 483
+      },
+      {
+        "key": "math_2",
+        "requiredStars": 486
+      }
+    ]
+  },
+  {
+    "name": "group_42",
+    "categories": [
+      {
+        "key": "nail_care",
+        "requiredStars": 489
+      },
+      {
+        "key": "natural_phenomena",
+        "requiredStars": 492
+      },
+      {
+        "key": "animals_4",
+        "requiredStars": 495
+      },
+      {
+        "key": "gatherings_3",
+        "requiredStars": 498
+      }
+    ]
+  },
+  {
+    "name": "group_43",
+    "categories": [
+      {
+        "key": "personal_care",
+        "requiredStars": 501
+      },
+      {
+        "key": "punctuation_marks_2",
+        "requiredStars": 504
+      },
+      {
+        "key": "adjectives_8",
+        "requiredStars": 507
+      },
+      {
+        "key": "geography_2",
+        "requiredStars": 510
+      }
+    ]
+  },
+  {
+    "name": "group_44",
+    "categories": [
+      {
+        "key": "chemistry",
+        "requiredStars": 513
+      },
+      {
+        "key": "mythical_2",
+        "requiredStars": 516
+      },
+      {
+        "key": "makeup_2",
+        "requiredStars": 519
+      },
+      {
+        "key": "materials_3",
+        "requiredStars": 522
+      },
+      {
+        "key": "investment",
+        "requiredStars": 525
+      }
+    ]
+  },
+  {
+    "name": "group_45",
+    "categories": [
+      {
+        "key": "astronomy_3",
+        "requiredStars": 528
+      },
+      {
+        "key": "magical_places",
+        "requiredStars": 531
+      },
+      {
+        "key": "card_games",
+        "requiredStars": 534
+      },
+      {
+        "key": "puzzles",
+        "requiredStars": 537
+      },
+      {
+        "key": "mystic_artifacts",
+        "requiredStars": 540
+      }
+    ]
+  }
+]

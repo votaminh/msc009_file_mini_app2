@@ -1,0 +1,3105 @@
+{
+  "default": {
+    "heart": {
+      "with_image": true,
+      "ar": {
+        "value": "قلب",
+        "romanization": "qalb"
+      },
+      "az": {
+        "value": "Ürək"
+      },
+      "be": {
+        "value": "Сэрца"
+      },
+      "bg": {
+        "value": "Сърце",
+        "romanization": "Sartse"
+      },
+      "bn": {
+        "value": "হৃৎপিণ্ড",
+        "romanization": "hritpinḍo"
+      },
+      "ca": {
+        "value": "Cor",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Srdce"
+      },
+      "da": {
+        "value": "Hjerte",
+        "article": "et"
+      },
+      "de": {
+        "value": "Herz",
+        "article": "das"
+      },
+      "el": {
+        "value": "Καρδιά",
+        "article": "η",
+        "romanization": "Kardia"
+      },
+      "en": {
+        "value": "Heart"
+      },
+      "es": {
+        "value": "Corazón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "قلب",
+        "romanization": "ghalb"
+      },
+      "fi": {
+        "value": "Sydän"
+      },
+      "fil": {
+        "value": "Puso"
+      },
+      "fr": {
+        "value": "Cœur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Croí"
+      },
+      "ha": {
+        "value": "Zuciya"
+      },
+      "he": {
+        "value": "לב",
+        "romanization": "lev"
+      },
+      "hi": {
+        "value": "हृदय",
+        "romanization": "hriday"
+      },
+      "hu": {
+        "value": "Szív"
+      },
+      "hr": {
+        "value": "Srce"
+      },
+      "id": {
+        "value": "Jantung"
+      },
+      "is": {
+        "value": "Hjarta"
+      },
+      "it": {
+        "value": "Cuore",
+        "article": "il"
+      },
+      "ja": {
+        "value": "心臓",
+        "hiragana": "しんぞう",
+        "katakana": "シンゾウ",
+        "kanji": "心臓",
+        "romanization": "shinzō"
+      },
+      "ko": {
+        "value": "심장",
+        "romanization": "simjang"
+      },
+      "lt": {
+        "value": "Širdis"
+      },
+      "lv": {
+        "value": "Sirds"
+      },
+      "mn": {
+        "value": "Зүрх",
+        "romanization": "Zürkh"
+      },
+      "ms": {
+        "value": "Jantung"
+      },
+      "nb": {
+        "value": "Hjerte",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Hart",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Serce"
+      },
+      "pt-BR": {
+        "value": "Coração",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Coração",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Inimă"
+      },
+      "ru": {
+        "value": "Сердце",
+        "romanization": "Serdtse"
+      },
+      "sk": {
+        "value": "Srdce"
+      },
+      "sl": {
+        "value": "Srce"
+      },
+      "sq": {
+        "value": "Zemër"
+      },
+      "sv": {
+        "value": "Hjärta",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Moyo"
+      },
+      "th": {
+        "value": "หัวใจ",
+        "romanization": "huachai"
+      },
+      "tr": {
+        "value": "Kalp"
+      },
+      "uk": {
+        "value": "Серце",
+        "romanization": "Sertse"
+      },
+      "ur": {
+        "value": "دل",
+        "romanization": "dil"
+      },
+      "uz": {
+        "value": "Yurak"
+      },
+      "vi": {
+        "value": "Tim"
+      },
+      "zh": {
+        "value": "心脏",
+        "romanization": "xīnzàng"
+      }
+    },
+    "brain": {
+      "with_image": true,
+      "ar": {
+        "value": "دماغ",
+        "romanization": "dimagh"
+      },
+      "az": {
+        "value": "Beyin"
+      },
+      "be": {
+        "value": "Галаўны мозг"
+      },
+      "bg": {
+        "value": "Мозък",
+        "romanization": "Mozak"
+      },
+      "bn": {
+        "value": "মস্তিষ্ক",
+        "romanization": "mostishko"
+      },
+      "ca": {
+        "value": "Cervell",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Mozek"
+      },
+      "da": {
+        "value": "Hjerne",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gehirn",
+        "article": "das"
+      },
+      "el": {
+        "value": "Εγκέφαλος",
+        "article": "ο",
+        "romanization": "Engefalos"
+      },
+      "en": {
+        "value": "Brain"
+      },
+      "es": {
+        "value": "Cerebro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مغز",
+        "romanization": "maghz"
+      },
+      "fi": {
+        "value": "Aivot"
+      },
+      "fil": {
+        "value": "Utak"
+      },
+      "fr": {
+        "value": "Cerveau",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Inchinn"
+      },
+      "ha": {
+        "value": "Kwakwalwa"
+      },
+      "he": {
+        "value": "מוח",
+        "romanization": "moakh"
+      },
+      "hi": {
+        "value": "मस्तिष्क",
+        "romanization": "mastishk"
+      },
+      "hu": {
+        "value": "Agy"
+      },
+      "hr": {
+        "value": "Mozak"
+      },
+      "id": {
+        "value": "Otak"
+      },
+      "is": {
+        "value": "Heili"
+      },
+      "it": {
+        "value": "Cervello",
+        "article": "il"
+      },
+      "ja": {
+        "value": "脳",
+        "hiragana": "のう",
+        "katakana": "ノウ",
+        "kanji": "脳",
+        "romanization": "nō"
+      },
+      "ko": {
+        "value": "뇌",
+        "romanization": "noe"
+      },
+      "lt": {
+        "value": "Smegenys"
+      },
+      "lv": {
+        "value": "Smadzenes"
+      },
+      "mn": {
+        "value": "Тархи",
+        "romanization": "Tarkhi"
+      },
+      "ms": {
+        "value": "Otak"
+      },
+      "nb": {
+        "value": "Hjerne",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Hersenen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Mózg"
+      },
+      "pt-BR": {
+        "value": "Cérebro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cérebro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Creier"
+      },
+      "ru": {
+        "value": "Мозг",
+        "romanization": "Mozg"
+      },
+      "sk": {
+        "value": "Mozog"
+      },
+      "sl": {
+        "value": "Možgani"
+      },
+      "sq": {
+        "value": "Tru"
+      },
+      "sv": {
+        "value": "Hjärna",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ubongo"
+      },
+      "th": {
+        "value": "สมอง",
+        "romanization": "samong"
+      },
+      "tr": {
+        "value": "Beyin"
+      },
+      "uk": {
+        "value": "Мозок",
+        "romanization": "Mozok"
+      },
+      "ur": {
+        "value": "دماغ",
+        "romanization": "dimāgh"
+      },
+      "uz": {
+        "value": "Miya"
+      },
+      "vi": {
+        "value": "Não"
+      },
+      "zh": {
+        "value": "大脑",
+        "romanization": "dànǎo"
+      }
+    },
+    "stomach": {
+      "with_image": true,
+      "ar": {
+        "value": "معدة",
+        "romanization": "mi'da"
+      },
+      "az": {
+        "value": "Mədə"
+      },
+      "be": {
+        "value": "Страўнік"
+      },
+      "bg": {
+        "value": "Стомах",
+        "romanization": "Stomah"
+      },
+      "bn": {
+        "value": "পাকস্থলী",
+        "romanization": "pakostholi"
+      },
+      "ca": {
+        "value": "Estómac",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Žaludek"
+      },
+      "da": {
+        "value": "Mavesæk",
+        "article": "en"
+      },
+      "de": {
+        "value": "Magen",
+        "article": "der"
+      },
+      "el": {
+        "value": "Στομάχι",
+        "article": "το",
+        "romanization": "Stomachi"
+      },
+      "en": {
+        "value": "Stomach"
+      },
+      "es": {
+        "value": "Estómago",
+        "article": "el"
+      },
+      "fa": {
+        "value": "معده",
+        "romanization": "me'deh"
+      },
+      "fi": {
+        "value": "Mahalaukku"
+      },
+      "fil": {
+        "value": "Sikmura"
+      },
+      "fr": {
+        "value": "Estomac",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Goile"
+      },
+      "ha": {
+        "value": "Ciki"
+      },
+      "he": {
+        "value": "קיבה",
+        "romanization": "keva"
+      },
+      "hi": {
+        "value": "आमाशय",
+        "romanization": "āmāshay"
+      },
+      "hu": {
+        "value": "Gyomor"
+      },
+      "hr": {
+        "value": "Želudac"
+      },
+      "id": {
+        "value": "Lambung"
+      },
+      "is": {
+        "value": "Magi"
+      },
+      "it": {
+        "value": "Stomaco",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "胃",
+        "hiragana": "い",
+        "katakana": "イ",
+        "kanji": "胃",
+        "romanization": "i"
+      },
+      "ko": {
+        "value": "위",
+        "romanization": "wi"
+      },
+      "lt": {
+        "value": "Skrandis"
+      },
+      "lv": {
+        "value": "Kuņģis"
+      },
+      "mn": {
+        "value": "Ходоод",
+        "romanization": "Khodood"
+      },
+      "ms": {
+        "value": "Perut"
+      },
+      "nb": {
+        "value": "Magesekk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Maag",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Żołądek"
+      },
+      "pt-BR": {
+        "value": "Estômago",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Estômago",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Stomac"
+      },
+      "ru": {
+        "value": "Желудок",
+        "romanization": "Zheludok"
+      },
+      "sk": {
+        "value": "Žalúdok"
+      },
+      "sl": {
+        "value": "Želodec"
+      },
+      "sq": {
+        "value": "Stomak"
+      },
+      "sv": {
+        "value": "Magsäck",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tumbo"
+      },
+      "th": {
+        "value": "กระเพาะอาหาร",
+        "romanization": "kraphao ahan"
+      },
+      "tr": {
+        "value": "Mide"
+      },
+      "uk": {
+        "value": "Шлунок",
+        "romanization": "Shlunok"
+      },
+      "ur": {
+        "value": "معدہ",
+        "romanization": "meda"
+      },
+      "uz": {
+        "value": "Oshqozon"
+      },
+      "vi": {
+        "value": "Dạ dày"
+      },
+      "zh": {
+        "value": "胃",
+        "romanization": "wèi"
+      }
+    },
+    "lung": {
+      "with_image": true,
+      "ar": {
+        "value": "رئة",
+        "romanization": "ri'a"
+      },
+      "az": {
+        "value": "Ağciyər"
+      },
+      "be": {
+        "value": "Лёгкае"
+      },
+      "bg": {
+        "value": "Бял дроб",
+        "romanization": "Byal drob"
+      },
+      "bn": {
+        "value": "ফুসফুস",
+        "romanization": "phusphus"
+      },
+      "ca": {
+        "value": "Pulmó",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Plíce"
+      },
+      "da": {
+        "value": "Lunge",
+        "article": "en"
+      },
+      "de": {
+        "value": "Lunge",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πνεύμονας",
+        "article": "ο",
+        "romanization": "Pnevmonas"
+      },
+      "en": {
+        "value": "Lung"
+      },
+      "es": {
+        "value": "Pulmón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شُش",
+        "romanization": "shosh"
+      },
+      "fi": {
+        "value": "Keuhko"
+      },
+      "fil": {
+        "value": "Baga"
+      },
+      "fr": {
+        "value": "Poumon",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Scamhóg"
+      },
+      "ha": {
+        "value": "Huhu"
+      },
+      "he": {
+        "value": "ריאה",
+        "romanization": "re'a"
+      },
+      "hi": {
+        "value": "फेफड़ा",
+        "romanization": "phephaṛā"
+      },
+      "hu": {
+        "value": "Tüdő"
+      },
+      "hr": {
+        "value": "Pluća"
+      },
+      "id": {
+        "value": "Paru-paru"
+      },
+      "is": {
+        "value": "Lunga"
+      },
+      "it": {
+        "value": "Polmone",
+        "article": "il"
+      },
+      "ja": {
+        "value": "肺",
+        "hiragana": "はい",
+        "katakana": "ハイ",
+        "kanji": "肺",
+        "romanization": "hai"
+      },
+      "ko": {
+        "value": "폐",
+        "romanization": "pye"
+      },
+      "lt": {
+        "value": "Plaučiai"
+      },
+      "lv": {
+        "value": "Plauša"
+      },
+      "mn": {
+        "value": "Уушги",
+        "romanization": "Uushgi"
+      },
+      "ms": {
+        "value": "Paru-paru"
+      },
+      "nb": {
+        "value": "Lunge",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Long",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Płuco"
+      },
+      "pt-BR": {
+        "value": "Pulmão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pulmão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Plămân"
+      },
+      "ru": {
+        "value": "Лёгкое",
+        "romanization": "Lëgkoye"
+      },
+      "sk": {
+        "value": "Pľúca"
+      },
+      "sl": {
+        "value": "Pljuča"
+      },
+      "sq": {
+        "value": "Mushkëri"
+      },
+      "sv": {
+        "value": "Lunga",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Pafu"
+      },
+      "th": {
+        "value": "ปอด",
+        "romanization": "pot"
+      },
+      "tr": {
+        "value": "Akciğer"
+      },
+      "uk": {
+        "value": "Легеня",
+        "romanization": "Lehenya"
+      },
+      "ur": {
+        "value": "پھیپھڑا",
+        "romanization": "phephṛā"
+      },
+      "uz": {
+        "value": "O‘pka"
+      },
+      "vi": {
+        "value": "Phổi"
+      },
+      "zh": {
+        "value": "肺",
+        "romanization": "fèi"
+      }
+    },
+    "liver": {
+      "with_image": true,
+      "ar": {
+        "value": "كبد",
+        "romanization": "kabid"
+      },
+      "az": {
+        "value": "Qaraciyər"
+      },
+      "be": {
+        "value": "Печань"
+      },
+      "bg": {
+        "value": "Черен дроб",
+        "romanization": "Cheren drob"
+      },
+      "bn": {
+        "value": "যকৃত",
+        "romanization": "jokrit"
+      },
+      "ca": {
+        "value": "Fetge",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Játra"
+      },
+      "da": {
+        "value": "Lever",
+        "article": "en"
+      },
+      "de": {
+        "value": "Leber",
+        "article": "die"
+      },
+      "el": {
+        "value": "Συκώτι",
+        "article": "το",
+        "romanization": "Sykoti"
+      },
+      "en": {
+        "value": "Liver"
+      },
+      "es": {
+        "value": "Hígado",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کبد",
+        "romanization": "kabed"
+      },
+      "fi": {
+        "value": "Maksa"
+      },
+      "fil": {
+        "value": "Atay"
+      },
+      "fr": {
+        "value": "Foie",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ae"
+      },
+      "ha": {
+        "value": "Hanta"
+      },
+      "he": {
+        "value": "כבד",
+        "romanization": "kaved"
+      },
+      "hi": {
+        "value": "यकृत",
+        "romanization": "yakrit"
+      },
+      "hu": {
+        "value": "Máj"
+      },
+      "hr": {
+        "value": "Jetra"
+      },
+      "id": {
+        "value": "Hati"
+      },
+      "is": {
+        "value": "Lifur"
+      },
+      "it": {
+        "value": "Fegato",
+        "article": "il"
+      },
+      "ja": {
+        "value": "肝臓",
+        "hiragana": "かんぞう",
+        "katakana": "カンゾウ",
+        "kanji": "肝臓",
+        "romanization": "kanzō"
+      },
+      "ko": {
+        "value": "간",
+        "romanization": "gan"
+      },
+      "lt": {
+        "value": "Kepenys"
+      },
+      "lv": {
+        "value": "Aknas"
+      },
+      "mn": {
+        "value": "Элэг",
+        "romanization": "Eleg"
+      },
+      "ms": {
+        "value": "Hati"
+      },
+      "nb": {
+        "value": "Lever",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Lever",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wątroba"
+      },
+      "pt-BR": {
+        "value": "Fígado",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Fígado",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ficat"
+      },
+      "ru": {
+        "value": "Печень",
+        "romanization": "Pechen"
+      },
+      "sk": {
+        "value": "Pečeň"
+      },
+      "sl": {
+        "value": "Jetra"
+      },
+      "sq": {
+        "value": "Mëlçi"
+      },
+      "sv": {
+        "value": "Lever",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ini"
+      },
+      "th": {
+        "value": "ตับ",
+        "romanization": "tap"
+      },
+      "tr": {
+        "value": "Karaciğer"
+      },
+      "uk": {
+        "value": "Печінка",
+        "romanization": "Pechinka"
+      },
+      "ur": {
+        "value": "جگر",
+        "romanization": "jigar"
+      },
+      "uz": {
+        "value": "Jigar"
+      },
+      "vi": {
+        "value": "Gan"
+      },
+      "zh": {
+        "value": "肝脏",
+        "romanization": "gānzàng"
+      }
+    },
+    "kidney": {
+      "with_image": true,
+      "ar": {
+        "value": "كلية",
+        "romanization": "kulya"
+      },
+      "az": {
+        "value": "Böyrək"
+      },
+      "be": {
+        "value": "Нырка"
+      },
+      "bg": {
+        "value": "Бъбрек",
+        "romanization": "Babrek"
+      },
+      "bn": {
+        "value": "কিডনি",
+        "romanization": "kiḍni"
+      },
+      "ca": {
+        "value": "Ronyó",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Ledvina"
+      },
+      "da": {
+        "value": "Nyre",
+        "article": "en"
+      },
+      "de": {
+        "value": "Niere",
+        "article": "die"
+      },
+      "el": {
+        "value": "Νεφρός",
+        "article": "ο",
+        "romanization": "Nefros"
+      },
+      "en": {
+        "value": "Kidney"
+      },
+      "es": {
+        "value": "Riñón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کلیه",
+        "romanization": "kolyeh"
+      },
+      "fi": {
+        "value": "Munuainen"
+      },
+      "fil": {
+        "value": "Bato"
+      },
+      "fr": {
+        "value": "Rein",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Duán"
+      },
+      "ha": {
+        "value": "Koda"
+      },
+      "he": {
+        "value": "כליה",
+        "romanization": "kilya"
+      },
+      "hi": {
+        "value": "गुर्दा",
+        "romanization": "gurdā"
+      },
+      "hu": {
+        "value": "Vese"
+      },
+      "hr": {
+        "value": "Bubreg"
+      },
+      "id": {
+        "value": "Ginjal"
+      },
+      "is": {
+        "value": "Nýra"
+      },
+      "it": {
+        "value": "Rene",
+        "article": "il"
+      },
+      "ja": {
+        "value": "腎臓",
+        "hiragana": "じんぞう",
+        "katakana": "ジンゾウ",
+        "kanji": "腎臓",
+        "romanization": "jinzō"
+      },
+      "ko": {
+        "value": "신장",
+        "romanization": "sinjang"
+      },
+      "lt": {
+        "value": "Inkstas"
+      },
+      "lv": {
+        "value": "Niere"
+      },
+      "mn": {
+        "value": "Бөөр",
+        "romanization": "Böör"
+      },
+      "ms": {
+        "value": "Buah pinggang"
+      },
+      "nb": {
+        "value": "Nyre",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Nier",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Nerka"
+      },
+      "pt-BR": {
+        "value": "Rim",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Rim",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Rinichi"
+      },
+      "ru": {
+        "value": "Почка",
+        "romanization": "Pochka"
+      },
+      "sk": {
+        "value": "Oblička"
+      },
+      "sl": {
+        "value": "Ledvica"
+      },
+      "sq": {
+        "value": "Veshkë"
+      },
+      "sv": {
+        "value": "Njure",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Figo"
+      },
+      "th": {
+        "value": "ไต",
+        "romanization": "tai"
+      },
+      "tr": {
+        "value": "Böbrek"
+      },
+      "uk": {
+        "value": "Нирка",
+        "romanization": "Nyrka"
+      },
+      "ur": {
+        "value": "گردہ",
+        "romanization": "gurda"
+      },
+      "uz": {
+        "value": "Buyrak"
+      },
+      "vi": {
+        "value": "Thận"
+      },
+      "zh": {
+        "value": "肾脏",
+        "romanization": "shènzàng"
+      }
+    },
+    "skin": {
+      "with_image": true,
+      "ar": {
+        "value": "جلد",
+        "romanization": "jild"
+      },
+      "az": {
+        "value": "Dəri"
+      },
+      "be": {
+        "value": "Скура"
+      },
+      "bg": {
+        "value": "Кожа",
+        "romanization": "Kozha"
+      },
+      "bn": {
+        "value": "ত্বক",
+        "romanization": "tbok"
+      },
+      "ca": {
+        "value": "Pell",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kůže"
+      },
+      "da": {
+        "value": "Hud"
+      },
+      "de": {
+        "value": "Haut",
+        "article": "die"
+      },
+      "el": {
+        "value": "Δέρμα",
+        "article": "το",
+        "romanization": "Derma"
+      },
+      "en": {
+        "value": "Skin"
+      },
+      "es": {
+        "value": "Piel",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پوست",
+        "romanization": "pust"
+      },
+      "fi": {
+        "value": "Iho"
+      },
+      "fil": {
+        "value": "Balat"
+      },
+      "fr": {
+        "value": "Peau",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Craiceann"
+      },
+      "ha": {
+        "value": "Fata"
+      },
+      "he": {
+        "value": "עור",
+        "romanization": "or"
+      },
+      "hi": {
+        "value": "त्वचा",
+        "romanization": "tvachā"
+      },
+      "hu": {
+        "value": "Bőr"
+      },
+      "hr": {
+        "value": "Koža"
+      },
+      "id": {
+        "value": "Kulit"
+      },
+      "is": {
+        "value": "Húð"
+      },
+      "it": {
+        "value": "Pelle",
+        "article": "la"
+      },
+      "ja": {
+        "value": "皮膚",
+        "hiragana": "ひふ",
+        "katakana": "ヒフ",
+        "kanji": "皮膚",
+        "romanization": "hifu"
+      },
+      "ko": {
+        "value": "피부",
+        "romanization": "pibu"
+      },
+      "lt": {
+        "value": "Oda"
+      },
+      "lv": {
+        "value": "Āda"
+      },
+      "mn": {
+        "value": "Арьс",
+        "romanization": "Aris"
+      },
+      "ms": {
+        "value": "Kulit"
+      },
+      "nb": {
+        "value": "Hud"
+      },
+      "nl": {
+        "value": "Huid",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Skóra"
+      },
+      "pt-BR": {
+        "value": "Pele",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pele",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Piele"
+      },
+      "ru": {
+        "value": "Кожа",
+        "romanization": "Kozha"
+      },
+      "sk": {
+        "value": "Koža"
+      },
+      "sl": {
+        "value": "Koža"
+      },
+      "sq": {
+        "value": "Lëkurë"
+      },
+      "sv": {
+        "value": "Hud"
+      },
+      "sw": {
+        "value": "Ngozi"
+      },
+      "th": {
+        "value": "ผิวหนัง",
+        "romanization": "phio nang"
+      },
+      "tr": {
+        "value": "Cilt"
+      },
+      "uk": {
+        "value": "Шкіра",
+        "romanization": "Shkira"
+      },
+      "ur": {
+        "value": "جلد",
+        "romanization": "jild"
+      },
+      "uz": {
+        "value": "Teri"
+      },
+      "vi": {
+        "value": "Da"
+      },
+      "zh": {
+        "value": "皮肤",
+        "romanization": "pífū"
+      }
+    },
+    "muscle": {
+      "with_image": true,
+      "ar": {
+        "value": "عضلة",
+        "romanization": "adala"
+      },
+      "az": {
+        "value": "Əzələ"
+      },
+      "be": {
+        "value": "Цягліца"
+      },
+      "bg": {
+        "value": "Мускул",
+        "romanization": "Muskul"
+      },
+      "bn": {
+        "value": "পেশি",
+        "romanization": "peshi"
+      },
+      "ca": {
+        "value": "Múscul",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sval"
+      },
+      "da": {
+        "value": "Muskel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Muskel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μυς",
+        "article": "ο",
+        "romanization": "Mys"
+      },
+      "en": {
+        "value": "Muscle"
+      },
+      "es": {
+        "value": "Músculo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ماهیچه",
+        "romanization": "mahicheh"
+      },
+      "fi": {
+        "value": "Lihas"
+      },
+      "fil": {
+        "value": "Kalamnan"
+      },
+      "fr": {
+        "value": "Muscle",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Matán"
+      },
+      "ha": {
+        "value": "Tsoka"
+      },
+      "he": {
+        "value": "שריר",
+        "romanization": "shrir"
+      },
+      "hi": {
+        "value": "माँसपेशी",
+        "romanization": "mānspeshī"
+      },
+      "hu": {
+        "value": "Izom"
+      },
+      "hr": {
+        "value": "Mišić"
+      },
+      "id": {
+        "value": "Otot"
+      },
+      "is": {
+        "value": "Vöðvi"
+      },
+      "it": {
+        "value": "Muscolo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "筋肉",
+        "hiragana": "きんにく",
+        "katakana": "キンニク",
+        "kanji": "筋肉",
+        "romanization": "kinniku"
+      },
+      "ko": {
+        "value": "근육",
+        "romanization": "geunyuk"
+      },
+      "lt": {
+        "value": "Raumuo"
+      },
+      "lv": {
+        "value": "Muskulis"
+      },
+      "mn": {
+        "value": "Булчин",
+        "romanization": "Bulchin"
+      },
+      "ms": {
+        "value": "Otot"
+      },
+      "nb": {
+        "value": "Muskel",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Spier",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Mięsień"
+      },
+      "pt-BR": {
+        "value": "Músculo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Músculo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Mușchi"
+      },
+      "ru": {
+        "value": "Мышца",
+        "romanization": "Myshtsa"
+      },
+      "sk": {
+        "value": "Sval"
+      },
+      "sl": {
+        "value": "Mišica"
+      },
+      "sq": {
+        "value": "Muskul"
+      },
+      "sv": {
+        "value": "Muskel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Msuli"
+      },
+      "th": {
+        "value": "กล้ามเนื้อ",
+        "romanization": "klam nuea"
+      },
+      "tr": {
+        "value": "Kas"
+      },
+      "uk": {
+        "value": "М’яз",
+        "romanization": "Myaz"
+      },
+      "ur": {
+        "value": "پٹھا",
+        "romanization": "paṭṭhā"
+      },
+      "uz": {
+        "value": "Mushak"
+      },
+      "vi": {
+        "value": "Cơ bắp"
+      },
+      "zh": {
+        "value": "肌肉",
+        "romanization": "jīròu"
+      }
+    },
+    "skeleton": {
+      "with_image": true,
+      "ar": {
+        "value": "هيكل عظمي",
+        "romanization": "haykal 'azmi"
+      },
+      "az": {
+        "value": "Skelet"
+      },
+      "be": {
+        "value": "Шкілет"
+      },
+      "bg": {
+        "value": "Скелет",
+        "romanization": "Skelet"
+      },
+      "bn": {
+        "value": "কঙ্কাল",
+        "romanization": "kongkal"
+      },
+      "ca": {
+        "value": "Esquelet",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Kostra"
+      },
+      "da": {
+        "value": "Skelet",
+        "article": "et"
+      },
+      "de": {
+        "value": "Skelett",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σκελετός",
+        "article": "ο",
+        "romanization": "Skeletos"
+      },
+      "en": {
+        "value": "Skeleton"
+      },
+      "es": {
+        "value": "Esqueleto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اسکلت",
+        "romanization": "eskelet"
+      },
+      "fi": {
+        "value": "Luusto"
+      },
+      "fil": {
+        "value": "Kalansay"
+      },
+      "fr": {
+        "value": "Squelette",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Creatlach"
+      },
+      "ha": {
+        "value": "Ƙwarangwal"
+      },
+      "he": {
+        "value": "שלד",
+        "romanization": "sheled"
+      },
+      "hi": {
+        "value": "कंकाल",
+        "romanization": "kankāl"
+      },
+      "hu": {
+        "value": "Csontváz"
+      },
+      "hr": {
+        "value": "Kostur"
+      },
+      "id": {
+        "value": "Kerangka"
+      },
+      "is": {
+        "value": "Beinagrind"
+      },
+      "it": {
+        "value": "Scheletro",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "骨格",
+        "hiragana": "こっかく",
+        "katakana": "コッカク",
+        "kanji": "骨格",
+        "romanization": "kokkaku"
+      },
+      "ko": {
+        "value": "골격",
+        "romanization": "golgyeok"
+      },
+      "lt": {
+        "value": "Skeletas"
+      },
+      "lv": {
+        "value": "Skelets"
+      },
+      "mn": {
+        "value": "Араг яс",
+        "romanization": "Arag yas"
+      },
+      "ms": {
+        "value": "Rangka"
+      },
+      "nb": {
+        "value": "Skjelett",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Skelet",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Szkielet"
+      },
+      "pt-BR": {
+        "value": "Esqueleto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Esqueleto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Schelet"
+      },
+      "ru": {
+        "value": "Скелет",
+        "romanization": "Skelet"
+      },
+      "sk": {
+        "value": "Kostra"
+      },
+      "sl": {
+        "value": "Okostje"
+      },
+      "sq": {
+        "value": "Skelet"
+      },
+      "sv": {
+        "value": "Skelett",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mifupa"
+      },
+      "th": {
+        "value": "โครงกระดูก",
+        "romanization": "khrong kraduk"
+      },
+      "tr": {
+        "value": "İskelet"
+      },
+      "uk": {
+        "value": "Скелет",
+        "romanization": "Skelet"
+      },
+      "ur": {
+        "value": "ڈھانچہ",
+        "romanization": "ḍhāncha"
+      },
+      "uz": {
+        "value": "Skelet"
+      },
+      "vi": {
+        "value": "Bộ xương"
+      },
+      "zh": {
+        "value": "骨骼",
+        "romanization": "gǔgé"
+      }
+    },
+    "skull": {
+      "ar": {
+        "value": "جمجمة",
+        "romanization": "jumjuma"
+      },
+      "az": {
+        "value": "Kəllə"
+      },
+      "be": {
+        "value": "Чэрап"
+      },
+      "bg": {
+        "value": "Череп",
+        "romanization": "Cherep"
+      },
+      "bn": {
+        "value": "খুলি",
+        "romanization": "khuli"
+      },
+      "ca": {
+        "value": "Crani",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Lebka"
+      },
+      "da": {
+        "value": "Kranium",
+        "article": "et"
+      },
+      "de": {
+        "value": "Schädel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κρανίο",
+        "article": "το",
+        "romanization": "Kranio"
+      },
+      "en": {
+        "value": "Skull"
+      },
+      "es": {
+        "value": "Cráneo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جمجمه",
+        "romanization": "jomjomeh"
+      },
+      "fi": {
+        "value": "Kallo"
+      },
+      "fil": {
+        "value": "Bungo"
+      },
+      "fr": {
+        "value": "Crâne",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Blaosc"
+      },
+      "ha": {
+        "value": "Ƙoƙon kai"
+      },
+      "he": {
+        "value": "גולגולת",
+        "romanization": "gulgolet"
+      },
+      "hi": {
+        "value": "खोपड़ी",
+        "romanization": "khopṛī"
+      },
+      "hu": {
+        "value": "Koponya"
+      },
+      "hr": {
+        "value": "Lubanja"
+      },
+      "id": {
+        "value": "Tengkorak"
+      },
+      "is": {
+        "value": "Höfuðkúpa"
+      },
+      "it": {
+        "value": "Cranio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "頭蓋骨",
+        "hiragana": "ずがいこつ",
+        "katakana": "ズガイコツ",
+        "kanji": "頭蓋骨",
+        "romanization": "zugaikotsu"
+      },
+      "ko": {
+        "value": "두개골",
+        "romanization": "dugaegol"
+      },
+      "lt": {
+        "value": "Kaukolė"
+      },
+      "lv": {
+        "value": "Galvaskauss"
+      },
+      "mn": {
+        "value": "Гавлын яс",
+        "romanization": "Gavlyn yas"
+      },
+      "ms": {
+        "value": "Tengkorak"
+      },
+      "nb": {
+        "value": "Hodeskalle",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Schedel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Czaszka"
+      },
+      "pt-BR": {
+        "value": "Crânio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Crânio",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Craniu"
+      },
+      "ru": {
+        "value": "Череп",
+        "romanization": "Cherep"
+      },
+      "sk": {
+        "value": "Lebka"
+      },
+      "sl": {
+        "value": "Lobanja"
+      },
+      "sq": {
+        "value": "Kafkë"
+      },
+      "sv": {
+        "value": "Skalle",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Fuvu"
+      },
+      "th": {
+        "value": "กะโหลกศีรษะ",
+        "romanization": "kalok sisa"
+      },
+      "tr": {
+        "value": "Kafatası"
+      },
+      "uk": {
+        "value": "Череп",
+        "romanization": "Cherep"
+      },
+      "ur": {
+        "value": "کھوپڑی",
+        "romanization": "khopṛī"
+      },
+      "uz": {
+        "value": "Bosh suyagi"
+      },
+      "vi": {
+        "value": "Hộp sọ"
+      },
+      "zh": {
+        "value": "颅骨",
+        "romanization": "lúgǔ"
+      }
+    },
+    "intestine": {
+      "with_image": true,
+      "ar": {
+        "value": "أمعاء",
+        "romanization": "am'a"
+      },
+      "az": {
+        "value": "Bağırsaq"
+      },
+      "be": {
+        "value": "Кішачнік"
+      },
+      "bg": {
+        "value": "Черво",
+        "romanization": "Chervo"
+      },
+      "bn": {
+        "value": "অন্ত্র",
+        "romanization": "ontro"
+      },
+      "ca": {
+        "value": "Intestí",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Střevo"
+      },
+      "da": {
+        "value": "Tarm",
+        "article": "en"
+      },
+      "de": {
+        "value": "Darm",
+        "article": "der"
+      },
+      "el": {
+        "value": "Έντερο",
+        "article": "το",
+        "romanization": "Endero"
+      },
+      "en": {
+        "value": "Intestine"
+      },
+      "es": {
+        "value": "Intestino",
+        "article": "el"
+      },
+      "fa": {
+        "value": "روده",
+        "romanization": "rudeh"
+      },
+      "fi": {
+        "value": "Suoli"
+      },
+      "fil": {
+        "value": "Bituka"
+      },
+      "fr": {
+        "value": "Intestin",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Stéig"
+      },
+      "ha": {
+        "value": "Hanji"
+      },
+      "he": {
+        "value": "מעיים",
+        "romanization": "me'ayim"
+      },
+      "hi": {
+        "value": "आँत",
+        "romanization": "ānt"
+      },
+      "hu": {
+        "value": "Bél"
+      },
+      "hr": {
+        "value": "Crijevo"
+      },
+      "id": {
+        "value": "Usus"
+      },
+      "is": {
+        "value": "Þarmur"
+      },
+      "it": {
+        "value": "Intestino",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "腸",
+        "hiragana": "ちょう",
+        "katakana": "チョウ",
+        "kanji": "腸",
+        "romanization": "chō"
+      },
+      "ko": {
+        "value": "장",
+        "romanization": "jang"
+      },
+      "lt": {
+        "value": "Žarnynas"
+      },
+      "lv": {
+        "value": "Zarna"
+      },
+      "mn": {
+        "value": "Гэдэс",
+        "romanization": "Gedes"
+      },
+      "ms": {
+        "value": "Usus"
+      },
+      "nb": {
+        "value": "Tarm",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Darm",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Jelito"
+      },
+      "pt-BR": {
+        "value": "Intestino",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Intestino",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Intestin"
+      },
+      "ru": {
+        "value": "Кишечник",
+        "romanization": "Kishechnik"
+      },
+      "sk": {
+        "value": "Črevo"
+      },
+      "sl": {
+        "value": "Črevo"
+      },
+      "sq": {
+        "value": "Zorrë"
+      },
+      "sv": {
+        "value": "Tarm",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Utumbo"
+      },
+      "th": {
+        "value": "ลำไส้",
+        "romanization": "lam sai"
+      },
+      "tr": {
+        "value": "Bağırsak"
+      },
+      "uk": {
+        "value": "Кишечник",
+        "romanization": "Kyshechnyk"
+      },
+      "ur": {
+        "value": "آنت",
+        "romanization": "ānt"
+      },
+      "uz": {
+        "value": "Ichak"
+      },
+      "vi": {
+        "value": "Ruột"
+      },
+      "zh": {
+        "value": "肠子",
+        "romanization": "chángzi"
+      }
+    },
+    "bladder": {
+      "ar": {
+        "value": "مثانة",
+        "romanization": "mathana"
+      },
+      "az": {
+        "value": "Sidik kisəsi"
+      },
+      "be": {
+        "value": "Мачавы пузыр"
+      },
+      "bg": {
+        "value": "Пикочен мехур",
+        "romanization": "Pikochen mehur"
+      },
+      "bn": {
+        "value": "মূত্রাশয়",
+        "romanization": "mutrashoy"
+      },
+      "ca": {
+        "value": "Bufeta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Močový měchýř"
+      },
+      "da": {
+        "value": "Blære",
+        "article": "en"
+      },
+      "de": {
+        "value": "Blase",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ουροδόχος κύστη",
+        "article": "η",
+        "romanization": "Ourodochos kysti"
+      },
+      "en": {
+        "value": "Bladder"
+      },
+      "es": {
+        "value": "Vejiga",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مثانه",
+        "romanization": "masaneh"
+      },
+      "fi": {
+        "value": "Virtsarakko"
+      },
+      "fil": {
+        "value": "Pantog"
+      },
+      "fr": {
+        "value": "Vessie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Lamhnán"
+      },
+      "ha": {
+        "value": "Mafitsara"
+      },
+      "he": {
+        "value": "שלפוחית השתן",
+        "romanization": "shalpukhit hasheten"
+      },
+      "hi": {
+        "value": "मूत्राशय",
+        "romanization": "mūtrāshay"
+      },
+      "hu": {
+        "value": "Húgyhólyag"
+      },
+      "hr": {
+        "value": "Mokraćni mjehur"
+      },
+      "id": {
+        "value": "Kandung kemih"
+      },
+      "is": {
+        "value": "Þvagblaðra"
+      },
+      "it": {
+        "value": "Vescica",
+        "article": "la"
+      },
+      "ja": {
+        "value": "膀胱",
+        "hiragana": "ぼうこう",
+        "katakana": "ボウコウ",
+        "kanji": "膀胱",
+        "romanization": "bōkō"
+      },
+      "ko": {
+        "value": "방광",
+        "romanization": "banggwang"
+      },
+      "lt": {
+        "value": "Šlapimo pūslė"
+      },
+      "lv": {
+        "value": "Urīnpūslis"
+      },
+      "mn": {
+        "value": "Давсаг",
+        "romanization": "Davsag"
+      },
+      "ms": {
+        "value": "Pundi kencing"
+      },
+      "nb": {
+        "value": "Blære",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Blaas",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pęcherz moczowy"
+      },
+      "pt-BR": {
+        "value": "Bexiga",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bexiga",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Vezică urinară"
+      },
+      "ru": {
+        "value": "Мочевой пузырь",
+        "romanization": "Mochevoy puzyr"
+      },
+      "sk": {
+        "value": "Močový mechúr"
+      },
+      "sl": {
+        "value": "Mehur"
+      },
+      "sq": {
+        "value": "Fshikëz"
+      },
+      "sv": {
+        "value": "Urinblåsa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kibofu cha mkojo"
+      },
+      "th": {
+        "value": "กระเพาะปัสสาวะ",
+        "romanization": "kraphao patsawa"
+      },
+      "tr": {
+        "value": "Mesane"
+      },
+      "uk": {
+        "value": "Сечовий міхур",
+        "romanization": "Sechovyy mikhur"
+      },
+      "ur": {
+        "value": "مثانہ",
+        "romanization": "masāna"
+      },
+      "uz": {
+        "value": "Qovuq"
+      },
+      "vi": {
+        "value": "Bàng quang"
+      },
+      "zh": {
+        "value": "膀胱",
+        "romanization": "pángguāng"
+      }
+    },
+    "vein": {
+      "ar": {
+        "value": "وريد",
+        "romanization": "warid"
+      },
+      "az": {
+        "value": "Damar"
+      },
+      "be": {
+        "value": "Вена"
+      },
+      "bg": {
+        "value": "Вена",
+        "romanization": "Vena"
+      },
+      "bn": {
+        "value": "শিরা",
+        "romanization": "shira"
+      },
+      "ca": {
+        "value": "Vena",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Žíla"
+      },
+      "da": {
+        "value": "Vene",
+        "article": "en"
+      },
+      "de": {
+        "value": "Vene",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φλέβα",
+        "article": "η",
+        "romanization": "Fleva"
+      },
+      "en": {
+        "value": "Vein"
+      },
+      "es": {
+        "value": "Vena",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سیاهرگ",
+        "romanization": "siyahrag"
+      },
+      "fi": {
+        "value": "Suoni"
+      },
+      "fil": {
+        "value": "Ugat"
+      },
+      "fr": {
+        "value": "Veine",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Féith"
+      },
+      "ha": {
+        "value": "Magudanar jini"
+      },
+      "he": {
+        "value": "וריד",
+        "romanization": "varid"
+      },
+      "hi": {
+        "value": "नस",
+        "romanization": "nas"
+      },
+      "hu": {
+        "value": "Véna"
+      },
+      "hr": {
+        "value": "Vena"
+      },
+      "id": {
+        "value": "Vena"
+      },
+      "is": {
+        "value": "Bláæð"
+      },
+      "it": {
+        "value": "Vena",
+        "article": "la"
+      },
+      "ja": {
+        "value": "静脈",
+        "hiragana": "じょうみゃく",
+        "katakana": "ジョウミャク",
+        "kanji": "静脈",
+        "romanization": "jōmyaku"
+      },
+      "ko": {
+        "value": "정맥",
+        "romanization": "jeongmaek"
+      },
+      "lt": {
+        "value": "Vena"
+      },
+      "lv": {
+        "value": "Vēna"
+      },
+      "mn": {
+        "value": "Хураагуур судас",
+        "romanization": "Khuraaguur sudas"
+      },
+      "ms": {
+        "value": "Urat"
+      },
+      "nb": {
+        "value": "Vene",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Ader",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Żyła"
+      },
+      "pt-BR": {
+        "value": "Veia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Veia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Venă"
+      },
+      "ru": {
+        "value": "Вена",
+        "romanization": "Vena"
+      },
+      "sk": {
+        "value": "Žila"
+      },
+      "sl": {
+        "value": "Vena"
+      },
+      "sq": {
+        "value": "Venë"
+      },
+      "sv": {
+        "value": "Ven",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Vena"
+      },
+      "th": {
+        "value": "หลอดเลือดดำ",
+        "romanization": "lot lueat dam"
+      },
+      "tr": {
+        "value": "Toplardamar"
+      },
+      "uk": {
+        "value": "Вена",
+        "romanization": "Vena"
+      },
+      "ur": {
+        "value": "رگ",
+        "romanization": "rag"
+      },
+      "uz": {
+        "value": "Tomir"
+      },
+      "vi": {
+        "value": "Tĩnh mạch"
+      },
+      "zh": {
+        "value": "静脉",
+        "romanization": "jìngmài"
+      }
+    },
+    "artery": {
+      "ar": {
+        "value": "شريان",
+        "romanization": "shiryan"
+      },
+      "az": {
+        "value": "Arteriya"
+      },
+      "be": {
+        "value": "Артэрыя"
+      },
+      "bg": {
+        "value": "Артерия",
+        "romanization": "Arteriya"
+      },
+      "bn": {
+        "value": "ধমনী",
+        "romanization": "dhomoni"
+      },
+      "ca": {
+        "value": "Artèria",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Tepna"
+      },
+      "da": {
+        "value": "Arterie",
+        "article": "en"
+      },
+      "de": {
+        "value": "Arterie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αρτηρία",
+        "article": "η",
+        "romanization": "Artiria"
+      },
+      "en": {
+        "value": "Artery"
+      },
+      "es": {
+        "value": "Arteria",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سرخرگ",
+        "romanization": "sorkhrag"
+      },
+      "fi": {
+        "value": "Valtimo"
+      },
+      "fil": {
+        "value": "Arterya"
+      },
+      "fr": {
+        "value": "Artère",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Artaire"
+      },
+      "ha": {
+        "value": "Mashigar jini"
+      },
+      "he": {
+        "value": "עורק",
+        "romanization": "orek"
+      },
+      "hi": {
+        "value": "धमनी",
+        "romanization": "dhamnī"
+      },
+      "hu": {
+        "value": "Artéria"
+      },
+      "hr": {
+        "value": "Arterija"
+      },
+      "id": {
+        "value": "Arteri"
+      },
+      "is": {
+        "value": "Slagæð"
+      },
+      "it": {
+        "value": "Arteria",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "動脈",
+        "hiragana": "どうみゃく",
+        "katakana": "ドウミャク",
+        "kanji": "動脈",
+        "romanization": "dōmyaku"
+      },
+      "ko": {
+        "value": "동맥",
+        "romanization": "dongmaek"
+      },
+      "lt": {
+        "value": "Arterija"
+      },
+      "lv": {
+        "value": "Artērija"
+      },
+      "mn": {
+        "value": "Артери",
+        "romanization": "Arteri"
+      },
+      "ms": {
+        "value": "Arteri"
+      },
+      "nb": {
+        "value": "Arterie",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Slagader",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Tętnica"
+      },
+      "pt-BR": {
+        "value": "Artéria",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Artéria",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Arteră"
+      },
+      "ru": {
+        "value": "Артерия",
+        "romanization": "Arteriya"
+      },
+      "sk": {
+        "value": "Tepna"
+      },
+      "sl": {
+        "value": "Arterija"
+      },
+      "sq": {
+        "value": "Arterie"
+      },
+      "sv": {
+        "value": "Artär",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ateri"
+      },
+      "th": {
+        "value": "หลอดเลือดแดง",
+        "romanization": "lot lueat daeng"
+      },
+      "tr": {
+        "value": "Atardamar"
+      },
+      "uk": {
+        "value": "Артерія",
+        "romanization": "Arteriya"
+      },
+      "ur": {
+        "value": "شریان",
+        "romanization": "shiryān"
+      },
+      "uz": {
+        "value": "Arteriya"
+      },
+      "vi": {
+        "value": "Động mạch"
+      },
+      "zh": {
+        "value": "动脉",
+        "romanization": "dòngmài"
+      }
+    },
+    "pancreas": {
+      "ar": {
+        "value": "بنكرياس",
+        "romanization": "bankiryas"
+      },
+      "az": {
+        "value": "Mədəaltı vəzi"
+      },
+      "be": {
+        "value": "Падстраўнікавая жалеза"
+      },
+      "bg": {
+        "value": "Панкреас",
+        "romanization": "Pankreas"
+      },
+      "bn": {
+        "value": "অগ্ন্যাশয়",
+        "romanization": "ognashoy"
+      },
+      "ca": {
+        "value": "Pàncrees",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Slinivka"
+      },
+      "da": {
+        "value": "Bugspytkirtel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bauchspeicheldrüse",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πάγκρεας",
+        "article": "το",
+        "romanization": "Pangreas"
+      },
+      "en": {
+        "value": "Pancreas"
+      },
+      "es": {
+        "value": "Páncreas",
+        "article": "el"
+      },
+      "fa": {
+        "value": "لوزالمعده",
+        "romanization": "lozolme'deh"
+      },
+      "fi": {
+        "value": "Haima"
+      },
+      "fil": {
+        "value": "Pankreas"
+      },
+      "fr": {
+        "value": "Pancréas",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Paincréas"
+      },
+      "ha": {
+        "value": "Tsattsaga"
+      },
+      "he": {
+        "value": "לבלב",
+        "romanization": "lavlav"
+      },
+      "hi": {
+        "value": "अग्न्याशय",
+        "romanization": "agnyāshay"
+      },
+      "hu": {
+        "value": "Hasnyálmirigy"
+      },
+      "hr": {
+        "value": "Gušterača"
+      },
+      "id": {
+        "value": "Pankreas"
+      },
+      "is": {
+        "value": "Bris"
+      },
+      "it": {
+        "value": "Pancreas",
+        "article": "il"
+      },
+      "ja": {
+        "value": "膵臓",
+        "hiragana": "すいぞう",
+        "katakana": "スイゾウ",
+        "kanji": "膵臓",
+        "romanization": "suizō"
+      },
+      "ko": {
+        "value": "췌장",
+        "romanization": "chwejang"
+      },
+      "lt": {
+        "value": "Kasa"
+      },
+      "lv": {
+        "value": "Aizkuņģa dziedzeris"
+      },
+      "mn": {
+        "value": "Нойр булчирхай",
+        "romanization": "Noyr bulchirkhay"
+      },
+      "ms": {
+        "value": "Pankreas"
+      },
+      "nb": {
+        "value": "Bukspyttkjertel",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Alvleesklier",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Trzustka"
+      },
+      "pt-BR": {
+        "value": "Pâncreas",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pâncreas",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pancreas"
+      },
+      "ru": {
+        "value": "Поджелудочная железа",
+        "romanization": "Podzheludochnaya zheleza"
+      },
+      "sk": {
+        "value": "Podžalúdková žľaza"
+      },
+      "sl": {
+        "value": "Trebušna slinavka"
+      },
+      "sq": {
+        "value": "Pankreas"
+      },
+      "sv": {
+        "value": "Bukspottkörtel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kongosho"
+      },
+      "th": {
+        "value": "ตับอ่อน",
+        "romanization": "tap on"
+      },
+      "tr": {
+        "value": "Pankreas"
+      },
+      "uk": {
+        "value": "Підшлункова залоза",
+        "romanization": "Pidshlunkova zaloza"
+      },
+      "ur": {
+        "value": "لبلبہ",
+        "romanization": "lablaba"
+      },
+      "uz": {
+        "value": "Oshqozon osti bezi"
+      },
+      "vi": {
+        "value": "Tuyến tụy"
+      },
+      "zh": {
+        "value": "胰腺",
+        "romanization": "yíxiàn"
+      }
+    },
+    "uterus": {
+      "ar": {
+        "value": "رحم",
+        "romanization": "rahim"
+      },
+      "az": {
+        "value": "Uşaqlıq"
+      },
+      "be": {
+        "value": "Матка"
+      },
+      "bg": {
+        "value": "Матка",
+        "romanization": "Matka"
+      },
+      "bn": {
+        "value": "জরায়ু",
+        "romanization": "jorayu"
+      },
+      "ca": {
+        "value": "Úter",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Děloha"
+      },
+      "da": {
+        "value": "Livmoder",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gebärmutter",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μήτρα",
+        "article": "η",
+        "romanization": "Mitra"
+      },
+      "en": {
+        "value": "Uterus"
+      },
+      "es": {
+        "value": "Útero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "رحم",
+        "romanization": "rahem"
+      },
+      "fi": {
+        "value": "Kohtu"
+      },
+      "fil": {
+        "value": "Matris"
+      },
+      "fr": {
+        "value": "Utérus",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Útaras"
+      },
+      "ha": {
+        "value": "Mahaifa"
+      },
+      "he": {
+        "value": "רחם",
+        "romanization": "rekhem"
+      },
+      "hi": {
+        "value": "गर्भाशय",
+        "romanization": "garbhāshay"
+      },
+      "hu": {
+        "value": "Méh"
+      },
+      "hr": {
+        "value": "Maternica"
+      },
+      "id": {
+        "value": "Rahim"
+      },
+      "is": {
+        "value": "Leg"
+      },
+      "it": {
+        "value": "Utero",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "子宮",
+        "hiragana": "しきゅう",
+        "katakana": "シキュウ",
+        "kanji": "子宮",
+        "romanization": "shikyū"
+      },
+      "ko": {
+        "value": "자궁",
+        "romanization": "jagung"
+      },
+      "lt": {
+        "value": "Gimda"
+      },
+      "lv": {
+        "value": "Dzemde"
+      },
+      "mn": {
+        "value": "Умай",
+        "romanization": "Umay"
+      },
+      "ms": {
+        "value": "Rahim"
+      },
+      "nb": {
+        "value": "Livmor",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Baarmoeder",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Macica"
+      },
+      "pt-BR": {
+        "value": "Útero",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Útero",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Uter"
+      },
+      "ru": {
+        "value": "Матка",
+        "romanization": "Matka"
+      },
+      "sk": {
+        "value": "Maternica"
+      },
+      "sl": {
+        "value": "Maternica"
+      },
+      "sq": {
+        "value": "Mitër"
+      },
+      "sv": {
+        "value": "Livmoder",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mfuko wa uzazi"
+      },
+      "th": {
+        "value": "มดลูก",
+        "romanization": "motluk"
+      },
+      "tr": {
+        "value": "Rahim"
+      },
+      "uk": {
+        "value": "Матка",
+        "romanization": "Matka"
+      },
+      "ur": {
+        "value": "رحم",
+        "romanization": "rahim"
+      },
+      "uz": {
+        "value": "Bachadon"
+      },
+      "vi": {
+        "value": "Tử cung"
+      },
+      "zh": {
+        "value": "子宫",
+        "romanization": "zǐgōng"
+      }
+    },
+    "ovary": {
+      "ar": {
+        "value": "مبيض",
+        "romanization": "mibyad"
+      },
+      "az": {
+        "value": "Yumurtalıq"
+      },
+      "be": {
+        "value": "Яечнік"
+      },
+      "bg": {
+        "value": "Яйчник",
+        "romanization": "Yaychnik"
+      },
+      "bn": {
+        "value": "ডিম্বাশয়",
+        "romanization": "ḍimbashoy"
+      },
+      "ca": {
+        "value": "Ovari",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Vaječník"
+      },
+      "da": {
+        "value": "Æggestok",
+        "article": "en"
+      },
+      "de": {
+        "value": "Eierstock",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ωοθήκη",
+        "article": "η",
+        "romanization": "Oothiki"
+      },
+      "en": {
+        "value": "Ovary"
+      },
+      "es": {
+        "value": "Ovario",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تخمدان",
+        "romanization": "tokhmdan"
+      },
+      "fi": {
+        "value": "Munasarja"
+      },
+      "fil": {
+        "value": "Obaryo"
+      },
+      "fr": {
+        "value": "Ovaire",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ubhagán"
+      },
+      "ha": {
+        "value": "Mahaifar ƙwai"
+      },
+      "he": {
+        "value": "שחלה",
+        "romanization": "shakhala"
+      },
+      "hi": {
+        "value": "अंडाशय",
+        "romanization": "anḍāshay"
+      },
+      "hu": {
+        "value": "Petefészek"
+      },
+      "hr": {
+        "value": "Jajnik"
+      },
+      "id": {
+        "value": "Indung telur"
+      },
+      "is": {
+        "value": "Eggjastokkur"
+      },
+      "it": {
+        "value": "Ovaio",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "卵巣",
+        "hiragana": "らんそう",
+        "katakana": "ランソウ",
+        "kanji": "卵巣",
+        "romanization": "ransō"
+      },
+      "ko": {
+        "value": "난소",
+        "romanization": "nanso"
+      },
+      "lt": {
+        "value": "Kiaušidė"
+      },
+      "lv": {
+        "value": "Olnīca"
+      },
+      "mn": {
+        "value": "Өндгөвч",
+        "romanization": "Öndgövch"
+      },
+      "ms": {
+        "value": "Ovari"
+      },
+      "nb": {
+        "value": "Eggstokk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Eierstok",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Jajnik"
+      },
+      "pt-BR": {
+        "value": "Ovário",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ovário",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ovar"
+      },
+      "ru": {
+        "value": "Яичник",
+        "romanization": "Yaichnik"
+      },
+      "sk": {
+        "value": "Vaječník"
+      },
+      "sl": {
+        "value": "Jajčnik"
+      },
+      "sq": {
+        "value": "Vezore"
+      },
+      "sv": {
+        "value": "Äggstock",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ovari"
+      },
+      "th": {
+        "value": "รังไข่",
+        "romanization": "rang khai"
+      },
+      "tr": {
+        "value": "Yumurtalık"
+      },
+      "uk": {
+        "value": "Яєчник",
+        "romanization": "Yayechnyk"
+      },
+      "ur": {
+        "value": "بیضہ دانی",
+        "romanization": "baiza dānī"
+      },
+      "uz": {
+        "value": "Tuxumdon"
+      },
+      "vi": {
+        "value": "Buồng trứng"
+      },
+      "zh": {
+        "value": "卵巢",
+        "romanization": "luǎncháo"
+      }
+    }
+  }
+}

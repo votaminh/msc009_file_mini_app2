@@ -1,0 +1,2533 @@
+{
+  "default": {
+    "ticket": {
+      "ar": {
+        "value": "تذكرة",
+        "romanization": "tadhkira"
+      },
+      "az": {
+        "value": "Bilet"
+      },
+      "be": {
+        "value": "Квіток"
+      },
+      "bg": {
+        "value": "Билет",
+        "romanization": "Bilet"
+      },
+      "bn": {
+        "value": "টিকিট",
+        "romanization": "ṭikiṭ"
+      },
+      "ca": {
+        "value": "Bitllet",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Jízdenka"
+      },
+      "da": {
+        "value": "Billet",
+        "article": "en"
+      },
+      "de": {
+        "value": "Fahrschein",
+        "article": "der"
+      },
+      "el": {
+        "value": "Εισιτήριο",
+        "article": "το",
+        "romanization": "Eisitirio"
+      },
+      "en": {
+        "value": "Ticket"
+      },
+      "es": {
+        "value": "Billete",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بلیت",
+        "romanization": "belit"
+      },
+      "fi": {
+        "value": "Lippu"
+      },
+      "fil": {
+        "value": "Tiket"
+      },
+      "fr": {
+        "value": "Billet",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ticéad"
+      },
+      "ha": {
+        "value": "Tikiti"
+      },
+      "he": {
+        "value": "כרטיס",
+        "romanization": "kartis"
+      },
+      "hi": {
+        "value": "टिकट",
+        "romanization": "ṭikaṭ"
+      },
+      "hu": {
+        "value": "Jegy"
+      },
+      "hr": {
+        "value": "Karta"
+      },
+      "id": {
+        "value": "Tiket"
+      },
+      "is": {
+        "value": "Miði"
+      },
+      "it": {
+        "value": "Biglietto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "切符",
+        "hiragana": "きっぷ",
+        "katakana": "キップ",
+        "kanji": "切符",
+        "romanization": "kippu"
+      },
+      "ko": {
+        "value": "승차권",
+        "romanization": "seungchagwon"
+      },
+      "lt": {
+        "value": "Bilietas"
+      },
+      "lv": {
+        "value": "Biļete"
+      },
+      "mn": {
+        "value": "Тасалбар",
+        "romanization": "Tasalbar"
+      },
+      "ms": {
+        "value": "Tiket"
+      },
+      "nb": {
+        "value": "Billett",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kaartje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Bilet"
+      },
+      "pt-BR": {
+        "value": "Bilhete",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Bilhete",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Bilet"
+      },
+      "ru": {
+        "value": "Билет",
+        "romanization": "Bilet"
+      },
+      "sk": {
+        "value": "Lístok"
+      },
+      "sl": {
+        "value": "Vozovnica"
+      },
+      "sq": {
+        "value": "Biletë"
+      },
+      "sv": {
+        "value": "Biljett",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tiketi"
+      },
+      "th": {
+        "value": "ตั๋ว",
+        "romanization": "tua"
+      },
+      "tr": {
+        "value": "Bilet"
+      },
+      "uk": {
+        "value": "Квиток",
+        "romanization": "Kvytok"
+      },
+      "ur": {
+        "value": "ٹکٹ",
+        "romanization": "ṭikaṭ"
+      },
+      "uz": {
+        "value": "Chipta"
+      },
+      "vi": {
+        "value": "Vé"
+      },
+      "zh": {
+        "value": "车票",
+        "romanization": "chēpiào"
+      }
+    },
+    "ticket_machine": {
+      "ar": {
+        "value": "آلة التذاكر",
+        "romanization": "alat at-tadhakir"
+      },
+      "az": {
+        "value": "Bilet maşını"
+      },
+      "be": {
+        "value": "Білетны аўтамат"
+      },
+      "bg": {
+        "value": "Билетен автомат",
+        "romanization": "Bileten avtomat"
+      },
+      "bn": {
+        "value": "টিকিট মেশিন",
+        "romanization": "ṭikiṭ meshin"
+      },
+      "ca": {
+        "value": "Màquina de bitllets",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Automat na jízdenky"
+      },
+      "da": {
+        "value": "Billetautomat",
+        "article": "en"
+      },
+      "de": {
+        "value": "Fahrkartenautomat",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αυτόματος πωλητής εισιτηρίων",
+        "article": "ο",
+        "romanization": "Aftomatos politis eisitirion"
+      },
+      "en": {
+        "value": "Ticket machine"
+      },
+      "es": {
+        "value": "Máquina de billetes",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دستگاه فروش بلیت",
+        "romanization": "dastgah-e forush-e belit"
+      },
+      "fi": {
+        "value": "Lippuautomaatti"
+      },
+      "fil": {
+        "value": "Makinang pantiket"
+      },
+      "fr": {
+        "value": "Distributeur de tickets",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Meaisín ticéid"
+      },
+      "ha": {
+        "value": "Na’urar tikiti"
+      },
+      "he": {
+        "value": "מכונת כרטיסים",
+        "romanization": "mekhonat kartisim"
+      },
+      "hi": {
+        "value": "टिकट मशीन",
+        "romanization": "ṭikaṭ mashīn"
+      },
+      "hu": {
+        "value": "Jegyautomata"
+      },
+      "hr": {
+        "value": "Automat za karte"
+      },
+      "id": {
+        "value": "Mesin tiket"
+      },
+      "is": {
+        "value": "Miðasjálfsali"
+      },
+      "it": {
+        "value": "Biglietteria automatica",
+        "article": "la"
+      },
+      "ja": {
+        "value": "券売機",
+        "hiragana": "けんばいき",
+        "katakana": "ケンバイキ",
+        "kanji": "券売機",
+        "romanization": "kenbaiki"
+      },
+      "ko": {
+        "value": "자동 발매기",
+        "romanization": "jadong balmaegi"
+      },
+      "lt": {
+        "value": "Bilietų automatas"
+      },
+      "lv": {
+        "value": "Biļešu automāts"
+      },
+      "mn": {
+        "value": "Тасалбарын машин",
+        "romanization": "Tasalbaryn mashin"
+      },
+      "ms": {
+        "value": "Mesin tiket"
+      },
+      "nb": {
+        "value": "Billettautomat",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kaartautomaat",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Automat biletowy"
+      },
+      "pt-BR": {
+        "value": "Máquina de bilhetes",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Máquina de bilhetes",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Automat de bilete"
+      },
+      "ru": {
+        "value": "Билетный автомат",
+        "romanization": "Biletnyy avtomat"
+      },
+      "sk": {
+        "value": "Automat na lístky"
+      },
+      "sl": {
+        "value": "Avtomat za vozovnice"
+      },
+      "sq": {
+        "value": "Automat biletash"
+      },
+      "sv": {
+        "value": "Biljettautomat",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mashine ya tiketi"
+      },
+      "th": {
+        "value": "ตู้จำหน่ายตั๋ว",
+        "romanization": "tu chamnai tua"
+      },
+      "tr": {
+        "value": "Bilet makinesi"
+      },
+      "uk": {
+        "value": "Квитковий автомат",
+        "romanization": "Kvytkovyy avtomat"
+      },
+      "ur": {
+        "value": "ٹکٹ مشین",
+        "romanization": "ṭikaṭ mashīn"
+      },
+      "uz": {
+        "value": "Chipta avtomati"
+      },
+      "vi": {
+        "value": "Máy bán vé"
+      },
+      "zh": {
+        "value": "售票机",
+        "romanization": "shòupiàojī"
+      }
+    },
+    "transit_card": {
+      "ar": {
+        "value": "بطاقة المواصلات",
+        "romanization": "bitaqat al-muwasalat"
+      },
+      "az": {
+        "value": "Nəqliyyat kartı"
+      },
+      "be": {
+        "value": "Транзітная карта"
+      },
+      "bg": {
+        "value": "Транспортна карта",
+        "romanization": "Transportna karta"
+      },
+      "bn": {
+        "value": "ট্রানজিট কার্ড",
+        "romanization": "ṭranjiṭ karḍ"
+      },
+      "ca": {
+        "value": "Targeta de transport",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Dopravní karta"
+      },
+      "da": {
+        "value": "Rejsekort",
+        "article": "et"
+      },
+      "de": {
+        "value": "Monatskarte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κάρτα συγκοινωνιών",
+        "article": "η",
+        "romanization": "Karta syngoinonion"
+      },
+      "en": {
+        "value": "Transit card"
+      },
+      "es": {
+        "value": "Tarjeta de transporte",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کارت بلیت",
+        "romanization": "kart-e belit"
+      },
+      "fi": {
+        "value": "Matkakortti"
+      },
+      "fil": {
+        "value": "Transit card"
+      },
+      "fr": {
+        "value": "Carte de transport",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cárta iompair"
+      },
+      "ha": {
+        "value": "Katin sufuri"
+      },
+      "he": {
+        "value": "כרטיס תחבורה",
+        "romanization": "kartis takhbura"
+      },
+      "hi": {
+        "value": "परिवहन कार्ड",
+        "romanization": "parivahan kārḍ"
+      },
+      "hu": {
+        "value": "Közlekedési kártya"
+      },
+      "hr": {
+        "value": "Karta za javni prijevoz"
+      },
+      "id": {
+        "value": "Kartu transportasi"
+      },
+      "is": {
+        "value": "Samgöngukort"
+      },
+      "it": {
+        "value": "Tessera dei trasporti",
+        "article": "la"
+      },
+      "ja": {
+        "value": "交通系ICカード",
+        "hiragana": "こうつうけいあいしーかーど",
+        "katakana": "コウツウケイアイシーカード",
+        "kanji": "交通系ICカード",
+        "romanization": "kōtsūkeiaishīkādo"
+      },
+      "ko": {
+        "value": "교통 카드",
+        "romanization": "gyotong kadeu"
+      },
+      "lt": {
+        "value": "Viešojo transporto kortelė"
+      },
+      "lv": {
+        "value": "Transporta karte"
+      },
+      "mn": {
+        "value": "Нийтийн тээврийн карт",
+        "romanization": "Niytiyn teevriyn kart"
+      },
+      "ms": {
+        "value": "Kad transit"
+      },
+      "nb": {
+        "value": "Reisekort",
+        "article": "et"
+      },
+      "nl": {
+        "value": "OV-chipkaart",
+        "article": "de",
+        "word_with_article": "OV-chipkaart"
+      },
+      "pl": {
+        "value": "Karta miejska"
+      },
+      "pt-BR": {
+        "value": "Cartão de transporte",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Passe",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Card de transport"
+      },
+      "ru": {
+        "value": "Проездной",
+        "romanization": "Proyezdnoy"
+      },
+      "sk": {
+        "value": "Dopravná karta"
+      },
+      "sl": {
+        "value": "Prevozna kartica"
+      },
+      "sq": {
+        "value": "Kartë transporti"
+      },
+      "sv": {
+        "value": "Resekort",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kadi ya usafiri"
+      },
+      "th": {
+        "value": "บัตรโดยสาร",
+        "romanization": "bat doi san"
+      },
+      "tr": {
+        "value": "Toplu taşıma kartı"
+      },
+      "uk": {
+        "value": "Транспортна картка",
+        "romanization": "Transportna kartka"
+      },
+      "ur": {
+        "value": "ٹرانزٹ کارڈ",
+        "romanization": "ṭrānziṭ kārḍ"
+      },
+      "uz": {
+        "value": "Transport kartasi"
+      },
+      "vi": {
+        "value": "Thẻ giao thông"
+      },
+      "zh": {
+        "value": "交通卡",
+        "romanization": "jiāotōngkǎ"
+      }
+    },
+    "passenger": {
+      "ar": {
+        "value": "راكب",
+        "romanization": "rakib"
+      },
+      "az": {
+        "value": "Sərnişin"
+      },
+      "be": {
+        "value": "Пасажыр"
+      },
+      "bg": {
+        "value": "Пътник",
+        "romanization": "Patnik"
+      },
+      "bn": {
+        "value": "যাত্রী",
+        "romanization": "jatri"
+      },
+      "ca": {
+        "value": "Passatger",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Cestující"
+      },
+      "da": {
+        "value": "Passager",
+        "article": "en"
+      },
+      "de": {
+        "value": "Passagier",
+        "article": "der"
+      },
+      "el": {
+        "value": "Επιβάτης",
+        "article": "ο",
+        "romanization": "Epivatis"
+      },
+      "en": {
+        "value": "Passenger"
+      },
+      "es": {
+        "value": "Pasajero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مسافر",
+        "romanization": "mosafer"
+      },
+      "fi": {
+        "value": "Matkustaja"
+      },
+      "fil": {
+        "value": "Pasahero"
+      },
+      "fr": {
+        "value": "Passager",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Paisinéir"
+      },
+      "ha": {
+        "value": "Fasinja"
+      },
+      "he": {
+        "value": "נוסע",
+        "romanization": "nosea"
+      },
+      "hi": {
+        "value": "यात्री",
+        "romanization": "yātrī"
+      },
+      "hu": {
+        "value": "Utas"
+      },
+      "hr": {
+        "value": "Putnik"
+      },
+      "id": {
+        "value": "Penumpang"
+      },
+      "is": {
+        "value": "Farþegi"
+      },
+      "it": {
+        "value": "Passeggero",
+        "article": "il"
+      },
+      "ja": {
+        "value": "乗客",
+        "hiragana": "じょうきゃく",
+        "katakana": "ジョウキャク",
+        "kanji": "乗客",
+        "romanization": "jōkyaku"
+      },
+      "ko": {
+        "value": "승객",
+        "romanization": "seunggaek"
+      },
+      "lt": {
+        "value": "Keleivis"
+      },
+      "lv": {
+        "value": "Pasažieris"
+      },
+      "mn": {
+        "value": "Зорчигч",
+        "romanization": "Zorchigch"
+      },
+      "ms": {
+        "value": "Penumpang"
+      },
+      "nb": {
+        "value": "Passasjer",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Passagier",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pasażer"
+      },
+      "pt-BR": {
+        "value": "Passageiro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Passageiro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pasager"
+      },
+      "ru": {
+        "value": "Пассажир",
+        "romanization": "Passazhir"
+      },
+      "sk": {
+        "value": "Cestujúci"
+      },
+      "sl": {
+        "value": "Potnik"
+      },
+      "sq": {
+        "value": "Pasagjer"
+      },
+      "sv": {
+        "value": "Passagerare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Abiria"
+      },
+      "th": {
+        "value": "ผู้โดยสาร",
+        "romanization": "phu doi san"
+      },
+      "tr": {
+        "value": "Yolcu"
+      },
+      "uk": {
+        "value": "Пасажир",
+        "romanization": "Pasazhyr"
+      },
+      "ur": {
+        "value": "مسافر",
+        "romanization": "musāfir"
+      },
+      "uz": {
+        "value": "Yo‘lovchi"
+      },
+      "vi": {
+        "value": "Hành khách"
+      },
+      "zh": {
+        "value": "乘客",
+        "romanization": "chéngkè"
+      }
+    },
+    "schedule": {
+      "ar": {
+        "value": "جدول المواعيد",
+        "romanization": "jadwal al-mawa'id"
+      },
+      "az": {
+        "value": "Cədvəl"
+      },
+      "be": {
+        "value": "Расклад"
+      },
+      "bg": {
+        "value": "Разписание",
+        "romanization": "Razpisanie"
+      },
+      "bn": {
+        "value": "সময়সূচি",
+        "romanization": "somoysuchi"
+      },
+      "ca": {
+        "value": "Horari",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Jízdní řád"
+      },
+      "da": {
+        "value": "Køreplan",
+        "article": "en"
+      },
+      "de": {
+        "value": "Fahrplan",
+        "article": "der"
+      },
+      "el": {
+        "value": "Δρομολόγια",
+        "article": "τα",
+        "romanization": "Dromologia"
+      },
+      "en": {
+        "value": "Schedule"
+      },
+      "es": {
+        "value": "Horario",
+        "article": "el"
+      },
+      "fa": {
+        "value": "برنامه زمان‌بندی",
+        "romanization": "barnameh zamanbandi"
+      },
+      "fi": {
+        "value": "Aikataulu"
+      },
+      "fil": {
+        "value": "Iskedyul"
+      },
+      "fr": {
+        "value": "Horaire",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Sceideal"
+      },
+      "ha": {
+        "value": "Jadawalin lokaci"
+      },
+      "he": {
+        "value": "לוח זמנים",
+        "romanization": "luakh zmanim"
+      },
+      "hi": {
+        "value": "समय सारणी",
+        "romanization": "samay sārṇī"
+      },
+      "hu": {
+        "value": "Menetrend"
+      },
+      "hr": {
+        "value": "Raspored"
+      },
+      "id": {
+        "value": "Jadwal"
+      },
+      "is": {
+        "value": "Tímatafla"
+      },
+      "it": {
+        "value": "Orario",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "時刻表",
+        "hiragana": "じこくひょう",
+        "katakana": "ジコクヒョウ",
+        "kanji": "時刻表",
+        "romanization": "jikokuhyō"
+      },
+      "ko": {
+        "value": "시간표",
+        "romanization": "siganpyo"
+      },
+      "lt": {
+        "value": "Tvarkaraštis"
+      },
+      "lv": {
+        "value": "Kustības saraksts"
+      },
+      "mn": {
+        "value": "Цагийн хуваарь",
+        "romanization": "Tsagiyn khuvaari"
+      },
+      "ms": {
+        "value": "Jadual"
+      },
+      "nb": {
+        "value": "Rutetabell",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Dienstregeling",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Rozkład jazdy"
+      },
+      "pt-BR": {
+        "value": "Tabela de horários",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Horários",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Orar"
+      },
+      "ru": {
+        "value": "Расписание",
+        "romanization": "Raspisaniye"
+      },
+      "sk": {
+        "value": "Cestovný poriadok"
+      },
+      "sl": {
+        "value": "Vozni red"
+      },
+      "sq": {
+        "value": "Orar"
+      },
+      "sv": {
+        "value": "Tidtabell",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ratiba"
+      },
+      "th": {
+        "value": "ตารางเวลา",
+        "romanization": "tarang wela"
+      },
+      "tr": {
+        "value": "Sefer saatleri"
+      },
+      "uk": {
+        "value": "Розклад",
+        "romanization": "Rozklad"
+      },
+      "ur": {
+        "value": "شیڈول",
+        "romanization": "sheḍūl"
+      },
+      "uz": {
+        "value": "Jadval"
+      },
+      "vi": {
+        "value": "Lịch trình"
+      },
+      "zh": {
+        "value": "时刻表",
+        "romanization": "shíkèbiǎo"
+      }
+    },
+    "route": {
+      "ar": {
+        "value": "مسار",
+        "romanization": "masar"
+      },
+      "az": {
+        "value": "Marşrut"
+      },
+      "be": {
+        "value": "Маршрут"
+      },
+      "bg": {
+        "value": "Маршрут",
+        "romanization": "Marshrut"
+      },
+      "bn": {
+        "value": "রুট",
+        "romanization": "ruṭ"
+      },
+      "ca": {
+        "value": "Ruta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Trasa"
+      },
+      "da": {
+        "value": "Rute",
+        "article": "en"
+      },
+      "de": {
+        "value": "Route",
+        "article": "die"
+      },
+      "el": {
+        "value": "Διαδρομή",
+        "article": "η",
+        "romanization": "Diadromi"
+      },
+      "en": {
+        "value": "Route"
+      },
+      "es": {
+        "value": "Ruta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مسیر",
+        "romanization": "masir"
+      },
+      "fi": {
+        "value": "Reitti"
+      },
+      "fil": {
+        "value": "Ruta"
+      },
+      "fr": {
+        "value": "Itinéraire",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Bealach"
+      },
+      "ha": {
+        "value": "Hanya"
+      },
+      "he": {
+        "value": "מסלול",
+        "romanization": "maslul"
+      },
+      "hi": {
+        "value": "मार्ग",
+        "romanization": "mārg"
+      },
+      "hu": {
+        "value": "Útvonal"
+      },
+      "hr": {
+        "value": "Ruta"
+      },
+      "id": {
+        "value": "Rute"
+      },
+      "is": {
+        "value": "Leið"
+      },
+      "it": {
+        "value": "Percorso",
+        "article": "il"
+      },
+      "ja": {
+        "value": "路線",
+        "hiragana": "ろせん",
+        "katakana": "ロセン",
+        "kanji": "路線",
+        "romanization": "rosen"
+      },
+      "ko": {
+        "value": "노선",
+        "romanization": "noseon"
+      },
+      "lt": {
+        "value": "Maršrutas"
+      },
+      "lv": {
+        "value": "Maršruts"
+      },
+      "mn": {
+        "value": "Чиглэл",
+        "romanization": "Chiglel"
+      },
+      "ms": {
+        "value": "Laluan"
+      },
+      "nb": {
+        "value": "Rute",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Route",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Trasa"
+      },
+      "pt-BR": {
+        "value": "Rota",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Rota",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Rută"
+      },
+      "ru": {
+        "value": "Маршрут",
+        "romanization": "Marshrut"
+      },
+      "sk": {
+        "value": "Trasa"
+      },
+      "sl": {
+        "value": "Pot"
+      },
+      "sq": {
+        "value": "Linjë"
+      },
+      "sv": {
+        "value": "Rutt",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Njia"
+      },
+      "th": {
+        "value": "เส้นทาง",
+        "romanization": "sen thang"
+      },
+      "tr": {
+        "value": "Güzergâh"
+      },
+      "uk": {
+        "value": "Маршрут",
+        "romanization": "Marshrut"
+      },
+      "ur": {
+        "value": "راستہ",
+        "romanization": "rāsta"
+      },
+      "uz": {
+        "value": "Marshrut"
+      },
+      "vi": {
+        "value": "Tuyến đường"
+      },
+      "zh": {
+        "value": "路线",
+        "romanization": "lùxiàn"
+      }
+    },
+    "last_stop": {
+      "ar": {
+        "value": "محطة أخيرة",
+        "romanization": "mahatta akhira"
+      },
+      "az": {
+        "value": "Son dayanacaq"
+      },
+      "be": {
+        "value": "Апошні прыпынак"
+      },
+      "bg": {
+        "value": "Последна спирка",
+        "romanization": "Posledna spirka"
+      },
+      "bn": {
+        "value": "শেষ স্টপ",
+        "romanization": "shesh sṭop"
+      },
+      "ca": {
+        "value": "Darrera parada",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Konečná zastávka"
+      },
+      "da": {
+        "value": "Endestation",
+        "article": "en"
+      },
+      "de": {
+        "value": "Endstation",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τελευταία στάση",
+        "article": "η",
+        "romanization": "Teleftaia stasi"
+      },
+      "en": {
+        "value": "Last stop"
+      },
+      "es": {
+        "value": "Última parada",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ایستگاه آخر",
+        "romanization": "istgah-e akhar"
+      },
+      "fi": {
+        "value": "Viimeinen pysäkki"
+      },
+      "fil": {
+        "value": "Huling hintuan"
+      },
+      "fr": {
+        "value": "Dernier arrêt",
+        "article": "le"
+      },
+      "ga": {
+        "value": "An stad deireanach"
+      },
+      "ha": {
+        "value": "Tasha ta ƙarshe"
+      },
+      "he": {
+        "value": "תחנה סופית",
+        "romanization": "takhana sofit"
+      },
+      "hi": {
+        "value": "अंतिम पड़ाव",
+        "romanization": "antim paṛāv"
+      },
+      "hu": {
+        "value": "Végállomás"
+      },
+      "hr": {
+        "value": "Zadnja stanica"
+      },
+      "id": {
+        "value": "Pemberhentian terakhir"
+      },
+      "is": {
+        "value": "Endastöð"
+      },
+      "it": {
+        "value": "Ultima fermata",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "終点",
+        "hiragana": "しゅうてん",
+        "katakana": "シュウテン",
+        "kanji": "終点",
+        "romanization": "shūten"
+      },
+      "ko": {
+        "value": "종점",
+        "romanization": "jongjeom"
+      },
+      "lt": {
+        "value": "Galinė stotelė"
+      },
+      "lv": {
+        "value": "Pēdējā pietura"
+      },
+      "mn": {
+        "value": "Эцсийн буудал",
+        "romanization": "Etssiyn buudal"
+      },
+      "ms": {
+        "value": "Hentian terakhir"
+      },
+      "nb": {
+        "value": "Siste stopp"
+      },
+      "nl": {
+        "value": "Eindhalte",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ostatni przystanek"
+      },
+      "pt-BR": {
+        "value": "Última parada",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Última paragem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Ultima stație"
+      },
+      "ru": {
+        "value": "Конечная остановка",
+        "romanization": "Konechnaya ostanovka"
+      },
+      "sk": {
+        "value": "Konečná zastávka"
+      },
+      "sl": {
+        "value": "Zadnja postaja"
+      },
+      "sq": {
+        "value": "Stacioni i fundit"
+      },
+      "sv": {
+        "value": "Sista hållplats"
+      },
+      "sw": {
+        "value": "Kituo cha mwisho"
+      },
+      "th": {
+        "value": "ป้ายสุดท้าย",
+        "romanization": "pai sut thai"
+      },
+      "tr": {
+        "value": "Son durak"
+      },
+      "uk": {
+        "value": "Кінцева зупинка",
+        "romanization": "Kintseva zupynka"
+      },
+      "ur": {
+        "value": "آخری اسٹاپ",
+        "romanization": "ākhirī sṭāp"
+      },
+      "uz": {
+        "value": "Oxirgi bekat"
+      },
+      "vi": {
+        "value": "Điểm dừng cuối"
+      },
+      "zh": {
+        "value": "终点站",
+        "romanization": "zhōngdiǎnzhàn"
+      }
+    },
+    "next_stop": {
+      "ar": {
+        "value": "محطة تالية",
+        "romanization": "mahatta taliya"
+      },
+      "az": {
+        "value": "Növbəti dayanacaq"
+      },
+      "be": {
+        "value": "Наступны прыпынак"
+      },
+      "bg": {
+        "value": "Следваща спирка",
+        "romanization": "Sledvashta spirka"
+      },
+      "bn": {
+        "value": "পরবর্তী স্টপ",
+        "romanization": "poroborti sṭop"
+      },
+      "ca": {
+        "value": "Pròxima parada",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Příští zastávka"
+      },
+      "da": {
+        "value": "Næste stop"
+      },
+      "de": {
+        "value": "Nächster Halt",
+        "article": "der",
+        "word_with_article": "nächste Halt"
+      },
+      "el": {
+        "value": "Επόμενη στάση",
+        "article": "η",
+        "romanization": "Epomeni stasi"
+      },
+      "en": {
+        "value": "Next stop"
+      },
+      "es": {
+        "value": "Próxima parada",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ایستگاه بعدی",
+        "romanization": "istgah-e ba'di"
+      },
+      "fi": {
+        "value": "Seuraava pysäkki"
+      },
+      "fil": {
+        "value": "Susunod na hintuan"
+      },
+      "fr": {
+        "value": "Prochain arrêt",
+        "article": "le"
+      },
+      "ga": {
+        "value": "An chéad stad eile"
+      },
+      "ha": {
+        "value": "Tasha ta gaba"
+      },
+      "he": {
+        "value": "התחנה הבאה",
+        "romanization": "hatakhana haba'a"
+      },
+      "hi": {
+        "value": "अगला पड़ाव",
+        "romanization": "aglā paṛāv"
+      },
+      "hu": {
+        "value": "Következő megálló"
+      },
+      "hr": {
+        "value": "Sljedeća stanica"
+      },
+      "id": {
+        "value": "Pemberhentian berikutnya"
+      },
+      "is": {
+        "value": "Næsta stopp"
+      },
+      "it": {
+        "value": "Prossima fermata",
+        "article": "la"
+      },
+      "ja": {
+        "value": "次の停留所",
+        "hiragana": "つぎのていりゅうじょ",
+        "katakana": "ツギノテイリュウジョ",
+        "kanji": "次の停留所",
+        "romanization": "tsugi no teiryūjo"
+      },
+      "ko": {
+        "value": "다음 정류장",
+        "romanization": "daeum jeongnyujang"
+      },
+      "lt": {
+        "value": "Kita stotelė"
+      },
+      "lv": {
+        "value": "Nākamā pietura"
+      },
+      "mn": {
+        "value": "Дараагийн буудал",
+        "romanization": "Daraagiyn buudal"
+      },
+      "ms": {
+        "value": "Hentian seterusnya"
+      },
+      "nb": {
+        "value": "Neste stopp"
+      },
+      "nl": {
+        "value": "Volgende halte",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Następny przystanek"
+      },
+      "pt-BR": {
+        "value": "Próxima parada",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Próxima paragem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Următoarea stație"
+      },
+      "ru": {
+        "value": "Следующая остановка",
+        "romanization": "Sleduyushchaya ostanovka"
+      },
+      "sk": {
+        "value": "Ďalšia zastávka"
+      },
+      "sl": {
+        "value": "Naslednja postaja"
+      },
+      "sq": {
+        "value": "Stacioni tjetër"
+      },
+      "sv": {
+        "value": "Nästa hållplats"
+      },
+      "sw": {
+        "value": "Kituo kinachofuata"
+      },
+      "th": {
+        "value": "ป้ายถัดไป",
+        "romanization": "pai that pai"
+      },
+      "tr": {
+        "value": "Sonraki durak"
+      },
+      "uk": {
+        "value": "Наступна зупинка",
+        "romanization": "Nastupna zupynka"
+      },
+      "ur": {
+        "value": "اگلا اسٹاپ",
+        "romanization": "aglā sṭāp"
+      },
+      "uz": {
+        "value": "Keyingi bekat"
+      },
+      "vi": {
+        "value": "Điểm dừng tiếp theo"
+      },
+      "zh": {
+        "value": "下一站",
+        "romanization": "xià yī zhàn"
+      }
+    },
+    "rush_hour": {
+      "ar": {
+        "value": "ساعة الذروة",
+        "romanization": "sa'at adh-dhurwa"
+      },
+      "az": {
+        "value": "Pik saat"
+      },
+      "be": {
+        "value": "Гадзіна пік"
+      },
+      "bg": {
+        "value": "Час пик",
+        "romanization": "Chas pik"
+      },
+      "bn": {
+        "value": "ব্যস্ত সময়",
+        "romanization": "byasto somoy"
+      },
+      "ca": {
+        "value": "Hora punta",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Dopravní špička"
+      },
+      "da": {
+        "value": "Myldretid"
+      },
+      "de": {
+        "value": "Stoßzeit",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ώρα αιχμής",
+        "article": "η",
+        "romanization": "Ora aichmis"
+      },
+      "en": {
+        "value": "Rush hour"
+      },
+      "es": {
+        "value": "Hora punta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ساعت شلوغی",
+        "romanization": "sa'at-e sholughi"
+      },
+      "fi": {
+        "value": "Ruuhka-aika"
+      },
+      "fil": {
+        "value": "Rush hour"
+      },
+      "fr": {
+        "value": "Heure de pointe",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Uair bhuaic"
+      },
+      "ha": {
+        "value": "Lokacin cunkoso"
+      },
+      "he": {
+        "value": "שעת עומס",
+        "romanization": "she'at omes"
+      },
+      "hi": {
+        "value": "भीड़भाड़ का समय",
+        "romanization": "bhīṛbhāṛ kā samay"
+      },
+      "hu": {
+        "value": "Csúcsforgalom"
+      },
+      "hr": {
+        "value": "Špica"
+      },
+      "id": {
+        "value": "Jam sibuk"
+      },
+      "is": {
+        "value": "Háannatími"
+      },
+      "it": {
+        "value": "Ora di punta",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ラッシュアワー",
+        "hiragana": "らっしゅあわー",
+        "katakana": "ラッシュアワー",
+        "romanization": "rasshuawā"
+      },
+      "ko": {
+        "value": "출퇴근 시간",
+        "romanization": "chultoegeun sigan"
+      },
+      "lt": {
+        "value": "Piko valanda"
+      },
+      "lv": {
+        "value": "Sastrēgumstunda"
+      },
+      "mn": {
+        "value": "Оргил цаг",
+        "romanization": "Orgil tsag"
+      },
+      "ms": {
+        "value": "Waktu puncak"
+      },
+      "nb": {
+        "value": "Rushtid"
+      },
+      "nl": {
+        "value": "Spitsuur",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Godziny szczytu"
+      },
+      "pt-BR": {
+        "value": "Horário de pico",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Hora de ponta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Oră de vârf"
+      },
+      "ru": {
+        "value": "Час пик",
+        "romanization": "Chas pik"
+      },
+      "sk": {
+        "value": "Dopravná špička"
+      },
+      "sl": {
+        "value": "Prometna konica"
+      },
+      "sq": {
+        "value": "Orë piku"
+      },
+      "sv": {
+        "value": "Rusningstid"
+      },
+      "sw": {
+        "value": "Saa za msongamano"
+      },
+      "th": {
+        "value": "ชั่วโมงเร่งด่วน",
+        "romanization": "chua mong reng duan"
+      },
+      "tr": {
+        "value": "Yoğun saat"
+      },
+      "uk": {
+        "value": "Година пік",
+        "romanization": "Hodyna pik"
+      },
+      "ur": {
+        "value": "رش آور",
+        "romanization": "rash āwar"
+      },
+      "uz": {
+        "value": "Tirbandlik soati"
+      },
+      "vi": {
+        "value": "Giờ cao điểm"
+      },
+      "zh": {
+        "value": "高峰期",
+        "romanization": "gāofēngqī"
+      }
+    },
+    "overcrowded": {
+      "ar": {
+        "value": "مزدحم",
+        "romanization": "muzdahim"
+      },
+      "az": {
+        "value": "İzdihamlı"
+      },
+      "be": {
+        "value": "Перапоўнены"
+      },
+      "bg": {
+        "value": "Претъпкан",
+        "romanization": "Pretapkan"
+      },
+      "bn": {
+        "value": "অতিরিক্ত ভিড়",
+        "romanization": "otirikto bhiṛ"
+      },
+      "ca": {
+        "value": "Saturat"
+      },
+      "cs": {
+        "value": "Přeplněný"
+      },
+      "da": {
+        "value": "Overfyldt"
+      },
+      "de": {
+        "value": "Überfüllt"
+      },
+      "el": {
+        "value": "Κατάμεστος",
+        "romanization": "Katamestos"
+      },
+      "en": {
+        "value": "Overcrowded"
+      },
+      "es": {
+        "value": "Abarrotado"
+      },
+      "fa": {
+        "value": "شلوغ",
+        "romanization": "sholugh"
+      },
+      "fi": {
+        "value": "Täpötäynnä"
+      },
+      "fil": {
+        "value": "Siksikan"
+      },
+      "fr": {
+        "value": "Bondé"
+      },
+      "ga": {
+        "value": "Plódaithe"
+      },
+      "ha": {
+        "value": "Cunkoshe"
+      },
+      "he": {
+        "value": "צפוף",
+        "romanization": "tsafuf"
+      },
+      "hi": {
+        "value": "भीड़भाड़",
+        "romanization": "bhīṛbhāṛ"
+      },
+      "hu": {
+        "value": "Túlzsúfolt"
+      },
+      "hr": {
+        "value": "Pretrpano"
+      },
+      "id": {
+        "value": "Penuh sesak"
+      },
+      "is": {
+        "value": "Yfirfullur"
+      },
+      "it": {
+        "value": "Sovraffollato"
+      },
+      "ja": {
+        "value": "満員の",
+        "hiragana": "まんいんの",
+        "katakana": "マンインノ",
+        "kanji": "満員の",
+        "romanization": "man'in no"
+      },
+      "ko": {
+        "value": "혼잡하다",
+        "romanization": "honjapada"
+      },
+      "lt": {
+        "value": "Perpildytas"
+      },
+      "lv": {
+        "value": "Pārpildīts"
+      },
+      "mn": {
+        "value": "Хүн ихтэй",
+        "romanization": "Khün ikhtey"
+      },
+      "ms": {
+        "value": "Sesak"
+      },
+      "nb": {
+        "value": "Overfylt"
+      },
+      "nl": {
+        "value": "Overvol"
+      },
+      "pl": {
+        "value": "Przepełniony"
+      },
+      "pt-BR": {
+        "value": "Lotado"
+      },
+      "pt-PT": {
+        "value": "Superlotado"
+      },
+      "ro": {
+        "value": "Supraaglomerat"
+      },
+      "ru": {
+        "value": "Переполненный",
+        "romanization": "Perepolnennyy"
+      },
+      "sk": {
+        "value": "Preplnený"
+      },
+      "sl": {
+        "value": "Prenatrpano"
+      },
+      "sq": {
+        "value": "I stërmbushur"
+      },
+      "sv": {
+        "value": "Överfullt"
+      },
+      "sw": {
+        "value": "Imejaa kupita kiasi"
+      },
+      "th": {
+        "value": "แออัด",
+        "romanization": "ae-at"
+      },
+      "tr": {
+        "value": "Aşırı kalabalık"
+      },
+      "uk": {
+        "value": "Переповнений",
+        "romanization": "Perepovnenyy"
+      },
+      "ur": {
+        "value": "بھیڑ بھاڑ",
+        "romanization": "bhīṛ bhāṛ"
+      },
+      "uz": {
+        "value": "To‘lib ketgan"
+      },
+      "vi": {
+        "value": "Quá đông"
+      },
+      "zh": {
+        "value": "拥挤",
+        "romanization": "yōngjǐ"
+      }
+    },
+    "delay": {
+      "ar": {
+        "value": "تأخير",
+        "romanization": "takhir"
+      },
+      "az": {
+        "value": "Gecikmə"
+      },
+      "be": {
+        "value": "Затрымка"
+      },
+      "bg": {
+        "value": "Закъснение",
+        "romanization": "Zakasnenie"
+      },
+      "bn": {
+        "value": "বিলম্ব",
+        "romanization": "bilombo"
+      },
+      "ca": {
+        "value": "Retard",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Zpoždění"
+      },
+      "da": {
+        "value": "Forsinkelse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Verspätung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Καθυστέρηση",
+        "article": "η",
+        "romanization": "Kathysterisi"
+      },
+      "en": {
+        "value": "Delay"
+      },
+      "es": {
+        "value": "Retraso",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تأخیر",
+        "romanization": "takhir"
+      },
+      "fi": {
+        "value": "Viivästys"
+      },
+      "fil": {
+        "value": "Pagkaantala"
+      },
+      "fr": {
+        "value": "Retard",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Moill"
+      },
+      "ha": {
+        "value": "Jinkiri"
+      },
+      "he": {
+        "value": "עיכוב",
+        "romanization": "ikuv"
+      },
+      "hi": {
+        "value": "देरी",
+        "romanization": "derī"
+      },
+      "hu": {
+        "value": "Késés"
+      },
+      "hr": {
+        "value": "Kašnjenje"
+      },
+      "id": {
+        "value": "Keterlambatan"
+      },
+      "is": {
+        "value": "Seinkun"
+      },
+      "it": {
+        "value": "Ritardo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "遅延",
+        "hiragana": "ちえん",
+        "katakana": "チエン",
+        "kanji": "遅延",
+        "romanization": "chien"
+      },
+      "ko": {
+        "value": "지연",
+        "romanization": "jiyeon"
+      },
+      "lt": {
+        "value": "Vėlavimas"
+      },
+      "lv": {
+        "value": "Kavēšanās"
+      },
+      "mn": {
+        "value": "Саатал",
+        "romanization": "Saatal"
+      },
+      "ms": {
+        "value": "Kelewatan"
+      },
+      "nb": {
+        "value": "Forsinkelse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vertraging",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Opóźnienie"
+      },
+      "pt-BR": {
+        "value": "Atraso",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Atraso",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Întârziere"
+      },
+      "ru": {
+        "value": "Задержка",
+        "romanization": "Zaderzhka"
+      },
+      "sk": {
+        "value": "Meškanie"
+      },
+      "sl": {
+        "value": "Zamuda"
+      },
+      "sq": {
+        "value": "Vonesë"
+      },
+      "sv": {
+        "value": "Försening",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ucheleweshaji"
+      },
+      "th": {
+        "value": "ความล่าช้า",
+        "romanization": "khwam la cha"
+      },
+      "tr": {
+        "value": "Gecikme"
+      },
+      "uk": {
+        "value": "Затримка",
+        "romanization": "Zatrymka"
+      },
+      "ur": {
+        "value": "تاخیر",
+        "romanization": "tākhīr"
+      },
+      "uz": {
+        "value": "Kechikish"
+      },
+      "vi": {
+        "value": "Chậm trễ"
+      },
+      "zh": {
+        "value": "延误",
+        "romanization": "yánwù"
+      }
+    },
+    "seat": {
+      "ar": {
+        "value": "مقعد",
+        "romanization": "maq'ad"
+      },
+      "az": {
+        "value": "Oturacaq"
+      },
+      "be": {
+        "value": "Сядзенне"
+      },
+      "bg": {
+        "value": "Място",
+        "romanization": "Myasto"
+      },
+      "bn": {
+        "value": "আসন",
+        "romanization": "ason"
+      },
+      "ca": {
+        "value": "Seient",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sedadlo"
+      },
+      "da": {
+        "value": "Sæde",
+        "article": "et"
+      },
+      "de": {
+        "value": "Sitzplatz",
+        "article": "der"
+      },
+      "el": {
+        "value": "Θέση",
+        "article": "η",
+        "romanization": "Thesi"
+      },
+      "en": {
+        "value": "Seat"
+      },
+      "es": {
+        "value": "Asiento",
+        "article": "el"
+      },
+      "fa": {
+        "value": "صندلی",
+        "romanization": "sandali"
+      },
+      "fi": {
+        "value": "Istuin"
+      },
+      "fil": {
+        "value": "Upuan"
+      },
+      "fr": {
+        "value": "Siège",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Suíochán"
+      },
+      "ha": {
+        "value": "Kujera"
+      },
+      "he": {
+        "value": "מושב",
+        "romanization": "moshav"
+      },
+      "hi": {
+        "value": "सीट",
+        "romanization": "sīṭ"
+      },
+      "hu": {
+        "value": "Ülés"
+      },
+      "hr": {
+        "value": "Sjedalo"
+      },
+      "id": {
+        "value": "Tempat duduk"
+      },
+      "is": {
+        "value": "Sæti"
+      },
+      "it": {
+        "value": "Posto a sedere",
+        "article": "il"
+      },
+      "ja": {
+        "value": "座席",
+        "hiragana": "ざせき",
+        "katakana": "ザセキ",
+        "kanji": "座席",
+        "romanization": "zaseki"
+      },
+      "ko": {
+        "value": "좌석",
+        "romanization": "jwaseok"
+      },
+      "lt": {
+        "value": "Sėdynė"
+      },
+      "lv": {
+        "value": "Sēdeklis"
+      },
+      "mn": {
+        "value": "Суудал",
+        "romanization": "Suudal"
+      },
+      "ms": {
+        "value": "Tempat duduk"
+      },
+      "nb": {
+        "value": "Sete",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Zitplaats",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Miejsce"
+      },
+      "pt-BR": {
+        "value": "Assento",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Lugar",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Loc"
+      },
+      "ru": {
+        "value": "Место",
+        "romanization": "Mesto"
+      },
+      "sk": {
+        "value": "Sedadlo"
+      },
+      "sl": {
+        "value": "Sedež"
+      },
+      "sq": {
+        "value": "Vend"
+      },
+      "sv": {
+        "value": "Sittplats",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiti"
+      },
+      "th": {
+        "value": "ที่นั่ง",
+        "romanization": "thi nang"
+      },
+      "tr": {
+        "value": "Koltuk"
+      },
+      "uk": {
+        "value": "Місце",
+        "romanization": "Mistse"
+      },
+      "ur": {
+        "value": "سیٹ",
+        "romanization": "sīṭ"
+      },
+      "uz": {
+        "value": "O‘rindiq"
+      },
+      "vi": {
+        "value": "Ghế"
+      },
+      "zh": {
+        "value": "座位",
+        "romanization": "zuòwèi"
+      }
+    },
+    "window_seat": {
+      "ar": {
+        "value": "مقعد بجانب النافذة",
+        "romanization": "maq'ad bijanib an-nafidha"
+      },
+      "az": {
+        "value": "Pəncərə yanı oturacaq"
+      },
+      "be": {
+        "value": "Месца каля акна"
+      },
+      "bg": {
+        "value": "Място до прозореца",
+        "romanization": "Myasto do prozoretsa"
+      },
+      "bn": {
+        "value": "জানালার আসন",
+        "romanization": "janalar ason"
+      },
+      "ca": {
+        "value": "Seient de finestra",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Místo u okna"
+      },
+      "da": {
+        "value": "Vinduesplads",
+        "article": "en"
+      },
+      "de": {
+        "value": "Fensterplatz",
+        "article": "der"
+      },
+      "el": {
+        "value": "Θέση στο παράθυρο",
+        "article": "η",
+        "romanization": "Thesi sto parathyro"
+      },
+      "en": {
+        "value": "Window seat"
+      },
+      "es": {
+        "value": "Asiento de ventanilla",
+        "article": "el"
+      },
+      "fa": {
+        "value": "صندلی کنار پنجره",
+        "romanization": "sandali kenar-e panjereh"
+      },
+      "fi": {
+        "value": "Ikkunapaikka"
+      },
+      "fil": {
+        "value": "Upuan sa tabi ng bintana"
+      },
+      "fr": {
+        "value": "Place côté fenêtre",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Suíochán fuinneoige"
+      },
+      "ha": {
+        "value": "Kujerar taga"
+      },
+      "he": {
+        "value": "מושב ליד החלון",
+        "romanization": "moshav leyad hakhalon"
+      },
+      "hi": {
+        "value": "खिड़की की सीट",
+        "romanization": "khiṛkī kī sīṭ"
+      },
+      "hu": {
+        "value": "Ablak melletti ülés"
+      },
+      "hr": {
+        "value": "Sjedalo do prozora"
+      },
+      "id": {
+        "value": "Kursi dekat jendela"
+      },
+      "is": {
+        "value": "Gluggasæti"
+      },
+      "it": {
+        "value": "Posto finestrino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "窓側の席",
+        "hiragana": "まどがわのせき",
+        "katakana": "マドガワノセキ",
+        "kanji": "窓側の席",
+        "romanization": "madogawa no seki"
+      },
+      "ko": {
+        "value": "창가 자리",
+        "romanization": "changga jari"
+      },
+      "lt": {
+        "value": "Vieta prie lango"
+      },
+      "lv": {
+        "value": "Vieta pie loga"
+      },
+      "mn": {
+        "value": "Цонхны суудал",
+        "romanization": "Tsonkhny suudal"
+      },
+      "ms": {
+        "value": "Tempat duduk tepi tingkap"
+      },
+      "nb": {
+        "value": "Vindussete",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Raamplaats",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Miejsce przy oknie"
+      },
+      "pt-BR": {
+        "value": "Assento na janela",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Lugar à janela",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Loc la fereastră"
+      },
+      "ru": {
+        "value": "Место у окна",
+        "romanization": "Mesto u okna"
+      },
+      "sk": {
+        "value": "Sedadlo pri okne"
+      },
+      "sl": {
+        "value": "Sedež ob oknu"
+      },
+      "sq": {
+        "value": "Vend pranë dritares"
+      },
+      "sv": {
+        "value": "Fönsterplats",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiti cha dirishani"
+      },
+      "th": {
+        "value": "ที่นั่งริมหน้าต่าง",
+        "romanization": "thi nang rim na tang"
+      },
+      "tr": {
+        "value": "Cam kenarı koltuğu"
+      },
+      "uk": {
+        "value": "Місце біля вікна",
+        "romanization": "Mistse bilya vikna"
+      },
+      "ur": {
+        "value": "کھڑکی کی سیٹ",
+        "romanization": "khiṛkī kī sīṭ"
+      },
+      "uz": {
+        "value": "Deraza yonidagi o‘rindiq"
+      },
+      "vi": {
+        "value": "Chỗ ngồi gần cửa sổ"
+      },
+      "zh": {
+        "value": "靠窗座位",
+        "romanization": "kàochuāng zuòwèi"
+      }
+    },
+    "priority_seat": {
+      "ar": {
+        "value": "مقعد الأولوية",
+        "romanization": "maq'ad al-awlawiya"
+      },
+      "az": {
+        "value": "Prioritet oturacaq"
+      },
+      "be": {
+        "value": "Прыярытэтнае месца"
+      },
+      "bg": {
+        "value": "Приоритетно място",
+        "romanization": "Prioritetno myasto"
+      },
+      "bn": {
+        "value": "অগ্রাধিকার আসন",
+        "romanization": "ogradhikar ason"
+      },
+      "ca": {
+        "value": "Seient preferent",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Vyhrazené místo"
+      },
+      "da": {
+        "value": "Prioriteret plads",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sitzplatz mit Vorrang",
+        "article": "der"
+      },
+      "el": {
+        "value": "Θέση προτεραιότητας",
+        "article": "η",
+        "romanization": "Thesi proteraiotitas"
+      },
+      "en": {
+        "value": "Priority seat"
+      },
+      "es": {
+        "value": "Asiento preferente",
+        "article": "el"
+      },
+      "fa": {
+        "value": "صندلی ویژه",
+        "romanization": "sandali vizheh"
+      },
+      "fi": {
+        "value": "Etusijapaikka"
+      },
+      "fil": {
+        "value": "Priority seat"
+      },
+      "fr": {
+        "value": "Siège prioritaire",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Suíochán tosaíochta"
+      },
+      "ha": {
+        "value": "Kujerar fifiko"
+      },
+      "he": {
+        "value": "מושב שמור",
+        "romanization": "moshav shamur"
+      },
+      "hi": {
+        "value": "प्राथमिकता सीट",
+        "romanization": "prāthmiktā sīṭ"
+      },
+      "hu": {
+        "value": "Elsőbbségi ülés"
+      },
+      "hr": {
+        "value": "Prioritetno sjedalo"
+      },
+      "id": {
+        "value": "Kursi prioritas"
+      },
+      "is": {
+        "value": "Forgangssæti"
+      },
+      "it": {
+        "value": "Posto prioritario",
+        "article": "il"
+      },
+      "ja": {
+        "value": "優先席",
+        "hiragana": "ゆうせんせき",
+        "katakana": "ユウセンセキ",
+        "kanji": "優先席",
+        "romanization": "yūsenseki"
+      },
+      "ko": {
+        "value": "우선석",
+        "romanization": "useonseok"
+      },
+      "lt": {
+        "value": "Prioritetinė vieta"
+      },
+      "lv": {
+        "value": "Prioritārā vieta"
+      },
+      "mn": {
+        "value": "Давуу эрхийн суудал",
+        "romanization": "Davuu erkhiyn suudal"
+      },
+      "ms": {
+        "value": "Tempat duduk keutamaan"
+      },
+      "nb": {
+        "value": "Prioritert sete",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Voorrangsplaats",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Miejsce priorytetowe"
+      },
+      "pt-BR": {
+        "value": "Assento preferencial",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Lugar prioritário",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Loc prioritar"
+      },
+      "ru": {
+        "value": "Приоритетное место",
+        "romanization": "Prioritetnoye mesto"
+      },
+      "sk": {
+        "value": "Prednostné sedadlo"
+      },
+      "sl": {
+        "value": "Prednostni sedež"
+      },
+      "sq": {
+        "value": "Vend prioritar"
+      },
+      "sv": {
+        "value": "Prioriterad plats",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiti cha kipaumbele"
+      },
+      "th": {
+        "value": "ที่นั่งพิเศษ",
+        "romanization": "thi nang phiset"
+      },
+      "tr": {
+        "value": "Öncelikli koltuk"
+      },
+      "uk": {
+        "value": "Пріоритетне місце",
+        "romanization": "Priorytetne mistse"
+      },
+      "ur": {
+        "value": "ترجیحی سیٹ",
+        "romanization": "tarjīhī sīṭ"
+      },
+      "uz": {
+        "value": "Imtiyozli o‘rindiq"
+      },
+      "vi": {
+        "value": "Chỗ ngồi ưu tiên"
+      },
+      "zh": {
+        "value": "爱心专座",
+        "romanization": "àixīn zhuānzuò"
+      }
+    }
+  }
+}

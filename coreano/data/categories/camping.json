@@ -1,0 +1,2922 @@
+{
+  "default": {
+    "tent": {
+      "with_image": true,
+      "ar": {
+        "value": "خيمة",
+        "romanization": "khayma"
+      },
+      "az": {
+        "value": "Çadır"
+      },
+      "be": {
+        "value": "Намёт"
+      },
+      "bg": {
+        "value": "Палатка",
+        "romanization": "Palatka"
+      },
+      "bn": {
+        "value": "তাঁবু",
+        "romanization": "tanbu"
+      },
+      "ca": {
+        "value": "Tenda",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Stan"
+      },
+      "da": {
+        "value": "Telt",
+        "article": "et"
+      },
+      "de": {
+        "value": "Zelt",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σκηνή",
+        "article": "η",
+        "romanization": "Skini"
+      },
+      "en": {
+        "value": "Tent"
+      },
+      "es": {
+        "value": "Tienda de campaña",
+        "article": "la"
+      },
+      "fa": {
+        "value": "چادر",
+        "romanization": "chador"
+      },
+      "fi": {
+        "value": "Teltta"
+      },
+      "fil": {
+        "value": "Tolda"
+      },
+      "fr": {
+        "value": "Tente",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Puball"
+      },
+      "ha": {
+        "value": "Tanti"
+      },
+      "he": {
+        "value": "אוהל",
+        "romanization": "ohel"
+      },
+      "hi": {
+        "value": "तंबू",
+        "romanization": "tambū"
+      },
+      "hu": {
+        "value": "Sátor"
+      },
+      "hr": {
+        "value": "Šator"
+      },
+      "id": {
+        "value": "Tenda"
+      },
+      "is": {
+        "value": "Tjald"
+      },
+      "it": {
+        "value": "Tenda da campeggio",
+        "article": "la"
+      },
+      "ja": {
+        "value": "テント",
+        "hiragana": "てんと",
+        "katakana": "テント",
+        "romanization": "tento"
+      },
+      "ko": {
+        "value": "텐트",
+        "romanization": "tenteu"
+      },
+      "lt": {
+        "value": "Palapinė"
+      },
+      "lv": {
+        "value": "Telts"
+      },
+      "mn": {
+        "value": "Майхан",
+        "romanization": "Maykhan"
+      },
+      "ms": {
+        "value": "Khemah"
+      },
+      "nb": {
+        "value": "Telt",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Tent",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Namiot"
+      },
+      "pt-BR": {
+        "value": "Barraca",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Tenda",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cort"
+      },
+      "ru": {
+        "value": "Палатка",
+        "romanization": "Palatka"
+      },
+      "sk": {
+        "value": "Stan"
+      },
+      "sl": {
+        "value": "Šotor"
+      },
+      "sq": {
+        "value": "Çadër"
+      },
+      "sv": {
+        "value": "Tält",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Hema"
+      },
+      "th": {
+        "value": "เต็นท์",
+        "romanization": "ten"
+      },
+      "tr": {
+        "value": "Çadır"
+      },
+      "uk": {
+        "value": "Намет",
+        "romanization": "Namet"
+      },
+      "ur": {
+        "value": "خیمہ",
+        "romanization": "khaima"
+      },
+      "uz": {
+        "value": "Chodir"
+      },
+      "vi": {
+        "value": "Lều"
+      },
+      "zh": {
+        "value": "帐篷",
+        "romanization": "zhàngpéng"
+      }
+    },
+    "sleeping_bag": {
+      "with_image": true,
+      "ar": {
+        "value": "حقيبة النوم",
+        "romanization": "haqibat an-nawm"
+      },
+      "az": {
+        "value": "Yuxu torbası"
+      },
+      "be": {
+        "value": "Спальны мяшок"
+      },
+      "bg": {
+        "value": "Спален чувал",
+        "romanization": "Spalen chuval"
+      },
+      "bn": {
+        "value": "শোবার ব্যাগ",
+        "romanization": "shobar bag"
+      },
+      "ca": {
+        "value": "Sac de dormir",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Spací pytel"
+      },
+      "da": {
+        "value": "Sovepose",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schlafsack",
+        "article": "der"
+      },
+      "el": {
+        "value": "Υπνόσακος",
+        "article": "ο",
+        "romanization": "Ypnosakos"
+      },
+      "en": {
+        "value": "Sleeping bag"
+      },
+      "es": {
+        "value": "Saco de dormir",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کیسه خواب",
+        "romanization": "kiseh-ye khab"
+      },
+      "fi": {
+        "value": "Makuupussi"
+      },
+      "fil": {
+        "value": "Sleeping bag"
+      },
+      "fr": {
+        "value": "Sac de couchage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Mála codlata"
+      },
+      "ha": {
+        "value": "Jakar bacci"
+      },
+      "he": {
+        "value": "שק שינה",
+        "romanization": "sak shena"
+      },
+      "hi": {
+        "value": "सोने का थैला",
+        "romanization": "sone kā thailā"
+      },
+      "hu": {
+        "value": "Hálózsák"
+      },
+      "hr": {
+        "value": "Vreća za spavanje"
+      },
+      "id": {
+        "value": "Kantong tidur"
+      },
+      "is": {
+        "value": "Svefnpoki"
+      },
+      "it": {
+        "value": "Sacco a pelo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "寝袋",
+        "hiragana": "ねぶくろ",
+        "katakana": "ネブクロ",
+        "kanji": "寝袋",
+        "romanization": "nebukuro"
+      },
+      "ko": {
+        "value": "침낭",
+        "romanization": "chimnang"
+      },
+      "lt": {
+        "value": "Miegmaišis"
+      },
+      "lv": {
+        "value": "Guļammaiss"
+      },
+      "mn": {
+        "value": "Унтлагын шуудай",
+        "romanization": "Untlagyn shuuday"
+      },
+      "ms": {
+        "value": "Beg tidur"
+      },
+      "nb": {
+        "value": "Sovepose",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Slaapzak",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Śpiwór"
+      },
+      "pt-BR": {
+        "value": "Saco de dormir",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Saco-cama",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sac de dormit"
+      },
+      "ru": {
+        "value": "Спальный мешок",
+        "romanization": "Spalnyy meshok"
+      },
+      "sk": {
+        "value": "Spací vak"
+      },
+      "sl": {
+        "value": "Spalna vreča"
+      },
+      "sq": {
+        "value": "Qese gjumi"
+      },
+      "sv": {
+        "value": "Sovsäck",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mfuko wa kulalia"
+      },
+      "th": {
+        "value": "ถุงนอน",
+        "romanization": "thung non"
+      },
+      "tr": {
+        "value": "Uyku tulumu"
+      },
+      "uk": {
+        "value": "Спальний мішок",
+        "romanization": "Spalnyy mishok"
+      },
+      "ur": {
+        "value": "سلیپنگ بیگ",
+        "romanization": "slīping baig"
+      },
+      "uz": {
+        "value": "Uyqu xaltasi"
+      },
+      "vi": {
+        "value": "Túi ngủ"
+      },
+      "zh": {
+        "value": "睡袋",
+        "romanization": "shuìdài"
+      }
+    },
+    "lantern": {
+      "with_image": true,
+      "ar": {
+        "value": "مصباح يدوي",
+        "romanization": "misbah yadawi"
+      },
+      "az": {
+        "value": "Əl fənəri"
+      },
+      "be": {
+        "value": "Ліхтарык"
+      },
+      "bg": {
+        "value": "Фенерче",
+        "romanization": "Fenerche"
+      },
+      "bn": {
+        "value": "টর্চ",
+        "romanization": "ṭorch"
+      },
+      "ca": {
+        "value": "Llanterna",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Baterka"
+      },
+      "da": {
+        "value": "Lommelygte",
+        "article": "en"
+      },
+      "de": {
+        "value": "Taschenlampe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φακός",
+        "article": "ο",
+        "romanization": "Fakos"
+      },
+      "en": {
+        "value": "Flashlight"
+      },
+      "es": {
+        "value": "Linterna",
+        "article": "la"
+      },
+      "fa": {
+        "value": "چراغ قوه",
+        "romanization": "cheragh-e ghovveh"
+      },
+      "fi": {
+        "value": "Taskulamppu"
+      },
+      "fil": {
+        "value": "Flashlight"
+      },
+      "fr": {
+        "value": "Lampe de poche",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Tóirse"
+      },
+      "ha": {
+        "value": "Fitila"
+      },
+      "he": {
+        "value": "פנס",
+        "romanization": "panas"
+      },
+      "hi": {
+        "value": "टॉर्च",
+        "romanization": "ṭorch"
+      },
+      "hu": {
+        "value": "Zseblámpa"
+      },
+      "hr": {
+        "value": "Baterijska svjetiljka"
+      },
+      "id": {
+        "value": "Senter"
+      },
+      "is": {
+        "value": "Vasaljós"
+      },
+      "it": {
+        "value": "Torcia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "懐中電灯",
+        "hiragana": "かいちゅうでんとう",
+        "katakana": "カイチュウデントウ",
+        "kanji": "懐中電灯",
+        "romanization": "kaichūdentō"
+      },
+      "ko": {
+        "value": "손전등",
+        "romanization": "sonjeondeung"
+      },
+      "lt": {
+        "value": "Žibintuvėlis"
+      },
+      "lv": {
+        "value": "Kabatas lukturītis"
+      },
+      "mn": {
+        "value": "Гар чийдэн",
+        "romanization": "Gar chiyden"
+      },
+      "ms": {
+        "value": "Lampu suluh"
+      },
+      "nb": {
+        "value": "Lommelykt",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Zaklamp",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Latarka"
+      },
+      "pt-BR": {
+        "value": "Lanterna",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Lanterna",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Lanternă"
+      },
+      "ru": {
+        "value": "Фонарик",
+        "romanization": "Fonarik"
+      },
+      "sk": {
+        "value": "Baterka"
+      },
+      "sl": {
+        "value": "Žepna svetilka"
+      },
+      "sq": {
+        "value": "Elektrik dore"
+      },
+      "sv": {
+        "value": "Ficklampa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tochi"
+      },
+      "th": {
+        "value": "ไฟฉาย",
+        "romanization": "faichai"
+      },
+      "tr": {
+        "value": "El feneri"
+      },
+      "uk": {
+        "value": "Ліхтарик",
+        "romanization": "Likhtaryk"
+      },
+      "ur": {
+        "value": "ٹارچ",
+        "romanization": "ṭārch"
+      },
+      "uz": {
+        "value": "Qo‘l fonari"
+      },
+      "vi": {
+        "value": "Đèn pin"
+      },
+      "zh": {
+        "value": "手电筒",
+        "romanization": "shǒudiàntǒng"
+      }
+    },
+    "campfire": {
+      "with_image": true,
+      "ar": {
+        "value": "نار المخيم",
+        "romanization": "nar al-mukhayyam"
+      },
+      "az": {
+        "value": "Tonqal"
+      },
+      "be": {
+        "value": "Касцёр"
+      },
+      "bg": {
+        "value": "Лагерен огън",
+        "romanization": "Lageren ogan"
+      },
+      "bn": {
+        "value": "ক্যাম্পফায়ার",
+        "romanization": "kampphayar"
+      },
+      "ca": {
+        "value": "Foguera",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Táborák"
+      },
+      "da": {
+        "value": "Lejrbål",
+        "article": "et"
+      },
+      "de": {
+        "value": "Lagerfeuer",
+        "article": "das"
+      },
+      "el": {
+        "value": "Φωτιά κατασκήνωσης",
+        "article": "η",
+        "romanization": "Fotia kataskinosis"
+      },
+      "en": {
+        "value": "Campfire"
+      },
+      "es": {
+        "value": "Fogata",
+        "article": "la"
+      },
+      "fa": {
+        "value": "آتش اردوگاه",
+        "romanization": "atash-e ordugah"
+      },
+      "fi": {
+        "value": "Nuotio"
+      },
+      "fil": {
+        "value": "Siga"
+      },
+      "fr": {
+        "value": "Feu de camp",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tine champa"
+      },
+      "ha": {
+        "value": "Wuta"
+      },
+      "he": {
+        "value": "מדורה",
+        "romanization": "medura"
+      },
+      "hi": {
+        "value": "अलाव",
+        "romanization": "alāv"
+      },
+      "hu": {
+        "value": "Tábortűz"
+      },
+      "hr": {
+        "value": "Logorska vatra"
+      },
+      "id": {
+        "value": "Api unggun"
+      },
+      "is": {
+        "value": "Varðeldur"
+      },
+      "it": {
+        "value": "Falò",
+        "article": "il"
+      },
+      "ja": {
+        "value": "焚き火",
+        "hiragana": "たきび",
+        "katakana": "タキビ",
+        "kanji": "焚き火",
+        "romanization": "takibi"
+      },
+      "ko": {
+        "value": "모닥불",
+        "romanization": "modakbul"
+      },
+      "lt": {
+        "value": "Laužas"
+      },
+      "lv": {
+        "value": "Ugunskurs"
+      },
+      "mn": {
+        "value": "Түүдэг гал",
+        "romanization": "Tüüdeg gal"
+      },
+      "ms": {
+        "value": "Unggun api"
+      },
+      "nb": {
+        "value": "Bål",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Kampvuur",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Ognisko"
+      },
+      "pt-BR": {
+        "value": "Fogueira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Fogueira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Foc de tabără"
+      },
+      "ru": {
+        "value": "Костёр",
+        "romanization": "Kostër"
+      },
+      "sk": {
+        "value": "Táborák"
+      },
+      "sl": {
+        "value": "Taborni ogenj"
+      },
+      "sq": {
+        "value": "Zjarr kampi"
+      },
+      "sv": {
+        "value": "Lägereld",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Moto wa kambi"
+      },
+      "th": {
+        "value": "แคมป์ไฟ",
+        "romanization": "khaem fai"
+      },
+      "tr": {
+        "value": "Kamp ateşi"
+      },
+      "uk": {
+        "value": "Багаття",
+        "romanization": "Bahattya"
+      },
+      "ur": {
+        "value": "کیمپ فائر",
+        "romanization": "kaimp fāyar"
+      },
+      "uz": {
+        "value": "Gulxan"
+      },
+      "vi": {
+        "value": "Lửa trại"
+      },
+      "zh": {
+        "value": "篝火",
+        "romanization": "gōuhuǒ"
+      }
+    },
+    "lighter": {
+      "with_image": true,
+      "ar": {
+        "value": "قداحة",
+        "romanization": "qaddaha"
+      },
+      "az": {
+        "value": "Alışqan"
+      },
+      "be": {
+        "value": "Запальніца"
+      },
+      "bg": {
+        "value": "Запалка",
+        "romanization": "Zapalka"
+      },
+      "bn": {
+        "value": "লাইটার",
+        "romanization": "laiṭar"
+      },
+      "ca": {
+        "value": "Encenedor",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Zapalovač"
+      },
+      "da": {
+        "value": "Lighter",
+        "article": "en"
+      },
+      "de": {
+        "value": "Feuerzeug",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αναπτήρας",
+        "article": "ο",
+        "romanization": "Anaptiras"
+      },
+      "en": {
+        "value": "Lighter"
+      },
+      "es": {
+        "value": "Mechero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "فندک",
+        "romanization": "fandak"
+      },
+      "fi": {
+        "value": "Sytytin"
+      },
+      "fil": {
+        "value": "Lighter"
+      },
+      "fr": {
+        "value": "Briquet",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Lastóir"
+      },
+      "ha": {
+        "value": "Lita"
+      },
+      "he": {
+        "value": "מצית",
+        "romanization": "matsit"
+      },
+      "hi": {
+        "value": "लाइटर",
+        "romanization": "lāiṭar"
+      },
+      "hu": {
+        "value": "Öngyújtó"
+      },
+      "hr": {
+        "value": "Upaljač"
+      },
+      "id": {
+        "value": "Korek gas"
+      },
+      "is": {
+        "value": "Kveikjari"
+      },
+      "it": {
+        "value": "Accendino",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ライター",
+        "hiragana": "らいたー",
+        "katakana": "ライター",
+        "romanization": "raitā"
+      },
+      "ko": {
+        "value": "라이터",
+        "romanization": "raiteo"
+      },
+      "lt": {
+        "value": "Žiebtuvėlis"
+      },
+      "lv": {
+        "value": "Šķiltavas"
+      },
+      "mn": {
+        "value": "Асаагуур",
+        "romanization": "Asaaguur"
+      },
+      "ms": {
+        "value": "Pemetik api"
+      },
+      "nb": {
+        "value": "Lighter",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Aansteker",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zapalniczka"
+      },
+      "pt-BR": {
+        "value": "Isqueiro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Isqueiro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Brichetă"
+      },
+      "ru": {
+        "value": "Зажигалка",
+        "romanization": "Zazhigalka"
+      },
+      "sk": {
+        "value": "Zapaľovač"
+      },
+      "sl": {
+        "value": "Vžigalnik"
+      },
+      "sq": {
+        "value": "Çakmak"
+      },
+      "sv": {
+        "value": "Tändare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiwashio"
+      },
+      "th": {
+        "value": "ไฟแช็ก",
+        "romanization": "fai chaek"
+      },
+      "tr": {
+        "value": "Çakmak"
+      },
+      "uk": {
+        "value": "Запальничка",
+        "romanization": "Zapalnychka"
+      },
+      "ur": {
+        "value": "لائٹر",
+        "romanization": "lāiṭar"
+      },
+      "uz": {
+        "value": "Chaqmoq"
+      },
+      "vi": {
+        "value": "Bật lửa"
+      },
+      "zh": {
+        "value": "打火机",
+        "romanization": "dǎhuǒjī"
+      }
+    },
+    "rope": {
+      "with_image": true,
+      "ar": {
+        "value": "حبل",
+        "romanization": "habl"
+      },
+      "az": {
+        "value": "İp"
+      },
+      "be": {
+        "value": "Вяроўка"
+      },
+      "bg": {
+        "value": "Въже",
+        "romanization": "Vazhe"
+      },
+      "bn": {
+        "value": "দড়ি",
+        "romanization": "doṛi"
+      },
+      "ca": {
+        "value": "Corda",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Lano"
+      },
+      "da": {
+        "value": "Reb",
+        "article": "et"
+      },
+      "de": {
+        "value": "Seil",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σχοινί",
+        "article": "το",
+        "romanization": "Schoini"
+      },
+      "en": {
+        "value": "Rope"
+      },
+      "es": {
+        "value": "Cuerda",
+        "article": "la"
+      },
+      "fa": {
+        "value": "طناب",
+        "romanization": "tanab"
+      },
+      "fi": {
+        "value": "Köysi"
+      },
+      "fil": {
+        "value": "Lubid"
+      },
+      "fr": {
+        "value": "Corde",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Rópa"
+      },
+      "ha": {
+        "value": "Igiya"
+      },
+      "he": {
+        "value": "חבל",
+        "romanization": "khevel"
+      },
+      "hi": {
+        "value": "रस्सी",
+        "romanization": "rassī"
+      },
+      "hu": {
+        "value": "Kötél"
+      },
+      "hr": {
+        "value": "Uže"
+      },
+      "id": {
+        "value": "Tali"
+      },
+      "is": {
+        "value": "Reipi"
+      },
+      "it": {
+        "value": "Corda",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ロープ",
+        "hiragana": "ろーぷ",
+        "katakana": "ロープ",
+        "romanization": "rōpu"
+      },
+      "ko": {
+        "value": "로프",
+        "romanization": "ropeu"
+      },
+      "lt": {
+        "value": "Virvė"
+      },
+      "lv": {
+        "value": "Virve"
+      },
+      "mn": {
+        "value": "Олс",
+        "romanization": "Ols"
+      },
+      "ms": {
+        "value": "Tali"
+      },
+      "nb": {
+        "value": "Tau",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Touw",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Lina"
+      },
+      "pt-BR": {
+        "value": "Corda",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Corda",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Frânghie"
+      },
+      "ru": {
+        "value": "Верёвка",
+        "romanization": "Verëvka"
+      },
+      "sk": {
+        "value": "Lano"
+      },
+      "sl": {
+        "value": "Vrv"
+      },
+      "sq": {
+        "value": "Litar"
+      },
+      "sv": {
+        "value": "Rep",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kamba"
+      },
+      "th": {
+        "value": "เชือก",
+        "romanization": "chueak"
+      },
+      "tr": {
+        "value": "Halat"
+      },
+      "uk": {
+        "value": "Мотузка",
+        "romanization": "Motuzka"
+      },
+      "ur": {
+        "value": "رسی",
+        "romanization": "rassī"
+      },
+      "uz": {
+        "value": "Arqon"
+      },
+      "vi": {
+        "value": "Dây thừng"
+      },
+      "zh": {
+        "value": "绳索",
+        "romanization": "shéngsuǒ"
+      }
+    },
+    "compass": {
+      "with_image": true,
+      "ar": {
+        "value": "بوصلة",
+        "romanization": "bawsala"
+      },
+      "az": {
+        "value": "Kompas"
+      },
+      "be": {
+        "value": "Компас"
+      },
+      "bg": {
+        "value": "Компас",
+        "romanization": "Kompas"
+      },
+      "bn": {
+        "value": "কম্পাস",
+        "romanization": "kompas"
+      },
+      "ca": {
+        "value": "Brúixola",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kompas"
+      },
+      "da": {
+        "value": "Kompas",
+        "article": "et"
+      },
+      "de": {
+        "value": "Kompass",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πυξίδα",
+        "article": "η",
+        "romanization": "Pyxida"
+      },
+      "en": {
+        "value": "Compass"
+      },
+      "es": {
+        "value": "Brújula",
+        "article": "la"
+      },
+      "fa": {
+        "value": "قطب‌نما",
+        "romanization": "ghotb-nama"
+      },
+      "fi": {
+        "value": "Kompassi"
+      },
+      "fil": {
+        "value": "Kompas"
+      },
+      "fr": {
+        "value": "Boussole",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Compás"
+      },
+      "ha": {
+        "value": "Kamfas"
+      },
+      "he": {
+        "value": "מצפן",
+        "romanization": "matspen"
+      },
+      "hi": {
+        "value": "दिशा सूचक यंत्र",
+        "romanization": "dishā sūchak yantra"
+      },
+      "hu": {
+        "value": "Iránytű"
+      },
+      "hr": {
+        "value": "Kompas"
+      },
+      "id": {
+        "value": "Kompas"
+      },
+      "is": {
+        "value": "Áttaviti"
+      },
+      "it": {
+        "value": "Bussola",
+        "article": "la"
+      },
+      "ja": {
+        "value": "コンパス",
+        "hiragana": "こんぱす",
+        "katakana": "コンパス",
+        "romanization": "konpasu"
+      },
+      "ko": {
+        "value": "나침반",
+        "romanization": "nachimban"
+      },
+      "lt": {
+        "value": "Kompasas"
+      },
+      "lv": {
+        "value": "Kompass"
+      },
+      "mn": {
+        "value": "Луужин",
+        "romanization": "Luujin"
+      },
+      "ms": {
+        "value": "Kompas"
+      },
+      "nb": {
+        "value": "Kompass",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Kompas",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kompas"
+      },
+      "pt-BR": {
+        "value": "Bússola",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bússola",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Busolă"
+      },
+      "ru": {
+        "value": "Компас",
+        "romanization": "Kompas"
+      },
+      "sk": {
+        "value": "Kompas"
+      },
+      "sl": {
+        "value": "Kompas"
+      },
+      "sq": {
+        "value": "Busull"
+      },
+      "sv": {
+        "value": "Kompass",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Dira"
+      },
+      "th": {
+        "value": "เข็มทิศ",
+        "romanization": "khem thit"
+      },
+      "tr": {
+        "value": "Pusula"
+      },
+      "uk": {
+        "value": "Компас",
+        "romanization": "Kompas"
+      },
+      "ur": {
+        "value": "کمپاس",
+        "romanization": "kampās"
+      },
+      "uz": {
+        "value": "Kompas"
+      },
+      "vi": {
+        "value": "La bàn"
+      },
+      "zh": {
+        "value": "指南针",
+        "romanization": "zhǐnánzhēn"
+      }
+    },
+    "camping_backpack": {
+      "with_image": true,
+      "ar": {
+        "value": "حقيبة ظهر",
+        "romanization": "haqibat zahr"
+      },
+      "az": {
+        "value": "Düşərgə çantası"
+      },
+      "be": {
+        "value": "Паходны заплечнік"
+      },
+      "bg": {
+        "value": "Къмпинг раница",
+        "romanization": "Kamping ranitsa"
+      },
+      "bn": {
+        "value": "ক্যাম্পিং ব্যাকপ্যাক",
+        "romanization": "kamping bakpak"
+      },
+      "ca": {
+        "value": "Motxilla de càmping",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kempingový batoh"
+      },
+      "da": {
+        "value": "Vandrerygsæk",
+        "article": "en"
+      },
+      "de": {
+        "value": "Wanderrucksack",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σακίδιο κατασκήνωσης",
+        "article": "το",
+        "romanization": "Sakidio kataskinosis"
+      },
+      "en": {
+        "value": "Camping backpack"
+      },
+      "es": {
+        "value": "Mochila de montaña",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کوله‌پشتی اردو",
+        "romanization": "kule poshti-ye ordu"
+      },
+      "fi": {
+        "value": "Rinkka"
+      },
+      "fil": {
+        "value": "Backpack pangkamping"
+      },
+      "fr": {
+        "value": "Sac de randonnée",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Mála droma campála"
+      },
+      "ha": {
+        "value": "Jakar zango"
+      },
+      "he": {
+        "value": "תיק טיולים",
+        "romanization": "tik tiyulim"
+      },
+      "hi": {
+        "value": "बड़ा बैकपैक",
+        "romanization": "baṛā baikpaik"
+      },
+      "hu": {
+        "value": "Túrahátizsák"
+      },
+      "hr": {
+        "value": "Ruksak za kampiranje"
+      },
+      "id": {
+        "value": "Ransel"
+      },
+      "is": {
+        "value": "Útilegubakpoki"
+      },
+      "it": {
+        "value": "Zaino da trekking",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "登山リュック",
+        "hiragana": "とざんりゅっく",
+        "katakana": "トザンリュック",
+        "kanji": "登山リュック",
+        "romanization": "tozanryukku"
+      },
+      "ko": {
+        "value": "배낭",
+        "romanization": "baenang"
+      },
+      "lt": {
+        "value": "Stovyklavimo kuprinė"
+      },
+      "lv": {
+        "value": "Kempinga mugursoma"
+      },
+      "mn": {
+        "value": "Аяллын үүргэвч",
+        "romanization": "Ayallyn üürgevch"
+      },
+      "ms": {
+        "value": "Beg galas perkhemahan"
+      },
+      "nb": {
+        "value": "Tursekk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Trekkingrugzak",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Plecak turystyczny"
+      },
+      "pt-BR": {
+        "value": "Mochila de camping",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Mochila",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Rucsac de camping"
+      },
+      "ru": {
+        "value": "Рюкзак",
+        "romanization": "Ryukzak"
+      },
+      "sk": {
+        "value": "Kempingový batoh"
+      },
+      "sl": {
+        "value": "Planinski nahrbtnik"
+      },
+      "sq": {
+        "value": "Çantë shpine kampingu"
+      },
+      "sv": {
+        "value": "Campingryggsäck",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mkoba wa kambi"
+      },
+      "th": {
+        "value": "กระเป๋าเป้สำหรับตั้งแคมป์",
+        "romanization": "krapao pe samrap tang khaem"
+      },
+      "tr": {
+        "value": "Kamp çantası"
+      },
+      "uk": {
+        "value": "Туристичний рюкзак",
+        "romanization": "Turystychnyy ryukzak"
+      },
+      "ur": {
+        "value": "کیمپنگ بیک پیک",
+        "romanization": "kaimping baik paik"
+      },
+      "uz": {
+        "value": "Kamping ryukzaki"
+      },
+      "vi": {
+        "value": "Ba lô cắm trại"
+      },
+      "zh": {
+        "value": "登山包",
+        "romanization": "dēngshānbāo"
+      }
+    },
+    "repellent": {
+      "with_image": true,
+      "ar": {
+        "value": "طارد",
+        "romanization": "tarid"
+      },
+      "az": {
+        "value": "Həşərat qovucu"
+      },
+      "be": {
+        "value": "Рэпелент"
+      },
+      "bg": {
+        "value": "Репелент",
+        "romanization": "Repelent"
+      },
+      "bn": {
+        "value": "রিপেলেন্ট",
+        "romanization": "ripelenṭ"
+      },
+      "ca": {
+        "value": "Repel·lent",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Repelent"
+      },
+      "da": {
+        "value": "Myggespray",
+        "article": "en"
+      },
+      "de": {
+        "value": "Insektenschutzmittel",
+        "article": "das"
+      },
+      "el": {
+        "value": "Απωθητικό",
+        "article": "το",
+        "romanization": "Apothitiko"
+      },
+      "en": {
+        "value": "Repellent"
+      },
+      "es": {
+        "value": "Repelente",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دافع حشرات",
+        "romanization": "dafe'-e hasharat"
+      },
+      "fi": {
+        "value": "Hyönteiskarkote"
+      },
+      "fil": {
+        "value": "Repelente"
+      },
+      "fr": {
+        "value": "Répulsif",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Éarthach"
+      },
+      "ha": {
+        "value": "Maganin kwari"
+      },
+      "he": {
+        "value": "דוחה חרקים",
+        "romanization": "dokhe kharakim"
+      },
+      "hi": {
+        "value": "कीट विकर्षक",
+        "romanization": "kīṭ vikarshak"
+      },
+      "hu": {
+        "value": "Rovarriasztó"
+      },
+      "hr": {
+        "value": "Repelent"
+      },
+      "id": {
+        "value": "Obat nyamuk"
+      },
+      "is": {
+        "value": "Skordýrafæla"
+      },
+      "it": {
+        "value": "Repellente",
+        "article": "il"
+      },
+      "ja": {
+        "value": "虫よけ",
+        "hiragana": "むしよけ",
+        "katakana": "ムシヨケ",
+        "kanji": "虫除け",
+        "romanization": "mushiyoke"
+      },
+      "ko": {
+        "value": "방충제",
+        "romanization": "bangchungje"
+      },
+      "lt": {
+        "value": "Repelentas"
+      },
+      "lv": {
+        "value": "Repelents"
+      },
+      "mn": {
+        "value": "Шавж үргээгч",
+        "romanization": "Shavj ürgeegch"
+      },
+      "ms": {
+        "value": "Ubat nyamuk"
+      },
+      "nb": {
+        "value": "Insektmiddel",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Muggenspray",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Środek odstraszający"
+      },
+      "pt-BR": {
+        "value": "Repelente",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Repelente",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Repelent"
+      },
+      "ru": {
+        "value": "Репеллент",
+        "romanization": "Repellent"
+      },
+      "sk": {
+        "value": "Repelent"
+      },
+      "sl": {
+        "value": "Repelent"
+      },
+      "sq": {
+        "value": "Repelent"
+      },
+      "sv": {
+        "value": "Insektsmedel",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Dawa ya kuzuia wadudu"
+      },
+      "th": {
+        "value": "ยาไล่แมลง",
+        "romanization": "ya lai malaeng"
+      },
+      "tr": {
+        "value": "Böcek kovucu"
+      },
+      "uk": {
+        "value": "Засіб від комах",
+        "romanization": "Zasib vid komakh"
+      },
+      "ur": {
+        "value": "ریپیلنٹ",
+        "romanization": "repelanṭ"
+      },
+      "uz": {
+        "value": "Repellent"
+      },
+      "vi": {
+        "value": "Thuốc chống muỗi"
+      },
+      "zh": {
+        "value": "驱虫剂",
+        "romanization": "qūchóngjì"
+      }
+    },
+    "thermos": {
+      "with_image": true,
+      "ar": {
+        "value": "ترمس",
+        "romanization": "tirmus"
+      },
+      "az": {
+        "value": "Termos"
+      },
+      "be": {
+        "value": "Тэрмос"
+      },
+      "bg": {
+        "value": "Термос",
+        "romanization": "Termos"
+      },
+      "bn": {
+        "value": "থার্মোস",
+        "romanization": "tharmos"
+      },
+      "ca": {
+        "value": "Termo",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Termoska"
+      },
+      "da": {
+        "value": "Termoflaske",
+        "article": "en"
+      },
+      "de": {
+        "value": "Thermoskanne",
+        "article": "die"
+      },
+      "el": {
+        "value": "Θερμός",
+        "article": "το",
+        "romanization": "Thermos"
+      },
+      "en": {
+        "value": "Thermos"
+      },
+      "es": {
+        "value": "Termo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "فلاسک",
+        "romanization": "felask"
+      },
+      "fi": {
+        "value": "Termospullo"
+      },
+      "fil": {
+        "value": "Termos"
+      },
+      "fr": {
+        "value": "Thermos",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Teirmeas"
+      },
+      "ha": {
+        "value": "Garafa mai zafi"
+      },
+      "he": {
+        "value": "תרמוס",
+        "romanization": "termos"
+      },
+      "hi": {
+        "value": "थर्मस",
+        "romanization": "tharmas"
+      },
+      "hu": {
+        "value": "Termosz"
+      },
+      "hr": {
+        "value": "Termos"
+      },
+      "id": {
+        "value": "Termos"
+      },
+      "is": {
+        "value": "Hitabrúsi"
+      },
+      "it": {
+        "value": "Thermos",
+        "article": "il"
+      },
+      "ja": {
+        "value": "魔法瓶",
+        "hiragana": "まほうびん",
+        "katakana": "マホウビン",
+        "kanji": "魔法瓶",
+        "romanization": "mahōbin"
+      },
+      "ko": {
+        "value": "보온병",
+        "romanization": "boonbyeong"
+      },
+      "lt": {
+        "value": "Termosas"
+      },
+      "lv": {
+        "value": "Termoss"
+      },
+      "mn": {
+        "value": "Халуун сав",
+        "romanization": "Khaluun sav"
+      },
+      "ms": {
+        "value": "Termos"
+      },
+      "nb": {
+        "value": "Termos",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Thermosfles",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Termos"
+      },
+      "pt-BR": {
+        "value": "Garrafa térmica",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Termo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Termos"
+      },
+      "ru": {
+        "value": "Термос",
+        "romanization": "Termos"
+      },
+      "sk": {
+        "value": "Termoska"
+      },
+      "sl": {
+        "value": "Termovka"
+      },
+      "sq": {
+        "value": "Termos"
+      },
+      "sv": {
+        "value": "Termos",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chupa ya thermos"
+      },
+      "th": {
+        "value": "กระติกน้ำร้อน",
+        "romanization": "kratik nam ron"
+      },
+      "tr": {
+        "value": "Termos"
+      },
+      "uk": {
+        "value": "Термос",
+        "romanization": "Termos"
+      },
+      "ur": {
+        "value": "تھرمس",
+        "romanization": "tharmas"
+      },
+      "uz": {
+        "value": "Termos"
+      },
+      "vi": {
+        "value": "Bình giữ nhiệt"
+      },
+      "zh": {
+        "value": "保温杯",
+        "romanization": "bǎowēnbēi"
+      }
+    },
+    "hammock": {
+      "with_image": true,
+      "ar": {
+        "value": "أرجوحة شبكية",
+        "romanization": "urjuha shabakiya"
+      },
+      "az": {
+        "value": "Hamak"
+      },
+      "be": {
+        "value": "Гамак"
+      },
+      "bg": {
+        "value": "Хамак",
+        "romanization": "Hamak"
+      },
+      "bn": {
+        "value": "হ্যামক",
+        "romanization": "hamok"
+      },
+      "ca": {
+        "value": "Hamac",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Houpací síť"
+      },
+      "da": {
+        "value": "Hængekøje",
+        "article": "en"
+      },
+      "de": {
+        "value": "Hängematte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αιώρα",
+        "article": "η",
+        "romanization": "Aiora"
+      },
+      "en": {
+        "value": "Hammock"
+      },
+      "es": {
+        "value": "Hamaca",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ننو",
+        "romanization": "nanu"
+      },
+      "fi": {
+        "value": "Riippumatto"
+      },
+      "fil": {
+        "value": "Duyan"
+      },
+      "fr": {
+        "value": "Hamac",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ámóg"
+      },
+      "ha": {
+        "value": "Shagon bacci"
+      },
+      "he": {
+        "value": "ערסל",
+        "romanization": "arsal"
+      },
+      "hi": {
+        "value": "झूला",
+        "romanization": "jhūlā"
+      },
+      "hu": {
+        "value": "Függőágy"
+      },
+      "hr": {
+        "value": "Viseća mreža"
+      },
+      "id": {
+        "value": "Tempat tidur gantung"
+      },
+      "is": {
+        "value": "Hengirúm"
+      },
+      "it": {
+        "value": "Amaca",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ハンモック",
+        "hiragana": "はんもっく",
+        "katakana": "ハンモック",
+        "romanization": "hanmokku"
+      },
+      "ko": {
+        "value": "해먹",
+        "romanization": "haemeok"
+      },
+      "lt": {
+        "value": "Hamakas"
+      },
+      "lv": {
+        "value": "Šūpuļtīkls"
+      },
+      "mn": {
+        "value": "Дүүжин ор",
+        "romanization": "Düüjin or"
+      },
+      "ms": {
+        "value": "Buaian rajut"
+      },
+      "nb": {
+        "value": "Hengekøye",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Hangmat",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Hamak"
+      },
+      "pt-BR": {
+        "value": "Rede",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cama de rede",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Hamac"
+      },
+      "ru": {
+        "value": "Гамак",
+        "romanization": "Gamak"
+      },
+      "sk": {
+        "value": "Hojdacia sieť"
+      },
+      "sl": {
+        "value": "Viseča mreža"
+      },
+      "sq": {
+        "value": "Hamak"
+      },
+      "sv": {
+        "value": "Hängmatta",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mtandiko wa bembea"
+      },
+      "th": {
+        "value": "เปลญวน",
+        "romanization": "ple yuan"
+      },
+      "tr": {
+        "value": "Hamak"
+      },
+      "uk": {
+        "value": "Гамак",
+        "romanization": "Hamak"
+      },
+      "ur": {
+        "value": "جھولا",
+        "romanization": "jhūlā"
+      },
+      "uz": {
+        "value": "Hamak"
+      },
+      "vi": {
+        "value": "Võng"
+      },
+      "zh": {
+        "value": "吊床",
+        "romanization": "diàochuáng"
+      }
+    },
+    "air_mattress": {
+      "ar": {
+        "value": "مرتبة هوائية",
+        "romanization": "martaba hawa'iyya"
+      },
+      "az": {
+        "value": "Hava döşəyi"
+      },
+      "be": {
+        "value": "Надзіманы матрац"
+      },
+      "bg": {
+        "value": "Надуваемо легло",
+        "romanization": "Naduvaemo leglo"
+      },
+      "bn": {
+        "value": "এয়ার ম্যাট্রেস",
+        "romanization": "eyar maṭres"
+      },
+      "ca": {
+        "value": "Matalàs inflable",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Nafukovací matrace"
+      },
+      "da": {
+        "value": "Luftmadras",
+        "article": "en"
+      },
+      "de": {
+        "value": "Luftmatratze",
+        "article": "die"
+      },
+      "el": {
+        "value": "Στρώμα αέρα",
+        "article": "το",
+        "romanization": "Stroma aera"
+      },
+      "en": {
+        "value": "Air mattress"
+      },
+      "es": {
+        "value": "Colchón de aire",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تشک بادی",
+        "romanization": "toshak-e badi"
+      },
+      "fi": {
+        "value": "Ilmapatja"
+      },
+      "fil": {
+        "value": "Air mattress"
+      },
+      "fr": {
+        "value": "Matelas gonflable",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tocht aeir"
+      },
+      "ha": {
+        "value": "Katifa mai iska"
+      },
+      "he": {
+        "value": "מזרן אוויר",
+        "romanization": "mizran avir"
+      },
+      "hi": {
+        "value": "हवा वाला गद्दा",
+        "romanization": "havā vālā gaddā"
+      },
+      "hu": {
+        "value": "Légmatrac"
+      },
+      "hr": {
+        "value": "Zračni madrac"
+      },
+      "id": {
+        "value": "Kasur angin"
+      },
+      "is": {
+        "value": "Vindsæng"
+      },
+      "it": {
+        "value": "Materassino gonfiabile",
+        "article": "il"
+      },
+      "ja": {
+        "value": "エアマットレス",
+        "hiragana": "えあまっとれす",
+        "katakana": "エアマットレス",
+        "romanization": "eamattoresu"
+      },
+      "ko": {
+        "value": "에어 매트리스",
+        "romanization": "eeo maeteuriseu"
+      },
+      "lt": {
+        "value": "Pripučiamas čiužinys"
+      },
+      "lv": {
+        "value": "Piepūšamais matracis"
+      },
+      "mn": {
+        "value": "Хийлдэг гудас",
+        "romanization": "Khiyldeg gudas"
+      },
+      "ms": {
+        "value": "Tilam udara"
+      },
+      "nb": {
+        "value": "Luftmadrass",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Luchtmatras",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Materac dmuchany"
+      },
+      "pt-BR": {
+        "value": "Colchão de ar",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Colchão de ar",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Saltea pneumatică"
+      },
+      "ru": {
+        "value": "Надувной матрас",
+        "romanization": "Naduvnoy matras"
+      },
+      "sk": {
+        "value": "Nafukovací matrac"
+      },
+      "sl": {
+        "value": "Napihljiva vzmetnica"
+      },
+      "sq": {
+        "value": "Dyshek ajri"
+      },
+      "sv": {
+        "value": "Luftmadrass",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Godoro la hewa"
+      },
+      "th": {
+        "value": "ที่นอนเป่าลม",
+        "romanization": "thi non pao lom"
+      },
+      "tr": {
+        "value": "Şişme yatak"
+      },
+      "uk": {
+        "value": "Надувний матрац",
+        "romanization": "Naduvnyy matrats"
+      },
+      "ur": {
+        "value": "ہوائی گدا",
+        "romanization": "hawāī gaddā"
+      },
+      "uz": {
+        "value": "Havo matrasi"
+      },
+      "vi": {
+        "value": "Nệm hơi"
+      },
+      "zh": {
+        "value": "充气床垫",
+        "romanization": "chōngqì chuángdiàn"
+      }
+    },
+    "switchblade": {
+      "ar": {
+        "value": "مطواة",
+        "romanization": "mitwa"
+      },
+      "az": {
+        "value": "Cib bıçağı"
+      },
+      "be": {
+        "value": "Выкідны нож"
+      },
+      "bg": {
+        "value": "Сгъваем нож",
+        "romanization": "Sgavaem nozh"
+      },
+      "bn": {
+        "value": "সুইচব্লেড",
+        "romanization": "suichbleḍ"
+      },
+      "ca": {
+        "value": "Navalla automàtica",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kapesní nůž"
+      },
+      "da": {
+        "value": "Lommekniv",
+        "article": "en"
+      },
+      "de": {
+        "value": "Taschenmesser",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αυτόματος σουγιάς",
+        "article": "ο",
+        "romanization": "Aftomatos sougias"
+      },
+      "en": {
+        "value": "Pocketknife"
+      },
+      "es": {
+        "value": "Navaja",
+        "article": "la"
+      },
+      "fa": {
+        "value": "چاقوی ضامن‌دار",
+        "romanization": "chaghu-ye zamendar"
+      },
+      "fi": {
+        "value": "Linkkuveitsi"
+      },
+      "fil": {
+        "value": "Lanseta"
+      },
+      "fr": {
+        "value": "Canif",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Lasc-scian"
+      },
+      "ha": {
+        "value": "Wuka mai lanƙwasa"
+      },
+      "he": {
+        "value": "סכין קפיצית",
+        "romanization": "sakin kfitsit"
+      },
+      "hi": {
+        "value": "बटनदार चाकू",
+        "romanization": "baṭandār chākū"
+      },
+      "hu": {
+        "value": "Zsebkés"
+      },
+      "hr": {
+        "value": "Sklopivi nož"
+      },
+      "id": {
+        "value": "Pisau lipat"
+      },
+      "is": {
+        "value": "Vasahnífur"
+      },
+      "it": {
+        "value": "Coltellino tascabile",
+        "article": "il"
+      },
+      "ja": {
+        "value": "折りたたみナイフ",
+        "hiragana": "おりたたみないふ",
+        "katakana": "オリタタミナイフ",
+        "kanji": "折り畳みナイフ",
+        "romanization": "oritataminaifu"
+      },
+      "ko": {
+        "value": "잭나이프",
+        "romanization": "jaengnaipeu"
+      },
+      "lt": {
+        "value": "Sulankstomas peilis"
+      },
+      "lv": {
+        "value": "Kabatas nazis"
+      },
+      "mn": {
+        "value": "Эвхдэг хутга",
+        "romanization": "Evkhdeg khutga"
+      },
+      "ms": {
+        "value": "Pisau flik"
+      },
+      "nb": {
+        "value": "Lommekniv",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Zakmes",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Nóż sprężynowy"
+      },
+      "pt-BR": {
+        "value": "Canivete",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Canivete",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Briceag"
+      },
+      "ru": {
+        "value": "Выкидной нож",
+        "romanization": "Vykidnoy nozh"
+      },
+      "sk": {
+        "value": "Vreckový nôž"
+      },
+      "sl": {
+        "value": "Žepni nož"
+      },
+      "sq": {
+        "value": "Thikë xhepi"
+      },
+      "sv": {
+        "value": "Fällkniv",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kisu cha kukunja"
+      },
+      "th": {
+        "value": "มีดพกสปริง",
+        "romanization": "mit phok sapring"
+      },
+      "tr": {
+        "value": "Çakı"
+      },
+      "uk": {
+        "value": "Викидний ніж",
+        "romanization": "Vykydnyy nizh"
+      },
+      "ur": {
+        "value": "سوئچ بلیڈ",
+        "romanization": "swich bleḍ"
+      },
+      "uz": {
+        "value": "Prujinali pichoq"
+      },
+      "vi": {
+        "value": "Dao bấm"
+      },
+      "zh": {
+        "value": "弹簧刀",
+        "romanization": "tánhuángdāo"
+      }
+    },
+    "fishing_rod": {
+      "with_image": true,
+      "ar": {
+        "value": "صنارة صيد",
+        "romanization": "sinnarat sayd"
+      },
+      "az": {
+        "value": "Balıq ovu çubuğu"
+      },
+      "be": {
+        "value": "Вуда"
+      },
+      "bg": {
+        "value": "Въдица",
+        "romanization": "Vaditsa"
+      },
+      "bn": {
+        "value": "মাছ ধরার ছিপ",
+        "romanization": "machh dhorar chhip"
+      },
+      "ca": {
+        "value": "Canya de pescar",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Rybářský prut"
+      },
+      "da": {
+        "value": "Fiskestang",
+        "article": "en"
+      },
+      "de": {
+        "value": "Angelrute",
+        "article": "die"
+      },
+      "el": {
+        "value": "Καλάμι ψαρέματος",
+        "article": "το",
+        "romanization": "Kalami psarematos"
+      },
+      "en": {
+        "value": "Fishing rod"
+      },
+      "es": {
+        "value": "Caña de pescar",
+        "article": "la"
+      },
+      "fa": {
+        "value": "چوب ماهیگیری",
+        "romanization": "chub-e mahigiri"
+      },
+      "fi": {
+        "value": "Onkivapa"
+      },
+      "fil": {
+        "value": "Pamingwit"
+      },
+      "fr": {
+        "value": "Canne à pêche",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Slat iascaireachta"
+      },
+      "ha": {
+        "value": "Sandar kamun kifi"
+      },
+      "he": {
+        "value": "חכה",
+        "romanization": "khaka"
+      },
+      "hi": {
+        "value": "बंसी",
+        "romanization": "bansī"
+      },
+      "hu": {
+        "value": "Horgászbot"
+      },
+      "hr": {
+        "value": "Štap za pecanje"
+      },
+      "id": {
+        "value": "Joran"
+      },
+      "is": {
+        "value": "Veiðistöng"
+      },
+      "it": {
+        "value": "Canna da pesca",
+        "article": "la"
+      },
+      "ja": {
+        "value": "釣り竿",
+        "hiragana": "つりざお",
+        "katakana": "ツリザオ",
+        "kanji": "釣り竿",
+        "romanization": "tsurizao"
+      },
+      "ko": {
+        "value": "낚싯대",
+        "romanization": "naksitdae"
+      },
+      "lt": {
+        "value": "Meškerė"
+      },
+      "lv": {
+        "value": "Makšķere"
+      },
+      "mn": {
+        "value": "Загасны саваа",
+        "romanization": "Zagasny savaa"
+      },
+      "ms": {
+        "value": "Joran"
+      },
+      "nb": {
+        "value": "Fiskestang",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Hengel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wędka"
+      },
+      "pt-BR": {
+        "value": "Vara de pesca",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cana de pesca",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Undiță"
+      },
+      "ru": {
+        "value": "Удочка",
+        "romanization": "Udochka"
+      },
+      "sk": {
+        "value": "Rybárska udica"
+      },
+      "sl": {
+        "value": "Ribiška palica"
+      },
+      "sq": {
+        "value": "Kallam peshkimi"
+      },
+      "sv": {
+        "value": "Fiskespö",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Fimbo ya uvuvi"
+      },
+      "th": {
+        "value": "เบ็ดตกปลา",
+        "romanization": "bet tok pla"
+      },
+      "tr": {
+        "value": "Olta kamışı"
+      },
+      "uk": {
+        "value": "Вудка",
+        "romanization": "Vudka"
+      },
+      "ur": {
+        "value": "فشنگ راڈ",
+        "romanization": "fishing rāḍ"
+      },
+      "uz": {
+        "value": "Baliq ovi tayog‘i"
+      },
+      "vi": {
+        "value": "Cần câu"
+      },
+      "zh": {
+        "value": "钓竿",
+        "romanization": "diàogān"
+      }
+    },
+    "fishing_line": {
+      "ar": {
+        "value": "خيط الصيد",
+        "romanization": "khayt as-sayd"
+      },
+      "az": {
+        "value": "Balıq ovu xətti"
+      },
+      "be": {
+        "value": "Лёска"
+      },
+      "bg": {
+        "value": "Риболовно влакно",
+        "romanization": "Ribolovno vlakno"
+      },
+      "bn": {
+        "value": "মাছ ধরার লাইন",
+        "romanization": "machh dhorar lain"
+      },
+      "ca": {
+        "value": "Fil de pesca",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Rybářský vlasec"
+      },
+      "da": {
+        "value": "Fiskesnøre",
+        "article": "en"
+      },
+      "de": {
+        "value": "Angelschnur",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πετονιά",
+        "article": "η",
+        "romanization": "Petonia"
+      },
+      "en": {
+        "value": "Fishing line"
+      },
+      "es": {
+        "value": "Sedal",
+        "article": "el"
+      },
+      "fa": {
+        "value": "نخ ماهیگیری",
+        "romanization": "nakh-e mahigiri"
+      },
+      "fi": {
+        "value": "Kalastussiima"
+      },
+      "fil": {
+        "value": "Tansi"
+      },
+      "fr": {
+        "value": "Ligne de pêche",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Líne iascaireachta"
+      },
+      "ha": {
+        "value": "Layin kamun kifi"
+      },
+      "he": {
+        "value": "חוט דייג",
+        "romanization": "khut dayig"
+      },
+      "hi": {
+        "value": "मछली पकड़ने की डोर",
+        "romanization": "machhlī pakaṛne kī ḍor"
+      },
+      "hu": {
+        "value": "Horgászzsinór"
+      },
+      "hr": {
+        "value": "Ribolovna struna"
+      },
+      "id": {
+        "value": "Senar pancing"
+      },
+      "is": {
+        "value": "Veiðilína"
+      },
+      "it": {
+        "value": "Lenza",
+        "article": "la"
+      },
+      "ja": {
+        "value": "釣り糸",
+        "hiragana": "つりいと",
+        "katakana": "ツリイト",
+        "kanji": "釣り糸",
+        "romanization": "tsuriito"
+      },
+      "ko": {
+        "value": "낚싯줄",
+        "romanization": "naksitjul"
+      },
+      "lt": {
+        "value": "Žvejybos valas"
+      },
+      "lv": {
+        "value": "Makšķeraukla"
+      },
+      "mn": {
+        "value": "Загасны утас",
+        "romanization": "Zagasny utas"
+      },
+      "ms": {
+        "value": "Tali pancing"
+      },
+      "nb": {
+        "value": "Fiskesnøre",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Vislijn",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Żyłka wędkarska"
+      },
+      "pt-BR": {
+        "value": "Linha de pesca",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Linha de pesca",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Fir de pescuit"
+      },
+      "ru": {
+        "value": "Леска",
+        "romanization": "Leska"
+      },
+      "sk": {
+        "value": "Vlasec na ryby"
+      },
+      "sl": {
+        "value": "Ribiška vrvica"
+      },
+      "sq": {
+        "value": "Fill peshkimi"
+      },
+      "sv": {
+        "value": "Fiskelina",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Uzi wa uvuvi"
+      },
+      "th": {
+        "value": "สายเบ็ด",
+        "romanization": "sai bet"
+      },
+      "tr": {
+        "value": "Misina"
+      },
+      "uk": {
+        "value": "Волосінь",
+        "romanization": "Volosin"
+      },
+      "ur": {
+        "value": "فشنگ لائن",
+        "romanization": "fishing lāin"
+      },
+      "uz": {
+        "value": "Baliq ovi ipi"
+      },
+      "vi": {
+        "value": "Dây câu cá"
+      },
+      "zh": {
+        "value": "钓鱼线",
+        "romanization": "diàoyú xiàn"
+      }
+    },
+    "fish_bait": {
+      "with_image": true,
+      "ar": {
+        "value": "طعم السمك",
+        "romanization": "tu'm as-samak"
+      },
+      "az": {
+        "value": "Balıq yemi"
+      },
+      "be": {
+        "value": "Рыбалоўная прынада"
+      },
+      "bg": {
+        "value": "Стръв за риба",
+        "romanization": "Strav za riba"
+      },
+      "bn": {
+        "value": "মাছ ধরার টোপ",
+        "romanization": "machh dhorar ṭop"
+      },
+      "ca": {
+        "value": "Esquer",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Návnada"
+      },
+      "da": {
+        "value": "Madding"
+      },
+      "de": {
+        "value": "Fischköder",
+        "article": "der"
+      },
+      "el": {
+        "value": "Δόλωμα",
+        "article": "το",
+        "romanization": "Doloma"
+      },
+      "en": {
+        "value": "Fish bait"
+      },
+      "es": {
+        "value": "Cebo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "طعمه ماهی",
+        "romanization": "to'meh-ye mahi"
+      },
+      "fi": {
+        "value": "Syötti"
+      },
+      "fil": {
+        "value": "Pain"
+      },
+      "fr": {
+        "value": "Appât",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Baoite éisc"
+      },
+      "ha": {
+        "value": "Kayan kamun kifi"
+      },
+      "he": {
+        "value": "פתיון דייג",
+        "romanization": "pitayon dayig"
+      },
+      "hi": {
+        "value": "मछली के लिए चारा",
+        "romanization": "machhlī ke lie chārā"
+      },
+      "hu": {
+        "value": "Csali"
+      },
+      "hr": {
+        "value": "Mamac"
+      },
+      "id": {
+        "value": "Umpan pancing"
+      },
+      "is": {
+        "value": "Beita"
+      },
+      "it": {
+        "value": "Esca",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "釣り餌",
+        "hiragana": "つりえさ",
+        "katakana": "ツリエサ",
+        "kanji": "釣り餌",
+        "romanization": "tsuriesa"
+      },
+      "ko": {
+        "value": "미끼",
+        "romanization": "mikki"
+      },
+      "lt": {
+        "value": "Žvejybos masalas"
+      },
+      "lv": {
+        "value": "Zivju ēsma"
+      },
+      "mn": {
+        "value": "Загасны өгөөш",
+        "romanization": "Zagasny ögöösh"
+      },
+      "ms": {
+        "value": "Umpan ikan"
+      },
+      "nb": {
+        "value": "Fiskeagn",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Aas",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Przynęta na ryby"
+      },
+      "pt-BR": {
+        "value": "Isca de pesca",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Isco de pesca",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Momeală pentru pescuit"
+      },
+      "ru": {
+        "value": "Рыболовная приманка",
+        "romanization": "Rybolovnaya primanka"
+      },
+      "sk": {
+        "value": "Návnada na ryby"
+      },
+      "sl": {
+        "value": "Ribiška vaba"
+      },
+      "sq": {
+        "value": "Karrem peshkimi"
+      },
+      "sv": {
+        "value": "Bete",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Chambo cha samaki"
+      },
+      "th": {
+        "value": "เหยื่อตกปลา",
+        "romanization": "yuea tokpla"
+      },
+      "tr": {
+        "value": "Balık yemi"
+      },
+      "uk": {
+        "value": "Наживка",
+        "romanization": "Nazhyvka"
+      },
+      "ur": {
+        "value": "مچھلی کا چارہ",
+        "romanization": "machhlī kā chārā"
+      },
+      "uz": {
+        "value": "Baliq ovi uchun yem"
+      },
+      "vi": {
+        "value": "Mồi cá"
+      },
+      "zh": {
+        "value": "鱼饵",
+        "romanization": "yú'ěr"
+      }
+    }
+  }
+}

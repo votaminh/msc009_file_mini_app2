@@ -1,0 +1,3104 @@
+{
+  "default": {
+    "movie_theater": {
+      "with_image": true,
+      "ar": {
+        "value": "سينما",
+        "romanization": "sinima"
+      },
+      "az": {
+        "value": "Kinoteatr"
+      },
+      "be": {
+        "value": "Кінатэатр"
+      },
+      "bg": {
+        "value": "Кино",
+        "romanization": "Kino"
+      },
+      "bn": {
+        "value": "সিনেমা হল",
+        "romanization": "sinema hol"
+      },
+      "ca": {
+        "value": "Cinema",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kino"
+      },
+      "da": {
+        "value": "Biograf",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kino",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κινηματογράφος",
+        "article": "ο",
+        "romanization": "Kinimatografos"
+      },
+      "en": {
+        "value": "Movie theater"
+      },
+      "es": {
+        "value": "Cine",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سینما",
+        "romanization": "sinama"
+      },
+      "fi": {
+        "value": "Elokuvateatteri"
+      },
+      "fil": {
+        "value": "Sinehan"
+      },
+      "fr": {
+        "value": "Cinéma",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Pictiúrlann"
+      },
+      "ha": {
+        "value": "Sinima"
+      },
+      "he": {
+        "value": "בית קולנוע",
+        "romanization": "beit kolnoa"
+      },
+      "hi": {
+        "value": "सिनेमाघर",
+        "romanization": "sinemāghar"
+      },
+      "hu": {
+        "value": "Mozi"
+      },
+      "hr": {
+        "value": "Kino"
+      },
+      "id": {
+        "value": "Bioskop"
+      },
+      "is": {
+        "value": "Kvikmyndahús"
+      },
+      "it": {
+        "value": "Cinema",
+        "article": "il"
+      },
+      "ja": {
+        "value": "映画館",
+        "hiragana": "えいがかん",
+        "katakana": "エイガカン",
+        "kanji": "映画館",
+        "romanization": "eigakan"
+      },
+      "ko": {
+        "value": "영화관",
+        "romanization": "yeonghwagwan"
+      },
+      "lt": {
+        "value": "Kino teatras"
+      },
+      "lv": {
+        "value": "Kinoteātris"
+      },
+      "mn": {
+        "value": "Кино театр",
+        "romanization": "Kino teatr"
+      },
+      "ms": {
+        "value": "Panggung wayang"
+      },
+      "nb": {
+        "value": "Kino",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bioscoop",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kino"
+      },
+      "pt-BR": {
+        "value": "Cinema",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cinema",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cinematograf"
+      },
+      "ru": {
+        "value": "Кинотеатр",
+        "romanization": "Kinoteatr"
+      },
+      "sk": {
+        "value": "Kino"
+      },
+      "sl": {
+        "value": "Kino"
+      },
+      "sq": {
+        "value": "Kinema"
+      },
+      "sv": {
+        "value": "Biograf",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ukumbi wa sinema"
+      },
+      "th": {
+        "value": "โรงภาพยนตร์",
+        "romanization": "rong phapphayon"
+      },
+      "tr": {
+        "value": "Sinema"
+      },
+      "uk": {
+        "value": "Кінотеатр",
+        "romanization": "Kinoteatr"
+      },
+      "ur": {
+        "value": "سینما",
+        "romanization": "sinemā"
+      },
+      "uz": {
+        "value": "Kinoteatr"
+      },
+      "vi": {
+        "value": "Rạp chiếu phim"
+      },
+      "zh": {
+        "value": "电影院",
+        "romanization": "diànyǐngyuàn"
+      }
+    },
+    "museum": {
+      "with_image": true,
+      "ar": {
+        "value": "متحف",
+        "romanization": "mathaf"
+      },
+      "az": {
+        "value": "Muzey"
+      },
+      "be": {
+        "value": "Музей"
+      },
+      "bg": {
+        "value": "Музей",
+        "romanization": "Muzey"
+      },
+      "bn": {
+        "value": "জাদুঘর",
+        "romanization": "jadughor"
+      },
+      "ca": {
+        "value": "Museu",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Muzeum"
+      },
+      "da": {
+        "value": "Museum",
+        "article": "et"
+      },
+      "de": {
+        "value": "Museum",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μουσείο",
+        "article": "το",
+        "romanization": "Mouseio"
+      },
+      "en": {
+        "value": "Museum"
+      },
+      "es": {
+        "value": "Museo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "موزه",
+        "romanization": "muzeh"
+      },
+      "fi": {
+        "value": "Museo"
+      },
+      "fil": {
+        "value": "Museo"
+      },
+      "fr": {
+        "value": "Musée",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Músaem"
+      },
+      "ha": {
+        "value": "Gidan tarihi"
+      },
+      "he": {
+        "value": "מוזיאון",
+        "romanization": "muzeon"
+      },
+      "hi": {
+        "value": "संग्रहालय",
+        "romanization": "sangrahālay"
+      },
+      "hu": {
+        "value": "Múzeum"
+      },
+      "hr": {
+        "value": "Muzej"
+      },
+      "id": {
+        "value": "Museum"
+      },
+      "is": {
+        "value": "Safn"
+      },
+      "it": {
+        "value": "Museo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "博物館",
+        "hiragana": "はくぶつかん",
+        "katakana": "ハクブツカン",
+        "kanji": "博物館",
+        "romanization": "hakubutsukan"
+      },
+      "ko": {
+        "value": "박물관",
+        "romanization": "bangmulgwan"
+      },
+      "lt": {
+        "value": "Muziejus"
+      },
+      "lv": {
+        "value": "Muzejs"
+      },
+      "mn": {
+        "value": "Музей",
+        "romanization": "Muzey"
+      },
+      "ms": {
+        "value": "Muzium"
+      },
+      "nb": {
+        "value": "Museum",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Museum",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Muzeum"
+      },
+      "pt-BR": {
+        "value": "Museu",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Museu",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Muzeu"
+      },
+      "ru": {
+        "value": "Музей",
+        "romanization": "Muzey"
+      },
+      "sk": {
+        "value": "Múzeum"
+      },
+      "sl": {
+        "value": "Muzej"
+      },
+      "sq": {
+        "value": "Muze"
+      },
+      "sv": {
+        "value": "Museum",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Makumbusho"
+      },
+      "th": {
+        "value": "พิพิธภัณฑ์",
+        "romanization": "phiphitthaphan"
+      },
+      "tr": {
+        "value": "Müze"
+      },
+      "uk": {
+        "value": "Музей",
+        "romanization": "Muzey"
+      },
+      "ur": {
+        "value": "عجائب گھر",
+        "romanization": "ajāib ghar"
+      },
+      "uz": {
+        "value": "Muzey"
+      },
+      "vi": {
+        "value": "Bảo tàng"
+      },
+      "zh": {
+        "value": "博物馆",
+        "romanization": "bówùguǎn"
+      }
+    },
+    "pub": {
+      "ar": {
+        "value": "حانة",
+        "romanization": "hana"
+      },
+      "az": {
+        "value": "Pub"
+      },
+      "be": {
+        "value": "Паб"
+      },
+      "bg": {
+        "value": "Кръчма",
+        "romanization": "Krachma"
+      },
+      "bn": {
+        "value": "পাব",
+        "romanization": "pab"
+      },
+      "ca": {
+        "value": "Pub",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Hospoda"
+      },
+      "da": {
+        "value": "Værtshus",
+        "article": "et"
+      },
+      "de": {
+        "value": "Kneipe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Παμπ",
+        "article": "η",
+        "romanization": "Pab"
+      },
+      "en": {
+        "value": "Bar"
+      },
+      "es": {
+        "value": "Bar",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پاب",
+        "romanization": "pab"
+      },
+      "fi": {
+        "value": "Baari"
+      },
+      "fil": {
+        "value": "Bar"
+      },
+      "fr": {
+        "value": "Bar",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Teach tábhairne"
+      },
+      "ha": {
+        "value": "Gidan giya"
+      },
+      "he": {
+        "value": "פאב",
+        "romanization": "pab"
+      },
+      "hi": {
+        "value": "पब",
+        "romanization": "pab"
+      },
+      "hu": {
+        "value": "Kocsma"
+      },
+      "hr": {
+        "value": "Bar"
+      },
+      "id": {
+        "value": "Bar"
+      },
+      "is": {
+        "value": "Krá"
+      },
+      "it": {
+        "value": "Bar",
+        "article": "il"
+      },
+      "ja": {
+        "value": "居酒屋",
+        "hiragana": "いざかや",
+        "katakana": "イザカヤ",
+        "kanji": "居酒屋",
+        "romanization": "izakaya"
+      },
+      "ko": {
+        "value": "술집",
+        "romanization": "suljip"
+      },
+      "lt": {
+        "value": "Baras"
+      },
+      "lv": {
+        "value": "Krogs"
+      },
+      "mn": {
+        "value": "Баар",
+        "romanization": "Baar"
+      },
+      "ms": {
+        "value": "Pub"
+      },
+      "nb": {
+        "value": "Bar",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Café",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Bar"
+      },
+      "pt-BR": {
+        "value": "Bar",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Bar",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Bar"
+      },
+      "ru": {
+        "value": "Бар",
+        "romanization": "Bar"
+      },
+      "sk": {
+        "value": "Krčma"
+      },
+      "sl": {
+        "value": "Pivnica"
+      },
+      "sq": {
+        "value": "Bar"
+      },
+      "sv": {
+        "value": "Bar",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Baa"
+      },
+      "th": {
+        "value": "ผับ",
+        "romanization": "phap"
+      },
+      "tr": {
+        "value": "Bar"
+      },
+      "uk": {
+        "value": "Паб",
+        "romanization": "Pab"
+      },
+      "ur": {
+        "value": "بار",
+        "romanization": "bār"
+      },
+      "uz": {
+        "value": "Pab"
+      },
+      "vi": {
+        "value": "Quán rượu"
+      },
+      "zh": {
+        "value": "酒吧",
+        "romanization": "jiǔbā"
+      }
+    },
+    "square": {
+      "ar": {
+        "value": "ساحة",
+        "romanization": "saha"
+      },
+      "az": {
+        "value": "Meydan"
+      },
+      "be": {
+        "value": "Плошча"
+      },
+      "bg": {
+        "value": "Площад",
+        "romanization": "Ploshtad"
+      },
+      "bn": {
+        "value": "চত্বর",
+        "romanization": "chottor"
+      },
+      "ca": {
+        "value": "Plaça",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Náměstí"
+      },
+      "da": {
+        "value": "Torv",
+        "article": "et"
+      },
+      "de": {
+        "value": "Platz",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πλατεία",
+        "article": "η",
+        "romanization": "Plateia"
+      },
+      "en": {
+        "value": "Square"
+      },
+      "es": {
+        "value": "Plaza",
+        "article": "la"
+      },
+      "fa": {
+        "value": "میدان",
+        "romanization": "meydan"
+      },
+      "fi": {
+        "value": "Aukio"
+      },
+      "fil": {
+        "value": "Plasa"
+      },
+      "fr": {
+        "value": "Place",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cearnóg"
+      },
+      "ha": {
+        "value": "Dandali"
+      },
+      "he": {
+        "value": "כיכר",
+        "romanization": "kikar"
+      },
+      "hi": {
+        "value": "चौक",
+        "romanization": "chauk"
+      },
+      "hu": {
+        "value": "Tér"
+      },
+      "hr": {
+        "value": "Trg"
+      },
+      "id": {
+        "value": "Alun-alun"
+      },
+      "is": {
+        "value": "Torg"
+      },
+      "it": {
+        "value": "Piazza",
+        "article": "la"
+      },
+      "ja": {
+        "value": "広場",
+        "hiragana": "ひろば",
+        "katakana": "ヒロバ",
+        "kanji": "広場",
+        "romanization": "hiroba"
+      },
+      "ko": {
+        "value": "광장",
+        "romanization": "gwangjang"
+      },
+      "lt": {
+        "value": "Aikštė"
+      },
+      "lv": {
+        "value": "Laukums"
+      },
+      "mn": {
+        "value": "Талбай",
+        "romanization": "Talbay"
+      },
+      "ms": {
+        "value": "Dataran"
+      },
+      "nb": {
+        "value": "Torg",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Plein",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Plac"
+      },
+      "pt-BR": {
+        "value": "Praça",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Praça",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Piață"
+      },
+      "ru": {
+        "value": "Площадь",
+        "romanization": "Ploshchad"
+      },
+      "sk": {
+        "value": "Námestie"
+      },
+      "sl": {
+        "value": "Trg"
+      },
+      "sq": {
+        "value": "Shesh"
+      },
+      "sv": {
+        "value": "Torg",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Uwanja wa wazi"
+      },
+      "th": {
+        "value": "จัตุรัส",
+        "romanization": "chaturat"
+      },
+      "tr": {
+        "value": "Meydan"
+      },
+      "uk": {
+        "value": "Площа",
+        "romanization": "Ploshcha"
+      },
+      "ur": {
+        "value": "چوک",
+        "romanization": "chauk"
+      },
+      "uz": {
+        "value": "Maydon"
+      },
+      "vi": {
+        "value": "Quảng trường"
+      },
+      "zh": {
+        "value": "广场",
+        "romanization": "guǎngchǎng"
+      }
+    },
+    "university": {
+      "ar": {
+        "value": "جامعة",
+        "romanization": "jami'a"
+      },
+      "az": {
+        "value": "Universitet"
+      },
+      "be": {
+        "value": "Універсітэт"
+      },
+      "bg": {
+        "value": "Университет",
+        "romanization": "Universitet"
+      },
+      "bn": {
+        "value": "বিশ্ববিদ্যালয়",
+        "romanization": "bishshobiddaloy"
+      },
+      "ca": {
+        "value": "Universitat",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Univerzita"
+      },
+      "da": {
+        "value": "Universitet",
+        "article": "et"
+      },
+      "de": {
+        "value": "Universität",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πανεπιστήμιο",
+        "article": "το",
+        "romanization": "Panepistimio"
+      },
+      "en": {
+        "value": "University"
+      },
+      "es": {
+        "value": "Universidad",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دانشگاه",
+        "romanization": "daneshgah"
+      },
+      "fi": {
+        "value": "Yliopisto"
+      },
+      "fil": {
+        "value": "Unibersidad"
+      },
+      "fr": {
+        "value": "Université",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ollscoil"
+      },
+      "ha": {
+        "value": "Jami’a"
+      },
+      "he": {
+        "value": "אוניברסיטה",
+        "romanization": "universita"
+      },
+      "hi": {
+        "value": "विश्वविद्यालय",
+        "romanization": "vishvavidyālay"
+      },
+      "hu": {
+        "value": "Egyetem"
+      },
+      "hr": {
+        "value": "Sveučilište"
+      },
+      "id": {
+        "value": "Universitas"
+      },
+      "is": {
+        "value": "Háskóli"
+      },
+      "it": {
+        "value": "Università",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "大学",
+        "hiragana": "だいがく",
+        "katakana": "ダイガク",
+        "kanji": "大学",
+        "romanization": "daigaku"
+      },
+      "ko": {
+        "value": "대학교",
+        "romanization": "daehakgyo"
+      },
+      "lt": {
+        "value": "Universitetas"
+      },
+      "lv": {
+        "value": "Universitāte"
+      },
+      "mn": {
+        "value": "Их сургууль",
+        "romanization": "Ikh surguuli"
+      },
+      "ms": {
+        "value": "Universiti"
+      },
+      "nb": {
+        "value": "Universitet",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Universiteit",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Uniwersytet"
+      },
+      "pt-BR": {
+        "value": "Universidade",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Universidade",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Universitate"
+      },
+      "ru": {
+        "value": "Университет",
+        "romanization": "Universitet"
+      },
+      "sk": {
+        "value": "Univerzita"
+      },
+      "sl": {
+        "value": "Univerza"
+      },
+      "sq": {
+        "value": "Universitet"
+      },
+      "sv": {
+        "value": "Universitet",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Chuo kikuu"
+      },
+      "th": {
+        "value": "มหาวิทยาลัย",
+        "romanization": "mahawitthayalai"
+      },
+      "tr": {
+        "value": "Üniversite"
+      },
+      "uk": {
+        "value": "Університет",
+        "romanization": "Universytet"
+      },
+      "ur": {
+        "value": "یونیورسٹی",
+        "romanization": "yūniwarsiṭī"
+      },
+      "uz": {
+        "value": "Universitet"
+      },
+      "vi": {
+        "value": "Trường đại học"
+      },
+      "zh": {
+        "value": "大学",
+        "romanization": "dàxué"
+      }
+    },
+    "mall": {
+      "ar": {
+        "value": "مركز تسوق",
+        "romanization": "markaz tasawwuq"
+      },
+      "az": {
+        "value": "Ticarət mərkəzi"
+      },
+      "be": {
+        "value": "Гандлёвы цэнтр"
+      },
+      "bg": {
+        "value": "Мол",
+        "romanization": "Mol"
+      },
+      "bn": {
+        "value": "শপিং মল",
+        "romanization": "shoping mol"
+      },
+      "ca": {
+        "value": "Centre comercial",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Obchodní centrum"
+      },
+      "da": {
+        "value": "Indkøbscenter",
+        "article": "et"
+      },
+      "de": {
+        "value": "Einkaufszentrum",
+        "article": "das"
+      },
+      "el": {
+        "value": "Εμπορικό κέντρο",
+        "article": "το",
+        "romanization": "Emboriko kendro"
+      },
+      "en": {
+        "value": "Mall"
+      },
+      "es": {
+        "value": "Centro comercial",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مرکز خرید",
+        "romanization": "markaz-e kharid"
+      },
+      "fi": {
+        "value": "Kauppakeskus"
+      },
+      "fil": {
+        "value": "Mall"
+      },
+      "fr": {
+        "value": "Centre commercial",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ionad siopadóireachta"
+      },
+      "ha": {
+        "value": "Babban kasuwa"
+      },
+      "he": {
+        "value": "קניון",
+        "romanization": "kanyon"
+      },
+      "hi": {
+        "value": "मॉल",
+        "romanization": "mol"
+      },
+      "hu": {
+        "value": "Bevásárlóközpont"
+      },
+      "hr": {
+        "value": "Trgovački centar"
+      },
+      "id": {
+        "value": "Pusat perbelanjaan"
+      },
+      "is": {
+        "value": "Verslunarmiðstöð"
+      },
+      "it": {
+        "value": "Centro commerciale",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ショッピングモール",
+        "hiragana": "しょっぴんぐもーる",
+        "katakana": "ショッピングモール",
+        "romanization": "shoppingumōru"
+      },
+      "ko": {
+        "value": "쇼핑몰",
+        "romanization": "syopingmol"
+      },
+      "lt": {
+        "value": "Prekybos centras"
+      },
+      "lv": {
+        "value": "Tirdzniecības centrs"
+      },
+      "mn": {
+        "value": "Худалдааны төв",
+        "romanization": "Khudaldaany töv"
+      },
+      "ms": {
+        "value": "Pusat membeli-belah"
+      },
+      "nb": {
+        "value": "Kjøpesenter",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Winkelcentrum",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Centrum handlowe"
+      },
+      "pt-BR": {
+        "value": "Shopping",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Centro comercial",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Centru comercial"
+      },
+      "ru": {
+        "value": "Торговый центр",
+        "romanization": "Torgovyy tsentr"
+      },
+      "sk": {
+        "value": "Nákupné centrum"
+      },
+      "sl": {
+        "value": "Nakupovalni center"
+      },
+      "sq": {
+        "value": "Qendër tregtare"
+      },
+      "sv": {
+        "value": "Köpcentrum",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kituo cha ununuzi"
+      },
+      "th": {
+        "value": "ศูนย์การค้า",
+        "romanization": "sun kankha"
+      },
+      "tr": {
+        "value": "Alışveriş merkezi"
+      },
+      "uk": {
+        "value": "Торговий центр",
+        "romanization": "Torhovyy tsentr"
+      },
+      "ur": {
+        "value": "شاپنگ مال",
+        "romanization": "shāping māl"
+      },
+      "uz": {
+        "value": "Savdo markazi"
+      },
+      "vi": {
+        "value": "Trung tâm mua sắm"
+      },
+      "zh": {
+        "value": "购物中心",
+        "romanization": "gòuwù zhōngxīn"
+      }
+    },
+    "bridge": {
+      "with_image": true,
+      "ar": {
+        "value": "جسر",
+        "romanization": "jisr"
+      },
+      "az": {
+        "value": "Körpü"
+      },
+      "be": {
+        "value": "Мост"
+      },
+      "bg": {
+        "value": "Мост",
+        "romanization": "Most"
+      },
+      "bn": {
+        "value": "সেতু",
+        "romanization": "setu"
+      },
+      "ca": {
+        "value": "Pont",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Most"
+      },
+      "da": {
+        "value": "Bro",
+        "article": "en"
+      },
+      "de": {
+        "value": "Brücke",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γέφυρα",
+        "article": "η",
+        "romanization": "Gefyra"
+      },
+      "en": {
+        "value": "Bridge"
+      },
+      "es": {
+        "value": "Puente",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پل",
+        "romanization": "pol"
+      },
+      "fi": {
+        "value": "Silta"
+      },
+      "fil": {
+        "value": "Tulay"
+      },
+      "fr": {
+        "value": "Pont",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Droichead"
+      },
+      "ha": {
+        "value": "Gada"
+      },
+      "he": {
+        "value": "גשר",
+        "romanization": "gesher"
+      },
+      "hi": {
+        "value": "पुल",
+        "romanization": "pul"
+      },
+      "hu": {
+        "value": "Híd"
+      },
+      "hr": {
+        "value": "Most"
+      },
+      "id": {
+        "value": "Jembatan"
+      },
+      "is": {
+        "value": "Brú"
+      },
+      "it": {
+        "value": "Ponte",
+        "article": "il"
+      },
+      "ja": {
+        "value": "橋",
+        "hiragana": "はし",
+        "katakana": "ハシ",
+        "kanji": "橋",
+        "romanization": "hashi"
+      },
+      "ko": {
+        "value": "다리",
+        "romanization": "dari"
+      },
+      "lt": {
+        "value": "Tiltas"
+      },
+      "lv": {
+        "value": "Tilts"
+      },
+      "mn": {
+        "value": "Гүүр",
+        "romanization": "Güür"
+      },
+      "ms": {
+        "value": "Jambatan"
+      },
+      "nb": {
+        "value": "Bro",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Brug",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Most"
+      },
+      "pt-BR": {
+        "value": "Ponte",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Ponte",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pod"
+      },
+      "ru": {
+        "value": "Мост",
+        "romanization": "Most"
+      },
+      "sk": {
+        "value": "Most"
+      },
+      "sl": {
+        "value": "Most"
+      },
+      "sq": {
+        "value": "Urë"
+      },
+      "sv": {
+        "value": "Bro",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Daraja"
+      },
+      "th": {
+        "value": "สะพาน",
+        "romanization": "saphan"
+      },
+      "tr": {
+        "value": "Köprü"
+      },
+      "uk": {
+        "value": "Міст",
+        "romanization": "Mist"
+      },
+      "ur": {
+        "value": "پل",
+        "romanization": "pul"
+      },
+      "uz": {
+        "value": "Ko‘prik"
+      },
+      "vi": {
+        "value": "Cầu"
+      },
+      "zh": {
+        "value": "桥",
+        "romanization": "qiáo"
+      }
+    },
+    "building": {
+      "with_image": true,
+      "ar": {
+        "value": "مبنى",
+        "romanization": "mabna"
+      },
+      "az": {
+        "value": "Bina"
+      },
+      "be": {
+        "value": "Будынак"
+      },
+      "bg": {
+        "value": "Сграда",
+        "romanization": "Sgrada"
+      },
+      "bn": {
+        "value": "ভবন",
+        "romanization": "bhobon"
+      },
+      "ca": {
+        "value": "Edifici",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Budova"
+      },
+      "da": {
+        "value": "Bygning",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gebäude",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κτίριο",
+        "article": "το",
+        "romanization": "Ktirio"
+      },
+      "en": {
+        "value": "Building"
+      },
+      "es": {
+        "value": "Edificio",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ساختمان",
+        "romanization": "sakhteman"
+      },
+      "fi": {
+        "value": "Rakennus"
+      },
+      "fil": {
+        "value": "Gusali"
+      },
+      "fr": {
+        "value": "Bâtiment",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Foirgneamh"
+      },
+      "ha": {
+        "value": "Gini"
+      },
+      "he": {
+        "value": "בניין",
+        "romanization": "binyan"
+      },
+      "hi": {
+        "value": "इमारत",
+        "romanization": "imārat"
+      },
+      "hu": {
+        "value": "Épület"
+      },
+      "hr": {
+        "value": "Zgrada"
+      },
+      "id": {
+        "value": "Bangunan"
+      },
+      "is": {
+        "value": "Bygging"
+      },
+      "it": {
+        "value": "Edificio",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ビル",
+        "hiragana": "びる",
+        "katakana": "ビル",
+        "romanization": "biru"
+      },
+      "ko": {
+        "value": "건물",
+        "romanization": "geonmul"
+      },
+      "lt": {
+        "value": "Pastatas"
+      },
+      "lv": {
+        "value": "Ēka"
+      },
+      "mn": {
+        "value": "Барилга",
+        "romanization": "Barilga"
+      },
+      "ms": {
+        "value": "Bangunan"
+      },
+      "nb": {
+        "value": "Bygning",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Gebouw",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Budynek"
+      },
+      "pt-BR": {
+        "value": "Prédio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Edifício",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Clădire"
+      },
+      "ru": {
+        "value": "Здание",
+        "romanization": "Zdaniye"
+      },
+      "sk": {
+        "value": "Budova"
+      },
+      "sl": {
+        "value": "Stavba"
+      },
+      "sq": {
+        "value": "Ndërtesë"
+      },
+      "sv": {
+        "value": "Byggnad",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jengo"
+      },
+      "th": {
+        "value": "อาคาร",
+        "romanization": "akhan"
+      },
+      "tr": {
+        "value": "Bina"
+      },
+      "uk": {
+        "value": "Будівля",
+        "romanization": "Budivlya"
+      },
+      "ur": {
+        "value": "عمارت",
+        "romanization": "imārat"
+      },
+      "uz": {
+        "value": "Bino"
+      },
+      "vi": {
+        "value": "Tòa nhà"
+      },
+      "zh": {
+        "value": "建筑物",
+        "romanization": "jiànzhùwù"
+      }
+    },
+    "castle": {
+      "with_image": true,
+      "ar": {
+        "value": "قلعة",
+        "romanization": "qal'a"
+      },
+      "az": {
+        "value": "Qəsr"
+      },
+      "be": {
+        "value": "Замак"
+      },
+      "bg": {
+        "value": "Замък",
+        "romanization": "Zamak"
+      },
+      "bn": {
+        "value": "দুর্গ",
+        "romanization": "durgo"
+      },
+      "ca": {
+        "value": "Castell",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Hrad"
+      },
+      "da": {
+        "value": "Slot",
+        "article": "et"
+      },
+      "de": {
+        "value": "Burg",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κάστρο",
+        "article": "το",
+        "romanization": "Kastro"
+      },
+      "en": {
+        "value": "Castle"
+      },
+      "es": {
+        "value": "Castillo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "قلعه",
+        "romanization": "ghal'eh"
+      },
+      "fi": {
+        "value": "Linna"
+      },
+      "fil": {
+        "value": "Kastilyo"
+      },
+      "fr": {
+        "value": "Château",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Caisleán"
+      },
+      "ha": {
+        "value": "Gidan sarauta"
+      },
+      "he": {
+        "value": "טירה",
+        "romanization": "tira"
+      },
+      "hi": {
+        "value": "किला",
+        "romanization": "kilā"
+      },
+      "hu": {
+        "value": "Vár"
+      },
+      "hr": {
+        "value": "Dvorac"
+      },
+      "id": {
+        "value": "Kastel"
+      },
+      "is": {
+        "value": "Kastali"
+      },
+      "it": {
+        "value": "Castello",
+        "article": "il"
+      },
+      "ja": {
+        "value": "城",
+        "hiragana": "しろ",
+        "katakana": "シロ",
+        "kanji": "城",
+        "romanization": "shiro"
+      },
+      "ko": {
+        "value": "성",
+        "romanization": "seong"
+      },
+      "lt": {
+        "value": "Pilis"
+      },
+      "lv": {
+        "value": "Pils"
+      },
+      "mn": {
+        "value": "Цайз",
+        "romanization": "Tsayz"
+      },
+      "ms": {
+        "value": "Istana"
+      },
+      "nb": {
+        "value": "Borg",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kasteel",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Zamek"
+      },
+      "pt-BR": {
+        "value": "Castelo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Castelo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Castel"
+      },
+      "ru": {
+        "value": "Замок",
+        "romanization": "Zamok"
+      },
+      "sk": {
+        "value": "Hrad"
+      },
+      "sl": {
+        "value": "Grad"
+      },
+      "sq": {
+        "value": "Kështjellë"
+      },
+      "sv": {
+        "value": "Borg",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kasri"
+      },
+      "th": {
+        "value": "ปราสาท",
+        "romanization": "prasat"
+      },
+      "tr": {
+        "value": "Şato"
+      },
+      "uk": {
+        "value": "Замок",
+        "romanization": "Zamok"
+      },
+      "ur": {
+        "value": "قلعہ",
+        "romanization": "qila"
+      },
+      "uz": {
+        "value": "Qal’a"
+      },
+      "vi": {
+        "value": "Lâu đài"
+      },
+      "zh": {
+        "value": "城堡",
+        "romanization": "chéngbǎo"
+      }
+    },
+    "coffeehouse": {
+      "ar": {
+        "value": "مقهى",
+        "romanization": "maqha"
+      },
+      "az": {
+        "value": "Qəhvəxana"
+      },
+      "be": {
+        "value": "Кавярня"
+      },
+      "bg": {
+        "value": "Кафене",
+        "romanization": "Kafene"
+      },
+      "bn": {
+        "value": "কফি হাউস",
+        "romanization": "kophi haus"
+      },
+      "ca": {
+        "value": "Cafeteria",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kavárna"
+      },
+      "da": {
+        "value": "Café",
+        "article": "en"
+      },
+      "de": {
+        "value": "Café",
+        "article": "das"
+      },
+      "el": {
+        "value": "Καφενείο",
+        "article": "το",
+        "romanization": "Kafeneio"
+      },
+      "en": {
+        "value": "Coffeehouse"
+      },
+      "es": {
+        "value": "Cafetería",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کافه",
+        "romanization": "kafeh"
+      },
+      "fi": {
+        "value": "Kahvila"
+      },
+      "fil": {
+        "value": "Kapihan"
+      },
+      "fr": {
+        "value": "Café",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Caifé"
+      },
+      "ha": {
+        "value": "Gidan kofi"
+      },
+      "he": {
+        "value": "בית קפה",
+        "romanization": "beit kafe"
+      },
+      "hi": {
+        "value": "कॉफ़ी हाउस",
+        "romanization": "kofī hāus"
+      },
+      "hu": {
+        "value": "Kávézó"
+      },
+      "hr": {
+        "value": "Kafić"
+      },
+      "id": {
+        "value": "Kedai kopi"
+      },
+      "is": {
+        "value": "Kaffihús"
+      },
+      "it": {
+        "value": "Caffetteria",
+        "article": "la"
+      },
+      "ja": {
+        "value": "喫茶店",
+        "hiragana": "きっさてん",
+        "katakana": "キッサテン",
+        "kanji": "喫茶店",
+        "romanization": "kissaten"
+      },
+      "ko": {
+        "value": "카페",
+        "romanization": "kape"
+      },
+      "lt": {
+        "value": "Kavinė"
+      },
+      "lv": {
+        "value": "Kafejnīca"
+      },
+      "mn": {
+        "value": "Кафе",
+        "romanization": "Kafe"
+      },
+      "ms": {
+        "value": "Kedai kopi"
+      },
+      "nb": {
+        "value": "Kafé",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Koffiehuis",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kawiarnia"
+      },
+      "pt-BR": {
+        "value": "Cafeteria",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Café",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cafenea"
+      },
+      "ru": {
+        "value": "Кофейня",
+        "romanization": "Kofeynya"
+      },
+      "sk": {
+        "value": "Kaviareň"
+      },
+      "sl": {
+        "value": "Kavarna"
+      },
+      "sq": {
+        "value": "Kafene"
+      },
+      "sv": {
+        "value": "Kafé",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mkahawa"
+      },
+      "th": {
+        "value": "ร้านกาแฟ",
+        "romanization": "ran kafae"
+      },
+      "tr": {
+        "value": "Kafe"
+      },
+      "uk": {
+        "value": "Кав’ярня",
+        "romanization": "Kavyarnya"
+      },
+      "ur": {
+        "value": "کافی ہاؤس",
+        "romanization": "kāfī hāus"
+      },
+      "uz": {
+        "value": "Qahvaxona"
+      },
+      "vi": {
+        "value": "Quán cà phê"
+      },
+      "zh": {
+        "value": "咖啡馆",
+        "romanization": "kāfēiguǎn"
+      }
+    },
+    "bookstore": {
+      "ar": {
+        "value": "مكتبة لبيع الكتب",
+        "romanization": "maktaba li-bay' al-kutub"
+      },
+      "az": {
+        "value": "Kitab mağazası"
+      },
+      "be": {
+        "value": "Кніжны магазін"
+      },
+      "bg": {
+        "value": "Книжарница",
+        "romanization": "Knizharnitsa"
+      },
+      "bn": {
+        "value": "বইয়ের দোকান",
+        "romanization": "boiyer dokan"
+      },
+      "ca": {
+        "value": "Llibreria",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Knihkupectví"
+      },
+      "da": {
+        "value": "Boghandel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Buchhandlung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βιβλιοπωλείο",
+        "article": "το",
+        "romanization": "Vivliopoleio"
+      },
+      "en": {
+        "value": "Bookstore"
+      },
+      "es": {
+        "value": "Librería",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کتاب‌فروشی",
+        "romanization": "ketab forushi"
+      },
+      "fi": {
+        "value": "Kirjakauppa"
+      },
+      "fil": {
+        "value": "Bookstore"
+      },
+      "fr": {
+        "value": "Librairie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Siopa leabhar"
+      },
+      "ha": {
+        "value": "Kantin littattafai"
+      },
+      "he": {
+        "value": "חנות ספרים",
+        "romanization": "khanut sfarim"
+      },
+      "hi": {
+        "value": "किताबों की दुकान",
+        "romanization": "kitābon kī dukān"
+      },
+      "hu": {
+        "value": "Könyvesbolt"
+      },
+      "hr": {
+        "value": "Knjižara"
+      },
+      "id": {
+        "value": "Toko buku"
+      },
+      "is": {
+        "value": "Bókabúð"
+      },
+      "it": {
+        "value": "Libreria",
+        "article": "la"
+      },
+      "ja": {
+        "value": "書店",
+        "hiragana": "しょてん",
+        "katakana": "ショテン",
+        "kanji": "書店",
+        "romanization": "shoten"
+      },
+      "ko": {
+        "value": "서점",
+        "romanization": "seojeom"
+      },
+      "lt": {
+        "value": "Knygynas"
+      },
+      "lv": {
+        "value": "Grāmatnīca"
+      },
+      "mn": {
+        "value": "Номын дэлгүүр",
+        "romanization": "Nomyn delgüür"
+      },
+      "ms": {
+        "value": "Kedai buku"
+      },
+      "nb": {
+        "value": "Bokhandel",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Boekhandel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Księgarnia"
+      },
+      "pt-BR": {
+        "value": "Livraria",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Livraria",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Librărie"
+      },
+      "ru": {
+        "value": "Книжный магазин",
+        "romanization": "Knizhnyy magazin"
+      },
+      "sk": {
+        "value": "Kníhkupectvo"
+      },
+      "sl": {
+        "value": "Knjigarna"
+      },
+      "sq": {
+        "value": "Librari"
+      },
+      "sv": {
+        "value": "Bokhandel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Duka la vitabu"
+      },
+      "th": {
+        "value": "ร้านหนังสือ",
+        "romanization": "ran nangsue"
+      },
+      "tr": {
+        "value": "Kitabevi"
+      },
+      "uk": {
+        "value": "Книгарня",
+        "romanization": "Knyharnya"
+      },
+      "ur": {
+        "value": "کتابوں کی دکان",
+        "romanization": "kitābon kī dukān"
+      },
+      "uz": {
+        "value": "Kitob do‘koni"
+      },
+      "vi": {
+        "value": "Cửa hàng sách"
+      },
+      "zh": {
+        "value": "书店",
+        "romanization": "shūdiàn"
+      }
+    },
+    "stadium": {
+      "with_image": true,
+      "ar": {
+        "value": "استاد",
+        "romanization": "istad"
+      },
+      "az": {
+        "value": "Stadion"
+      },
+      "be": {
+        "value": "Стадыён"
+      },
+      "bg": {
+        "value": "Стадион",
+        "romanization": "Stadion"
+      },
+      "bn": {
+        "value": "স্টেডিয়াম",
+        "romanization": "sṭeḍiyam"
+      },
+      "ca": {
+        "value": "Estadi",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Stadion"
+      },
+      "da": {
+        "value": "Stadion",
+        "article": "et"
+      },
+      "de": {
+        "value": "Stadion",
+        "article": "das"
+      },
+      "el": {
+        "value": "Στάδιο",
+        "article": "το",
+        "romanization": "Stadio"
+      },
+      "en": {
+        "value": "Stadium"
+      },
+      "es": {
+        "value": "Estadio",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ورزشگاه",
+        "romanization": "varzeshgah"
+      },
+      "fi": {
+        "value": "Stadion"
+      },
+      "fil": {
+        "value": "Istadyum"
+      },
+      "fr": {
+        "value": "Stade",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Staid"
+      },
+      "ha": {
+        "value": "Filin wasa"
+      },
+      "he": {
+        "value": "אצטדיון",
+        "romanization": "itstadyon"
+      },
+      "hi": {
+        "value": "स्टेडियम",
+        "romanization": "sṭeḍiyam"
+      },
+      "hu": {
+        "value": "Stadion"
+      },
+      "hr": {
+        "value": "Stadion"
+      },
+      "id": {
+        "value": "Stadion"
+      },
+      "is": {
+        "value": "Leikvangur"
+      },
+      "it": {
+        "value": "Stadio",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "スタジアム",
+        "hiragana": "すたじあむ",
+        "katakana": "スタジアム",
+        "romanization": "sutajiamu"
+      },
+      "ko": {
+        "value": "경기장",
+        "romanization": "gyeonggijang"
+      },
+      "lt": {
+        "value": "Stadionas"
+      },
+      "lv": {
+        "value": "Stadions"
+      },
+      "mn": {
+        "value": "Цэнгэлдэх хүрээлэн",
+        "romanization": "Tsengeldekh khüreelen"
+      },
+      "ms": {
+        "value": "Stadium"
+      },
+      "nb": {
+        "value": "Stadion",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Stadion",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Stadion"
+      },
+      "pt-BR": {
+        "value": "Estádio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Estádio",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Stadion"
+      },
+      "ru": {
+        "value": "Стадион",
+        "romanization": "Stadion"
+      },
+      "sk": {
+        "value": "Štadión"
+      },
+      "sl": {
+        "value": "Stadion"
+      },
+      "sq": {
+        "value": "Stadium"
+      },
+      "sv": {
+        "value": "Stadion",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Uwanja wa michezo"
+      },
+      "th": {
+        "value": "สนามกีฬา",
+        "romanization": "sanam kila"
+      },
+      "tr": {
+        "value": "Stadyum"
+      },
+      "uk": {
+        "value": "Стадіон",
+        "romanization": "Stadion"
+      },
+      "ur": {
+        "value": "اسٹیڈیم",
+        "romanization": "isṭeḍiyam"
+      },
+      "uz": {
+        "value": "Stadion"
+      },
+      "vi": {
+        "value": "Sân vận động"
+      },
+      "zh": {
+        "value": "体育场",
+        "romanization": "tǐyùchǎng"
+      }
+    },
+    "police_station": {
+      "with_image": true,
+      "ar": {
+        "value": "قسم الشرطة",
+        "romanization": "qism ash-shurta"
+      },
+      "az": {
+        "value": "Polis şöbəsi"
+      },
+      "be": {
+        "value": "Паліцэйскі ўчастак"
+      },
+      "bg": {
+        "value": "Полицейски участък",
+        "romanization": "Politseyski uchastak"
+      },
+      "bn": {
+        "value": "থানা",
+        "romanization": "thana"
+      },
+      "ca": {
+        "value": "Comissaria",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Policejní stanice"
+      },
+      "da": {
+        "value": "Politistation",
+        "article": "en"
+      },
+      "de": {
+        "value": "Polizeiwache",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αστυνομικό τμήμα",
+        "article": "το",
+        "romanization": "Astynomiko tmima"
+      },
+      "en": {
+        "value": "Police station"
+      },
+      "es": {
+        "value": "Comisaría",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کلانتری",
+        "romanization": "kalantari"
+      },
+      "fi": {
+        "value": "Poliisiasema"
+      },
+      "fil": {
+        "value": "Istasyon ng pulis"
+      },
+      "fr": {
+        "value": "Commissariat",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Stáisiún póilíní"
+      },
+      "ha": {
+        "value": "Ofishin ’Yan sanda"
+      },
+      "he": {
+        "value": "תחנת משטרה",
+        "romanization": "takhanat mishtara"
+      },
+      "hi": {
+        "value": "पुलिस स्टेशन",
+        "romanization": "pulis sṭeshan"
+      },
+      "hu": {
+        "value": "Rendőrség"
+      },
+      "hr": {
+        "value": "Policijska postaja"
+      },
+      "id": {
+        "value": "Kantor polisi"
+      },
+      "is": {
+        "value": "Lögreglustöð"
+      },
+      "it": {
+        "value": "Commissariato",
+        "article": "il"
+      },
+      "ja": {
+        "value": "警察署",
+        "hiragana": "けいさつしょ",
+        "katakana": "ケイサツショ",
+        "kanji": "警察署",
+        "romanization": "keisatsusho"
+      },
+      "ko": {
+        "value": "경찰서",
+        "romanization": "gyeongchalseo"
+      },
+      "lt": {
+        "value": "Policijos nuovada"
+      },
+      "lv": {
+        "value": "Policijas iecirknis"
+      },
+      "mn": {
+        "value": "Цагдаагийн хэлтэс",
+        "romanization": "Tsagdaagiyn kheltes"
+      },
+      "ms": {
+        "value": "Balai polis"
+      },
+      "nb": {
+        "value": "Politistasjon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Politiebureau",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Komisariat"
+      },
+      "pt-BR": {
+        "value": "Delegacia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Esquadra de polícia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Secție de poliție"
+      },
+      "ru": {
+        "value": "Полицейский участок",
+        "romanization": "Politseyskiy uchastok"
+      },
+      "sk": {
+        "value": "Policajná stanica"
+      },
+      "sl": {
+        "value": "Policijska postaja"
+      },
+      "sq": {
+        "value": "Komisariat"
+      },
+      "sv": {
+        "value": "Polisstation",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kituo cha polisi"
+      },
+      "th": {
+        "value": "สถานีตำรวจ",
+        "romanization": "sathani tamruat"
+      },
+      "tr": {
+        "value": "Karakol"
+      },
+      "uk": {
+        "value": "Відділ поліції",
+        "romanization": "Viddil politsiyi"
+      },
+      "ur": {
+        "value": "پولیس اسٹیشن",
+        "romanization": "pulis isṭeshan"
+      },
+      "uz": {
+        "value": "Politsiya bo‘limi"
+      },
+      "vi": {
+        "value": "Đồn cảnh sát"
+      },
+      "zh": {
+        "value": "警察局",
+        "romanization": "jǐngchájú"
+      }
+    },
+    "subway_station": {
+      "ar": {
+        "value": "محطة مترو",
+        "romanization": "mahattat mitru"
+      },
+      "az": {
+        "value": "Metro stansiyası"
+      },
+      "be": {
+        "value": "Станцыя метро"
+      },
+      "bg": {
+        "value": "Метростанция",
+        "romanization": "Metrostantsiya"
+      },
+      "bn": {
+        "value": "মেট্রো স্টেশন",
+        "romanization": "meṭro sṭeshon"
+      },
+      "ca": {
+        "value": "Estació de metro",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Stanice metra"
+      },
+      "da": {
+        "value": "Metrostation",
+        "article": "en"
+      },
+      "de": {
+        "value": "U-Bahn-Station",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σταθμός μετρό",
+        "article": "ο",
+        "romanization": "Stathmos metro"
+      },
+      "en": {
+        "value": "Subway station"
+      },
+      "es": {
+        "value": "Estación de metro",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ایستگاه مترو",
+        "romanization": "istgah-e metro"
+      },
+      "fi": {
+        "value": "Metroasema"
+      },
+      "fil": {
+        "value": "Istasyon ng subway"
+      },
+      "fr": {
+        "value": "Station de métro",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Stáisiún meitreo"
+      },
+      "ha": {
+        "value": "Tashar jirgin ƙasa na ƙarƙashin ƙasa"
+      },
+      "he": {
+        "value": "תחנת רכבת תחתית",
+        "romanization": "takhanat rakevet takhtit"
+      },
+      "hi": {
+        "value": "मेट्रो स्टेशन",
+        "romanization": "meṭro sṭeshan"
+      },
+      "hu": {
+        "value": "Metróállomás"
+      },
+      "hr": {
+        "value": "Stanica podzemne željeznice"
+      },
+      "id": {
+        "value": "Stasiun kereta bawah tanah"
+      },
+      "is": {
+        "value": "Neðanjarðarlestarstöð"
+      },
+      "it": {
+        "value": "Stazione della metropolitana",
+        "article": "la"
+      },
+      "ja": {
+        "value": "地下鉄駅",
+        "hiragana": "ちかてつえき",
+        "katakana": "チカテツエキ",
+        "kanji": "地下鉄駅",
+        "romanization": "chikatetsueki"
+      },
+      "ko": {
+        "value": "지하철역",
+        "romanization": "jihacheollyeok"
+      },
+      "lt": {
+        "value": "Metro stotis"
+      },
+      "lv": {
+        "value": "Metro stacija"
+      },
+      "mn": {
+        "value": "Метроны буудал",
+        "romanization": "Metrony buudal"
+      },
+      "ms": {
+        "value": "Stesen keretapi bawah tanah"
+      },
+      "nb": {
+        "value": "T-banestasjon",
+        "article": "en",
+        "word_with_article": "T-banestasjon"
+      },
+      "nl": {
+        "value": "Metrostation",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Stacja metra"
+      },
+      "pt-BR": {
+        "value": "Estação de metrô",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Estação de metro",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Stație de metrou"
+      },
+      "ru": {
+        "value": "Станция метро",
+        "romanization": "Stantsiya metro"
+      },
+      "sk": {
+        "value": "Stanica metra"
+      },
+      "sl": {
+        "value": "Postaja metroja"
+      },
+      "sq": {
+        "value": "Stacion metroje"
+      },
+      "sv": {
+        "value": "Tunnelbanestation",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kituo cha treni ya chini ya ardhi"
+      },
+      "th": {
+        "value": "สถานีรถไฟใต้ดิน",
+        "romanization": "sathani rotfai taidin"
+      },
+      "tr": {
+        "value": "Metro istasyonu"
+      },
+      "uk": {
+        "value": "Станція метро",
+        "romanization": "Stantsiya metro"
+      },
+      "ur": {
+        "value": "میٹرو اسٹیشن",
+        "romanization": "meṭro isṭeshan"
+      },
+      "uz": {
+        "value": "Metro bekati"
+      },
+      "vi": {
+        "value": "Ga tàu điện ngầm"
+      },
+      "zh": {
+        "value": "地铁站",
+        "romanization": "dìtiězhàn"
+      }
+    },
+    "post_office": {
+      "with_image": true,
+      "ar": {
+        "value": "مكتب البريد",
+        "romanization": "maktab al-barid"
+      },
+      "az": {
+        "value": "Poçt şöbəsi"
+      },
+      "be": {
+        "value": "Пошта"
+      },
+      "bg": {
+        "value": "Поща",
+        "romanization": "Poshta"
+      },
+      "bn": {
+        "value": "ডাকঘর",
+        "romanization": "ḍakghor"
+      },
+      "ca": {
+        "value": "Oficina de correus",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Pošta"
+      },
+      "da": {
+        "value": "Postkontor",
+        "article": "et"
+      },
+      "de": {
+        "value": "Postfiliale",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ταχυδρομείο",
+        "article": "το",
+        "romanization": "Tachydromeio"
+      },
+      "en": {
+        "value": "Post office"
+      },
+      "es": {
+        "value": "Oficina de correos",
+        "article": "la"
+      },
+      "fa": {
+        "value": "اداره پست",
+        "romanization": "edare-ye post"
+      },
+      "fi": {
+        "value": "Posti"
+      },
+      "fil": {
+        "value": "Tanggapan ng koreo"
+      },
+      "fr": {
+        "value": "Bureau de poste",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Oifig an phoist"
+      },
+      "ha": {
+        "value": "Gidan waya"
+      },
+      "he": {
+        "value": "סניף דואר",
+        "romanization": "snif do'ar"
+      },
+      "hi": {
+        "value": "पोस्ट ऑफ़िस",
+        "romanization": "posṭ ofis"
+      },
+      "hu": {
+        "value": "Posta"
+      },
+      "hr": {
+        "value": "Pošta"
+      },
+      "id": {
+        "value": "Kantor pos"
+      },
+      "is": {
+        "value": "Pósthús"
+      },
+      "it": {
+        "value": "Ufficio postale",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "郵便局",
+        "hiragana": "ゆうびんきょく",
+        "katakana": "ユウビンキョク",
+        "kanji": "郵便局",
+        "romanization": "yūbinkyoku"
+      },
+      "ko": {
+        "value": "우체국",
+        "romanization": "ucheguk"
+      },
+      "lt": {
+        "value": "Paštas"
+      },
+      "lv": {
+        "value": "Pasts"
+      },
+      "mn": {
+        "value": "Шуудангийн газар",
+        "romanization": "Shuudangiyn gazar"
+      },
+      "ms": {
+        "value": "Pejabat pos"
+      },
+      "nb": {
+        "value": "Postkontor",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Postkantoor",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Poczta"
+      },
+      "pt-BR": {
+        "value": "Correios",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Correios",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Oficiu poștal"
+      },
+      "ru": {
+        "value": "Почтовое отделение",
+        "romanization": "Pochtovoye otdeleniye"
+      },
+      "sk": {
+        "value": "Pošta"
+      },
+      "sl": {
+        "value": "Pošta"
+      },
+      "sq": {
+        "value": "Postë"
+      },
+      "sv": {
+        "value": "Postkontor",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Ofisi ya posta"
+      },
+      "th": {
+        "value": "ที่ทำการไปรษณีย์",
+        "romanization": "thi thamkan praisani"
+      },
+      "tr": {
+        "value": "Postane"
+      },
+      "uk": {
+        "value": "Пошта",
+        "romanization": "Poshta"
+      },
+      "ur": {
+        "value": "ڈاکخانہ",
+        "romanization": "ḍākkhāna"
+      },
+      "uz": {
+        "value": "Pochta bo‘limi"
+      },
+      "vi": {
+        "value": "Bưu điện"
+      },
+      "zh": {
+        "value": "邮局",
+        "romanization": "yóujú"
+      }
+    },
+    "factory": {
+      "with_image": true,
+      "ar": {
+        "value": "مصنع",
+        "romanization": "masna'"
+      },
+      "az": {
+        "value": "Zavod"
+      },
+      "be": {
+        "value": "Завод"
+      },
+      "bg": {
+        "value": "Фабрика",
+        "romanization": "Fabrika"
+      },
+      "bn": {
+        "value": "কারখানা",
+        "romanization": "karkhana"
+      },
+      "ca": {
+        "value": "Fàbrica",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Továrna"
+      },
+      "da": {
+        "value": "Fabrik",
+        "article": "en"
+      },
+      "de": {
+        "value": "Fabrik",
+        "article": "die"
+      },
+      "el": {
+        "value": "Εργοστάσιο",
+        "article": "το",
+        "romanization": "Ergostasio"
+      },
+      "en": {
+        "value": "Factory"
+      },
+      "es": {
+        "value": "Fábrica",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کارخانه",
+        "romanization": "karkhaneh"
+      },
+      "fi": {
+        "value": "Tehdas"
+      },
+      "fil": {
+        "value": "Pabrika"
+      },
+      "fr": {
+        "value": "Usine",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Monarcha"
+      },
+      "ha": {
+        "value": "Masana’anta"
+      },
+      "he": {
+        "value": "מפעל",
+        "romanization": "mif'al"
+      },
+      "hi": {
+        "value": "कारखाना",
+        "romanization": "kārkhānā"
+      },
+      "hu": {
+        "value": "Gyár"
+      },
+      "hr": {
+        "value": "Tvornica"
+      },
+      "id": {
+        "value": "Pabrik"
+      },
+      "is": {
+        "value": "Verksmiðja"
+      },
+      "it": {
+        "value": "Fabbrica",
+        "article": "la"
+      },
+      "ja": {
+        "value": "工場",
+        "hiragana": "こうじょう",
+        "katakana": "コウジョウ",
+        "kanji": "工場",
+        "romanization": "kōjō"
+      },
+      "ko": {
+        "value": "공장",
+        "romanization": "gongjang"
+      },
+      "lt": {
+        "value": "Gamykla"
+      },
+      "lv": {
+        "value": "Rūpnīca"
+      },
+      "mn": {
+        "value": "Үйлдвэр",
+        "romanization": "Üyldver"
+      },
+      "ms": {
+        "value": "Kilang"
+      },
+      "nb": {
+        "value": "Fabrikk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Fabriek",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Fabryka"
+      },
+      "pt-BR": {
+        "value": "Fábrica",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Fábrica",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Fabrică"
+      },
+      "ru": {
+        "value": "Фабрика",
+        "romanization": "Fabrika"
+      },
+      "sk": {
+        "value": "Továreň"
+      },
+      "sl": {
+        "value": "Tovarna"
+      },
+      "sq": {
+        "value": "Fabrikë"
+      },
+      "sv": {
+        "value": "Fabrik",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiwanda"
+      },
+      "th": {
+        "value": "โรงงาน",
+        "romanization": "rong-ngan"
+      },
+      "tr": {
+        "value": "Fabrika"
+      },
+      "uk": {
+        "value": "Фабрика",
+        "romanization": "Fabryka"
+      },
+      "ur": {
+        "value": "فیکٹری",
+        "romanization": "faikṭrī"
+      },
+      "uz": {
+        "value": "Zavod"
+      },
+      "vi": {
+        "value": "Nhà máy"
+      },
+      "zh": {
+        "value": "工厂",
+        "romanization": "gōngchǎng"
+      }
+    },
+    "club": {
+      "ar": {
+        "value": "نادي",
+        "romanization": "nadi"
+      },
+      "az": {
+        "value": "Klub"
+      },
+      "be": {
+        "value": "Клуб"
+      },
+      "bg": {
+        "value": "Клуб",
+        "romanization": "Klub"
+      },
+      "bn": {
+        "value": "ক্লাব",
+        "romanization": "klab"
+      },
+      "ca": {
+        "value": "Club",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Klub"
+      },
+      "da": {
+        "value": "Klub",
+        "article": "en"
+      },
+      "de": {
+        "value": "Club",
+        "article": "der"
+      },
+      "el": {
+        "value": "Λέσχη",
+        "article": "η",
+        "romanization": "Leschi"
+      },
+      "en": {
+        "value": "Club"
+      },
+      "es": {
+        "value": "Club",
+        "article": "el"
+      },
+      "fa": {
+        "value": "باشگاه",
+        "romanization": "bashgah"
+      },
+      "fi": {
+        "value": "Klubi"
+      },
+      "fil": {
+        "value": "Klab"
+      },
+      "fr": {
+        "value": "Club",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Club"
+      },
+      "ha": {
+        "value": "Kulob"
+      },
+      "he": {
+        "value": "מועדון",
+        "romanization": "mo'adon"
+      },
+      "hi": {
+        "value": "क्लब",
+        "romanization": "klab"
+      },
+      "hu": {
+        "value": "Klub"
+      },
+      "hr": {
+        "value": "Klub"
+      },
+      "id": {
+        "value": "Klub"
+      },
+      "is": {
+        "value": "Klúbbur"
+      },
+      "it": {
+        "value": "Club",
+        "article": "il"
+      },
+      "ja": {
+        "value": "クラブ",
+        "hiragana": "くらぶ",
+        "katakana": "クラブ",
+        "romanization": "kurabu"
+      },
+      "ko": {
+        "value": "클럽",
+        "romanization": "keulleop"
+      },
+      "lt": {
+        "value": "Klubas"
+      },
+      "lv": {
+        "value": "Klubs"
+      },
+      "mn": {
+        "value": "Клуб",
+        "romanization": "Klub"
+      },
+      "ms": {
+        "value": "Kelab"
+      },
+      "nb": {
+        "value": "Klubb",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vereniging",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Klub"
+      },
+      "pt-BR": {
+        "value": "Clube",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Clube",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Club"
+      },
+      "ru": {
+        "value": "Клуб",
+        "romanization": "Klub"
+      },
+      "sk": {
+        "value": "Klub"
+      },
+      "sl": {
+        "value": "Klub"
+      },
+      "sq": {
+        "value": "Klub"
+      },
+      "sv": {
+        "value": "Klubb",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Klabu"
+      },
+      "th": {
+        "value": "สโมสร",
+        "romanization": "samoson"
+      },
+      "tr": {
+        "value": "Kulüp"
+      },
+      "uk": {
+        "value": "Клуб",
+        "romanization": "Klub"
+      },
+      "ur": {
+        "value": "کلب",
+        "romanization": "klab"
+      },
+      "uz": {
+        "value": "Klub"
+      },
+      "vi": {
+        "value": "Câu lạc bộ"
+      },
+      "zh": {
+        "value": "俱乐部",
+        "romanization": "jùlèbù"
+      }
+    }
+  }
+}

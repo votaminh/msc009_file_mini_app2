@@ -1,0 +1,3278 @@
+{
+  "default": {
+    "tree": {
+      "with_image": true,
+      "ar": {
+        "value": "شجرة",
+        "romanization": "shajara"
+      },
+      "az": {
+        "value": "Ağac"
+      },
+      "be": {
+        "value": "Дрэва"
+      },
+      "bg": {
+        "value": "Дърво",
+        "romanization": "Darvo"
+      },
+      "bn": {
+        "value": "গাছ",
+        "romanization": "gachh"
+      },
+      "ca": {
+        "value": "Arbre",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Strom"
+      },
+      "da": {
+        "value": "Træ",
+        "article": "et"
+      },
+      "de": {
+        "value": "Baum",
+        "article": "der"
+      },
+      "el": {
+        "value": "Δέντρο",
+        "article": "το",
+        "romanization": "Dendro"
+      },
+      "en": {
+        "value": "Tree"
+      },
+      "es": {
+        "value": "Árbol",
+        "article": "el"
+      },
+      "fa": {
+        "value": "درخت",
+        "romanization": "derakht"
+      },
+      "fi": {
+        "value": "Puu"
+      },
+      "fil": {
+        "value": "Puno"
+      },
+      "fr": {
+        "value": "Arbre",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Crann"
+      },
+      "ha": {
+        "value": "Bishiya"
+      },
+      "he": {
+        "value": "עץ",
+        "romanization": "ets"
+      },
+      "hi": {
+        "value": "पेड़",
+        "romanization": "peṛ"
+      },
+      "hu": {
+        "value": "Fa"
+      },
+      "hr": {
+        "value": "Drvo"
+      },
+      "id": {
+        "value": "Pohon"
+      },
+      "is": {
+        "value": "Tré"
+      },
+      "it": {
+        "value": "Albero",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "木",
+        "hiragana": "き",
+        "katakana": "キ",
+        "kanji": "木",
+        "romanization": "ki"
+      },
+      "ko": {
+        "value": "나무",
+        "romanization": "namu"
+      },
+      "lt": {
+        "value": "Medis"
+      },
+      "lv": {
+        "value": "Koks"
+      },
+      "mn": {
+        "value": "Мод",
+        "romanization": "Mod"
+      },
+      "ms": {
+        "value": "Pokok"
+      },
+      "nb": {
+        "value": "Tre",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Boom",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Drzewo"
+      },
+      "pt-BR": {
+        "value": "Árvore",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Árvore",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Copac"
+      },
+      "ru": {
+        "value": "Дерево",
+        "romanization": "Derevo"
+      },
+      "sk": {
+        "value": "Strom"
+      },
+      "sl": {
+        "value": "Drevo"
+      },
+      "sq": {
+        "value": "Pemë"
+      },
+      "sv": {
+        "value": "Träd",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mti"
+      },
+      "th": {
+        "value": "ต้นไม้",
+        "romanization": "tonmai"
+      },
+      "tr": {
+        "value": "Ağaç"
+      },
+      "uk": {
+        "value": "Дерево",
+        "romanization": "Derevo"
+      },
+      "ur": {
+        "value": "درخت",
+        "romanization": "darakht"
+      },
+      "uz": {
+        "value": "Daraxt"
+      },
+      "vi": {
+        "value": "Cây"
+      },
+      "zh": {
+        "value": "树",
+        "romanization": "shù"
+      }
+    },
+    "leaf": {
+      "with_image": true,
+      "ar": {
+        "value": "ورقة شجر",
+        "romanization": "waraqat shajar"
+      },
+      "az": {
+        "value": "Yarpaq"
+      },
+      "be": {
+        "value": "Ліст"
+      },
+      "bg": {
+        "value": "Листо",
+        "romanization": "Listo"
+      },
+      "bn": {
+        "value": "পাতা",
+        "romanization": "pata"
+      },
+      "ca": {
+        "value": "Fulla",
+        "article": "la"
+      },
+      "cs": {
+        "value": "List"
+      },
+      "da": {
+        "value": "Blad",
+        "article": "et"
+      },
+      "de": {
+        "value": "Blatt",
+        "article": "das"
+      },
+      "el": {
+        "value": "Φύλλο",
+        "article": "το",
+        "romanization": "Fyllo"
+      },
+      "en": {
+        "value": "Leaf"
+      },
+      "es": {
+        "value": "Hoja",
+        "article": "la"
+      },
+      "fa": {
+        "value": "برگ",
+        "romanization": "barg"
+      },
+      "fi": {
+        "value": "Lehti"
+      },
+      "fil": {
+        "value": "Dahon"
+      },
+      "fr": {
+        "value": "Feuille",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Duilleog"
+      },
+      "ha": {
+        "value": "Ganye"
+      },
+      "he": {
+        "value": "עלה",
+        "romanization": "ale"
+      },
+      "hi": {
+        "value": "पत्ता",
+        "romanization": "pattā"
+      },
+      "hu": {
+        "value": "Levél"
+      },
+      "hr": {
+        "value": "List"
+      },
+      "id": {
+        "value": "Daun"
+      },
+      "is": {
+        "value": "Lauf"
+      },
+      "it": {
+        "value": "Foglia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "葉",
+        "hiragana": "は",
+        "katakana": "ハ",
+        "kanji": "葉",
+        "romanization": "ha"
+      },
+      "ko": {
+        "value": "잎",
+        "romanization": "ip"
+      },
+      "lt": {
+        "value": "Lapas"
+      },
+      "lv": {
+        "value": "Lapa"
+      },
+      "mn": {
+        "value": "Навч",
+        "romanization": "Navch"
+      },
+      "ms": {
+        "value": "Daun"
+      },
+      "nb": {
+        "value": "Blad",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Blad",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Liść"
+      },
+      "pt-BR": {
+        "value": "Folha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Folha",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Frunză"
+      },
+      "ru": {
+        "value": "Лист",
+        "romanization": "List"
+      },
+      "sk": {
+        "value": "List"
+      },
+      "sl": {
+        "value": "List"
+      },
+      "sq": {
+        "value": "Gjethe"
+      },
+      "sv": {
+        "value": "Blad",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Jani"
+      },
+      "th": {
+        "value": "ใบไม้",
+        "romanization": "baimai"
+      },
+      "tr": {
+        "value": "Yaprak"
+      },
+      "uk": {
+        "value": "Листок",
+        "romanization": "Lystok"
+      },
+      "ur": {
+        "value": "پتا",
+        "romanization": "pattā"
+      },
+      "uz": {
+        "value": "Barg"
+      },
+      "vi": {
+        "value": "Lá"
+      },
+      "zh": {
+        "value": "叶子",
+        "romanization": "yèzi"
+      }
+    },
+    "grass": {
+      "with_image": true,
+      "ar": {
+        "value": "عشب",
+        "romanization": "ushb"
+      },
+      "az": {
+        "value": "Ot"
+      },
+      "be": {
+        "value": "Трава"
+      },
+      "bg": {
+        "value": "Трева",
+        "romanization": "Treva"
+      },
+      "bn": {
+        "value": "ঘাস",
+        "romanization": "ghas"
+      },
+      "ca": {
+        "value": "Herba",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Tráva"
+      },
+      "da": {
+        "value": "Græs"
+      },
+      "de": {
+        "value": "Gras",
+        "article": "das"
+      },
+      "el": {
+        "value": "Χορτάρι",
+        "article": "το",
+        "romanization": "Chortari"
+      },
+      "en": {
+        "value": "Grass"
+      },
+      "es": {
+        "value": "Césped",
+        "article": "el"
+      },
+      "fa": {
+        "value": "چمن",
+        "romanization": "chaman"
+      },
+      "fi": {
+        "value": "Ruoho"
+      },
+      "fil": {
+        "value": "Damo"
+      },
+      "fr": {
+        "value": "Herbe",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Féar"
+      },
+      "ha": {
+        "value": "Ciyawa"
+      },
+      "he": {
+        "value": "דשא",
+        "romanization": "deshe"
+      },
+      "hi": {
+        "value": "घास",
+        "romanization": "ghās"
+      },
+      "hu": {
+        "value": "Fű"
+      },
+      "hr": {
+        "value": "Trava"
+      },
+      "id": {
+        "value": "Rumput"
+      },
+      "is": {
+        "value": "Gras"
+      },
+      "it": {
+        "value": "Erba",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "草",
+        "hiragana": "くさ",
+        "katakana": "クサ",
+        "kanji": "草",
+        "romanization": "kusa"
+      },
+      "ko": {
+        "value": "풀",
+        "romanization": "pul"
+      },
+      "lt": {
+        "value": "Žolė"
+      },
+      "lv": {
+        "value": "Zāle"
+      },
+      "mn": {
+        "value": "Өвс",
+        "romanization": "Övs"
+      },
+      "ms": {
+        "value": "Rumput"
+      },
+      "nb": {
+        "value": "Gress"
+      },
+      "nl": {
+        "value": "Gras",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Trawa"
+      },
+      "pt-BR": {
+        "value": "Grama",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Relva",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Iarbă"
+      },
+      "ru": {
+        "value": "Трава",
+        "romanization": "Trava"
+      },
+      "sk": {
+        "value": "Tráva"
+      },
+      "sl": {
+        "value": "Trava"
+      },
+      "sq": {
+        "value": "Bar"
+      },
+      "sv": {
+        "value": "Gräs"
+      },
+      "sw": {
+        "value": "Nyasi"
+      },
+      "th": {
+        "value": "หญ้า",
+        "romanization": "ya"
+      },
+      "tr": {
+        "value": "Çim"
+      },
+      "uk": {
+        "value": "Трава",
+        "romanization": "Trava"
+      },
+      "ur": {
+        "value": "گھاس",
+        "romanization": "ghās"
+      },
+      "uz": {
+        "value": "O‘t"
+      },
+      "vi": {
+        "value": "Cỏ"
+      },
+      "zh": {
+        "value": "草",
+        "romanization": "cǎo"
+      }
+    },
+    "branch": {
+      "with_image": true,
+      "ar": {
+        "value": "غصن",
+        "romanization": "ghusn"
+      },
+      "az": {
+        "value": "Budaq"
+      },
+      "be": {
+        "value": "Галіна"
+      },
+      "bg": {
+        "value": "Клон",
+        "romanization": "Klon"
+      },
+      "bn": {
+        "value": "ডাল",
+        "romanization": "ḍal"
+      },
+      "ca": {
+        "value": "Branca",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Větev"
+      },
+      "da": {
+        "value": "Gren",
+        "article": "en"
+      },
+      "de": {
+        "value": "Ast",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κλαδί",
+        "article": "το",
+        "romanization": "Kladi"
+      },
+      "en": {
+        "value": "Branch"
+      },
+      "es": {
+        "value": "Rama",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شاخه",
+        "romanization": "shakheh"
+      },
+      "fi": {
+        "value": "Oksa"
+      },
+      "fil": {
+        "value": "Sanga"
+      },
+      "fr": {
+        "value": "Branche",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Craobh"
+      },
+      "ha": {
+        "value": "Reshe"
+      },
+      "he": {
+        "value": "ענף",
+        "romanization": "anaf"
+      },
+      "hi": {
+        "value": "टहनी",
+        "romanization": "ṭahnī"
+      },
+      "hu": {
+        "value": "Ág"
+      },
+      "hr": {
+        "value": "Grana"
+      },
+      "id": {
+        "value": "Dahan"
+      },
+      "is": {
+        "value": "Grein"
+      },
+      "it": {
+        "value": "Ramo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "枝",
+        "hiragana": "えだ",
+        "katakana": "エダ",
+        "kanji": "枝",
+        "romanization": "eda"
+      },
+      "ko": {
+        "value": "가지",
+        "romanization": "gaji"
+      },
+      "lt": {
+        "value": "Šaka"
+      },
+      "lv": {
+        "value": "Zars"
+      },
+      "mn": {
+        "value": "Мөчир",
+        "romanization": "Möchir"
+      },
+      "ms": {
+        "value": "Dahan"
+      },
+      "nb": {
+        "value": "Gren",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Tak",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Gałąź"
+      },
+      "pt-BR": {
+        "value": "Galho",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ramo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ramură"
+      },
+      "ru": {
+        "value": "Ветка",
+        "romanization": "Vetka"
+      },
+      "sk": {
+        "value": "Vetva"
+      },
+      "sl": {
+        "value": "Veja"
+      },
+      "sq": {
+        "value": "Degë"
+      },
+      "sv": {
+        "value": "Gren",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tawi"
+      },
+      "th": {
+        "value": "กิ่งไม้",
+        "romanization": "kingmai"
+      },
+      "tr": {
+        "value": "Dal"
+      },
+      "uk": {
+        "value": "Гілка",
+        "romanization": "Hilka"
+      },
+      "ur": {
+        "value": "شاخ",
+        "romanization": "shākh"
+      },
+      "uz": {
+        "value": "Shox"
+      },
+      "vi": {
+        "value": "Nhánh cây"
+      },
+      "zh": {
+        "value": "树枝",
+        "romanization": "shùzhī"
+      }
+    },
+    "root": {
+      "with_image": true,
+      "ar": {
+        "value": "جذر",
+        "romanization": "jidhr"
+      },
+      "az": {
+        "value": "Kök"
+      },
+      "be": {
+        "value": "Корань"
+      },
+      "bg": {
+        "value": "Корен",
+        "romanization": "Koren"
+      },
+      "bn": {
+        "value": "শিকড়",
+        "romanization": "shikoṛ"
+      },
+      "ca": {
+        "value": "Arrel",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Kořen"
+      },
+      "da": {
+        "value": "Rod",
+        "article": "en"
+      },
+      "de": {
+        "value": "Wurzel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ρίζα",
+        "article": "η",
+        "romanization": "Riza"
+      },
+      "en": {
+        "value": "Root"
+      },
+      "es": {
+        "value": "Raíz",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ریشه",
+        "romanization": "risheh"
+      },
+      "fi": {
+        "value": "Juuri"
+      },
+      "fil": {
+        "value": "Ugat"
+      },
+      "fr": {
+        "value": "Racine",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Fréamh"
+      },
+      "ha": {
+        "value": "Tushe"
+      },
+      "he": {
+        "value": "שורש",
+        "romanization": "shoresh"
+      },
+      "hi": {
+        "value": "जड़",
+        "romanization": "jaṛ"
+      },
+      "hu": {
+        "value": "Gyökér"
+      },
+      "hr": {
+        "value": "Korijen"
+      },
+      "id": {
+        "value": "Akar"
+      },
+      "is": {
+        "value": "Rót"
+      },
+      "it": {
+        "value": "Radice",
+        "article": "la"
+      },
+      "ja": {
+        "value": "根",
+        "hiragana": "ね",
+        "katakana": "ネ",
+        "kanji": "根",
+        "romanization": "ne"
+      },
+      "ko": {
+        "value": "뿌리",
+        "romanization": "ppuri"
+      },
+      "lt": {
+        "value": "Šaknis"
+      },
+      "lv": {
+        "value": "Sakne"
+      },
+      "mn": {
+        "value": "Үндэс",
+        "romanization": "Ündes"
+      },
+      "ms": {
+        "value": "Akar"
+      },
+      "nb": {
+        "value": "Rot",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Wortel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Korzeń"
+      },
+      "pt-BR": {
+        "value": "Raiz",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Raiz",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Rădăcină"
+      },
+      "ru": {
+        "value": "Корень",
+        "romanization": "Koren"
+      },
+      "sk": {
+        "value": "Koreň"
+      },
+      "sl": {
+        "value": "Korenina"
+      },
+      "sq": {
+        "value": "Rrënjë"
+      },
+      "sv": {
+        "value": "Rot",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mzizi"
+      },
+      "th": {
+        "value": "ราก",
+        "romanization": "rak"
+      },
+      "tr": {
+        "value": "Kök"
+      },
+      "uk": {
+        "value": "Корінь",
+        "romanization": "Korin"
+      },
+      "ur": {
+        "value": "جڑ",
+        "romanization": "jaṛ"
+      },
+      "uz": {
+        "value": "Ildiz"
+      },
+      "vi": {
+        "value": "Rễ cây"
+      },
+      "zh": {
+        "value": "根",
+        "romanization": "gēn"
+      }
+    },
+    "seed": {
+      "ar": {
+        "value": "بذرة",
+        "romanization": "badhra"
+      },
+      "az": {
+        "value": "Toxum"
+      },
+      "be": {
+        "value": "Насенне"
+      },
+      "bg": {
+        "value": "Семе",
+        "romanization": "Seme"
+      },
+      "bn": {
+        "value": "বীজ",
+        "romanization": "bij"
+      },
+      "ca": {
+        "value": "Llavor",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Semeno"
+      },
+      "da": {
+        "value": "Frø",
+        "article": "et"
+      },
+      "de": {
+        "value": "Samen",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σπόρος",
+        "article": "ο",
+        "romanization": "Sporos"
+      },
+      "en": {
+        "value": "Seed"
+      },
+      "es": {
+        "value": "Semilla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بذر",
+        "romanization": "bazr"
+      },
+      "fi": {
+        "value": "Siemen"
+      },
+      "fil": {
+        "value": "Binhi"
+      },
+      "fr": {
+        "value": "Graine",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Síol"
+      },
+      "ha": {
+        "value": "Iri"
+      },
+      "he": {
+        "value": "זרע",
+        "romanization": "zera"
+      },
+      "hi": {
+        "value": "बीज",
+        "romanization": "bīj"
+      },
+      "hu": {
+        "value": "Mag"
+      },
+      "hr": {
+        "value": "Sjeme"
+      },
+      "id": {
+        "value": "Biji"
+      },
+      "is": {
+        "value": "Fræ"
+      },
+      "it": {
+        "value": "Seme",
+        "article": "il"
+      },
+      "ja": {
+        "value": "種",
+        "hiragana": "たね",
+        "katakana": "タネ",
+        "kanji": "種",
+        "romanization": "tane"
+      },
+      "ko": {
+        "value": "씨앗",
+        "romanization": "ssiat"
+      },
+      "lt": {
+        "value": "Sėkla"
+      },
+      "lv": {
+        "value": "Sēkla"
+      },
+      "mn": {
+        "value": "Үр",
+        "romanization": "Ür"
+      },
+      "ms": {
+        "value": "Biji benih"
+      },
+      "nb": {
+        "value": "Frø",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Zaadje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Nasiono"
+      },
+      "pt-BR": {
+        "value": "Semente",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Semente",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sămânță"
+      },
+      "ru": {
+        "value": "Семя",
+        "romanization": "Semya"
+      },
+      "sk": {
+        "value": "Semeno"
+      },
+      "sl": {
+        "value": "Seme"
+      },
+      "sq": {
+        "value": "Farë"
+      },
+      "sv": {
+        "value": "Frö",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mbegu"
+      },
+      "th": {
+        "value": "เมล็ด",
+        "romanization": "malet"
+      },
+      "tr": {
+        "value": "Tohum"
+      },
+      "uk": {
+        "value": "Насіння",
+        "romanization": "Nasinnya"
+      },
+      "ur": {
+        "value": "بیج",
+        "romanization": "bīj"
+      },
+      "uz": {
+        "value": "Urug‘"
+      },
+      "vi": {
+        "value": "Hạt giống"
+      },
+      "zh": {
+        "value": "种子",
+        "romanization": "zhǒngzi"
+      }
+    },
+    "bush": {
+      "with_image": true,
+      "ar": {
+        "value": "شجيرة",
+        "romanization": "shujayra"
+      },
+      "az": {
+        "value": "Kol"
+      },
+      "be": {
+        "value": "Куст"
+      },
+      "bg": {
+        "value": "Храст",
+        "romanization": "Hrast"
+      },
+      "bn": {
+        "value": "ঝোপ",
+        "romanization": "jhop"
+      },
+      "ca": {
+        "value": "Arbust",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Keř"
+      },
+      "da": {
+        "value": "Busk",
+        "article": "en"
+      },
+      "de": {
+        "value": "Busch",
+        "article": "der"
+      },
+      "el": {
+        "value": "Θάμνος",
+        "article": "ο",
+        "romanization": "Thamnos"
+      },
+      "en": {
+        "value": "Bush"
+      },
+      "es": {
+        "value": "Arbusto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بوته",
+        "romanization": "buteh"
+      },
+      "fi": {
+        "value": "Pensas"
+      },
+      "fil": {
+        "value": "Palumpong"
+      },
+      "fr": {
+        "value": "Buisson",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tor"
+      },
+      "ha": {
+        "value": "Ƙaramin daji"
+      },
+      "he": {
+        "value": "שיח",
+        "romanization": "siakh"
+      },
+      "hi": {
+        "value": "झाड़ी",
+        "romanization": "jhāṛī"
+      },
+      "hu": {
+        "value": "Bokor"
+      },
+      "hr": {
+        "value": "Grm"
+      },
+      "id": {
+        "value": "Semak"
+      },
+      "is": {
+        "value": "Runni"
+      },
+      "it": {
+        "value": "Cespuglio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "低木",
+        "hiragana": "ていぼく",
+        "katakana": "テイボク",
+        "kanji": "低木",
+        "romanization": "teiboku"
+      },
+      "ko": {
+        "value": "관목",
+        "romanization": "gwanmok"
+      },
+      "lt": {
+        "value": "Krūmas"
+      },
+      "lv": {
+        "value": "Krūms"
+      },
+      "mn": {
+        "value": "Бут",
+        "romanization": "But"
+      },
+      "ms": {
+        "value": "Semak"
+      },
+      "nb": {
+        "value": "Busk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Struik",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Krzak"
+      },
+      "pt-BR": {
+        "value": "Arbusto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Arbusto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tufiș"
+      },
+      "ru": {
+        "value": "Куст",
+        "romanization": "Kust"
+      },
+      "sk": {
+        "value": "Ker"
+      },
+      "sl": {
+        "value": "Grm"
+      },
+      "sq": {
+        "value": "Shkurre"
+      },
+      "sv": {
+        "value": "Buske",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kichaka"
+      },
+      "th": {
+        "value": "พุ่มไม้",
+        "romanization": "phum mai"
+      },
+      "tr": {
+        "value": "Çalı"
+      },
+      "uk": {
+        "value": "Кущ",
+        "romanization": "Kushch"
+      },
+      "ur": {
+        "value": "جھاڑی",
+        "romanization": "jhāṛī"
+      },
+      "uz": {
+        "value": "Buta"
+      },
+      "vi": {
+        "value": "Bụi rậm"
+      },
+      "zh": {
+        "value": "灌木",
+        "romanization": "guànmù"
+      }
+    },
+    "trunk": {
+      "with_image": true,
+      "ar": {
+        "value": "جذع",
+        "romanization": "jidh'"
+      },
+      "az": {
+        "value": "Gövdə"
+      },
+      "be": {
+        "value": "Ствол"
+      },
+      "bg": {
+        "value": "Ствол",
+        "romanization": "Stvol"
+      },
+      "bn": {
+        "value": "গাছের কাণ্ড",
+        "romanization": "gachher kanḍo"
+      },
+      "ca": {
+        "value": "Tronc",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kmen"
+      },
+      "da": {
+        "value": "Stamme",
+        "article": "en"
+      },
+      "de": {
+        "value": "Stamm",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κορμός",
+        "article": "ο",
+        "romanization": "Kormos"
+      },
+      "en": {
+        "value": "Trunk"
+      },
+      "es": {
+        "value": "Tronco",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تنه",
+        "romanization": "taneh"
+      },
+      "fi": {
+        "value": "Runko"
+      },
+      "fil": {
+        "value": "Katawan ng puno"
+      },
+      "fr": {
+        "value": "Tronc",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Stoc"
+      },
+      "ha": {
+        "value": "Gangar jikin bishiya"
+      },
+      "he": {
+        "value": "גזע",
+        "romanization": "geza"
+      },
+      "hi": {
+        "value": "तना",
+        "romanization": "tanā"
+      },
+      "hu": {
+        "value": "Törzs"
+      },
+      "hr": {
+        "value": "Deblo"
+      },
+      "id": {
+        "value": "Batang pohon"
+      },
+      "is": {
+        "value": "Trjábolur"
+      },
+      "it": {
+        "value": "Tronco",
+        "article": "il"
+      },
+      "ja": {
+        "value": "幹",
+        "hiragana": "みき",
+        "katakana": "ミキ",
+        "kanji": "幹",
+        "romanization": "miki"
+      },
+      "ko": {
+        "value": "나무줄기",
+        "romanization": "namujulgi"
+      },
+      "lt": {
+        "value": "Kamienas"
+      },
+      "lv": {
+        "value": "Stumbrs"
+      },
+      "mn": {
+        "value": "Модны их бие",
+        "romanization": "Modny ikh biye"
+      },
+      "ms": {
+        "value": "Batang"
+      },
+      "nb": {
+        "value": "Stamme",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Boomstam",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pień"
+      },
+      "pt-BR": {
+        "value": "Tronco",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Tronco",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Trunchi"
+      },
+      "ru": {
+        "value": "Ствол",
+        "romanization": "Stvol"
+      },
+      "sk": {
+        "value": "Kmeň"
+      },
+      "sl": {
+        "value": "Deblo"
+      },
+      "sq": {
+        "value": "Trung"
+      },
+      "sv": {
+        "value": "Trädstam",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Shina"
+      },
+      "th": {
+        "value": "ลำต้น",
+        "romanization": "lam ton"
+      },
+      "tr": {
+        "value": "Ağaç gövdesi"
+      },
+      "uk": {
+        "value": "Стовбур",
+        "romanization": "Stovbur"
+      },
+      "ur": {
+        "value": "تنا",
+        "romanization": "tanā"
+      },
+      "uz": {
+        "value": "Tana"
+      },
+      "vi": {
+        "value": "Thân cây"
+      },
+      "zh": {
+        "value": "树干",
+        "romanization": "shùgàn"
+      }
+    },
+    "cactus": {
+      "with_image": true,
+      "ar": {
+        "value": "صبار",
+        "romanization": "sabbar"
+      },
+      "az": {
+        "value": "Kaktus"
+      },
+      "be": {
+        "value": "Кактус"
+      },
+      "bg": {
+        "value": "Кактус",
+        "romanization": "Kaktus"
+      },
+      "bn": {
+        "value": "ক্যাকটাস",
+        "romanization": "kakṭas"
+      },
+      "ca": {
+        "value": "Cactus",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kaktus"
+      },
+      "da": {
+        "value": "Kaktus",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kaktus",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κάκτος",
+        "article": "ο",
+        "romanization": "Kaktos"
+      },
+      "en": {
+        "value": "Cactus"
+      },
+      "es": {
+        "value": "Cactus",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کاکتوس",
+        "romanization": "kaktus"
+      },
+      "fi": {
+        "value": "Kaktus"
+      },
+      "fil": {
+        "value": "Kaktus"
+      },
+      "fr": {
+        "value": "Cactus",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cachtas"
+      },
+      "ha": {
+        "value": "Kaktus"
+      },
+      "he": {
+        "value": "קקטוס",
+        "romanization": "kaktus"
+      },
+      "hi": {
+        "value": "नागफनी",
+        "romanization": "nāgaphnī"
+      },
+      "hu": {
+        "value": "Kaktusz"
+      },
+      "hr": {
+        "value": "Kaktus"
+      },
+      "id": {
+        "value": "Kaktus"
+      },
+      "is": {
+        "value": "Kaktus"
+      },
+      "it": {
+        "value": "Cactus",
+        "article": "il"
+      },
+      "ja": {
+        "value": "サボテン",
+        "hiragana": "さぼてん",
+        "katakana": "サボテン",
+        "romanization": "saboten"
+      },
+      "ko": {
+        "value": "선인장",
+        "romanization": "seoninjang"
+      },
+      "lt": {
+        "value": "Kaktusas"
+      },
+      "lv": {
+        "value": "Kaktuss"
+      },
+      "mn": {
+        "value": "Кактус",
+        "romanization": "Kaktus"
+      },
+      "ms": {
+        "value": "Kaktus"
+      },
+      "nb": {
+        "value": "Kaktus",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Cactus",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kaktus"
+      },
+      "pt-BR": {
+        "value": "Cacto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cato",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cactus"
+      },
+      "ru": {
+        "value": "Кактус",
+        "romanization": "Kaktus"
+      },
+      "sk": {
+        "value": "Kaktus"
+      },
+      "sl": {
+        "value": "Kaktus"
+      },
+      "sq": {
+        "value": "Kaktus"
+      },
+      "sv": {
+        "value": "Kaktus",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kaktasi"
+      },
+      "th": {
+        "value": "กระบองเพชร",
+        "romanization": "krabong phet"
+      },
+      "tr": {
+        "value": "Kaktüs"
+      },
+      "uk": {
+        "value": "Кактус",
+        "romanization": "Kaktus"
+      },
+      "ur": {
+        "value": "کیکٹس",
+        "romanization": "kaikṭas"
+      },
+      "uz": {
+        "value": "Kaktus"
+      },
+      "vi": {
+        "value": "Cây xương rồng"
+      },
+      "zh": {
+        "value": "仙人掌",
+        "romanization": "xiānrénzhǎng"
+      }
+    },
+    "palm_tree": {
+      "with_image": true,
+      "ar": {
+        "value": "شجرة النخل",
+        "romanization": "shajarat an-nakhl"
+      },
+      "az": {
+        "value": "Palma ağacı"
+      },
+      "be": {
+        "value": "Пальма"
+      },
+      "bg": {
+        "value": "Палма",
+        "romanization": "Palma"
+      },
+      "bn": {
+        "value": "তালগাছ",
+        "romanization": "talgachh"
+      },
+      "ca": {
+        "value": "Palmera",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Palma"
+      },
+      "da": {
+        "value": "Palme",
+        "article": "en"
+      },
+      "de": {
+        "value": "Palme",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φοίνικας",
+        "article": "ο",
+        "romanization": "Foinikas"
+      },
+      "en": {
+        "value": "Palm tree"
+      },
+      "es": {
+        "value": "Palmera",
+        "article": "la"
+      },
+      "fa": {
+        "value": "درخت نخل",
+        "romanization": "derakht-e nakhl"
+      },
+      "fi": {
+        "value": "Palmu"
+      },
+      "fil": {
+        "value": "Palma"
+      },
+      "fr": {
+        "value": "Palmier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Crann pailme"
+      },
+      "ha": {
+        "value": "Giginya"
+      },
+      "he": {
+        "value": "דקל",
+        "romanization": "dekel"
+      },
+      "hi": {
+        "value": "ताड़ का पेड़",
+        "romanization": "tāṛ kā peṛ"
+      },
+      "hu": {
+        "value": "Pálmafa"
+      },
+      "hr": {
+        "value": "Palma"
+      },
+      "id": {
+        "value": "Pohon palem"
+      },
+      "is": {
+        "value": "Pálmatré"
+      },
+      "it": {
+        "value": "Palma",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ヤシの木",
+        "hiragana": "やしのき",
+        "katakana": "ヤシノキ",
+        "kanji": "椰子の木",
+        "romanization": "yashi no ki"
+      },
+      "ko": {
+        "value": "야자수",
+        "romanization": "yajasu"
+      },
+      "lt": {
+        "value": "Palmė"
+      },
+      "lv": {
+        "value": "Palma"
+      },
+      "mn": {
+        "value": "Далдуу мод",
+        "romanization": "Dalduu mod"
+      },
+      "ms": {
+        "value": "Pokok palma"
+      },
+      "nb": {
+        "value": "Palmetre",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Palmboom",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Palma"
+      },
+      "pt-BR": {
+        "value": "Palmeira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Palmeira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Palmier"
+      },
+      "ru": {
+        "value": "Пальма",
+        "romanization": "Palma"
+      },
+      "sk": {
+        "value": "Palma"
+      },
+      "sl": {
+        "value": "Palma"
+      },
+      "sq": {
+        "value": "Palmë"
+      },
+      "sv": {
+        "value": "Palm",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mtende"
+      },
+      "th": {
+        "value": "ต้นปาล์ม",
+        "romanization": "ton pam"
+      },
+      "tr": {
+        "value": "Palmiye ağacı"
+      },
+      "uk": {
+        "value": "Пальма",
+        "romanization": "Palma"
+      },
+      "ur": {
+        "value": "کھجور کا درخت",
+        "romanization": "khajūr kā darakht"
+      },
+      "uz": {
+        "value": "Palma daraxti"
+      },
+      "vi": {
+        "value": "Cây cọ"
+      },
+      "zh": {
+        "value": "棕榈树",
+        "romanization": "zōnglǘshù"
+      }
+    },
+    "pine": {
+      "with_image": true,
+      "ar": {
+        "value": "صنوبر",
+        "romanization": "sanubar"
+      },
+      "az": {
+        "value": "Şam ağacı"
+      },
+      "be": {
+        "value": "Сосна"
+      },
+      "bg": {
+        "value": "Бор",
+        "romanization": "Bor"
+      },
+      "bn": {
+        "value": "পাইন গাছ",
+        "romanization": "pain gachh"
+      },
+      "ca": {
+        "value": "Pi",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Borovice"
+      },
+      "da": {
+        "value": "Fyrretræ",
+        "article": "et"
+      },
+      "de": {
+        "value": "Kiefer",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πεύκο",
+        "article": "το",
+        "romanization": "Pefko"
+      },
+      "en": {
+        "value": "Pine"
+      },
+      "es": {
+        "value": "Pino",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کاج",
+        "romanization": "kaj"
+      },
+      "fi": {
+        "value": "Mänty"
+      },
+      "fil": {
+        "value": "Pino"
+      },
+      "fr": {
+        "value": "Pin",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Péine"
+      },
+      "ha": {
+        "value": "Itacen fir"
+      },
+      "he": {
+        "value": "אורן",
+        "romanization": "oren"
+      },
+      "hi": {
+        "value": "चीड़",
+        "romanization": "chīṛ"
+      },
+      "hu": {
+        "value": "Fenyő"
+      },
+      "hr": {
+        "value": "Bor"
+      },
+      "id": {
+        "value": "Pinus"
+      },
+      "is": {
+        "value": "Fura"
+      },
+      "it": {
+        "value": "Pino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "松",
+        "hiragana": "まつ",
+        "katakana": "マツ",
+        "kanji": "松",
+        "romanization": "matsu"
+      },
+      "ko": {
+        "value": "소나무",
+        "romanization": "sonamu"
+      },
+      "lt": {
+        "value": "Pušis"
+      },
+      "lv": {
+        "value": "Priede"
+      },
+      "mn": {
+        "value": "Нарс",
+        "romanization": "Nars"
+      },
+      "ms": {
+        "value": "Pain"
+      },
+      "nb": {
+        "value": "Furu",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Den",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sosna"
+      },
+      "pt-BR": {
+        "value": "Pinheiro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pinheiro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pin"
+      },
+      "ru": {
+        "value": "Сосна",
+        "romanization": "Sosna"
+      },
+      "sk": {
+        "value": "Borovica"
+      },
+      "sl": {
+        "value": "Bor"
+      },
+      "sq": {
+        "value": "Pishë"
+      },
+      "sv": {
+        "value": "Tall",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Msonobari"
+      },
+      "th": {
+        "value": "สน",
+        "romanization": "son"
+      },
+      "tr": {
+        "value": "Çam"
+      },
+      "uk": {
+        "value": "Сосна",
+        "romanization": "Sosna"
+      },
+      "ur": {
+        "value": "چیڑ کا درخت",
+        "romanization": "chīṛ kā darakht"
+      },
+      "uz": {
+        "value": "Qarag‘ay"
+      },
+      "vi": {
+        "value": "Cây thông"
+      },
+      "zh": {
+        "value": "松树",
+        "romanization": "sōngshù"
+      }
+    },
+    "bamboo": {
+      "with_image": true,
+      "ar": {
+        "value": "خيزران",
+        "romanization": "khayzuran"
+      },
+      "az": {
+        "value": "Bambuk"
+      },
+      "be": {
+        "value": "Бамбук"
+      },
+      "bg": {
+        "value": "Бамбук",
+        "romanization": "Bambuk"
+      },
+      "bn": {
+        "value": "বাঁশ",
+        "romanization": "bansh"
+      },
+      "ca": {
+        "value": "Bambú",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bambus"
+      },
+      "da": {
+        "value": "Bambus"
+      },
+      "de": {
+        "value": "Bambus",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μπαμπού",
+        "article": "το",
+        "romanization": "Bambou"
+      },
+      "en": {
+        "value": "Bamboo"
+      },
+      "es": {
+        "value": "Bambú",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بامبو",
+        "romanization": "bambu"
+      },
+      "fi": {
+        "value": "Bambu"
+      },
+      "fil": {
+        "value": "Kawayan"
+      },
+      "fr": {
+        "value": "Bambou",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bambú"
+      },
+      "ha": {
+        "value": "Bambaro"
+      },
+      "he": {
+        "value": "במבוק",
+        "romanization": "bambuk"
+      },
+      "hi": {
+        "value": "बाँस",
+        "romanization": "bāns"
+      },
+      "hu": {
+        "value": "Bambusz"
+      },
+      "hr": {
+        "value": "Bambus"
+      },
+      "id": {
+        "value": "Bambu"
+      },
+      "is": {
+        "value": "Bambus"
+      },
+      "it": {
+        "value": "Bambù",
+        "article": "il"
+      },
+      "ja": {
+        "value": "竹",
+        "hiragana": "たけ",
+        "katakana": "タケ",
+        "kanji": "竹",
+        "romanization": "take"
+      },
+      "ko": {
+        "value": "대나무",
+        "romanization": "daenamu"
+      },
+      "lt": {
+        "value": "Bambukas"
+      },
+      "lv": {
+        "value": "Bambuss"
+      },
+      "mn": {
+        "value": "Хулс",
+        "romanization": "Khuls"
+      },
+      "ms": {
+        "value": "Buluh"
+      },
+      "nb": {
+        "value": "Bambus",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bamboe",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Bambus"
+      },
+      "pt-BR": {
+        "value": "Bambu",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Bambu",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Bambus"
+      },
+      "ru": {
+        "value": "Бамбук",
+        "romanization": "Bambuk"
+      },
+      "sk": {
+        "value": "Bambus"
+      },
+      "sl": {
+        "value": "Bambus"
+      },
+      "sq": {
+        "value": "Bambu"
+      },
+      "sv": {
+        "value": "Bambu"
+      },
+      "sw": {
+        "value": "Mianzi"
+      },
+      "th": {
+        "value": "ไม้ไผ่",
+        "romanization": "mai phai"
+      },
+      "tr": {
+        "value": "Bambu"
+      },
+      "uk": {
+        "value": "Бамбук",
+        "romanization": "Bambuk"
+      },
+      "ur": {
+        "value": "بانس",
+        "romanization": "bāns"
+      },
+      "uz": {
+        "value": "Bambuk"
+      },
+      "vi": {
+        "value": "Cây tre"
+      },
+      "zh": {
+        "value": "竹子",
+        "romanization": "zhúzi"
+      }
+    },
+    "moss": {
+      "ar": {
+        "value": "طحلب",
+        "romanization": "tuhlub"
+      },
+      "az": {
+        "value": "Mamır"
+      },
+      "be": {
+        "value": "Мох"
+      },
+      "bg": {
+        "value": "Мъх",
+        "romanization": "Mah"
+      },
+      "bn": {
+        "value": "শ্যাওলা",
+        "romanization": "shaola"
+      },
+      "ca": {
+        "value": "Molsa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Mech"
+      },
+      "da": {
+        "value": "Mos"
+      },
+      "de": {
+        "value": "Moos",
+        "article": "das"
+      },
+      "el": {
+        "value": "Βρύο",
+        "article": "το",
+        "romanization": "Vryo"
+      },
+      "en": {
+        "value": "Moss"
+      },
+      "es": {
+        "value": "Musgo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "خزه",
+        "romanization": "khazeh"
+      },
+      "fi": {
+        "value": "Sammal"
+      },
+      "fil": {
+        "value": "Lumot"
+      },
+      "fr": {
+        "value": "Mousse",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Caonach"
+      },
+      "ha": {
+        "value": "Gansakuka"
+      },
+      "he": {
+        "value": "טחב",
+        "romanization": "takhav"
+      },
+      "hi": {
+        "value": "काई",
+        "romanization": "kāī"
+      },
+      "hu": {
+        "value": "Moha"
+      },
+      "hr": {
+        "value": "Mahovina"
+      },
+      "id": {
+        "value": "Lumut"
+      },
+      "is": {
+        "value": "Mosi"
+      },
+      "it": {
+        "value": "Muschio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "こけ",
+        "hiragana": "こけ",
+        "katakana": "コケ",
+        "kanji": "苔",
+        "romanization": "koke"
+      },
+      "ko": {
+        "value": "이끼",
+        "romanization": "ikki"
+      },
+      "lt": {
+        "value": "Samanos"
+      },
+      "lv": {
+        "value": "Sūna"
+      },
+      "mn": {
+        "value": "Хөвд",
+        "romanization": "Khövd"
+      },
+      "ms": {
+        "value": "Lumut"
+      },
+      "nb": {
+        "value": "Mose"
+      },
+      "nl": {
+        "value": "Mos",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Mech"
+      },
+      "pt-BR": {
+        "value": "Musgo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Musgo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Mușchi"
+      },
+      "ru": {
+        "value": "Мох",
+        "romanization": "Mokh"
+      },
+      "sk": {
+        "value": "Mach"
+      },
+      "sl": {
+        "value": "Mah"
+      },
+      "sq": {
+        "value": "Myshk"
+      },
+      "sv": {
+        "value": "Mossa"
+      },
+      "sw": {
+        "value": "Kuvu"
+      },
+      "th": {
+        "value": "ตะไคร่",
+        "romanization": "takhrai"
+      },
+      "tr": {
+        "value": "Yosun"
+      },
+      "uk": {
+        "value": "Мох",
+        "romanization": "Mokh"
+      },
+      "ur": {
+        "value": "کائی",
+        "romanization": "kāī"
+      },
+      "uz": {
+        "value": "Mox"
+      },
+      "vi": {
+        "value": "Rêu"
+      },
+      "zh": {
+        "value": "苔藓",
+        "romanization": "táixiǎn"
+      },
+      "not_applicable_to": [
+        "sw"
+      ]
+    },
+    "herbs": {
+      "ar": {
+        "value": "أعشاب",
+        "romanization": "a'shab"
+      },
+      "az": {
+        "value": "Otlar"
+      },
+      "be": {
+        "value": "Травы"
+      },
+      "bg": {
+        "value": "Билки",
+        "romanization": "Bilki"
+      },
+      "bn": {
+        "value": "ঔষধি",
+        "romanization": "oushodhi"
+      },
+      "ca": {
+        "value": "Herbes",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Bylinky"
+      },
+      "da": {
+        "value": "Urter"
+      },
+      "de": {
+        "value": "Kräuter",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βότανα",
+        "article": "τα",
+        "romanization": "Votana"
+      },
+      "en": {
+        "value": "Herbs"
+      },
+      "es": {
+        "value": "Hierbas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "گیاهان دارویی",
+        "romanization": "giyahan-e daruyi"
+      },
+      "fi": {
+        "value": "Yrtit"
+      },
+      "fil": {
+        "value": "Halamang gamot"
+      },
+      "fr": {
+        "value": "Herbes",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Luibheanna"
+      },
+      "ha": {
+        "value": "Ganyayyaki"
+      },
+      "he": {
+        "value": "עשבי תיבול",
+        "romanization": "isvei tibul"
+      },
+      "hi": {
+        "value": "जड़ी बूटी",
+        "romanization": "jaṛī būṭī"
+      },
+      "hu": {
+        "value": "Fűszernövények"
+      },
+      "hr": {
+        "value": "Bilje"
+      },
+      "id": {
+        "value": "Tanaman herbal"
+      },
+      "is": {
+        "value": "Jurtir"
+      },
+      "it": {
+        "value": "Erbe",
+        "article": "le"
+      },
+      "ja": {
+        "value": "ハーブ",
+        "hiragana": "はーぶ",
+        "katakana": "ハーブ",
+        "romanization": "hābu"
+      },
+      "ko": {
+        "value": "약초",
+        "romanization": "yakcho"
+      },
+      "lt": {
+        "value": "Žolelės"
+      },
+      "lv": {
+        "value": "Garšaugi"
+      },
+      "mn": {
+        "value": "Амтлагч ургамал",
+        "romanization": "Amtlagch urgamal"
+      },
+      "ms": {
+        "value": "Herba"
+      },
+      "nb": {
+        "value": "Urter"
+      },
+      "nl": {
+        "value": "Kruiden",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zioła"
+      },
+      "pt-BR": {
+        "value": "Ervas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Ervas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Plante aromatice"
+      },
+      "ru": {
+        "value": "Травы",
+        "romanization": "Travy"
+      },
+      "sk": {
+        "value": "Byliny"
+      },
+      "sl": {
+        "value": "Zelišča"
+      },
+      "sq": {
+        "value": "Bimë aromatike"
+      },
+      "sv": {
+        "value": "Örter"
+      },
+      "sw": {
+        "value": "Viungo"
+      },
+      "th": {
+        "value": "สมุนไพร",
+        "romanization": "samunphrai"
+      },
+      "tr": {
+        "value": "Otlar"
+      },
+      "uk": {
+        "value": "Трави",
+        "romanization": "Travy"
+      },
+      "ur": {
+        "value": "جڑی بوٹیاں",
+        "romanization": "jaṛī būṭiyān"
+      },
+      "uz": {
+        "value": "Ko‘katlar"
+      },
+      "vi": {
+        "value": "Thảo mộc"
+      },
+      "zh": {
+        "value": "草药",
+        "romanization": "cǎoyào"
+      }
+    },
+    "seaweed": {
+      "with_image": true,
+      "ar": {
+        "value": "أعشاب بحرية",
+        "romanization": "a'shab bahriyya"
+      },
+      "az": {
+        "value": "Dəniz yosunu"
+      },
+      "be": {
+        "value": "Вадараслі"
+      },
+      "bg": {
+        "value": "Водорасли",
+        "romanization": "Vodorasli"
+      },
+      "bn": {
+        "value": "সমুদ্রশৈবাল",
+        "romanization": "somudroshoibal"
+      },
+      "ca": {
+        "value": "Algues",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Mořská řasa"
+      },
+      "da": {
+        "value": "Tang"
+      },
+      "de": {
+        "value": "Alge",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φύκι",
+        "article": "το",
+        "romanization": "Fyki"
+      },
+      "en": {
+        "value": "Seaweed"
+      },
+      "es": {
+        "value": "Alga",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جلبک",
+        "romanization": "jolbak"
+      },
+      "fi": {
+        "value": "Merilevä"
+      },
+      "fil": {
+        "value": "Damong-dagat"
+      },
+      "fr": {
+        "value": "Algue",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Feamainn"
+      },
+      "ha": {
+        "value": "Ganyen ruwa"
+      },
+      "he": {
+        "value": "אצות",
+        "romanization": "atsot"
+      },
+      "hi": {
+        "value": "समुद्री शैवाल",
+        "romanization": "samudrī shaivāl"
+      },
+      "hu": {
+        "value": "Tengeri alga"
+      },
+      "hr": {
+        "value": "Morske alge"
+      },
+      "id": {
+        "value": "Rumput laut"
+      },
+      "is": {
+        "value": "Þang"
+      },
+      "it": {
+        "value": "Alga",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "海藻",
+        "hiragana": "かいそう",
+        "katakana": "カイソウ",
+        "kanji": "海藻",
+        "romanization": "kaisō"
+      },
+      "ko": {
+        "value": "해조류",
+        "romanization": "haejoryu"
+      },
+      "lt": {
+        "value": "Jūros dumbliai"
+      },
+      "lv": {
+        "value": "Aļģes"
+      },
+      "mn": {
+        "value": "Далайн замаг",
+        "romanization": "Dalayn zamag"
+      },
+      "ms": {
+        "value": "Rumpai laut"
+      },
+      "nb": {
+        "value": "Tang"
+      },
+      "nl": {
+        "value": "Zeewier",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Wodorosty"
+      },
+      "pt-BR": {
+        "value": "Alga",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Alga",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Alge"
+      },
+      "ru": {
+        "value": "Водоросли",
+        "romanization": "Vodorosli"
+      },
+      "sk": {
+        "value": "Morská riasa"
+      },
+      "sl": {
+        "value": "Morske alge"
+      },
+      "sq": {
+        "value": "Algë deti"
+      },
+      "sv": {
+        "value": "Tång"
+      },
+      "sw": {
+        "value": "Mwani"
+      },
+      "th": {
+        "value": "สาหร่ายทะเล",
+        "romanization": "sarai thale"
+      },
+      "tr": {
+        "value": "Deniz yosunu"
+      },
+      "uk": {
+        "value": "Водорість",
+        "romanization": "Vodorist"
+      },
+      "ur": {
+        "value": "سمندری گھاس",
+        "romanization": "samundarī ghās"
+      },
+      "uz": {
+        "value": "Dengiz o‘tlari"
+      },
+      "vi": {
+        "value": "Rong biển"
+      },
+      "zh": {
+        "value": "海藻",
+        "romanization": "hǎizǎo"
+      }
+    },
+    "succulent": {
+      "ar": {
+        "value": "نبات عصاري",
+        "romanization": "nabat usari"
+      },
+      "az": {
+        "value": "Sukkulent"
+      },
+      "be": {
+        "value": "Суккулент"
+      },
+      "bg": {
+        "value": "Сукулент",
+        "romanization": "Sukulent"
+      },
+      "bn": {
+        "value": "সাকুলেন্ট",
+        "romanization": "sakulenṭ"
+      },
+      "ca": {
+        "value": "Suculenta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Sukulent"
+      },
+      "da": {
+        "value": "Sukkulent",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sukkulente",
+        "article": "die"
+      },
+      "el": {
+        "value": "Παχύφυτο",
+        "article": "το",
+        "romanization": "Pachyfyto"
+      },
+      "en": {
+        "value": "Succulent"
+      },
+      "es": {
+        "value": "Suculenta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ساکولنت",
+        "romanization": "sakulent"
+      },
+      "fi": {
+        "value": "Mehikasvi"
+      },
+      "fil": {
+        "value": "Succulent"
+      },
+      "fr": {
+        "value": "Succulente",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Súmharán"
+      },
+      "ha": {
+        "value": "Tsiro mai ruwa"
+      },
+      "he": {
+        "value": "סוקולנט",
+        "romanization": "sukulent"
+      },
+      "hi": {
+        "value": "रसीला पौधा",
+        "romanization": "rasīlā paudhā"
+      },
+      "hu": {
+        "value": "Pozsgás növény"
+      },
+      "hr": {
+        "value": "Sukulent"
+      },
+      "id": {
+        "value": "Sukulen"
+      },
+      "is": {
+        "value": "Þykkblöðungur"
+      },
+      "it": {
+        "value": "Pianta grassa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "多肉植物",
+        "hiragana": "たにくしょくぶつ",
+        "katakana": "タニクショクブツ",
+        "kanji": "多肉植物",
+        "romanization": "tanikushokubutsu"
+      },
+      "ko": {
+        "value": "다육식물",
+        "romanization": "dayuksingmul"
+      },
+      "lt": {
+        "value": "Sukulentas"
+      },
+      "lv": {
+        "value": "Sukulents"
+      },
+      "mn": {
+        "value": "Шүүслэг ургамал",
+        "romanization": "Shüüsleg urgamal"
+      },
+      "ms": {
+        "value": "Sukulen"
+      },
+      "nb": {
+        "value": "Sukkulent",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vetplant",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sukulent"
+      },
+      "pt-BR": {
+        "value": "Suculenta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Suculenta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Suculentă"
+      },
+      "ru": {
+        "value": "Суккулент",
+        "romanization": "Sukkulent"
+      },
+      "sk": {
+        "value": "Sukulent"
+      },
+      "sl": {
+        "value": "Sukulenta"
+      },
+      "sq": {
+        "value": "Sukulent"
+      },
+      "sv": {
+        "value": "Suckulent",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mimea inayohifadhi maji"
+      },
+      "th": {
+        "value": "พืชฉ่ำน้ำ",
+        "romanization": "phuet cham nam"
+      },
+      "tr": {
+        "value": "Sukulent"
+      },
+      "uk": {
+        "value": "Сукулент",
+        "romanization": "Sukulent"
+      },
+      "ur": {
+        "value": "گودے دار پودا",
+        "romanization": "gūde dār paudā"
+      },
+      "uz": {
+        "value": "Sukkulent"
+      },
+      "vi": {
+        "value": "Cây mọng nước"
+      },
+      "zh": {
+        "value": "多肉植物",
+        "romanization": "duōròu zhíwù"
+      }
+    },
+    "coconut_tree": {
+      "ar": {
+        "value": "شجرة جوز الهند",
+        "romanization": "shajarat jawz al-hind"
+      },
+      "az": {
+        "value": "Kokos palması"
+      },
+      "be": {
+        "value": "Какосавае дрэва"
+      },
+      "bg": {
+        "value": "Кокосова палма",
+        "romanization": "Kokosova palma"
+      },
+      "bn": {
+        "value": "নারকেল গাছ",
+        "romanization": "narkel gachh"
+      },
+      "ca": {
+        "value": "Cocoter",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kokosovník"
+      },
+      "da": {
+        "value": "Kokospalme",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kokospalme",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κοκοφοίνικας",
+        "article": "ο",
+        "romanization": "Kokofoinikas"
+      },
+      "en": {
+        "value": "Coconut tree"
+      },
+      "es": {
+        "value": "Cocotero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "درخت نارگیل",
+        "romanization": "derakht-e nargil"
+      },
+      "fi": {
+        "value": "Kookospalmu"
+      },
+      "fil": {
+        "value": "Puno ng niyog"
+      },
+      "fr": {
+        "value": "Cocotier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Crann cnó cócó"
+      },
+      "ha": {
+        "value": "Bishiyar kwakwa"
+      },
+      "he": {
+        "value": "עץ קוקוס",
+        "romanization": "ets kokos"
+      },
+      "hi": {
+        "value": "नारियल का पेड़",
+        "romanization": "nāriyal kā peṛ"
+      },
+      "hu": {
+        "value": "Kókuszpálma"
+      },
+      "hr": {
+        "value": "Kokosova palma"
+      },
+      "id": {
+        "value": "Pohon kelapa"
+      },
+      "is": {
+        "value": "Kókoshnetutré"
+      },
+      "it": {
+        "value": "Palma da cocco",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ココヤシの木",
+        "hiragana": "ここやしのき",
+        "katakana": "ココヤシノキ",
+        "kanji": "ココヤシの木",
+        "romanization": "kokoyashi no ki"
+      },
+      "ko": {
+        "value": "코코넛 나무",
+        "romanization": "kokoneot namu"
+      },
+      "lt": {
+        "value": "Kokoso palmė"
+      },
+      "lv": {
+        "value": "Kokospalma"
+      },
+      "mn": {
+        "value": "Наргил мод",
+        "romanization": "Nargil mod"
+      },
+      "ms": {
+        "value": "Pokok kelapa"
+      },
+      "nb": {
+        "value": "Kokospalme",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kokospalm",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Palma kokosowa"
+      },
+      "pt-BR": {
+        "value": "Coqueiro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Coqueiro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cocotier"
+      },
+      "ru": {
+        "value": "Кокосовая пальма",
+        "romanization": "Kokosovaya palma"
+      },
+      "sk": {
+        "value": "Kokosová palma"
+      },
+      "sl": {
+        "value": "Kokosova palma"
+      },
+      "sq": {
+        "value": "Palmë kokosi"
+      },
+      "sv": {
+        "value": "Kokospalm",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mnazi"
+      },
+      "th": {
+        "value": "ต้นมะพร้าว",
+        "romanization": "ton maphrao"
+      },
+      "tr": {
+        "value": "Hindistancevizi ağacı"
+      },
+      "uk": {
+        "value": "Кокосове дерево",
+        "romanization": "Kokosove derevo"
+      },
+      "ur": {
+        "value": "ناریل کا درخت",
+        "romanization": "nāriyal kā darakht"
+      },
+      "uz": {
+        "value": "Kokos daraxti"
+      },
+      "vi": {
+        "value": "Cây dừa"
+      },
+      "zh": {
+        "value": "椰子树",
+        "romanization": "yēzishù"
+      }
+    },
+    "eucalyptus": {
+      "ar": {
+        "value": "أوكالبتوس",
+        "romanization": "ukalibtus"
+      },
+      "az": {
+        "value": "Evkalipt"
+      },
+      "be": {
+        "value": "Эўкаліпт"
+      },
+      "bg": {
+        "value": "Евкалипт",
+        "romanization": "Evkalipt"
+      },
+      "bn": {
+        "value": "ইউক্যালিপটাস",
+        "romanization": "iukalipṭas"
+      },
+      "ca": {
+        "value": "Eucaliptus",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Eukalyptus"
+      },
+      "da": {
+        "value": "Eukalyptus",
+        "article": "en"
+      },
+      "de": {
+        "value": "Eukalyptus",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ευκάλυπτος",
+        "article": "ο",
+        "romanization": "Efkalyptos"
+      },
+      "en": {
+        "value": "Eucalyptus"
+      },
+      "es": {
+        "value": "Eucalipto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اوکالیپتوس",
+        "romanization": "ukaliptus"
+      },
+      "fi": {
+        "value": "Eukalyptus"
+      },
+      "fil": {
+        "value": "Eukalipto"
+      },
+      "fr": {
+        "value": "Eucalyptus",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Eocalaip"
+      },
+      "ha": {
+        "value": "Turare"
+      },
+      "he": {
+        "value": "אקליפטוס",
+        "romanization": "ekaliptus"
+      },
+      "hi": {
+        "value": "नीलगिरी",
+        "romanization": "nīlgirī"
+      },
+      "hu": {
+        "value": "Eukaliptusz"
+      },
+      "hr": {
+        "value": "Eukaliptus"
+      },
+      "id": {
+        "value": "Eukaliptus"
+      },
+      "is": {
+        "value": "Tröllatré"
+      },
+      "it": {
+        "value": "Eucalipto",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ユーカリ",
+        "hiragana": "ゆーかり",
+        "katakana": "ユーカリ",
+        "romanization": "yūkari"
+      },
+      "ko": {
+        "value": "유칼립투스",
+        "romanization": "yukalliptuseu"
+      },
+      "lt": {
+        "value": "Eukaliptas"
+      },
+      "lv": {
+        "value": "Eikalipts"
+      },
+      "mn": {
+        "value": "Эвкалипт",
+        "romanization": "Evkalipt"
+      },
+      "ms": {
+        "value": "Kayu putih"
+      },
+      "nb": {
+        "value": "Eukalyptus",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Eucalyptus",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Eukaliptus"
+      },
+      "pt-BR": {
+        "value": "Eucalipto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Eucalipto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Eucalipt"
+      },
+      "ru": {
+        "value": "Эвкалипт",
+        "romanization": "Evkalipt"
+      },
+      "sk": {
+        "value": "Eukalyptus"
+      },
+      "sl": {
+        "value": "Evkaliptus"
+      },
+      "sq": {
+        "value": "Eukalipt"
+      },
+      "sv": {
+        "value": "Eukalyptus",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mkaratusi"
+      },
+      "th": {
+        "value": "ยูคาลิปตัส",
+        "romanization": "yukhaliptat"
+      },
+      "tr": {
+        "value": "Okaliptüs"
+      },
+      "uk": {
+        "value": "Евкаліпт",
+        "romanization": "Evkalipt"
+      },
+      "ur": {
+        "value": "یوکلپٹس",
+        "romanization": "yūkalipṭas"
+      },
+      "uz": {
+        "value": "Evkalipt"
+      },
+      "vi": {
+        "value": "Cây bạch đàn"
+      },
+      "zh": {
+        "value": "桉树",
+        "romanization": "ānshù"
+      }
+    }
+  }
+}

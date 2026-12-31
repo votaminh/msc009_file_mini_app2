@@ -1,0 +1,2007 @@
+{
+  "default": {
+    "cash": {
+      "with_image": true,
+      "ar": {
+        "value": "نقد",
+        "romanization": "naqd"
+      },
+      "az": {
+        "value": "Nağd pul"
+      },
+      "be": {
+        "value": "Наяўныя грошы"
+      },
+      "bg": {
+        "value": "В брой",
+        "romanization": "V broy"
+      },
+      "bn": {
+        "value": "নগদ",
+        "romanization": "nogod"
+      },
+      "ca": {
+        "value": "Efectiu",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Hotovost"
+      },
+      "da": {
+        "value": "Kontanter"
+      },
+      "de": {
+        "value": "Bargeld",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μετρητά",
+        "article": "τα",
+        "romanization": "Metrita"
+      },
+      "en": {
+        "value": "Cash"
+      },
+      "es": {
+        "value": "Efectivo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پول نقد",
+        "romanization": "pul-e naghd"
+      },
+      "fi": {
+        "value": "Käteinen"
+      },
+      "fil": {
+        "value": "Cash"
+      },
+      "fr": {
+        "value": "Espèces",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Airgead tirim"
+      },
+      "ha": {
+        "value": "Kudi"
+      },
+      "he": {
+        "value": "מזומן",
+        "romanization": "mezuman"
+      },
+      "hi": {
+        "value": "नकद",
+        "romanization": "nakad"
+      },
+      "hu": {
+        "value": "Készpénz"
+      },
+      "hr": {
+        "value": "Gotovina"
+      },
+      "id": {
+        "value": "Uang tunai"
+      },
+      "is": {
+        "value": "Reiðufé"
+      },
+      "it": {
+        "value": "Contanti",
+        "article": "i"
+      },
+      "ja": {
+        "value": "現金",
+        "hiragana": "げんきん",
+        "katakana": "ゲンキン",
+        "kanji": "現金",
+        "romanization": "genkin"
+      },
+      "ko": {
+        "value": "현금",
+        "romanization": "hyeongeum"
+      },
+      "lt": {
+        "value": "Grynieji pinigai"
+      },
+      "lv": {
+        "value": "Skaidra nauda"
+      },
+      "mn": {
+        "value": "Бэлэн мөнгө",
+        "romanization": "Belen möngö"
+      },
+      "ms": {
+        "value": "Tunai"
+      },
+      "nb": {
+        "value": "Penger"
+      },
+      "nl": {
+        "value": "Contant geld",
+        "article": "het",
+        "word_with_article": "contante geld"
+      },
+      "pl": {
+        "value": "Gotówka"
+      },
+      "pt-BR": {
+        "value": "Dinheiro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Dinheiro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Numerar"
+      },
+      "ru": {
+        "value": "Наличные",
+        "romanization": "Nalichnyye"
+      },
+      "sk": {
+        "value": "Hotovosť"
+      },
+      "sl": {
+        "value": "Gotovina"
+      },
+      "sq": {
+        "value": "Para në dorë"
+      },
+      "sv": {
+        "value": "Kontanter"
+      },
+      "sw": {
+        "value": "Pesa taslimu"
+      },
+      "th": {
+        "value": "เงินสด",
+        "romanization": "ngoen sot"
+      },
+      "tr": {
+        "value": "Nakit"
+      },
+      "uk": {
+        "value": "Готівка",
+        "romanization": "Hotivka"
+      },
+      "ur": {
+        "value": "نقد",
+        "romanization": "naqd"
+      },
+      "uz": {
+        "value": "Naqd pul"
+      },
+      "vi": {
+        "value": "Tiền mặt"
+      },
+      "zh": {
+        "value": "现金",
+        "romanization": "xiànjīn"
+      }
+    },
+    "credit_card": {
+      "ar": {
+        "value": "بطاقة ائتمان",
+        "romanization": "bitaqat i'timan"
+      },
+      "az": {
+        "value": "Kredit kartı"
+      },
+      "be": {
+        "value": "Крэдытная картка"
+      },
+      "bg": {
+        "value": "Кредитна карта",
+        "romanization": "Kreditna karta"
+      },
+      "bn": {
+        "value": "ক্রেডিট কার্ড",
+        "romanization": "kreḍiṭ karḍ"
+      },
+      "ca": {
+        "value": "Targeta de crèdit",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kreditní karta"
+      },
+      "da": {
+        "value": "Kreditkort",
+        "article": "et"
+      },
+      "de": {
+        "value": "Kreditkarte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πιστωτική κάρτα",
+        "article": "η",
+        "romanization": "Pistotiki karta"
+      },
+      "en": {
+        "value": "Credit card"
+      },
+      "es": {
+        "value": "Tarjeta de crédito",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کارت اعتباری",
+        "romanization": "kart-e e'tebari"
+      },
+      "fi": {
+        "value": "Luottokortti"
+      },
+      "fil": {
+        "value": "Credit card"
+      },
+      "fr": {
+        "value": "Carte de crédit",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cárta creidmheasa"
+      },
+      "ha": {
+        "value": "Katin bashi"
+      },
+      "he": {
+        "value": "כרטיס אשראי",
+        "romanization": "kartis ashrai"
+      },
+      "hi": {
+        "value": "क्रेडिट कार्ड",
+        "romanization": "kreḍiṭ kārḍ"
+      },
+      "hu": {
+        "value": "Hitelkártya"
+      },
+      "hr": {
+        "value": "Kreditna kartica"
+      },
+      "id": {
+        "value": "Kartu kredit"
+      },
+      "is": {
+        "value": "Kreditkort"
+      },
+      "it": {
+        "value": "Carta di credito",
+        "article": "la"
+      },
+      "ja": {
+        "value": "クレジットカード",
+        "hiragana": "くれじっとかーど",
+        "katakana": "クレジットカード",
+        "romanization": "kurejittokādo"
+      },
+      "ko": {
+        "value": "신용 카드",
+        "romanization": "sinyong kadeu"
+      },
+      "lt": {
+        "value": "Kreditinė kortelė"
+      },
+      "lv": {
+        "value": "Kredītkarte"
+      },
+      "mn": {
+        "value": "Зээлийн карт",
+        "romanization": "Zeeliyn kart"
+      },
+      "ms": {
+        "value": "Kad kredit"
+      },
+      "nb": {
+        "value": "Kredittkort",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Creditcard",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Karta kredytowa"
+      },
+      "pt-BR": {
+        "value": "Cartão de crédito",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cartão de crédito",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Card de credit"
+      },
+      "ru": {
+        "value": "Кредитная карта",
+        "romanization": "Kreditnaya karta"
+      },
+      "sk": {
+        "value": "Kreditná karta"
+      },
+      "sl": {
+        "value": "Kreditna kartica"
+      },
+      "sq": {
+        "value": "Kartë krediti"
+      },
+      "sv": {
+        "value": "Kreditkort",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kadi ya mkopo"
+      },
+      "th": {
+        "value": "บัตรเครดิต",
+        "romanization": "bat khredit"
+      },
+      "tr": {
+        "value": "Kredi kartı"
+      },
+      "uk": {
+        "value": "Кредитна картка",
+        "romanization": "Kredytna kartka"
+      },
+      "ur": {
+        "value": "کریڈٹ کارڈ",
+        "romanization": "kreḍiṭ kārḍ"
+      },
+      "uz": {
+        "value": "Kredit karta"
+      },
+      "vi": {
+        "value": "Thẻ tín dụng"
+      },
+      "zh": {
+        "value": "信用卡",
+        "romanization": "xìnyòngkǎ"
+      }
+    },
+    "debit_card": {
+      "ar": {
+        "value": "بطاقة خصم",
+        "romanization": "bitaqat khasm"
+      },
+      "az": {
+        "value": "Debet kartı"
+      },
+      "be": {
+        "value": "Дэбетавая картка"
+      },
+      "bg": {
+        "value": "Дебитна карта",
+        "romanization": "Debitna karta"
+      },
+      "bn": {
+        "value": "ডেবিট কার্ড",
+        "romanization": "ḍebiṭ karḍ"
+      },
+      "ca": {
+        "value": "Targeta de dèbit",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Debetní karta"
+      },
+      "da": {
+        "value": "Debetkort",
+        "article": "et"
+      },
+      "de": {
+        "value": "Debitkarte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Χρεωστική κάρτα",
+        "article": "η",
+        "romanization": "Chreostiki karta"
+      },
+      "en": {
+        "value": "Debit card"
+      },
+      "es": {
+        "value": "Tarjeta de débito",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کارت بدهی",
+        "romanization": "kart-e bedehi"
+      },
+      "fi": {
+        "value": "Pankkikortti"
+      },
+      "fil": {
+        "value": "Debit card"
+      },
+      "fr": {
+        "value": "Carte bancaire",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cárta dochair"
+      },
+      "ha": {
+        "value": "Katin cire kuɗi"
+      },
+      "he": {
+        "value": "כרטיס דביט",
+        "romanization": "kartis debit"
+      },
+      "hi": {
+        "value": "डेबिट कार्ड",
+        "romanization": "ḍebiṭ kārḍ"
+      },
+      "hu": {
+        "value": "Bankkártya"
+      },
+      "hr": {
+        "value": "Debitna kartica"
+      },
+      "id": {
+        "value": "Kartu debit"
+      },
+      "is": {
+        "value": "Debetkort"
+      },
+      "it": {
+        "value": "Carta di debito",
+        "article": "la"
+      },
+      "ja": {
+        "value": "デビットカード",
+        "hiragana": "でびっとかーど",
+        "katakana": "デビットカード",
+        "romanization": "debittokādo"
+      },
+      "ko": {
+        "value": "체크 카드",
+        "romanization": "chekeu kadeu"
+      },
+      "lt": {
+        "value": "Debetinė kortelė"
+      },
+      "lv": {
+        "value": "Debetkarte"
+      },
+      "mn": {
+        "value": "Дебит карт",
+        "romanization": "Debit kart"
+      },
+      "ms": {
+        "value": "Kad debit"
+      },
+      "nb": {
+        "value": "Debetkort",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Betaalpas",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Karta debetowa"
+      },
+      "pt-BR": {
+        "value": "Cartão de débito",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cartão de débito",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Card de debit"
+      },
+      "ru": {
+        "value": "Дебетовая карта",
+        "romanization": "Debetovaya karta"
+      },
+      "sk": {
+        "value": "Debetná karta"
+      },
+      "sl": {
+        "value": "Debetna kartica"
+      },
+      "sq": {
+        "value": "Kartë debiti"
+      },
+      "sv": {
+        "value": "Bankkort",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kadi ya benki"
+      },
+      "th": {
+        "value": "บัตรเดบิต",
+        "romanization": "bat debit"
+      },
+      "tr": {
+        "value": "Banka kartı"
+      },
+      "uk": {
+        "value": "Дебетова картка",
+        "romanization": "Debetova kartka"
+      },
+      "ur": {
+        "value": "ڈیبٹ کارڈ",
+        "romanization": "ḍebiṭ kārḍ"
+      },
+      "uz": {
+        "value": "Debet karta"
+      },
+      "vi": {
+        "value": "Thẻ ghi nợ"
+      },
+      "zh": {
+        "value": "借记卡",
+        "romanization": "jièjìkǎ"
+      }
+    },
+    "receipt": {
+      "with_image": true,
+      "ar": {
+        "value": "إيصال",
+        "romanization": "isal"
+      },
+      "az": {
+        "value": "Qəbz"
+      },
+      "be": {
+        "value": "Чэк"
+      },
+      "bg": {
+        "value": "Касова бележка",
+        "romanization": "Kasova belezhka"
+      },
+      "bn": {
+        "value": "রসিদ",
+        "romanization": "rosid"
+      },
+      "ca": {
+        "value": "Rebut",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Účtenka"
+      },
+      "da": {
+        "value": "Kvittering",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kassenbon",
+        "article": "der"
+      },
+      "el": {
+        "value": "Απόδειξη",
+        "article": "η",
+        "romanization": "Apodeixi"
+      },
+      "en": {
+        "value": "Receipt"
+      },
+      "es": {
+        "value": "Tique de compra",
+        "article": "el"
+      },
+      "fa": {
+        "value": "رسید",
+        "romanization": "rasid"
+      },
+      "fi": {
+        "value": "Kuitti"
+      },
+      "fil": {
+        "value": "Resibo"
+      },
+      "fr": {
+        "value": "Ticket de caisse",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Admháil"
+      },
+      "ha": {
+        "value": "Rasit"
+      },
+      "he": {
+        "value": "קבלה",
+        "romanization": "kabala"
+      },
+      "hi": {
+        "value": "रसीद",
+        "romanization": "rasīd"
+      },
+      "hu": {
+        "value": "Nyugta"
+      },
+      "hr": {
+        "value": "Račun"
+      },
+      "id": {
+        "value": "Struk"
+      },
+      "is": {
+        "value": "Kvittun"
+      },
+      "it": {
+        "value": "Scontrino",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "レシート",
+        "hiragana": "れしーと",
+        "katakana": "レシート",
+        "romanization": "reshīto"
+      },
+      "ko": {
+        "value": "영수증",
+        "romanization": "yeongsujeung"
+      },
+      "lt": {
+        "value": "Kvitas"
+      },
+      "lv": {
+        "value": "Čeks"
+      },
+      "mn": {
+        "value": "Төлбөрийн баримт",
+        "romanization": "Tölböriyn barimt"
+      },
+      "ms": {
+        "value": "Resit"
+      },
+      "nb": {
+        "value": "Kvittering",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kassabon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Paragon"
+      },
+      "pt-BR": {
+        "value": "Recibo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Talão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Bon fiscal"
+      },
+      "ru": {
+        "value": "Чек",
+        "romanization": "Chek"
+      },
+      "sk": {
+        "value": "Účtenka"
+      },
+      "sl": {
+        "value": "Račun"
+      },
+      "sq": {
+        "value": "Kupon tatimor"
+      },
+      "sv": {
+        "value": "Kvitto",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Risiti"
+      },
+      "th": {
+        "value": "ใบเสร็จรับเงิน",
+        "romanization": "bai set rap ngoen"
+      },
+      "tr": {
+        "value": "Fiş"
+      },
+      "uk": {
+        "value": "Чек",
+        "romanization": "Chek"
+      },
+      "ur": {
+        "value": "رسید",
+        "romanization": "rasīd"
+      },
+      "uz": {
+        "value": "Chek"
+      },
+      "vi": {
+        "value": "Biên lai"
+      },
+      "zh": {
+        "value": "收据",
+        "romanization": "shōujù"
+      }
+    },
+    "paper_bag": {
+      "with_image": true,
+      "ar": {
+        "value": "كيس ورقي",
+        "romanization": "kis waraqi"
+      },
+      "az": {
+        "value": "Kağız torba"
+      },
+      "be": {
+        "value": "Папяровы пакет"
+      },
+      "bg": {
+        "value": "Хартиена торба",
+        "romanization": "Hartiena torba"
+      },
+      "bn": {
+        "value": "কাগজের ব্যাগ",
+        "romanization": "kagojer bag"
+      },
+      "ca": {
+        "value": "Bossa de paper",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Papírový sáček"
+      },
+      "da": {
+        "value": "Papirspose",
+        "article": "en"
+      },
+      "de": {
+        "value": "Papiertüte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Χάρτινη σακούλα",
+        "article": "η",
+        "romanization": "Chartini sakoula"
+      },
+      "en": {
+        "value": "Paper bag"
+      },
+      "es": {
+        "value": "Bolsa de papel",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کیسه کاغذی",
+        "romanization": "kiseye kaghazi"
+      },
+      "fi": {
+        "value": "Paperipussi"
+      },
+      "fil": {
+        "value": "Supot na papel"
+      },
+      "fr": {
+        "value": "Sac en papier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Mála páipéir"
+      },
+      "ha": {
+        "value": "Jakar takarda"
+      },
+      "he": {
+        "value": "שקית נייר",
+        "romanization": "sakit niyar"
+      },
+      "hi": {
+        "value": "पेपर बैग",
+        "romanization": "pepar baig"
+      },
+      "hu": {
+        "value": "Papírzacskó"
+      },
+      "hr": {
+        "value": "Papirnata vrećica"
+      },
+      "id": {
+        "value": "Kantong kertas"
+      },
+      "is": {
+        "value": "Pappírspoki"
+      },
+      "it": {
+        "value": "Sacchetto di carta",
+        "article": "il"
+      },
+      "ja": {
+        "value": "紙袋",
+        "hiragana": "かみぶくろ",
+        "katakana": "カミブクロ",
+        "kanji": "紙袋",
+        "romanization": "kamibukuro"
+      },
+      "ko": {
+        "value": "종이 봉투",
+        "romanization": "jongi bongtu"
+      },
+      "lt": {
+        "value": "Popierinis maišelis"
+      },
+      "lv": {
+        "value": "Papīra maisiņš"
+      },
+      "mn": {
+        "value": "Цаасан уут",
+        "romanization": "Tsaasan uut"
+      },
+      "ms": {
+        "value": "Beg kertas"
+      },
+      "nb": {
+        "value": "Papirpose",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Papieren zak",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Papierowa torba"
+      },
+      "pt-BR": {
+        "value": "Sacola de papel",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Saco de papel",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pungă de hârtie"
+      },
+      "ru": {
+        "value": "Бумажный пакет",
+        "romanization": "Bumazhnyy paket"
+      },
+      "sk": {
+        "value": "Papierová taška"
+      },
+      "sl": {
+        "value": "Papirnata vrečka"
+      },
+      "sq": {
+        "value": "Qese letre"
+      },
+      "sv": {
+        "value": "Papperskasse",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mfuko wa karatasi"
+      },
+      "th": {
+        "value": "ถุงกระดาษ",
+        "romanization": "thung kradat"
+      },
+      "tr": {
+        "value": "Kâğıt poşet"
+      },
+      "uk": {
+        "value": "Паперовий пакет",
+        "romanization": "Paperovyy paket"
+      },
+      "ur": {
+        "value": "کاغذی تھیلا",
+        "romanization": "kāghazī thailā"
+      },
+      "uz": {
+        "value": "Qog‘oz sumka"
+      },
+      "vi": {
+        "value": "Túi giấy"
+      },
+      "zh": {
+        "value": "纸袋",
+        "romanization": "zhǐdài"
+      }
+    },
+    "plastic_bag": {
+      "with_image": true,
+      "ar": {
+        "value": "كيس بلاستيكي",
+        "romanization": "kis bilastiki"
+      },
+      "az": {
+        "value": "Plastik torba"
+      },
+      "be": {
+        "value": "Пластыкавы пакет"
+      },
+      "bg": {
+        "value": "Пластмасова торба",
+        "romanization": "Plastmasova torba"
+      },
+      "bn": {
+        "value": "প্লাস্টিকের ব্যাগ",
+        "romanization": "plasṭiker bag"
+      },
+      "ca": {
+        "value": "Bossa de plàstic",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Plastový sáček"
+      },
+      "da": {
+        "value": "Plastikpose",
+        "article": "en"
+      },
+      "de": {
+        "value": "Plastiktüte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πλαστική σακούλα",
+        "article": "η",
+        "romanization": "Plastiki sakoula"
+      },
+      "en": {
+        "value": "Plastic bag"
+      },
+      "es": {
+        "value": "Bolsa de plástico",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کیسه پلاستیکی",
+        "romanization": "kiseye pelastiki"
+      },
+      "fi": {
+        "value": "Muovipussi"
+      },
+      "fil": {
+        "value": "Supot na plastik"
+      },
+      "fr": {
+        "value": "Sac en plastique",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Mála plaisteach"
+      },
+      "ha": {
+        "value": "Jakar filastik"
+      },
+      "he": {
+        "value": "שקית פלסטיק",
+        "romanization": "sakit plastik"
+      },
+      "hi": {
+        "value": "प्लास्टिक बैग",
+        "romanization": "plāsṭik baig"
+      },
+      "hu": {
+        "value": "Műanyag zacskó"
+      },
+      "hr": {
+        "value": "Plastična vrećica"
+      },
+      "id": {
+        "value": "Kantong plastik"
+      },
+      "is": {
+        "value": "Plastpoki"
+      },
+      "it": {
+        "value": "Sacchetto di plastica",
+        "article": "il"
+      },
+      "ja": {
+        "value": "レジ袋",
+        "hiragana": "れじぶくろ",
+        "katakana": "レジブクロ",
+        "kanji": "レジ袋",
+        "romanization": "rejibukuro"
+      },
+      "ko": {
+        "value": "비닐 봉투",
+        "romanization": "binil bongtu"
+      },
+      "lt": {
+        "value": "Plastikinis maišelis"
+      },
+      "lv": {
+        "value": "Plastmasas maisiņš"
+      },
+      "mn": {
+        "value": "Гялгар уут",
+        "romanization": "Gyalgar uut"
+      },
+      "ms": {
+        "value": "Beg plastik"
+      },
+      "nb": {
+        "value": "Plastpose",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Plastic zak",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Plastikowa torba"
+      },
+      "pt-BR": {
+        "value": "Sacola plástica",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Saco de plástico",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pungă de plastic"
+      },
+      "ru": {
+        "value": "Пластиковый пакет",
+        "romanization": "Plastikovyy paket"
+      },
+      "sk": {
+        "value": "Plastová taška"
+      },
+      "sl": {
+        "value": "Plastična vrečka"
+      },
+      "sq": {
+        "value": "Qese plastike"
+      },
+      "sv": {
+        "value": "Plastkasse",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mfuko wa plastiki"
+      },
+      "th": {
+        "value": "ถุงพลาสติก",
+        "romanization": "thung phlatsatik"
+      },
+      "tr": {
+        "value": "Plastik poşet"
+      },
+      "uk": {
+        "value": "Пластиковий пакет",
+        "romanization": "Plastykovyy paket"
+      },
+      "ur": {
+        "value": "پلاسٹک تھیلا",
+        "romanization": "plāsṭik thailā"
+      },
+      "uz": {
+        "value": "Plastik sumka"
+      },
+      "vi": {
+        "value": "Túi nhựa"
+      },
+      "zh": {
+        "value": "塑料袋",
+        "romanization": "sùliàodài"
+      }
+    },
+    "aisle": {
+      "ar": {
+        "value": "رواق",
+        "romanization": "riwaq"
+      },
+      "az": {
+        "value": "Koridor"
+      },
+      "be": {
+        "value": "Праход"
+      },
+      "bg": {
+        "value": "Пътека",
+        "romanization": "Pateka"
+      },
+      "bn": {
+        "value": "পণ্যের সারি",
+        "romanization": "ponner sari"
+      },
+      "ca": {
+        "value": "Passadís",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Ulička"
+      },
+      "da": {
+        "value": "Gang",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gang",
+        "article": "der"
+      },
+      "el": {
+        "value": "Διάδρομος",
+        "article": "ο",
+        "romanization": "Diadromos"
+      },
+      "en": {
+        "value": "Aisle"
+      },
+      "es": {
+        "value": "Pasillo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "راهرو",
+        "romanization": "rahro"
+      },
+      "fi": {
+        "value": "Käytävä"
+      },
+      "fil": {
+        "value": "Pasilyo"
+      },
+      "fr": {
+        "value": "Allée",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Pasáiste"
+      },
+      "ha": {
+        "value": "Layi"
+      },
+      "he": {
+        "value": "מעבר",
+        "romanization": "ma'avar"
+      },
+      "hi": {
+        "value": "गलियारा",
+        "romanization": "galiyārā"
+      },
+      "hu": {
+        "value": "Sor"
+      },
+      "hr": {
+        "value": "Prolaz"
+      },
+      "id": {
+        "value": "Koridor"
+      },
+      "is": {
+        "value": "Gangur"
+      },
+      "it": {
+        "value": "Corsia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "通路",
+        "hiragana": "つうろ",
+        "katakana": "ツウロ",
+        "kanji": "通路",
+        "romanization": "tsūro"
+      },
+      "ko": {
+        "value": "통로",
+        "romanization": "tongno"
+      },
+      "lt": {
+        "value": "Praėjimas"
+      },
+      "lv": {
+        "value": "Eja"
+      },
+      "mn": {
+        "value": "Эгнээ",
+        "romanization": "Egnee"
+      },
+      "ms": {
+        "value": "Lorong"
+      },
+      "nb": {
+        "value": "Midtgang",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Gangpad",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Alejka"
+      },
+      "pt-BR": {
+        "value": "Corredor",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Corredor",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Culoar"
+      },
+      "ru": {
+        "value": "Проход",
+        "romanization": "Prokhod"
+      },
+      "sk": {
+        "value": "Ulička"
+      },
+      "sl": {
+        "value": "Hodnik"
+      },
+      "sq": {
+        "value": "Korridor"
+      },
+      "sv": {
+        "value": "Gång",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Safu ya bidhaa"
+      },
+      "th": {
+        "value": "ทางเดิน",
+        "romanization": "thang doen"
+      },
+      "tr": {
+        "value": "Koridor"
+      },
+      "uk": {
+        "value": "Прохід",
+        "romanization": "Prokhid"
+      },
+      "ur": {
+        "value": "گلیارہ",
+        "romanization": "galiyārā"
+      },
+      "uz": {
+        "value": "Rasta"
+      },
+      "vi": {
+        "value": "Lối đi"
+      },
+      "zh": {
+        "value": "通道",
+        "romanization": "tōngdào"
+      }
+    },
+    "scale": {
+      "with_image": true,
+      "ar": {
+        "value": "ميزان",
+        "romanization": "mizan"
+      },
+      "az": {
+        "value": "Tərəzi"
+      },
+      "be": {
+        "value": "Шалі"
+      },
+      "bg": {
+        "value": "Везна",
+        "romanization": "Vezna"
+      },
+      "bn": {
+        "value": "দাঁড়িপাল্লা",
+        "romanization": "danṛipalla"
+      },
+      "ca": {
+        "value": "Balança",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Váha"
+      },
+      "da": {
+        "value": "Vægt",
+        "article": "en"
+      },
+      "de": {
+        "value": "Waage",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ζυγαριά",
+        "article": "η",
+        "romanization": "Zygaria"
+      },
+      "en": {
+        "value": "Scale"
+      },
+      "es": {
+        "value": "Balanza",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ترازو",
+        "romanization": "tarazu"
+      },
+      "fi": {
+        "value": "Vaaka"
+      },
+      "fil": {
+        "value": "Timbangan"
+      },
+      "fr": {
+        "value": "Balance",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Scála"
+      },
+      "ha": {
+        "value": "Ma’auni"
+      },
+      "he": {
+        "value": "משקל",
+        "romanization": "mishkal"
+      },
+      "hi": {
+        "value": "तराज़ू",
+        "romanization": "tarāzū"
+      },
+      "hu": {
+        "value": "Mérleg"
+      },
+      "hr": {
+        "value": "Vaga"
+      },
+      "id": {
+        "value": "Timbangan"
+      },
+      "is": {
+        "value": "Vigt"
+      },
+      "it": {
+        "value": "Bilancia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "はかり",
+        "hiragana": "はかり",
+        "katakana": "ハカリ",
+        "kanji": "秤",
+        "romanization": "hakari"
+      },
+      "ko": {
+        "value": "저울",
+        "romanization": "jeoul"
+      },
+      "lt": {
+        "value": "Svarstyklės"
+      },
+      "lv": {
+        "value": "Svari"
+      },
+      "mn": {
+        "value": "Жинлүүр",
+        "romanization": "Jinlüür"
+      },
+      "ms": {
+        "value": "Penimbang"
+      },
+      "nb": {
+        "value": "Vekt",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Weegschaal",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Waga"
+      },
+      "pt-BR": {
+        "value": "Balança",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Balança",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cântar"
+      },
+      "ru": {
+        "value": "Весы",
+        "romanization": "Vesy"
+      },
+      "sk": {
+        "value": "Váha"
+      },
+      "sl": {
+        "value": "Tehtnica"
+      },
+      "sq": {
+        "value": "Peshore"
+      },
+      "sv": {
+        "value": "Våg",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mizani"
+      },
+      "th": {
+        "value": "เครื่องชั่งน้ำหนัก",
+        "romanization": "khrueang chang nam nak"
+      },
+      "tr": {
+        "value": "Terazi"
+      },
+      "uk": {
+        "value": "Ваги",
+        "romanization": "Vahy"
+      },
+      "ur": {
+        "value": "ترازو",
+        "romanization": "tarāzū"
+      },
+      "uz": {
+        "value": "Tarozi"
+      },
+      "vi": {
+        "value": "Cân"
+      },
+      "zh": {
+        "value": "秤",
+        "romanization": "chèng"
+      }
+    },
+    "shelf": {
+      "ar": {
+        "value": "رف",
+        "romanization": "raff"
+      },
+      "az": {
+        "value": "Rəf"
+      },
+      "be": {
+        "value": "Паліца"
+      },
+      "bg": {
+        "value": "Рафт",
+        "romanization": "Raft"
+      },
+      "bn": {
+        "value": "তাক",
+        "romanization": "tak"
+      },
+      "ca": {
+        "value": "Prestatge",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Police"
+      },
+      "da": {
+        "value": "Hylde",
+        "article": "en"
+      },
+      "de": {
+        "value": "Regal",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ράφι",
+        "article": "το",
+        "romanization": "Rafi"
+      },
+      "en": {
+        "value": "Shelf"
+      },
+      "es": {
+        "value": "Estante",
+        "article": "el"
+      },
+      "fa": {
+        "value": "قفسه",
+        "romanization": "ghafaseh"
+      },
+      "fi": {
+        "value": "Hylly"
+      },
+      "fil": {
+        "value": "Istante"
+      },
+      "fr": {
+        "value": "Rayon",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Seilf"
+      },
+      "ha": {
+        "value": "Shiryayye"
+      },
+      "he": {
+        "value": "מדף",
+        "romanization": "madaf"
+      },
+      "hi": {
+        "value": "शेल्फ़",
+        "romanization": "shelf"
+      },
+      "hu": {
+        "value": "Polc"
+      },
+      "hr": {
+        "value": "Polica"
+      },
+      "id": {
+        "value": "Rak"
+      },
+      "is": {
+        "value": "Hilla"
+      },
+      "it": {
+        "value": "Scaffale",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "棚",
+        "hiragana": "たな",
+        "katakana": "タナ",
+        "kanji": "棚",
+        "romanization": "tana"
+      },
+      "ko": {
+        "value": "선반",
+        "romanization": "seonban"
+      },
+      "lt": {
+        "value": "Lentyna"
+      },
+      "lv": {
+        "value": "Plaukts"
+      },
+      "mn": {
+        "value": "Тавиур",
+        "romanization": "Taviur"
+      },
+      "ms": {
+        "value": "Rak"
+      },
+      "nb": {
+        "value": "Hylle",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Schap",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Półka"
+      },
+      "pt-BR": {
+        "value": "Prateleira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Prateleira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Raft"
+      },
+      "ru": {
+        "value": "Полка",
+        "romanization": "Polka"
+      },
+      "sk": {
+        "value": "Polica"
+      },
+      "sl": {
+        "value": "Polica"
+      },
+      "sq": {
+        "value": "Raft"
+      },
+      "sv": {
+        "value": "Hylla",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Rafu"
+      },
+      "th": {
+        "value": "ชั้นวางของ",
+        "romanization": "chan wang khong"
+      },
+      "tr": {
+        "value": "Raf"
+      },
+      "uk": {
+        "value": "Полиця",
+        "romanization": "Polytsya"
+      },
+      "ur": {
+        "value": "شیلف",
+        "romanization": "shelf"
+      },
+      "uz": {
+        "value": "Raf"
+      },
+      "vi": {
+        "value": "Kệ"
+      },
+      "zh": {
+        "value": "架子",
+        "romanization": "jiàzi"
+      }
+    },
+    "shopping_basket": {
+      "with_image": true,
+      "ar": {
+        "value": "سلة",
+        "romanization": "salla"
+      },
+      "az": {
+        "value": "Alış-veriş səbəti"
+      },
+      "be": {
+        "value": "Кошык для пакупак"
+      },
+      "bg": {
+        "value": "Пазарска кошница",
+        "romanization": "Pazarska koshnitsa"
+      },
+      "bn": {
+        "value": "শপিং ঝুড়ি",
+        "romanization": "shoping jhuṛi"
+      },
+      "ca": {
+        "value": "Cistella de compra",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Nákupní košík"
+      },
+      "da": {
+        "value": "Indkøbskurv",
+        "article": "en"
+      },
+      "de": {
+        "value": "Einkaufskorb",
+        "article": "der"
+      },
+      "el": {
+        "value": "Καλάθι αγορών",
+        "article": "το",
+        "romanization": "Kalathi agoron"
+      },
+      "en": {
+        "value": "Shopping basket"
+      },
+      "es": {
+        "value": "Cesta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سبد خرید",
+        "romanization": "sabad-e kharid"
+      },
+      "fi": {
+        "value": "Ostoskori"
+      },
+      "fil": {
+        "value": "Basket ng pamimili"
+      },
+      "fr": {
+        "value": "Panier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ciseán siopadóireachta"
+      },
+      "ha": {
+        "value": "Kwandon siyayya"
+      },
+      "he": {
+        "value": "סל קניות",
+        "romanization": "sal kniyot"
+      },
+      "hi": {
+        "value": "टोकरी",
+        "romanization": "ṭokrī"
+      },
+      "hu": {
+        "value": "Bevásárlókosár"
+      },
+      "hr": {
+        "value": "Košarica za kupovinu"
+      },
+      "id": {
+        "value": "Keranjang"
+      },
+      "is": {
+        "value": "Innkaupakarfa"
+      },
+      "it": {
+        "value": "Cestino della spesa",
+        "article": "il"
+      },
+      "ja": {
+        "value": "買い物かご",
+        "hiragana": "かいものかご",
+        "katakana": "カイモノカゴ",
+        "kanji": "買い物籠",
+        "romanization": "kaimonokago"
+      },
+      "ko": {
+        "value": "장바구니",
+        "romanization": "jangbaguni"
+      },
+      "lt": {
+        "value": "Pirkinių krepšelis"
+      },
+      "lv": {
+        "value": "Iepirkumu grozs"
+      },
+      "mn": {
+        "value": "Худалдан авалтын сагс",
+        "romanization": "Khudaldan avaltyn sags"
+      },
+      "ms": {
+        "value": "Bakul pembelian"
+      },
+      "nb": {
+        "value": "Kurv",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Boodschappenmand",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Koszyk"
+      },
+      "pt-BR": {
+        "value": "Cestinha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cesto de compras",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Coș de cumpărături"
+      },
+      "ru": {
+        "value": "Корзина покупателя",
+        "romanization": "Korzina pokupatelya"
+      },
+      "sk": {
+        "value": "Nákupný košík"
+      },
+      "sl": {
+        "value": "Nakupovalna košarica"
+      },
+      "sq": {
+        "value": "Shportë blerjeje"
+      },
+      "sv": {
+        "value": "Varukorg",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kikapu cha ununuzi"
+      },
+      "th": {
+        "value": "ตะกร้าสินค้า",
+        "romanization": "takra sinkha"
+      },
+      "tr": {
+        "value": "Sepet"
+      },
+      "uk": {
+        "value": "Кошик",
+        "romanization": "Koshyk"
+      },
+      "ur": {
+        "value": "خریداری کی ٹوکری",
+        "romanization": "kharīdārī kī ṭokrī"
+      },
+      "uz": {
+        "value": "Savatcha"
+      },
+      "vi": {
+        "value": "Giỏ mua sắm"
+      },
+      "zh": {
+        "value": "购物篮",
+        "romanization": "gòuwùlán"
+      }
+    },
+    "shopping_cart": {
+      "with_image": true,
+      "ar": {
+        "value": "عربة التسوق",
+        "romanization": "arabat at-tasawuq"
+      },
+      "az": {
+        "value": "Alış-veriş arabası"
+      },
+      "be": {
+        "value": "Каляска для пакупак"
+      },
+      "bg": {
+        "value": "Пазарска количка",
+        "romanization": "Pazarska kolichka"
+      },
+      "bn": {
+        "value": "শপিং কার্ট",
+        "romanization": "shoping karṭ"
+      },
+      "ca": {
+        "value": "Carretó de compra",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Nákupní vozík"
+      },
+      "da": {
+        "value": "Indkøbsvogn",
+        "article": "en"
+      },
+      "de": {
+        "value": "Einkaufswagen",
+        "article": "der"
+      },
+      "el": {
+        "value": "Καρότσι αγορών",
+        "article": "το",
+        "romanization": "Karotsi agoron"
+      },
+      "en": {
+        "value": "Shopping cart"
+      },
+      "es": {
+        "value": "Carrito",
+        "article": "el"
+      },
+      "fa": {
+        "value": "چرخ‌دستی خرید",
+        "romanization": "charkh-dasti-ye kharid"
+      },
+      "fi": {
+        "value": "Ostoskärry"
+      },
+      "fil": {
+        "value": "Cart ng pamimili"
+      },
+      "fr": {
+        "value": "Chariot",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tralaí siopadóireachta"
+      },
+      "ha": {
+        "value": "Keken siyayya"
+      },
+      "he": {
+        "value": "עגלת קניות",
+        "romanization": "agalat kniyot"
+      },
+      "hi": {
+        "value": "ट्रॉली",
+        "romanization": "ṭrolī"
+      },
+      "hu": {
+        "value": "Bevásárlókocsi"
+      },
+      "hr": {
+        "value": "Kolica za kupovinu"
+      },
+      "id": {
+        "value": "Troli"
+      },
+      "is": {
+        "value": "Innkaupakerra"
+      },
+      "it": {
+        "value": "Carrello della spesa",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ショッピングカート",
+        "hiragana": "しょっぴんぐかーと",
+        "katakana": "ショッピングカート",
+        "romanization": "shoppingukāto"
+      },
+      "ko": {
+        "value": "카트",
+        "romanization": "kateu"
+      },
+      "lt": {
+        "value": "Pirkinių vežimėlis"
+      },
+      "lv": {
+        "value": "Iepirkumu ratiņi"
+      },
+      "mn": {
+        "value": "Худалдан авалтын тэрэг",
+        "romanization": "Khudaldan avaltyn tereg"
+      },
+      "ms": {
+        "value": "Troli pembelian"
+      },
+      "nb": {
+        "value": "Handlevogn",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Winkelwagen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wózek sklepowy"
+      },
+      "pt-BR": {
+        "value": "Carrinho",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Carrinho de compras",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cărucior de cumpărături"
+      },
+      "ru": {
+        "value": "Тележка",
+        "romanization": "Telezhka"
+      },
+      "sk": {
+        "value": "Nákupný vozík"
+      },
+      "sl": {
+        "value": "Nakupovalni voziček"
+      },
+      "sq": {
+        "value": "Karrocë blerjeje"
+      },
+      "sv": {
+        "value": "Kundvagn",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Toroli la ununuzi"
+      },
+      "th": {
+        "value": "รถเข็นสินค้า",
+        "romanization": "rot khen sinkha"
+      },
+      "tr": {
+        "value": "Alışveriş arabası"
+      },
+      "uk": {
+        "value": "Візок для покупок",
+        "romanization": "Vizok dlya pokupok"
+      },
+      "ur": {
+        "value": "خریداری کی گاڑی",
+        "romanization": "kharīdārī kī gāṛī"
+      },
+      "uz": {
+        "value": "Xarid aravachasi"
+      },
+      "vi": {
+        "value": "Xe đẩy mua sắm"
+      },
+      "zh": {
+        "value": "购物车",
+        "romanization": "gòuwùchē"
+      }
+    }
+  }
+}

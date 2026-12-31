@@ -1,0 +1,1825 @@
+{
+  "default": {
+    "karaoke_night": {
+      "ar": {
+        "value": "ليلة كاراوكي",
+        "romanization": "laylat karawki"
+      },
+      "az": {
+        "value": "Karaoke gecəsi"
+      },
+      "be": {
+        "value": "Вечар караоке"
+      },
+      "bg": {
+        "value": "Караоке вечер",
+        "romanization": "Karaoke vecher"
+      },
+      "bn": {
+        "value": "কারাওকে নাইট",
+        "romanization": "karaoke naiṭ"
+      },
+      "ca": {
+        "value": "Nit de karaoke",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Karaoke večer"
+      },
+      "da": {
+        "value": "Karaokeaften",
+        "article": "en"
+      },
+      "de": {
+        "value": "Karaokeabend",
+        "article": "der"
+      },
+      "el": {
+        "value": "Βραδιά καραόκε",
+        "article": "η",
+        "romanization": "Vradia karaoke"
+      },
+      "en": {
+        "value": "Karaoke night"
+      },
+      "es": {
+        "value": "Noche de karaoke",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شب کارائوکه",
+        "romanization": "shab-e karaokeh"
+      },
+      "fi": {
+        "value": "Karaokeilta"
+      },
+      "fil": {
+        "value": "Gabi ng karaoke"
+      },
+      "fr": {
+        "value": "Soirée karaoké",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Oíche karaoke"
+      },
+      "ha": {
+        "value": "Daren Karaoke"
+      },
+      "he": {
+        "value": "ערב קריוקי",
+        "romanization": "erev karyoki"
+      },
+      "hi": {
+        "value": "कराओके नाइट",
+        "romanization": "karāoke nāiṭ"
+      },
+      "hu": {
+        "value": "Karaoke est"
+      },
+      "hr": {
+        "value": "Karaoke večer"
+      },
+      "id": {
+        "value": "Malam karaoke"
+      },
+      "is": {
+        "value": "Karókíkvöld"
+      },
+      "it": {
+        "value": "Serata karaoke",
+        "article": "la"
+      },
+      "ja": {
+        "value": "カラオケナイト",
+        "hiragana": "からおけないと",
+        "katakana": "カラオケナイト",
+        "romanization": "karaokenaito"
+      },
+      "ko": {
+        "value": "노래방의 밤",
+        "romanization": "noraebangui bam"
+      },
+      "lt": {
+        "value": "Karaokės vakaras"
+      },
+      "lv": {
+        "value": "Karaokes vakars"
+      },
+      "mn": {
+        "value": "Караокены үдэш",
+        "romanization": "Karaokeny üdesh"
+      },
+      "ms": {
+        "value": "Malam karaoke"
+      },
+      "nb": {
+        "value": "Karaokekveld",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Karaokeavond",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wieczór karaoke"
+      },
+      "pt-BR": {
+        "value": "Noite de karaokê",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Noite de karaoke",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Seară de karaoke"
+      },
+      "ru": {
+        "value": "Караоке-вечер",
+        "romanization": "Karaoke-vecher"
+      },
+      "sk": {
+        "value": "Karaoke večer"
+      },
+      "sl": {
+        "value": "Karaoke večer"
+      },
+      "sq": {
+        "value": "Mbrëmje karaoke"
+      },
+      "sv": {
+        "value": "Karaokekväll",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Usiku wa Karaoke"
+      },
+      "th": {
+        "value": "คืนคาราโอเกะ",
+        "romanization": "khuen kharaoke"
+      },
+      "tr": {
+        "value": "Karaoke gecesi"
+      },
+      "uk": {
+        "value": "Караоке-вечір",
+        "romanization": "Karaoke-vechir"
+      },
+      "ur": {
+        "value": "کراؤکے نائٹ",
+        "romanization": "karāoke nāiṭ"
+      },
+      "uz": {
+        "value": "Karaoke kechasi"
+      },
+      "vi": {
+        "value": "Đêm karaoke"
+      },
+      "zh": {
+        "value": "卡拉OK之夜",
+        "romanization": "kǎlā OK zhīyè"
+      }
+    },
+    "game_night": {
+      "with_image": true,
+      "ar": {
+        "value": "ليلة ألعاب",
+        "romanization": "laylat al'ab"
+      },
+      "az": {
+        "value": "Oyun gecəsi"
+      },
+      "be": {
+        "value": "Гульнявы вечар"
+      },
+      "bg": {
+        "value": "Игрова вечер",
+        "romanization": "Igrova vecher"
+      },
+      "bn": {
+        "value": "গেম নাইট",
+        "romanization": "gem naiṭ"
+      },
+      "ca": {
+        "value": "Nit de jocs",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Herní večer"
+      },
+      "da": {
+        "value": "Spilaften",
+        "article": "en"
+      },
+      "de": {
+        "value": "Spieleabend",
+        "article": "der"
+      },
+      "el": {
+        "value": "Βραδιά παιχνιδιών",
+        "article": "η",
+        "romanization": "Vradia paichnidion"
+      },
+      "en": {
+        "value": "Game night"
+      },
+      "es": {
+        "value": "Noche de juegos",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شب بازی",
+        "romanization": "shab-e bazi"
+      },
+      "fi": {
+        "value": "Peli-ilta"
+      },
+      "fil": {
+        "value": "Gabi ng laro"
+      },
+      "fr": {
+        "value": "Soirée jeux",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Oíche cluichí"
+      },
+      "ha": {
+        "value": "Daren wasanni"
+      },
+      "he": {
+        "value": "ערב משחקים",
+        "romanization": "erev mis'khakim"
+      },
+      "hi": {
+        "value": "गेम नाइट",
+        "romanization": "gem nāiṭ"
+      },
+      "hu": {
+        "value": "Játékest"
+      },
+      "hr": {
+        "value": "Večer igara"
+      },
+      "id": {
+        "value": "Malam permainan"
+      },
+      "is": {
+        "value": "Spilakvöld"
+      },
+      "it": {
+        "value": "Serata giochi",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ボードゲーム会",
+        "hiragana": "ぼーどげーむかい",
+        "katakana": "ボードゲームカイ",
+        "kanji": "ボードゲーム会",
+        "romanization": "bōdogēmukai"
+      },
+      "ko": {
+        "value": "게임의 밤",
+        "romanization": "geimui bam"
+      },
+      "lt": {
+        "value": "Žaidimų vakaras"
+      },
+      "lv": {
+        "value": "Spēļu vakars"
+      },
+      "mn": {
+        "value": "Тоглоомын үдэш",
+        "romanization": "Togloomyn üdesh"
+      },
+      "ms": {
+        "value": "Malam permainan"
+      },
+      "nb": {
+        "value": "Spillkveld",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Spelletjesavond",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wieczór gier"
+      },
+      "pt-BR": {
+        "value": "Noite de jogos",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Noite de jogos",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Seară de jocuri"
+      },
+      "ru": {
+        "value": "Игровой вечер",
+        "romanization": "Igrovoy vecher"
+      },
+      "sk": {
+        "value": "Herný večer"
+      },
+      "sl": {
+        "value": "Igralni večer"
+      },
+      "sq": {
+        "value": "Mbrëmje lojërash"
+      },
+      "sv": {
+        "value": "Spelkväll",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Usiku wa Michezo"
+      },
+      "th": {
+        "value": "คืนเล่นเกม",
+        "romanization": "khuen len kem"
+      },
+      "tr": {
+        "value": "Oyun gecesi"
+      },
+      "uk": {
+        "value": "Ігровий вечір",
+        "romanization": "Ihrovyy vechir"
+      },
+      "ur": {
+        "value": "گیم نائٹ",
+        "romanization": "gem nāiṭ"
+      },
+      "uz": {
+        "value": "O‘yin kechasi"
+      },
+      "vi": {
+        "value": "Đêm chơi trò chơi"
+      },
+      "zh": {
+        "value": "游戏之夜",
+        "romanization": "yóuxì zhīyè"
+      }
+    },
+    "sleepover": {
+      "with_image": true,
+      "ar": {
+        "value": "حفلة بيجامة",
+        "romanization": "haflat bijama"
+      },
+      "az": {
+        "value": "Pijama gecəsi"
+      },
+      "be": {
+        "value": "Піжамная вечарынка"
+      },
+      "bg": {
+        "value": "Пижамено парти",
+        "romanization": "Pizhameno parti"
+      },
+      "bn": {
+        "value": "স্লিপওভার",
+        "romanization": "slipobhar"
+      },
+      "ca": {
+        "value": "Festa de pijames",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Pyžamová párty"
+      },
+      "da": {
+        "value": "Pyjamasfest",
+        "article": "en"
+      },
+      "de": {
+        "value": "Übernachtungsparty",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πιτζάμα πάρτι",
+        "article": "το",
+        "romanization": "Pitzama parti"
+      },
+      "en": {
+        "value": "Sleepover"
+      },
+      "es": {
+        "value": "Fiesta de pijamas",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مهمانی خواب",
+        "romanization": "mehmani-ye khab"
+      },
+      "fi": {
+        "value": "Yökylä"
+      },
+      "fil": {
+        "value": "Sleepover"
+      },
+      "fr": {
+        "value": "Soirée pyjama",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Oíche luí"
+      },
+      "ha": {
+        "value": "Bikin kwana"
+      },
+      "he": {
+        "value": "מסיבת פיג׳מות",
+        "romanization": "mesibat pijamot"
+      },
+      "hi": {
+        "value": "स्लीपओवर",
+        "romanization": "slīpovar"
+      },
+      "hu": {
+        "value": "Pizsamaparti"
+      },
+      "hr": {
+        "value": "Pidžama zabava"
+      },
+      "id": {
+        "value": "Pesta piyama"
+      },
+      "is": {
+        "value": "Náttfataveisla"
+      },
+      "it": {
+        "value": "Pigiama party",
+        "article": "il"
+      },
+      "ja": {
+        "value": "お泊まり会",
+        "hiragana": "おとまりかい",
+        "katakana": "オトマリカイ",
+        "kanji": "お泊まり会",
+        "romanization": "otomarikai"
+      },
+      "ko": {
+        "value": "파자마 파티",
+        "romanization": "pajama pati"
+      },
+      "lt": {
+        "value": "Pižamų vakarėlis"
+      },
+      "lv": {
+        "value": "Pidžamu ballīte"
+      },
+      "mn": {
+        "value": "Пижаманы үдэшлэг",
+        "romanization": "Pijamany üdeshleg"
+      },
+      "ms": {
+        "value": "Parti pijama"
+      },
+      "nb": {
+        "value": "Overnattingsfest",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Slaapfeestje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Nocowanka"
+      },
+      "pt-BR": {
+        "value": "Festa do pijama",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Festa do pijama",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Petrecere în pijamale"
+      },
+      "ru": {
+        "value": "Пижамная вечеринка",
+        "romanization": "Pizhamnaya vecherinka"
+      },
+      "sk": {
+        "value": "Pyžamová párty"
+      },
+      "sl": {
+        "value": "Pižamska zabava"
+      },
+      "sq": {
+        "value": "Festë me pizhamë"
+      },
+      "sv": {
+        "value": "Pyjamasparty",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Sherehe ya kulala pamoja"
+      },
+      "th": {
+        "value": "ปาร์ตี้นอนค้าง",
+        "romanization": "pati non khang"
+      },
+      "tr": {
+        "value": "Pijama partisi"
+      },
+      "uk": {
+        "value": "Піжамна вечірка",
+        "romanization": "Pizhamna vechirka"
+      },
+      "ur": {
+        "value": "سلیپ اوور",
+        "romanization": "slīp ovar"
+      },
+      "uz": {
+        "value": "Pijama ziyofati"
+      },
+      "vi": {
+        "value": "Tiệc ngủ qua đêm"
+      },
+      "zh": {
+        "value": "睡衣派对",
+        "romanization": "shuìyī pàiduì"
+      }
+    },
+    "music_festival": {
+      "ar": {
+        "value": "مهرجان موسيقي",
+        "romanization": "mahrajan musiqi"
+      },
+      "az": {
+        "value": "Musiqi festivalı"
+      },
+      "be": {
+        "value": "Музычны фестываль"
+      },
+      "bg": {
+        "value": "Музикален фестивал",
+        "romanization": "Muzikalen festival"
+      },
+      "bn": {
+        "value": "সংগীত উৎসব",
+        "romanization": "songgit utsob"
+      },
+      "ca": {
+        "value": "Festival de música",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Hudební festival"
+      },
+      "da": {
+        "value": "Musikfestival",
+        "article": "en"
+      },
+      "de": {
+        "value": "Musikfestival",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μουσικό φεστιβάλ",
+        "article": "το",
+        "romanization": "Mousiko festival"
+      },
+      "en": {
+        "value": "Music festival"
+      },
+      "es": {
+        "value": "Festival de música",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جشنواره موسیقی",
+        "romanization": "jashnvareh-ye musighi"
+      },
+      "fi": {
+        "value": "Musiikkifestivaali"
+      },
+      "fil": {
+        "value": "Pista ng musika"
+      },
+      "fr": {
+        "value": "Festival de musique",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Féile ceoil"
+      },
+      "ha": {
+        "value": "Bikin kiɗa"
+      },
+      "he": {
+        "value": "פסטיבל מוזיקה",
+        "romanization": "festival muzika"
+      },
+      "hi": {
+        "value": "संगीत उत्सव",
+        "romanization": "sangīt utsav"
+      },
+      "hu": {
+        "value": "Zenei fesztivál"
+      },
+      "hr": {
+        "value": "Glazbeni festival"
+      },
+      "id": {
+        "value": "Festival musik"
+      },
+      "is": {
+        "value": "Tónlistarhátíð"
+      },
+      "it": {
+        "value": "Festival musicale",
+        "article": "il"
+      },
+      "ja": {
+        "value": "音楽祭",
+        "hiragana": "おんがくさい",
+        "katakana": "オンガクサイ",
+        "kanji": "音楽祭",
+        "romanization": "ongakusai"
+      },
+      "ko": {
+        "value": "음악 축제",
+        "romanization": "eumak chukje"
+      },
+      "lt": {
+        "value": "Muzikos festivalis"
+      },
+      "lv": {
+        "value": "Mūzikas festivāls"
+      },
+      "mn": {
+        "value": "Хөгжмийн наадам",
+        "romanization": "Khögjmiyn naadam"
+      },
+      "ms": {
+        "value": "Festival muzik"
+      },
+      "nb": {
+        "value": "Musikkfestival",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Muziekfestival",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Festiwal muzyczny"
+      },
+      "pt-BR": {
+        "value": "Festival de música",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Festival de música",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Festival de muzică"
+      },
+      "ru": {
+        "value": "Музыкальный фестиваль",
+        "romanization": "Muzykalnyy festival"
+      },
+      "sk": {
+        "value": "Hudobný festival"
+      },
+      "sl": {
+        "value": "Glasbeni festival"
+      },
+      "sq": {
+        "value": "Festival muzike"
+      },
+      "sv": {
+        "value": "Musikfestival",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tamasha la Muziki"
+      },
+      "th": {
+        "value": "เทศกาลดนตรี",
+        "romanization": "thetsakan dontri"
+      },
+      "tr": {
+        "value": "Müzik festivali"
+      },
+      "uk": {
+        "value": "Музичний фестиваль",
+        "romanization": "Muzychnyy festyval"
+      },
+      "ur": {
+        "value": "موسیقی کا فیسٹیول",
+        "romanization": "mausīqī kā fesṭival"
+      },
+      "uz": {
+        "value": "Musiqa festivali"
+      },
+      "vi": {
+        "value": "Lễ hội âm nhạc"
+      },
+      "zh": {
+        "value": "音乐节",
+        "romanization": "yīnyuèjié"
+      }
+    },
+    "food_festival": {
+      "ar": {
+        "value": "مهرجان الطعام",
+        "romanization": "mahrajan at-ta'am"
+      },
+      "az": {
+        "value": "Qida festivalı"
+      },
+      "be": {
+        "value": "Гастранамічны фестываль"
+      },
+      "bg": {
+        "value": "Кулинарен фестивал",
+        "romanization": "Kulinaren festival"
+      },
+      "bn": {
+        "value": "খাদ্য উৎসব",
+        "romanization": "khaddo utsob"
+      },
+      "ca": {
+        "value": "Festival gastronòmic",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Gastronomický festival"
+      },
+      "da": {
+        "value": "Madfestival",
+        "article": "en"
+      },
+      "de": {
+        "value": "Food-Festival",
+        "article": "das"
+      },
+      "el": {
+        "value": "Γαστρονομικό φεστιβάλ",
+        "article": "το",
+        "romanization": "Gastronomiko festival"
+      },
+      "en": {
+        "value": "Food festival"
+      },
+      "es": {
+        "value": "Festival gastronómico",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جشنواره غذا",
+        "romanization": "jashnvareh-ye ghaza"
+      },
+      "fi": {
+        "value": "Ruokafestivaali"
+      },
+      "fil": {
+        "value": "Pista ng pagkain"
+      },
+      "fr": {
+        "value": "Festival gastronomique",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Féile bia"
+      },
+      "ha": {
+        "value": "Bikin abinci"
+      },
+      "he": {
+        "value": "פסטיבל אוכל",
+        "romanization": "festival okhel"
+      },
+      "hi": {
+        "value": "खाद्य उत्सव",
+        "romanization": "khādya utsav"
+      },
+      "hu": {
+        "value": "Gasztronómiai fesztivál"
+      },
+      "hr": {
+        "value": "Gastronomski festival"
+      },
+      "id": {
+        "value": "Festival makanan"
+      },
+      "is": {
+        "value": "Matarhátíð"
+      },
+      "it": {
+        "value": "Festival gastronomico",
+        "article": "il"
+      },
+      "ja": {
+        "value": "フードフェスティバル",
+        "hiragana": "ふーどふぇすてぃばる",
+        "katakana": "フードフェスティバル",
+        "romanization": "fūdofesutibaru"
+      },
+      "ko": {
+        "value": "음식 축제",
+        "romanization": "eumsik chukje"
+      },
+      "lt": {
+        "value": "Maisto šventė"
+      },
+      "lv": {
+        "value": "Ēdienu festivāls"
+      },
+      "mn": {
+        "value": "Хоолны наадам",
+        "romanization": "Khoolny naadam"
+      },
+      "ms": {
+        "value": "Festival makanan"
+      },
+      "nb": {
+        "value": "Matfestival",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Foodfestival",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Festiwal jedzenia"
+      },
+      "pt-BR": {
+        "value": "Festival gastronômico",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Festival gastronómico",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Festival gastronomic"
+      },
+      "ru": {
+        "value": "Гастрономический фестиваль",
+        "romanization": "Gastronomicheskiy festival"
+      },
+      "sk": {
+        "value": "Gastronomický festival"
+      },
+      "sl": {
+        "value": "Festival hrane"
+      },
+      "sq": {
+        "value": "Festival ushqimor"
+      },
+      "sv": {
+        "value": "Matfestival",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tamasha la chakula"
+      },
+      "th": {
+        "value": "เทศกาลอาหาร",
+        "romanization": "thetsakan ahan"
+      },
+      "tr": {
+        "value": "Yemek festivali"
+      },
+      "uk": {
+        "value": "Гастрономічний фестиваль",
+        "romanization": "Hastronomichnyy festyval"
+      },
+      "ur": {
+        "value": "کھانے کا فیسٹیول",
+        "romanization": "khāne kā fesṭival"
+      },
+      "uz": {
+        "value": "Oziq-ovqat festivali"
+      },
+      "vi": {
+        "value": "Lễ hội ẩm thực"
+      },
+      "zh": {
+        "value": "美食节",
+        "romanization": "měishíjié"
+      }
+    },
+    "parade": {
+      "ar": {
+        "value": "موكب",
+        "romanization": "mawkib"
+      },
+      "az": {
+        "value": "Parad"
+      },
+      "be": {
+        "value": "Парад"
+      },
+      "bg": {
+        "value": "Парад",
+        "romanization": "Parad"
+      },
+      "bn": {
+        "value": "প্যারেড",
+        "romanization": "pareḍ"
+      },
+      "ca": {
+        "value": "Desfilada",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Průvod"
+      },
+      "da": {
+        "value": "Optog",
+        "article": "et"
+      },
+      "de": {
+        "value": "Parade",
+        "article": "die"
+      },
+      "el": {
+        "value": "Παρέλαση",
+        "article": "η",
+        "romanization": "Parelasi"
+      },
+      "en": {
+        "value": "Parade"
+      },
+      "es": {
+        "value": "Desfile",
+        "article": "el"
+      },
+      "fa": {
+        "value": "رژه",
+        "romanization": "rezheh"
+      },
+      "fi": {
+        "value": "Paraati"
+      },
+      "fil": {
+        "value": "Parada"
+      },
+      "fr": {
+        "value": "Défilé",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Paráid"
+      },
+      "ha": {
+        "value": "Fareti"
+      },
+      "he": {
+        "value": "מצעד",
+        "romanization": "mitsad"
+      },
+      "hi": {
+        "value": "परेड",
+        "romanization": "pareḍ"
+      },
+      "hu": {
+        "value": "Felvonulás"
+      },
+      "hr": {
+        "value": "Parada"
+      },
+      "id": {
+        "value": "Pawai"
+      },
+      "is": {
+        "value": "Skrúðganga"
+      },
+      "it": {
+        "value": "Parata",
+        "article": "la"
+      },
+      "ja": {
+        "value": "パレード",
+        "hiragana": "ぱれーど",
+        "katakana": "パレード",
+        "romanization": "parēdo"
+      },
+      "ko": {
+        "value": "퍼레이드",
+        "romanization": "peoreideu"
+      },
+      "lt": {
+        "value": "Paradas"
+      },
+      "lv": {
+        "value": "Parāde"
+      },
+      "mn": {
+        "value": "Жагсаал",
+        "romanization": "Jagsaal"
+      },
+      "ms": {
+        "value": "Perarakan"
+      },
+      "nb": {
+        "value": "Parade",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Optocht",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Parada"
+      },
+      "pt-BR": {
+        "value": "Desfile",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Desfile",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Paradă"
+      },
+      "ru": {
+        "value": "Парад",
+        "romanization": "Parad"
+      },
+      "sk": {
+        "value": "Sprievod"
+      },
+      "sl": {
+        "value": "Parada"
+      },
+      "sq": {
+        "value": "Paradë"
+      },
+      "sv": {
+        "value": "Parad",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Gwaride"
+      },
+      "th": {
+        "value": "ขบวนพาเหรด",
+        "romanization": "khabuan pharet"
+      },
+      "tr": {
+        "value": "Geçit töreni"
+      },
+      "uk": {
+        "value": "Парад",
+        "romanization": "Parad"
+      },
+      "ur": {
+        "value": "پریڈ",
+        "romanization": "pareḍ"
+      },
+      "uz": {
+        "value": "Parad"
+      },
+      "vi": {
+        "value": "Cuộc diễu hành"
+      },
+      "zh": {
+        "value": "游行",
+        "romanization": "yóuxíng"
+      }
+    },
+    "costume_party": {
+      "with_image": true,
+      "ar": {
+        "value": "حفلة تنكرية",
+        "romanization": "haflat tanakkuriyya"
+      },
+      "az": {
+        "value": "Kostyumlu məclis"
+      },
+      "be": {
+        "value": "Касцюмаваная вечарынка"
+      },
+      "bg": {
+        "value": "Костюмирано парти",
+        "romanization": "Kostyumirano parti"
+      },
+      "bn": {
+        "value": "কস্টিউম পার্টি",
+        "romanization": "kosṭium parṭi"
+      },
+      "ca": {
+        "value": "Festa de disfresses",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kostýmová párty"
+      },
+      "da": {
+        "value": "Udklædningsfest",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kostümparty",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πάρτι μεταμφιέσεων",
+        "article": "το",
+        "romanization": "Parti metamfieseon"
+      },
+      "en": {
+        "value": "Costume party"
+      },
+      "es": {
+        "value": "Fiesta de disfraces",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مهمانی با لباس مبدل",
+        "romanization": "mehmani ba lebas-e mobaddel"
+      },
+      "fi": {
+        "value": "Naamiaisjuhlat"
+      },
+      "fil": {
+        "value": "Costume party"
+      },
+      "fr": {
+        "value": "Soirée déguisée",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cóisir cultacha"
+      },
+      "ha": {
+        "value": "Bikin kayan ado"
+      },
+      "he": {
+        "value": "מסיבת תחפושות",
+        "romanization": "mesibat takhposot"
+      },
+      "hi": {
+        "value": "कॉस्ट्यूम पार्टी",
+        "romanization": "kosṭyūm pārṭī"
+      },
+      "hu": {
+        "value": "Jelmezbuli"
+      },
+      "hr": {
+        "value": "Maskenbal"
+      },
+      "id": {
+        "value": "Pesta kostum"
+      },
+      "is": {
+        "value": "Búningaveisla"
+      },
+      "it": {
+        "value": "Festa in maschera",
+        "article": "la"
+      },
+      "ja": {
+        "value": "仮装パーティー",
+        "hiragana": "かそうぱーてぃー",
+        "katakana": "カソウパーティー",
+        "kanji": "仮装パーティー",
+        "romanization": "kasōpātī"
+      },
+      "ko": {
+        "value": "코스튬 파티",
+        "romanization": "koseutyum pati"
+      },
+      "lt": {
+        "value": "Kostiumų vakarėlis"
+      },
+      "lv": {
+        "value": "Kostīmu ballīte"
+      },
+      "mn": {
+        "value": "Багтай үдэшлэг",
+        "romanization": "Bagtay üdeshleg"
+      },
+      "ms": {
+        "value": "Pesta kostum"
+      },
+      "nb": {
+        "value": "Kostymefest",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Verkleedfeest",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Bal kostiumowy"
+      },
+      "pt-BR": {
+        "value": "Festa à fantasia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Festa de disfarces",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Petrecere cu costume"
+      },
+      "ru": {
+        "value": "Костюмированная вечеринка",
+        "romanization": "Kostyumirovannaya vecherinka"
+      },
+      "sk": {
+        "value": "Kostýmová párty"
+      },
+      "sl": {
+        "value": "Zabava v kostumih"
+      },
+      "sq": {
+        "value": "Festë me kostume"
+      },
+      "sv": {
+        "value": "Maskeradfest",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sherehe ya Mavazi"
+      },
+      "th": {
+        "value": "ปาร์ตี้ชุดแฟนซี",
+        "romanization": "pati chut faensi"
+      },
+      "tr": {
+        "value": "Kostüm partisi"
+      },
+      "uk": {
+        "value": "Костюмована вечірка",
+        "romanization": "Kostyumovana vechirka"
+      },
+      "ur": {
+        "value": "کاسٹیوم پارٹی",
+        "romanization": "kāsṭyūm pārṭī"
+      },
+      "uz": {
+        "value": "Kostyum kechasi"
+      },
+      "vi": {
+        "value": "Tiệc hóa trang"
+      },
+      "zh": {
+        "value": "化妆舞会",
+        "romanization": "huàzhuāng wǔhuì"
+      }
+    },
+    "welcome_party": {
+      "ar": {
+        "value": "حفلة ترحيب",
+        "romanization": "haflat tarhib"
+      },
+      "az": {
+        "value": "Xoş gəldin məclisi"
+      },
+      "be": {
+        "value": "Вітальная вечарына"
+      },
+      "bg": {
+        "value": "Парти за добре дошли",
+        "romanization": "Parti za dobre doshli"
+      },
+      "bn": {
+        "value": "ওয়েলকাম পার্টি",
+        "romanization": "oyelokam parṭi"
+      },
+      "ca": {
+        "value": "Festa de benvinguda",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Uvítací večírek"
+      },
+      "da": {
+        "value": "Velkomstfest",
+        "article": "en"
+      },
+      "de": {
+        "value": "Willkommensparty",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πάρτι καλωσορίσματος",
+        "article": "το",
+        "romanization": "Parti kalosorismatos"
+      },
+      "en": {
+        "value": "Welcome party"
+      },
+      "es": {
+        "value": "Fiesta de bienvenida",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مهمانی خوش‌آمدگویی",
+        "romanization": "mehmani-ye khoshamadguyi"
+      },
+      "fi": {
+        "value": "Tervetuliaiset"
+      },
+      "fil": {
+        "value": "Welcome party"
+      },
+      "fr": {
+        "value": "Fête de bienvenue",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cóisir fáilte"
+      },
+      "ha": {
+        "value": "Bikin maraba"
+      },
+      "he": {
+        "value": "מסיבת קבלת פנים",
+        "romanization": "mesibat kabalat panim"
+      },
+      "hi": {
+        "value": "वेलकम पार्टी",
+        "romanization": "velkam pārṭī"
+      },
+      "hu": {
+        "value": "Üdvözlő buli"
+      },
+      "hr": {
+        "value": "Zabava dobrodošlice"
+      },
+      "id": {
+        "value": "Pesta penyambutan"
+      },
+      "is": {
+        "value": "Velkomupartí"
+      },
+      "it": {
+        "value": "Festa di benvenuto",
+        "article": "la"
+      },
+      "ja": {
+        "value": "歓迎会",
+        "hiragana": "かんげいかい",
+        "katakana": "カンゲイカイ",
+        "kanji": "歓迎会",
+        "romanization": "kangeikai"
+      },
+      "ko": {
+        "value": "환영 파티",
+        "romanization": "hwanyeong pati"
+      },
+      "lt": {
+        "value": "Sutiktuvių vakarėlis"
+      },
+      "lv": {
+        "value": "Sagaidīšanas ballīte"
+      },
+      "mn": {
+        "value": "Угтах үдэшлэг",
+        "romanization": "Ugtakh üdeshleg"
+      },
+      "ms": {
+        "value": "Pesta sambutan"
+      },
+      "nb": {
+        "value": "Velkomstfest",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Welkomstfeest",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Przyjęcie powitalne"
+      },
+      "pt-BR": {
+        "value": "Festa de boas-vindas",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Festa de boas-vindas",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Petrecere de bun venit"
+      },
+      "ru": {
+        "value": "Приветственная вечеринка",
+        "romanization": "Privetstvennaya vecherinka"
+      },
+      "sk": {
+        "value": "Uvítacia párty"
+      },
+      "sl": {
+        "value": "Zabava dobrodošlice"
+      },
+      "sq": {
+        "value": "Festë mirëseardhjeje"
+      },
+      "sv": {
+        "value": "Välkomstfest",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sherehe ya makaribisho"
+      },
+      "th": {
+        "value": "ปาร์ตี้ต้อนรับ",
+        "romanization": "pati ton rap"
+      },
+      "tr": {
+        "value": "Hoş geldin partisi"
+      },
+      "uk": {
+        "value": "Вітальна вечірка",
+        "romanization": "Vitalna vechirka"
+      },
+      "ur": {
+        "value": "ویلکم پارٹی",
+        "romanization": "velkam pārṭī"
+      },
+      "uz": {
+        "value": "Xush kelibsiz bazmi"
+      },
+      "vi": {
+        "value": "Tiệc chào mừng"
+      },
+      "zh": {
+        "value": "欢迎派对",
+        "romanization": "huānyíng pàiduì"
+      }
+    },
+    "office_party": {
+      "ar": {
+        "value": "حفلة عمل",
+        "romanization": "haflat amal"
+      },
+      "az": {
+        "value": "Ofis əyləncəsi"
+      },
+      "be": {
+        "value": "Карпаратыў"
+      },
+      "bg": {
+        "value": "Офисно парти",
+        "romanization": "Ofisno parti"
+      },
+      "bn": {
+        "value": "অফিস পার্টি",
+        "romanization": "ophis parṭi"
+      },
+      "ca": {
+        "value": "Festa d’oficina",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Firemní večírek"
+      },
+      "da": {
+        "value": "Firmafest",
+        "article": "en"
+      },
+      "de": {
+        "value": "Büroparty",
+        "article": "die"
+      },
+      "el": {
+        "value": "Εταιρικό πάρτι",
+        "article": "το",
+        "romanization": "Etairiko parti"
+      },
+      "en": {
+        "value": "Office party"
+      },
+      "es": {
+        "value": "Fiesta de empresa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مهمانی اداری",
+        "romanization": "mehmani-ye edari"
+      },
+      "fi": {
+        "value": "Työpaikan juhlat"
+      },
+      "fil": {
+        "value": "Party sa opisina"
+      },
+      "fr": {
+        "value": "Fête de bureau",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cóisir oifige"
+      },
+      "ha": {
+        "value": "Bikin ofis"
+      },
+      "he": {
+        "value": "מסיבת משרד",
+        "romanization": "mesibat misrad"
+      },
+      "hi": {
+        "value": "ऑफ़िस पार्टी",
+        "romanization": "ofis pārṭī"
+      },
+      "hu": {
+        "value": "Céges buli"
+      },
+      "hr": {
+        "value": "Uredska zabava"
+      },
+      "id": {
+        "value": "Pesta kantor"
+      },
+      "is": {
+        "value": "Skrifstofuveisla"
+      },
+      "it": {
+        "value": "Festa aziendale",
+        "article": "la"
+      },
+      "ja": {
+        "value": "会社のパーティー",
+        "hiragana": "かいしゃのぱーてぃー",
+        "katakana": "カイシャノパーティー",
+        "kanji": "会社のパーティー",
+        "romanization": "kaisha no pātī"
+      },
+      "ko": {
+        "value": "회사 파티",
+        "romanization": "hoesa pati"
+      },
+      "lt": {
+        "value": "Biuro vakarėlis"
+      },
+      "lv": {
+        "value": "Biroja ballīte"
+      },
+      "mn": {
+        "value": "Ажлын үдэшлэг",
+        "romanization": "Ajlyn üdeshleg"
+      },
+      "ms": {
+        "value": "Pesta pejabat"
+      },
+      "nb": {
+        "value": "Jobbfest",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bedrijfsfeest",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Impreza firmowa"
+      },
+      "pt-BR": {
+        "value": "Festa de trabalho",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Festa da empresa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Petrecere de birou"
+      },
+      "ru": {
+        "value": "Офисная вечеринка",
+        "romanization": "Ofisnaya vecherinka"
+      },
+      "sk": {
+        "value": "Firemná párty"
+      },
+      "sl": {
+        "value": "Službena zabava"
+      },
+      "sq": {
+        "value": "Festë zyre"
+      },
+      "sv": {
+        "value": "Firmafest",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sherehe ya Ofisini"
+      },
+      "th": {
+        "value": "ปาร์ตี้ที่ทำงาน",
+        "romanization": "pati thi tham ngan"
+      },
+      "tr": {
+        "value": "Ofis partisi"
+      },
+      "uk": {
+        "value": "Офісна вечірка",
+        "romanization": "Ofisna vechirka"
+      },
+      "ur": {
+        "value": "آفس پارٹی",
+        "romanization": "āfis pārṭī"
+      },
+      "uz": {
+        "value": "Ofis ziyofati"
+      },
+      "vi": {
+        "value": "Tiệc công ty"
+      },
+      "zh": {
+        "value": "公司聚会",
+        "romanization": "gōngsī jùhuì"
+      }
+    },
+    "theater_play": {
+      "with_image": true,
+      "ar": {
+        "value": "مسرحية",
+        "romanization": "masrahiyya"
+      },
+      "az": {
+        "value": "Teatr tamaşası"
+      },
+      "be": {
+        "value": "Тэатральная пастаноўка"
+      },
+      "bg": {
+        "value": "Театрална постановка",
+        "romanization": "Teatralna postanovka"
+      },
+      "bn": {
+        "value": "মঞ্চনাটক",
+        "romanization": "monchonaṭok"
+      },
+      "ca": {
+        "value": "Obra de teatre",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Divadelní hra"
+      },
+      "da": {
+        "value": "Teaterstykke",
+        "article": "et"
+      },
+      "de": {
+        "value": "Theaterstück",
+        "article": "das"
+      },
+      "el": {
+        "value": "Θεατρική παράσταση",
+        "article": "η",
+        "romanization": "Theatriki parastasi"
+      },
+      "en": {
+        "value": "Theater play"
+      },
+      "es": {
+        "value": "Obra de teatro",
+        "article": "la"
+      },
+      "fa": {
+        "value": "نمایش تئاتر",
+        "romanization": "namayesh-e te'atr"
+      },
+      "fi": {
+        "value": "Näytelmä"
+      },
+      "fil": {
+        "value": "Dula"
+      },
+      "fr": {
+        "value": "Pièce de théâtre",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Dráma amharclainne"
+      },
+      "ha": {
+        "value": "Wasan kwaikwayo"
+      },
+      "he": {
+        "value": "הצגה",
+        "romanization": "hatsaga"
+      },
+      "hi": {
+        "value": "नाटक",
+        "romanization": "nāṭak"
+      },
+      "hu": {
+        "value": "Színdarab"
+      },
+      "hr": {
+        "value": "Kazališna predstava"
+      },
+      "id": {
+        "value": "Pertunjukan teater"
+      },
+      "is": {
+        "value": "Leiksýning"
+      },
+      "it": {
+        "value": "Spettacolo teatrale",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "演劇",
+        "hiragana": "えんげき",
+        "katakana": "エンゲキ",
+        "kanji": "演劇",
+        "romanization": "engeki"
+      },
+      "ko": {
+        "value": "연극",
+        "romanization": "yeongeuk"
+      },
+      "lt": {
+        "value": "Teatro spektaklis"
+      },
+      "lv": {
+        "value": "Teātra izrāde"
+      },
+      "mn": {
+        "value": "Театрын жүжиг",
+        "romanization": "Teatryn jüjig"
+      },
+      "ms": {
+        "value": "Pementasan teater"
+      },
+      "nb": {
+        "value": "Teaterstykke",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Toneelstuk",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Sztuka teatralna"
+      },
+      "pt-BR": {
+        "value": "Peça de teatro",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Peça de teatro",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Piesă de teatru"
+      },
+      "ru": {
+        "value": "Пьеса",
+        "romanization": "Pyesa"
+      },
+      "sk": {
+        "value": "Divadelná hra"
+      },
+      "sl": {
+        "value": "Gledališka predstava"
+      },
+      "sq": {
+        "value": "Shfaqje teatrale"
+      },
+      "sv": {
+        "value": "Teaterpjäs",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tamthilia"
+      },
+      "th": {
+        "value": "ละครเวที",
+        "romanization": "lakhon wethi"
+      },
+      "tr": {
+        "value": "Tiyatro oyunu"
+      },
+      "uk": {
+        "value": "Театральна вистава",
+        "romanization": "Teatralna vystava"
+      },
+      "ur": {
+        "value": "تھیٹر ڈرامہ",
+        "romanization": "theṭar ḍrāma"
+      },
+      "uz": {
+        "value": "Teatr spektakli"
+      },
+      "vi": {
+        "value": "Vở kịch"
+      },
+      "zh": {
+        "value": "话剧",
+        "romanization": "huàjù"
+      }
+    }
+  }
+}

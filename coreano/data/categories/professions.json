@@ -1,0 +1,2012 @@
+{
+  "default": {
+    "doctor": {
+      "ar": {
+        "value": "طبيب",
+        "romanization": "tabib"
+      },
+      "az": {
+        "value": "Həkim"
+      },
+      "be": {
+        "value": "Лекар"
+      },
+      "bg": {
+        "value": "Лекар",
+        "romanization": "Lekar"
+      },
+      "bn": {
+        "value": "ডাক্তার",
+        "romanization": "ḍaktar"
+      },
+      "ca": {
+        "value": "Metge",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Lékař"
+      },
+      "da": {
+        "value": "Læge",
+        "article": "en"
+      },
+      "de": {
+        "value": "Arzt",
+        "article": "der"
+      },
+      "el": {
+        "value": "Γιατρός",
+        "article": "ο",
+        "romanization": "Giatros"
+      },
+      "en": {
+        "value": "Doctor"
+      },
+      "es": {
+        "value": "Médico",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پزشک",
+        "romanization": "pezeshk"
+      },
+      "fi": {
+        "value": "Lääkäri"
+      },
+      "fil": {
+        "value": "Doktor"
+      },
+      "fr": {
+        "value": "Médecin",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Dochtúir"
+      },
+      "ha": {
+        "value": "Likita"
+      },
+      "he": {
+        "value": "רופא",
+        "romanization": "rofe"
+      },
+      "hi": {
+        "value": "डॉक्टर",
+        "romanization": "ḍokṭar"
+      },
+      "hu": {
+        "value": "Orvos"
+      },
+      "hr": {
+        "value": "Liječnik"
+      },
+      "id": {
+        "value": "Dokter"
+      },
+      "is": {
+        "value": "Læknir"
+      },
+      "it": {
+        "value": "Medico",
+        "article": "il"
+      },
+      "ja": {
+        "value": "医師",
+        "hiragana": "いし",
+        "katakana": "イシ",
+        "kanji": "医師",
+        "romanization": "ishi"
+      },
+      "ko": {
+        "value": "의사",
+        "romanization": "uisa"
+      },
+      "lt": {
+        "value": "Gydytojas"
+      },
+      "lv": {
+        "value": "Ārsts"
+      },
+      "mn": {
+        "value": "Эмч",
+        "romanization": "Emch"
+      },
+      "ms": {
+        "value": "Doktor"
+      },
+      "nb": {
+        "value": "Lege",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Arts",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lekarz"
+      },
+      "pt-BR": {
+        "value": "Médico",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Médico",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Medic"
+      },
+      "ru": {
+        "value": "Врач",
+        "romanization": "Vrach"
+      },
+      "sk": {
+        "value": "Lekár"
+      },
+      "sl": {
+        "value": "Zdravnik"
+      },
+      "sq": {
+        "value": "Mjek"
+      },
+      "sv": {
+        "value": "Läkare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Daktari"
+      },
+      "th": {
+        "value": "แพทย์",
+        "romanization": "phaet"
+      },
+      "tr": {
+        "value": "Doktor"
+      },
+      "uk": {
+        "value": "Лікар",
+        "romanization": "Likar"
+      },
+      "ur": {
+        "value": "ڈاکٹر",
+        "romanization": "ḍākṭar"
+      },
+      "uz": {
+        "value": "Shifokor"
+      },
+      "vi": {
+        "value": "Bác sĩ"
+      },
+      "zh": {
+        "value": "医生",
+        "romanization": "yīshēng"
+      }
+    },
+    "teacher": {
+      "with_image": true,
+      "ar": {
+        "value": "معلم",
+        "romanization": "mu'allim"
+      },
+      "az": {
+        "value": "Müəllim"
+      },
+      "be": {
+        "value": "Настаўнік"
+      },
+      "bg": {
+        "value": "Учител",
+        "romanization": "Uchitel"
+      },
+      "bn": {
+        "value": "শিক্ষক",
+        "romanization": "shikkhok"
+      },
+      "ca": {
+        "value": "Professor",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Učitel"
+      },
+      "da": {
+        "value": "Lærer",
+        "article": "en"
+      },
+      "de": {
+        "value": "Lehrer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Δάσκαλος",
+        "article": "ο",
+        "romanization": "Daskalos"
+      },
+      "en": {
+        "value": "Teacher"
+      },
+      "es": {
+        "value": "Profesor",
+        "article": "el"
+      },
+      "fa": {
+        "value": "معلم",
+        "romanization": "mo'allem"
+      },
+      "fi": {
+        "value": "Opettaja"
+      },
+      "fil": {
+        "value": "Guro"
+      },
+      "fr": {
+        "value": "Professeur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Múinteoir"
+      },
+      "ha": {
+        "value": "Malami"
+      },
+      "he": {
+        "value": "מורה",
+        "romanization": "more"
+      },
+      "hi": {
+        "value": "शिक्षक",
+        "romanization": "shikshak"
+      },
+      "hu": {
+        "value": "Tanár"
+      },
+      "hr": {
+        "value": "Učitelj"
+      },
+      "id": {
+        "value": "Guru"
+      },
+      "is": {
+        "value": "Kennari"
+      },
+      "it": {
+        "value": "Insegnante",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "教師",
+        "hiragana": "きょうし",
+        "katakana": "キョウシ",
+        "kanji": "教師",
+        "romanization": "kyōshi"
+      },
+      "ko": {
+        "value": "교사",
+        "romanization": "gyosa"
+      },
+      "lt": {
+        "value": "Mokytojas"
+      },
+      "lv": {
+        "value": "Skolotājs"
+      },
+      "mn": {
+        "value": "Багш",
+        "romanization": "Bagsh"
+      },
+      "ms": {
+        "value": "Guru"
+      },
+      "nb": {
+        "value": "Lærer",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Leraar",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Nauczyciel"
+      },
+      "pt-BR": {
+        "value": "Professor",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Professor",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Profesor"
+      },
+      "ru": {
+        "value": "Учитель",
+        "romanization": "Uchitel"
+      },
+      "sk": {
+        "value": "Učiteľ"
+      },
+      "sl": {
+        "value": "Učitelj"
+      },
+      "sq": {
+        "value": "Mësues"
+      },
+      "sv": {
+        "value": "Lärare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mwalimu"
+      },
+      "th": {
+        "value": "ครู",
+        "romanization": "khru"
+      },
+      "tr": {
+        "value": "Öğretmen"
+      },
+      "uk": {
+        "value": "Вчитель",
+        "romanization": "Vchytel"
+      },
+      "ur": {
+        "value": "استاد",
+        "romanization": "ustād"
+      },
+      "uz": {
+        "value": "O‘qituvchi"
+      },
+      "vi": {
+        "value": "Giáo viên"
+      },
+      "zh": {
+        "value": "老师",
+        "romanization": "lǎoshī"
+      }
+    },
+    "nurse": {
+      "ar": {
+        "value": "ممرض",
+        "romanization": "mumarrid"
+      },
+      "az": {
+        "value": "Tibb bacısı"
+      },
+      "be": {
+        "value": "Медсястра"
+      },
+      "bg": {
+        "value": "Медицинска сестра",
+        "romanization": "Meditsinska sestra"
+      },
+      "bn": {
+        "value": "নার্স",
+        "romanization": "nars"
+      },
+      "ca": {
+        "value": "Infermer",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Zdravotní sestra"
+      },
+      "da": {
+        "value": "Sygeplejerske",
+        "article": "en"
+      },
+      "de": {
+        "value": "Krankenpfleger",
+        "article": "der"
+      },
+      "el": {
+        "value": "Νοσηλευτής",
+        "article": "ο",
+        "romanization": "Nosileftis"
+      },
+      "en": {
+        "value": "Nurse"
+      },
+      "es": {
+        "value": "Enfermero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پرستار",
+        "romanization": "parastar"
+      },
+      "fi": {
+        "value": "Sairaanhoitaja"
+      },
+      "fil": {
+        "value": "Nars"
+      },
+      "fr": {
+        "value": "Infirmier",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Altra"
+      },
+      "ha": {
+        "value": "Ma’aikacin jinya"
+      },
+      "he": {
+        "value": "אח",
+        "romanization": "akh"
+      },
+      "hi": {
+        "value": "नर्स",
+        "romanization": "nars"
+      },
+      "hu": {
+        "value": "Ápoló"
+      },
+      "hr": {
+        "value": "Medicinska sestra"
+      },
+      "id": {
+        "value": "Perawat"
+      },
+      "is": {
+        "value": "Hjúkrunarfræðingur"
+      },
+      "it": {
+        "value": "Infermiere",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "看護師",
+        "hiragana": "かんごし",
+        "katakana": "カンゴシ",
+        "kanji": "看護師",
+        "romanization": "kangoshi"
+      },
+      "ko": {
+        "value": "간호사",
+        "romanization": "ganhosa"
+      },
+      "lt": {
+        "value": "Slaugytojas"
+      },
+      "lv": {
+        "value": "Medmāsa"
+      },
+      "mn": {
+        "value": "Сувилагч",
+        "romanization": "Suvilagch"
+      },
+      "ms": {
+        "value": "Jururawat"
+      },
+      "nb": {
+        "value": "Sykepleier",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Verpleegkundige",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pielęgniarka"
+      },
+      "pt-BR": {
+        "value": "Enfermeiro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Enfermeiro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Asistent medical"
+      },
+      "ru": {
+        "value": "Медсестра",
+        "romanization": "Medsestra"
+      },
+      "sk": {
+        "value": "Zdravotná sestra"
+      },
+      "sl": {
+        "value": "Medicinska sestra"
+      },
+      "sq": {
+        "value": "Infermier"
+      },
+      "sv": {
+        "value": "Sjuksköterska",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Muuguzi"
+      },
+      "th": {
+        "value": "พยาบาล",
+        "romanization": "phayaban"
+      },
+      "tr": {
+        "value": "Hemşire"
+      },
+      "uk": {
+        "value": "Медсестра",
+        "romanization": "Medsestra"
+      },
+      "ur": {
+        "value": "نرس",
+        "romanization": "nars"
+      },
+      "uz": {
+        "value": "Hamshira"
+      },
+      "vi": {
+        "value": "Y tá"
+      },
+      "zh": {
+        "value": "护士",
+        "romanization": "hùshì"
+      }
+    },
+    "policeman": {
+      "with_image": true,
+      "ar": {
+        "value": "شرطي",
+        "romanization": "shurti"
+      },
+      "az": {
+        "value": "Polis"
+      },
+      "be": {
+        "value": "Паліцэйскі"
+      },
+      "bg": {
+        "value": "Полицай",
+        "romanization": "Politsay"
+      },
+      "bn": {
+        "value": "পুলিশ",
+        "romanization": "pulish"
+      },
+      "ca": {
+        "value": "Policia",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Policista"
+      },
+      "da": {
+        "value": "Politibetjent",
+        "article": "en"
+      },
+      "de": {
+        "value": "Polizist",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αστυνομικός",
+        "article": "ο",
+        "romanization": "Astynomikos"
+      },
+      "en": {
+        "value": "Policeman"
+      },
+      "es": {
+        "value": "Policía",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پلیس",
+        "romanization": "polis"
+      },
+      "fi": {
+        "value": "Poliisi"
+      },
+      "fil": {
+        "value": "Pulis"
+      },
+      "fr": {
+        "value": "Policier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Garda"
+      },
+      "ha": {
+        "value": "Ɗan sanda"
+      },
+      "he": {
+        "value": "שוטר",
+        "romanization": "shoter"
+      },
+      "hi": {
+        "value": "पुलिसकर्मी",
+        "romanization": "puliskarmī"
+      },
+      "hu": {
+        "value": "Rendőr"
+      },
+      "hr": {
+        "value": "Policajac"
+      },
+      "id": {
+        "value": "Polisi"
+      },
+      "is": {
+        "value": "Lögreglumaður"
+      },
+      "it": {
+        "value": "Poliziotto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "警察官",
+        "hiragana": "けいさつかん",
+        "katakana": "ケイサツカン",
+        "kanji": "警察官",
+        "romanization": "keisatsukan"
+      },
+      "ko": {
+        "value": "경찰관",
+        "romanization": "gyeongchalgwan"
+      },
+      "lt": {
+        "value": "Policininkas"
+      },
+      "lv": {
+        "value": "Policists"
+      },
+      "mn": {
+        "value": "Цагдаа",
+        "romanization": "Tsagdaa"
+      },
+      "ms": {
+        "value": "Anggota polis"
+      },
+      "nb": {
+        "value": "Politibetjent",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Politieagent",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Policjant"
+      },
+      "pt-BR": {
+        "value": "Policial",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Polícia",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Polițist"
+      },
+      "ru": {
+        "value": "Полицейский",
+        "romanization": "Politseyskiy"
+      },
+      "sk": {
+        "value": "Policajt"
+      },
+      "sl": {
+        "value": "Policist"
+      },
+      "sq": {
+        "value": "Polic"
+      },
+      "sv": {
+        "value": "Polis",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Polisi"
+      },
+      "th": {
+        "value": "ตำรวจ",
+        "romanization": "tamruat"
+      },
+      "tr": {
+        "value": "Polis"
+      },
+      "uk": {
+        "value": "Поліцейський",
+        "romanization": "Politseyskyy"
+      },
+      "ur": {
+        "value": "پولیس والا",
+        "romanization": "pulis wālā"
+      },
+      "uz": {
+        "value": "Politsiyachi"
+      },
+      "vi": {
+        "value": "Cảnh sát"
+      },
+      "zh": {
+        "value": "警察",
+        "romanization": "jǐngchá"
+      }
+    },
+    "firefighter": {
+      "with_image": true,
+      "ar": {
+        "value": "رجل إطفاء",
+        "romanization": "rajul itfa'"
+      },
+      "az": {
+        "value": "Yanğınsöndürən"
+      },
+      "be": {
+        "value": "Пажарнік"
+      },
+      "bg": {
+        "value": "Пожарникар",
+        "romanization": "Pozharnikar"
+      },
+      "bn": {
+        "value": "দমকলকর্মী",
+        "romanization": "domkolkormi"
+      },
+      "ca": {
+        "value": "Bomber",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Hasič"
+      },
+      "da": {
+        "value": "Brandmand",
+        "article": "en"
+      },
+      "de": {
+        "value": "Feuerwehrmann",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πυροσβέστης",
+        "article": "ο",
+        "romanization": "Pyrosvestis"
+      },
+      "en": {
+        "value": "Firefighter"
+      },
+      "es": {
+        "value": "Bombero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آتش‌نشان",
+        "romanization": "atash-neshan"
+      },
+      "fi": {
+        "value": "Palomies"
+      },
+      "fil": {
+        "value": "Bumbero"
+      },
+      "fr": {
+        "value": "Pompier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Comhraiceoir dóiteáin"
+      },
+      "ha": {
+        "value": "Mai kashe gobara"
+      },
+      "he": {
+        "value": "כבאי",
+        "romanization": "kabai"
+      },
+      "hi": {
+        "value": "दमकलकर्मी",
+        "romanization": "damkalkarmī"
+      },
+      "hu": {
+        "value": "Tűzoltó"
+      },
+      "hr": {
+        "value": "Vatrogasac"
+      },
+      "id": {
+        "value": "Pemadam kebakaran"
+      },
+      "is": {
+        "value": "Slökkviliðsmaður"
+      },
+      "it": {
+        "value": "Vigile del fuoco",
+        "article": "il"
+      },
+      "ja": {
+        "value": "消防士",
+        "hiragana": "しょうぼうし",
+        "katakana": "ショウボウシ",
+        "kanji": "消防士",
+        "romanization": "shōbōshi"
+      },
+      "ko": {
+        "value": "소방관",
+        "romanization": "sobanggwan"
+      },
+      "lt": {
+        "value": "Ugniagesys"
+      },
+      "lv": {
+        "value": "Ugunsdzēsējs"
+      },
+      "mn": {
+        "value": "Гал сөнөөгч",
+        "romanization": "Gal sönöögch"
+      },
+      "ms": {
+        "value": "Ahli bomba"
+      },
+      "nb": {
+        "value": "Brannmann",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Brandweerman",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Strażak"
+      },
+      "pt-BR": {
+        "value": "Bombeiro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Bombeiro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pompier"
+      },
+      "ru": {
+        "value": "Пожарный",
+        "romanization": "Pozharnyy"
+      },
+      "sk": {
+        "value": "Hasič"
+      },
+      "sl": {
+        "value": "Gasilec"
+      },
+      "sq": {
+        "value": "Zjarrfikës"
+      },
+      "sv": {
+        "value": "Brandman",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mzima moto"
+      },
+      "th": {
+        "value": "นักผจญเพลิง",
+        "romanization": "nak phachon phloeng"
+      },
+      "tr": {
+        "value": "İtfaiyeci"
+      },
+      "uk": {
+        "value": "Пожежник",
+        "romanization": "Pozhezhnyk"
+      },
+      "ur": {
+        "value": "فائر فائٹر",
+        "romanization": "fāir fāiṭar"
+      },
+      "uz": {
+        "value": "O‘t o‘chiruvchi"
+      },
+      "vi": {
+        "value": "Lính cứu hỏa"
+      },
+      "zh": {
+        "value": "消防队员",
+        "romanization": "xiāofáng duìyuán"
+      }
+    },
+    "driver": {
+      "with_image": true,
+      "ar": {
+        "value": "سائق",
+        "romanization": "sa'iq"
+      },
+      "az": {
+        "value": "Sürücü"
+      },
+      "be": {
+        "value": "Кіроўца"
+      },
+      "bg": {
+        "value": "Шофьор",
+        "romanization": "Shofyor"
+      },
+      "bn": {
+        "value": "চালক",
+        "romanization": "chalok"
+      },
+      "ca": {
+        "value": "Conductor",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Řidič"
+      },
+      "da": {
+        "value": "Chauffør",
+        "article": "en"
+      },
+      "de": {
+        "value": "Fahrer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Οδηγός",
+        "article": "ο",
+        "romanization": "Odigos"
+      },
+      "en": {
+        "value": "Driver"
+      },
+      "es": {
+        "value": "Conductor",
+        "article": "el"
+      },
+      "fa": {
+        "value": "راننده",
+        "romanization": "ranandeh"
+      },
+      "fi": {
+        "value": "Kuljettaja"
+      },
+      "fil": {
+        "value": "Tsuper"
+      },
+      "fr": {
+        "value": "Chauffeur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tiománaí"
+      },
+      "ha": {
+        "value": "Direba"
+      },
+      "he": {
+        "value": "נהג",
+        "romanization": "nahag"
+      },
+      "hi": {
+        "value": "ड्राइवर",
+        "romanization": "ḍrāivar"
+      },
+      "hu": {
+        "value": "Sofőr"
+      },
+      "hr": {
+        "value": "Vozač"
+      },
+      "id": {
+        "value": "Pengemudi"
+      },
+      "is": {
+        "value": "Bílstjóri"
+      },
+      "it": {
+        "value": "Autista",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "運転手",
+        "hiragana": "うんてんしゅ",
+        "katakana": "ウンテンシュ",
+        "kanji": "運転手",
+        "romanization": "untenshu"
+      },
+      "ko": {
+        "value": "운전사",
+        "romanization": "unjeonsa"
+      },
+      "lt": {
+        "value": "Vairuotojas"
+      },
+      "lv": {
+        "value": "Autovadītājs"
+      },
+      "mn": {
+        "value": "Жолооч",
+        "romanization": "Jolooch"
+      },
+      "ms": {
+        "value": "Pemandu"
+      },
+      "nb": {
+        "value": "Sjåfør",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Chauffeur",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kierowca"
+      },
+      "pt-BR": {
+        "value": "Motorista",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Motorista",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Șofer"
+      },
+      "ru": {
+        "value": "Водитель",
+        "romanization": "Voditel"
+      },
+      "sk": {
+        "value": "Vodič"
+      },
+      "sl": {
+        "value": "Voznik"
+      },
+      "sq": {
+        "value": "Shofer"
+      },
+      "sv": {
+        "value": "Chaufför",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Dereva"
+      },
+      "th": {
+        "value": "พนักงานขับรถ",
+        "romanization": "phanakngan khap rot"
+      },
+      "tr": {
+        "value": "Şoför"
+      },
+      "uk": {
+        "value": "Водій",
+        "romanization": "Vodiy"
+      },
+      "ur": {
+        "value": "ڈرائیور",
+        "romanization": "ḍrāiwar"
+      },
+      "uz": {
+        "value": "Haydovchi"
+      },
+      "vi": {
+        "value": "Tài xế"
+      },
+      "zh": {
+        "value": "司机",
+        "romanization": "sījī"
+      }
+    },
+    "cook": {
+      "with_image": true,
+      "ar": {
+        "value": "طاهي",
+        "romanization": "tahi"
+      },
+      "az": {
+        "value": "Aşpaz"
+      },
+      "be": {
+        "value": "Кухар"
+      },
+      "bg": {
+        "value": "Готвач",
+        "romanization": "Gotvach"
+      },
+      "bn": {
+        "value": "রাঁধুনি",
+        "romanization": "randhuni"
+      },
+      "ca": {
+        "value": "Cuiner",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kuchař"
+      },
+      "da": {
+        "value": "Kok",
+        "article": "en"
+      },
+      "de": {
+        "value": "Koch",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μάγειρας",
+        "article": "ο",
+        "romanization": "Mageiras"
+      },
+      "en": {
+        "value": "Cook"
+      },
+      "es": {
+        "value": "Cocinero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آشپز",
+        "romanization": "ashpaz"
+      },
+      "fi": {
+        "value": "Kokki"
+      },
+      "fil": {
+        "value": "Kusinero"
+      },
+      "fr": {
+        "value": "Cuisinier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cócaire"
+      },
+      "ha": {
+        "value": "Mai dafa abinci"
+      },
+      "he": {
+        "value": "טבח",
+        "romanization": "tabakh"
+      },
+      "hi": {
+        "value": "रसोइया",
+        "romanization": "rasoiyā"
+      },
+      "hu": {
+        "value": "Szakács"
+      },
+      "hr": {
+        "value": "Kuhar"
+      },
+      "id": {
+        "value": "Juru masak"
+      },
+      "is": {
+        "value": "Kokkur"
+      },
+      "it": {
+        "value": "Cuoco",
+        "article": "il"
+      },
+      "ja": {
+        "value": "料理人",
+        "hiragana": "りょうりにん",
+        "katakana": "リョウリニン",
+        "kanji": "料理人",
+        "romanization": "ryōrinin"
+      },
+      "ko": {
+        "value": "요리사",
+        "romanization": "yorisa"
+      },
+      "lt": {
+        "value": "Virėjas"
+      },
+      "lv": {
+        "value": "Pavārs"
+      },
+      "mn": {
+        "value": "Тогооч",
+        "romanization": "Togooch"
+      },
+      "ms": {
+        "value": "Tukang masak"
+      },
+      "nb": {
+        "value": "Kokk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kok",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kucharz"
+      },
+      "pt-BR": {
+        "value": "Cozinheiro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cozinheiro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Bucătar"
+      },
+      "ru": {
+        "value": "Повар",
+        "romanization": "Povar"
+      },
+      "sk": {
+        "value": "Kuchár"
+      },
+      "sl": {
+        "value": "Kuhar"
+      },
+      "sq": {
+        "value": "Kuzhinier"
+      },
+      "sv": {
+        "value": "Kock",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mpishi"
+      },
+      "th": {
+        "value": "พ่อครัว",
+        "romanization": "pho khrua"
+      },
+      "tr": {
+        "value": "Aşçı"
+      },
+      "uk": {
+        "value": "Кухар",
+        "romanization": "Kukhar"
+      },
+      "ur": {
+        "value": "باورچی",
+        "romanization": "bāwarchī"
+      },
+      "uz": {
+        "value": "Oshpaz"
+      },
+      "vi": {
+        "value": "Đầu bếp"
+      },
+      "zh": {
+        "value": "厨师",
+        "romanization": "chúshī"
+      }
+    },
+    "waiter": {
+      "with_image": true,
+      "ar": {
+        "value": "نادل",
+        "romanization": "nadil"
+      },
+      "az": {
+        "value": "Ofisiant"
+      },
+      "be": {
+        "value": "Афіцыянт"
+      },
+      "bg": {
+        "value": "Сервитьор",
+        "romanization": "Servityor"
+      },
+      "bn": {
+        "value": "ওয়েটার",
+        "romanization": "oyeṭar"
+      },
+      "ca": {
+        "value": "Cambrer",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Číšník"
+      },
+      "da": {
+        "value": "Tjener",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kellner",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σερβιτόρος",
+        "article": "ο",
+        "romanization": "Servitoros"
+      },
+      "en": {
+        "value": "Waiter"
+      },
+      "es": {
+        "value": "Camarero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "گارسون",
+        "romanization": "garson"
+      },
+      "fi": {
+        "value": "Tarjoilija"
+      },
+      "fil": {
+        "value": "Waiter"
+      },
+      "fr": {
+        "value": "Serveur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Freastalaí"
+      },
+      "ha": {
+        "value": "Mai hidima"
+      },
+      "he": {
+        "value": "מלצר",
+        "romanization": "meltsar"
+      },
+      "hi": {
+        "value": "वेटर",
+        "romanization": "veṭar"
+      },
+      "hu": {
+        "value": "Pincér"
+      },
+      "hr": {
+        "value": "Konobar"
+      },
+      "id": {
+        "value": "Pelayan"
+      },
+      "is": {
+        "value": "Þjónn"
+      },
+      "it": {
+        "value": "Cameriere",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ウェイター",
+        "hiragana": "うぇいたー",
+        "katakana": "ウェイター",
+        "romanization": "weitā"
+      },
+      "ko": {
+        "value": "웨이터",
+        "romanization": "weiteo"
+      },
+      "lt": {
+        "value": "Padavėjas"
+      },
+      "lv": {
+        "value": "Viesmīlis"
+      },
+      "mn": {
+        "value": "Зөөгч",
+        "romanization": "Zöögch"
+      },
+      "ms": {
+        "value": "Pelayan"
+      },
+      "nb": {
+        "value": "Servitør",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Ober",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kelner"
+      },
+      "pt-BR": {
+        "value": "Garçom",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Empregado de mesa",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ospătar"
+      },
+      "ru": {
+        "value": "Официант",
+        "romanization": "Ofitsiant"
+      },
+      "sk": {
+        "value": "Čašník"
+      },
+      "sl": {
+        "value": "Natakar"
+      },
+      "sq": {
+        "value": "Kamarier"
+      },
+      "sv": {
+        "value": "Servitör",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mhudumu"
+      },
+      "th": {
+        "value": "พนักงานเสิร์ฟ",
+        "romanization": "phanakngan soep"
+      },
+      "tr": {
+        "value": "Garson"
+      },
+      "uk": {
+        "value": "Офіціант",
+        "romanization": "Ofitsiant"
+      },
+      "ur": {
+        "value": "ویٹر",
+        "romanization": "weṭar"
+      },
+      "uz": {
+        "value": "Ofitsiant"
+      },
+      "vi": {
+        "value": "Bồi bàn"
+      },
+      "zh": {
+        "value": "服务员",
+        "romanization": "fúwùyuán"
+      }
+    },
+    "actor": {
+      "ar": {
+        "value": "ممثل",
+        "romanization": "mumaththil"
+      },
+      "az": {
+        "value": "Aktyor"
+      },
+      "be": {
+        "value": "Акцёр"
+      },
+      "bg": {
+        "value": "Актьор",
+        "romanization": "Aktyor"
+      },
+      "bn": {
+        "value": "অভিনেতা",
+        "romanization": "obhineta"
+      },
+      "ca": {
+        "value": "Actor",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Herec"
+      },
+      "da": {
+        "value": "Skuespiller",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schauspieler",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ηθοποιός",
+        "article": "ο",
+        "romanization": "Ithopoios"
+      },
+      "en": {
+        "value": "Actor"
+      },
+      "es": {
+        "value": "Actor",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بازیگر",
+        "romanization": "bazigar"
+      },
+      "fi": {
+        "value": "Näyttelijä"
+      },
+      "fil": {
+        "value": "Artista"
+      },
+      "fr": {
+        "value": "Acteur",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Aisteoir"
+      },
+      "ha": {
+        "value": "Ɗan wasan kwaikwayo"
+      },
+      "he": {
+        "value": "שחקן",
+        "romanization": "sakhkan"
+      },
+      "hi": {
+        "value": "अभिनेता",
+        "romanization": "abhinetā"
+      },
+      "hu": {
+        "value": "Színész"
+      },
+      "hr": {
+        "value": "Glumac"
+      },
+      "id": {
+        "value": "Aktor"
+      },
+      "is": {
+        "value": "Leikari"
+      },
+      "it": {
+        "value": "Attore",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "俳優",
+        "hiragana": "はいゆう",
+        "katakana": "ハイユウ",
+        "kanji": "俳優",
+        "romanization": "haiyū"
+      },
+      "ko": {
+        "value": "배우",
+        "romanization": "baeu"
+      },
+      "lt": {
+        "value": "Aktorius"
+      },
+      "lv": {
+        "value": "Aktieris"
+      },
+      "mn": {
+        "value": "Жүжигчин",
+        "romanization": "Jüjigchin"
+      },
+      "ms": {
+        "value": "Pelakon"
+      },
+      "nb": {
+        "value": "Skuespiller",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Acteur",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Aktor"
+      },
+      "pt-BR": {
+        "value": "Ator",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ator",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Actor"
+      },
+      "ru": {
+        "value": "Актёр",
+        "romanization": "Aktër"
+      },
+      "sk": {
+        "value": "Herec"
+      },
+      "sl": {
+        "value": "Igralec"
+      },
+      "sq": {
+        "value": "Aktor"
+      },
+      "sv": {
+        "value": "Skådespelare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Muigizaji"
+      },
+      "th": {
+        "value": "นักแสดง",
+        "romanization": "nak sadaeng"
+      },
+      "tr": {
+        "value": "Aktör"
+      },
+      "uk": {
+        "value": "Актор",
+        "romanization": "Aktor"
+      },
+      "ur": {
+        "value": "اداکار",
+        "romanization": "adākār"
+      },
+      "uz": {
+        "value": "Aktyor"
+      },
+      "vi": {
+        "value": "Diễn viên"
+      },
+      "zh": {
+        "value": "演员",
+        "romanization": "yǎnyuán"
+      }
+    },
+    "singer": {
+      "with_image": true,
+      "ar": {
+        "value": "مغني",
+        "romanization": "mughanni"
+      },
+      "az": {
+        "value": "Müğənni"
+      },
+      "be": {
+        "value": "Спявак"
+      },
+      "bg": {
+        "value": "Певец",
+        "romanization": "Pevets"
+      },
+      "bn": {
+        "value": "গায়ক",
+        "romanization": "gayok"
+      },
+      "ca": {
+        "value": "Cantant",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Zpěvák"
+      },
+      "da": {
+        "value": "Sanger",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sänger",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τραγουδιστής",
+        "article": "ο",
+        "romanization": "Tragoudistis"
+      },
+      "en": {
+        "value": "Singer"
+      },
+      "es": {
+        "value": "Cantante",
+        "article": "el"
+      },
+      "fa": {
+        "value": "خواننده",
+        "romanization": "khanandeh"
+      },
+      "fi": {
+        "value": "Laulaja"
+      },
+      "fil": {
+        "value": "Mang-aawit"
+      },
+      "fr": {
+        "value": "Chanteur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Amhránaí"
+      },
+      "ha": {
+        "value": "Mawaƙi"
+      },
+      "he": {
+        "value": "זמר",
+        "romanization": "zamar"
+      },
+      "hi": {
+        "value": "गायक",
+        "romanization": "gāyak"
+      },
+      "hu": {
+        "value": "Énekes"
+      },
+      "hr": {
+        "value": "Pjevač"
+      },
+      "id": {
+        "value": "Penyanyi"
+      },
+      "is": {
+        "value": "Söngvari"
+      },
+      "it": {
+        "value": "Cantante",
+        "article": "il"
+      },
+      "ja": {
+        "value": "歌手",
+        "hiragana": "かしゅ",
+        "katakana": "カシュ",
+        "kanji": "歌手",
+        "romanization": "kashu"
+      },
+      "ko": {
+        "value": "가수",
+        "romanization": "gasu"
+      },
+      "lt": {
+        "value": "Dainininkas"
+      },
+      "lv": {
+        "value": "Dziedātājs"
+      },
+      "mn": {
+        "value": "Дуучин",
+        "romanization": "Duuchin"
+      },
+      "ms": {
+        "value": "Penyanyi"
+      },
+      "nb": {
+        "value": "Sanger",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Zanger",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Piosenkarz"
+      },
+      "pt-BR": {
+        "value": "Cantor",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cantor",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cântăreț"
+      },
+      "ru": {
+        "value": "Певец",
+        "romanization": "Pevets"
+      },
+      "sk": {
+        "value": "Spevák"
+      },
+      "sl": {
+        "value": "Pevec"
+      },
+      "sq": {
+        "value": "Këngëtar"
+      },
+      "sv": {
+        "value": "Sångare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mwimbaji"
+      },
+      "th": {
+        "value": "นักร้อง",
+        "romanization": "nak rong"
+      },
+      "tr": {
+        "value": "Şarkıcı"
+      },
+      "uk": {
+        "value": "Співак",
+        "romanization": "Spivak"
+      },
+      "ur": {
+        "value": "گلوکار",
+        "romanization": "gulūkār"
+      },
+      "uz": {
+        "value": "Qo‘shiqchi"
+      },
+      "vi": {
+        "value": "Ca sĩ"
+      },
+      "zh": {
+        "value": "歌手",
+        "romanization": "gēshǒu"
+      }
+    },
+    "pilot": {
+      "with_image": true,
+      "ar": {
+        "value": "طيار",
+        "romanization": "tayyar"
+      },
+      "az": {
+        "value": "Pilot"
+      },
+      "be": {
+        "value": "Пілот"
+      },
+      "bg": {
+        "value": "Пилот",
+        "romanization": "Pilot"
+      },
+      "bn": {
+        "value": "পাইলট",
+        "romanization": "pailoṭ"
+      },
+      "ca": {
+        "value": "Pilot",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Pilot"
+      },
+      "da": {
+        "value": "Pilot",
+        "article": "en"
+      },
+      "de": {
+        "value": "Pilot",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πιλότος",
+        "article": "ο",
+        "romanization": "Pilotos"
+      },
+      "en": {
+        "value": "Pilot"
+      },
+      "es": {
+        "value": "Piloto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "خلبان",
+        "romanization": "khalaban"
+      },
+      "fi": {
+        "value": "Lentäjä"
+      },
+      "fil": {
+        "value": "Piloto"
+      },
+      "fr": {
+        "value": "Pilote",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Píolóta"
+      },
+      "ha": {
+        "value": "Matukin jirgi"
+      },
+      "he": {
+        "value": "טייס",
+        "romanization": "tayas"
+      },
+      "hi": {
+        "value": "पायलट",
+        "romanization": "pāyalaṭ"
+      },
+      "hu": {
+        "value": "Pilóta"
+      },
+      "hr": {
+        "value": "Pilot"
+      },
+      "id": {
+        "value": "Pilot"
+      },
+      "is": {
+        "value": "Flugmaður"
+      },
+      "it": {
+        "value": "Pilota",
+        "article": "il"
+      },
+      "ja": {
+        "value": "パイロット",
+        "hiragana": "ぱいろっと",
+        "katakana": "パイロット",
+        "romanization": "pairotto"
+      },
+      "ko": {
+        "value": "조종사",
+        "romanization": "jojongsa"
+      },
+      "lt": {
+        "value": "Pilotas"
+      },
+      "lv": {
+        "value": "Pilots"
+      },
+      "mn": {
+        "value": "Нисгэгч",
+        "romanization": "Nisgegch"
+      },
+      "ms": {
+        "value": "Juruterbang"
+      },
+      "nb": {
+        "value": "Pilot",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Piloot",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pilot"
+      },
+      "pt-BR": {
+        "value": "Piloto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Piloto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pilot"
+      },
+      "ru": {
+        "value": "Пилот",
+        "romanization": "Pilot"
+      },
+      "sk": {
+        "value": "Pilot"
+      },
+      "sl": {
+        "value": "Pilot"
+      },
+      "sq": {
+        "value": "Pilot"
+      },
+      "sv": {
+        "value": "Pilot",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Rubani"
+      },
+      "th": {
+        "value": "นักบิน",
+        "romanization": "nakbin"
+      },
+      "tr": {
+        "value": "Pilot"
+      },
+      "uk": {
+        "value": "Пілот",
+        "romanization": "Pilot"
+      },
+      "ur": {
+        "value": "پائلٹ",
+        "romanization": "pāilaṭ"
+      },
+      "uz": {
+        "value": "Uchuvchi"
+      },
+      "vi": {
+        "value": "Phi công"
+      },
+      "zh": {
+        "value": "飞行员",
+        "romanization": "fēixíngyuán"
+      }
+    }
+  }
+}

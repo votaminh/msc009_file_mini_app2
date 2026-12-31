@@ -1,0 +1,2688 @@
+{
+  "default": {
+    "salt": {
+      "with_image": true,
+      "ar": {
+        "value": "ملح",
+        "romanization": "milh"
+      },
+      "az": {
+        "value": "Duz"
+      },
+      "be": {
+        "value": "Соль"
+      },
+      "bg": {
+        "value": "Сол",
+        "romanization": "Sol"
+      },
+      "bn": {
+        "value": "লবণ",
+        "romanization": "lobon"
+      },
+      "ca": {
+        "value": "Sal",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Sůl"
+      },
+      "da": {
+        "value": "Salt"
+      },
+      "de": {
+        "value": "Salz",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αλάτι",
+        "article": "το",
+        "romanization": "Alati"
+      },
+      "en": {
+        "value": "Salt"
+      },
+      "es": {
+        "value": "Sal",
+        "article": "la"
+      },
+      "fa": {
+        "value": "نمک",
+        "romanization": "namak"
+      },
+      "fi": {
+        "value": "Suola"
+      },
+      "fil": {
+        "value": "Asin"
+      },
+      "fr": {
+        "value": "Sel",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Salann"
+      },
+      "ha": {
+        "value": "Gishiri"
+      },
+      "he": {
+        "value": "מלח",
+        "romanization": "melakh"
+      },
+      "hi": {
+        "value": "नमक",
+        "romanization": "namak"
+      },
+      "hu": {
+        "value": "Só"
+      },
+      "hr": {
+        "value": "Sol"
+      },
+      "id": {
+        "value": "Garam"
+      },
+      "is": {
+        "value": "Salt"
+      },
+      "it": {
+        "value": "Sale",
+        "article": "il"
+      },
+      "ja": {
+        "value": "塩",
+        "hiragana": "しお",
+        "katakana": "シオ",
+        "kanji": "塩",
+        "romanization": "shio"
+      },
+      "ko": {
+        "value": "소금",
+        "romanization": "sogeum"
+      },
+      "lt": {
+        "value": "Druska"
+      },
+      "lv": {
+        "value": "Sāls"
+      },
+      "mn": {
+        "value": "Давс",
+        "romanization": "Davs"
+      },
+      "ms": {
+        "value": "Garam"
+      },
+      "nb": {
+        "value": "Salt"
+      },
+      "nl": {
+        "value": "Zout",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Sól"
+      },
+      "pt-BR": {
+        "value": "Sal",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Sal",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sare"
+      },
+      "ru": {
+        "value": "Соль",
+        "romanization": "Sol"
+      },
+      "sk": {
+        "value": "Soľ"
+      },
+      "sl": {
+        "value": "Sol"
+      },
+      "sq": {
+        "value": "Kripë"
+      },
+      "sv": {
+        "value": "Salt"
+      },
+      "sw": {
+        "value": "Chumvi"
+      },
+      "th": {
+        "value": "เกลือ",
+        "romanization": "kluea"
+      },
+      "tr": {
+        "value": "Tuz"
+      },
+      "uk": {
+        "value": "Сіль",
+        "romanization": "Sil"
+      },
+      "ur": {
+        "value": "نمک",
+        "romanization": "namak"
+      },
+      "uz": {
+        "value": "Tuz"
+      },
+      "vi": {
+        "value": "Muối"
+      },
+      "zh": {
+        "value": "盐",
+        "romanization": "yán"
+      }
+    },
+    "sugar": {
+      "ar": {
+        "value": "سكر",
+        "romanization": "sukkar"
+      },
+      "az": {
+        "value": "Şəkər"
+      },
+      "be": {
+        "value": "Цукар"
+      },
+      "bg": {
+        "value": "Захар",
+        "romanization": "Zahar"
+      },
+      "bn": {
+        "value": "চিনি",
+        "romanization": "chini"
+      },
+      "ca": {
+        "value": "Sucre",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Cukr"
+      },
+      "da": {
+        "value": "Sukker"
+      },
+      "de": {
+        "value": "Zucker",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ζάχαρη",
+        "article": "η",
+        "romanization": "Zachari"
+      },
+      "en": {
+        "value": "Sugar"
+      },
+      "es": {
+        "value": "Azúcar",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شکر",
+        "romanization": "shekar"
+      },
+      "fi": {
+        "value": "Sokeri"
+      },
+      "fil": {
+        "value": "Asukal"
+      },
+      "fr": {
+        "value": "Sucre",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Siúcra"
+      },
+      "ha": {
+        "value": "Sukari"
+      },
+      "he": {
+        "value": "סוכר",
+        "romanization": "sukar"
+      },
+      "hi": {
+        "value": "चीनी",
+        "romanization": "chīnī"
+      },
+      "hu": {
+        "value": "Cukor"
+      },
+      "hr": {
+        "value": "Šećer"
+      },
+      "id": {
+        "value": "Gula"
+      },
+      "is": {
+        "value": "Sykur"
+      },
+      "it": {
+        "value": "Zucchero",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "砂糖",
+        "hiragana": "さとう",
+        "katakana": "サトウ",
+        "kanji": "砂糖",
+        "romanization": "satō"
+      },
+      "ko": {
+        "value": "설탕",
+        "romanization": "seoltang"
+      },
+      "lt": {
+        "value": "Cukrus"
+      },
+      "lv": {
+        "value": "Cukurs"
+      },
+      "mn": {
+        "value": "Элсэн чихэр",
+        "romanization": "Elsen chikher"
+      },
+      "ms": {
+        "value": "Gula"
+      },
+      "nb": {
+        "value": "Sukker"
+      },
+      "nl": {
+        "value": "Suiker",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Cukier"
+      },
+      "pt-BR": {
+        "value": "Açúcar",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Açúcar",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Zahăr"
+      },
+      "ru": {
+        "value": "Сахар",
+        "romanization": "Sakhar"
+      },
+      "sk": {
+        "value": "Cukor"
+      },
+      "sl": {
+        "value": "Sladkor"
+      },
+      "sq": {
+        "value": "Sheqer"
+      },
+      "sv": {
+        "value": "Socker"
+      },
+      "sw": {
+        "value": "Sukari"
+      },
+      "th": {
+        "value": "น้ำตาล",
+        "romanization": "nam tan"
+      },
+      "tr": {
+        "value": "Şeker"
+      },
+      "uk": {
+        "value": "Цукор",
+        "romanization": "Tsukor"
+      },
+      "ur": {
+        "value": "چینی",
+        "romanization": "chīnī"
+      },
+      "uz": {
+        "value": "Shakar"
+      },
+      "vi": {
+        "value": "Đường"
+      },
+      "zh": {
+        "value": "糖",
+        "romanization": "táng"
+      }
+    },
+    "pepper": {
+      "ar": {
+        "value": "فلفل",
+        "romanization": "filfil"
+      },
+      "az": {
+        "value": "İstiot"
+      },
+      "be": {
+        "value": "Перац"
+      },
+      "bg": {
+        "value": "Черен пипер",
+        "romanization": "Cheren piper"
+      },
+      "bn": {
+        "value": "গোলমরিচ",
+        "romanization": "golmorich"
+      },
+      "ca": {
+        "value": "Pebre",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Pepř"
+      },
+      "da": {
+        "value": "Peber"
+      },
+      "de": {
+        "value": "Pfeffer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πιπέρι",
+        "article": "το",
+        "romanization": "Piperi"
+      },
+      "en": {
+        "value": "Pepper"
+      },
+      "es": {
+        "value": "Pimienta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فلفل",
+        "romanization": "felfel"
+      },
+      "fi": {
+        "value": "Pippuri"
+      },
+      "fil": {
+        "value": "Paminta"
+      },
+      "fr": {
+        "value": "Poivre",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Piobar"
+      },
+      "ha": {
+        "value": "Barkono"
+      },
+      "he": {
+        "value": "פלפל",
+        "romanization": "pilpel"
+      },
+      "hi": {
+        "value": "काली मिर्च",
+        "romanization": "kālī mirch"
+      },
+      "hu": {
+        "value": "Bors"
+      },
+      "hr": {
+        "value": "Papar"
+      },
+      "id": {
+        "value": "Lada"
+      },
+      "is": {
+        "value": "Pipar"
+      },
+      "it": {
+        "value": "Pepe",
+        "article": "il"
+      },
+      "ja": {
+        "value": "胡椒",
+        "hiragana": "こしょう",
+        "katakana": "コショウ",
+        "kanji": "胡椒",
+        "romanization": "koshō"
+      },
+      "ko": {
+        "value": "후추",
+        "romanization": "huchu"
+      },
+      "lt": {
+        "value": "Pipirai"
+      },
+      "lv": {
+        "value": "Pipari"
+      },
+      "mn": {
+        "value": "Хар чинжүү",
+        "romanization": "Khar chinjüü"
+      },
+      "ms": {
+        "value": "Lada"
+      },
+      "nb": {
+        "value": "Pepper"
+      },
+      "nl": {
+        "value": "Peper",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pieprz"
+      },
+      "pt-BR": {
+        "value": "Pimenta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pimenta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Piper"
+      },
+      "ru": {
+        "value": "Перец",
+        "romanization": "Perets"
+      },
+      "sk": {
+        "value": "Čierne korenie"
+      },
+      "sl": {
+        "value": "Poper"
+      },
+      "sq": {
+        "value": "Piper"
+      },
+      "sv": {
+        "value": "Peppar"
+      },
+      "sw": {
+        "value": "Pilipili"
+      },
+      "th": {
+        "value": "พริกไทย",
+        "romanization": "phrik thai"
+      },
+      "tr": {
+        "value": "Karabiber"
+      },
+      "uk": {
+        "value": "Перець",
+        "romanization": "Perets"
+      },
+      "ur": {
+        "value": "کالی مرچ",
+        "romanization": "kālī mirch"
+      },
+      "uz": {
+        "value": "Murch"
+      },
+      "vi": {
+        "value": "Hạt tiêu"
+      },
+      "zh": {
+        "value": "胡椒",
+        "romanization": "hújiāo"
+      }
+    },
+    "olive_oil": {
+      "with_image": true,
+      "ar": {
+        "value": "زيت الزيتون",
+        "romanization": "zayt az-zaytun"
+      },
+      "az": {
+        "value": "Zeytun yağı"
+      },
+      "be": {
+        "value": "Аліўкавы алей"
+      },
+      "bg": {
+        "value": "Зехтин",
+        "romanization": "Zehtin"
+      },
+      "bn": {
+        "value": "জলপাই তেল",
+        "romanization": "jolpai tel"
+      },
+      "ca": {
+        "value": "Oli d’oliva",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Olivový olej"
+      },
+      "da": {
+        "value": "Olivenolie"
+      },
+      "de": {
+        "value": "Olivenöl",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ελαιόλαδο",
+        "article": "το",
+        "romanization": "Elaiolado"
+      },
+      "en": {
+        "value": "Olive oil"
+      },
+      "es": {
+        "value": "Aceite de oliva",
+        "article": "el"
+      },
+      "fa": {
+        "value": "روغن زیتون",
+        "romanization": "roghan-e zeytun"
+      },
+      "fi": {
+        "value": "Oliiviöljy"
+      },
+      "fil": {
+        "value": "Olive oil"
+      },
+      "fr": {
+        "value": "Huile d’olive",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ola olóige"
+      },
+      "ha": {
+        "value": "Man zaitun"
+      },
+      "he": {
+        "value": "שמן זית",
+        "romanization": "shemen zayit"
+      },
+      "hi": {
+        "value": "जैतून का तेल",
+        "romanization": "jaitūn kā tel"
+      },
+      "hu": {
+        "value": "Olívaolaj"
+      },
+      "hr": {
+        "value": "Maslinovo ulje"
+      },
+      "id": {
+        "value": "Minyak zaitun"
+      },
+      "is": {
+        "value": "Ólífuolía"
+      },
+      "it": {
+        "value": "Olio d’oliva",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "オリーブオイル",
+        "hiragana": "おりーぶおいる",
+        "katakana": "オリーブオイル",
+        "romanization": "orībuoiru"
+      },
+      "ko": {
+        "value": "올리브유",
+        "romanization": "ollibeuyu"
+      },
+      "lt": {
+        "value": "Alyvuogių aliejus"
+      },
+      "lv": {
+        "value": "Olīveļļa"
+      },
+      "mn": {
+        "value": "Оливын тос",
+        "romanization": "Olivyn tos"
+      },
+      "ms": {
+        "value": "Minyak zaitun"
+      },
+      "nb": {
+        "value": "Olivenolje"
+      },
+      "nl": {
+        "value": "Olijfolie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Oliwa z oliwek"
+      },
+      "pt-BR": {
+        "value": "Azeite",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Azeite",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ulei de măsline"
+      },
+      "ru": {
+        "value": "Оливковое масло",
+        "romanization": "Olivkovoye maslo"
+      },
+      "sk": {
+        "value": "Olivový olej"
+      },
+      "sl": {
+        "value": "Oljčno olje"
+      },
+      "sq": {
+        "value": "Vaj ulliri"
+      },
+      "sv": {
+        "value": "Olivolja"
+      },
+      "sw": {
+        "value": "Mafuta ya mzeituni"
+      },
+      "th": {
+        "value": "น้ำมันมะกอก",
+        "romanization": "nam man makok"
+      },
+      "tr": {
+        "value": "Zeytinyağı"
+      },
+      "uk": {
+        "value": "Оливкова олія",
+        "romanization": "Olyvkova oliya"
+      },
+      "ur": {
+        "value": "زیتون کا تیل",
+        "romanization": "zaitūn kā tel"
+      },
+      "uz": {
+        "value": "Zaytun yog‘i"
+      },
+      "vi": {
+        "value": "Dầu ô liu"
+      },
+      "zh": {
+        "value": "橄榄油",
+        "romanization": "gǎnlǎnyóu"
+      }
+    },
+    "ketchup": {
+      "with_image": true,
+      "ar": {
+        "value": "كاتشب",
+        "romanization": "katshab"
+      },
+      "az": {
+        "value": "Ketçup"
+      },
+      "be": {
+        "value": "Кетчуп"
+      },
+      "bg": {
+        "value": "Кетчуп",
+        "romanization": "Ketchup"
+      },
+      "bn": {
+        "value": "কেচাপ",
+        "romanization": "kechap"
+      },
+      "ca": {
+        "value": "Ketchup",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kečup"
+      },
+      "da": {
+        "value": "Ketchup"
+      },
+      "de": {
+        "value": "Ketchup",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κέτσαπ",
+        "article": "το",
+        "romanization": "Ketsap"
+      },
+      "en": {
+        "value": "Ketchup"
+      },
+      "es": {
+        "value": "Kétchup",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کچاپ",
+        "romanization": "kechap"
+      },
+      "fi": {
+        "value": "Ketsuppi"
+      },
+      "fil": {
+        "value": "Ketsap"
+      },
+      "fr": {
+        "value": "Ketchup",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Citseap"
+      },
+      "ha": {
+        "value": "Ketchup"
+      },
+      "he": {
+        "value": "קטשופ",
+        "romanization": "ketshup"
+      },
+      "hi": {
+        "value": "केचप",
+        "romanization": "kechap"
+      },
+      "hu": {
+        "value": "Ketchup"
+      },
+      "hr": {
+        "value": "Kečap"
+      },
+      "id": {
+        "value": "Saus tomat"
+      },
+      "is": {
+        "value": "Tómatsósa"
+      },
+      "it": {
+        "value": "Ketchup",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ケチャップ",
+        "hiragana": "けちゃっぷ",
+        "katakana": "ケチャップ",
+        "romanization": "kechappu"
+      },
+      "ko": {
+        "value": "케첩",
+        "romanization": "kecheop"
+      },
+      "lt": {
+        "value": "Kečupas"
+      },
+      "lv": {
+        "value": "Kečups"
+      },
+      "mn": {
+        "value": "Кетчуп",
+        "romanization": "Ketchup"
+      },
+      "ms": {
+        "value": "Sos tomato"
+      },
+      "nb": {
+        "value": "Ketchup"
+      },
+      "nl": {
+        "value": "Ketchup",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Keczup"
+      },
+      "pt-BR": {
+        "value": "Ketchup",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ketchup",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ketchup"
+      },
+      "ru": {
+        "value": "Кетчуп",
+        "romanization": "Ketchup"
+      },
+      "sk": {
+        "value": "Kečup"
+      },
+      "sl": {
+        "value": "Kečap"
+      },
+      "sq": {
+        "value": "Ketchup"
+      },
+      "sv": {
+        "value": "Ketchup"
+      },
+      "sw": {
+        "value": "Kechapu"
+      },
+      "th": {
+        "value": "ซอสมะเขือเทศ",
+        "romanization": "sot makhuea thet"
+      },
+      "tr": {
+        "value": "Ketçap"
+      },
+      "uk": {
+        "value": "Кетчуп",
+        "romanization": "Ketchup"
+      },
+      "ur": {
+        "value": "کیچپ",
+        "romanization": "kechap"
+      },
+      "uz": {
+        "value": "Ketchup"
+      },
+      "vi": {
+        "value": "Tương cà"
+      },
+      "zh": {
+        "value": "番茄酱",
+        "romanization": "fānqiéjiàng"
+      }
+    },
+    "mayonnaise": {
+      "with_image": true,
+      "ar": {
+        "value": "مايونيز",
+        "romanization": "mayuniz"
+      },
+      "az": {
+        "value": "Mayonez"
+      },
+      "be": {
+        "value": "Маянэз"
+      },
+      "bg": {
+        "value": "Майонеза",
+        "romanization": "Mayoneza"
+      },
+      "bn": {
+        "value": "মেয়োনিজ",
+        "romanization": "meyonij"
+      },
+      "ca": {
+        "value": "Maionesa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Majonéza"
+      },
+      "da": {
+        "value": "Mayonnaise"
+      },
+      "de": {
+        "value": "Mayonnaise",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μαγιονέζα",
+        "article": "η",
+        "romanization": "Magioneza"
+      },
+      "en": {
+        "value": "Mayonnaise"
+      },
+      "es": {
+        "value": "Mayonesa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سس مایونز",
+        "romanization": "sos-e mayonez"
+      },
+      "fi": {
+        "value": "Majoneesi"
+      },
+      "fil": {
+        "value": "Mayonesa"
+      },
+      "fr": {
+        "value": "Mayonnaise",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Maonáis"
+      },
+      "ha": {
+        "value": "Mayones"
+      },
+      "he": {
+        "value": "מיונז",
+        "romanization": "mayonez"
+      },
+      "hi": {
+        "value": "मेयोनेज़",
+        "romanization": "meyonez"
+      },
+      "hu": {
+        "value": "Majonéz"
+      },
+      "hr": {
+        "value": "Majoneza"
+      },
+      "id": {
+        "value": "Mayones"
+      },
+      "is": {
+        "value": "Majónes"
+      },
+      "it": {
+        "value": "Maionese",
+        "article": "la"
+      },
+      "ja": {
+        "value": "マヨネーズ",
+        "hiragana": "まよねーず",
+        "katakana": "マヨネーズ",
+        "romanization": "mayonēzu"
+      },
+      "ko": {
+        "value": "마요네즈",
+        "romanization": "mayonejeu"
+      },
+      "lt": {
+        "value": "Majonezas"
+      },
+      "lv": {
+        "value": "Majonēze"
+      },
+      "mn": {
+        "value": "Майонез",
+        "romanization": "Mayonez"
+      },
+      "ms": {
+        "value": "Mayonis"
+      },
+      "nb": {
+        "value": "Majones"
+      },
+      "nl": {
+        "value": "Mayonaise",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Majonez"
+      },
+      "pt-BR": {
+        "value": "Maionese",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Maionese",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Maioneză"
+      },
+      "ru": {
+        "value": "Майонез",
+        "romanization": "Mayonez"
+      },
+      "sk": {
+        "value": "Majonéza"
+      },
+      "sl": {
+        "value": "Majoneza"
+      },
+      "sq": {
+        "value": "Majonezë"
+      },
+      "sv": {
+        "value": "Majonnäs"
+      },
+      "sw": {
+        "value": "Mayonesi"
+      },
+      "th": {
+        "value": "มายองเนส",
+        "romanization": "mayongnet"
+      },
+      "tr": {
+        "value": "Mayonez"
+      },
+      "uk": {
+        "value": "Майонез",
+        "romanization": "Mayonez"
+      },
+      "ur": {
+        "value": "مایونیز",
+        "romanization": "māyonez"
+      },
+      "uz": {
+        "value": "Mayonez"
+      },
+      "vi": {
+        "value": "Sốt mai-o-nê"
+      },
+      "zh": {
+        "value": "蛋黄酱",
+        "romanization": "dànhuángjiàng"
+      }
+    },
+    "mustard": {
+      "with_image": true,
+      "ar": {
+        "value": "خردل",
+        "romanization": "khardal"
+      },
+      "az": {
+        "value": "Xardal"
+      },
+      "be": {
+        "value": "Гарчыца"
+      },
+      "bg": {
+        "value": "Горчица",
+        "romanization": "Gorchitsa"
+      },
+      "bn": {
+        "value": "সরিষা",
+        "romanization": "sorisha"
+      },
+      "ca": {
+        "value": "Mostassa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Hořčice"
+      },
+      "da": {
+        "value": "Sennep"
+      },
+      "de": {
+        "value": "Senf",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μουστάρδα",
+        "article": "η",
+        "romanization": "Moustarda"
+      },
+      "en": {
+        "value": "Mustard"
+      },
+      "es": {
+        "value": "Mostaza",
+        "article": "la"
+      },
+      "fa": {
+        "value": "خردل",
+        "romanization": "khardal"
+      },
+      "fi": {
+        "value": "Sinappi"
+      },
+      "fil": {
+        "value": "Mustasa"
+      },
+      "fr": {
+        "value": "Moutarde",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Mustard"
+      },
+      "ha": {
+        "value": "Mustard"
+      },
+      "he": {
+        "value": "חרדל",
+        "romanization": "khardal"
+      },
+      "hi": {
+        "value": "सरसों",
+        "romanization": "sarson"
+      },
+      "hu": {
+        "value": "Mustár"
+      },
+      "hr": {
+        "value": "Senf"
+      },
+      "id": {
+        "value": "Moster"
+      },
+      "is": {
+        "value": "Sinnep"
+      },
+      "it": {
+        "value": "Senape",
+        "article": "la"
+      },
+      "ja": {
+        "value": "マスタード",
+        "hiragana": "ますたーど",
+        "katakana": "マスタード",
+        "romanization": "masutādo"
+      },
+      "ko": {
+        "value": "머스터드",
+        "romanization": "meoseuteodeu"
+      },
+      "lt": {
+        "value": "Garstyčios"
+      },
+      "lv": {
+        "value": "Sinepes"
+      },
+      "mn": {
+        "value": "Гич",
+        "romanization": "Gich"
+      },
+      "ms": {
+        "value": "Mustard"
+      },
+      "nb": {
+        "value": "Sennep"
+      },
+      "nl": {
+        "value": "Mosterd",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Musztarda"
+      },
+      "pt-BR": {
+        "value": "Mostarda",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Mostarda",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Muștar"
+      },
+      "ru": {
+        "value": "Горчица",
+        "romanization": "Gorchitsa"
+      },
+      "sk": {
+        "value": "Horčica"
+      },
+      "sl": {
+        "value": "Gorčica"
+      },
+      "sq": {
+        "value": "Mustardë"
+      },
+      "sv": {
+        "value": "Senap"
+      },
+      "sw": {
+        "value": "Haradali"
+      },
+      "th": {
+        "value": "มัสตาร์ด",
+        "romanization": "matsatat"
+      },
+      "tr": {
+        "value": "Hardal"
+      },
+      "uk": {
+        "value": "Гірчиця",
+        "romanization": "Hirchytsya"
+      },
+      "ur": {
+        "value": "سرسوں",
+        "romanization": "sarson"
+      },
+      "uz": {
+        "value": "Xantal"
+      },
+      "vi": {
+        "value": "Mù tạt"
+      },
+      "zh": {
+        "value": "芥末",
+        "romanization": "jièmò"
+      }
+    },
+    "vinegar": {
+      "ar": {
+        "value": "خل",
+        "romanization": "khall"
+      },
+      "az": {
+        "value": "Sirkə"
+      },
+      "be": {
+        "value": "Воцат"
+      },
+      "bg": {
+        "value": "Оцет",
+        "romanization": "Otset"
+      },
+      "bn": {
+        "value": "ভিনেগার",
+        "romanization": "bhinegar"
+      },
+      "ca": {
+        "value": "Vinagre",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Ocet"
+      },
+      "da": {
+        "value": "Eddike"
+      },
+      "de": {
+        "value": "Essig",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ξύδι",
+        "article": "το",
+        "romanization": "Xydi"
+      },
+      "en": {
+        "value": "Vinegar"
+      },
+      "es": {
+        "value": "Vinagre",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سرکه",
+        "romanization": "serkeh"
+      },
+      "fi": {
+        "value": "Etikka"
+      },
+      "fil": {
+        "value": "Suka"
+      },
+      "fr": {
+        "value": "Vinaigre",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Fínéagar"
+      },
+      "ha": {
+        "value": "Vinegar"
+      },
+      "he": {
+        "value": "חומץ",
+        "romanization": "khomets"
+      },
+      "hi": {
+        "value": "सिरका",
+        "romanization": "sirkā"
+      },
+      "hu": {
+        "value": "Ecet"
+      },
+      "hr": {
+        "value": "Ocat"
+      },
+      "id": {
+        "value": "Cuka"
+      },
+      "is": {
+        "value": "Edik"
+      },
+      "it": {
+        "value": "Aceto",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "酢",
+        "hiragana": "す",
+        "katakana": "ス",
+        "kanji": "酢",
+        "romanization": "su"
+      },
+      "ko": {
+        "value": "식초",
+        "romanization": "sikcho"
+      },
+      "lt": {
+        "value": "Actas"
+      },
+      "lv": {
+        "value": "Etiķis"
+      },
+      "mn": {
+        "value": "Цуу",
+        "romanization": "Tsuu"
+      },
+      "ms": {
+        "value": "Cuka"
+      },
+      "nb": {
+        "value": "Eddik"
+      },
+      "nl": {
+        "value": "Azijn",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ocet"
+      },
+      "pt-BR": {
+        "value": "Vinagre",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Vinagre",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Oțet"
+      },
+      "ru": {
+        "value": "Уксус",
+        "romanization": "Uksus"
+      },
+      "sk": {
+        "value": "Ocot"
+      },
+      "sl": {
+        "value": "Kis"
+      },
+      "sq": {
+        "value": "Uthull"
+      },
+      "sv": {
+        "value": "Vinäger"
+      },
+      "sw": {
+        "value": "Siki"
+      },
+      "th": {
+        "value": "น้ำส้มสายชู",
+        "romanization": "nam som saichu"
+      },
+      "tr": {
+        "value": "Sirke"
+      },
+      "uk": {
+        "value": "Оцет",
+        "romanization": "Otset"
+      },
+      "ur": {
+        "value": "سرکہ",
+        "romanization": "sirkā"
+      },
+      "uz": {
+        "value": "Sirka"
+      },
+      "vi": {
+        "value": "Giấm"
+      },
+      "zh": {
+        "value": "醋",
+        "romanization": "cù"
+      }
+    },
+    "cinnamon": {
+      "ar": {
+        "value": "قرفة",
+        "romanization": "qirfa"
+      },
+      "az": {
+        "value": "Darçın"
+      },
+      "be": {
+        "value": "Карыца"
+      },
+      "bg": {
+        "value": "Канела",
+        "romanization": "Kanela"
+      },
+      "bn": {
+        "value": "দারুচিনি",
+        "romanization": "daruchini"
+      },
+      "ca": {
+        "value": "Canyella",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Skořice"
+      },
+      "da": {
+        "value": "Kanel"
+      },
+      "de": {
+        "value": "Zimt",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κανέλα",
+        "article": "η",
+        "romanization": "Kanela"
+      },
+      "en": {
+        "value": "Cinnamon"
+      },
+      "es": {
+        "value": "Canela",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دارچین",
+        "romanization": "darchin"
+      },
+      "fi": {
+        "value": "Kaneli"
+      },
+      "fil": {
+        "value": "Kanela"
+      },
+      "fr": {
+        "value": "Cannelle",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cainéal"
+      },
+      "ha": {
+        "value": "Kirfa"
+      },
+      "he": {
+        "value": "קינמון",
+        "romanization": "kinamon"
+      },
+      "hi": {
+        "value": "दालचीनी",
+        "romanization": "dālchīnī"
+      },
+      "hu": {
+        "value": "Fahéj"
+      },
+      "hr": {
+        "value": "Cimet"
+      },
+      "id": {
+        "value": "Kayu manis"
+      },
+      "is": {
+        "value": "Kanill"
+      },
+      "it": {
+        "value": "Cannella",
+        "article": "la"
+      },
+      "ja": {
+        "value": "シナモン",
+        "hiragana": "しなもん",
+        "katakana": "シナモン",
+        "romanization": "shinamon"
+      },
+      "ko": {
+        "value": "계피",
+        "romanization": "gyepi"
+      },
+      "lt": {
+        "value": "Cinamonas"
+      },
+      "lv": {
+        "value": "Kanēlis"
+      },
+      "mn": {
+        "value": "Шанц",
+        "romanization": "Shants"
+      },
+      "ms": {
+        "value": "Kayu manis"
+      },
+      "nb": {
+        "value": "Kanel"
+      },
+      "nl": {
+        "value": "Kaneel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Cynamon"
+      },
+      "pt-BR": {
+        "value": "Canela",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Canela",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Scorțișoară"
+      },
+      "ru": {
+        "value": "Корица",
+        "romanization": "Koritsa"
+      },
+      "sk": {
+        "value": "Škorica"
+      },
+      "sl": {
+        "value": "Cimet"
+      },
+      "sq": {
+        "value": "Kanellë"
+      },
+      "sv": {
+        "value": "Kanel"
+      },
+      "sw": {
+        "value": "Mdalasini"
+      },
+      "th": {
+        "value": "อบเชย",
+        "romanization": "op choei"
+      },
+      "tr": {
+        "value": "Tarçın"
+      },
+      "uk": {
+        "value": "Кориця",
+        "romanization": "Korytsya"
+      },
+      "ur": {
+        "value": "دار چینی",
+        "romanization": "dār chīnī"
+      },
+      "uz": {
+        "value": "Darchin"
+      },
+      "vi": {
+        "value": "Quế"
+      },
+      "zh": {
+        "value": "肉桂",
+        "romanization": "ròuguì"
+      }
+    },
+    "soy_sauce": {
+      "with_image": true,
+      "ar": {
+        "value": "صوص الصويا",
+        "romanization": "sus as-suya"
+      },
+      "az": {
+        "value": "Soya sousu"
+      },
+      "be": {
+        "value": "Соевы соус"
+      },
+      "bg": {
+        "value": "Соев сос",
+        "romanization": "Soev sos"
+      },
+      "bn": {
+        "value": "সয়া সস",
+        "romanization": "soya sos"
+      },
+      "ca": {
+        "value": "Salsa de soja",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Sójová omáčka"
+      },
+      "da": {
+        "value": "Sojasovs"
+      },
+      "de": {
+        "value": "Sojasauce",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σάλτσα σόγιας",
+        "article": "η",
+        "romanization": "Saltsa sogias"
+      },
+      "en": {
+        "value": "Soy sauce"
+      },
+      "es": {
+        "value": "Salsa de soja",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سس سویا",
+        "romanization": "sos-e soya"
+      },
+      "fi": {
+        "value": "Soijakastike"
+      },
+      "fil": {
+        "value": "Toyo"
+      },
+      "fr": {
+        "value": "Sauce soja",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Anlann soighe"
+      },
+      "ha": {
+        "value": "Miyar soya"
+      },
+      "he": {
+        "value": "רוטב סויה",
+        "romanization": "rotev soya"
+      },
+      "hi": {
+        "value": "सोया सॉस",
+        "romanization": "soyā sos"
+      },
+      "hu": {
+        "value": "Szójaszósz"
+      },
+      "hr": {
+        "value": "Sojin umak"
+      },
+      "id": {
+        "value": "Kecap asin"
+      },
+      "is": {
+        "value": "Sojasósa"
+      },
+      "it": {
+        "value": "Salsa di soia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "醤油",
+        "hiragana": "しょうゆ",
+        "katakana": "ショウユ",
+        "kanji": "醤油",
+        "romanization": "shōyu"
+      },
+      "ko": {
+        "value": "간장",
+        "romanization": "ganjang"
+      },
+      "lt": {
+        "value": "Sojų padažas"
+      },
+      "lv": {
+        "value": "Sojas mērce"
+      },
+      "mn": {
+        "value": "Шар буурцгийн сүмс",
+        "romanization": "Shar buurtsgiyn süms"
+      },
+      "ms": {
+        "value": "Kicap soya"
+      },
+      "nb": {
+        "value": "Soyasaus"
+      },
+      "nl": {
+        "value": "Sojasaus",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sos sojowy"
+      },
+      "pt-BR": {
+        "value": "Molho de soja",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Molho de soja",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sos de soia"
+      },
+      "ru": {
+        "value": "Соевый соус",
+        "romanization": "Soyevyy sous"
+      },
+      "sk": {
+        "value": "Sójová omáčka"
+      },
+      "sl": {
+        "value": "Sojina omaka"
+      },
+      "sq": {
+        "value": "Salcë soje"
+      },
+      "sv": {
+        "value": "Sojasås"
+      },
+      "sw": {
+        "value": "Mchuzi wa soya"
+      },
+      "th": {
+        "value": "ซอสถั่วเหลือง",
+        "romanization": "sot thua lueang"
+      },
+      "tr": {
+        "value": "Soya sosu"
+      },
+      "uk": {
+        "value": "Соєвий соус",
+        "romanization": "Soyevyy sous"
+      },
+      "ur": {
+        "value": "سویا ساس",
+        "romanization": "soyā sās"
+      },
+      "uz": {
+        "value": "Soya sousi"
+      },
+      "vi": {
+        "value": "Xì dầu"
+      },
+      "zh": {
+        "value": "酱油",
+        "romanization": "jiàngyóu"
+      }
+    },
+    "hot_sauce": {
+      "with_image": true,
+      "ar": {
+        "value": "صوص حار",
+        "romanization": "sus harr"
+      },
+      "az": {
+        "value": "Acı sous"
+      },
+      "be": {
+        "value": "Гарачы соус"
+      },
+      "bg": {
+        "value": "Лют сос",
+        "romanization": "Lyut sos"
+      },
+      "bn": {
+        "value": "ঝাল সস",
+        "romanization": "jhal sos"
+      },
+      "ca": {
+        "value": "Salsa picant",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Pálivá omáčka"
+      },
+      "da": {
+        "value": "Chilisovs"
+      },
+      "de": {
+        "value": "Scharfe Sauce",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πικάντικη σάλτσα",
+        "article": "η",
+        "romanization": "Pikandiki saltsa"
+      },
+      "en": {
+        "value": "Hot sauce"
+      },
+      "es": {
+        "value": "Salsa picante",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سس تند",
+        "romanization": "sos-e tond"
+      },
+      "fi": {
+        "value": "Chilikastike"
+      },
+      "fil": {
+        "value": "Maanghang na sarsa"
+      },
+      "fr": {
+        "value": "Sauce piquante",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Anlann te"
+      },
+      "ha": {
+        "value": "Miyar yaji"
+      },
+      "he": {
+        "value": "רוטב חריף",
+        "romanization": "rotev kharif"
+      },
+      "hi": {
+        "value": "तीखी चटनी",
+        "romanization": "tīkhī chaṭnī"
+      },
+      "hu": {
+        "value": "Csípős szósz"
+      },
+      "hr": {
+        "value": "Ljuti umak"
+      },
+      "id": {
+        "value": "Saus pedas"
+      },
+      "is": {
+        "value": "Sterk sósa"
+      },
+      "it": {
+        "value": "Salsa piccante",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ホットソース",
+        "hiragana": "ほっとそーす",
+        "katakana": "ホットソース",
+        "romanization": "hottosōsu"
+      },
+      "ko": {
+        "value": "핫소스",
+        "romanization": "hatsoseu"
+      },
+      "lt": {
+        "value": "Aštrus padažas"
+      },
+      "lv": {
+        "value": "Asā mērce"
+      },
+      "mn": {
+        "value": "Халуун ногоотой сүмс",
+        "romanization": "Khaluun nogootoy süms"
+      },
+      "ms": {
+        "value": "Sos pedas"
+      },
+      "nb": {
+        "value": "Chilisaus"
+      },
+      "nl": {
+        "value": "Pikante saus",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sos pikantny"
+      },
+      "pt-BR": {
+        "value": "Molho picante",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Molho picante",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sos iute"
+      },
+      "ru": {
+        "value": "Острый соус",
+        "romanization": "Ostryy sous"
+      },
+      "sk": {
+        "value": "Pikantná omáčka"
+      },
+      "sl": {
+        "value": "Pekoča omaka"
+      },
+      "sq": {
+        "value": "Salcë pikante"
+      },
+      "sv": {
+        "value": "Stark sås"
+      },
+      "sw": {
+        "value": "Mchuzi mkali"
+      },
+      "th": {
+        "value": "ซอสเผ็ด",
+        "romanization": "sot phet"
+      },
+      "tr": {
+        "value": "Acı sos"
+      },
+      "uk": {
+        "value": "Гострий соус",
+        "romanization": "Hostryy sous"
+      },
+      "ur": {
+        "value": "چلی ساس",
+        "romanization": "chilī sās"
+      },
+      "uz": {
+        "value": "Achchiq sous"
+      },
+      "vi": {
+        "value": "Sốt cay"
+      },
+      "zh": {
+        "value": "辣椒酱",
+        "romanization": "làjiāojiàng"
+      }
+    },
+    "bbq_sauce": {
+      "ar": {
+        "value": "صوص الباربكيو",
+        "romanization": "sus al-barbikyu"
+      },
+      "az": {
+        "value": "Barbekü sousu"
+      },
+      "be": {
+        "value": "Соус барбекю"
+      },
+      "bg": {
+        "value": "Барбекю сос",
+        "romanization": "Barbekyu sos"
+      },
+      "bn": {
+        "value": "বারবিকিউ সস",
+        "romanization": "barbikiu sos"
+      },
+      "ca": {
+        "value": "Salsa BBQ",
+        "article": "la"
+      },
+      "cs": {
+        "value": "BBQ omáčka"
+      },
+      "da": {
+        "value": "BBQ-sovs"
+      },
+      "de": {
+        "value": "BBQ-Sauce",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σάλτσα μπάρμπεκιου",
+        "article": "η",
+        "romanization": "Saltsa barbekiou"
+      },
+      "en": {
+        "value": "BBQ sauce"
+      },
+      "es": {
+        "value": "Salsa barbacoa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سس باربکیو",
+        "romanization": "sos-e barbekyu"
+      },
+      "fi": {
+        "value": "Grillikastike"
+      },
+      "fil": {
+        "value": "Sarsa ng BBQ"
+      },
+      "fr": {
+        "value": "Sauce barbecue",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Anlann BBQ"
+      },
+      "ha": {
+        "value": "Miyar BBQ"
+      },
+      "he": {
+        "value": "רוטב ברביקיו",
+        "romanization": "rotev barbekyu"
+      },
+      "hi": {
+        "value": "बारबेक्यू सॉस",
+        "romanization": "bārbekyū sos"
+      },
+      "hu": {
+        "value": "Barbecue szósz"
+      },
+      "hr": {
+        "value": "BBQ umak"
+      },
+      "id": {
+        "value": "Saus BBQ"
+      },
+      "is": {
+        "value": "BBQ-sósa"
+      },
+      "it": {
+        "value": "Salsa barbecue",
+        "article": "la"
+      },
+      "ja": {
+        "value": "バーベキューソース",
+        "hiragana": "ばーべきゅーそーす",
+        "katakana": "バーベキューソース",
+        "romanization": "bābekyūsōsu"
+      },
+      "ko": {
+        "value": "바비큐 소스",
+        "romanization": "babikyu soseu"
+      },
+      "lt": {
+        "value": "Barbekiu padažas"
+      },
+      "lv": {
+        "value": "Bārbekjū mērce"
+      },
+      "mn": {
+        "value": "Барбекю сүмс",
+        "romanization": "Barbekyu süms"
+      },
+      "ms": {
+        "value": "Sos BBQ"
+      },
+      "nb": {
+        "value": "BBQ-saus"
+      },
+      "nl": {
+        "value": "Barbecuesaus",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sos barbecue"
+      },
+      "pt-BR": {
+        "value": "Molho barbecue",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Molho barbecue",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sos BBQ"
+      },
+      "ru": {
+        "value": "Соус барбекю",
+        "romanization": "Sous barbekyu"
+      },
+      "sk": {
+        "value": "BBQ omáčka"
+      },
+      "sl": {
+        "value": "BBQ omaka"
+      },
+      "sq": {
+        "value": "Salcë BBQ"
+      },
+      "sv": {
+        "value": "BBQ-sås"
+      },
+      "sw": {
+        "value": "Mchuzi wa BBQ"
+      },
+      "th": {
+        "value": "ซอสบาร์บีคิว",
+        "romanization": "sot babikhio"
+      },
+      "tr": {
+        "value": "Barbekü sosu"
+      },
+      "uk": {
+        "value": "Соус барбекю",
+        "romanization": "Sous barbekyu"
+      },
+      "ur": {
+        "value": "باربی کیو ساس",
+        "romanization": "bārbī kyū sās"
+      },
+      "uz": {
+        "value": "BBQ sous"
+      },
+      "vi": {
+        "value": "Sốt BBQ"
+      },
+      "zh": {
+        "value": "烧烤酱",
+        "romanization": "shāokǎo jiàng"
+      }
+    },
+    "herbs": {
+      "ar": {
+        "value": "أعشاب",
+        "romanization": "a'shab"
+      },
+      "az": {
+        "value": "Otlar"
+      },
+      "be": {
+        "value": "Травы"
+      },
+      "bg": {
+        "value": "Билки",
+        "romanization": "Bilki"
+      },
+      "bn": {
+        "value": "সুগন্ধি পাতা",
+        "romanization": "sugondhi pata"
+      },
+      "ca": {
+        "value": "Herbes",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Bylinky"
+      },
+      "da": {
+        "value": "Krydderurter"
+      },
+      "de": {
+        "value": "Kräuter",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βότανα",
+        "article": "τα",
+        "romanization": "Votana"
+      },
+      "en": {
+        "value": "Herbs"
+      },
+      "es": {
+        "value": "Hierbas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "سبزی‌های معطر",
+        "romanization": "sabzi-ha-ye mo'attar"
+      },
+      "fi": {
+        "value": "Yrtit"
+      },
+      "fil": {
+        "value": "Herbs"
+      },
+      "fr": {
+        "value": "Herbes aromatiques",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Luibheanna"
+      },
+      "ha": {
+        "value": "Ganye"
+      },
+      "he": {
+        "value": "עשבי תיבול",
+        "romanization": "isvei tibul"
+      },
+      "hi": {
+        "value": "जड़ी बूटी",
+        "romanization": "jaṛī būṭī"
+      },
+      "hu": {
+        "value": "Fűszernövények"
+      },
+      "hr": {
+        "value": "Začinsko bilje"
+      },
+      "id": {
+        "value": "Herba"
+      },
+      "is": {
+        "value": "Kryddjurtir"
+      },
+      "it": {
+        "value": "Erbe aromatiche",
+        "article": "le"
+      },
+      "ja": {
+        "value": "ハーブ",
+        "hiragana": "はーぶ",
+        "katakana": "ハーブ",
+        "romanization": "hābu"
+      },
+      "ko": {
+        "value": "허브",
+        "romanization": "heobeu"
+      },
+      "lt": {
+        "value": "Žolelės"
+      },
+      "lv": {
+        "value": "Garšaugi"
+      },
+      "mn": {
+        "value": "Ургамлын амтлагч",
+        "romanization": "Urgamlyn amtlagch"
+      },
+      "ms": {
+        "value": "Herba"
+      },
+      "nb": {
+        "value": "Urter"
+      },
+      "nl": {
+        "value": "Kruiden",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zioła"
+      },
+      "pt-BR": {
+        "value": "Ervas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Ervas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Plante aromatice"
+      },
+      "ru": {
+        "value": "Травы",
+        "romanization": "Travy"
+      },
+      "sk": {
+        "value": "Bylinky"
+      },
+      "sl": {
+        "value": "Zelišča"
+      },
+      "sq": {
+        "value": "Barishte"
+      },
+      "sv": {
+        "value": "Örter"
+      },
+      "sw": {
+        "value": "Viungo"
+      },
+      "th": {
+        "value": "สมุนไพร",
+        "romanization": "samunphrai"
+      },
+      "tr": {
+        "value": "Taze otlar"
+      },
+      "uk": {
+        "value": "Трави",
+        "romanization": "Travy"
+      },
+      "ur": {
+        "value": "جڑی بوٹیاں",
+        "romanization": "jaṛī būṭiyān"
+      },
+      "uz": {
+        "value": "Ko‘katlar"
+      },
+      "vi": {
+        "value": "Thảo mộc"
+      },
+      "zh": {
+        "value": "香草",
+        "romanization": "xiāngcǎo"
+      }
+    },
+    "oregano": {
+      "ar": {
+        "value": "أوريجانو",
+        "romanization": "urijanu"
+      },
+      "az": {
+        "value": "Adi qaraqınıq"
+      },
+      "be": {
+        "value": "Арэгана"
+      },
+      "bg": {
+        "value": "Риган",
+        "romanization": "Rigan"
+      },
+      "bn": {
+        "value": "ওরেগানো",
+        "romanization": "oregano"
+      },
+      "ca": {
+        "value": "Orenga",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Oregano"
+      },
+      "da": {
+        "value": "Oregano"
+      },
+      "de": {
+        "value": "Oregano",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ρίγανη",
+        "article": "η",
+        "romanization": "Rigani"
+      },
+      "en": {
+        "value": "Oregano"
+      },
+      "es": {
+        "value": "Orégano",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پونه کوهی",
+        "romanization": "puneh-ye kuhi"
+      },
+      "fi": {
+        "value": "Oregano"
+      },
+      "fil": {
+        "value": "Oregano"
+      },
+      "fr": {
+        "value": "Origan",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Oragán"
+      },
+      "ha": {
+        "value": "Oregano"
+      },
+      "he": {
+        "value": "אורגנו",
+        "romanization": "oregano"
+      },
+      "hi": {
+        "value": "ओरिगैनो",
+        "romanization": "origaino"
+      },
+      "hu": {
+        "value": "Oregánó"
+      },
+      "hr": {
+        "value": "Origano"
+      },
+      "id": {
+        "value": "Oregano"
+      },
+      "is": {
+        "value": "Oregano"
+      },
+      "it": {
+        "value": "Origano",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "オレガノ",
+        "hiragana": "おれがの",
+        "katakana": "オレガノ",
+        "romanization": "oregano"
+      },
+      "ko": {
+        "value": "오레가노",
+        "romanization": "oregano"
+      },
+      "lt": {
+        "value": "Raudonėlis"
+      },
+      "lv": {
+        "value": "Raudene"
+      },
+      "mn": {
+        "value": "Орегано",
+        "romanization": "Oregano"
+      },
+      "ms": {
+        "value": "Oregano"
+      },
+      "nb": {
+        "value": "Oregano"
+      },
+      "nl": {
+        "value": "Oregano",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Oregano"
+      },
+      "pt-BR": {
+        "value": "Orégano",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Orégãos",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Oregano"
+      },
+      "ru": {
+        "value": "Орегано",
+        "romanization": "Oregano"
+      },
+      "sk": {
+        "value": "Oregano"
+      },
+      "sl": {
+        "value": "Origano"
+      },
+      "sq": {
+        "value": "Rigan"
+      },
+      "sv": {
+        "value": "Oregano"
+      },
+      "sw": {
+        "value": "Oregano"
+      },
+      "th": {
+        "value": "ออริกาโน",
+        "romanization": "orikano"
+      },
+      "tr": {
+        "value": "Kekik"
+      },
+      "uk": {
+        "value": "Орегано",
+        "romanization": "Orehano"
+      },
+      "ur": {
+        "value": "اوریگانو",
+        "romanization": "origāno"
+      },
+      "uz": {
+        "value": "Oregano"
+      },
+      "vi": {
+        "value": "Kinh giới tây"
+      },
+      "zh": {
+        "value": "牛至",
+        "romanization": "niúzhì"
+      }
+    },
+    "sauce": {
+      "ar": {
+        "value": "صلصة",
+        "romanization": "salsa"
+      },
+      "az": {
+        "value": "Sous"
+      },
+      "be": {
+        "value": "Падліўка"
+      },
+      "bg": {
+        "value": "Сос",
+        "romanization": "Sos"
+      },
+      "bn": {
+        "value": "সস",
+        "romanization": "sos"
+      },
+      "ca": {
+        "value": "Salsa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Omáčka"
+      },
+      "da": {
+        "value": "Sovs"
+      },
+      "de": {
+        "value": "Sauce",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σάλτσα",
+        "article": "η",
+        "romanization": "Saltsa"
+      },
+      "en": {
+        "value": "Sauce"
+      },
+      "es": {
+        "value": "Salsa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سس",
+        "romanization": "sos"
+      },
+      "fi": {
+        "value": "Kastike"
+      },
+      "fil": {
+        "value": "Sarsa"
+      },
+      "fr": {
+        "value": "Sauce",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Anlann"
+      },
+      "ha": {
+        "value": "Miya"
+      },
+      "he": {
+        "value": "רוטב",
+        "romanization": "rotev"
+      },
+      "hi": {
+        "value": "सॉस",
+        "romanization": "sos"
+      },
+      "hu": {
+        "value": "Szósz"
+      },
+      "hr": {
+        "value": "Umak"
+      },
+      "id": {
+        "value": "Saus"
+      },
+      "is": {
+        "value": "Sósa"
+      },
+      "it": {
+        "value": "Salsa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ソース",
+        "hiragana": "そーす",
+        "katakana": "ソース",
+        "romanization": "sōsu"
+      },
+      "ko": {
+        "value": "소스",
+        "romanization": "soseu"
+      },
+      "lt": {
+        "value": "Padažas"
+      },
+      "lv": {
+        "value": "Mērce"
+      },
+      "mn": {
+        "value": "Сүмс",
+        "romanization": "Süms"
+      },
+      "ms": {
+        "value": "Sos"
+      },
+      "nb": {
+        "value": "Saus",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Saus",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sos"
+      },
+      "pt-BR": {
+        "value": "Molho",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Molho",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sos"
+      },
+      "ru": {
+        "value": "Соус",
+        "romanization": "Sous"
+      },
+      "sk": {
+        "value": "Omáčka"
+      },
+      "sl": {
+        "value": "Omaka"
+      },
+      "sq": {
+        "value": "Salcë"
+      },
+      "sv": {
+        "value": "Sås",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mchuzi"
+      },
+      "th": {
+        "value": "ซอส",
+        "romanization": "sot"
+      },
+      "tr": {
+        "value": "Sos"
+      },
+      "uk": {
+        "value": "Соус",
+        "romanization": "Sous"
+      },
+      "ur": {
+        "value": "چٹنی",
+        "romanization": "chaṭnī"
+      },
+      "uz": {
+        "value": "Sous"
+      },
+      "vi": {
+        "value": "Sốt"
+      },
+      "zh": {
+        "value": "酱",
+        "romanization": "jiàng"
+      }
+    }
+  }
+}

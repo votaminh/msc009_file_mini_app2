@@ -1,0 +1,1824 @@
+{
+  "default": {
+    "colon": {
+      "with_image": true,
+      "ar": {
+        "value": "نقطتان",
+        "romanization": "nuqtatan"
+      },
+      "az": {
+        "value": "İki nöqtə"
+      },
+      "be": {
+        "value": "Двукроп’е"
+      },
+      "bg": {
+        "value": "Двоеточие",
+        "romanization": "Dvoetochie"
+      },
+      "bn": {
+        "value": "কোলন",
+        "romanization": "kolon"
+      },
+      "ca": {
+        "value": "Dos punts",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Dvojtečka"
+      },
+      "da": {
+        "value": "Kolon",
+        "article": "et"
+      },
+      "de": {
+        "value": "Doppelpunkt",
+        "article": "der"
+      },
+      "el": {
+        "value": "Άνω και κάτω τελεία",
+        "article": "η",
+        "romanization": "Ano kai kato teleia"
+      },
+      "en": {
+        "value": "Colon"
+      },
+      "es": {
+        "value": "Dos puntos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "دونقطه",
+        "romanization": "do noghte"
+      },
+      "fi": {
+        "value": "Kaksoispiste"
+      },
+      "fil": {
+        "value": "Tutuldok"
+      },
+      "fr": {
+        "value": "Deux points",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Idirstad"
+      },
+      "ha": {
+        "value": "Digo biyu"
+      },
+      "he": {
+        "value": "נקודתיים",
+        "romanization": "nekudotayim"
+      },
+      "hi": {
+        "value": "कोलन",
+        "romanization": "kolan"
+      },
+      "hu": {
+        "value": "Kettőspont"
+      },
+      "hr": {
+        "value": "Dvotočka"
+      },
+      "id": {
+        "value": "Titik dua"
+      },
+      "is": {
+        "value": "Tvípunktur"
+      },
+      "it": {
+        "value": "Due punti",
+        "article": "i"
+      },
+      "ja": {
+        "value": "コロン",
+        "hiragana": "ころん",
+        "katakana": "コロン",
+        "romanization": "koron"
+      },
+      "ko": {
+        "value": "콜론",
+        "romanization": "kollon"
+      },
+      "lt": {
+        "value": "Dvitaškis"
+      },
+      "lv": {
+        "value": "Kols"
+      },
+      "mn": {
+        "value": "Давхар цэг",
+        "romanization": "Davkhar tseg"
+      },
+      "ms": {
+        "value": "Titik bertindih"
+      },
+      "nb": {
+        "value": "Kolon",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Dubbele punt",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Dwukropek"
+      },
+      "pt-BR": {
+        "value": "Dois-pontos",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Dois pontos",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Două puncte"
+      },
+      "ru": {
+        "value": "Двоеточие",
+        "romanization": "Dvoyetochiye"
+      },
+      "sk": {
+        "value": "Dvojbodka"
+      },
+      "sl": {
+        "value": "Dvopičje"
+      },
+      "sq": {
+        "value": "Dy pika"
+      },
+      "sv": {
+        "value": "Kolon",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Alama ya nukta mbili"
+      },
+      "th": {
+        "value": "ทวิภาค",
+        "romanization": "thawiphak"
+      },
+      "tr": {
+        "value": "İki nokta üst üste"
+      },
+      "uk": {
+        "value": "Двокрапка",
+        "romanization": "Dvokrapka"
+      },
+      "ur": {
+        "value": "دو نقطے",
+        "romanization": "do nuqte"
+      },
+      "uz": {
+        "value": "Ikki nuqta"
+      },
+      "vi": {
+        "value": "Dấu hai chấm"
+      },
+      "zh": {
+        "value": "冒号",
+        "romanization": "màohào"
+      }
+    },
+    "semicolon": {
+      "with_image": true,
+      "ar": {
+        "value": "فاصلة منقوطة",
+        "romanization": "fasila manquta"
+      },
+      "az": {
+        "value": "Nöqtəli vergül"
+      },
+      "be": {
+        "value": "Кропка з коскай"
+      },
+      "bg": {
+        "value": "Точка и запетая",
+        "romanization": "Tochka i zapetaya"
+      },
+      "bn": {
+        "value": "সেমিকোলন",
+        "romanization": "semikolon"
+      },
+      "ca": {
+        "value": "Punt i coma",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Středník"
+      },
+      "da": {
+        "value": "Semikolon",
+        "article": "et"
+      },
+      "de": {
+        "value": "Semikolon",
+        "article": "das"
+      },
+      "el": {
+        "value": "Άνω τελεία",
+        "article": "η",
+        "romanization": "Ano teleia"
+      },
+      "en": {
+        "value": "Semicolon"
+      },
+      "es": {
+        "value": "Punto y coma",
+        "article": "el"
+      },
+      "fa": {
+        "value": "نقطه‌ویرگول",
+        "romanization": "noghte-virgul"
+      },
+      "fi": {
+        "value": "Puolipiste"
+      },
+      "fil": {
+        "value": "Tuldok-kuwit"
+      },
+      "fr": {
+        "value": "Point-virgule",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Leathstad"
+      },
+      "ha": {
+        "value": "Digo da waƙafi"
+      },
+      "he": {
+        "value": "נקודה ופסיק",
+        "romanization": "nekuda ufsik"
+      },
+      "hi": {
+        "value": "अर्धविराम",
+        "romanization": "ardhavirām"
+      },
+      "hu": {
+        "value": "Pontosvessző"
+      },
+      "hr": {
+        "value": "Točka-zarez"
+      },
+      "id": {
+        "value": "Titik koma"
+      },
+      "is": {
+        "value": "Semíkomma"
+      },
+      "it": {
+        "value": "Punto e virgola",
+        "article": "il"
+      },
+      "ja": {
+        "value": "セミコロン",
+        "hiragana": "せみころん",
+        "katakana": "セミコロン",
+        "romanization": "semikoron"
+      },
+      "ko": {
+        "value": "세미콜론",
+        "romanization": "semikollon"
+      },
+      "lt": {
+        "value": "Kabliataškis"
+      },
+      "lv": {
+        "value": "Semikols"
+      },
+      "mn": {
+        "value": "Цэгтэй таслал",
+        "romanization": "Tsegtey taslal"
+      },
+      "ms": {
+        "value": "Koma bertitik"
+      },
+      "nb": {
+        "value": "Semikolon",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Puntkomma",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Średnik"
+      },
+      "pt-BR": {
+        "value": "Ponto e vírgula",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ponto e vírgula",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Punct și virgulă"
+      },
+      "ru": {
+        "value": "Точка с запятой",
+        "romanization": "Tochka s zapyatoy"
+      },
+      "sk": {
+        "value": "Bodkočiarka"
+      },
+      "sl": {
+        "value": "Podpičje"
+      },
+      "sq": {
+        "value": "Pikëpresje"
+      },
+      "sv": {
+        "value": "Semikolon",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Nukta-mkato"
+      },
+      "th": {
+        "value": "อัฒภาค",
+        "romanization": "atthaphak"
+      },
+      "tr": {
+        "value": "Noktalı virgül"
+      },
+      "uk": {
+        "value": "Крапка з комою",
+        "romanization": "Krapka z komoyu"
+      },
+      "ur": {
+        "value": "وقفہ",
+        "romanization": "waqfa"
+      },
+      "uz": {
+        "value": "Nuqtali vergul"
+      },
+      "vi": {
+        "value": "Dấu chấm phẩy"
+      },
+      "zh": {
+        "value": "分号",
+        "romanization": "fēnhào"
+      }
+    },
+    "tilde": {
+      "with_image": true,
+      "ar": {
+        "value": "مدة",
+        "romanization": "madda"
+      },
+      "az": {
+        "value": "Tilda"
+      },
+      "be": {
+        "value": "Тыльда"
+      },
+      "bg": {
+        "value": "Тилда",
+        "romanization": "Tilda"
+      },
+      "bn": {
+        "value": "টিল্ড",
+        "romanization": "ṭilḍ"
+      },
+      "ca": {
+        "value": "Titlla",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Vlnovka"
+      },
+      "da": {
+        "value": "Tilde",
+        "article": "en"
+      },
+      "de": {
+        "value": "Tilde",
+        "article": "die"
+      },
+      "el": {
+        "value": "Περισπωμένη",
+        "article": "η",
+        "romanization": "Perispomeni"
+      },
+      "en": {
+        "value": "Tilde"
+      },
+      "es": {
+        "value": "Virgulilla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تیلد",
+        "romanization": "tild"
+      },
+      "fi": {
+        "value": "Aaltoviiva"
+      },
+      "fil": {
+        "value": "Tilde"
+      },
+      "fr": {
+        "value": "Tilde",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tilde"
+      },
+      "ha": {
+        "value": "Alamar tilde"
+      },
+      "he": {
+        "value": "טילדה",
+        "romanization": "tilda"
+      },
+      "hi": {
+        "value": "टिल्डे",
+        "romanization": "ṭilḍe"
+      },
+      "hu": {
+        "value": "Tilde"
+      },
+      "hr": {
+        "value": "Tilda"
+      },
+      "id": {
+        "value": "Tilde"
+      },
+      "is": {
+        "value": "Tilda"
+      },
+      "it": {
+        "value": "Tilde",
+        "article": "la"
+      },
+      "ja": {
+        "value": "チルダ",
+        "hiragana": "ちるだ",
+        "katakana": "チルダ",
+        "romanization": "chiruda"
+      },
+      "ko": {
+        "value": "물결표",
+        "romanization": "mulgyeolpyo"
+      },
+      "lt": {
+        "value": "Tildė"
+      },
+      "lv": {
+        "value": "Tilde"
+      },
+      "mn": {
+        "value": "Тильда",
+        "romanization": "Tilida"
+      },
+      "ms": {
+        "value": "Tilde"
+      },
+      "nb": {
+        "value": "Tilde",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Tilde",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Tylda"
+      },
+      "pt-BR": {
+        "value": "Til",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Til",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tildă"
+      },
+      "ru": {
+        "value": "Тильда",
+        "romanization": "Tilda"
+      },
+      "sk": {
+        "value": "Tilda"
+      },
+      "sl": {
+        "value": "Tilda"
+      },
+      "sq": {
+        "value": "Tildë"
+      },
+      "sv": {
+        "value": "Tilde",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tilde"
+      },
+      "th": {
+        "value": "ตัวหนอน",
+        "romanization": "tua non"
+      },
+      "tr": {
+        "value": "Tilde işareti"
+      },
+      "uk": {
+        "value": "Тильда",
+        "romanization": "Tylda"
+      },
+      "ur": {
+        "value": "ٹلڈہ",
+        "romanization": "ṭilḍa"
+      },
+      "uz": {
+        "value": "Tilda"
+      },
+      "vi": {
+        "value": "Dấu ngã"
+      },
+      "zh": {
+        "value": "波浪号",
+        "romanization": "bōlànghào"
+      }
+    },
+    "slash": {
+      "with_image": true,
+      "ar": {
+        "value": "شرطة مائلة",
+        "romanization": "shurta ma'ila"
+      },
+      "az": {
+        "value": "Kəsik xətt"
+      },
+      "be": {
+        "value": "Слэш"
+      },
+      "bg": {
+        "value": "Наклонена черта",
+        "romanization": "Naklonena cherta"
+      },
+      "bn": {
+        "value": "স্ল্যাশ",
+        "romanization": "slash"
+      },
+      "ca": {
+        "value": "Barra",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Lomítko"
+      },
+      "da": {
+        "value": "Skråstreg",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schrägstrich",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κάθετος",
+        "article": "η",
+        "romanization": "Kathetos"
+      },
+      "en": {
+        "value": "Slash"
+      },
+      "es": {
+        "value": "Barra",
+        "article": "la"
+      },
+      "fa": {
+        "value": "خط مورب",
+        "romanization": "khat-e morab"
+      },
+      "fi": {
+        "value": "Kauttaviiva"
+      },
+      "fil": {
+        "value": "Slash"
+      },
+      "fr": {
+        "value": "Barre oblique",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Slais"
+      },
+      "ha": {
+        "value": "Sara"
+      },
+      "he": {
+        "value": "קו נטוי",
+        "romanization": "kav natui"
+      },
+      "hi": {
+        "value": "स्लैश",
+        "romanization": "slaish"
+      },
+      "hu": {
+        "value": "Perjel"
+      },
+      "hr": {
+        "value": "Kosa crta"
+      },
+      "id": {
+        "value": "Garis miring"
+      },
+      "is": {
+        "value": "Skástrik"
+      },
+      "it": {
+        "value": "Barra",
+        "article": "la"
+      },
+      "ja": {
+        "value": "スラッシュ",
+        "hiragana": "すらっしゅ",
+        "katakana": "スラッシュ",
+        "romanization": "surasshu"
+      },
+      "ko": {
+        "value": "슬래시",
+        "romanization": "seullaesi"
+      },
+      "lt": {
+        "value": "Pasvirasis brūkšnys"
+      },
+      "lv": {
+        "value": "Slīpsvītra"
+      },
+      "mn": {
+        "value": "Ташуу зураас",
+        "romanization": "Tashuu zuraas"
+      },
+      "ms": {
+        "value": "Garis condong"
+      },
+      "nb": {
+        "value": "Skråstrek",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Schuine streep",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ukośnik"
+      },
+      "pt-BR": {
+        "value": "Barra",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Barra",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bară oblică"
+      },
+      "ru": {
+        "value": "Слэш",
+        "romanization": "Slesh"
+      },
+      "sk": {
+        "value": "Lomka"
+      },
+      "sl": {
+        "value": "Poševnica"
+      },
+      "sq": {
+        "value": "Vija e pjerrët"
+      },
+      "sv": {
+        "value": "Snedstreck",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mstari wa mbele"
+      },
+      "th": {
+        "value": "ทับ",
+        "romanization": "thap"
+      },
+      "tr": {
+        "value": "Eğik çizgi"
+      },
+      "uk": {
+        "value": "Слеш",
+        "romanization": "Slesh"
+      },
+      "ur": {
+        "value": "سلیش",
+        "romanization": "slaish"
+      },
+      "uz": {
+        "value": "Qiya chiziq"
+      },
+      "vi": {
+        "value": "Dấu gạch chéo"
+      },
+      "zh": {
+        "value": "斜杠",
+        "romanization": "xiégàng"
+      }
+    },
+    "backslash": {
+      "with_image": true,
+      "ar": {
+        "value": "شرطة معكوسة",
+        "romanization": "shurta ma'kusa"
+      },
+      "az": {
+        "value": "Əks xətt"
+      },
+      "be": {
+        "value": "Зваротны слэш"
+      },
+      "bg": {
+        "value": "Обратна наклонена черта",
+        "romanization": "Obratna naklonena cherta"
+      },
+      "bn": {
+        "value": "ব্যাকস্ল্যাশ",
+        "romanization": "bakslash"
+      },
+      "ca": {
+        "value": "Barra invertida",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Zpětné lomítko"
+      },
+      "da": {
+        "value": "Omvendt skråstreg",
+        "article": "en"
+      },
+      "de": {
+        "value": "Backslash",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ανάποδη κάθετος",
+        "article": "η",
+        "romanization": "Anapodi kathetos"
+      },
+      "en": {
+        "value": "Backslash"
+      },
+      "es": {
+        "value": "Barra invertida",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بک‌اسلش",
+        "romanization": "bak-eslash"
+      },
+      "fi": {
+        "value": "Kenoviiva"
+      },
+      "fil": {
+        "value": "Backslash"
+      },
+      "fr": {
+        "value": "Barre oblique inversée",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cúlslais"
+      },
+      "ha": {
+        "value": "Sara ta baya"
+      },
+      "he": {
+        "value": "קו נטוי הפוך",
+        "romanization": "kav natui hafukh"
+      },
+      "hi": {
+        "value": "बैकस्लैश",
+        "romanization": "baikslaish"
+      },
+      "hu": {
+        "value": "Fordított perjel"
+      },
+      "hr": {
+        "value": "Obrnuta kosa crta"
+      },
+      "id": {
+        "value": "Garis miring terbalik"
+      },
+      "is": {
+        "value": "Öfugt skástrik"
+      },
+      "it": {
+        "value": "Barra rovesciata",
+        "article": "la"
+      },
+      "ja": {
+        "value": "バックスラッシュ",
+        "hiragana": "ばっくすらっしゅ",
+        "katakana": "バックスラッシュ",
+        "romanization": "bakkusurasshu"
+      },
+      "ko": {
+        "value": "역슬래시",
+        "romanization": "yeokseullaesi"
+      },
+      "lt": {
+        "value": "Atbulinis brūkšnys"
+      },
+      "lv": {
+        "value": "Atpakaļslīpsvītra"
+      },
+      "mn": {
+        "value": "Урвуу зураас",
+        "romanization": "Urvuu zuraas"
+      },
+      "ms": {
+        "value": "Garis condong terbalik"
+      },
+      "nb": {
+        "value": "Omvendt skråstrek",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Backslash",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ukośnik wsteczny"
+      },
+      "pt-BR": {
+        "value": "Barra invertida",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Barra invertida",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bară inversă"
+      },
+      "ru": {
+        "value": "Обратный слэш",
+        "romanization": "Obratnyy slesh"
+      },
+      "sk": {
+        "value": "Spätná lomka"
+      },
+      "sl": {
+        "value": "Poševnica nazaj"
+      },
+      "sq": {
+        "value": "Vija e pjerrët e kundërt"
+      },
+      "sv": {
+        "value": "Bakstreck",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mstari wa nyuma"
+      },
+      "th": {
+        "value": "แบ็กสแลช",
+        "romanization": "baek salaet"
+      },
+      "tr": {
+        "value": "Ters eğik çizgi"
+      },
+      "uk": {
+        "value": "Зворотний слеш",
+        "romanization": "Zvorotnyy slesh"
+      },
+      "ur": {
+        "value": "بیک سلیش",
+        "romanization": "baik slaish"
+      },
+      "uz": {
+        "value": "Teskari chiziq"
+      },
+      "vi": {
+        "value": "Dấu gạch chéo ngược"
+      },
+      "zh": {
+        "value": "反斜杠",
+        "romanization": "fǎnxiégàng"
+      }
+    },
+    "apostrophe": {
+      "with_image": true,
+      "ar": {
+        "value": "فاصلة عليا",
+        "romanization": "fasila 'ulya"
+      },
+      "az": {
+        "value": "Apostrof"
+      },
+      "be": {
+        "value": "Апостраф"
+      },
+      "bg": {
+        "value": "Апостроф",
+        "romanization": "Apostrof"
+      },
+      "bn": {
+        "value": "অ্যাপোস্ট্রফি",
+        "romanization": "aposṭrophi"
+      },
+      "ca": {
+        "value": "Apòstrof",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Apostrof"
+      },
+      "da": {
+        "value": "Apostrof",
+        "article": "en"
+      },
+      "de": {
+        "value": "Apostroph",
+        "article": "der"
+      },
+      "el": {
+        "value": "Απόστροφος",
+        "article": "η",
+        "romanization": "Apostrofos"
+      },
+      "en": {
+        "value": "Apostrophe"
+      },
+      "es": {
+        "value": "Apóstrofo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آپوستروف",
+        "romanization": "apostrof"
+      },
+      "fi": {
+        "value": "Heittomerkki"
+      },
+      "fil": {
+        "value": "Kudlit"
+      },
+      "fr": {
+        "value": "Apostrophe",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Uaschamóg"
+      },
+      "ha": {
+        "value": "Alamar hamza"
+      },
+      "he": {
+        "value": "גרש",
+        "romanization": "geresh"
+      },
+      "hi": {
+        "value": "अपोस्ट्रोफ़",
+        "romanization": "aposṭrof"
+      },
+      "hu": {
+        "value": "Aposztróf"
+      },
+      "hr": {
+        "value": "Apostrof"
+      },
+      "id": {
+        "value": "Apostrof"
+      },
+      "is": {
+        "value": "Úrfellingarkomma"
+      },
+      "it": {
+        "value": "Apostrofo",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "アポストロフィ",
+        "hiragana": "あぽすとろふぃ",
+        "katakana": "アポストロフィ",
+        "romanization": "aposutorofi"
+      },
+      "ko": {
+        "value": "아포스트로피",
+        "romanization": "aposeuteuropi"
+      },
+      "lt": {
+        "value": "Apostrofas"
+      },
+      "lv": {
+        "value": "Apostrofs"
+      },
+      "mn": {
+        "value": "Апостроф",
+        "romanization": "Apostrof"
+      },
+      "ms": {
+        "value": "Koma atas"
+      },
+      "nb": {
+        "value": "Apostrof",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Apostrof",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Apostrof"
+      },
+      "pt-BR": {
+        "value": "Apóstrofo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Apóstrofo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Apostrof"
+      },
+      "ru": {
+        "value": "Апостроф",
+        "romanization": "Apostrof"
+      },
+      "sk": {
+        "value": "Apostrof"
+      },
+      "sl": {
+        "value": "Apostrof"
+      },
+      "sq": {
+        "value": "Apostrof"
+      },
+      "sv": {
+        "value": "Apostrof",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ritifaa"
+      },
+      "th": {
+        "value": "อะพอสทรอฟี",
+        "romanization": "aphotthrofi"
+      },
+      "tr": {
+        "value": "Kesme işareti"
+      },
+      "uk": {
+        "value": "Апостроф",
+        "romanization": "Apostrof"
+      },
+      "ur": {
+        "value": "اپوسٹروف",
+        "romanization": "aposṭrof"
+      },
+      "uz": {
+        "value": "Apostrof"
+      },
+      "vi": {
+        "value": "Dấu nháy đơn"
+      },
+      "zh": {
+        "value": "撇号",
+        "romanization": "piěhào"
+      }
+    },
+    "underscore": {
+      "with_image": true,
+      "ar": {
+        "value": "شرطة سفلية",
+        "romanization": "shurta sufliyya"
+      },
+      "az": {
+        "value": "Alt xətt"
+      },
+      "be": {
+        "value": "Падкрэсліванне"
+      },
+      "bg": {
+        "value": "Долна черта",
+        "romanization": "Dolna cherta"
+      },
+      "bn": {
+        "value": "আন্ডারস্কোর",
+        "romanization": "anḍarskor"
+      },
+      "ca": {
+        "value": "Guió baix",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Podtržítko"
+      },
+      "da": {
+        "value": "Bundstreg",
+        "article": "en"
+      },
+      "de": {
+        "value": "Unterstrich",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κάτω παύλα",
+        "article": "η",
+        "romanization": "Kato pavla"
+      },
+      "en": {
+        "value": "Underscore"
+      },
+      "es": {
+        "value": "Guion bajo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "زیرخط",
+        "romanization": "zirkhat"
+      },
+      "fi": {
+        "value": "Alaviiva"
+      },
+      "fil": {
+        "value": "Underscore"
+      },
+      "fr": {
+        "value": "Tiret bas",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Fostríoc"
+      },
+      "ha": {
+        "value": "Ƙarƙashin layi"
+      },
+      "he": {
+        "value": "קו תחתון",
+        "romanization": "kav takhton"
+      },
+      "hi": {
+        "value": "अंडरस्कोर",
+        "romanization": "anḍarskor"
+      },
+      "hu": {
+        "value": "Aláhúzásjel"
+      },
+      "hr": {
+        "value": "Donja crta"
+      },
+      "id": {
+        "value": "Garis bawah"
+      },
+      "is": {
+        "value": "Undirstrik"
+      },
+      "it": {
+        "value": "Trattino basso",
+        "article": "il"
+      },
+      "ja": {
+        "value": "アンダースコア",
+        "hiragana": "あんだーすこあ",
+        "katakana": "アンダースコア",
+        "romanization": "andāsukoa"
+      },
+      "ko": {
+        "value": "밑줄",
+        "romanization": "mitjul"
+      },
+      "lt": {
+        "value": "Apatinis brūkšnys"
+      },
+      "lv": {
+        "value": "Apakšsvītra"
+      },
+      "mn": {
+        "value": "Доогуур зураас",
+        "romanization": "Dooguur zuraas"
+      },
+      "ms": {
+        "value": "Garis bawah"
+      },
+      "nb": {
+        "value": "Understrek",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Onderstreepje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Podkreślnik"
+      },
+      "pt-BR": {
+        "value": "Underline",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Underscore",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Linie de subliniere"
+      },
+      "ru": {
+        "value": "Подчёркивание",
+        "romanization": "Podchërkivaniye"
+      },
+      "sk": {
+        "value": "Podčiarkovník"
+      },
+      "sl": {
+        "value": "Podčrtaj"
+      },
+      "sq": {
+        "value": "Nënvizë"
+      },
+      "sv": {
+        "value": "Understreck",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mstari wa chini"
+      },
+      "th": {
+        "value": "อันเดอร์สกอร์",
+        "romanization": "andoesako"
+      },
+      "tr": {
+        "value": "Alt çizgi"
+      },
+      "uk": {
+        "value": "Підкреслення",
+        "romanization": "Pidkreslennya"
+      },
+      "ur": {
+        "value": "انڈر اسکور",
+        "romanization": "anḍar iskor"
+      },
+      "uz": {
+        "value": "Pastki chiziq"
+      },
+      "vi": {
+        "value": "Gạch dưới"
+      },
+      "zh": {
+        "value": "下划线",
+        "romanization": "xiàhuàxiàn"
+      }
+    },
+    "hash": {
+      "with_image": true,
+      "ar": {
+        "value": "رمز الرقم",
+        "romanization": "ramz ar-raqm"
+      },
+      "az": {
+        "value": "Həştəq"
+      },
+      "be": {
+        "value": "Знак рашоткі"
+      },
+      "bg": {
+        "value": "Диез",
+        "romanization": "Diez"
+      },
+      "bn": {
+        "value": "হ্যাশ",
+        "romanization": "hash"
+      },
+      "ca": {
+        "value": "Coixinet",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Křížek"
+      },
+      "da": {
+        "value": "Nummertegn",
+        "article": "et"
+      },
+      "de": {
+        "value": "Rautenzeichen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Δίεση",
+        "article": "η",
+        "romanization": "Diesi"
+      },
+      "en": {
+        "value": "Hash"
+      },
+      "es": {
+        "value": "Almohadilla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "هشتگ",
+        "romanization": "hashtag"
+      },
+      "fi": {
+        "value": "Risuaita"
+      },
+      "fil": {
+        "value": "Hash"
+      },
+      "fr": {
+        "value": "Dièse",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Hais"
+      },
+      "ha": {
+        "value": "Alamar hash"
+      },
+      "he": {
+        "value": "סולמית",
+        "romanization": "sulamit"
+      },
+      "hi": {
+        "value": "हैश",
+        "romanization": "haish"
+      },
+      "hu": {
+        "value": "Kettőskereszt"
+      },
+      "hr": {
+        "value": "Ljestve"
+      },
+      "id": {
+        "value": "Tanda pagar"
+      },
+      "is": {
+        "value": "Myllumerki"
+      },
+      "it": {
+        "value": "Cancelletto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ハッシュ",
+        "hiragana": "はっしゅ",
+        "katakana": "ハッシュ",
+        "romanization": "hasshu"
+      },
+      "ko": {
+        "value": "해시",
+        "romanization": "haesi"
+      },
+      "lt": {
+        "value": "Grotelė"
+      },
+      "lv": {
+        "value": "Restīte"
+      },
+      "mn": {
+        "value": "Чагт",
+        "romanization": "Chagt"
+      },
+      "ms": {
+        "value": "Tanda pagar"
+      },
+      "nb": {
+        "value": "Nummertegn",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Hekje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kratka"
+      },
+      "pt-BR": {
+        "value": "Cerquilha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cardinal",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Diez"
+      },
+      "ru": {
+        "value": "Знак решётки",
+        "romanization": "Znak reshëtki"
+      },
+      "sk": {
+        "value": "Mriežka"
+      },
+      "sl": {
+        "value": "Lojtra"
+      },
+      "sq": {
+        "value": "Hash"
+      },
+      "sv": {
+        "value": "Nummertecken",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Alama ya namba"
+      },
+      "th": {
+        "value": "เครื่องหมายสี่เหลี่ยม",
+        "romanization": "khrueangmai si liam"
+      },
+      "tr": {
+        "value": "Kare işareti"
+      },
+      "uk": {
+        "value": "Знак решітки",
+        "romanization": "Znak reshitky"
+      },
+      "ur": {
+        "value": "ہیش",
+        "romanization": "haish"
+      },
+      "uz": {
+        "value": "Xesh"
+      },
+      "vi": {
+        "value": "Dấu thăng"
+      },
+      "zh": {
+        "value": "井号",
+        "romanization": "jǐnghào"
+      }
+    },
+    "asterisk": {
+      "with_image": true,
+      "ar": {
+        "value": "نجمة",
+        "romanization": "najma"
+      },
+      "az": {
+        "value": "Ulduz işarəsi"
+      },
+      "be": {
+        "value": "Зорачка"
+      },
+      "bg": {
+        "value": "Звездичка",
+        "romanization": "Zvezdichka"
+      },
+      "bn": {
+        "value": "অ্যাস্টারিস্ক",
+        "romanization": "asṭarisk"
+      },
+      "ca": {
+        "value": "Asterisc",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Hvězdička"
+      },
+      "da": {
+        "value": "Asterisk",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sternchen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αστερίσκος",
+        "article": "ο",
+        "romanization": "Asteriskos"
+      },
+      "en": {
+        "value": "Asterisk"
+      },
+      "es": {
+        "value": "Asterisco",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ستاره",
+        "romanization": "setare"
+      },
+      "fi": {
+        "value": "Asteriski"
+      },
+      "fil": {
+        "value": "Asterisk"
+      },
+      "fr": {
+        "value": "Astérisque",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Réiltín"
+      },
+      "ha": {
+        "value": "Alamar tauraro"
+      },
+      "he": {
+        "value": "כוכבית",
+        "romanization": "kokhavit"
+      },
+      "hi": {
+        "value": "एस्टरिस्क",
+        "romanization": "esṭarisk"
+      },
+      "hu": {
+        "value": "Csillag"
+      },
+      "hr": {
+        "value": "Zvjezdica"
+      },
+      "id": {
+        "value": "Tanda bintang"
+      },
+      "is": {
+        "value": "Stjarna"
+      },
+      "it": {
+        "value": "Asterisco",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "アスタリスク",
+        "hiragana": "あすたりすく",
+        "katakana": "アスタリスク",
+        "romanization": "asutarisuku"
+      },
+      "ko": {
+        "value": "별표",
+        "romanization": "byeolpyo"
+      },
+      "lt": {
+        "value": "Žvaigždutė"
+      },
+      "lv": {
+        "value": "Zvaigznīte"
+      },
+      "mn": {
+        "value": "Од тэмдэг",
+        "romanization": "Od temdeg"
+      },
+      "ms": {
+        "value": "Tanda bintang"
+      },
+      "nb": {
+        "value": "Asterisk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Sterretje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Gwiazdka"
+      },
+      "pt-BR": {
+        "value": "Asterisco",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Asterisco",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Asterisc"
+      },
+      "ru": {
+        "value": "Звёздочка",
+        "romanization": "Zvëzdochka"
+      },
+      "sk": {
+        "value": "Hviezdička"
+      },
+      "sl": {
+        "value": "Zvezdica"
+      },
+      "sq": {
+        "value": "Asteriks"
+      },
+      "sv": {
+        "value": "Asterisk",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Alama ya nyota"
+      },
+      "th": {
+        "value": "ดอกจัน",
+        "romanization": "dok chan"
+      },
+      "tr": {
+        "value": "Yıldız işareti"
+      },
+      "uk": {
+        "value": "Зірочка",
+        "romanization": "Zirochka"
+      },
+      "ur": {
+        "value": "ایسٹرسک",
+        "romanization": "esṭarisk"
+      },
+      "uz": {
+        "value": "Yulduzcha"
+      },
+      "vi": {
+        "value": "Dấu hoa thị"
+      },
+      "zh": {
+        "value": "星号",
+        "romanization": "xīnghào"
+      }
+    },
+    "ampersand": {
+      "with_image": true,
+      "ar": {
+        "value": "علامة العطف",
+        "romanization": "alamat al-'atf"
+      },
+      "az": {
+        "value": "Və işarəsi"
+      },
+      "be": {
+        "value": "Амперсанд"
+      },
+      "bg": {
+        "value": "Амперсанд",
+        "romanization": "Ampersand"
+      },
+      "bn": {
+        "value": "অ্যাম্পারস্যান্ড",
+        "romanization": "amparsanḍ"
+      },
+      "ca": {
+        "value": "I comercial",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Ampersand"
+      },
+      "da": {
+        "value": "Og-tegn",
+        "article": "et"
+      },
+      "de": {
+        "value": "Et-Zeichen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Εμπορικό και",
+        "article": "το",
+        "romanization": "Emboriko kai"
+      },
+      "en": {
+        "value": "Ampersand"
+      },
+      "es": {
+        "value": "Y comercial",
+        "article": "la"
+      },
+      "fa": {
+        "value": "امپرسند",
+        "romanization": "ampersand"
+      },
+      "fi": {
+        "value": "Et-merkki"
+      },
+      "fil": {
+        "value": "Ampersand"
+      },
+      "fr": {
+        "value": "Esperluette",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Amparsan"
+      },
+      "ha": {
+        "value": "Alamar da"
+      },
+      "he": {
+        "value": "אמפרסנד",
+        "romanization": "ampersand"
+      },
+      "hi": {
+        "value": "एम्परसेंड",
+        "romanization": "emparsenḍ"
+      },
+      "hu": {
+        "value": "És jel"
+      },
+      "hr": {
+        "value": "Ampersand"
+      },
+      "id": {
+        "value": "Tanda dan"
+      },
+      "is": {
+        "value": "Og-merki"
+      },
+      "it": {
+        "value": "E commerciale",
+        "article": "la"
+      },
+      "ja": {
+        "value": "アンパサンド",
+        "hiragana": "あんぱさんど",
+        "katakana": "アンパサンド",
+        "romanization": "anpasando"
+      },
+      "ko": {
+        "value": "앰퍼샌드",
+        "romanization": "aempeosaendeu"
+      },
+      "lt": {
+        "value": "Ampersandas"
+      },
+      "lv": {
+        "value": "Ampersands"
+      },
+      "mn": {
+        "value": "Амперсанд",
+        "romanization": "Ampersand"
+      },
+      "ms": {
+        "value": "Tanda dan"
+      },
+      "nb": {
+        "value": "Og-tegn",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Ampersand",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ampersand"
+      },
+      "pt-BR": {
+        "value": "E comercial",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "E comercial",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ampersand"
+      },
+      "ru": {
+        "value": "Амперсанд",
+        "romanization": "Ampersand"
+      },
+      "sk": {
+        "value": "Ampersand"
+      },
+      "sl": {
+        "value": "Ampersand"
+      },
+      "sq": {
+        "value": "Ampersand"
+      },
+      "sv": {
+        "value": "Et-tecken",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Alama ya na"
+      },
+      "th": {
+        "value": "แอมเพอร์แซนด์",
+        "romanization": "aemphoesaen"
+      },
+      "tr": {
+        "value": "Ve işareti"
+      },
+      "uk": {
+        "value": "Амперсанд",
+        "romanization": "Ampersand"
+      },
+      "ur": {
+        "value": "ایمپرسینڈ",
+        "romanization": "emparsenḍ"
+      },
+      "uz": {
+        "value": "Ampersand"
+      },
+      "vi": {
+        "value": "Ký hiệu và"
+      },
+      "zh": {
+        "value": "和号",
+        "romanization": "héhào"
+      }
+    }
+  }
+}

@@ -1,0 +1,2876 @@
+{
+  "default": {
+    "website": {
+      "ar": {
+        "value": "موقع إلكتروني",
+        "romanization": "mawqi' iliktruni"
+      },
+      "az": {
+        "value": "Veb sayt"
+      },
+      "be": {
+        "value": "Вэб-сайт"
+      },
+      "bg": {
+        "value": "Уебсайт",
+        "romanization": "Uebsayt"
+      },
+      "bn": {
+        "value": "ওয়েবসাইট",
+        "romanization": "oyebosaiṭ"
+      },
+      "ca": {
+        "value": "Lloc web",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Webová stránka"
+      },
+      "da": {
+        "value": "Hjemmeside",
+        "article": "en"
+      },
+      "de": {
+        "value": "Website",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ιστότοπος",
+        "article": "ο",
+        "romanization": "Istotopos"
+      },
+      "en": {
+        "value": "Website"
+      },
+      "es": {
+        "value": "Sitio web",
+        "article": "el"
+      },
+      "fa": {
+        "value": "وب‌سایت",
+        "romanization": "veb sayt"
+      },
+      "fi": {
+        "value": "Verkkosivusto"
+      },
+      "fil": {
+        "value": "Website"
+      },
+      "fr": {
+        "value": "Site web",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Suíomh gréasáin"
+      },
+      "ha": {
+        "value": "Gidan yanar gizo"
+      },
+      "he": {
+        "value": "אתר אינטרנט",
+        "romanization": "atar internet"
+      },
+      "hi": {
+        "value": "वेबसाइट",
+        "romanization": "vebsāiṭ"
+      },
+      "hu": {
+        "value": "Weboldal"
+      },
+      "hr": {
+        "value": "Web stranica"
+      },
+      "id": {
+        "value": "Situs web"
+      },
+      "is": {
+        "value": "Vefsíða"
+      },
+      "it": {
+        "value": "Sito web",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ウェブサイト",
+        "hiragana": "うぇぶさいと",
+        "katakana": "ウェブサイト",
+        "romanization": "webusaito"
+      },
+      "ko": {
+        "value": "웹사이트",
+        "romanization": "wepsaiteu"
+      },
+      "lt": {
+        "value": "Interneto svetainė"
+      },
+      "lv": {
+        "value": "Tīmekļa vietne"
+      },
+      "mn": {
+        "value": "Вэбсайт",
+        "romanization": "Vebsayt"
+      },
+      "ms": {
+        "value": "Laman web"
+      },
+      "nb": {
+        "value": "Nettsted",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Website",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Strona internetowa"
+      },
+      "pt-BR": {
+        "value": "Site",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Site",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Site"
+      },
+      "ru": {
+        "value": "Веб-сайт",
+        "romanization": "Veb-sayt"
+      },
+      "sk": {
+        "value": "Webová stránka"
+      },
+      "sl": {
+        "value": "Spletna stran"
+      },
+      "sq": {
+        "value": "Faqe interneti"
+      },
+      "sv": {
+        "value": "Webbplats",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tovuti"
+      },
+      "th": {
+        "value": "เว็บไซต์",
+        "romanization": "wep sai"
+      },
+      "tr": {
+        "value": "Web sitesi"
+      },
+      "uk": {
+        "value": "Вебсайт",
+        "romanization": "Vebsayt"
+      },
+      "ur": {
+        "value": "ویب سائٹ",
+        "romanization": "veb sāiṭ"
+      },
+      "uz": {
+        "value": "Veb-sayt"
+      },
+      "vi": {
+        "value": "Trang web"
+      },
+      "zh": {
+        "value": "网站",
+        "romanization": "wǎngzhàn"
+      }
+    },
+    "app": {
+      "ar": {
+        "value": "تطبيق",
+        "romanization": "tatbiq"
+      },
+      "az": {
+        "value": "Tətbiq"
+      },
+      "be": {
+        "value": "Дадатак"
+      },
+      "bg": {
+        "value": "Приложение",
+        "romanization": "Prilozhenie"
+      },
+      "bn": {
+        "value": "অ্যাপ",
+        "romanization": "ap"
+      },
+      "ca": {
+        "value": "Aplicació",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Aplikace"
+      },
+      "da": {
+        "value": "App",
+        "article": "en"
+      },
+      "de": {
+        "value": "App",
+        "article": "die"
+      },
+      "el": {
+        "value": "Εφαρμογή",
+        "article": "η",
+        "romanization": "Efarmogi"
+      },
+      "en": {
+        "value": "App"
+      },
+      "es": {
+        "value": "Aplicación",
+        "article": "la"
+      },
+      "fa": {
+        "value": "اپلیکیشن",
+        "romanization": "aplikeyshen"
+      },
+      "fi": {
+        "value": "Sovellus"
+      },
+      "fil": {
+        "value": "App"
+      },
+      "fr": {
+        "value": "Application",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Aip"
+      },
+      "ha": {
+        "value": "Manhaja"
+      },
+      "he": {
+        "value": "אפליקציה",
+        "romanization": "aplikatsya"
+      },
+      "hi": {
+        "value": "ऐप",
+        "romanization": "aip"
+      },
+      "hu": {
+        "value": "Alkalmazás"
+      },
+      "hr": {
+        "value": "Aplikacija"
+      },
+      "id": {
+        "value": "Aplikasi"
+      },
+      "is": {
+        "value": "Smáforrit"
+      },
+      "it": {
+        "value": "App",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "アプリ",
+        "hiragana": "あぷり",
+        "katakana": "アプリ",
+        "romanization": "apuri"
+      },
+      "ko": {
+        "value": "앱",
+        "romanization": "aep"
+      },
+      "lt": {
+        "value": "Programėlė"
+      },
+      "lv": {
+        "value": "Lietotne"
+      },
+      "mn": {
+        "value": "Апп",
+        "romanization": "App"
+      },
+      "ms": {
+        "value": "Aplikasi"
+      },
+      "nb": {
+        "value": "App",
+        "article": "en"
+      },
+      "nl": {
+        "value": "App",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Aplikacja"
+      },
+      "pt-BR": {
+        "value": "Aplicativo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Aplicação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Aplicație"
+      },
+      "ru": {
+        "value": "Приложение",
+        "romanization": "Prilozheniye"
+      },
+      "sk": {
+        "value": "Aplikácia"
+      },
+      "sl": {
+        "value": "Aplikacija"
+      },
+      "sq": {
+        "value": "Aplikacion"
+      },
+      "sv": {
+        "value": "App",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Programu"
+      },
+      "th": {
+        "value": "แอป",
+        "romanization": "aep"
+      },
+      "tr": {
+        "value": "Uygulama"
+      },
+      "uk": {
+        "value": "Додаток",
+        "romanization": "Dodatok"
+      },
+      "ur": {
+        "value": "ایپ",
+        "romanization": "aip"
+      },
+      "uz": {
+        "value": "Ilova"
+      },
+      "vi": {
+        "value": "Ứng dụng"
+      },
+      "zh": {
+        "value": "应用程序",
+        "romanization": "yìngyòng chéngxù"
+      }
+    },
+    "link": {
+      "ar": {
+        "value": "رابط",
+        "romanization": "rabit"
+      },
+      "az": {
+        "value": "Keçid"
+      },
+      "be": {
+        "value": "Спасылка"
+      },
+      "bg": {
+        "value": "Връзка",
+        "romanization": "Vrazka"
+      },
+      "bn": {
+        "value": "লিঙ্ক",
+        "romanization": "link"
+      },
+      "ca": {
+        "value": "Enllaç",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Odkaz"
+      },
+      "da": {
+        "value": "Link",
+        "article": "et"
+      },
+      "de": {
+        "value": "Link",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σύνδεσμος",
+        "article": "ο",
+        "romanization": "Syndesmos"
+      },
+      "en": {
+        "value": "Link"
+      },
+      "es": {
+        "value": "Enlace",
+        "article": "el"
+      },
+      "fa": {
+        "value": "لینک",
+        "romanization": "link"
+      },
+      "fi": {
+        "value": "Linkki"
+      },
+      "fil": {
+        "value": "Link"
+      },
+      "fr": {
+        "value": "Lien",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Nasc"
+      },
+      "ha": {
+        "value": "Hanyar haɗi"
+      },
+      "he": {
+        "value": "קישור",
+        "romanization": "kishur"
+      },
+      "hi": {
+        "value": "लिंक",
+        "romanization": "link"
+      },
+      "hu": {
+        "value": "Hivatkozás"
+      },
+      "hr": {
+        "value": "Poveznica"
+      },
+      "id": {
+        "value": "Tautan"
+      },
+      "is": {
+        "value": "Hlekkur"
+      },
+      "it": {
+        "value": "Link",
+        "article": "il"
+      },
+      "ja": {
+        "value": "リンク",
+        "hiragana": "りんく",
+        "katakana": "リンク",
+        "romanization": "rinku"
+      },
+      "ko": {
+        "value": "링크",
+        "romanization": "ringkeu"
+      },
+      "lt": {
+        "value": "Nuoroda"
+      },
+      "lv": {
+        "value": "Saite"
+      },
+      "mn": {
+        "value": "Холбоос",
+        "romanization": "Kholboos"
+      },
+      "ms": {
+        "value": "Pautan"
+      },
+      "nb": {
+        "value": "Lenke",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Link",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Link"
+      },
+      "pt-BR": {
+        "value": "Link",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Link",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Link"
+      },
+      "ru": {
+        "value": "Ссылка",
+        "romanization": "Ssylka"
+      },
+      "sk": {
+        "value": "Odkaz"
+      },
+      "sl": {
+        "value": "Povezava"
+      },
+      "sq": {
+        "value": "Lidhje"
+      },
+      "sv": {
+        "value": "Länk",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiungo"
+      },
+      "th": {
+        "value": "ลิงก์",
+        "romanization": "ling"
+      },
+      "tr": {
+        "value": "Bağlantı"
+      },
+      "uk": {
+        "value": "Посилання",
+        "romanization": "Posylannya"
+      },
+      "ur": {
+        "value": "لنک",
+        "romanization": "link"
+      },
+      "uz": {
+        "value": "Havola"
+      },
+      "vi": {
+        "value": "Liên kết"
+      },
+      "zh": {
+        "value": "链接",
+        "romanization": "liànjiē"
+      }
+    },
+    "browser": {
+      "ar": {
+        "value": "متصفح",
+        "romanization": "mutasaffih"
+      },
+      "az": {
+        "value": "Brauzer"
+      },
+      "be": {
+        "value": "Браўзер"
+      },
+      "bg": {
+        "value": "Браузър",
+        "romanization": "Brauzar"
+      },
+      "bn": {
+        "value": "ব্রাউজার",
+        "romanization": "braujar"
+      },
+      "ca": {
+        "value": "Navegador",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Prohlížeč"
+      },
+      "da": {
+        "value": "Browser",
+        "article": "en"
+      },
+      "de": {
+        "value": "Browser",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πρόγραμμα περιήγησης",
+        "article": "το",
+        "romanization": "Programma periigisis"
+      },
+      "en": {
+        "value": "Browser"
+      },
+      "es": {
+        "value": "Navegador",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مرورگر",
+        "romanization": "morurgar"
+      },
+      "fi": {
+        "value": "Selain"
+      },
+      "fil": {
+        "value": "Browser"
+      },
+      "fr": {
+        "value": "Navigateur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Brabhsálaí"
+      },
+      "ha": {
+        "value": "Mai bincike"
+      },
+      "he": {
+        "value": "דפדפן",
+        "romanization": "dafdefan"
+      },
+      "hi": {
+        "value": "ब्राउज़र",
+        "romanization": "brāuzar"
+      },
+      "hu": {
+        "value": "Böngésző"
+      },
+      "hr": {
+        "value": "Preglednik"
+      },
+      "id": {
+        "value": "Browser"
+      },
+      "is": {
+        "value": "Vafri"
+      },
+      "it": {
+        "value": "Browser",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ブラウザ",
+        "hiragana": "ぶらうざ",
+        "katakana": "ブラウザ",
+        "romanization": "burauza"
+      },
+      "ko": {
+        "value": "브라우저",
+        "romanization": "beuraujeo"
+      },
+      "lt": {
+        "value": "Naršyklė"
+      },
+      "lv": {
+        "value": "Pārlūkprogramma"
+      },
+      "mn": {
+        "value": "Хөтөч",
+        "romanization": "Khötöch"
+      },
+      "ms": {
+        "value": "Pelayar"
+      },
+      "nb": {
+        "value": "Nettleser",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Browser",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przeglądarka"
+      },
+      "pt-BR": {
+        "value": "Navegador",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Navegador",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Browser"
+      },
+      "ru": {
+        "value": "Браузер",
+        "romanization": "Brauzer"
+      },
+      "sk": {
+        "value": "Prehliadač"
+      },
+      "sl": {
+        "value": "Brskalnik"
+      },
+      "sq": {
+        "value": "Shfletues"
+      },
+      "sv": {
+        "value": "Webbläsare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kivinjari"
+      },
+      "th": {
+        "value": "เบราว์เซอร์",
+        "romanization": "braosoe"
+      },
+      "tr": {
+        "value": "Tarayıcı"
+      },
+      "uk": {
+        "value": "Браузер",
+        "romanization": "Brauzer"
+      },
+      "ur": {
+        "value": "براؤزر",
+        "romanization": "brāuzar"
+      },
+      "uz": {
+        "value": "Brauzer"
+      },
+      "vi": {
+        "value": "Trình duyệt"
+      },
+      "zh": {
+        "value": "浏览器",
+        "romanization": "liúlǎnqì"
+      }
+    },
+    "homepage": {
+      "ar": {
+        "value": "صفحة رئيسية",
+        "romanization": "safha ra'isiya"
+      },
+      "az": {
+        "value": "Ana səhifə"
+      },
+      "be": {
+        "value": "Галоўная старонка"
+      },
+      "bg": {
+        "value": "Начална страница",
+        "romanization": "Nachalna stranitsa"
+      },
+      "bn": {
+        "value": "হোমপেজ",
+        "romanization": "homopej"
+      },
+      "ca": {
+        "value": "Pàgina d’inici",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Domovská stránka"
+      },
+      "da": {
+        "value": "Startside",
+        "article": "en"
+      },
+      "de": {
+        "value": "Startseite",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αρχική σελίδα",
+        "article": "η",
+        "romanization": "Archiki selida"
+      },
+      "en": {
+        "value": "Homepage"
+      },
+      "es": {
+        "value": "Página de inicio",
+        "article": "la"
+      },
+      "fa": {
+        "value": "صفحه اصلی",
+        "romanization": "safheh asli"
+      },
+      "fi": {
+        "value": "Kotisivu"
+      },
+      "fil": {
+        "value": "Homepage"
+      },
+      "fr": {
+        "value": "Page d’accueil",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Leathanach baile"
+      },
+      "ha": {
+        "value": "Shafin farko"
+      },
+      "he": {
+        "value": "דף הבית",
+        "romanization": "daf habayit"
+      },
+      "hi": {
+        "value": "होमपेज",
+        "romanization": "hompej"
+      },
+      "hu": {
+        "value": "Kezdőlap"
+      },
+      "hr": {
+        "value": "Početna stranica"
+      },
+      "id": {
+        "value": "Beranda"
+      },
+      "is": {
+        "value": "Forsíða"
+      },
+      "it": {
+        "value": "Pagina iniziale",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ホームページ",
+        "hiragana": "ほーむぺーじ",
+        "katakana": "ホームページ",
+        "romanization": "hōmupēji"
+      },
+      "ko": {
+        "value": "홈페이지",
+        "romanization": "hompeiji"
+      },
+      "lt": {
+        "value": "Pagrindinis puslapis"
+      },
+      "lv": {
+        "value": "Sākumlapa"
+      },
+      "mn": {
+        "value": "Нүүр хуудас",
+        "romanization": "Nüür khuudas"
+      },
+      "ms": {
+        "value": "Laman utama"
+      },
+      "nb": {
+        "value": "Startside",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Startpagina",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Strona główna"
+      },
+      "pt-BR": {
+        "value": "Página inicial",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Página inicial",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pagină principală"
+      },
+      "ru": {
+        "value": "Главная страница",
+        "romanization": "Glavnaya stranitsa"
+      },
+      "sk": {
+        "value": "Domovská stránka"
+      },
+      "sl": {
+        "value": "Domača stran"
+      },
+      "sq": {
+        "value": "Faqja kryesore"
+      },
+      "sv": {
+        "value": "Startsida",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ukurasa wa mwanzo"
+      },
+      "th": {
+        "value": "หน้าแรก",
+        "romanization": "na raek"
+      },
+      "tr": {
+        "value": "Ana sayfa"
+      },
+      "uk": {
+        "value": "Домашня сторінка",
+        "romanization": "Domashnya storinka"
+      },
+      "ur": {
+        "value": "ہوم پیج",
+        "romanization": "hom pej"
+      },
+      "uz": {
+        "value": "Bosh sahifa"
+      },
+      "vi": {
+        "value": "Trang chủ"
+      },
+      "zh": {
+        "value": "主页",
+        "romanization": "zhǔyè"
+      }
+    },
+    "login": {
+      "ar": {
+        "value": "تسجيل الدخول",
+        "romanization": "tasjil ad-dukhul"
+      },
+      "az": {
+        "value": "Giriş"
+      },
+      "be": {
+        "value": "Уваход"
+      },
+      "bg": {
+        "value": "Вход",
+        "romanization": "Vhod"
+      },
+      "bn": {
+        "value": "লগইন",
+        "romanization": "login"
+      },
+      "ca": {
+        "value": "Inici de sessió",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Přihlášení"
+      },
+      "da": {
+        "value": "Log ind"
+      },
+      "de": {
+        "value": "Login",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σύνδεση",
+        "article": "η",
+        "romanization": "Syndesi"
+      },
+      "en": {
+        "value": "Login"
+      },
+      "es": {
+        "value": "Inicio de sesión",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ورود",
+        "romanization": "vorud"
+      },
+      "fi": {
+        "value": "Kirjautuminen"
+      },
+      "fil": {
+        "value": "Login"
+      },
+      "fr": {
+        "value": "Connexion",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Logáil isteach"
+      },
+      "ha": {
+        "value": "Shiga"
+      },
+      "he": {
+        "value": "התחברות",
+        "romanization": "hitkhabrut"
+      },
+      "hi": {
+        "value": "लॉगिन",
+        "romanization": "login"
+      },
+      "hu": {
+        "value": "Bejelentkezés"
+      },
+      "hr": {
+        "value": "Prijava"
+      },
+      "id": {
+        "value": "Login"
+      },
+      "is": {
+        "value": "Innskráning"
+      },
+      "it": {
+        "value": "Accesso",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ログイン",
+        "hiragana": "ろぐいん",
+        "katakana": "ログイン",
+        "romanization": "roguin"
+      },
+      "ko": {
+        "value": "로그인",
+        "romanization": "rogeuin"
+      },
+      "lt": {
+        "value": "Prisijungimas"
+      },
+      "lv": {
+        "value": "Pieteikšanās"
+      },
+      "mn": {
+        "value": "Нэвтрэх",
+        "romanization": "Nevtrekh"
+      },
+      "ms": {
+        "value": "Log masuk"
+      },
+      "nb": {
+        "value": "Innlogging",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Inloggen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Logowanie"
+      },
+      "pt-BR": {
+        "value": "Login",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Login",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Autentificare"
+      },
+      "ru": {
+        "value": "Вход",
+        "romanization": "Vkhod"
+      },
+      "sk": {
+        "value": "Prihlásenie"
+      },
+      "sl": {
+        "value": "Prijava"
+      },
+      "sq": {
+        "value": "Hyrje"
+      },
+      "sv": {
+        "value": "Inloggning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kuingia"
+      },
+      "th": {
+        "value": "เข้าสู่ระบบ",
+        "romanization": "khao su rabop"
+      },
+      "tr": {
+        "value": "Giriş"
+      },
+      "uk": {
+        "value": "Вхід",
+        "romanization": "Vkhid"
+      },
+      "ur": {
+        "value": "لاگ ان",
+        "romanization": "lāg in"
+      },
+      "uz": {
+        "value": "Kirish"
+      },
+      "vi": {
+        "value": "Đăng nhập"
+      },
+      "zh": {
+        "value": "登录",
+        "romanization": "dēnglù"
+      }
+    },
+    "password": {
+      "ar": {
+        "value": "كلمة المرور",
+        "romanization": "kalimat al-murur"
+      },
+      "az": {
+        "value": "Şifrə"
+      },
+      "be": {
+        "value": "Пароль"
+      },
+      "bg": {
+        "value": "Парола",
+        "romanization": "Parola"
+      },
+      "bn": {
+        "value": "পাসওয়ার্ড",
+        "romanization": "pasoyarḍ"
+      },
+      "ca": {
+        "value": "Contrasenya",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Heslo"
+      },
+      "da": {
+        "value": "Adgangskode",
+        "article": "en"
+      },
+      "de": {
+        "value": "Passwort",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κωδικός πρόσβασης",
+        "article": "ο",
+        "romanization": "Kodikos prosvasis"
+      },
+      "en": {
+        "value": "Password"
+      },
+      "es": {
+        "value": "Contraseña",
+        "article": "la"
+      },
+      "fa": {
+        "value": "رمز عبور",
+        "romanization": "ramz-e obur"
+      },
+      "fi": {
+        "value": "Salasana"
+      },
+      "fil": {
+        "value": "Password"
+      },
+      "fr": {
+        "value": "Mot de passe",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Pasfhocal"
+      },
+      "ha": {
+        "value": "Kalmar sirri"
+      },
+      "he": {
+        "value": "סיסמה",
+        "romanization": "sisma"
+      },
+      "hi": {
+        "value": "पासवर्ड",
+        "romanization": "pāsvarḍ"
+      },
+      "hu": {
+        "value": "Jelszó"
+      },
+      "hr": {
+        "value": "Lozinka"
+      },
+      "id": {
+        "value": "Kata sandi"
+      },
+      "is": {
+        "value": "Lykilorð"
+      },
+      "it": {
+        "value": "Password",
+        "article": "la"
+      },
+      "ja": {
+        "value": "パスワード",
+        "hiragana": "ぱすわーど",
+        "katakana": "パスワード",
+        "romanization": "pasuwādo"
+      },
+      "ko": {
+        "value": "비밀번호",
+        "romanization": "bimilbeonho"
+      },
+      "lt": {
+        "value": "Slaptažodis"
+      },
+      "lv": {
+        "value": "Parole"
+      },
+      "mn": {
+        "value": "Нууц үг",
+        "romanization": "Nuuts üg"
+      },
+      "ms": {
+        "value": "Kata laluan"
+      },
+      "nb": {
+        "value": "Passord",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Wachtwoord",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Hasło"
+      },
+      "pt-BR": {
+        "value": "Senha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Palavra-passe",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Parolă"
+      },
+      "ru": {
+        "value": "Пароль",
+        "romanization": "Parol"
+      },
+      "sk": {
+        "value": "Heslo"
+      },
+      "sl": {
+        "value": "Geslo"
+      },
+      "sq": {
+        "value": "Fjalëkalim"
+      },
+      "sv": {
+        "value": "Lösenord",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Nenosiri"
+      },
+      "th": {
+        "value": "รหัสผ่าน",
+        "romanization": "rahat phan"
+      },
+      "tr": {
+        "value": "Şifre"
+      },
+      "uk": {
+        "value": "Пароль",
+        "romanization": "Parol"
+      },
+      "ur": {
+        "value": "پاس ورڈ",
+        "romanization": "pās warḍ"
+      },
+      "uz": {
+        "value": "Parol"
+      },
+      "vi": {
+        "value": "Mật khẩu"
+      },
+      "zh": {
+        "value": "密码",
+        "romanization": "mìmǎ"
+      }
+    },
+    "username": {
+      "ar": {
+        "value": "اسم المستخدم",
+        "romanization": "ism al-mustakhdim"
+      },
+      "az": {
+        "value": "İstifadəçi adı"
+      },
+      "be": {
+        "value": "Імя карыстальніка"
+      },
+      "bg": {
+        "value": "Потребителско име",
+        "romanization": "Potrebitelsko ime"
+      },
+      "bn": {
+        "value": "ব্যবহারকারীর নাম",
+        "romanization": "byaboharkarir nam"
+      },
+      "ca": {
+        "value": "Nom d’usuari",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Uživatelské jméno"
+      },
+      "da": {
+        "value": "Brugernavn",
+        "article": "et"
+      },
+      "de": {
+        "value": "Benutzername",
+        "article": "der"
+      },
+      "el": {
+        "value": "Όνομα χρήστη",
+        "article": "το",
+        "romanization": "Onoma christi"
+      },
+      "en": {
+        "value": "Username"
+      },
+      "es": {
+        "value": "Nombre de usuario",
+        "article": "el"
+      },
+      "fa": {
+        "value": "نام کاربری",
+        "romanization": "nam-e karbari"
+      },
+      "fi": {
+        "value": "Käyttäjätunnus"
+      },
+      "fil": {
+        "value": "Username"
+      },
+      "fr": {
+        "value": "Nom d’utilisateur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ainm úsáideora"
+      },
+      "ha": {
+        "value": "Sunan mai amfani"
+      },
+      "he": {
+        "value": "שם משתמש",
+        "romanization": "shem mishtamesh"
+      },
+      "hi": {
+        "value": "यूज़रनेम",
+        "romanization": "yūzarnem"
+      },
+      "hu": {
+        "value": "Felhasználónév"
+      },
+      "hr": {
+        "value": "Korisničko ime"
+      },
+      "id": {
+        "value": "Nama pengguna"
+      },
+      "is": {
+        "value": "Notandanafn"
+      },
+      "it": {
+        "value": "Nome utente",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ユーザー名",
+        "hiragana": "ゆーざーめい",
+        "katakana": "ユーザーメイ",
+        "kanji": "ユーザー名",
+        "romanization": "yūzāmei"
+      },
+      "ko": {
+        "value": "사용자 이름",
+        "romanization": "sayongja ireum"
+      },
+      "lt": {
+        "value": "Vartotojo vardas"
+      },
+      "lv": {
+        "value": "Lietotājvārds"
+      },
+      "mn": {
+        "value": "Хэрэглэгчийн нэр",
+        "romanization": "Khereglegchiyn ner"
+      },
+      "ms": {
+        "value": "Nama pengguna"
+      },
+      "nb": {
+        "value": "Brukernavn",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Gebruikersnaam",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Nazwa użytkownika"
+      },
+      "pt-BR": {
+        "value": "Nome de usuário",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Nome de utilizador",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Nume de utilizator"
+      },
+      "ru": {
+        "value": "Имя пользователя",
+        "romanization": "Imya polzovatelya"
+      },
+      "sk": {
+        "value": "Používateľské meno"
+      },
+      "sl": {
+        "value": "Uporabniško ime"
+      },
+      "sq": {
+        "value": "Emër përdoruesi"
+      },
+      "sv": {
+        "value": "Användarnamn",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Jina la mtumiaji"
+      },
+      "th": {
+        "value": "ชื่อผู้ใช้",
+        "romanization": "chue phu chai"
+      },
+      "tr": {
+        "value": "Kullanıcı adı"
+      },
+      "uk": {
+        "value": "Ім’я користувача",
+        "romanization": "Imya korystuvacha"
+      },
+      "ur": {
+        "value": "یوزر نیم",
+        "romanization": "yūzar nem"
+      },
+      "uz": {
+        "value": "Foydalanuvchi nomi"
+      },
+      "vi": {
+        "value": "Tên người dùng"
+      },
+      "zh": {
+        "value": "用户名",
+        "romanization": "yònghùmíng"
+      }
+    },
+    "account": {
+      "ar": {
+        "value": "حساب",
+        "romanization": "hisab"
+      },
+      "az": {
+        "value": "Hesab"
+      },
+      "be": {
+        "value": "Уліковы запіс"
+      },
+      "bg": {
+        "value": "Акаунт",
+        "romanization": "Akaunt"
+      },
+      "bn": {
+        "value": "অ্যাকাউন্ট",
+        "romanization": "akaunṭ"
+      },
+      "ca": {
+        "value": "Compte",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Účet"
+      },
+      "da": {
+        "value": "Konto",
+        "article": "en"
+      },
+      "de": {
+        "value": "Konto",
+        "article": "das"
+      },
+      "el": {
+        "value": "Λογαριασμός",
+        "article": "ο",
+        "romanization": "Logariasmos"
+      },
+      "en": {
+        "value": "Account"
+      },
+      "es": {
+        "value": "Cuenta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "حساب کاربری",
+        "romanization": "hesab-e karbari"
+      },
+      "fi": {
+        "value": "Tili"
+      },
+      "fil": {
+        "value": "Account"
+      },
+      "fr": {
+        "value": "Compte",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cuntas"
+      },
+      "ha": {
+        "value": "Asusu"
+      },
+      "he": {
+        "value": "חשבון",
+        "romanization": "kheshbon"
+      },
+      "hi": {
+        "value": "खाता",
+        "romanization": "khātā"
+      },
+      "hu": {
+        "value": "Fiók"
+      },
+      "hr": {
+        "value": "Račun"
+      },
+      "id": {
+        "value": "Akun"
+      },
+      "is": {
+        "value": "Aðgangur"
+      },
+      "it": {
+        "value": "Account",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "アカウント",
+        "hiragana": "あかうんと",
+        "katakana": "アカウント",
+        "romanization": "akaunto"
+      },
+      "ko": {
+        "value": "계정",
+        "romanization": "gyejeong"
+      },
+      "lt": {
+        "value": "Paskyra"
+      },
+      "lv": {
+        "value": "Konts"
+      },
+      "mn": {
+        "value": "Данс",
+        "romanization": "Dans"
+      },
+      "ms": {
+        "value": "Akaun"
+      },
+      "nb": {
+        "value": "Konto",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Account",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Konto"
+      },
+      "pt-BR": {
+        "value": "Conta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Conta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cont"
+      },
+      "ru": {
+        "value": "Аккаунт",
+        "romanization": "Akkaunt"
+      },
+      "sk": {
+        "value": "Účet"
+      },
+      "sl": {
+        "value": "Račun"
+      },
+      "sq": {
+        "value": "Llogari"
+      },
+      "sv": {
+        "value": "Konto",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Akaunti"
+      },
+      "th": {
+        "value": "บัญชี",
+        "romanization": "banchi"
+      },
+      "tr": {
+        "value": "Hesap"
+      },
+      "uk": {
+        "value": "Обліковий запис",
+        "romanization": "Oblikovyy zapys"
+      },
+      "ur": {
+        "value": "اکاؤنٹ",
+        "romanization": "akāunṭ"
+      },
+      "uz": {
+        "value": "Hisob"
+      },
+      "vi": {
+        "value": "Tài khoản"
+      },
+      "zh": {
+        "value": "账户",
+        "romanization": "zhànghù"
+      }
+    },
+    "email": {
+      "ar": {
+        "value": "بريد إلكتروني",
+        "romanization": "barid iliktruni"
+      },
+      "az": {
+        "value": "E-poçt"
+      },
+      "be": {
+        "value": "Электронная пошта"
+      },
+      "bg": {
+        "value": "Имейл",
+        "romanization": "Imeyl"
+      },
+      "bn": {
+        "value": "ইমেইল",
+        "romanization": "imeil"
+      },
+      "ca": {
+        "value": "Correu electrònic",
+        "article": "el"
+      },
+      "cs": {
+        "value": "E-mail"
+      },
+      "da": {
+        "value": "E-mail",
+        "article": "en"
+      },
+      "de": {
+        "value": "E-Mail",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ηλεκτρονικό ταχυδρομείο",
+        "article": "το",
+        "romanization": "Ilektroniko tachydromeio"
+      },
+      "en": {
+        "value": "Email"
+      },
+      "es": {
+        "value": "Correo electrónico",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ایمیل",
+        "romanization": "imeyl"
+      },
+      "fi": {
+        "value": "Sähköposti"
+      },
+      "fil": {
+        "value": "Email"
+      },
+      "fr": {
+        "value": "E-mail",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ríomhphost"
+      },
+      "ha": {
+        "value": "Imel"
+      },
+      "he": {
+        "value": "אימייל",
+        "romanization": "imeyl"
+      },
+      "hi": {
+        "value": "ईमेल",
+        "romanization": "īmel"
+      },
+      "hu": {
+        "value": "E-mail"
+      },
+      "hr": {
+        "value": "E-pošta"
+      },
+      "id": {
+        "value": "Email"
+      },
+      "is": {
+        "value": "Tölvupóstur"
+      },
+      "it": {
+        "value": "Email",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "メール",
+        "hiragana": "めーる",
+        "katakana": "メール",
+        "romanization": "mēru"
+      },
+      "ko": {
+        "value": "이메일",
+        "romanization": "imeil"
+      },
+      "lt": {
+        "value": "El. paštas"
+      },
+      "lv": {
+        "value": "E-pasts"
+      },
+      "mn": {
+        "value": "Имэйл",
+        "romanization": "Imeyl"
+      },
+      "ms": {
+        "value": "E-mel"
+      },
+      "nb": {
+        "value": "E-post",
+        "article": "en"
+      },
+      "nl": {
+        "value": "E-mail",
+        "article": "de"
+      },
+      "pl": {
+        "value": "E-mail"
+      },
+      "pt-BR": {
+        "value": "E-mail",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "E-mail",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Email"
+      },
+      "ru": {
+        "value": "Электронная почта",
+        "romanization": "Elektronnaya pochta"
+      },
+      "sk": {
+        "value": "E-mail"
+      },
+      "sl": {
+        "value": "E-pošta"
+      },
+      "sq": {
+        "value": "Email"
+      },
+      "sv": {
+        "value": "E-post"
+      },
+      "sw": {
+        "value": "Barua pepe"
+      },
+      "th": {
+        "value": "อีเมล",
+        "romanization": "imen"
+      },
+      "tr": {
+        "value": "E-posta"
+      },
+      "uk": {
+        "value": "Електронна пошта",
+        "romanization": "Elektronna poshta"
+      },
+      "ur": {
+        "value": "ای میل",
+        "romanization": "ī mel"
+      },
+      "uz": {
+        "value": "Elektron pochta"
+      },
+      "vi": {
+        "value": "Email"
+      },
+      "zh": {
+        "value": "电子邮件",
+        "romanization": "diànzǐ yóujiàn"
+      }
+    },
+    "download": {
+      "ar": {
+        "value": "تنزيل",
+        "romanization": "tanzil"
+      },
+      "az": {
+        "value": "Endirmək"
+      },
+      "be": {
+        "value": "Спампаваць"
+      },
+      "bg": {
+        "value": "Изтегляне",
+        "romanization": "Izteglyane"
+      },
+      "bn": {
+        "value": "ডাউনলোড",
+        "romanization": "ḍaunoloḍ"
+      },
+      "ca": {
+        "value": "Descarregar"
+      },
+      "cs": {
+        "value": "Stáhnout"
+      },
+      "da": {
+        "value": "At downloade"
+      },
+      "de": {
+        "value": "Herunterladen"
+      },
+      "el": {
+        "value": "Λήψη",
+        "article": "η",
+        "romanization": "Lipsi"
+      },
+      "en": {
+        "value": "To download"
+      },
+      "es": {
+        "value": "Descargar"
+      },
+      "fa": {
+        "value": "دانلود",
+        "romanization": "danlod"
+      },
+      "fi": {
+        "value": "Ladata"
+      },
+      "fil": {
+        "value": "I-download"
+      },
+      "fr": {
+        "value": "Télécharger"
+      },
+      "ga": {
+        "value": "Íoslódáil"
+      },
+      "ha": {
+        "value": "Zazzagewa"
+      },
+      "he": {
+        "value": "הורדה",
+        "romanization": "horada"
+      },
+      "hi": {
+        "value": "डाउनलोड",
+        "romanization": "ḍāunloḍ"
+      },
+      "hu": {
+        "value": "Letölteni"
+      },
+      "hr": {
+        "value": "Preuzeti"
+      },
+      "id": {
+        "value": "Unduh"
+      },
+      "is": {
+        "value": "Að hlaða niður"
+      },
+      "it": {
+        "value": "Scaricare"
+      },
+      "ja": {
+        "value": "ダウンロードする",
+        "hiragana": "だうんろーどする",
+        "katakana": "ダウンロードスル",
+        "romanization": "daunrōdo suru"
+      },
+      "ko": {
+        "value": "다운로드",
+        "romanization": "daullodeu"
+      },
+      "lt": {
+        "value": "Atsisiųsti"
+      },
+      "lv": {
+        "value": "Lejupielāde"
+      },
+      "mn": {
+        "value": "Татах",
+        "romanization": "Tatakh"
+      },
+      "ms": {
+        "value": "Muat turun"
+      },
+      "nb": {
+        "value": "Å laste ned"
+      },
+      "nl": {
+        "value": "Downloaden"
+      },
+      "pl": {
+        "value": "Pobieranie"
+      },
+      "pt-BR": {
+        "value": "Baixar"
+      },
+      "pt-PT": {
+        "value": "Descarregar"
+      },
+      "ro": {
+        "value": "A descărca"
+      },
+      "ru": {
+        "value": "Скачивать",
+        "romanization": "Skachivat"
+      },
+      "sk": {
+        "value": "Stiahnuť"
+      },
+      "sl": {
+        "value": "Prenesti"
+      },
+      "sq": {
+        "value": "Shkarkoj"
+      },
+      "sv": {
+        "value": "Att ladda ner"
+      },
+      "sw": {
+        "value": "Pakua"
+      },
+      "th": {
+        "value": "ดาวน์โหลด",
+        "romanization": "dao lot"
+      },
+      "tr": {
+        "value": "İndirmek"
+      },
+      "uk": {
+        "value": "Завантаження",
+        "romanization": "Zavantazhennya"
+      },
+      "ur": {
+        "value": "ڈاؤن لوڈ",
+        "romanization": "ḍāun loḍ"
+      },
+      "uz": {
+        "value": "Yuklab olish"
+      },
+      "vi": {
+        "value": "Tải xuống"
+      },
+      "zh": {
+        "value": "下载",
+        "romanization": "xiàzài"
+      }
+    },
+    "upload": {
+      "ar": {
+        "value": "رفع",
+        "romanization": "raf'"
+      },
+      "az": {
+        "value": "Yükləmək"
+      },
+      "be": {
+        "value": "Выгрузіць"
+      },
+      "bg": {
+        "value": "Качване",
+        "romanization": "Kachvane"
+      },
+      "bn": {
+        "value": "আপলোড",
+        "romanization": "apoloḍ"
+      },
+      "ca": {
+        "value": "Pujar"
+      },
+      "cs": {
+        "value": "Nahrát"
+      },
+      "da": {
+        "value": "At uploade"
+      },
+      "de": {
+        "value": "Hochladen"
+      },
+      "el": {
+        "value": "Μεταφόρτωση",
+        "article": "η",
+        "romanization": "Metafortosi"
+      },
+      "en": {
+        "value": "To upload"
+      },
+      "es": {
+        "value": "Subir"
+      },
+      "fa": {
+        "value": "آپلود",
+        "romanization": "aplod"
+      },
+      "fi": {
+        "value": "Lähettää"
+      },
+      "fil": {
+        "value": "I-upload"
+      },
+      "fr": {
+        "value": "Téléverser"
+      },
+      "ga": {
+        "value": "Uaslódáil"
+      },
+      "ha": {
+        "value": "Loda"
+      },
+      "he": {
+        "value": "העלאה",
+        "romanization": "ha'ala'a"
+      },
+      "hi": {
+        "value": "अपलोड",
+        "romanization": "aploḍ"
+      },
+      "hu": {
+        "value": "Feltölteni"
+      },
+      "hr": {
+        "value": "Prenijeti"
+      },
+      "id": {
+        "value": "Unggah"
+      },
+      "is": {
+        "value": "Að hlaða upp"
+      },
+      "it": {
+        "value": "Caricare"
+      },
+      "ja": {
+        "value": "アップロードする",
+        "hiragana": "あっぷろーどする",
+        "katakana": "アップロードスル",
+        "romanization": "appurōdo suru"
+      },
+      "ko": {
+        "value": "업로드",
+        "romanization": "eomnodeu"
+      },
+      "lt": {
+        "value": "Įkelti"
+      },
+      "lv": {
+        "value": "Augšupielāde"
+      },
+      "mn": {
+        "value": "Байршуулах",
+        "romanization": "Bayrshuulakh"
+      },
+      "ms": {
+        "value": "Muat naik"
+      },
+      "nb": {
+        "value": "Å laste opp"
+      },
+      "nl": {
+        "value": "Uploaden"
+      },
+      "pl": {
+        "value": "Przesyłanie"
+      },
+      "pt-BR": {
+        "value": "Enviar"
+      },
+      "pt-PT": {
+        "value": "Carregar"
+      },
+      "ro": {
+        "value": "A încărca"
+      },
+      "ru": {
+        "value": "Загружать",
+        "romanization": "Zagruzhat"
+      },
+      "sk": {
+        "value": "Nahrať"
+      },
+      "sl": {
+        "value": "Naložiti"
+      },
+      "sq": {
+        "value": "Ngarkoj"
+      },
+      "sv": {
+        "value": "Att ladda upp"
+      },
+      "sw": {
+        "value": "Pakia"
+      },
+      "th": {
+        "value": "อัปโหลด",
+        "romanization": "ap lot"
+      },
+      "tr": {
+        "value": "Yüklemek"
+      },
+      "uk": {
+        "value": "Вивантаження",
+        "romanization": "Vyvantazhennya"
+      },
+      "ur": {
+        "value": "اپ لوڈ",
+        "romanization": "ap loḍ"
+      },
+      "uz": {
+        "value": "Yuklash"
+      },
+      "vi": {
+        "value": "Tải lên"
+      },
+      "zh": {
+        "value": "上传",
+        "romanization": "shàngchuán"
+      }
+    },
+    "cloud_storage": {
+      "ar": {
+        "value": "تخزين سحابي",
+        "romanization": "takhzin sahabi"
+      },
+      "az": {
+        "value": "Bulud yaddaşı"
+      },
+      "be": {
+        "value": "Воблачнае сховішча"
+      },
+      "bg": {
+        "value": "Облачно хранилище",
+        "romanization": "Oblachno hranilishte"
+      },
+      "bn": {
+        "value": "ক্লাউড স্টোরেজ",
+        "romanization": "klauḍ sṭorej"
+      },
+      "ca": {
+        "value": "Emmagatzematge al núvol",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Cloudové úložiště"
+      },
+      "da": {
+        "value": "Cloudlagring"
+      },
+      "de": {
+        "value": "Cloud-Speicher",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αποθήκευση στο νέφος",
+        "article": "η",
+        "romanization": "Apothikefsi sto nefos"
+      },
+      "en": {
+        "value": "Cloud storage"
+      },
+      "es": {
+        "value": "Almacenamiento en la nube",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ذخیره‌سازی ابری",
+        "romanization": "zakhireh-sazi abri"
+      },
+      "fi": {
+        "value": "Pilvitallennus"
+      },
+      "fil": {
+        "value": "Cloud storage"
+      },
+      "fr": {
+        "value": "Stockage dans le cloud",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Stóráil néalríomhaireachta"
+      },
+      "ha": {
+        "value": "Ajiyar girgije"
+      },
+      "he": {
+        "value": "אחסון בענן",
+        "romanization": "ikhsun be'anan"
+      },
+      "hi": {
+        "value": "क्लाउड स्टोरेज",
+        "romanization": "klāuḍ sṭorej"
+      },
+      "hu": {
+        "value": "Felhőtárhely"
+      },
+      "hr": {
+        "value": "Pohrana u oblaku"
+      },
+      "id": {
+        "value": "Penyimpanan cloud"
+      },
+      "is": {
+        "value": "Skýjageymsla"
+      },
+      "it": {
+        "value": "Archiviazione cloud",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "クラウドストレージ",
+        "hiragana": "くらうどすとれーじ",
+        "katakana": "クラウドストレージ",
+        "romanization": "kuraudosutorēji"
+      },
+      "ko": {
+        "value": "클라우드 저장소",
+        "romanization": "keullaudeu jeojangso"
+      },
+      "lt": {
+        "value": "Debesų saugykla"
+      },
+      "lv": {
+        "value": "Mākoņkrātuve"
+      },
+      "mn": {
+        "value": "Үүлэн хадгалалт",
+        "romanization": "Üülen khadgalalt"
+      },
+      "ms": {
+        "value": "Storan awan"
+      },
+      "nb": {
+        "value": "Skylagring"
+      },
+      "nl": {
+        "value": "Cloudopslag",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przechowywanie w chmurze"
+      },
+      "pt-BR": {
+        "value": "Armazenamento em nuvem",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Armazenamento na nuvem",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Stocare în cloud"
+      },
+      "ru": {
+        "value": "Облачное хранилище",
+        "romanization": "Oblachnoye khranilishche"
+      },
+      "sk": {
+        "value": "Úložisko v cloude"
+      },
+      "sl": {
+        "value": "Shranjevanje v oblaku"
+      },
+      "sq": {
+        "value": "Ruajtje në cloud"
+      },
+      "sv": {
+        "value": "Molnlagring"
+      },
+      "sw": {
+        "value": "Hifadhi ya wingu"
+      },
+      "th": {
+        "value": "ที่เก็บข้อมูลบนคลาวด์",
+        "romanization": "thi kep khomun bon khlao"
+      },
+      "tr": {
+        "value": "Bulut depolama"
+      },
+      "uk": {
+        "value": "Хмарне сховище",
+        "romanization": "Khmarne skhovyshche"
+      },
+      "ur": {
+        "value": "کلاؤڈ اسٹوریج",
+        "romanization": "klāuḍ sṭorej"
+      },
+      "uz": {
+        "value": "Bulutli saqlash"
+      },
+      "vi": {
+        "value": "Lưu trữ đám mây"
+      },
+      "zh": {
+        "value": "云存储",
+        "romanization": "yún cúnchǔ"
+      }
+    },
+    "streaming": {
+      "ar": {
+        "value": "بث تدفقي",
+        "romanization": "bathth tadaffuqi"
+      },
+      "az": {
+        "value": "Axın yayımı"
+      },
+      "be": {
+        "value": "Стрымінг"
+      },
+      "bg": {
+        "value": "Стрийминг",
+        "romanization": "Striyming"
+      },
+      "bn": {
+        "value": "স্ট্রিমিং",
+        "romanization": "sṭriming"
+      },
+      "ca": {
+        "value": "Reproducció en flux",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Streamování"
+      },
+      "da": {
+        "value": "Streaming"
+      },
+      "de": {
+        "value": "Streaming",
+        "article": "das"
+      },
+      "el": {
+        "value": "Στρίμινγκ",
+        "article": "το",
+        "romanization": "Striming"
+      },
+      "en": {
+        "value": "Streaming"
+      },
+      "es": {
+        "value": "Streaming",
+        "article": "el"
+      },
+      "fa": {
+        "value": "استریم",
+        "romanization": "esterim"
+      },
+      "fi": {
+        "value": "Suoratoisto"
+      },
+      "fil": {
+        "value": "Streaming"
+      },
+      "fr": {
+        "value": "Streaming",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Sruthú"
+      },
+      "ha": {
+        "value": "Yawo kai tsaye"
+      },
+      "he": {
+        "value": "סטרימינג",
+        "romanization": "striming"
+      },
+      "hi": {
+        "value": "स्ट्रीमिंग",
+        "romanization": "sṭrīming"
+      },
+      "hu": {
+        "value": "Streamelés"
+      },
+      "hr": {
+        "value": "Streaming"
+      },
+      "id": {
+        "value": "Streaming"
+      },
+      "is": {
+        "value": "Streymi"
+      },
+      "it": {
+        "value": "Streaming",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "ストリーミング",
+        "hiragana": "すとりーみんぐ",
+        "katakana": "ストリーミング",
+        "romanization": "sutorīmingu"
+      },
+      "ko": {
+        "value": "스트리밍",
+        "romanization": "seuteuriming"
+      },
+      "lt": {
+        "value": "Srautinis perdavimas"
+      },
+      "lv": {
+        "value": "Straumēšana"
+      },
+      "mn": {
+        "value": "Шууд дамжуулалт",
+        "romanization": "Shuud damjuulalt"
+      },
+      "ms": {
+        "value": "Penstriman"
+      },
+      "nb": {
+        "value": "Streaming"
+      },
+      "nl": {
+        "value": "Streaming",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Streaming"
+      },
+      "pt-BR": {
+        "value": "Transmissão online",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Streaming",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Streaming"
+      },
+      "ru": {
+        "value": "Стриминг",
+        "romanization": "Striming"
+      },
+      "sk": {
+        "value": "Streamovanie"
+      },
+      "sl": {
+        "value": "Pretakanje"
+      },
+      "sq": {
+        "value": "Transmetim"
+      },
+      "sv": {
+        "value": "Streaming"
+      },
+      "sw": {
+        "value": "Utiririshaji"
+      },
+      "th": {
+        "value": "สตรีมมิ่ง",
+        "romanization": "satrimming"
+      },
+      "tr": {
+        "value": "Akış"
+      },
+      "uk": {
+        "value": "Стримінг",
+        "romanization": "Stryminh"
+      },
+      "ur": {
+        "value": "اسٹریمنگ",
+        "romanization": "sṭrīming"
+      },
+      "uz": {
+        "value": "Striming"
+      },
+      "vi": {
+        "value": "Phát trực tuyến"
+      },
+      "zh": {
+        "value": "流媒体",
+        "romanization": "liúméitǐ"
+      }
+    },
+    "wi-fi": {
+      "ar": {
+        "value": "واي فاي",
+        "romanization": "way fay"
+      },
+      "az": {
+        "value": "Wi-Fi"
+      },
+      "be": {
+        "value": "Wi-Fi"
+      },
+      "bg": {
+        "value": "Wi-Fi",
+        "romanization": "Uay-fay"
+      },
+      "bn": {
+        "value": "ওয়াই-ফাই",
+        "romanization": "oyai-phai"
+      },
+      "ca": {
+        "value": "Wi-Fi",
+        "article": "la",
+        "word_with_article": "Wi-Fi"
+      },
+      "cs": {
+        "value": "Wi-Fi"
+      },
+      "da": {
+        "value": "Wi-Fi"
+      },
+      "de": {
+        "value": "WLAN",
+        "article": "das"
+      },
+      "el": {
+        "value": "Wi-Fi",
+        "article": "το",
+        "word_with_article": "Wi-Fi",
+        "romanization": "Gouai-fai"
+      },
+      "en": {
+        "value": "Wi-Fi"
+      },
+      "es": {
+        "value": "Wi-Fi",
+        "article": "el",
+        "word_with_article": "Wi-Fi"
+      },
+      "fa": {
+        "value": "وای‌فای",
+        "romanization": "vay-fay"
+      },
+      "fi": {
+        "value": "Wi-Fi"
+      },
+      "fil": {
+        "value": "Wi-Fi"
+      },
+      "fr": {
+        "value": "Wi-Fi",
+        "article": "le",
+        "word_with_article": "Wi-Fi"
+      },
+      "ga": {
+        "value": "Wi-Fi"
+      },
+      "ha": {
+        "value": "Wi-Fi"
+      },
+      "he": {
+        "value": "Wi-Fi",
+        "romanization": "wai-fai"
+      },
+      "hi": {
+        "value": "वाई-फ़ाई",
+        "romanization": "vāī-fāī"
+      },
+      "hu": {
+        "value": "Wi-Fi"
+      },
+      "hr": {
+        "value": "Wi-Fi"
+      },
+      "id": {
+        "value": "Wi-Fi"
+      },
+      "is": {
+        "value": "Wi-Fi"
+      },
+      "it": {
+        "value": "Wi-Fi",
+        "article": "il",
+        "word_with_article": "Wi-Fi"
+      },
+      "ja": {
+        "value": "Wi-Fi",
+        "hiragana": "わいふぁい",
+        "katakana": "ワイファイ",
+        "romanization": "waifai"
+      },
+      "ko": {
+        "value": "와이파이",
+        "romanization": "waipai"
+      },
+      "lt": {
+        "value": "Wi-Fi"
+      },
+      "lv": {
+        "value": "Wi-Fi"
+      },
+      "mn": {
+        "value": "Wi-Fi",
+        "romanization": "Vay-fay"
+      },
+      "ms": {
+        "value": "Wi-Fi"
+      },
+      "nb": {
+        "value": "Wi-Fi"
+      },
+      "nl": {
+        "value": "Wifi",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wi-Fi"
+      },
+      "pt-BR": {
+        "value": "Wi-Fi",
+        "article": "o",
+        "word_with_article": "Wi-Fi"
+      },
+      "pt-PT": {
+        "value": "Wi-Fi",
+        "article": "o",
+        "word_with_article": "Wi-Fi"
+      },
+      "ro": {
+        "value": "Wi-Fi"
+      },
+      "ru": {
+        "value": "Wi-Fi",
+        "romanization": "Vay-fay"
+      },
+      "sk": {
+        "value": "Wi-Fi"
+      },
+      "sl": {
+        "value": "Wi-Fi"
+      },
+      "sq": {
+        "value": "Wi-Fi"
+      },
+      "sv": {
+        "value": "Wi-Fi"
+      },
+      "sw": {
+        "value": "Wi-Fi"
+      },
+      "th": {
+        "value": "ไวไฟ",
+        "romanization": "wai fai"
+      },
+      "tr": {
+        "value": "Wi-Fi"
+      },
+      "uk": {
+        "value": "Wi-Fi",
+        "romanization": "Vay-fay"
+      },
+      "ur": {
+        "value": "وائی فائی",
+        "romanization": "wāī fāī"
+      },
+      "uz": {
+        "value": "Wi-Fi"
+      },
+      "vi": {
+        "value": "Wi-Fi"
+      },
+      "zh": {
+        "value": "Wi-Fi",
+        "romanization": "Wi-Fi"
+      }
+    },
+    "video_call": {
+      "ar": {
+        "value": "مكالمة فيديو",
+        "romanization": "mukalamat fidyu"
+      },
+      "az": {
+        "value": "Video zəng"
+      },
+      "be": {
+        "value": "Відэазванок"
+      },
+      "bg": {
+        "value": "Видеоразговор",
+        "romanization": "Videorazgovor"
+      },
+      "bn": {
+        "value": "ভিডিও কল",
+        "romanization": "bhiḍio kol"
+      },
+      "ca": {
+        "value": "Videotrucada",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Videohovor"
+      },
+      "da": {
+        "value": "Videosamtale",
+        "article": "en"
+      },
+      "de": {
+        "value": "Videoanruf",
+        "article": "der"
+      },
+      "el": {
+        "value": "Βιντεοκλήση",
+        "article": "η",
+        "romanization": "Videoklisi"
+      },
+      "en": {
+        "value": "Video call"
+      },
+      "es": {
+        "value": "Videollamada",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تماس ویدیویی",
+        "romanization": "tamas-e vidioyi"
+      },
+      "fi": {
+        "value": "Videopuhelu"
+      },
+      "fil": {
+        "value": "Video call"
+      },
+      "fr": {
+        "value": "Appel vidéo",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Físghlao"
+      },
+      "ha": {
+        "value": "Kiran bidiyo"
+      },
+      "he": {
+        "value": "שיחת וידאו",
+        "romanization": "shikhat video"
+      },
+      "hi": {
+        "value": "वीडियो कॉल",
+        "romanization": "vīḍiyo kol"
+      },
+      "hu": {
+        "value": "Videóhívás"
+      },
+      "hr": {
+        "value": "Video poziv"
+      },
+      "id": {
+        "value": "Panggilan video"
+      },
+      "is": {
+        "value": "Myndsímtal"
+      },
+      "it": {
+        "value": "Videochiamata",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ビデオ通話",
+        "hiragana": "びでおつうわ",
+        "katakana": "ビデオツウワ",
+        "kanji": "ビデオ通話",
+        "romanization": "bideotsūwa"
+      },
+      "ko": {
+        "value": "영상 통화",
+        "romanization": "yeongsang tonghwa"
+      },
+      "lt": {
+        "value": "Vaizdo skambutis"
+      },
+      "lv": {
+        "value": "Videozvans"
+      },
+      "mn": {
+        "value": "Видео дуудлага",
+        "romanization": "Video duudlaga"
+      },
+      "ms": {
+        "value": "Panggilan video"
+      },
+      "nb": {
+        "value": "Videosamtale",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Videogesprek",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Rozmowa wideo"
+      },
+      "pt-BR": {
+        "value": "Chamada de vídeo",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Videochamada",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Apel video"
+      },
+      "ru": {
+        "value": "Видеозвонок",
+        "romanization": "Videozvonok"
+      },
+      "sk": {
+        "value": "Videohovor"
+      },
+      "sl": {
+        "value": "Video klic"
+      },
+      "sq": {
+        "value": "Thirrje video"
+      },
+      "sv": {
+        "value": "Videosamtal",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Simu ya video"
+      },
+      "th": {
+        "value": "วิดีโอคอล",
+        "romanization": "widio khon"
+      },
+      "tr": {
+        "value": "Görüntülü arama"
+      },
+      "uk": {
+        "value": "Відеодзвінок",
+        "romanization": "Videodzvinok"
+      },
+      "ur": {
+        "value": "ویڈیو کال",
+        "romanization": "wīḍiyo kāl"
+      },
+      "uz": {
+        "value": "Video qo‘ng‘iroq"
+      },
+      "vi": {
+        "value": "Cuộc gọi video"
+      },
+      "zh": {
+        "value": "视频通话",
+        "romanization": "shìpín tōnghuà"
+      }
+    }
+  }
+}

@@ -1,0 +1,2001 @@
+{
+  "default": {
+    "boss": {
+      "ar": {
+        "value": "رئيس",
+        "romanization": "ra'is"
+      },
+      "az": {
+        "value": "Rəhbər"
+      },
+      "be": {
+        "value": "Начальнік"
+      },
+      "bg": {
+        "value": "Шеф",
+        "romanization": "Shef"
+      },
+      "bn": {
+        "value": "বস",
+        "romanization": "bos"
+      },
+      "ca": {
+        "value": "Cap",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Šéf"
+      },
+      "da": {
+        "value": "Chef",
+        "article": "en"
+      },
+      "de": {
+        "value": "Chef",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αφεντικό",
+        "article": "το",
+        "romanization": "Afendiko"
+      },
+      "en": {
+        "value": "Boss"
+      },
+      "es": {
+        "value": "Jefe",
+        "article": "el"
+      },
+      "fa": {
+        "value": "رئیس",
+        "romanization": "ra'is"
+      },
+      "fi": {
+        "value": "Pomo"
+      },
+      "fil": {
+        "value": "Boss"
+      },
+      "fr": {
+        "value": "Patron",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Saoiste"
+      },
+      "ha": {
+        "value": "Shugaba"
+      },
+      "he": {
+        "value": "בוס",
+        "romanization": "bos"
+      },
+      "hi": {
+        "value": "बॉस",
+        "romanization": "bos"
+      },
+      "hu": {
+        "value": "Főnök"
+      },
+      "hr": {
+        "value": "Šef"
+      },
+      "id": {
+        "value": "Bos"
+      },
+      "is": {
+        "value": "Yfirmaður"
+      },
+      "it": {
+        "value": "Capo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "上司",
+        "hiragana": "じょうし",
+        "katakana": "ジョウシ",
+        "kanji": "上司",
+        "romanization": "jōshi"
+      },
+      "ko": {
+        "value": "상사",
+        "romanization": "sangsa"
+      },
+      "lt": {
+        "value": "Viršininkas"
+      },
+      "lv": {
+        "value": "Priekšnieks"
+      },
+      "mn": {
+        "value": "Дарга",
+        "romanization": "Darga"
+      },
+      "ms": {
+        "value": "Bos"
+      },
+      "nb": {
+        "value": "Sjef",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Baas",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Szef"
+      },
+      "pt-BR": {
+        "value": "Chefe",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Chefe",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Șef"
+      },
+      "ru": {
+        "value": "Начальник",
+        "romanization": "Nachalnik"
+      },
+      "sk": {
+        "value": "Šéf"
+      },
+      "sl": {
+        "value": "Šef"
+      },
+      "sq": {
+        "value": "Shef"
+      },
+      "sv": {
+        "value": "Chef",
+        "article": "en",
+        "description": "överordnad"
+      },
+      "sw": {
+        "value": "Bosi"
+      },
+      "th": {
+        "value": "หัวหน้า",
+        "romanization": "hua na"
+      },
+      "tr": {
+        "value": "Patron"
+      },
+      "uk": {
+        "value": "Начальник",
+        "romanization": "Nachalnyk"
+      },
+      "ur": {
+        "value": "باس",
+        "romanization": "bās"
+      },
+      "uz": {
+        "value": "Xo‘jayin"
+      },
+      "vi": {
+        "value": "Sếp"
+      },
+      "zh": {
+        "value": "老板",
+        "romanization": "lǎobǎn"
+      }
+    },
+    "company": {
+      "with_image": true,
+      "ar": {
+        "value": "شركة",
+        "romanization": "sharika"
+      },
+      "az": {
+        "value": "Şirkət"
+      },
+      "be": {
+        "value": "Кампанія"
+      },
+      "bg": {
+        "value": "Компания",
+        "romanization": "Kompaniya"
+      },
+      "bn": {
+        "value": "কোম্পানি",
+        "romanization": "kompani"
+      },
+      "ca": {
+        "value": "Empresa",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Firma"
+      },
+      "da": {
+        "value": "Virksomhed",
+        "article": "en"
+      },
+      "de": {
+        "value": "Unternehmen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Εταιρεία",
+        "article": "η",
+        "romanization": "Etaireia"
+      },
+      "en": {
+        "value": "Company"
+      },
+      "es": {
+        "value": "Empresa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شرکت",
+        "romanization": "sherkat"
+      },
+      "fi": {
+        "value": "Yritys"
+      },
+      "fil": {
+        "value": "Kumpanya"
+      },
+      "fr": {
+        "value": "Entreprise",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Cuideachta"
+      },
+      "ha": {
+        "value": "Kamfani"
+      },
+      "he": {
+        "value": "חברה",
+        "romanization": "khevra"
+      },
+      "hi": {
+        "value": "कंपनी",
+        "romanization": "kampanī"
+      },
+      "hu": {
+        "value": "Cég"
+      },
+      "hr": {
+        "value": "Tvrtka"
+      },
+      "id": {
+        "value": "Perusahaan"
+      },
+      "is": {
+        "value": "Fyrirtæki"
+      },
+      "it": {
+        "value": "Azienda",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "会社",
+        "hiragana": "かいしゃ",
+        "katakana": "カイシャ",
+        "kanji": "会社",
+        "romanization": "kaisha"
+      },
+      "ko": {
+        "value": "회사",
+        "romanization": "hoesa"
+      },
+      "lt": {
+        "value": "Įmonė"
+      },
+      "lv": {
+        "value": "Uzņēmums"
+      },
+      "mn": {
+        "value": "Компани",
+        "romanization": "Kompani"
+      },
+      "ms": {
+        "value": "Syarikat"
+      },
+      "nb": {
+        "value": "Selskap",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Bedrijf",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Firma"
+      },
+      "pt-BR": {
+        "value": "Empresa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Empresa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Companie"
+      },
+      "ru": {
+        "value": "Компания",
+        "romanization": "Kompaniya"
+      },
+      "sk": {
+        "value": "Spoločnosť"
+      },
+      "sl": {
+        "value": "Podjetje"
+      },
+      "sq": {
+        "value": "Kompani"
+      },
+      "sv": {
+        "value": "Företag",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kampuni"
+      },
+      "th": {
+        "value": "บริษัท",
+        "romanization": "borisat"
+      },
+      "tr": {
+        "value": "Şirket"
+      },
+      "uk": {
+        "value": "Компанія",
+        "romanization": "Kompaniya"
+      },
+      "ur": {
+        "value": "کمپنی",
+        "romanization": "kampanī"
+      },
+      "uz": {
+        "value": "Kompaniya"
+      },
+      "vi": {
+        "value": "Công ty"
+      },
+      "zh": {
+        "value": "公司",
+        "romanization": "gōngsī"
+      }
+    },
+    "client": {
+      "ar": {
+        "value": "زبون",
+        "romanization": "zabun"
+      },
+      "az": {
+        "value": "Müştəri"
+      },
+      "be": {
+        "value": "Кліент"
+      },
+      "bg": {
+        "value": "Клиент",
+        "romanization": "Klient"
+      },
+      "bn": {
+        "value": "ক্লায়েন্ট",
+        "romanization": "klayenṭ"
+      },
+      "ca": {
+        "value": "Client",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Klient"
+      },
+      "da": {
+        "value": "Kunde",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kunde",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πελάτης",
+        "article": "ο",
+        "romanization": "Pelatis"
+      },
+      "en": {
+        "value": "Client"
+      },
+      "es": {
+        "value": "Cliente",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مشتری",
+        "romanization": "moshtari"
+      },
+      "fi": {
+        "value": "Asiakas"
+      },
+      "fil": {
+        "value": "Kliyente"
+      },
+      "fr": {
+        "value": "Client",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cliant"
+      },
+      "ha": {
+        "value": "Abokin ciniki"
+      },
+      "he": {
+        "value": "לקוח",
+        "romanization": "lakoakh"
+      },
+      "hi": {
+        "value": "ग्राहक",
+        "romanization": "grāhak"
+      },
+      "hu": {
+        "value": "Ügyfél"
+      },
+      "hr": {
+        "value": "Klijent"
+      },
+      "id": {
+        "value": "Klien"
+      },
+      "is": {
+        "value": "Viðskiptavinur"
+      },
+      "it": {
+        "value": "Cliente",
+        "article": "il"
+      },
+      "ja": {
+        "value": "顧客",
+        "hiragana": "こきゃく",
+        "katakana": "コキャク",
+        "kanji": "顧客",
+        "romanization": "kokyaku"
+      },
+      "ko": {
+        "value": "고객",
+        "romanization": "gogaek"
+      },
+      "lt": {
+        "value": "Klientas"
+      },
+      "lv": {
+        "value": "Klients"
+      },
+      "mn": {
+        "value": "Үйлчлүүлэгч",
+        "romanization": "Üylchlüülegch"
+      },
+      "ms": {
+        "value": "Pelanggan"
+      },
+      "nb": {
+        "value": "Kunde",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Klant",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Klient"
+      },
+      "pt-BR": {
+        "value": "Cliente",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cliente",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Client"
+      },
+      "ru": {
+        "value": "Клиент",
+        "romanization": "Kliyent"
+      },
+      "sk": {
+        "value": "Klient"
+      },
+      "sl": {
+        "value": "Stranka"
+      },
+      "sq": {
+        "value": "Klient"
+      },
+      "sv": {
+        "value": "Kund",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mteja"
+      },
+      "th": {
+        "value": "ลูกค้า",
+        "romanization": "luk kha"
+      },
+      "tr": {
+        "value": "Müşteri"
+      },
+      "uk": {
+        "value": "Клієнт",
+        "romanization": "Kliyent"
+      },
+      "ur": {
+        "value": "کلائنٹ",
+        "romanization": "klāinṭ"
+      },
+      "uz": {
+        "value": "Mijoz"
+      },
+      "vi": {
+        "value": "Khách hàng"
+      },
+      "zh": {
+        "value": "客户",
+        "romanization": "kèhù"
+      }
+    },
+    "employee": {
+      "ar": {
+        "value": "موظف",
+        "romanization": "muwazzaf"
+      },
+      "az": {
+        "value": "İşçi"
+      },
+      "be": {
+        "value": "Супрацоўнік"
+      },
+      "bg": {
+        "value": "Служител",
+        "romanization": "Sluzhitel"
+      },
+      "bn": {
+        "value": "কর্মচারী",
+        "romanization": "kormochari"
+      },
+      "ca": {
+        "value": "Empleat",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Zaměstnanec"
+      },
+      "da": {
+        "value": "Medarbejder",
+        "article": "en"
+      },
+      "de": {
+        "value": "Mitarbeiter",
+        "article": "der"
+      },
+      "el": {
+        "value": "Εργαζόμενος",
+        "article": "ο",
+        "romanization": "Ergazomenos"
+      },
+      "en": {
+        "value": "Employee"
+      },
+      "es": {
+        "value": "Empleado",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کارمند",
+        "romanization": "karmand"
+      },
+      "fi": {
+        "value": "Työntekijä"
+      },
+      "fil": {
+        "value": "Empleyado"
+      },
+      "fr": {
+        "value": "Employé",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Fostaí"
+      },
+      "ha": {
+        "value": "Ma’aikaci"
+      },
+      "he": {
+        "value": "עובד",
+        "romanization": "oved"
+      },
+      "hi": {
+        "value": "कर्मचारी",
+        "romanization": "karmachārī"
+      },
+      "hu": {
+        "value": "Alkalmazott"
+      },
+      "hr": {
+        "value": "Zaposlenik"
+      },
+      "id": {
+        "value": "Karyawan"
+      },
+      "is": {
+        "value": "Starfsmaður"
+      },
+      "it": {
+        "value": "Dipendente",
+        "article": "il"
+      },
+      "ja": {
+        "value": "従業員",
+        "hiragana": "じゅうぎょういん",
+        "katakana": "ジュウギョウイン",
+        "kanji": "従業員",
+        "romanization": "jūgyōin"
+      },
+      "ko": {
+        "value": "직원",
+        "romanization": "jigwon"
+      },
+      "lt": {
+        "value": "Darbuotojas"
+      },
+      "lv": {
+        "value": "Darbinieks"
+      },
+      "mn": {
+        "value": "Ажилтан",
+        "romanization": "Ajiltan"
+      },
+      "ms": {
+        "value": "Pekerja"
+      },
+      "nb": {
+        "value": "Ansatt",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Werknemer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pracownik"
+      },
+      "pt-BR": {
+        "value": "Funcionário",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Funcionário",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Angajat"
+      },
+      "ru": {
+        "value": "Сотрудник",
+        "romanization": "Sotrudnik"
+      },
+      "sk": {
+        "value": "Zamestnanec"
+      },
+      "sl": {
+        "value": "Zaposleni"
+      },
+      "sq": {
+        "value": "Punonjës"
+      },
+      "sv": {
+        "value": "Anställd",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mfanyakazi"
+      },
+      "th": {
+        "value": "พนักงาน",
+        "romanization": "phanakngan"
+      },
+      "tr": {
+        "value": "Çalışan"
+      },
+      "uk": {
+        "value": "Працівник",
+        "romanization": "Pratsivnyk"
+      },
+      "ur": {
+        "value": "ملازم",
+        "romanization": "mulāzim"
+      },
+      "uz": {
+        "value": "Xodim"
+      },
+      "vi": {
+        "value": "Nhân viên"
+      },
+      "zh": {
+        "value": "员工",
+        "romanization": "yuángōng"
+      }
+    },
+    "manager": {
+      "ar": {
+        "value": "مدير",
+        "romanization": "mudir"
+      },
+      "az": {
+        "value": "Menecer"
+      },
+      "be": {
+        "value": "Кіраўнік"
+      },
+      "bg": {
+        "value": "Мениджър",
+        "romanization": "Menidzhar"
+      },
+      "bn": {
+        "value": "ব্যবস্থাপক",
+        "romanization": "byabosthapok"
+      },
+      "ca": {
+        "value": "Gerent",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Manažer"
+      },
+      "da": {
+        "value": "Leder",
+        "article": "en"
+      },
+      "de": {
+        "value": "Manager",
+        "article": "der"
+      },
+      "el": {
+        "value": "Διευθυντής",
+        "article": "ο",
+        "romanization": "Diefthyndis"
+      },
+      "en": {
+        "value": "Manager"
+      },
+      "es": {
+        "value": "Gerente",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مدیر",
+        "romanization": "modir"
+      },
+      "fi": {
+        "value": "Johtaja"
+      },
+      "fil": {
+        "value": "Manager"
+      },
+      "fr": {
+        "value": "Manager",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bainisteoir"
+      },
+      "ha": {
+        "value": "Manaja"
+      },
+      "he": {
+        "value": "מנהל",
+        "romanization": "menahel"
+      },
+      "hi": {
+        "value": "प्रबंधक",
+        "romanization": "prabandhak"
+      },
+      "hu": {
+        "value": "Menedzser"
+      },
+      "hr": {
+        "value": "Menadžer"
+      },
+      "id": {
+        "value": "Manajer"
+      },
+      "is": {
+        "value": "Stjórnandi"
+      },
+      "it": {
+        "value": "Manager",
+        "article": "il"
+      },
+      "ja": {
+        "value": "マネージャー",
+        "hiragana": "まねーじゃー",
+        "katakana": "マネージャー",
+        "romanization": "manējā"
+      },
+      "ko": {
+        "value": "매니저",
+        "romanization": "maenijeo"
+      },
+      "lt": {
+        "value": "Vadovas"
+      },
+      "lv": {
+        "value": "Vadītājs"
+      },
+      "mn": {
+        "value": "Менежер",
+        "romanization": "Menejer"
+      },
+      "ms": {
+        "value": "Pengurus"
+      },
+      "nb": {
+        "value": "Leder",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Manager",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Menedżer"
+      },
+      "pt-BR": {
+        "value": "Gerente",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Gerente",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Manager"
+      },
+      "ru": {
+        "value": "Менеджер",
+        "romanization": "Menedzher"
+      },
+      "sk": {
+        "value": "Manažér"
+      },
+      "sl": {
+        "value": "Vodja"
+      },
+      "sq": {
+        "value": "Menaxher"
+      },
+      "sv": {
+        "value": "Chef",
+        "article": "en",
+        "description": "verksamhetschef"
+      },
+      "sw": {
+        "value": "Meneja"
+      },
+      "th": {
+        "value": "ผู้จัดการ",
+        "romanization": "phu chat kan"
+      },
+      "tr": {
+        "value": "Müdür"
+      },
+      "uk": {
+        "value": "Менеджер",
+        "romanization": "Menedzher"
+      },
+      "ur": {
+        "value": "مینیجر",
+        "romanization": "mainejar"
+      },
+      "uz": {
+        "value": "Menejer"
+      },
+      "vi": {
+        "value": "Quản lý"
+      },
+      "zh": {
+        "value": "经理",
+        "romanization": "jīnglǐ"
+      },
+      "not_applicable_to": [
+        "sv"
+      ]
+    },
+    "owner": {
+      "ar": {
+        "value": "مالك",
+        "romanization": "malik"
+      },
+      "az": {
+        "value": "Sahib"
+      },
+      "be": {
+        "value": "Уладальнік"
+      },
+      "bg": {
+        "value": "Собственик",
+        "romanization": "Sobstvenik"
+      },
+      "bn": {
+        "value": "মালিক",
+        "romanization": "malik"
+      },
+      "ca": {
+        "value": "Propietari",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Majitel"
+      },
+      "da": {
+        "value": "Ejer",
+        "article": "en"
+      },
+      "de": {
+        "value": "Eigentümer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ιδιοκτήτης",
+        "article": "ο",
+        "romanization": "Idioktitis"
+      },
+      "en": {
+        "value": "Owner"
+      },
+      "es": {
+        "value": "Propietario",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مالک",
+        "romanization": "malek"
+      },
+      "fi": {
+        "value": "Omistaja"
+      },
+      "fil": {
+        "value": "May-ari"
+      },
+      "fr": {
+        "value": "Propriétaire",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Úinéir"
+      },
+      "ha": {
+        "value": "Mai shi"
+      },
+      "he": {
+        "value": "בעלים",
+        "romanization": "be'alim"
+      },
+      "hi": {
+        "value": "मालिक",
+        "romanization": "mālik"
+      },
+      "hu": {
+        "value": "Tulajdonos"
+      },
+      "hr": {
+        "value": "Vlasnik"
+      },
+      "id": {
+        "value": "Pemilik"
+      },
+      "is": {
+        "value": "Eigandi"
+      },
+      "it": {
+        "value": "Proprietario",
+        "article": "il"
+      },
+      "ja": {
+        "value": "オーナー",
+        "hiragana": "おーなー",
+        "katakana": "オーナー",
+        "romanization": "ōnā"
+      },
+      "ko": {
+        "value": "사장",
+        "romanization": "sajang"
+      },
+      "lt": {
+        "value": "Savininkas"
+      },
+      "lv": {
+        "value": "Īpašnieks"
+      },
+      "mn": {
+        "value": "Эзэн",
+        "romanization": "Ezen"
+      },
+      "ms": {
+        "value": "Pemilik"
+      },
+      "nb": {
+        "value": "Eier",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Eigenaar",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Właściciel"
+      },
+      "pt-BR": {
+        "value": "Dono",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Proprietário",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Proprietar"
+      },
+      "ru": {
+        "value": "Владелец",
+        "romanization": "Vladelets"
+      },
+      "sk": {
+        "value": "Majiteľ"
+      },
+      "sl": {
+        "value": "Lastnik"
+      },
+      "sq": {
+        "value": "Pronar"
+      },
+      "sv": {
+        "value": "Ägare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mmiliki"
+      },
+      "th": {
+        "value": "เจ้าของ",
+        "romanization": "chao khong"
+      },
+      "tr": {
+        "value": "İşletme sahibi"
+      },
+      "uk": {
+        "value": "Власник",
+        "romanization": "Vlasnyk"
+      },
+      "ur": {
+        "value": "مالک",
+        "romanization": "mālik"
+      },
+      "uz": {
+        "value": "Egasi"
+      },
+      "vi": {
+        "value": "Chủ"
+      },
+      "zh": {
+        "value": "企业主",
+        "romanization": "qǐyèzhǔ"
+      }
+    },
+    "busy": {
+      "ar": {
+        "value": "مشغول",
+        "romanization": "mashghul"
+      },
+      "az": {
+        "value": "Məşğul"
+      },
+      "be": {
+        "value": "Заняты"
+      },
+      "bg": {
+        "value": "Зает",
+        "romanization": "Zaet"
+      },
+      "bn": {
+        "value": "ব্যস্ত",
+        "romanization": "byasto"
+      },
+      "ca": {
+        "value": "Ocupat"
+      },
+      "cs": {
+        "value": "Zaneprázdněný"
+      },
+      "da": {
+        "value": "Travl"
+      },
+      "de": {
+        "value": "Beschäftigt"
+      },
+      "el": {
+        "value": "Απασχολημένος",
+        "romanization": "Apascholimenos"
+      },
+      "en": {
+        "value": "Busy"
+      },
+      "es": {
+        "value": "Ocupado"
+      },
+      "fa": {
+        "value": "مشغول",
+        "romanization": "mashghul"
+      },
+      "fi": {
+        "value": "Kiireinen"
+      },
+      "fil": {
+        "value": "Abala"
+      },
+      "fr": {
+        "value": "Occupé"
+      },
+      "ga": {
+        "value": "Gnóthach"
+      },
+      "ha": {
+        "value": "Mai aiki"
+      },
+      "he": {
+        "value": "עסוק",
+        "romanization": "asuk"
+      },
+      "hi": {
+        "value": "व्यस्त",
+        "romanization": "vyast"
+      },
+      "hu": {
+        "value": "Elfoglalt"
+      },
+      "hr": {
+        "value": "Zauzet"
+      },
+      "id": {
+        "value": "Sibuk"
+      },
+      "is": {
+        "value": "Upptekinn"
+      },
+      "it": {
+        "value": "Occupato"
+      },
+      "ja": {
+        "value": "忙しい",
+        "hiragana": "いそがしい",
+        "katakana": "イソガシイ",
+        "kanji": "忙しい",
+        "romanization": "isogashii"
+      },
+      "ko": {
+        "value": "바쁘다",
+        "romanization": "bappeuda"
+      },
+      "lt": {
+        "value": "Užimtas"
+      },
+      "lv": {
+        "value": "Aizņemts"
+      },
+      "mn": {
+        "value": "Завгүй",
+        "romanization": "Zavgüy"
+      },
+      "ms": {
+        "value": "Sibuk"
+      },
+      "nb": {
+        "value": "Opptatt"
+      },
+      "nl": {
+        "value": "Druk"
+      },
+      "pl": {
+        "value": "Zajęty"
+      },
+      "pt-BR": {
+        "value": "Ocupado"
+      },
+      "pt-PT": {
+        "value": "Ocupado"
+      },
+      "ro": {
+        "value": "Ocupat"
+      },
+      "ru": {
+        "value": "Занятой",
+        "romanization": "Zanyatoy"
+      },
+      "sk": {
+        "value": "Zaneprázdnený"
+      },
+      "sl": {
+        "value": "Zaseden"
+      },
+      "sq": {
+        "value": "I zënë"
+      },
+      "sv": {
+        "value": "Upptagen"
+      },
+      "sw": {
+        "value": "Mwenye shughuli nyingi"
+      },
+      "th": {
+        "value": "ไม่ว่าง",
+        "romanization": "mai wang"
+      },
+      "tr": {
+        "value": "Meşgul"
+      },
+      "uk": {
+        "value": "Зайнятий",
+        "romanization": "Zaynyatyy"
+      },
+      "ur": {
+        "value": "مصروف",
+        "romanization": "masrūf"
+      },
+      "uz": {
+        "value": "Band"
+      },
+      "vi": {
+        "value": "Bận rộn"
+      },
+      "zh": {
+        "value": "忙",
+        "romanization": "máng"
+      }
+    },
+    "meeting": {
+      "with_image": true,
+      "ar": {
+        "value": "اجتماع",
+        "romanization": "ijtima'"
+      },
+      "az": {
+        "value": "Görüş"
+      },
+      "be": {
+        "value": "Сустрэча"
+      },
+      "bg": {
+        "value": "Среща",
+        "romanization": "Sreshta"
+      },
+      "bn": {
+        "value": "মিটিং",
+        "romanization": "miṭing"
+      },
+      "ca": {
+        "value": "Reunió",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Porada"
+      },
+      "da": {
+        "value": "Møde",
+        "article": "et"
+      },
+      "de": {
+        "value": "Besprechung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Συνάντηση",
+        "article": "η",
+        "romanization": "Synandisi"
+      },
+      "en": {
+        "value": "Meeting"
+      },
+      "es": {
+        "value": "Reunión",
+        "article": "la"
+      },
+      "fa": {
+        "value": "جلسه",
+        "romanization": "jalaseh"
+      },
+      "fi": {
+        "value": "Kokous"
+      },
+      "fil": {
+        "value": "Pulong"
+      },
+      "fr": {
+        "value": "Réunion",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cruinniú"
+      },
+      "ha": {
+        "value": "Taro"
+      },
+      "he": {
+        "value": "פגישה",
+        "romanization": "pgisha"
+      },
+      "hi": {
+        "value": "बैठक",
+        "romanization": "baiṭhak"
+      },
+      "hu": {
+        "value": "Megbeszélés"
+      },
+      "hr": {
+        "value": "Sastanak"
+      },
+      "id": {
+        "value": "Rapat"
+      },
+      "is": {
+        "value": "Fundur"
+      },
+      "it": {
+        "value": "Riunione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "会議",
+        "hiragana": "かいぎ",
+        "katakana": "カイギ",
+        "kanji": "会議",
+        "romanization": "kaigi"
+      },
+      "ko": {
+        "value": "회의",
+        "romanization": "hoeui"
+      },
+      "lt": {
+        "value": "Pasitarimas"
+      },
+      "lv": {
+        "value": "Sanāksme"
+      },
+      "mn": {
+        "value": "Хурал",
+        "romanization": "Khural"
+      },
+      "ms": {
+        "value": "Mesyuarat"
+      },
+      "nb": {
+        "value": "Møte",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Vergadering",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Spotkanie"
+      },
+      "pt-BR": {
+        "value": "Reunião",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Reunião",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Ședință"
+      },
+      "ru": {
+        "value": "Совещание",
+        "romanization": "Soveshchaniye"
+      },
+      "sk": {
+        "value": "Stretnutie"
+      },
+      "sl": {
+        "value": "Sestanek"
+      },
+      "sq": {
+        "value": "Takim"
+      },
+      "sv": {
+        "value": "Möte",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mkutano"
+      },
+      "th": {
+        "value": "การประชุม",
+        "romanization": "kan prachum"
+      },
+      "tr": {
+        "value": "Toplantı"
+      },
+      "uk": {
+        "value": "Зустріч",
+        "romanization": "Zustrich"
+      },
+      "ur": {
+        "value": "میٹنگ",
+        "romanization": "mīṭing"
+      },
+      "uz": {
+        "value": "Yig‘ilish"
+      },
+      "vi": {
+        "value": "Cuộc họp"
+      },
+      "zh": {
+        "value": "会议",
+        "romanization": "huìyì"
+      }
+    },
+    "salary": {
+      "with_image": true,
+      "ar": {
+        "value": "راتب",
+        "romanization": "ratib"
+      },
+      "az": {
+        "value": "Maaş"
+      },
+      "be": {
+        "value": "Заробак"
+      },
+      "bg": {
+        "value": "Заплата",
+        "romanization": "Zaplata"
+      },
+      "bn": {
+        "value": "বেতন",
+        "romanization": "beton"
+      },
+      "ca": {
+        "value": "Sou",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Plat"
+      },
+      "da": {
+        "value": "Løn",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gehalt",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μισθός",
+        "article": "ο",
+        "romanization": "Misthos"
+      },
+      "en": {
+        "value": "Salary"
+      },
+      "es": {
+        "value": "Sueldo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "حقوق",
+        "romanization": "hoghugh"
+      },
+      "fi": {
+        "value": "Palkka"
+      },
+      "fil": {
+        "value": "Sahod"
+      },
+      "fr": {
+        "value": "Salaire",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tuarastal"
+      },
+      "ha": {
+        "value": "Albashi"
+      },
+      "he": {
+        "value": "משכורת",
+        "romanization": "maskoret"
+      },
+      "hi": {
+        "value": "वेतन",
+        "romanization": "vetan"
+      },
+      "hu": {
+        "value": "Fizetés"
+      },
+      "hr": {
+        "value": "Plaća"
+      },
+      "id": {
+        "value": "Gaji"
+      },
+      "is": {
+        "value": "Laun"
+      },
+      "it": {
+        "value": "Stipendio",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "給料",
+        "hiragana": "きゅうりょう",
+        "katakana": "キュウリョウ",
+        "kanji": "給料",
+        "romanization": "kyūryō"
+      },
+      "ko": {
+        "value": "월급",
+        "romanization": "wolgeup"
+      },
+      "lt": {
+        "value": "Atlyginimas"
+      },
+      "lv": {
+        "value": "Alga"
+      },
+      "mn": {
+        "value": "Цалин",
+        "romanization": "Tsalin"
+      },
+      "ms": {
+        "value": "Gaji"
+      },
+      "nb": {
+        "value": "Lønn",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Salaris",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Pensja"
+      },
+      "pt-BR": {
+        "value": "Salário",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Salário",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Salariu"
+      },
+      "ru": {
+        "value": "Зарплата",
+        "romanization": "Zarplata"
+      },
+      "sk": {
+        "value": "Plat"
+      },
+      "sl": {
+        "value": "Plača"
+      },
+      "sq": {
+        "value": "Pagë"
+      },
+      "sv": {
+        "value": "Lön",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mshahara"
+      },
+      "th": {
+        "value": "เงินเดือน",
+        "romanization": "ngoen duean"
+      },
+      "tr": {
+        "value": "Maaş"
+      },
+      "uk": {
+        "value": "Зарплата",
+        "romanization": "Zarplata"
+      },
+      "ur": {
+        "value": "تنخواہ",
+        "romanization": "tankhwāh"
+      },
+      "uz": {
+        "value": "Ish haqi"
+      },
+      "vi": {
+        "value": "Lương"
+      },
+      "zh": {
+        "value": "薪水",
+        "romanization": "xīnshuǐ"
+      }
+    },
+    "vacation": {
+      "with_image": true,
+      "ar": {
+        "value": "عطلة",
+        "romanization": "utla"
+      },
+      "az": {
+        "value": "Məzuniyyət"
+      },
+      "be": {
+        "value": "Водпуск"
+      },
+      "bg": {
+        "value": "Отпуск",
+        "romanization": "Otpusk"
+      },
+      "bn": {
+        "value": "ছুটি",
+        "romanization": "chhuṭi"
+      },
+      "ca": {
+        "value": "Vacances",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Dovolená"
+      },
+      "da": {
+        "value": "Ferie",
+        "article": "en"
+      },
+      "de": {
+        "value": "Urlaub",
+        "article": "der"
+      },
+      "el": {
+        "value": "Άδεια",
+        "article": "η",
+        "romanization": "Adeia"
+      },
+      "en": {
+        "value": "Vacation"
+      },
+      "es": {
+        "value": "Vacaciones",
+        "article": "las"
+      },
+      "fa": {
+        "value": "تعطیلات",
+        "romanization": "ta'tilat"
+      },
+      "fi": {
+        "value": "Loma"
+      },
+      "fil": {
+        "value": "Bakasyon"
+      },
+      "fr": {
+        "value": "Vacances",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Saoire"
+      },
+      "ha": {
+        "value": "Hutu"
+      },
+      "he": {
+        "value": "חופשה",
+        "romanization": "khufsha"
+      },
+      "hi": {
+        "value": "छुट्टी",
+        "romanization": "chhuṭṭī"
+      },
+      "hu": {
+        "value": "Szabadság"
+      },
+      "hr": {
+        "value": "Godišnji odmor"
+      },
+      "id": {
+        "value": "Liburan"
+      },
+      "is": {
+        "value": "Frí"
+      },
+      "it": {
+        "value": "Ferie",
+        "article": "le"
+      },
+      "ja": {
+        "value": "休暇",
+        "hiragana": "きゅうか",
+        "katakana": "キュウカ",
+        "kanji": "休暇",
+        "romanization": "kyūka"
+      },
+      "ko": {
+        "value": "휴가",
+        "romanization": "hyuga"
+      },
+      "lt": {
+        "value": "Atostogos"
+      },
+      "lv": {
+        "value": "Atvaļinājums"
+      },
+      "mn": {
+        "value": "Амралт",
+        "romanization": "Amralt"
+      },
+      "ms": {
+        "value": "Percutian"
+      },
+      "nb": {
+        "value": "Ferie",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vakantie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Urlop"
+      },
+      "pt-BR": {
+        "value": "Férias",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Férias",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Concediu"
+      },
+      "ru": {
+        "value": "Отпуск",
+        "romanization": "Otpusk"
+      },
+      "sk": {
+        "value": "Dovolenka"
+      },
+      "sl": {
+        "value": "Dopust"
+      },
+      "sq": {
+        "value": "Pushime"
+      },
+      "sv": {
+        "value": "Semester",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Likizo"
+      },
+      "th": {
+        "value": "พักร้อน",
+        "romanization": "phak ron"
+      },
+      "tr": {
+        "value": "Tatil"
+      },
+      "uk": {
+        "value": "Відпустка",
+        "romanization": "Vidpustka"
+      },
+      "ur": {
+        "value": "چھٹی",
+        "romanization": "chhuṭṭī"
+      },
+      "uz": {
+        "value": "Ta’til"
+      },
+      "vi": {
+        "value": "Kỳ nghỉ"
+      },
+      "zh": {
+        "value": "假期",
+        "romanization": "jiàqī"
+      }
+    },
+    "project": {
+      "with_image": true,
+      "ar": {
+        "value": "مشروع",
+        "romanization": "mashru'"
+      },
+      "az": {
+        "value": "Layihə"
+      },
+      "be": {
+        "value": "Праект"
+      },
+      "bg": {
+        "value": "Проект",
+        "romanization": "Proekt"
+      },
+      "bn": {
+        "value": "প্রজেক্ট",
+        "romanization": "projekṭ"
+      },
+      "ca": {
+        "value": "Projecte",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Projekt"
+      },
+      "da": {
+        "value": "Projekt",
+        "article": "et"
+      },
+      "de": {
+        "value": "Projekt",
+        "article": "das"
+      },
+      "el": {
+        "value": "Έργο",
+        "article": "το",
+        "romanization": "Ergo"
+      },
+      "en": {
+        "value": "Project"
+      },
+      "es": {
+        "value": "Proyecto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پروژه",
+        "romanization": "prozheh"
+      },
+      "fi": {
+        "value": "Projekti"
+      },
+      "fil": {
+        "value": "Proyekto"
+      },
+      "fr": {
+        "value": "Projet",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tionscadal"
+      },
+      "ha": {
+        "value": "Aiki"
+      },
+      "he": {
+        "value": "פרויקט",
+        "romanization": "proyekt"
+      },
+      "hi": {
+        "value": "परियोजना",
+        "romanization": "pariyojanā"
+      },
+      "hu": {
+        "value": "Projekt"
+      },
+      "hr": {
+        "value": "Projekt"
+      },
+      "id": {
+        "value": "Proyek"
+      },
+      "is": {
+        "value": "Verkefni"
+      },
+      "it": {
+        "value": "Progetto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "プロジェクト",
+        "hiragana": "ぷろじぇくと",
+        "katakana": "プロジェクト",
+        "romanization": "purojekuto"
+      },
+      "ko": {
+        "value": "프로젝트",
+        "romanization": "peurojekteu"
+      },
+      "lt": {
+        "value": "Projektas"
+      },
+      "lv": {
+        "value": "Projekts"
+      },
+      "mn": {
+        "value": "Төсөл",
+        "romanization": "Tösöl"
+      },
+      "ms": {
+        "value": "Projek"
+      },
+      "nb": {
+        "value": "Prosjekt",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Project",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Projekt"
+      },
+      "pt-BR": {
+        "value": "Projeto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Projeto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Proiect"
+      },
+      "ru": {
+        "value": "Проект",
+        "romanization": "Proyekt"
+      },
+      "sk": {
+        "value": "Projekt"
+      },
+      "sl": {
+        "value": "Projekt"
+      },
+      "sq": {
+        "value": "Projekt"
+      },
+      "sv": {
+        "value": "Projekt",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mradi"
+      },
+      "th": {
+        "value": "โปรเจกต์",
+        "romanization": "prochek"
+      },
+      "tr": {
+        "value": "Proje"
+      },
+      "uk": {
+        "value": "Проєкт",
+        "romanization": "Proyekt"
+      },
+      "ur": {
+        "value": "پروجیکٹ",
+        "romanization": "projekṭ"
+      },
+      "uz": {
+        "value": "Loyiha"
+      },
+      "vi": {
+        "value": "Dự án"
+      },
+      "zh": {
+        "value": "项目",
+        "romanization": "xiàngmù"
+      }
+    }
+  }
+}

@@ -1,0 +1,3464 @@
+{
+  "default": {
+    "father": {
+      "with_image": true,
+      "ar": {
+        "value": "أب",
+        "romanization": "ab"
+      },
+      "az": {
+        "value": "Ata"
+      },
+      "be": {
+        "value": "Бацька"
+      },
+      "bg": {
+        "value": "Баща",
+        "romanization": "Bashta"
+      },
+      "bn": {
+        "value": "বাবা",
+        "romanization": "baba"
+      },
+      "ca": {
+        "value": "Pare",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Otec"
+      },
+      "da": {
+        "value": "Far",
+        "article": "en"
+      },
+      "de": {
+        "value": "Vater",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πατέρας",
+        "article": "ο",
+        "romanization": "Pateras"
+      },
+      "en": {
+        "value": "Father"
+      },
+      "es": {
+        "value": "Padre",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پدر",
+        "romanization": "pedar"
+      },
+      "fi": {
+        "value": "Isä"
+      },
+      "fil": {
+        "value": "Tatay"
+      },
+      "fr": {
+        "value": "Père",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Athair"
+      },
+      "ha": {
+        "value": "Uba"
+      },
+      "he": {
+        "value": "אבא",
+        "romanization": "aba"
+      },
+      "hi": {
+        "value": "पिता",
+        "romanization": "pitā"
+      },
+      "hu": {
+        "value": "Apa"
+      },
+      "hr": {
+        "value": "Otac"
+      },
+      "id": {
+        "value": "Ayah"
+      },
+      "is": {
+        "value": "Faðir"
+      },
+      "it": {
+        "value": "Padre",
+        "article": "il"
+      },
+      "ja": {
+        "value": "父",
+        "hiragana": "ちち",
+        "katakana": "チチ",
+        "kanji": "父",
+        "romanization": "chichi"
+      },
+      "ko": {
+        "value": "아버지",
+        "romanization": "abeoji"
+      },
+      "lt": {
+        "value": "Tėvas"
+      },
+      "lv": {
+        "value": "Tēvs"
+      },
+      "mn": {
+        "value": "Аав",
+        "romanization": "Aav"
+      },
+      "ms": {
+        "value": "Bapa"
+      },
+      "nb": {
+        "value": "Far",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vader",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ojciec"
+      },
+      "pt-BR": {
+        "value": "Pai",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pai",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tată"
+      },
+      "ru": {
+        "value": "Отец",
+        "romanization": "Otets"
+      },
+      "sk": {
+        "value": "Otec"
+      },
+      "sl": {
+        "value": "Oče"
+      },
+      "sq": {
+        "value": "Baba"
+      },
+      "sv": {
+        "value": "Far",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Baba"
+      },
+      "th": {
+        "value": "พ่อ",
+        "romanization": "pho"
+      },
+      "tr": {
+        "value": "Baba"
+      },
+      "uk": {
+        "value": "Батько",
+        "romanization": "Batko"
+      },
+      "ur": {
+        "value": "والد",
+        "romanization": "wālid"
+      },
+      "uz": {
+        "value": "Ota"
+      },
+      "vi": {
+        "value": "Bố"
+      },
+      "zh": {
+        "value": "父亲",
+        "romanization": "fùqīn"
+      }
+    },
+    "mother": {
+      "with_image": true,
+      "ar": {
+        "value": "أم",
+        "romanization": "umm"
+      },
+      "az": {
+        "value": "Ana"
+      },
+      "be": {
+        "value": "Маці"
+      },
+      "bg": {
+        "value": "Майка",
+        "romanization": "Mayka"
+      },
+      "bn": {
+        "value": "মা",
+        "romanization": "ma"
+      },
+      "ca": {
+        "value": "Mare",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Matka"
+      },
+      "da": {
+        "value": "Mor",
+        "article": "en"
+      },
+      "de": {
+        "value": "Mutter",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μητέρα",
+        "article": "η",
+        "romanization": "Mitera"
+      },
+      "en": {
+        "value": "Mother"
+      },
+      "es": {
+        "value": "Madre",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مادر",
+        "romanization": "madar"
+      },
+      "fi": {
+        "value": "Äiti"
+      },
+      "fil": {
+        "value": "Nanay"
+      },
+      "fr": {
+        "value": "Mère",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Máthair"
+      },
+      "ha": {
+        "value": "Uwa"
+      },
+      "he": {
+        "value": "אמא",
+        "romanization": "ima"
+      },
+      "hi": {
+        "value": "माता",
+        "romanization": "mātā"
+      },
+      "hu": {
+        "value": "Anya"
+      },
+      "hr": {
+        "value": "Majka"
+      },
+      "id": {
+        "value": "Ibu"
+      },
+      "is": {
+        "value": "Móðir"
+      },
+      "it": {
+        "value": "Madre",
+        "article": "la"
+      },
+      "ja": {
+        "value": "母",
+        "hiragana": "はは",
+        "katakana": "ハハ",
+        "kanji": "母",
+        "romanization": "haha"
+      },
+      "ko": {
+        "value": "어머니",
+        "romanization": "eomeoni"
+      },
+      "lt": {
+        "value": "Motina"
+      },
+      "lv": {
+        "value": "Māte"
+      },
+      "mn": {
+        "value": "Ээж",
+        "romanization": "Eej"
+      },
+      "ms": {
+        "value": "Ibu"
+      },
+      "nb": {
+        "value": "Mor",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Moeder",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Matka"
+      },
+      "pt-BR": {
+        "value": "Mãe",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Mãe",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Mamă"
+      },
+      "ru": {
+        "value": "Мать",
+        "romanization": "Mat"
+      },
+      "sk": {
+        "value": "Matka"
+      },
+      "sl": {
+        "value": "Mati"
+      },
+      "sq": {
+        "value": "Nënë"
+      },
+      "sv": {
+        "value": "Mor",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mama"
+      },
+      "th": {
+        "value": "แม่",
+        "romanization": "mae"
+      },
+      "tr": {
+        "value": "Anne"
+      },
+      "uk": {
+        "value": "Мати",
+        "romanization": "Maty"
+      },
+      "ur": {
+        "value": "والدہ",
+        "romanization": "wālida"
+      },
+      "uz": {
+        "value": "Ona"
+      },
+      "vi": {
+        "value": "Mẹ"
+      },
+      "zh": {
+        "value": "母亲",
+        "romanization": "mǔqīn"
+      }
+    },
+    "daughter": {
+      "with_image": true,
+      "ar": {
+        "value": "ابنة",
+        "romanization": "ibna"
+      },
+      "az": {
+        "value": "Qız"
+      },
+      "be": {
+        "value": "Дачка"
+      },
+      "bg": {
+        "value": "Дъщеря",
+        "romanization": "Dashterya"
+      },
+      "bn": {
+        "value": "মেয়ে",
+        "romanization": "meye"
+      },
+      "ca": {
+        "value": "Filla",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Dcera"
+      },
+      "da": {
+        "value": "Datter",
+        "article": "en"
+      },
+      "de": {
+        "value": "Tochter",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κόρη",
+        "article": "η",
+        "romanization": "Kori"
+      },
+      "en": {
+        "value": "Daughter"
+      },
+      "es": {
+        "value": "Hija",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دختر",
+        "romanization": "dokhtar"
+      },
+      "fi": {
+        "value": "Tytär"
+      },
+      "fil": {
+        "value": "Anak na babae"
+      },
+      "fr": {
+        "value": "Fille",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Iníon"
+      },
+      "ha": {
+        "value": "’Ya"
+      },
+      "he": {
+        "value": "בת",
+        "romanization": "bat"
+      },
+      "hi": {
+        "value": "बेटी",
+        "romanization": "beṭī"
+      },
+      "hu": {
+        "value": "Lány"
+      },
+      "hr": {
+        "value": "Kći"
+      },
+      "id": {
+        "value": "Anak perempuan"
+      },
+      "is": {
+        "value": "Dóttir"
+      },
+      "it": {
+        "value": "Figlia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "娘",
+        "hiragana": "むすめ",
+        "katakana": "ムスメ",
+        "kanji": "娘",
+        "romanization": "musume"
+      },
+      "ko": {
+        "value": "딸",
+        "romanization": "ttal"
+      },
+      "lt": {
+        "value": "Dukra"
+      },
+      "lv": {
+        "value": "Meita"
+      },
+      "mn": {
+        "value": "Охин",
+        "romanization": "Okhin"
+      },
+      "ms": {
+        "value": "Anak perempuan"
+      },
+      "nb": {
+        "value": "Datter",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Dochter",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Córka"
+      },
+      "pt-BR": {
+        "value": "Filha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Filha",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Fiică"
+      },
+      "ru": {
+        "value": "Дочь",
+        "romanization": "Doch"
+      },
+      "sk": {
+        "value": "Dcéra"
+      },
+      "sl": {
+        "value": "Hči"
+      },
+      "sq": {
+        "value": "Vajzë"
+      },
+      "sv": {
+        "value": "Dotter",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Binti"
+      },
+      "th": {
+        "value": "ลูกสาว",
+        "romanization": "luk sao"
+      },
+      "tr": {
+        "value": "Kız evlat"
+      },
+      "uk": {
+        "value": "Дочка",
+        "romanization": "Dochka"
+      },
+      "ur": {
+        "value": "بیٹی",
+        "romanization": "beṭī"
+      },
+      "uz": {
+        "value": "Qiz"
+      },
+      "vi": {
+        "value": "Con gái"
+      },
+      "zh": {
+        "value": "女儿",
+        "romanization": "nǚ'ér"
+      }
+    },
+    "son": {
+      "with_image": true,
+      "ar": {
+        "value": "ابن",
+        "romanization": "ibn"
+      },
+      "az": {
+        "value": "Oğul"
+      },
+      "be": {
+        "value": "Сын"
+      },
+      "bg": {
+        "value": "Син",
+        "romanization": "Sin"
+      },
+      "bn": {
+        "value": "ছেলে",
+        "romanization": "chhele"
+      },
+      "ca": {
+        "value": "Fill",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Syn"
+      },
+      "da": {
+        "value": "Søn",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sohn",
+        "article": "der"
+      },
+      "el": {
+        "value": "Γιος",
+        "article": "ο",
+        "romanization": "Gios"
+      },
+      "en": {
+        "value": "Son"
+      },
+      "es": {
+        "value": "Hijo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پسر",
+        "romanization": "pesar"
+      },
+      "fi": {
+        "value": "Poika"
+      },
+      "fil": {
+        "value": "Anak na lalaki"
+      },
+      "fr": {
+        "value": "Fils",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Mac"
+      },
+      "ha": {
+        "value": "Ɗa"
+      },
+      "he": {
+        "value": "בן",
+        "romanization": "ben"
+      },
+      "hi": {
+        "value": "बेटा",
+        "romanization": "beṭā"
+      },
+      "hu": {
+        "value": "Fiú"
+      },
+      "hr": {
+        "value": "Sin"
+      },
+      "id": {
+        "value": "Anak laki-laki"
+      },
+      "is": {
+        "value": "Sonur"
+      },
+      "it": {
+        "value": "Figlio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "息子",
+        "hiragana": "むすこ",
+        "katakana": "ムスコ",
+        "kanji": "息子",
+        "romanization": "musuko"
+      },
+      "ko": {
+        "value": "아들",
+        "romanization": "adeul"
+      },
+      "lt": {
+        "value": "Sūnus"
+      },
+      "lv": {
+        "value": "Dēls"
+      },
+      "mn": {
+        "value": "Хүү",
+        "romanization": "Khüü"
+      },
+      "ms": {
+        "value": "Anak lelaki"
+      },
+      "nb": {
+        "value": "Sønn",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Zoon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Syn"
+      },
+      "pt-BR": {
+        "value": "Filho",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Filho",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Fiu"
+      },
+      "ru": {
+        "value": "Сын",
+        "romanization": "Syn"
+      },
+      "sk": {
+        "value": "Syn"
+      },
+      "sl": {
+        "value": "Sin"
+      },
+      "sq": {
+        "value": "Djalë"
+      },
+      "sv": {
+        "value": "Son",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mwana"
+      },
+      "th": {
+        "value": "ลูกชาย",
+        "romanization": "luk chai"
+      },
+      "tr": {
+        "value": "Oğul"
+      },
+      "uk": {
+        "value": "Син",
+        "romanization": "Syn"
+      },
+      "ur": {
+        "value": "بیٹا",
+        "romanization": "beṭā"
+      },
+      "uz": {
+        "value": "O‘g‘il"
+      },
+      "vi": {
+        "value": "Con trai"
+      },
+      "zh": {
+        "value": "儿子",
+        "romanization": "érzi"
+      }
+    },
+    "brother": {
+      "ar": {
+        "value": "أخ",
+        "romanization": "akh"
+      },
+      "az": {
+        "value": "Qardaş"
+      },
+      "be": {
+        "value": "Брат"
+      },
+      "bg": {
+        "value": "Брат",
+        "romanization": "Brat"
+      },
+      "bn": {
+        "value": "ভাই",
+        "romanization": "bhai"
+      },
+      "ca": {
+        "value": "Germà",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bratr"
+      },
+      "da": {
+        "value": "Bror",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bruder",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αδελφός",
+        "article": "ο",
+        "romanization": "Adelfos"
+      },
+      "en": {
+        "value": "Brother"
+      },
+      "es": {
+        "value": "Hermano",
+        "article": "el"
+      },
+      "fa": {
+        "value": "برادر",
+        "romanization": "baradar"
+      },
+      "fi": {
+        "value": "Veli"
+      },
+      "fil": {
+        "value": "Kapatid na lalaki"
+      },
+      "fr": {
+        "value": "Frère",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Deartháir"
+      },
+      "ha": {
+        "value": "Ɗan’uwa"
+      },
+      "he": {
+        "value": "אח",
+        "romanization": "akh"
+      },
+      "hi": {
+        "value": "भाई",
+        "romanization": "bhāī"
+      },
+      "hu": {
+        "value": "Fiútestvér"
+      },
+      "hr": {
+        "value": "Brat"
+      },
+      "id": {
+        "value": "Saudara laki-laki"
+      },
+      "is": {
+        "value": "Bróðir"
+      },
+      "it": {
+        "value": "Fratello",
+        "article": "il"
+      },
+      "ja": {
+        "value": "兄",
+        "hiragana": "あに",
+        "katakana": "アニ",
+        "kanji": "兄",
+        "romanization": "ani"
+      },
+      "ko": {
+        "value": "형",
+        "romanization": "hyeong"
+      },
+      "lt": {
+        "value": "Brolis"
+      },
+      "lv": {
+        "value": "Brālis"
+      },
+      "mn": {
+        "value": "Ах",
+        "romanization": "Akh"
+      },
+      "ms": {
+        "value": "Abang"
+      },
+      "nb": {
+        "value": "Bror",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Broer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Brat"
+      },
+      "pt-BR": {
+        "value": "Irmão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Irmão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Frate"
+      },
+      "ru": {
+        "value": "Брат",
+        "romanization": "Brat"
+      },
+      "sk": {
+        "value": "Brat"
+      },
+      "sl": {
+        "value": "Brat"
+      },
+      "sq": {
+        "value": "Vëlla"
+      },
+      "sv": {
+        "value": "Bror",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kaka"
+      },
+      "th": {
+        "value": "พี่ชาย",
+        "romanization": "phi chai"
+      },
+      "tr": {
+        "value": "Erkek kardeş"
+      },
+      "uk": {
+        "value": "Брат",
+        "romanization": "Brat"
+      },
+      "ur": {
+        "value": "بھائی",
+        "romanization": "bhāī"
+      },
+      "uz": {
+        "value": "Aka"
+      },
+      "vi": {
+        "value": "Anh trai"
+      },
+      "zh": {
+        "value": "哥哥",
+        "romanization": "gēge"
+      }
+    },
+    "sister": {
+      "ar": {
+        "value": "أخت",
+        "romanization": "ukht"
+      },
+      "az": {
+        "value": "Bacı"
+      },
+      "be": {
+        "value": "Сястра"
+      },
+      "bg": {
+        "value": "Сестра",
+        "romanization": "Sestra"
+      },
+      "bn": {
+        "value": "বোন",
+        "romanization": "bon"
+      },
+      "ca": {
+        "value": "Germana",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Sestra"
+      },
+      "da": {
+        "value": "Søster",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schwester",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αδελφή",
+        "article": "η",
+        "romanization": "Adelfi"
+      },
+      "en": {
+        "value": "Sister"
+      },
+      "es": {
+        "value": "Hermana",
+        "article": "la"
+      },
+      "fa": {
+        "value": "خواهر",
+        "romanization": "khahar"
+      },
+      "fi": {
+        "value": "Sisko"
+      },
+      "fil": {
+        "value": "Kapatid na babae"
+      },
+      "fr": {
+        "value": "Sœur",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Deirfiúr"
+      },
+      "ha": {
+        "value": "’Yar’uwa"
+      },
+      "he": {
+        "value": "אחות",
+        "romanization": "akhot"
+      },
+      "hi": {
+        "value": "बहन",
+        "romanization": "bahan"
+      },
+      "hu": {
+        "value": "Lánytestvér"
+      },
+      "hr": {
+        "value": "Sestra"
+      },
+      "id": {
+        "value": "Saudara perempuan"
+      },
+      "is": {
+        "value": "Systir"
+      },
+      "it": {
+        "value": "Sorella",
+        "article": "la"
+      },
+      "ja": {
+        "value": "姉",
+        "hiragana": "あね",
+        "katakana": "アネ",
+        "kanji": "姉",
+        "romanization": "ane"
+      },
+      "ko": {
+        "value": "누나",
+        "romanization": "nuna"
+      },
+      "lt": {
+        "value": "Sesuo"
+      },
+      "lv": {
+        "value": "Māsa"
+      },
+      "mn": {
+        "value": "Эгч",
+        "romanization": "Egch"
+      },
+      "ms": {
+        "value": "Kakak"
+      },
+      "nb": {
+        "value": "Søster",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Zus",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Siostra"
+      },
+      "pt-BR": {
+        "value": "Irmã",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Irmã",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Soră"
+      },
+      "ru": {
+        "value": "Сестра",
+        "romanization": "Sestra"
+      },
+      "sk": {
+        "value": "Sestra"
+      },
+      "sl": {
+        "value": "Sestra"
+      },
+      "sq": {
+        "value": "Motër"
+      },
+      "sv": {
+        "value": "Syster",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Dada"
+      },
+      "th": {
+        "value": "พี่สาว",
+        "romanization": "phi sao"
+      },
+      "tr": {
+        "value": "Kız kardeş"
+      },
+      "uk": {
+        "value": "Сестра",
+        "romanization": "Sestra"
+      },
+      "ur": {
+        "value": "بہن",
+        "romanization": "bahan"
+      },
+      "uz": {
+        "value": "Opa"
+      },
+      "vi": {
+        "value": "Chị"
+      },
+      "zh": {
+        "value": "姐姐",
+        "romanization": "jiějiě"
+      }
+    },
+    "aunt": {
+      "ar": {
+        "value": "عمة",
+        "romanization": "amma"
+      },
+      "az": {
+        "value": "Bibi"
+      },
+      "be": {
+        "value": "Цётка"
+      },
+      "bg": {
+        "value": "Леля",
+        "romanization": "Lelya"
+      },
+      "bn": {
+        "value": "ফুফু",
+        "romanization": "phuphu"
+      },
+      "ca": {
+        "value": "Tia",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Teta"
+      },
+      "da": {
+        "value": "Tante",
+        "article": "en"
+      },
+      "de": {
+        "value": "Tante",
+        "article": "die"
+      },
+      "el": {
+        "value": "Θεία",
+        "article": "η",
+        "romanization": "Theia"
+      },
+      "en": {
+        "value": "Aunt"
+      },
+      "es": {
+        "value": "Tía",
+        "article": "la"
+      },
+      "fa": {
+        "value": "عمه",
+        "romanization": "ammeh"
+      },
+      "fi": {
+        "value": "Täti"
+      },
+      "fil": {
+        "value": "Tita"
+      },
+      "fr": {
+        "value": "Tante",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Aintín"
+      },
+      "ha": {
+        "value": "Goggo"
+      },
+      "he": {
+        "value": "דודה",
+        "romanization": "doda"
+      },
+      "hi": {
+        "value": "बुआ",
+        "romanization": "buā"
+      },
+      "hu": {
+        "value": "Nagynéni"
+      },
+      "hr": {
+        "value": "Teta"
+      },
+      "id": {
+        "value": "Tante"
+      },
+      "is": {
+        "value": "Frænka"
+      },
+      "it": {
+        "value": "Zia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "おば",
+        "hiragana": "おば",
+        "katakana": "オバ",
+        "kanji": "伯母",
+        "romanization": "oba"
+      },
+      "ko": {
+        "value": "고모",
+        "romanization": "gomo"
+      },
+      "lt": {
+        "value": "Teta"
+      },
+      "lv": {
+        "value": "Tante"
+      },
+      "mn": {
+        "value": "Авга эгч",
+        "romanization": "Avga egch"
+      },
+      "ms": {
+        "value": "Emak saudara"
+      },
+      "nb": {
+        "value": "Tante",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Tante",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ciocia"
+      },
+      "pt-BR": {
+        "value": "Tia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Tia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Mătușă"
+      },
+      "ru": {
+        "value": "Тётя",
+        "romanization": "Tëtya"
+      },
+      "sk": {
+        "value": "Teta"
+      },
+      "sl": {
+        "value": "Teta"
+      },
+      "sq": {
+        "value": "Hallë"
+      },
+      "sv": {
+        "value": "Faster",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Shangazi"
+      },
+      "th": {
+        "value": "ป้า",
+        "romanization": "pa"
+      },
+      "tr": {
+        "value": "Hala"
+      },
+      "uk": {
+        "value": "Тітка",
+        "romanization": "Titka"
+      },
+      "ur": {
+        "value": "پھوپھی",
+        "romanization": "phūphī"
+      },
+      "uz": {
+        "value": "Amma"
+      },
+      "vi": {
+        "value": "Cô"
+      },
+      "zh": {
+        "value": "姑姑",
+        "romanization": "gūgu"
+      }
+    },
+    "uncle": {
+      "ar": {
+        "value": "عم",
+        "romanization": "amm"
+      },
+      "az": {
+        "value": "Əmi"
+      },
+      "be": {
+        "value": "Дзядзька"
+      },
+      "bg": {
+        "value": "Чичо",
+        "romanization": "Chicho"
+      },
+      "bn": {
+        "value": "চাচা",
+        "romanization": "chacha"
+      },
+      "ca": {
+        "value": "Oncle",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Strýc"
+      },
+      "da": {
+        "value": "Onkel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Onkel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Θείος",
+        "article": "ο",
+        "romanization": "Theios"
+      },
+      "en": {
+        "value": "Uncle"
+      },
+      "es": {
+        "value": "Tío",
+        "article": "el"
+      },
+      "fa": {
+        "value": "عمو",
+        "romanization": "amu"
+      },
+      "fi": {
+        "value": "Setä"
+      },
+      "fil": {
+        "value": "Tito"
+      },
+      "fr": {
+        "value": "Oncle",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Uncail"
+      },
+      "ha": {
+        "value": "Baffa"
+      },
+      "he": {
+        "value": "דוד",
+        "romanization": "dod"
+      },
+      "hi": {
+        "value": "चाचा",
+        "romanization": "chāchā"
+      },
+      "hu": {
+        "value": "Nagybácsi"
+      },
+      "hr": {
+        "value": "Stric"
+      },
+      "id": {
+        "value": "Paman"
+      },
+      "is": {
+        "value": "Frændi"
+      },
+      "it": {
+        "value": "Zio",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "おじ",
+        "hiragana": "おじ",
+        "katakana": "オジ",
+        "kanji": "伯父",
+        "romanization": "oji"
+      },
+      "ko": {
+        "value": "삼촌",
+        "romanization": "samchon"
+      },
+      "lt": {
+        "value": "Dėdė"
+      },
+      "lv": {
+        "value": "Tēvocis"
+      },
+      "mn": {
+        "value": "Авга ах",
+        "romanization": "Avga akh"
+      },
+      "ms": {
+        "value": "Bapa saudara"
+      },
+      "nb": {
+        "value": "Onkel",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Oom",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wujek"
+      },
+      "pt-BR": {
+        "value": "Tio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Tio",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Unchi"
+      },
+      "ru": {
+        "value": "Дядя",
+        "romanization": "Dyadya"
+      },
+      "sk": {
+        "value": "Strýko"
+      },
+      "sl": {
+        "value": "Stric"
+      },
+      "sq": {
+        "value": "Xhaxha"
+      },
+      "sv": {
+        "value": "Farbror",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mjomba"
+      },
+      "th": {
+        "value": "ลุง",
+        "romanization": "lung"
+      },
+      "tr": {
+        "value": "Amca"
+      },
+      "uk": {
+        "value": "Дядько",
+        "romanization": "Dyadko"
+      },
+      "ur": {
+        "value": "چچا",
+        "romanization": "chachā"
+      },
+      "uz": {
+        "value": "Amaki"
+      },
+      "vi": {
+        "value": "Chú"
+      },
+      "zh": {
+        "value": "叔叔",
+        "romanization": "shūshu"
+      }
+    },
+    "nephew": {
+      "ar": {
+        "value": "ابن أخ",
+        "romanization": "ibn akh"
+      },
+      "az": {
+        "value": "Qardaş oğlu"
+      },
+      "be": {
+        "value": "Пляменнік"
+      },
+      "bg": {
+        "value": "Племенник",
+        "romanization": "Plemennik"
+      },
+      "bn": {
+        "value": "ভাতিজা",
+        "romanization": "bhatija"
+      },
+      "ca": {
+        "value": "Nebot",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Synovec"
+      },
+      "da": {
+        "value": "Nevø",
+        "article": "en"
+      },
+      "de": {
+        "value": "Neffe",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ανιψιός",
+        "article": "ο",
+        "romanization": "Anipsios"
+      },
+      "en": {
+        "value": "Nephew"
+      },
+      "es": {
+        "value": "Sobrino",
+        "article": "el"
+      },
+      "fa": {
+        "value": "برادرزاده",
+        "romanization": "baradarzadeh"
+      },
+      "fi": {
+        "value": "Veljenpoika"
+      },
+      "fil": {
+        "value": "Pamangking lalaki"
+      },
+      "fr": {
+        "value": "Neveu",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Nia"
+      },
+      "ha": {
+        "value": "Ɗan wa"
+      },
+      "he": {
+        "value": "אחיין",
+        "romanization": "akhyan"
+      },
+      "hi": {
+        "value": "भतीजा",
+        "romanization": "bhatījā"
+      },
+      "hu": {
+        "value": "Unokaöcs"
+      },
+      "hr": {
+        "value": "Nećak"
+      },
+      "id": {
+        "value": "Keponakan laki-laki"
+      },
+      "is": {
+        "value": "Bróðursonur"
+      },
+      "it": {
+        "value": "Nipote",
+        "article": "il",
+        "description": "figlio del fratello/sorella"
+      },
+      "ja": {
+        "value": "甥",
+        "hiragana": "おい",
+        "katakana": "オイ",
+        "kanji": "甥",
+        "romanization": "oi"
+      },
+      "ko": {
+        "value": "조카",
+        "romanization": "joka"
+      },
+      "lt": {
+        "value": "Sūnėnas"
+      },
+      "lv": {
+        "value": "Brāļadēls"
+      },
+      "mn": {
+        "value": "Зээ хүү",
+        "romanization": "Zee khüü"
+      },
+      "ms": {
+        "value": "Anak saudara lelaki"
+      },
+      "nb": {
+        "value": "Nevø",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Neef",
+        "article": "de",
+        "description": "zoon van je broer of zus"
+      },
+      "pl": {
+        "value": "Bratanek"
+      },
+      "pt-BR": {
+        "value": "Sobrinho",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Sobrinho",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Nepot",
+        "description": "Fiul fratelui sau al surorii tale"
+      },
+      "ru": {
+        "value": "Племянник",
+        "romanization": "Plemyannik"
+      },
+      "sk": {
+        "value": "Synovec"
+      },
+      "sl": {
+        "value": "Nečak"
+      },
+      "sq": {
+        "value": "Nip",
+        "description": "Djali i vëllait ose i motrës"
+      },
+      "sv": {
+        "value": "Brorson",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mpwa wa kiume"
+      },
+      "th": {
+        "value": "หลานชาย",
+        "description": "ลูกของพี่หรือน้อง",
+        "romanization": "lan chai"
+      },
+      "tr": {
+        "value": "Erkek yeğen"
+      },
+      "uk": {
+        "value": "Племінник",
+        "romanization": "Pleminnyk"
+      },
+      "ur": {
+        "value": "بھتیجا",
+        "romanization": "bhatījā"
+      },
+      "uz": {
+        "value": "Jiyan",
+        "description": "o‘g‘il"
+      },
+      "vi": {
+        "value": "Cháu trai",
+        "description": "con trai của anh chị em"
+      },
+      "zh": {
+        "value": "侄子",
+        "romanization": "zhízi"
+      },
+      "not_applicable_to": [
+        "sq",
+        "th",
+        "uz"
+      ]
+    },
+    "niece": {
+      "ar": {
+        "value": "ابنة أخ",
+        "romanization": "ibna akh"
+      },
+      "az": {
+        "value": "Bacı qızı"
+      },
+      "be": {
+        "value": "Пляменніца"
+      },
+      "bg": {
+        "value": "Племенница",
+        "romanization": "Plemennitsa"
+      },
+      "bn": {
+        "value": "ভাতিজি",
+        "romanization": "bhatiji"
+      },
+      "ca": {
+        "value": "Neboda",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Neteř"
+      },
+      "da": {
+        "value": "Niece",
+        "article": "en"
+      },
+      "de": {
+        "value": "Nichte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ανιψιά",
+        "article": "η",
+        "romanization": "Anipsia"
+      },
+      "en": {
+        "value": "Niece"
+      },
+      "es": {
+        "value": "Sobrina",
+        "article": "la"
+      },
+      "fa": {
+        "value": "خواهرزاده",
+        "romanization": "khaharzadeh"
+      },
+      "fi": {
+        "value": "Veljentytär"
+      },
+      "fil": {
+        "value": "Pamangking babae"
+      },
+      "fr": {
+        "value": "Nièce",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Neacht"
+      },
+      "ha": {
+        "value": "’Yar wa"
+      },
+      "he": {
+        "value": "אחיינית",
+        "romanization": "akhyanit"
+      },
+      "hi": {
+        "value": "भतीजी",
+        "romanization": "bhatījī"
+      },
+      "hu": {
+        "value": "Unokahúg"
+      },
+      "hr": {
+        "value": "Nećakinja"
+      },
+      "id": {
+        "value": "Keponakan perempuan"
+      },
+      "is": {
+        "value": "Bróðurdóttir"
+      },
+      "it": {
+        "value": "Nipote",
+        "article": "la",
+        "description": "figlia del fratello/sorella"
+      },
+      "ja": {
+        "value": "姪",
+        "hiragana": "めい",
+        "katakana": "メイ",
+        "kanji": "姪",
+        "romanization": "mei"
+      },
+      "ko": {
+        "value": "조카딸",
+        "romanization": "jokattal"
+      },
+      "lt": {
+        "value": "Dukterėčia"
+      },
+      "lv": {
+        "value": "Brāļameita"
+      },
+      "mn": {
+        "value": "Зээ охин",
+        "romanization": "Zee okhin"
+      },
+      "ms": {
+        "value": "Anak saudara perempuan"
+      },
+      "nb": {
+        "value": "Niese",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Nicht",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Bratanica"
+      },
+      "pt-BR": {
+        "value": "Sobrinha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Sobrinha",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Nepoată",
+        "description": "Fiica fratelui sau a surorii tale"
+      },
+      "ru": {
+        "value": "Племянница",
+        "romanization": "Plemyannitsa"
+      },
+      "sk": {
+        "value": "Neter"
+      },
+      "sl": {
+        "value": "Nečakinja"
+      },
+      "sq": {
+        "value": "Mbesë",
+        "description": "Vajza e vëllait ose e motrës"
+      },
+      "sv": {
+        "value": "Brorsdotter",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mpwa wa kike"
+      },
+      "th": {
+        "value": "หลานสาว",
+        "description": "ลูกของพี่หรือน้อง",
+        "romanization": "lan sao"
+      },
+      "tr": {
+        "value": "Kız yeğen"
+      },
+      "uk": {
+        "value": "Племінниця",
+        "romanization": "Pleminnytsya"
+      },
+      "ur": {
+        "value": "بھتیجی",
+        "romanization": "bhatījī"
+      },
+      "uz": {
+        "value": "Jiyan",
+        "description": "qiz"
+      },
+      "vi": {
+        "value": "Cháu gái",
+        "description": "con gái của anh chị em"
+      },
+      "zh": {
+        "value": "侄女",
+        "romanization": "zhínǚ"
+      },
+      "not_applicable_to": [
+        "sq",
+        "th",
+        "uz"
+      ]
+    },
+    "nephew_without_gender": {
+      "ar": {
+        "value": "ابن أخ/ابنة أخ",
+        "romanization": "ibn akh/ibna akh"
+      },
+      "az": {
+        "value": "Qardaş oğlu/Bacı qızı"
+      },
+      "be": {
+        "value": "Пляменнік/Пляменніца"
+      },
+      "bg": {
+        "value": "Племенник/Племенница",
+        "romanization": "Plemennik/Plemennitsa"
+      },
+      "bn": {
+        "value": "ভাতিজা/ভাতিজি",
+        "romanization": "bhatija/bhatiji"
+      },
+      "ca": {
+        "value": "Nebot/Neboda"
+      },
+      "cs": {
+        "value": "Synovec/Neteř"
+      },
+      "da": {
+        "value": "Nevø/Niece"
+      },
+      "de": {
+        "value": "Neffe/Nichte"
+      },
+      "el": {
+        "value": "Ανιψιός/Ανιψιά",
+        "romanization": "Anipsios/Anipsia"
+      },
+      "en": {
+        "value": "Nephew/Niece"
+      },
+      "es": {
+        "value": "Sobrino/Sobrina"
+      },
+      "fa": {
+        "value": "برادرزاده/خواهرزاده",
+        "romanization": "baradarzadeh/khaharzadeh"
+      },
+      "fi": {
+        "value": "Veljenpoika/Veljentytär"
+      },
+      "fil": {
+        "value": "Pamangkin"
+      },
+      "fr": {
+        "value": "Neveu/Nièce"
+      },
+      "ga": {
+        "value": "Nia/Neacht"
+      },
+      "ha": {
+        "value": "Ɗan wa/’Yar wa"
+      },
+      "he": {
+        "value": "אחיין/אחיינית",
+        "romanization": "akhyan/akhyanit"
+      },
+      "hi": {
+        "value": "भतीजा/भतीजी",
+        "romanization": "bhatījā/bhatījī"
+      },
+      "hu": {
+        "value": "Unokaöcs/Unokahúg"
+      },
+      "hr": {
+        "value": "Nećak/Nećakinja"
+      },
+      "id": {
+        "value": "Keponakan laki-laki/Keponakan perempuan"
+      },
+      "is": {
+        "value": "Systkinabarn"
+      },
+      "it": {
+        "value": "Nipote",
+        "description": "figlio del fratello/sorella (maschio o femmina)"
+      },
+      "ja": {
+        "value": "甥/姪",
+        "hiragana": "おい/めい",
+        "katakana": "オイ/メイ",
+        "kanji": "甥/姪",
+        "romanization": "oi/mei"
+      },
+      "ko": {
+        "value": "조카/조카딸",
+        "romanization": "joka/jokattal"
+      },
+      "lt": {
+        "value": "Sūnėnas/Dukterėčia"
+      },
+      "lv": {
+        "value": "Brāļadēls/Brāļameita"
+      },
+      "mn": {
+        "value": "Зээ",
+        "romanization": "Zee"
+      },
+      "ms": {
+        "value": "Anak saudara"
+      },
+      "nb": {
+        "value": "Nevø/Niese"
+      },
+      "nl": {
+        "value": "Neef/Nicht"
+      },
+      "pl": {
+        "value": "Bratanek/Bratanica"
+      },
+      "pt-BR": {
+        "value": "Sobrinho/Sobrinha"
+      },
+      "pt-PT": {
+        "value": "Sobrinho/Sobrinha"
+      },
+      "ro": {
+        "value": "Nepot/Nepoată",
+        "description": "Copilul fratelui sau al surorii tale"
+      },
+      "ru": {
+        "value": "Племянник/Племянница",
+        "romanization": "Plemyannik/Plemyannitsa"
+      },
+      "sk": {
+        "value": "Synovec/Neter"
+      },
+      "sl": {
+        "value": "Nečak/Nečakinja"
+      },
+      "sq": {
+        "value": "Nip/Mbesë",
+        "description": "Fëmija i vëllait ose i motrës"
+      },
+      "sv": {
+        "value": "Brorson/Brorsdotter"
+      },
+      "sw": {
+        "value": "Mpwa"
+      },
+      "th": {
+        "value": "หลานชาย/หลานสาว",
+        "description": "ลูกของพี่หรือน้อง",
+        "romanization": "lan chai/lan sao"
+      },
+      "tr": {
+        "value": "Yeğen"
+      },
+      "uk": {
+        "value": "Племінник/Племінниця",
+        "romanization": "Pleminnyk/Pleminnytsya"
+      },
+      "ur": {
+        "value": "بھتیجا/بھتیجی",
+        "romanization": "bhatījā/bhatījī"
+      },
+      "uz": {
+        "value": "Jiyan"
+      },
+      "vi": {
+        "value": "Cháu"
+      },
+      "zh": {
+        "value": "侄子/侄女",
+        "romanization": "zhízi/zhínǚ"
+      },
+      "not_applicable_to": [
+        "ar",
+        "az",
+        "be",
+        "bg",
+        "bn",
+        "ca",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fa",
+        "fi",
+        "fil",
+        "fr",
+        "ga",
+        "ha",
+        "he",
+        "hi",
+        "hu",
+        "hr",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "ko",
+        "lt",
+        "lv",
+        "mn",
+        "ms",
+        "nb",
+        "nl",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sq",
+        "sv",
+        "sw",
+        "th",
+        "tr",
+        "uk",
+        "ur",
+        "vi",
+        "zh"
+      ]
+    },
+    "cousin": {
+      "ar": {
+        "value": "ابن عم",
+        "romanization": "ibn amm"
+      },
+      "az": {
+        "value": "Əmioğlu"
+      },
+      "be": {
+        "value": "Стрыечны брат"
+      },
+      "bg": {
+        "value": "Братовчед",
+        "romanization": "Bratovched"
+      },
+      "bn": {
+        "value": "চাচাতো ভাই",
+        "romanization": "chachato bhai"
+      },
+      "ca": {
+        "value": "Cosí",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bratranec"
+      },
+      "da": {
+        "value": "Fætter",
+        "article": "en"
+      },
+      "de": {
+        "value": "Cousin",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ξάδελφος",
+        "article": "ο",
+        "romanization": "Xadelfos"
+      },
+      "en": {
+        "value": "Cousin"
+      },
+      "es": {
+        "value": "Primo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پسرعمو",
+        "romanization": "pesar amu"
+      },
+      "fi": {
+        "value": "Serkku"
+      },
+      "fil": {
+        "value": "Pinsan"
+      },
+      "fr": {
+        "value": "Cousin",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Col ceathrair"
+      },
+      "ha": {
+        "value": "Ɗan wan uba"
+      },
+      "he": {
+        "value": "בן דוד",
+        "romanization": "ben dod"
+      },
+      "hi": {
+        "value": "चचेरा भाई",
+        "romanization": "chacherā bhāī"
+      },
+      "hu": {
+        "value": "Unokatestvér"
+      },
+      "hr": {
+        "value": "Rođak"
+      },
+      "id": {
+        "value": "Sepupu"
+      },
+      "is": {
+        "value": "Frændsystkini"
+      },
+      "it": {
+        "value": "Cugino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "いとこ",
+        "hiragana": "いとこ",
+        "katakana": "イトコ",
+        "kanji": "従兄弟",
+        "romanization": "itoko"
+      },
+      "ko": {
+        "value": "사촌",
+        "romanization": "sachon"
+      },
+      "lt": {
+        "value": "Pusbrolis"
+      },
+      "lv": {
+        "value": "Brālēns"
+      },
+      "mn": {
+        "value": "Үеэл",
+        "romanization": "Üyeel"
+      },
+      "ms": {
+        "value": "Sepupu"
+      },
+      "nb": {
+        "value": "Søskenbarn",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Neef",
+        "article": "de",
+        "description": "kind van je oom of tante"
+      },
+      "pl": {
+        "value": "Kuzyn"
+      },
+      "pt-BR": {
+        "value": "Primo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Primo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Văr"
+      },
+      "ru": {
+        "value": "Двоюродный брат",
+        "romanization": "Dvoyurodnyy brat"
+      },
+      "sk": {
+        "value": "Bratranec"
+      },
+      "sl": {
+        "value": "Bratranec"
+      },
+      "sq": {
+        "value": "Kushëri"
+      },
+      "sv": {
+        "value": "Kusin",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Binamu"
+      },
+      "th": {
+        "value": "ลูกพี่ลูกน้อง",
+        "romanization": "luk phi luk nong"
+      },
+      "tr": {
+        "value": "Kuzen"
+      },
+      "uk": {
+        "value": "Двоюрідний брат",
+        "romanization": "Dvoyuridnyy brat"
+      },
+      "ur": {
+        "value": "کزن",
+        "romanization": "kazan"
+      },
+      "uz": {
+        "value": "Amakivachcha"
+      },
+      "vi": {
+        "value": "Anh họ"
+      },
+      "zh": {
+        "value": "堂哥",
+        "romanization": "tánggē"
+      },
+      "not_applicable_to": [
+        "nl"
+      ]
+    },
+    "grandfather": {
+      "with_image": true,
+      "ar": {
+        "value": "جد",
+        "romanization": "jadd"
+      },
+      "az": {
+        "value": "Baba"
+      },
+      "be": {
+        "value": "Дзед"
+      },
+      "bg": {
+        "value": "Дядо",
+        "romanization": "Dyado"
+      },
+      "bn": {
+        "value": "দাদা",
+        "romanization": "dada"
+      },
+      "ca": {
+        "value": "Avi",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Dědeček"
+      },
+      "da": {
+        "value": "Bedstefar",
+        "article": "en"
+      },
+      "de": {
+        "value": "Großvater",
+        "article": "der"
+      },
+      "el": {
+        "value": "Παππούς",
+        "article": "ο",
+        "romanization": "Pappous"
+      },
+      "en": {
+        "value": "Grandfather"
+      },
+      "es": {
+        "value": "Abuelo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پدربزرگ",
+        "romanization": "pedar bozorg"
+      },
+      "fi": {
+        "value": "Isoisä"
+      },
+      "fil": {
+        "value": "Lolo"
+      },
+      "fr": {
+        "value": "Grand-père",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Seanathair"
+      },
+      "ha": {
+        "value": "Kaka",
+        "description": "mahaifin uba ko uwa"
+      },
+      "he": {
+        "value": "סבא",
+        "romanization": "saba"
+      },
+      "hi": {
+        "value": "दादा",
+        "romanization": "dādā"
+      },
+      "hu": {
+        "value": "Nagypapa"
+      },
+      "hr": {
+        "value": "Djed"
+      },
+      "id": {
+        "value": "Kakek"
+      },
+      "is": {
+        "value": "Afi"
+      },
+      "it": {
+        "value": "Nonno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "祖父",
+        "hiragana": "そふ",
+        "katakana": "ソフ",
+        "kanji": "祖父",
+        "romanization": "sofu"
+      },
+      "ko": {
+        "value": "할아버지",
+        "romanization": "harabeoji"
+      },
+      "lt": {
+        "value": "Senelis"
+      },
+      "lv": {
+        "value": "Vectēvs"
+      },
+      "mn": {
+        "value": "Өвөө",
+        "romanization": "Övöö"
+      },
+      "ms": {
+        "value": "Datuk"
+      },
+      "nb": {
+        "value": "Bestefar",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Opa",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Dziadek"
+      },
+      "pt-BR": {
+        "value": "Avô",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Avô",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Bunic"
+      },
+      "ru": {
+        "value": "Дедушка",
+        "romanization": "Dedushka"
+      },
+      "sk": {
+        "value": "Dedko"
+      },
+      "sl": {
+        "value": "Dedek"
+      },
+      "sq": {
+        "value": "Gjysh"
+      },
+      "sv": {
+        "value": "Farfar",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Babu"
+      },
+      "th": {
+        "value": "ปู่",
+        "romanization": "pu"
+      },
+      "tr": {
+        "value": "Büyükbaba"
+      },
+      "uk": {
+        "value": "Дідусь",
+        "romanization": "Didus"
+      },
+      "ur": {
+        "value": "دادا",
+        "romanization": "dādā"
+      },
+      "uz": {
+        "value": "Bobo"
+      },
+      "vi": {
+        "value": "Ông nội"
+      },
+      "zh": {
+        "value": "祖父",
+        "romanization": "zǔfù"
+      },
+      "not_applicable_to": [
+        "ha"
+      ]
+    },
+    "grandmother": {
+      "with_image": true,
+      "ar": {
+        "value": "جدة",
+        "romanization": "jadda"
+      },
+      "az": {
+        "value": "Nənə"
+      },
+      "be": {
+        "value": "Бабуля"
+      },
+      "bg": {
+        "value": "Баба",
+        "romanization": "Baba"
+      },
+      "bn": {
+        "value": "দাদি",
+        "romanization": "dadi"
+      },
+      "ca": {
+        "value": "Àvia",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Babička"
+      },
+      "da": {
+        "value": "Bedstemor",
+        "article": "en"
+      },
+      "de": {
+        "value": "Großmutter",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γιαγιά",
+        "article": "η",
+        "romanization": "Giagia"
+      },
+      "en": {
+        "value": "Grandmother"
+      },
+      "es": {
+        "value": "Abuela",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مادربزرگ",
+        "romanization": "madar bozorg"
+      },
+      "fi": {
+        "value": "Isoäiti"
+      },
+      "fil": {
+        "value": "Lola"
+      },
+      "fr": {
+        "value": "Grand-mère",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Seanmháthair"
+      },
+      "ha": {
+        "value": "Kaka",
+        "description": "mahaifiyar uba ko uwa"
+      },
+      "he": {
+        "value": "סבתא",
+        "romanization": "savta"
+      },
+      "hi": {
+        "value": "दादी",
+        "romanization": "dādī"
+      },
+      "hu": {
+        "value": "Nagymama"
+      },
+      "hr": {
+        "value": "Baka"
+      },
+      "id": {
+        "value": "Nenek"
+      },
+      "is": {
+        "value": "Amma"
+      },
+      "it": {
+        "value": "Nonna",
+        "article": "la"
+      },
+      "ja": {
+        "value": "祖母",
+        "hiragana": "そぼ",
+        "katakana": "ソボ",
+        "kanji": "祖母",
+        "romanization": "sobo"
+      },
+      "ko": {
+        "value": "할머니",
+        "romanization": "halmeoni"
+      },
+      "lt": {
+        "value": "Močiutė"
+      },
+      "lv": {
+        "value": "Vecmāmiņa"
+      },
+      "mn": {
+        "value": "Эмээ",
+        "romanization": "Emee"
+      },
+      "ms": {
+        "value": "Nenek"
+      },
+      "nb": {
+        "value": "Bestemor",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Oma",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Babcia"
+      },
+      "pt-BR": {
+        "value": "Avó",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Avó",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bunică"
+      },
+      "ru": {
+        "value": "Бабушка",
+        "romanization": "Babushka"
+      },
+      "sk": {
+        "value": "Babička"
+      },
+      "sl": {
+        "value": "Babica"
+      },
+      "sq": {
+        "value": "Gjyshe"
+      },
+      "sv": {
+        "value": "Farmor",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bibi"
+      },
+      "th": {
+        "value": "ย่า",
+        "romanization": "ya"
+      },
+      "tr": {
+        "value": "Büyükanne"
+      },
+      "uk": {
+        "value": "Бабуся",
+        "romanization": "Babusya"
+      },
+      "ur": {
+        "value": "دادی",
+        "romanization": "dādī"
+      },
+      "uz": {
+        "value": "Buvi"
+      },
+      "vi": {
+        "value": "Bà nội"
+      },
+      "zh": {
+        "value": "祖母",
+        "romanization": "zǔmǔ"
+      },
+      "not_applicable_to": [
+        "ha"
+      ]
+    },
+    "grandfather_grandmother": {
+      "ar": {
+        "value": "جد/جدة",
+        "romanization": "jadd/jadda"
+      },
+      "az": {
+        "value": "Baba/Nənə"
+      },
+      "be": {
+        "value": "Дзед/Бабуля"
+      },
+      "bg": {
+        "value": "Дядо/Баба",
+        "romanization": "Dyado/Baba"
+      },
+      "bn": {
+        "value": "দাদা/দাদি",
+        "romanization": "dada/dadi"
+      },
+      "ca": {
+        "value": "Avi/Àvia"
+      },
+      "cs": {
+        "value": "Dědeček/Babička"
+      },
+      "da": {
+        "value": "Bedstefar/Bedstemor"
+      },
+      "de": {
+        "value": "Großvater/Großmutter"
+      },
+      "el": {
+        "value": "Παππούς/Γιαγιά",
+        "romanization": "Pappous/Giagia"
+      },
+      "en": {
+        "value": "Grandfather/Grandmother"
+      },
+      "es": {
+        "value": "Abuelo/Abuela"
+      },
+      "fa": {
+        "value": "پدربزرگ/مادربزرگ",
+        "romanization": "pedar bozorg/madar bozorg"
+      },
+      "fi": {
+        "value": "Isoisä/Isoäiti"
+      },
+      "fil": {
+        "value": "Lolo/Lola"
+      },
+      "fr": {
+        "value": "Grand-père/Grand-mère"
+      },
+      "ga": {
+        "value": "Seanathair/Seanmháthair"
+      },
+      "ha": {
+        "value": "Kaka"
+      },
+      "he": {
+        "value": "סבא/סבתא",
+        "romanization": "saba/savta"
+      },
+      "hi": {
+        "value": "दादा/दादी",
+        "romanization": "dādā/dādī"
+      },
+      "hu": {
+        "value": "Nagypapa/Nagymama"
+      },
+      "hr": {
+        "value": "Djed/Baka"
+      },
+      "id": {
+        "value": "Kakek/Nenek"
+      },
+      "is": {
+        "value": "Afi/Amma"
+      },
+      "it": {
+        "value": "Nonno/Nonna"
+      },
+      "ja": {
+        "value": "祖父/祖母",
+        "hiragana": "そふ/そぼ",
+        "katakana": "ソフ/ソボ",
+        "kanji": "祖父/祖母",
+        "romanization": "sofu/sobo"
+      },
+      "ko": {
+        "value": "할아버지/할머니",
+        "romanization": "harabeoji/halmeoni"
+      },
+      "lt": {
+        "value": "Senelis/Močiutė"
+      },
+      "lv": {
+        "value": "Vectēvs/Vecmāmiņa"
+      },
+      "mn": {
+        "value": "Өвөө/Эмээ",
+        "romanization": "Övöö/Emee"
+      },
+      "ms": {
+        "value": "Datuk/Nenek"
+      },
+      "nb": {
+        "value": "Bestefar/Bestemor"
+      },
+      "nl": {
+        "value": "Opa/Oma"
+      },
+      "pl": {
+        "value": "Dziadek/Babcia"
+      },
+      "pt-BR": {
+        "value": "Avô/Avó"
+      },
+      "pt-PT": {
+        "value": "Avô/Avó"
+      },
+      "ro": {
+        "value": "Bunic/Bunică"
+      },
+      "ru": {
+        "value": "Дедушка/Бабушка",
+        "romanization": "Dedushka/Babushka"
+      },
+      "sk": {
+        "value": "Dedko/Babička"
+      },
+      "sl": {
+        "value": "Dedek/Babica"
+      },
+      "sq": {
+        "value": "Gjysh/Gjyshe"
+      },
+      "sv": {
+        "value": "Farfar/Farmor"
+      },
+      "sw": {
+        "value": "Babu/Bibi"
+      },
+      "th": {
+        "value": "ปู่/ย่า",
+        "romanization": "pu/ya"
+      },
+      "tr": {
+        "value": "Büyükbaba/Büyükanne"
+      },
+      "uk": {
+        "value": "Дідусь/Бабуся",
+        "romanization": "Didus/Babusya"
+      },
+      "ur": {
+        "value": "دادا/دادی",
+        "romanization": "dādā/dādī"
+      },
+      "uz": {
+        "value": "Bobo/Buvi"
+      },
+      "vi": {
+        "value": "Ông nội/Bà nội"
+      },
+      "zh": {
+        "value": "祖父/祖母",
+        "romanization": "zǔfù/zǔmǔ"
+      },
+      "not_applicable_to": [
+        "ar",
+        "az",
+        "be",
+        "bg",
+        "bn",
+        "ca",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fa",
+        "fi",
+        "fil",
+        "fr",
+        "ga",
+        "he",
+        "hi",
+        "hu",
+        "hr",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "ko",
+        "lt",
+        "lv",
+        "mn",
+        "ms",
+        "nb",
+        "nl",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sq",
+        "sv",
+        "sw",
+        "th",
+        "tr",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "zh"
+      ]
+    },
+    "grandson": {
+      "with_image": true,
+      "ar": {
+        "value": "حفيد",
+        "romanization": "hafid"
+      },
+      "az": {
+        "value": "Oğlan nəvə"
+      },
+      "be": {
+        "value": "Унук"
+      },
+      "bg": {
+        "value": "Внук",
+        "romanization": "Vnuk"
+      },
+      "bn": {
+        "value": "নাতি",
+        "romanization": "nati"
+      },
+      "ca": {
+        "value": "Nét",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Vnuk"
+      },
+      "da": {
+        "value": "Sønnesøn",
+        "article": "en"
+      },
+      "de": {
+        "value": "Enkel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Εγγονός",
+        "article": "ο",
+        "romanization": "Engonos"
+      },
+      "en": {
+        "value": "Grandson"
+      },
+      "es": {
+        "value": "Nieto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "نوه پسر",
+        "romanization": "naveh pesar"
+      },
+      "fi": {
+        "value": "Pojanpoika"
+      },
+      "fil": {
+        "value": "Apong lalaki"
+      },
+      "fr": {
+        "value": "Petit-fils",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Garmhac"
+      },
+      "ha": {
+        "value": "Jika"
+      },
+      "he": {
+        "value": "נכד",
+        "romanization": "nekhed"
+      },
+      "hi": {
+        "value": "पोता",
+        "romanization": "potā"
+      },
+      "hu": {
+        "value": "Fiúunoka"
+      },
+      "hr": {
+        "value": "Unuk"
+      },
+      "id": {
+        "value": "Cucu laki-laki"
+      },
+      "is": {
+        "value": "Sonarsonur"
+      },
+      "it": {
+        "value": "Nipote",
+        "article": "il",
+        "description": "figlio del figlio/figlia"
+      },
+      "ja": {
+        "value": "孫息子",
+        "hiragana": "まごむすこ",
+        "katakana": "マゴムスコ",
+        "kanji": "孫息子",
+        "romanization": "magomusuko"
+      },
+      "ko": {
+        "value": "손자",
+        "romanization": "sonja"
+      },
+      "lt": {
+        "value": "Anūkas"
+      },
+      "lv": {
+        "value": "Mazdēls"
+      },
+      "mn": {
+        "value": "Ач хүү",
+        "romanization": "Ach khüü"
+      },
+      "ms": {
+        "value": "Cucu lelaki"
+      },
+      "nb": {
+        "value": "Barnebarn",
+        "article": "et",
+        "description": "maskulin"
+      },
+      "nl": {
+        "value": "Kleinzoon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wnuk"
+      },
+      "pt-BR": {
+        "value": "Neto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Neto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Nepot",
+        "description": "Fiul fiului sau fiicei tale"
+      },
+      "ru": {
+        "value": "Внук",
+        "romanization": "Vnuk"
+      },
+      "sk": {
+        "value": "Vnuk"
+      },
+      "sl": {
+        "value": "Vnuk"
+      },
+      "sq": {
+        "value": "Nip",
+        "description": "Djali i djalit ose i vajzës"
+      },
+      "sv": {
+        "value": "Sonson",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mjukuu wa kiume"
+      },
+      "th": {
+        "value": "หลานชาย",
+        "description": "ลูกของลูก",
+        "romanization": "lan chai"
+      },
+      "tr": {
+        "value": "Erkek torun"
+      },
+      "uk": {
+        "value": "Онук",
+        "romanization": "Onuk"
+      },
+      "ur": {
+        "value": "پوتا",
+        "romanization": "potā"
+      },
+      "uz": {
+        "value": "Nabira o‘g‘il"
+      },
+      "vi": {
+        "value": "Cháu trai",
+        "description": "con trai của con trai hoặc con gái"
+      },
+      "zh": {
+        "value": "孙子",
+        "romanization": "sūnzi"
+      },
+      "not_applicable_to": [
+        "nb"
+      ]
+    },
+    "granddaughter": {
+      "with_image": true,
+      "ar": {
+        "value": "حفيدة",
+        "romanization": "hafida"
+      },
+      "az": {
+        "value": "Qız nəvə"
+      },
+      "be": {
+        "value": "Унучка"
+      },
+      "bg": {
+        "value": "Внучка",
+        "romanization": "Vnuchka"
+      },
+      "bn": {
+        "value": "নাতনি",
+        "romanization": "natoni"
+      },
+      "ca": {
+        "value": "Néta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Vnučka"
+      },
+      "da": {
+        "value": "Sønnedatter",
+        "article": "en"
+      },
+      "de": {
+        "value": "Enkelin",
+        "article": "die"
+      },
+      "el": {
+        "value": "Εγγονή",
+        "article": "η",
+        "romanization": "Engoni"
+      },
+      "en": {
+        "value": "Granddaughter"
+      },
+      "es": {
+        "value": "Nieta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "نوه دختر",
+        "romanization": "naveh dokhtar"
+      },
+      "fi": {
+        "value": "Pojantytär"
+      },
+      "fil": {
+        "value": "Apong babae"
+      },
+      "fr": {
+        "value": "Petite-fille",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Gariníon"
+      },
+      "ha": {
+        "value": "Jikanya"
+      },
+      "he": {
+        "value": "נכדה",
+        "romanization": "nekhda"
+      },
+      "hi": {
+        "value": "पोती",
+        "romanization": "potī"
+      },
+      "hu": {
+        "value": "Lányunoka"
+      },
+      "hr": {
+        "value": "Unuka"
+      },
+      "id": {
+        "value": "Cucu perempuan"
+      },
+      "is": {
+        "value": "Sonardóttir"
+      },
+      "it": {
+        "value": "Nipote",
+        "article": "la",
+        "description": "figlia del figlio/figlia"
+      },
+      "ja": {
+        "value": "孫娘",
+        "hiragana": "まごむすめ",
+        "katakana": "マゴムスメ",
+        "kanji": "孫娘",
+        "romanization": "magomusume"
+      },
+      "ko": {
+        "value": "손녀",
+        "romanization": "sonnyeo"
+      },
+      "lt": {
+        "value": "Anūkė"
+      },
+      "lv": {
+        "value": "Mazmeita"
+      },
+      "mn": {
+        "value": "Ач охин",
+        "romanization": "Ach okhin"
+      },
+      "ms": {
+        "value": "Cucu perempuan"
+      },
+      "nb": {
+        "value": "Barnebarn",
+        "article": "et",
+        "description": "feminin"
+      },
+      "nl": {
+        "value": "Kleindochter",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wnuczka"
+      },
+      "pt-BR": {
+        "value": "Neta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Neta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Nepoată",
+        "description": "Fiica fiului sau fiicei tale"
+      },
+      "ru": {
+        "value": "Внучка",
+        "romanization": "Vnuchka"
+      },
+      "sk": {
+        "value": "Vnučka"
+      },
+      "sl": {
+        "value": "Vnukinja"
+      },
+      "sq": {
+        "value": "Mbesë",
+        "description": "Vajza e djalit ose e vajzës"
+      },
+      "sv": {
+        "value": "Sondotter",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mjukuu wa kike"
+      },
+      "th": {
+        "value": "หลานสาว",
+        "description": "ลูกของลูก",
+        "romanization": "lan sao"
+      },
+      "tr": {
+        "value": "Kız torun"
+      },
+      "uk": {
+        "value": "Онучка",
+        "romanization": "Onuchka"
+      },
+      "ur": {
+        "value": "پوتی",
+        "romanization": "potī"
+      },
+      "uz": {
+        "value": "Nabira qiz"
+      },
+      "vi": {
+        "value": "Cháu gái",
+        "description": "con gái của con trai hoặc con gái"
+      },
+      "zh": {
+        "value": "孙女",
+        "romanization": "sūnnǚ"
+      },
+      "not_applicable_to": [
+        "nb"
+      ]
+    },
+    "grandson_granddaughter": {
+      "ar": {
+        "value": "حفيد/حفيدة",
+        "romanization": "hafid/hafida"
+      },
+      "az": {
+        "value": "Oğlan nəvə/Qız nəvə"
+      },
+      "be": {
+        "value": "Унук/Унучка"
+      },
+      "bg": {
+        "value": "Внук/Внучка",
+        "romanization": "Vnuk/Vnuchka"
+      },
+      "bn": {
+        "value": "নাতি/নাতনি",
+        "romanization": "nati/natoni"
+      },
+      "ca": {
+        "value": "Nét/Néta"
+      },
+      "cs": {
+        "value": "Vnuk/Vnučka"
+      },
+      "da": {
+        "value": "Sønnesøn/Sønnedatter"
+      },
+      "de": {
+        "value": "Enkel/Enkelin"
+      },
+      "el": {
+        "value": "Εγγονός/Εγγονή",
+        "romanization": "Engonos/Engoni"
+      },
+      "en": {
+        "value": "Grandson/Granddaughter"
+      },
+      "es": {
+        "value": "Nieto/Nieta"
+      },
+      "fa": {
+        "value": "نوه پسر/نوه دختر",
+        "romanization": "naveh pesar/naveh dokhtar"
+      },
+      "fi": {
+        "value": "Pojanpoika/Pojantytär"
+      },
+      "fil": {
+        "value": "Apong lalaki/Apong babae"
+      },
+      "fr": {
+        "value": "Petit-fils/Petite-fille"
+      },
+      "ga": {
+        "value": "Garmhac/Gariníon"
+      },
+      "ha": {
+        "value": "Jika/Jikanya"
+      },
+      "he": {
+        "value": "נכד/נכדה",
+        "romanization": "nekhed/nekhda"
+      },
+      "hi": {
+        "value": "पोता/पोती",
+        "romanization": "potā/potī"
+      },
+      "hu": {
+        "value": "Fiúunoka/Lányunoka"
+      },
+      "hr": {
+        "value": "Unuk/Unuka"
+      },
+      "id": {
+        "value": "Cucu laki-laki/Cucu perempuan"
+      },
+      "is": {
+        "value": "Sonarsonur/Sonardóttir"
+      },
+      "it": {
+        "value": "Nipote",
+        "description": "figlio o figlia del proprio figlio"
+      },
+      "ja": {
+        "value": "孫息子/孫娘",
+        "hiragana": "まごむすこ/まごむすめ",
+        "katakana": "マゴムスコ/マゴムスメ",
+        "kanji": "孫息子/孫娘",
+        "romanization": "magomusuko/magomusume"
+      },
+      "ko": {
+        "value": "손자/손녀",
+        "romanization": "sonja/sonnyeo"
+      },
+      "lt": {
+        "value": "Anūkas/Anūkė"
+      },
+      "lv": {
+        "value": "Mazdēls/Mazmeita"
+      },
+      "mn": {
+        "value": "Ач хүү/Ач охин",
+        "romanization": "Ach khüü/Ach okhin"
+      },
+      "ms": {
+        "value": "Cucu lelaki/Cucu perempuan"
+      },
+      "nb": {
+        "value": "Barnebarn",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Kleinzoon/Kleindochter"
+      },
+      "pl": {
+        "value": "Wnuk/Wnuczka"
+      },
+      "pt-BR": {
+        "value": "Neto/Neta"
+      },
+      "pt-PT": {
+        "value": "Neto/Neta"
+      },
+      "ro": {
+        "value": "Nepot/Nepoată"
+      },
+      "ru": {
+        "value": "Внук/Внучка",
+        "romanization": "Vnuk/Vnuchka"
+      },
+      "sk": {
+        "value": "Vnuk/Vnučka"
+      },
+      "sl": {
+        "value": "Vnuk/Vnukinja"
+      },
+      "sq": {
+        "value": "Nip/Mbesë"
+      },
+      "sv": {
+        "value": "Sonson/Sondotter"
+      },
+      "sw": {
+        "value": "Mjukuu wa kiume/Mjukuu wa kike"
+      },
+      "th": {
+        "value": "หลานชาย/หลานสาว",
+        "romanization": "lan chai/lan sao"
+      },
+      "tr": {
+        "value": "Torun"
+      },
+      "uk": {
+        "value": "Онук/Онучка",
+        "romanization": "Onuk/Onuchka"
+      },
+      "ur": {
+        "value": "پوتا/پوتی",
+        "romanization": "potā/potī"
+      },
+      "uz": {
+        "value": "Nabira o‘g‘il/Nabira qiz"
+      },
+      "vi": {
+        "value": "Cháu trai/Cháu gái"
+      },
+      "zh": {
+        "value": "孙子/孙女",
+        "romanization": "sūnzi/sūnnǚ"
+      },
+      "not_applicable_to": [
+        "ar",
+        "az",
+        "be",
+        "bg",
+        "bn",
+        "ca",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fa",
+        "fi",
+        "fil",
+        "fr",
+        "ga",
+        "ha",
+        "he",
+        "hi",
+        "hu",
+        "hr",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "ko",
+        "lt",
+        "lv",
+        "mn",
+        "ms",
+        "nl",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sq",
+        "sv",
+        "sw",
+        "th",
+        "tr",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "zh"
+      ]
+    }
+  }
+}

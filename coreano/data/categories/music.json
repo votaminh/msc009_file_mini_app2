@@ -1,0 +1,2545 @@
+{
+  "default": {
+    "music": {
+      "ar": {
+        "value": "موسيقى",
+        "romanization": "musiqa"
+      },
+      "az": {
+        "value": "Musiqi"
+      },
+      "be": {
+        "value": "Музыка"
+      },
+      "bg": {
+        "value": "Музика",
+        "romanization": "Muzika"
+      },
+      "bn": {
+        "value": "সংগীত",
+        "romanization": "songgit"
+      },
+      "ca": {
+        "value": "Música",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Hudba"
+      },
+      "da": {
+        "value": "Musik"
+      },
+      "de": {
+        "value": "Musik",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μουσική",
+        "article": "η",
+        "romanization": "Mousiki"
+      },
+      "en": {
+        "value": "Music"
+      },
+      "es": {
+        "value": "Música",
+        "article": "la"
+      },
+      "fa": {
+        "value": "موسیقی",
+        "romanization": "musighi"
+      },
+      "fi": {
+        "value": "Musiikki"
+      },
+      "fil": {
+        "value": "Musika"
+      },
+      "fr": {
+        "value": "Musique",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Ceol"
+      },
+      "ha": {
+        "value": "Waƙa"
+      },
+      "he": {
+        "value": "מוזיקה",
+        "romanization": "muzika"
+      },
+      "hi": {
+        "value": "संगीत",
+        "romanization": "sangīt"
+      },
+      "hu": {
+        "value": "Zene"
+      },
+      "hr": {
+        "value": "Glazba"
+      },
+      "id": {
+        "value": "Musik"
+      },
+      "is": {
+        "value": "Tónlist"
+      },
+      "it": {
+        "value": "Musica",
+        "article": "la"
+      },
+      "ja": {
+        "value": "音楽",
+        "hiragana": "おんがく",
+        "katakana": "オンガク",
+        "kanji": "音楽",
+        "romanization": "ongaku"
+      },
+      "ko": {
+        "value": "음악",
+        "romanization": "eumak"
+      },
+      "lt": {
+        "value": "Muzika"
+      },
+      "lv": {
+        "value": "Mūzika"
+      },
+      "mn": {
+        "value": "Хөгжим",
+        "romanization": "Khögjim"
+      },
+      "ms": {
+        "value": "Muzik"
+      },
+      "nb": {
+        "value": "Musikk"
+      },
+      "nl": {
+        "value": "Muziek",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Muzyka"
+      },
+      "pt-BR": {
+        "value": "Música",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Música",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Muzică"
+      },
+      "ru": {
+        "value": "Музыка",
+        "romanization": "Muzyka"
+      },
+      "sk": {
+        "value": "Hudba"
+      },
+      "sl": {
+        "value": "Glasba"
+      },
+      "sq": {
+        "value": "Muzikë"
+      },
+      "sv": {
+        "value": "Musik"
+      },
+      "sw": {
+        "value": "Muziki"
+      },
+      "th": {
+        "value": "ดนตรี",
+        "romanization": "dontri"
+      },
+      "tr": {
+        "value": "Müzik"
+      },
+      "uk": {
+        "value": "Музика",
+        "romanization": "Muzyka"
+      },
+      "ur": {
+        "value": "موسیقی",
+        "romanization": "mausīqī"
+      },
+      "uz": {
+        "value": "Musiqa"
+      },
+      "vi": {
+        "value": "Âm nhạc"
+      },
+      "zh": {
+        "value": "音乐",
+        "romanization": "yīnyuè"
+      }
+    },
+    "guitar": {
+      "with_image": true,
+      "ar": {
+        "value": "جيتار",
+        "romanization": "jitar"
+      },
+      "az": {
+        "value": "Gitara"
+      },
+      "be": {
+        "value": "Гітара"
+      },
+      "bg": {
+        "value": "Китара",
+        "romanization": "Kitara"
+      },
+      "bn": {
+        "value": "গিটার",
+        "romanization": "giṭar"
+      },
+      "ca": {
+        "value": "Guitarra",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kytara"
+      },
+      "da": {
+        "value": "Guitar",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gitarre",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κιθάρα",
+        "article": "η",
+        "romanization": "Kithara"
+      },
+      "en": {
+        "value": "Guitar"
+      },
+      "es": {
+        "value": "Guitarra",
+        "article": "la"
+      },
+      "fa": {
+        "value": "گیتار",
+        "romanization": "gitar"
+      },
+      "fi": {
+        "value": "Kitara"
+      },
+      "fil": {
+        "value": "Gitara"
+      },
+      "fr": {
+        "value": "Guitare",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Giotár"
+      },
+      "ha": {
+        "value": "Gita"
+      },
+      "he": {
+        "value": "גיטרה",
+        "romanization": "gitara"
+      },
+      "hi": {
+        "value": "गिटार",
+        "romanization": "giṭār"
+      },
+      "hu": {
+        "value": "Gitár"
+      },
+      "hr": {
+        "value": "Gitara"
+      },
+      "id": {
+        "value": "Gitar"
+      },
+      "is": {
+        "value": "Gítar"
+      },
+      "it": {
+        "value": "Chitarra",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ギター",
+        "hiragana": "ぎたー",
+        "katakana": "ギター",
+        "romanization": "gitā"
+      },
+      "ko": {
+        "value": "기타",
+        "romanization": "gita"
+      },
+      "lt": {
+        "value": "Gitara"
+      },
+      "lv": {
+        "value": "Ģitāra"
+      },
+      "mn": {
+        "value": "Гитар",
+        "romanization": "Gitar"
+      },
+      "ms": {
+        "value": "Gitar"
+      },
+      "nb": {
+        "value": "Gitar",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Gitaar",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Gitara"
+      },
+      "pt-BR": {
+        "value": "Violão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Guitarra",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Chitară"
+      },
+      "ru": {
+        "value": "Гитара",
+        "romanization": "Gitara"
+      },
+      "sk": {
+        "value": "Gitara"
+      },
+      "sl": {
+        "value": "Kitara"
+      },
+      "sq": {
+        "value": "Kitarë"
+      },
+      "sv": {
+        "value": "Gitarr",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Gitaa"
+      },
+      "th": {
+        "value": "กีตาร์",
+        "romanization": "kita"
+      },
+      "tr": {
+        "value": "Gitar"
+      },
+      "uk": {
+        "value": "Гітара",
+        "romanization": "Hitara"
+      },
+      "ur": {
+        "value": "گٹار",
+        "romanization": "giṭār"
+      },
+      "uz": {
+        "value": "Gitara"
+      },
+      "vi": {
+        "value": "Đàn ghi ta"
+      },
+      "zh": {
+        "value": "吉他",
+        "romanization": "jítā"
+      }
+    },
+    "piano": {
+      "with_image": true,
+      "ar": {
+        "value": "بيانو",
+        "romanization": "biyanu"
+      },
+      "az": {
+        "value": "Piano"
+      },
+      "be": {
+        "value": "Фартэпіяна"
+      },
+      "bg": {
+        "value": "Пиано",
+        "romanization": "Piano"
+      },
+      "bn": {
+        "value": "পিয়ানো",
+        "romanization": "piyano"
+      },
+      "ca": {
+        "value": "Piano",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Klavír"
+      },
+      "da": {
+        "value": "Klaver",
+        "article": "et"
+      },
+      "de": {
+        "value": "Klavier",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πιάνο",
+        "article": "το",
+        "romanization": "Piano"
+      },
+      "en": {
+        "value": "Piano"
+      },
+      "es": {
+        "value": "Piano",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پیانو",
+        "romanization": "piano"
+      },
+      "fi": {
+        "value": "Piano"
+      },
+      "fil": {
+        "value": "Piyano"
+      },
+      "fr": {
+        "value": "Piano",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Pianó"
+      },
+      "ha": {
+        "value": "Piano"
+      },
+      "he": {
+        "value": "פסנתר",
+        "romanization": "psanter"
+      },
+      "hi": {
+        "value": "पियानो",
+        "romanization": "piyāno"
+      },
+      "hu": {
+        "value": "Zongora"
+      },
+      "hr": {
+        "value": "Klavir"
+      },
+      "id": {
+        "value": "Piano"
+      },
+      "is": {
+        "value": "Píanó"
+      },
+      "it": {
+        "value": "Pianoforte",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ピアノ",
+        "hiragana": "ぴあの",
+        "katakana": "ピアノ",
+        "romanization": "piano"
+      },
+      "ko": {
+        "value": "피아노",
+        "romanization": "piano"
+      },
+      "lt": {
+        "value": "Pianinas"
+      },
+      "lv": {
+        "value": "Klavieres"
+      },
+      "mn": {
+        "value": "Төгөлдөр хуур",
+        "romanization": "Tögöldör khuur"
+      },
+      "ms": {
+        "value": "Piano"
+      },
+      "nb": {
+        "value": "Piano",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Piano",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pianino"
+      },
+      "pt-BR": {
+        "value": "Piano",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Piano",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pian"
+      },
+      "ru": {
+        "value": "Фортепиано",
+        "romanization": "Fortepiano"
+      },
+      "sk": {
+        "value": "Klavír"
+      },
+      "sl": {
+        "value": "Klavir"
+      },
+      "sq": {
+        "value": "Piano"
+      },
+      "sv": {
+        "value": "Piano",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kinanda"
+      },
+      "th": {
+        "value": "เปียโน",
+        "romanization": "piano"
+      },
+      "tr": {
+        "value": "Piyano"
+      },
+      "uk": {
+        "value": "Фортепіано",
+        "romanization": "Fortepiano"
+      },
+      "ur": {
+        "value": "پیانو",
+        "romanization": "piyāno"
+      },
+      "uz": {
+        "value": "Pianino"
+      },
+      "vi": {
+        "value": "Đàn piano"
+      },
+      "zh": {
+        "value": "钢琴",
+        "romanization": "gāngqín"
+      }
+    },
+    "drums": {
+      "with_image": true,
+      "ar": {
+        "value": "طبول",
+        "romanization": "tubul"
+      },
+      "az": {
+        "value": "Təbil"
+      },
+      "be": {
+        "value": "Барабаны"
+      },
+      "bg": {
+        "value": "Барабани",
+        "romanization": "Barabani"
+      },
+      "bn": {
+        "value": "ড্রাম",
+        "romanization": "ḍram"
+      },
+      "ca": {
+        "value": "Bateria",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Bicí"
+      },
+      "da": {
+        "value": "Trommer"
+      },
+      "de": {
+        "value": "Schlagzeug",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τύμπανα",
+        "article": "τα",
+        "romanization": "Tymbana"
+      },
+      "en": {
+        "value": "Drums"
+      },
+      "es": {
+        "value": "Batería",
+        "article": "la"
+      },
+      "fa": {
+        "value": "درامز",
+        "romanization": "deramz"
+      },
+      "fi": {
+        "value": "Rummut"
+      },
+      "fil": {
+        "value": "Tambol"
+      },
+      "fr": {
+        "value": "Batterie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Drumaí"
+      },
+      "ha": {
+        "value": "Ganguna"
+      },
+      "he": {
+        "value": "תופים",
+        "romanization": "tupim"
+      },
+      "hi": {
+        "value": "ड्रम",
+        "romanization": "ḍram"
+      },
+      "hu": {
+        "value": "Dobok"
+      },
+      "hr": {
+        "value": "Bubnjevi"
+      },
+      "id": {
+        "value": "Drum"
+      },
+      "is": {
+        "value": "Trommur"
+      },
+      "it": {
+        "value": "Batteria",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ドラム",
+        "hiragana": "どらむ",
+        "katakana": "ドラム",
+        "romanization": "doramu"
+      },
+      "ko": {
+        "value": "드럼",
+        "romanization": "deureom"
+      },
+      "lt": {
+        "value": "Būgnai"
+      },
+      "lv": {
+        "value": "Bungas"
+      },
+      "mn": {
+        "value": "Бөмбөр",
+        "romanization": "Bömbör"
+      },
+      "ms": {
+        "value": "Dram"
+      },
+      "nb": {
+        "value": "Trommer"
+      },
+      "nl": {
+        "value": "Drums",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Perkusja"
+      },
+      "pt-BR": {
+        "value": "Bateria",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bateria",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Tobe"
+      },
+      "ru": {
+        "value": "Барабаны",
+        "romanization": "Barabany"
+      },
+      "sk": {
+        "value": "Bicie"
+      },
+      "sl": {
+        "value": "Bobni"
+      },
+      "sq": {
+        "value": "Bateri"
+      },
+      "sv": {
+        "value": "Trummor"
+      },
+      "sw": {
+        "value": "Ngoma"
+      },
+      "th": {
+        "value": "กลอง",
+        "romanization": "klong"
+      },
+      "tr": {
+        "value": "Bateri"
+      },
+      "uk": {
+        "value": "Барабани",
+        "romanization": "Barabany"
+      },
+      "ur": {
+        "value": "ڈرم",
+        "romanization": "ḍram"
+      },
+      "uz": {
+        "value": "Barabanlar"
+      },
+      "vi": {
+        "value": "Trống"
+      },
+      "zh": {
+        "value": "鼓",
+        "romanization": "gǔ"
+      }
+    },
+    "violin": {
+      "with_image": true,
+      "ar": {
+        "value": "كمان",
+        "romanization": "kaman"
+      },
+      "az": {
+        "value": "Skripka"
+      },
+      "be": {
+        "value": "Скрыпка"
+      },
+      "bg": {
+        "value": "Цигулка",
+        "romanization": "Tsigulka"
+      },
+      "bn": {
+        "value": "ভায়োলিন",
+        "romanization": "bhayolin"
+      },
+      "ca": {
+        "value": "Violí",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Housle"
+      },
+      "da": {
+        "value": "Violin",
+        "article": "en"
+      },
+      "de": {
+        "value": "Geige",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βιολί",
+        "article": "το",
+        "romanization": "Violi"
+      },
+      "en": {
+        "value": "Violin"
+      },
+      "es": {
+        "value": "Violín",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ویولن",
+        "romanization": "viyolon"
+      },
+      "fi": {
+        "value": "Viulu"
+      },
+      "fil": {
+        "value": "Biyolin"
+      },
+      "fr": {
+        "value": "Violon",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Veidhlín"
+      },
+      "ha": {
+        "value": "Bayolin"
+      },
+      "he": {
+        "value": "כינור",
+        "romanization": "kinor"
+      },
+      "hi": {
+        "value": "वायलिन",
+        "romanization": "vāyalin"
+      },
+      "hu": {
+        "value": "Hegedű"
+      },
+      "hr": {
+        "value": "Violina"
+      },
+      "id": {
+        "value": "Biola"
+      },
+      "is": {
+        "value": "Fiðla"
+      },
+      "it": {
+        "value": "Violino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "バイオリン",
+        "hiragana": "ばいおりん",
+        "katakana": "バイオリン",
+        "romanization": "baiorin"
+      },
+      "ko": {
+        "value": "바이올린",
+        "romanization": "baiollin"
+      },
+      "lt": {
+        "value": "Smuikas"
+      },
+      "lv": {
+        "value": "Vijole"
+      },
+      "mn": {
+        "value": "Хийл",
+        "romanization": "Khiyl"
+      },
+      "ms": {
+        "value": "Biola"
+      },
+      "nb": {
+        "value": "Fiolin",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Viool",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Skrzypce"
+      },
+      "pt-BR": {
+        "value": "Violino",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Violino",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Vioară"
+      },
+      "ru": {
+        "value": "Скрипка",
+        "romanization": "Skripka"
+      },
+      "sk": {
+        "value": "Husle"
+      },
+      "sl": {
+        "value": "Violina"
+      },
+      "sq": {
+        "value": "Violinë"
+      },
+      "sv": {
+        "value": "Violin",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Fidla"
+      },
+      "th": {
+        "value": "ไวโอลิน",
+        "romanization": "waiolin"
+      },
+      "tr": {
+        "value": "Keman"
+      },
+      "uk": {
+        "value": "Скрипка",
+        "romanization": "Skrypka"
+      },
+      "ur": {
+        "value": "وائلن",
+        "romanization": "wāyalin"
+      },
+      "uz": {
+        "value": "Skripka"
+      },
+      "vi": {
+        "value": "Đàn vĩ cầm"
+      },
+      "zh": {
+        "value": "小提琴",
+        "romanization": "xiǎotíqín"
+      }
+    },
+    "flute": {
+      "with_image": true,
+      "ar": {
+        "value": "فلوت",
+        "romanization": "flut"
+      },
+      "az": {
+        "value": "Fleyta"
+      },
+      "be": {
+        "value": "Флейта"
+      },
+      "bg": {
+        "value": "Флейта",
+        "romanization": "Fleyta"
+      },
+      "bn": {
+        "value": "বাঁশি",
+        "romanization": "banshi"
+      },
+      "ca": {
+        "value": "Flauta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Flétna"
+      },
+      "da": {
+        "value": "Fløjte",
+        "article": "en"
+      },
+      "de": {
+        "value": "Flöte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φλάουτο",
+        "article": "το",
+        "romanization": "Flaouto"
+      },
+      "en": {
+        "value": "Flute"
+      },
+      "es": {
+        "value": "Flauta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فلوت",
+        "romanization": "felut"
+      },
+      "fi": {
+        "value": "Huilu"
+      },
+      "fil": {
+        "value": "Plawta"
+      },
+      "fr": {
+        "value": "Flûte",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Fliúit"
+      },
+      "ha": {
+        "value": "Sarewa"
+      },
+      "he": {
+        "value": "חליל",
+        "romanization": "khalil"
+      },
+      "hi": {
+        "value": "बाँसुरी",
+        "romanization": "bānsurī"
+      },
+      "hu": {
+        "value": "Fuvola"
+      },
+      "hr": {
+        "value": "Flauta"
+      },
+      "id": {
+        "value": "Seruling"
+      },
+      "is": {
+        "value": "Flauta"
+      },
+      "it": {
+        "value": "Flauto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "フルート",
+        "hiragana": "ふるーと",
+        "katakana": "フルート",
+        "romanization": "furūto"
+      },
+      "ko": {
+        "value": "플루트",
+        "romanization": "peulluteu"
+      },
+      "lt": {
+        "value": "Fleita"
+      },
+      "lv": {
+        "value": "Flauta"
+      },
+      "mn": {
+        "value": "Лимбэ",
+        "romanization": "Limbe"
+      },
+      "ms": {
+        "value": "Seruling"
+      },
+      "nb": {
+        "value": "Fløyte",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Fluit",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Flet"
+      },
+      "pt-BR": {
+        "value": "Flauta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Flauta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Flaut"
+      },
+      "ru": {
+        "value": "Флейта",
+        "romanization": "Fleyta"
+      },
+      "sk": {
+        "value": "Flauta"
+      },
+      "sl": {
+        "value": "Flavta"
+      },
+      "sq": {
+        "value": "Flautë"
+      },
+      "sv": {
+        "value": "Flöjt",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Filimbi"
+      },
+      "th": {
+        "value": "ฟลูต",
+        "romanization": "flut"
+      },
+      "tr": {
+        "value": "Flüt"
+      },
+      "uk": {
+        "value": "Флейта",
+        "romanization": "Fleyta"
+      },
+      "ur": {
+        "value": "بانسری",
+        "romanization": "bānsurī"
+      },
+      "uz": {
+        "value": "Fleyta"
+      },
+      "vi": {
+        "value": "Sáo"
+      },
+      "zh": {
+        "value": "长笛",
+        "romanization": "chángdí"
+      }
+    },
+    "trumpet": {
+      "with_image": true,
+      "ar": {
+        "value": "بوق",
+        "romanization": "buq"
+      },
+      "az": {
+        "value": "Truba"
+      },
+      "be": {
+        "value": "Труба"
+      },
+      "bg": {
+        "value": "Тромпет",
+        "romanization": "Trompet"
+      },
+      "bn": {
+        "value": "ট্রাম্পেট",
+        "romanization": "ṭrampeṭ"
+      },
+      "ca": {
+        "value": "Trompeta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Trubka"
+      },
+      "da": {
+        "value": "Trompet",
+        "article": "en"
+      },
+      "de": {
+        "value": "Trompete",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τρομπέτα",
+        "article": "η",
+        "romanization": "Trombeta"
+      },
+      "en": {
+        "value": "Trumpet"
+      },
+      "es": {
+        "value": "Trompeta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ترومپت",
+        "romanization": "terompet"
+      },
+      "fi": {
+        "value": "Trumpetti"
+      },
+      "fil": {
+        "value": "Trumpeta"
+      },
+      "fr": {
+        "value": "Trompette",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Trumpa"
+      },
+      "ha": {
+        "value": "Ƙaho"
+      },
+      "he": {
+        "value": "חצוצרה",
+        "romanization": "khatsotsra"
+      },
+      "hi": {
+        "value": "तुरही",
+        "romanization": "turhī"
+      },
+      "hu": {
+        "value": "Trombita"
+      },
+      "hr": {
+        "value": "Truba"
+      },
+      "id": {
+        "value": "Trompet"
+      },
+      "is": {
+        "value": "Trompet"
+      },
+      "it": {
+        "value": "Tromba",
+        "article": "la"
+      },
+      "ja": {
+        "value": "トランペット",
+        "hiragana": "とらんぺっと",
+        "katakana": "トランペット",
+        "romanization": "toranpetto"
+      },
+      "ko": {
+        "value": "트럼펫",
+        "romanization": "teureompet"
+      },
+      "lt": {
+        "value": "Trimitas"
+      },
+      "lv": {
+        "value": "Trompete"
+      },
+      "mn": {
+        "value": "Бүрээ",
+        "romanization": "Büree"
+      },
+      "ms": {
+        "value": "Trompet"
+      },
+      "nb": {
+        "value": "Trompet",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Trompet",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Trąbka"
+      },
+      "pt-BR": {
+        "value": "Trompete",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Trompete",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Trompetă"
+      },
+      "ru": {
+        "value": "Труба",
+        "romanization": "Truba"
+      },
+      "sk": {
+        "value": "Trúbka"
+      },
+      "sl": {
+        "value": "Trobenta"
+      },
+      "sq": {
+        "value": "Bori"
+      },
+      "sv": {
+        "value": "Trumpet",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tarumbeta"
+      },
+      "th": {
+        "value": "ทรัมเป็ต",
+        "romanization": "thrampet"
+      },
+      "tr": {
+        "value": "Trompet"
+      },
+      "uk": {
+        "value": "Труба",
+        "romanization": "Truba"
+      },
+      "ur": {
+        "value": "ٹرمپیٹ",
+        "romanization": "ṭrampeṭ"
+      },
+      "uz": {
+        "value": "Truba"
+      },
+      "vi": {
+        "value": "Kèn trumpet"
+      },
+      "zh": {
+        "value": "小号",
+        "romanization": "xiǎohào"
+      }
+    },
+    "microphone": {
+      "with_image": true,
+      "ar": {
+        "value": "ميكروفون",
+        "romanization": "maykrufun"
+      },
+      "az": {
+        "value": "Mikrofon"
+      },
+      "be": {
+        "value": "Мікрафон"
+      },
+      "bg": {
+        "value": "Микрофон",
+        "romanization": "Mikrofon"
+      },
+      "bn": {
+        "value": "মাইক্রোফোন",
+        "romanization": "maikrophon"
+      },
+      "ca": {
+        "value": "Micròfon",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Mikrofon"
+      },
+      "da": {
+        "value": "Mikrofon",
+        "article": "en"
+      },
+      "de": {
+        "value": "Mikrofon",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μικρόφωνο",
+        "article": "το",
+        "romanization": "Mikrofono"
+      },
+      "en": {
+        "value": "Microphone"
+      },
+      "es": {
+        "value": "Micrófono",
+        "article": "el"
+      },
+      "fa": {
+        "value": "میکروفون",
+        "romanization": "mikrofon"
+      },
+      "fi": {
+        "value": "Mikrofoni"
+      },
+      "fil": {
+        "value": "Mikropono"
+      },
+      "fr": {
+        "value": "Microphone",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Micreafón"
+      },
+      "ha": {
+        "value": "Makirufo"
+      },
+      "he": {
+        "value": "מיקרופון",
+        "romanization": "mikrofon"
+      },
+      "hi": {
+        "value": "माइक्रोफ़ोन",
+        "romanization": "māikrofon"
+      },
+      "hu": {
+        "value": "Mikrofon"
+      },
+      "hr": {
+        "value": "Mikrofon"
+      },
+      "id": {
+        "value": "Mikrofon"
+      },
+      "is": {
+        "value": "Hljóðnemi"
+      },
+      "it": {
+        "value": "Microfono",
+        "article": "il"
+      },
+      "ja": {
+        "value": "マイク",
+        "hiragana": "まいく",
+        "katakana": "マイク",
+        "romanization": "maiku"
+      },
+      "ko": {
+        "value": "마이크",
+        "romanization": "maikeu"
+      },
+      "lt": {
+        "value": "Mikrofonas"
+      },
+      "lv": {
+        "value": "Mikrofons"
+      },
+      "mn": {
+        "value": "Микрофон",
+        "romanization": "Mikrofon"
+      },
+      "ms": {
+        "value": "Mikrofon"
+      },
+      "nb": {
+        "value": "Mikrofon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Microfoon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Mikrofon"
+      },
+      "pt-BR": {
+        "value": "Microfone",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Microfone",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Microfon"
+      },
+      "ru": {
+        "value": "Микрофон",
+        "romanization": "Mikrofon"
+      },
+      "sk": {
+        "value": "Mikrofón"
+      },
+      "sl": {
+        "value": "Mikrofon"
+      },
+      "sq": {
+        "value": "Mikrofon"
+      },
+      "sv": {
+        "value": "Mikrofon",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mikrofoni"
+      },
+      "th": {
+        "value": "ไมโครโฟน",
+        "romanization": "maikhrofon"
+      },
+      "tr": {
+        "value": "Mikrofon"
+      },
+      "uk": {
+        "value": "Мікрофон",
+        "romanization": "Mikrofon"
+      },
+      "ur": {
+        "value": "مائیکروفون",
+        "romanization": "māikrofon"
+      },
+      "uz": {
+        "value": "Mikrofon"
+      },
+      "vi": {
+        "value": "Micro"
+      },
+      "zh": {
+        "value": "麦克风",
+        "romanization": "màikèfēng"
+      }
+    },
+    "saxophone": {
+      "with_image": true,
+      "ar": {
+        "value": "ساكسفون",
+        "romanization": "saksifun"
+      },
+      "az": {
+        "value": "Saksofon"
+      },
+      "be": {
+        "value": "Саксафон"
+      },
+      "bg": {
+        "value": "Саксофон",
+        "romanization": "Saksofon"
+      },
+      "bn": {
+        "value": "স্যাক্সোফোন",
+        "romanization": "saksophon"
+      },
+      "ca": {
+        "value": "Saxòfon",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Saxofon"
+      },
+      "da": {
+        "value": "Saxofon",
+        "article": "en"
+      },
+      "de": {
+        "value": "Saxofon",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σαξόφωνο",
+        "article": "το",
+        "romanization": "Saxofono"
+      },
+      "en": {
+        "value": "Saxophone"
+      },
+      "es": {
+        "value": "Saxofón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ساکسوفون",
+        "romanization": "saksofon"
+      },
+      "fi": {
+        "value": "Saksofoni"
+      },
+      "fil": {
+        "value": "Saksopon"
+      },
+      "fr": {
+        "value": "Saxophone",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Sacsafón"
+      },
+      "ha": {
+        "value": "Saksofon"
+      },
+      "he": {
+        "value": "סקסופון",
+        "romanization": "saksofon"
+      },
+      "hi": {
+        "value": "सैक्सोफ़ोन",
+        "romanization": "saiksofon"
+      },
+      "hu": {
+        "value": "Szaxofon"
+      },
+      "hr": {
+        "value": "Saksofon"
+      },
+      "id": {
+        "value": "Saksofon"
+      },
+      "is": {
+        "value": "Saxófónn"
+      },
+      "it": {
+        "value": "Sassofono",
+        "article": "il"
+      },
+      "ja": {
+        "value": "サクソフォン",
+        "hiragana": "さくそふぉん",
+        "katakana": "サクソフォン",
+        "romanization": "sakusofon"
+      },
+      "ko": {
+        "value": "색소폰",
+        "romanization": "saeksopon"
+      },
+      "lt": {
+        "value": "Saksofonas"
+      },
+      "lv": {
+        "value": "Saksofons"
+      },
+      "mn": {
+        "value": "Саксофон",
+        "romanization": "Saksofon"
+      },
+      "ms": {
+        "value": "Saksofon"
+      },
+      "nb": {
+        "value": "Saksofon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Saxofoon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Saksofon"
+      },
+      "pt-BR": {
+        "value": "Saxofone",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Saxofone",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Saxofon"
+      },
+      "ru": {
+        "value": "Саксофон",
+        "romanization": "Saksofon"
+      },
+      "sk": {
+        "value": "Saxofón"
+      },
+      "sl": {
+        "value": "Saksofon"
+      },
+      "sq": {
+        "value": "Saksofon"
+      },
+      "sv": {
+        "value": "Saxofon",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Saksofoni"
+      },
+      "th": {
+        "value": "แซกโซโฟน",
+        "romanization": "saeksofon"
+      },
+      "tr": {
+        "value": "Saksofon"
+      },
+      "uk": {
+        "value": "Саксофон",
+        "romanization": "Saksofon"
+      },
+      "ur": {
+        "value": "سیکسوفون",
+        "romanization": "saiksofon"
+      },
+      "uz": {
+        "value": "Saksofon"
+      },
+      "vi": {
+        "value": "Kèn saxophone"
+      },
+      "zh": {
+        "value": "萨克斯",
+        "romanization": "sàkèsī"
+      }
+    },
+    "cello": {
+      "ar": {
+        "value": "تشيللو",
+        "romanization": "tshillu"
+      },
+      "az": {
+        "value": "Violonçel"
+      },
+      "be": {
+        "value": "Віяланчэль"
+      },
+      "bg": {
+        "value": "Виолончело",
+        "romanization": "Violonchelo"
+      },
+      "bn": {
+        "value": "চেলো",
+        "romanization": "chelo"
+      },
+      "ca": {
+        "value": "Violoncel",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Violoncello"
+      },
+      "da": {
+        "value": "Cello",
+        "article": "en"
+      },
+      "de": {
+        "value": "Cello",
+        "article": "das"
+      },
+      "el": {
+        "value": "Βιολοντσέλο",
+        "article": "το",
+        "romanization": "Violondselo"
+      },
+      "en": {
+        "value": "Cello"
+      },
+      "es": {
+        "value": "Violonchelo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ویولن‌سل",
+        "romanization": "viyolon-sel"
+      },
+      "fi": {
+        "value": "Sello"
+      },
+      "fil": {
+        "value": "Tselo"
+      },
+      "fr": {
+        "value": "Violoncelle",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Dordveidhil"
+      },
+      "ha": {
+        "value": "Selo"
+      },
+      "he": {
+        "value": "צ׳לו",
+        "romanization": "chelo"
+      },
+      "hi": {
+        "value": "चेलो",
+        "romanization": "chelo"
+      },
+      "hu": {
+        "value": "Cselló"
+      },
+      "hr": {
+        "value": "Violončelo"
+      },
+      "id": {
+        "value": "Selo"
+      },
+      "is": {
+        "value": "Selló"
+      },
+      "it": {
+        "value": "Violoncello",
+        "article": "il"
+      },
+      "ja": {
+        "value": "チェロ",
+        "hiragana": "ちぇろ",
+        "katakana": "チェロ",
+        "romanization": "chero"
+      },
+      "ko": {
+        "value": "첼로",
+        "romanization": "chello"
+      },
+      "lt": {
+        "value": "Violončelė"
+      },
+      "lv": {
+        "value": "Čells"
+      },
+      "mn": {
+        "value": "Виолончель",
+        "romanization": "Violoncheli"
+      },
+      "ms": {
+        "value": "Selo"
+      },
+      "nb": {
+        "value": "Cello",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Cello",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wiolonczela"
+      },
+      "pt-BR": {
+        "value": "Violoncelo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Violoncelo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Violoncel"
+      },
+      "ru": {
+        "value": "Виолончель",
+        "romanization": "Violonchel"
+      },
+      "sk": {
+        "value": "Violončelo"
+      },
+      "sl": {
+        "value": "Violončelo"
+      },
+      "sq": {
+        "value": "Violonçel"
+      },
+      "sv": {
+        "value": "Cello",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Selo"
+      },
+      "th": {
+        "value": "เชลโล",
+        "romanization": "chello"
+      },
+      "tr": {
+        "value": "Çello"
+      },
+      "uk": {
+        "value": "Віолончель",
+        "romanization": "Violonchel"
+      },
+      "ur": {
+        "value": "سیلو",
+        "romanization": "selo"
+      },
+      "uz": {
+        "value": "Violonchel"
+      },
+      "vi": {
+        "value": "Đàn cello"
+      },
+      "zh": {
+        "value": "大提琴",
+        "romanization": "dàtíqín"
+      }
+    },
+    "harp": {
+      "with_image": true,
+      "ar": {
+        "value": "قيثارة",
+        "romanization": "qithara"
+      },
+      "az": {
+        "value": "Arfa"
+      },
+      "be": {
+        "value": "Арфа"
+      },
+      "bg": {
+        "value": "Арфа",
+        "romanization": "Arfa"
+      },
+      "bn": {
+        "value": "হার্প",
+        "romanization": "harp"
+      },
+      "ca": {
+        "value": "Arpa",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Harfa"
+      },
+      "da": {
+        "value": "Harpe",
+        "article": "en"
+      },
+      "de": {
+        "value": "Harfe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Άρπα",
+        "article": "η",
+        "romanization": "Arpa"
+      },
+      "en": {
+        "value": "Harp"
+      },
+      "es": {
+        "value": "Arpa",
+        "article": "el"
+      },
+      "fa": {
+        "value": "چنگ",
+        "romanization": "chang"
+      },
+      "fi": {
+        "value": "Harppu"
+      },
+      "fil": {
+        "value": "Alpa"
+      },
+      "fr": {
+        "value": "Harpe",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cláirseach"
+      },
+      "ha": {
+        "value": "Garaya"
+      },
+      "he": {
+        "value": "נבל",
+        "romanization": "nevel"
+      },
+      "hi": {
+        "value": "हार्प",
+        "romanization": "hārp"
+      },
+      "hu": {
+        "value": "Hárfa"
+      },
+      "hr": {
+        "value": "Harfa"
+      },
+      "id": {
+        "value": "Harpa"
+      },
+      "is": {
+        "value": "Harpa"
+      },
+      "it": {
+        "value": "Arpa",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ハープ",
+        "hiragana": "はーぷ",
+        "katakana": "ハープ",
+        "romanization": "hāpu"
+      },
+      "ko": {
+        "value": "하프",
+        "romanization": "hapeu"
+      },
+      "lt": {
+        "value": "Arfa"
+      },
+      "lv": {
+        "value": "Arfa"
+      },
+      "mn": {
+        "value": "Босоо ятга",
+        "romanization": "Bosoo yatga"
+      },
+      "ms": {
+        "value": "Harpa"
+      },
+      "nb": {
+        "value": "Harpe",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Harp",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Harfa"
+      },
+      "pt-BR": {
+        "value": "Harpa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Harpa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Harpă"
+      },
+      "ru": {
+        "value": "Арфа",
+        "romanization": "Arfa"
+      },
+      "sk": {
+        "value": "Harfa"
+      },
+      "sl": {
+        "value": "Harfa"
+      },
+      "sq": {
+        "value": "Harpë"
+      },
+      "sv": {
+        "value": "Harpa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kinubi"
+      },
+      "th": {
+        "value": "ฮาร์ป",
+        "romanization": "hap"
+      },
+      "tr": {
+        "value": "Arp"
+      },
+      "uk": {
+        "value": "Арфа",
+        "romanization": "Arfa"
+      },
+      "ur": {
+        "value": "ہارپ",
+        "romanization": "hārp"
+      },
+      "uz": {
+        "value": "Arfa"
+      },
+      "vi": {
+        "value": "Đàn hạc"
+      },
+      "zh": {
+        "value": "竖琴",
+        "romanization": "shùqín"
+      }
+    },
+    "accordion": {
+      "with_image": true,
+      "ar": {
+        "value": "أكورديون",
+        "romanization": "akurdiyun"
+      },
+      "az": {
+        "value": "Akkordeon"
+      },
+      "be": {
+        "value": "Акардэон"
+      },
+      "bg": {
+        "value": "Акордеон",
+        "romanization": "Akordeon"
+      },
+      "bn": {
+        "value": "অ্যাকর্ডিয়ন",
+        "romanization": "akorḍiyon"
+      },
+      "ca": {
+        "value": "Acordió",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Akordeon"
+      },
+      "da": {
+        "value": "Harmonika",
+        "article": "en"
+      },
+      "de": {
+        "value": "Akkordeon",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ακορντεόν",
+        "article": "το",
+        "romanization": "Akordeon"
+      },
+      "en": {
+        "value": "Accordion"
+      },
+      "es": {
+        "value": "Acordeón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آکاردئون",
+        "romanization": "akardeon"
+      },
+      "fi": {
+        "value": "Harmonikka"
+      },
+      "fil": {
+        "value": "Akordyon"
+      },
+      "fr": {
+        "value": "Accordéon",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Cairdín"
+      },
+      "ha": {
+        "value": "Akodiyan"
+      },
+      "he": {
+        "value": "אקורדיון",
+        "romanization": "akordyon"
+      },
+      "hi": {
+        "value": "अकॉर्डियन",
+        "romanization": "akorḍiyan"
+      },
+      "hu": {
+        "value": "Harmonika"
+      },
+      "hr": {
+        "value": "Harmonika"
+      },
+      "id": {
+        "value": "Akordeon"
+      },
+      "is": {
+        "value": "Harmónikka"
+      },
+      "it": {
+        "value": "Fisarmonica",
+        "article": "la"
+      },
+      "ja": {
+        "value": "アコーディオン",
+        "hiragana": "あこーでぃおん",
+        "katakana": "アコーディオン",
+        "romanization": "akōdion"
+      },
+      "ko": {
+        "value": "아코디언",
+        "romanization": "akodieon"
+      },
+      "lt": {
+        "value": "Akordeonas"
+      },
+      "lv": {
+        "value": "Akordeons"
+      },
+      "mn": {
+        "value": "Баян хуур",
+        "romanization": "Bayan khuur"
+      },
+      "ms": {
+        "value": "Akordion"
+      },
+      "nb": {
+        "value": "Trekkspill",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Accordeon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Akordeon"
+      },
+      "pt-BR": {
+        "value": "Acordeão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Acordeão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Acordeon"
+      },
+      "ru": {
+        "value": "Аккордеон",
+        "romanization": "Akkordeon"
+      },
+      "sk": {
+        "value": "Akordeón"
+      },
+      "sl": {
+        "value": "Harmonika"
+      },
+      "sq": {
+        "value": "Fizarmonikë"
+      },
+      "sv": {
+        "value": "Dragspel",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Akodioni"
+      },
+      "th": {
+        "value": "หีบเพลง",
+        "romanization": "hip phleng"
+      },
+      "tr": {
+        "value": "Akordeon"
+      },
+      "uk": {
+        "value": "Акордеон",
+        "romanization": "Akordeon"
+      },
+      "ur": {
+        "value": "اکارڈین",
+        "romanization": "akārḍiyan"
+      },
+      "uz": {
+        "value": "Akkordeon"
+      },
+      "vi": {
+        "value": "Đàn phong cầm"
+      },
+      "zh": {
+        "value": "手风琴",
+        "romanization": "shǒufēngqín"
+      }
+    },
+    "orchestra": {
+      "ar": {
+        "value": "أوركسترا",
+        "romanization": "urkistra"
+      },
+      "az": {
+        "value": "Orkestr"
+      },
+      "be": {
+        "value": "Аркестр"
+      },
+      "bg": {
+        "value": "Оркестър",
+        "romanization": "Orkestar"
+      },
+      "bn": {
+        "value": "অর্কেস্ট্রা",
+        "romanization": "orkesṭra"
+      },
+      "ca": {
+        "value": "Orquestra",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Orchestr"
+      },
+      "da": {
+        "value": "Orkester",
+        "article": "et"
+      },
+      "de": {
+        "value": "Orchester",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ορχήστρα",
+        "article": "η",
+        "romanization": "Orchistra"
+      },
+      "en": {
+        "value": "Orchestra"
+      },
+      "es": {
+        "value": "Orquesta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ارکستر",
+        "romanization": "orkestr"
+      },
+      "fi": {
+        "value": "Orkesteri"
+      },
+      "fil": {
+        "value": "Orkestra"
+      },
+      "fr": {
+        "value": "Orchestre",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ceolfhoireann"
+      },
+      "ha": {
+        "value": "Ƙungiyar makaɗa"
+      },
+      "he": {
+        "value": "תזמורת",
+        "romanization": "tizmoret"
+      },
+      "hi": {
+        "value": "वाद्यवृंद",
+        "romanization": "vādyavrind"
+      },
+      "hu": {
+        "value": "Zenekar"
+      },
+      "hr": {
+        "value": "Orkestar"
+      },
+      "id": {
+        "value": "Orkestra"
+      },
+      "is": {
+        "value": "Hljómsveit"
+      },
+      "it": {
+        "value": "Orchestra",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "オーケストラ",
+        "hiragana": "おーけすとら",
+        "katakana": "オーケストラ",
+        "romanization": "ōkesutora"
+      },
+      "ko": {
+        "value": "오케스트라",
+        "romanization": "okeseuteura"
+      },
+      "lt": {
+        "value": "Orkestras"
+      },
+      "lv": {
+        "value": "Orķestris"
+      },
+      "mn": {
+        "value": "Найрал хөгжим",
+        "romanization": "Nayral khögjim"
+      },
+      "ms": {
+        "value": "Orkestra"
+      },
+      "nb": {
+        "value": "Orkester",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Orkest",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Orkiestra"
+      },
+      "pt-BR": {
+        "value": "Orquestra",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Orquestra",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Orchestră"
+      },
+      "ru": {
+        "value": "Оркестр",
+        "romanization": "Orkestr"
+      },
+      "sk": {
+        "value": "Orchester"
+      },
+      "sl": {
+        "value": "Orkester"
+      },
+      "sq": {
+        "value": "Orkestër"
+      },
+      "sv": {
+        "value": "Orkester",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Okestra"
+      },
+      "th": {
+        "value": "วงออร์เคสตรา",
+        "romanization": "wong okhettra"
+      },
+      "tr": {
+        "value": "Orkestra"
+      },
+      "uk": {
+        "value": "Оркестр",
+        "romanization": "Orkestr"
+      },
+      "ur": {
+        "value": "آرکیسٹرا",
+        "romanization": "ārkesṭrā"
+      },
+      "uz": {
+        "value": "Orkestr"
+      },
+      "vi": {
+        "value": "Dàn nhạc"
+      },
+      "zh": {
+        "value": "管弦乐队",
+        "romanization": "guǎnxián yuèduì"
+      }
+    },
+    "conductor": {
+      "with_image": true,
+      "ar": {
+        "value": "قائد الأوركسترا",
+        "romanization": "qa'id al-urkistra"
+      },
+      "az": {
+        "value": "Dirijor"
+      },
+      "be": {
+        "value": "Дырыжор"
+      },
+      "bg": {
+        "value": "Диригент",
+        "romanization": "Dirigent"
+      },
+      "bn": {
+        "value": "অর্কেস্ট্রা পরিচালক",
+        "romanization": "orkesṭra porichalok"
+      },
+      "ca": {
+        "value": "Director d’orquestra",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Dirigent"
+      },
+      "da": {
+        "value": "Dirigent",
+        "article": "en"
+      },
+      "de": {
+        "value": "Dirigent",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μαέστρος",
+        "article": "ο",
+        "romanization": "Maestros"
+      },
+      "en": {
+        "value": "Conductor"
+      },
+      "es": {
+        "value": "Director de orquesta",
+        "article": "el"
+      },
+      "fa": {
+        "value": "رهبر ارکستر",
+        "romanization": "rahbar-e orkestr"
+      },
+      "fi": {
+        "value": "Kapellimestari"
+      },
+      "fil": {
+        "value": "Conductor"
+      },
+      "fr": {
+        "value": "Chef d’orchestre",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Stiúrthóir"
+      },
+      "ha": {
+        "value": "Shugaban makaɗa"
+      },
+      "he": {
+        "value": "מנצח",
+        "romanization": "menatse'akh"
+      },
+      "hi": {
+        "value": "वाद्यवृंद संचालक",
+        "romanization": "vādyavrind sanchālak"
+      },
+      "hu": {
+        "value": "Karmester"
+      },
+      "hr": {
+        "value": "Dirigent"
+      },
+      "id": {
+        "value": "Dirigen"
+      },
+      "is": {
+        "value": "Hljómsveitarstjóri"
+      },
+      "it": {
+        "value": "Direttore d’orchestra",
+        "article": "il"
+      },
+      "ja": {
+        "value": "指揮者",
+        "hiragana": "しきしゃ",
+        "katakana": "シキシャ",
+        "kanji": "指揮者",
+        "romanization": "shikisha"
+      },
+      "ko": {
+        "value": "지휘자",
+        "romanization": "jihwija"
+      },
+      "lt": {
+        "value": "Dirigentas"
+      },
+      "lv": {
+        "value": "Diriģents"
+      },
+      "mn": {
+        "value": "Удирдаач",
+        "romanization": "Udirdaach"
+      },
+      "ms": {
+        "value": "Konduktor"
+      },
+      "nb": {
+        "value": "Dirigent",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Dirigent",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Dyrygent"
+      },
+      "pt-BR": {
+        "value": "Maestro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Maestro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Dirijor"
+      },
+      "ru": {
+        "value": "Дирижёр",
+        "romanization": "Dirizhër"
+      },
+      "sk": {
+        "value": "Dirigent"
+      },
+      "sl": {
+        "value": "Dirigent"
+      },
+      "sq": {
+        "value": "Dirigjent"
+      },
+      "sv": {
+        "value": "Dirigent",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kondakta"
+      },
+      "th": {
+        "value": "วาทยกร",
+        "romanization": "watthayakon"
+      },
+      "tr": {
+        "value": "Orkestra şefi"
+      },
+      "uk": {
+        "value": "Диригент",
+        "romanization": "Dyryhent"
+      },
+      "ur": {
+        "value": "موسیقی کا کنڈکٹر",
+        "romanization": "mausīqī kā kanḍakṭar"
+      },
+      "uz": {
+        "value": "Dirijyor"
+      },
+      "vi": {
+        "value": "Nhạc trưởng"
+      },
+      "zh": {
+        "value": "指挥家",
+        "romanization": "zhǐhuījiā"
+      }
+    }
+  }
+}

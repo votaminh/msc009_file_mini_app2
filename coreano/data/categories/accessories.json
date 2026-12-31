@@ -1,0 +1,1817 @@
+{
+  "default": {
+    "shoes": {
+      "with_image": true,
+      "ar": {
+        "value": "حذاء",
+        "romanization": "hidha'"
+      },
+      "az": {
+        "value": "Ayaqqabılar"
+      },
+      "be": {
+        "value": "Абутак"
+      },
+      "bg": {
+        "value": "Обувки",
+        "romanization": "Obuvki"
+      },
+      "bn": {
+        "value": "জুতা",
+        "romanization": "juta"
+      },
+      "ca": {
+        "value": "Sabates",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Boty"
+      },
+      "da": {
+        "value": "Sko"
+      },
+      "de": {
+        "value": "Schuhe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Παπούτσια",
+        "article": "τα",
+        "romanization": "Papoutsia"
+      },
+      "en": {
+        "value": "Shoes"
+      },
+      "es": {
+        "value": "Zapatos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "کفش‌ها",
+        "romanization": "kafsh-ha"
+      },
+      "fi": {
+        "value": "Kengät"
+      },
+      "fil": {
+        "value": "Sapatos"
+      },
+      "fr": {
+        "value": "Chaussures",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Bróga"
+      },
+      "ha": {
+        "value": "Takalmi"
+      },
+      "he": {
+        "value": "נעליים",
+        "romanization": "na'alayim"
+      },
+      "hi": {
+        "value": "जूते",
+        "romanization": "jūte"
+      },
+      "hu": {
+        "value": "Cipő"
+      },
+      "hr": {
+        "value": "Cipele"
+      },
+      "id": {
+        "value": "Sepatu"
+      },
+      "is": {
+        "value": "Skór"
+      },
+      "it": {
+        "value": "Scarpe",
+        "article": "le"
+      },
+      "ja": {
+        "value": "靴",
+        "hiragana": "くつ",
+        "katakana": "クツ",
+        "kanji": "靴",
+        "romanization": "kutsu"
+      },
+      "ko": {
+        "value": "신발",
+        "romanization": "sinbal"
+      },
+      "lt": {
+        "value": "Batai"
+      },
+      "lv": {
+        "value": "Kurpes"
+      },
+      "mn": {
+        "value": "Гутал",
+        "romanization": "Gutal"
+      },
+      "ms": {
+        "value": "Kasut"
+      },
+      "nb": {
+        "value": "Sko"
+      },
+      "nl": {
+        "value": "Schoenen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Buty"
+      },
+      "pt-BR": {
+        "value": "Sapatos",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Sapatos",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Pantofi"
+      },
+      "ru": {
+        "value": "Обувь",
+        "romanization": "Obuv"
+      },
+      "sk": {
+        "value": "Topánky"
+      },
+      "sl": {
+        "value": "Čevlji"
+      },
+      "sq": {
+        "value": "Këpucë"
+      },
+      "sv": {
+        "value": "Skor"
+      },
+      "sw": {
+        "value": "Viatu"
+      },
+      "th": {
+        "value": "รองเท้า",
+        "romanization": "rong thao"
+      },
+      "tr": {
+        "value": "Ayakkabı"
+      },
+      "uk": {
+        "value": "Взуття",
+        "romanization": "Vzuttya"
+      },
+      "ur": {
+        "value": "جوتے",
+        "romanization": "jūte"
+      },
+      "uz": {
+        "value": "Poyabzal"
+      },
+      "vi": {
+        "value": "Giày"
+      },
+      "zh": {
+        "value": "鞋",
+        "romanization": "xié"
+      }
+    },
+    "socks": {
+      "with_image": true,
+      "ar": {
+        "value": "جوارب",
+        "romanization": "jawarib"
+      },
+      "az": {
+        "value": "Corablar"
+      },
+      "be": {
+        "value": "Шкарпеткі"
+      },
+      "bg": {
+        "value": "Чорапи",
+        "romanization": "Chorapi"
+      },
+      "bn": {
+        "value": "মোজা",
+        "romanization": "moja"
+      },
+      "ca": {
+        "value": "Mitjons",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Ponožky"
+      },
+      "da": {
+        "value": "Sokker"
+      },
+      "de": {
+        "value": "Socken",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κάλτσες",
+        "article": "οι",
+        "romanization": "Kaltses"
+      },
+      "en": {
+        "value": "Socks"
+      },
+      "es": {
+        "value": "Calcetines",
+        "article": "los"
+      },
+      "fa": {
+        "value": "جوراب‌ها",
+        "romanization": "jurab-ha"
+      },
+      "fi": {
+        "value": "Sukat"
+      },
+      "fil": {
+        "value": "Medyas"
+      },
+      "fr": {
+        "value": "Chaussettes",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Stocaí"
+      },
+      "ha": {
+        "value": "Safa"
+      },
+      "he": {
+        "value": "גרביים",
+        "romanization": "garbayim"
+      },
+      "hi": {
+        "value": "मोज़े",
+        "romanization": "moze"
+      },
+      "hu": {
+        "value": "Zokni"
+      },
+      "hr": {
+        "value": "Čarape"
+      },
+      "id": {
+        "value": "Kaus kaki"
+      },
+      "is": {
+        "value": "Sokkar"
+      },
+      "it": {
+        "value": "Calzini",
+        "article": "i"
+      },
+      "ja": {
+        "value": "靴下",
+        "hiragana": "くつした",
+        "katakana": "クツシタ",
+        "kanji": "靴下",
+        "romanization": "kutsushita"
+      },
+      "ko": {
+        "value": "양말",
+        "romanization": "yangmal"
+      },
+      "lt": {
+        "value": "Kojinės"
+      },
+      "lv": {
+        "value": "Zeķes"
+      },
+      "mn": {
+        "value": "Оймс",
+        "romanization": "Oyms"
+      },
+      "ms": {
+        "value": "Stokin"
+      },
+      "nb": {
+        "value": "Sokker"
+      },
+      "nl": {
+        "value": "Sokken",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Skarpety"
+      },
+      "pt-BR": {
+        "value": "Meias",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Meias",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Șosete"
+      },
+      "ru": {
+        "value": "Носки",
+        "romanization": "Noski"
+      },
+      "sk": {
+        "value": "Ponožky"
+      },
+      "sl": {
+        "value": "Nogavice"
+      },
+      "sq": {
+        "value": "Çorape"
+      },
+      "sv": {
+        "value": "Strumpor"
+      },
+      "sw": {
+        "value": "Soksi"
+      },
+      "th": {
+        "value": "ถุงเท้า",
+        "romanization": "thung thao"
+      },
+      "tr": {
+        "value": "Çorap"
+      },
+      "uk": {
+        "value": "Шкарпетки",
+        "romanization": "Shkarpetky"
+      },
+      "ur": {
+        "value": "موزے",
+        "romanization": "moze"
+      },
+      "uz": {
+        "value": "Paypoq"
+      },
+      "vi": {
+        "value": "Tất"
+      },
+      "zh": {
+        "value": "袜子",
+        "romanization": "wàzi"
+      }
+    },
+    "hat": {
+      "with_image": true,
+      "ar": {
+        "value": "قبعة",
+        "romanization": "qubba'a"
+      },
+      "az": {
+        "value": "Papaq"
+      },
+      "be": {
+        "value": "Капялюш"
+      },
+      "bg": {
+        "value": "Шапка",
+        "romanization": "Shapka"
+      },
+      "bn": {
+        "value": "টুপি",
+        "romanization": "ṭupi"
+      },
+      "ca": {
+        "value": "Barret",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Klobouk"
+      },
+      "da": {
+        "value": "Hat",
+        "article": "en"
+      },
+      "de": {
+        "value": "Hut",
+        "article": "der"
+      },
+      "el": {
+        "value": "Καπέλο",
+        "article": "το",
+        "romanization": "Kapelo"
+      },
+      "en": {
+        "value": "Hat"
+      },
+      "es": {
+        "value": "Sombrero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کلاه",
+        "romanization": "kolah"
+      },
+      "fi": {
+        "value": "Hattu"
+      },
+      "fil": {
+        "value": "Sumbrero"
+      },
+      "fr": {
+        "value": "Chapeau",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Hata"
+      },
+      "ha": {
+        "value": "Hula"
+      },
+      "he": {
+        "value": "כובע",
+        "romanization": "kova"
+      },
+      "hi": {
+        "value": "टोपी",
+        "romanization": "ṭopī"
+      },
+      "hu": {
+        "value": "Kalap"
+      },
+      "hr": {
+        "value": "Šešir"
+      },
+      "id": {
+        "value": "Topi"
+      },
+      "is": {
+        "value": "Hattur"
+      },
+      "it": {
+        "value": "Cappello",
+        "article": "il"
+      },
+      "ja": {
+        "value": "帽子",
+        "hiragana": "ぼうし",
+        "katakana": "ボウシ",
+        "kanji": "帽子",
+        "romanization": "bōshi"
+      },
+      "ko": {
+        "value": "모자",
+        "romanization": "moja"
+      },
+      "lt": {
+        "value": "Skrybėlė"
+      },
+      "lv": {
+        "value": "Cepure"
+      },
+      "mn": {
+        "value": "Малгай",
+        "romanization": "Malgay"
+      },
+      "ms": {
+        "value": "Topi"
+      },
+      "nb": {
+        "value": "Hatt",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Hoed",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kapelusz"
+      },
+      "pt-BR": {
+        "value": "Chapéu",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Chapéu",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pălărie"
+      },
+      "ru": {
+        "value": "Шляпа",
+        "romanization": "Shlyapa"
+      },
+      "sk": {
+        "value": "Klobúk"
+      },
+      "sl": {
+        "value": "Klobuk"
+      },
+      "sq": {
+        "value": "Kapelë"
+      },
+      "sv": {
+        "value": "Hatt",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kofia"
+      },
+      "th": {
+        "value": "หมวก",
+        "romanization": "muak"
+      },
+      "tr": {
+        "value": "Şapka"
+      },
+      "uk": {
+        "value": "Капелюх",
+        "romanization": "Kapelyukh"
+      },
+      "ur": {
+        "value": "ٹوپی",
+        "romanization": "ṭopī"
+      },
+      "uz": {
+        "value": "Shlyapa"
+      },
+      "vi": {
+        "value": "Mũ"
+      },
+      "zh": {
+        "value": "帽子",
+        "romanization": "màozi"
+      }
+    },
+    "glasses": {
+      "with_image": true,
+      "ar": {
+        "value": "نظارات",
+        "romanization": "nazzarat"
+      },
+      "az": {
+        "value": "Eynək"
+      },
+      "be": {
+        "value": "Акуляры"
+      },
+      "bg": {
+        "value": "Очила",
+        "romanization": "Ochila"
+      },
+      "bn": {
+        "value": "চশমা",
+        "romanization": "choshma"
+      },
+      "ca": {
+        "value": "Ulleres",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Brýle"
+      },
+      "da": {
+        "value": "Briller"
+      },
+      "de": {
+        "value": "Brille",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γυαλιά",
+        "article": "τα",
+        "romanization": "Gyalia"
+      },
+      "en": {
+        "value": "Glasses"
+      },
+      "es": {
+        "value": "Gafas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "عینک",
+        "romanization": "eynak"
+      },
+      "fi": {
+        "value": "Lasit"
+      },
+      "fil": {
+        "value": "Salamin sa mata"
+      },
+      "fr": {
+        "value": "Lunettes",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Spéaclaí"
+      },
+      "ha": {
+        "value": "Tabarau"
+      },
+      "he": {
+        "value": "משקפיים",
+        "romanization": "mishkafayim"
+      },
+      "hi": {
+        "value": "चश्मा",
+        "romanization": "chashmā"
+      },
+      "hu": {
+        "value": "Szemüveg"
+      },
+      "hr": {
+        "value": "Naočale"
+      },
+      "id": {
+        "value": "Kacamata"
+      },
+      "is": {
+        "value": "Gleraugu"
+      },
+      "it": {
+        "value": "Occhiali",
+        "article": "gli"
+      },
+      "ja": {
+        "value": "メガネ",
+        "hiragana": "めがね",
+        "katakana": "メガネ",
+        "kanji": "眼鏡",
+        "romanization": "megane"
+      },
+      "ko": {
+        "value": "안경",
+        "romanization": "angyeong"
+      },
+      "lt": {
+        "value": "Akiniai"
+      },
+      "lv": {
+        "value": "Brilles"
+      },
+      "mn": {
+        "value": "Нүдний шил",
+        "romanization": "Nüdniy shil"
+      },
+      "ms": {
+        "value": "Cermin mata"
+      },
+      "nb": {
+        "value": "Briller"
+      },
+      "nl": {
+        "value": "Bril",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Okulary"
+      },
+      "pt-BR": {
+        "value": "Óculos",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Óculos",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Ochelari"
+      },
+      "ru": {
+        "value": "Очки",
+        "romanization": "Ochki"
+      },
+      "sk": {
+        "value": "Okuliare"
+      },
+      "sl": {
+        "value": "Očala"
+      },
+      "sq": {
+        "value": "Syze"
+      },
+      "sv": {
+        "value": "Glasögon"
+      },
+      "sw": {
+        "value": "Miwani"
+      },
+      "th": {
+        "value": "แว่นตา",
+        "romanization": "waen ta"
+      },
+      "tr": {
+        "value": "Gözlük"
+      },
+      "uk": {
+        "value": "Окуляри",
+        "romanization": "Okulyary"
+      },
+      "ur": {
+        "value": "عینک",
+        "romanization": "ainak"
+      },
+      "uz": {
+        "value": "Ko‘zoynak"
+      },
+      "vi": {
+        "value": "Kính"
+      },
+      "zh": {
+        "value": "眼镜",
+        "romanization": "yǎnjìng"
+      }
+    },
+    "watch": {
+      "with_image": true,
+      "ar": {
+        "value": "ساعة يد",
+        "romanization": "sa'at yad"
+      },
+      "az": {
+        "value": "Saat"
+      },
+      "be": {
+        "value": "Наручны гадзіннік"
+      },
+      "bg": {
+        "value": "Часовник",
+        "romanization": "Chasovnik"
+      },
+      "bn": {
+        "value": "ঘড়ি",
+        "romanization": "ghoṛi"
+      },
+      "ca": {
+        "value": "Rellotge",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Hodinky"
+      },
+      "da": {
+        "value": "Armbåndsur",
+        "article": "et"
+      },
+      "de": {
+        "value": "Armbanduhr",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ρολόι",
+        "article": "το",
+        "romanization": "Roloi"
+      },
+      "en": {
+        "value": "Watch"
+      },
+      "es": {
+        "value": "Reloj",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ساعت",
+        "romanization": "sa'at"
+      },
+      "fi": {
+        "value": "Rannekello"
+      },
+      "fil": {
+        "value": "Relo"
+      },
+      "fr": {
+        "value": "Montre",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Uaireadóir"
+      },
+      "ha": {
+        "value": "Agogo"
+      },
+      "he": {
+        "value": "שעון",
+        "romanization": "sha'on"
+      },
+      "hi": {
+        "value": "घड़ी",
+        "romanization": "ghaṛī"
+      },
+      "hu": {
+        "value": "Karóra"
+      },
+      "hr": {
+        "value": "Sat"
+      },
+      "id": {
+        "value": "Jam tangan"
+      },
+      "is": {
+        "value": "Úr"
+      },
+      "it": {
+        "value": "Orologio",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "腕時計",
+        "hiragana": "うでどけい",
+        "katakana": "ウデドケイ",
+        "kanji": "腕時計",
+        "romanization": "udedokei"
+      },
+      "ko": {
+        "value": "손목시계",
+        "romanization": "sonmoksigye"
+      },
+      "lt": {
+        "value": "Rankinis laikrodis"
+      },
+      "lv": {
+        "value": "Rokas pulkstenis"
+      },
+      "mn": {
+        "value": "Бугуйн цаг",
+        "romanization": "Buguyn tsag"
+      },
+      "ms": {
+        "value": "Jam tangan"
+      },
+      "nb": {
+        "value": "Armbåndsur",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Polshorloge",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Zegarek"
+      },
+      "pt-BR": {
+        "value": "Relógio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Relógio",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ceas"
+      },
+      "ru": {
+        "value": "Наручные часы",
+        "romanization": "Naruchnyye chasy"
+      },
+      "sk": {
+        "value": "Hodinky"
+      },
+      "sl": {
+        "value": "Ura"
+      },
+      "sq": {
+        "value": "Orë"
+      },
+      "sv": {
+        "value": "Klocka",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Saa"
+      },
+      "th": {
+        "value": "นาฬิกา",
+        "romanization": "nalika"
+      },
+      "tr": {
+        "value": "Kol saati"
+      },
+      "uk": {
+        "value": "Наручний годинник",
+        "romanization": "Naruchnyy hodynnyk"
+      },
+      "ur": {
+        "value": "گھڑی",
+        "romanization": "ghaṛī"
+      },
+      "uz": {
+        "value": "Soat"
+      },
+      "vi": {
+        "value": "Đồng hồ"
+      },
+      "zh": {
+        "value": "手表",
+        "romanization": "shǒubiǎo"
+      }
+    },
+    "umbrella": {
+      "with_image": true,
+      "ar": {
+        "value": "مظلة",
+        "romanization": "mizalla"
+      },
+      "az": {
+        "value": "Çətir"
+      },
+      "be": {
+        "value": "Парасон"
+      },
+      "bg": {
+        "value": "Чадър",
+        "romanization": "Chadar"
+      },
+      "bn": {
+        "value": "ছাতা",
+        "romanization": "chhata"
+      },
+      "ca": {
+        "value": "Paraigua",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Deštník"
+      },
+      "da": {
+        "value": "Paraply",
+        "article": "en"
+      },
+      "de": {
+        "value": "Regenschirm",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ομπρέλα",
+        "article": "η",
+        "romanization": "Ombrela"
+      },
+      "en": {
+        "value": "Umbrella"
+      },
+      "es": {
+        "value": "Paraguas",
+        "article": "el"
+      },
+      "fa": {
+        "value": "چتر",
+        "romanization": "chatr"
+      },
+      "fi": {
+        "value": "Sateenvarjo"
+      },
+      "fil": {
+        "value": "Payong"
+      },
+      "fr": {
+        "value": "Parapluie",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Scáth fearthainne"
+      },
+      "ha": {
+        "value": "Laima"
+      },
+      "he": {
+        "value": "מטריה",
+        "romanization": "mitriya"
+      },
+      "hi": {
+        "value": "छाता",
+        "romanization": "chhātā"
+      },
+      "hu": {
+        "value": "Esernyő"
+      },
+      "hr": {
+        "value": "Kišobran"
+      },
+      "id": {
+        "value": "Payung"
+      },
+      "is": {
+        "value": "Regnhlíf"
+      },
+      "it": {
+        "value": "Ombrello",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "傘",
+        "hiragana": "かさ",
+        "katakana": "カサ",
+        "kanji": "傘",
+        "romanization": "kasa"
+      },
+      "ko": {
+        "value": "우산",
+        "romanization": "usan"
+      },
+      "lt": {
+        "value": "Skėtis"
+      },
+      "lv": {
+        "value": "Lietussargs"
+      },
+      "mn": {
+        "value": "Шүхэр",
+        "romanization": "Shükher"
+      },
+      "ms": {
+        "value": "Payung"
+      },
+      "nb": {
+        "value": "Paraply",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Paraplu",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Parasol"
+      },
+      "pt-BR": {
+        "value": "Guarda-chuva",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Guarda-chuva",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Umbrelă"
+      },
+      "ru": {
+        "value": "Зонт",
+        "romanization": "Zont"
+      },
+      "sk": {
+        "value": "Dáždnik"
+      },
+      "sl": {
+        "value": "Dežnik"
+      },
+      "sq": {
+        "value": "Çadër"
+      },
+      "sv": {
+        "value": "Paraply",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mwavuli"
+      },
+      "th": {
+        "value": "ร่ม",
+        "romanization": "rom"
+      },
+      "tr": {
+        "value": "Şemsiye"
+      },
+      "uk": {
+        "value": "Парасолька",
+        "romanization": "Parasolka"
+      },
+      "ur": {
+        "value": "چھتری",
+        "romanization": "chhatrī"
+      },
+      "uz": {
+        "value": "Soyabon"
+      },
+      "vi": {
+        "value": "Ô"
+      },
+      "zh": {
+        "value": "雨伞",
+        "romanization": "yǔsǎn"
+      }
+    },
+    "boots": {
+      "with_image": true,
+      "ar": {
+        "value": "جزمة",
+        "romanization": "jazma"
+      },
+      "az": {
+        "value": "Çəkmələr"
+      },
+      "be": {
+        "value": "Боты"
+      },
+      "bg": {
+        "value": "Ботуши",
+        "romanization": "Botushi"
+      },
+      "bn": {
+        "value": "বুট",
+        "romanization": "buṭ"
+      },
+      "ca": {
+        "value": "Botes",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Vysoké boty"
+      },
+      "da": {
+        "value": "Støvler"
+      },
+      "de": {
+        "value": "Stiefel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μπότες",
+        "article": "οι",
+        "romanization": "Botes"
+      },
+      "en": {
+        "value": "Boots"
+      },
+      "es": {
+        "value": "Botas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "چکمه‌ها",
+        "romanization": "chakmeh-ha"
+      },
+      "fi": {
+        "value": "Saappaat"
+      },
+      "fil": {
+        "value": "Bota"
+      },
+      "fr": {
+        "value": "Bottes",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Buataisí"
+      },
+      "ha": {
+        "value": "But"
+      },
+      "he": {
+        "value": "מגפיים",
+        "romanization": "magafayim"
+      },
+      "hi": {
+        "value": "बूट",
+        "romanization": "būṭ"
+      },
+      "hu": {
+        "value": "Csizma"
+      },
+      "hr": {
+        "value": "Čizme"
+      },
+      "id": {
+        "value": "Sepatu bot"
+      },
+      "is": {
+        "value": "Stígvél"
+      },
+      "it": {
+        "value": "Stivali",
+        "article": "gli"
+      },
+      "ja": {
+        "value": "ブーツ",
+        "hiragana": "ぶーつ",
+        "katakana": "ブーツ",
+        "romanization": "būtsu"
+      },
+      "ko": {
+        "value": "부츠",
+        "romanization": "bucheu"
+      },
+      "lt": {
+        "value": "Auliniai batai"
+      },
+      "lv": {
+        "value": "Zābaki"
+      },
+      "mn": {
+        "value": "Түрийтэй гутал",
+        "romanization": "Türiytey gutal"
+      },
+      "ms": {
+        "value": "But"
+      },
+      "nb": {
+        "value": "Støvler"
+      },
+      "nl": {
+        "value": "Laarzen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kozaki"
+      },
+      "pt-BR": {
+        "value": "Botas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Botas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Cizme"
+      },
+      "ru": {
+        "value": "Ботинки",
+        "romanization": "Botinki"
+      },
+      "sk": {
+        "value": "Čižmy"
+      },
+      "sl": {
+        "value": "Škornji"
+      },
+      "sq": {
+        "value": "Çizme"
+      },
+      "sv": {
+        "value": "Stövlar"
+      },
+      "sw": {
+        "value": "Buti"
+      },
+      "th": {
+        "value": "รองเท้าบูท",
+        "romanization": "rong thao but"
+      },
+      "tr": {
+        "value": "Bot"
+      },
+      "uk": {
+        "value": "Чоботи",
+        "romanization": "Choboty"
+      },
+      "ur": {
+        "value": "بوٹ",
+        "romanization": "būṭ"
+      },
+      "uz": {
+        "value": "Etik"
+      },
+      "vi": {
+        "value": "Ủng"
+      },
+      "zh": {
+        "value": "靴子",
+        "romanization": "xuēzi"
+      }
+    },
+    "gloves": {
+      "with_image": true,
+      "ar": {
+        "value": "قفازات",
+        "romanization": "quffazat"
+      },
+      "az": {
+        "value": "Əlcəklər"
+      },
+      "be": {
+        "value": "Пальчаткі"
+      },
+      "bg": {
+        "value": "Ръкавици",
+        "romanization": "Rakavitsi"
+      },
+      "bn": {
+        "value": "দস্তানা",
+        "romanization": "dostana"
+      },
+      "ca": {
+        "value": "Guants",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Rukavice"
+      },
+      "da": {
+        "value": "Handsker"
+      },
+      "de": {
+        "value": "Handschuhe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γάντια",
+        "article": "τα",
+        "romanization": "Gandia"
+      },
+      "en": {
+        "value": "Gloves"
+      },
+      "es": {
+        "value": "Guantes",
+        "article": "los"
+      },
+      "fa": {
+        "value": "دستکش‌ها",
+        "romanization": "dastkesh-ha"
+      },
+      "fi": {
+        "value": "Käsineet"
+      },
+      "fil": {
+        "value": "Guwantes"
+      },
+      "fr": {
+        "value": "Gants",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Lámhainní"
+      },
+      "ha": {
+        "value": "Safar hannu"
+      },
+      "he": {
+        "value": "כפפות",
+        "romanization": "kfafot"
+      },
+      "hi": {
+        "value": "दस्ताने",
+        "romanization": "dastāne"
+      },
+      "hu": {
+        "value": "Kesztyű"
+      },
+      "hr": {
+        "value": "Rukavice"
+      },
+      "id": {
+        "value": "Sarung tangan"
+      },
+      "is": {
+        "value": "Hanskar"
+      },
+      "it": {
+        "value": "Guanti",
+        "article": "i"
+      },
+      "ja": {
+        "value": "手袋",
+        "hiragana": "てぶくろ",
+        "katakana": "テブクロ",
+        "kanji": "手袋",
+        "romanization": "tebukuro"
+      },
+      "ko": {
+        "value": "장갑",
+        "romanization": "janggap"
+      },
+      "lt": {
+        "value": "Pirštinės"
+      },
+      "lv": {
+        "value": "Cimdi"
+      },
+      "mn": {
+        "value": "Бээлий",
+        "romanization": "Beeliy"
+      },
+      "ms": {
+        "value": "Sarung tangan"
+      },
+      "nb": {
+        "value": "Hansker"
+      },
+      "nl": {
+        "value": "Handschoenen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Rękawice"
+      },
+      "pt-BR": {
+        "value": "Luvas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Luvas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Mănuși"
+      },
+      "ru": {
+        "value": "Перчатки",
+        "romanization": "Perchatki"
+      },
+      "sk": {
+        "value": "Rukavice"
+      },
+      "sl": {
+        "value": "Rokavice"
+      },
+      "sq": {
+        "value": "Doreza"
+      },
+      "sv": {
+        "value": "Handskar"
+      },
+      "sw": {
+        "value": "Glavu"
+      },
+      "th": {
+        "value": "ถุงมือ",
+        "romanization": "thung mue"
+      },
+      "tr": {
+        "value": "Eldiven"
+      },
+      "uk": {
+        "value": "Рукавички",
+        "romanization": "Rukavychky"
+      },
+      "ur": {
+        "value": "دستانے",
+        "romanization": "dastāne"
+      },
+      "uz": {
+        "value": "Qo‘lqoplar"
+      },
+      "vi": {
+        "value": "Găng tay"
+      },
+      "zh": {
+        "value": "手套",
+        "romanization": "shǒutào"
+      }
+    },
+    "belt": {
+      "with_image": true,
+      "ar": {
+        "value": "حزام",
+        "romanization": "hizam"
+      },
+      "az": {
+        "value": "Kəmər"
+      },
+      "be": {
+        "value": "Пояс"
+      },
+      "bg": {
+        "value": "Колан",
+        "romanization": "Kolan"
+      },
+      "bn": {
+        "value": "বেল্ট",
+        "romanization": "belṭ"
+      },
+      "ca": {
+        "value": "Cinturó",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Pásek"
+      },
+      "da": {
+        "value": "Bælte",
+        "article": "et"
+      },
+      "de": {
+        "value": "Gürtel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ζώνη",
+        "article": "η",
+        "romanization": "Zoni"
+      },
+      "en": {
+        "value": "Belt"
+      },
+      "es": {
+        "value": "Cinturón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کمربند",
+        "romanization": "kamarband"
+      },
+      "fi": {
+        "value": "Vyö"
+      },
+      "fil": {
+        "value": "Sinturon"
+      },
+      "fr": {
+        "value": "Ceinture",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Crios"
+      },
+      "ha": {
+        "value": "Bel"
+      },
+      "he": {
+        "value": "חגורה",
+        "romanization": "khagora"
+      },
+      "hi": {
+        "value": "बेल्ट",
+        "romanization": "belṭ"
+      },
+      "hu": {
+        "value": "Öv"
+      },
+      "hr": {
+        "value": "Remen"
+      },
+      "id": {
+        "value": "Sabuk"
+      },
+      "is": {
+        "value": "Belti"
+      },
+      "it": {
+        "value": "Cintura",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ベルト",
+        "hiragana": "べると",
+        "katakana": "ベルト",
+        "romanization": "beruto"
+      },
+      "ko": {
+        "value": "벨트",
+        "romanization": "belteu"
+      },
+      "lt": {
+        "value": "Diržas"
+      },
+      "lv": {
+        "value": "Josta"
+      },
+      "mn": {
+        "value": "Бүс",
+        "romanization": "Büs"
+      },
+      "ms": {
+        "value": "Tali pinggang"
+      },
+      "nb": {
+        "value": "Belte",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Riem",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pasek"
+      },
+      "pt-BR": {
+        "value": "Cinto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cinto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Curea"
+      },
+      "ru": {
+        "value": "Ремень",
+        "romanization": "Remen"
+      },
+      "sk": {
+        "value": "Opasok"
+      },
+      "sl": {
+        "value": "Pas"
+      },
+      "sq": {
+        "value": "Rrip"
+      },
+      "sv": {
+        "value": "Bälte",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mkanda"
+      },
+      "th": {
+        "value": "เข็มขัด",
+        "romanization": "khem khat"
+      },
+      "tr": {
+        "value": "Kemer"
+      },
+      "uk": {
+        "value": "Ремінь",
+        "romanization": "Remin"
+      },
+      "ur": {
+        "value": "بیلٹ",
+        "romanization": "belṭ"
+      },
+      "uz": {
+        "value": "Belbog‘"
+      },
+      "vi": {
+        "value": "Thắt lưng"
+      },
+      "zh": {
+        "value": "腰带",
+        "romanization": "yāodài"
+      }
+    },
+    "ring": {
+      "with_image": true,
+      "ar": {
+        "value": "خاتم",
+        "romanization": "khatam"
+      },
+      "az": {
+        "value": "Üzük"
+      },
+      "be": {
+        "value": "Пярсцёнак"
+      },
+      "bg": {
+        "value": "Пръстен",
+        "romanization": "Prasten"
+      },
+      "bn": {
+        "value": "আংটি",
+        "romanization": "angṭi"
+      },
+      "ca": {
+        "value": "Anell",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Prsten"
+      },
+      "da": {
+        "value": "Ring",
+        "article": "en"
+      },
+      "de": {
+        "value": "Ring",
+        "article": "der"
+      },
+      "el": {
+        "value": "Δαχτυλίδι",
+        "article": "το",
+        "romanization": "Dachtylidi"
+      },
+      "en": {
+        "value": "Ring"
+      },
+      "es": {
+        "value": "Anillo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "انگشتر",
+        "romanization": "angoshtar"
+      },
+      "fi": {
+        "value": "Sormus"
+      },
+      "fil": {
+        "value": "Singsing"
+      },
+      "fr": {
+        "value": "Bague",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Fáinne"
+      },
+      "ha": {
+        "value": "Zobe"
+      },
+      "he": {
+        "value": "טבעת",
+        "romanization": "taba'at"
+      },
+      "hi": {
+        "value": "अंगूठी",
+        "romanization": "angūṭhī"
+      },
+      "hu": {
+        "value": "Gyűrű"
+      },
+      "hr": {
+        "value": "Prsten"
+      },
+      "id": {
+        "value": "Cincin"
+      },
+      "is": {
+        "value": "Hringur"
+      },
+      "it": {
+        "value": "Anello",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "指輪",
+        "hiragana": "ゆびわ",
+        "katakana": "ユビワ",
+        "kanji": "指輪",
+        "romanization": "yubiwa"
+      },
+      "ko": {
+        "value": "반지",
+        "romanization": "banji"
+      },
+      "lt": {
+        "value": "Žiedas"
+      },
+      "lv": {
+        "value": "Gredzens"
+      },
+      "mn": {
+        "value": "Бөгж",
+        "romanization": "Bögj"
+      },
+      "ms": {
+        "value": "Cincin"
+      },
+      "nb": {
+        "value": "Ring",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Ring",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pierścionek"
+      },
+      "pt-BR": {
+        "value": "Anel",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Anel",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Inel"
+      },
+      "ru": {
+        "value": "Кольцо",
+        "romanization": "Koltso"
+      },
+      "sk": {
+        "value": "Prsteň"
+      },
+      "sl": {
+        "value": "Prstan"
+      },
+      "sq": {
+        "value": "Unazë"
+      },
+      "sv": {
+        "value": "Ring",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Pete"
+      },
+      "th": {
+        "value": "แหวน",
+        "romanization": "waen"
+      },
+      "tr": {
+        "value": "Yüzük"
+      },
+      "uk": {
+        "value": "Каблучка",
+        "romanization": "Kabluchka"
+      },
+      "ur": {
+        "value": "انگوٹھی",
+        "romanization": "angūṭhī"
+      },
+      "uz": {
+        "value": "Uzuk"
+      },
+      "vi": {
+        "value": "Nhẫn"
+      },
+      "zh": {
+        "value": "戒指",
+        "romanization": "jièzhǐ"
+      }
+    }
+  }
+}

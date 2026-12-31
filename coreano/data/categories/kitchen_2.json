@@ -1,0 +1,2195 @@
+{
+  "default": {
+    "pan": {
+      "with_image": true,
+      "ar": {
+        "value": "قدر",
+        "romanization": "qidr"
+      },
+      "az": {
+        "value": "Qazan"
+      },
+      "be": {
+        "value": "Каструля"
+      },
+      "bg": {
+        "value": "Тенджера",
+        "romanization": "Tendzhera"
+      },
+      "bn": {
+        "value": "হাঁড়ি",
+        "romanization": "hanṛi"
+      },
+      "ca": {
+        "value": "Olla",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Hrnec"
+      },
+      "da": {
+        "value": "Gryde",
+        "article": "en"
+      },
+      "de": {
+        "value": "Topf",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κατσαρόλα",
+        "article": "η",
+        "romanization": "Katsarola"
+      },
+      "en": {
+        "value": "Pot"
+      },
+      "es": {
+        "value": "Cacerola",
+        "article": "la"
+      },
+      "fa": {
+        "value": "قابلمه",
+        "romanization": "ghablameh"
+      },
+      "fi": {
+        "value": "Kattila"
+      },
+      "fil": {
+        "value": "Kaldero"
+      },
+      "fr": {
+        "value": "Casserole",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Pota"
+      },
+      "ha": {
+        "value": "Tukunya"
+      },
+      "he": {
+        "value": "סיר",
+        "romanization": "sir"
+      },
+      "hi": {
+        "value": "पतीला",
+        "romanization": "patīlā"
+      },
+      "hu": {
+        "value": "Fazék"
+      },
+      "hr": {
+        "value": "Lonac"
+      },
+      "id": {
+        "value": "Panci"
+      },
+      "is": {
+        "value": "Pottur"
+      },
+      "it": {
+        "value": "Pentola",
+        "article": "la"
+      },
+      "ja": {
+        "value": "鍋",
+        "hiragana": "なべ",
+        "katakana": "ナベ",
+        "kanji": "鍋",
+        "romanization": "nabe"
+      },
+      "ko": {
+        "value": "냄비",
+        "romanization": "naembi"
+      },
+      "lt": {
+        "value": "Puodas"
+      },
+      "lv": {
+        "value": "Katls"
+      },
+      "mn": {
+        "value": "Тогоо",
+        "romanization": "Togoo"
+      },
+      "ms": {
+        "value": "Periuk"
+      },
+      "nb": {
+        "value": "Gryte",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Pan",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Garnek"
+      },
+      "pt-BR": {
+        "value": "Panela",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Panela",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Oală"
+      },
+      "ru": {
+        "value": "Кастрюля",
+        "romanization": "Kastryulya"
+      },
+      "sk": {
+        "value": "Hrniec"
+      },
+      "sl": {
+        "value": "Lonec"
+      },
+      "sq": {
+        "value": "Tenxhere"
+      },
+      "sv": {
+        "value": "Kastrull",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sufuria"
+      },
+      "th": {
+        "value": "หม้อ",
+        "romanization": "mo"
+      },
+      "tr": {
+        "value": "Tencere"
+      },
+      "uk": {
+        "value": "Каструля",
+        "romanization": "Kastrulya"
+      },
+      "ur": {
+        "value": "پتیلا",
+        "romanization": "patīlā"
+      },
+      "uz": {
+        "value": "Qozon"
+      },
+      "vi": {
+        "value": "Nồi"
+      },
+      "zh": {
+        "value": "锅",
+        "romanization": "guō"
+      }
+    },
+    "lid": {
+      "ar": {
+        "value": "غطاء",
+        "romanization": "ghita'"
+      },
+      "az": {
+        "value": "Qapaq"
+      },
+      "be": {
+        "value": "Вечка"
+      },
+      "bg": {
+        "value": "Капак",
+        "romanization": "Kapak"
+      },
+      "bn": {
+        "value": "ঢাকনা",
+        "romanization": "ḍhakna"
+      },
+      "ca": {
+        "value": "Tapa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Víko"
+      },
+      "da": {
+        "value": "Låg",
+        "article": "et"
+      },
+      "de": {
+        "value": "Deckel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Καπάκι",
+        "article": "το",
+        "romanization": "Kapaki"
+      },
+      "en": {
+        "value": "Lid"
+      },
+      "es": {
+        "value": "Tapa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "در قابلمه",
+        "romanization": "dar-e ghablameh"
+      },
+      "fi": {
+        "value": "Kansi"
+      },
+      "fil": {
+        "value": "Takip"
+      },
+      "fr": {
+        "value": "Couvercle",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Claibín"
+      },
+      "ha": {
+        "value": "Murfi"
+      },
+      "he": {
+        "value": "מכסה",
+        "romanization": "mikhse"
+      },
+      "hi": {
+        "value": "ढक्कन",
+        "romanization": "ḍhakkan"
+      },
+      "hu": {
+        "value": "Fedő"
+      },
+      "hr": {
+        "value": "Poklopac"
+      },
+      "id": {
+        "value": "Tutup"
+      },
+      "is": {
+        "value": "Lok"
+      },
+      "it": {
+        "value": "Coperchio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ふた",
+        "hiragana": "ふた",
+        "katakana": "フタ",
+        "kanji": "蓋",
+        "romanization": "futa"
+      },
+      "ko": {
+        "value": "뚜껑",
+        "romanization": "ttukkeong"
+      },
+      "lt": {
+        "value": "Dangtis"
+      },
+      "lv": {
+        "value": "Vāks"
+      },
+      "mn": {
+        "value": "Таг",
+        "romanization": "Tag"
+      },
+      "ms": {
+        "value": "Penutup"
+      },
+      "nb": {
+        "value": "Lokk",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Deksel",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Pokrywka"
+      },
+      "pt-BR": {
+        "value": "Tampa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Tampa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Capac"
+      },
+      "ru": {
+        "value": "Крышка",
+        "romanization": "Kryshka"
+      },
+      "sk": {
+        "value": "Veko"
+      },
+      "sl": {
+        "value": "Pokrov"
+      },
+      "sq": {
+        "value": "Kapak"
+      },
+      "sv": {
+        "value": "Lock",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kifuniko"
+      },
+      "th": {
+        "value": "ฝาปิด",
+        "romanization": "fa pit"
+      },
+      "tr": {
+        "value": "Kapak"
+      },
+      "uk": {
+        "value": "Кришка",
+        "romanization": "Kryshka"
+      },
+      "ur": {
+        "value": "ڈھکن",
+        "romanization": "ḍhakkan"
+      },
+      "uz": {
+        "value": "Qopqoq"
+      },
+      "vi": {
+        "value": "Nắp"
+      },
+      "zh": {
+        "value": "盖子",
+        "romanization": "gàizi"
+      }
+    },
+    "microwave": {
+      "with_image": true,
+      "ar": {
+        "value": "ميكروويف",
+        "romanization": "maykruwif"
+      },
+      "az": {
+        "value": "Mikrodalğalı soba"
+      },
+      "be": {
+        "value": "Мікрахвалевая печ"
+      },
+      "bg": {
+        "value": "Микровълнова",
+        "romanization": "Mikrovalnova"
+      },
+      "bn": {
+        "value": "মাইক্রোওয়েভ",
+        "romanization": "maikrooyebh"
+      },
+      "ca": {
+        "value": "Microones",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Mikrovlnná trouba"
+      },
+      "da": {
+        "value": "Mikrobølgeovn",
+        "article": "en"
+      },
+      "de": {
+        "value": "Mikrowelle",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φούρνος μικροκυμάτων",
+        "article": "ο",
+        "romanization": "Fournos mikrokymaton"
+      },
+      "en": {
+        "value": "Microwave"
+      },
+      "es": {
+        "value": "Microondas",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مایکروویو",
+        "romanization": "maykroveyv"
+      },
+      "fi": {
+        "value": "Mikroaaltouuni"
+      },
+      "fil": {
+        "value": "Microwave"
+      },
+      "fr": {
+        "value": "Micro-ondes",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Oigheann micreathonnach"
+      },
+      "ha": {
+        "value": "Injin mikrowef"
+      },
+      "he": {
+        "value": "מיקרוגל",
+        "romanization": "mikrogal"
+      },
+      "hi": {
+        "value": "माइक्रोवेव",
+        "romanization": "māikrovev"
+      },
+      "hu": {
+        "value": "Mikrohullámú sütő"
+      },
+      "hr": {
+        "value": "Mikrovalna pećnica"
+      },
+      "id": {
+        "value": "Microwave"
+      },
+      "is": {
+        "value": "Örbylgjuofn"
+      },
+      "it": {
+        "value": "Microonde",
+        "article": "il"
+      },
+      "ja": {
+        "value": "電子レンジ",
+        "hiragana": "でんしれんじ",
+        "katakana": "デンシレンジ",
+        "kanji": "電子レンジ",
+        "romanization": "denshirenji"
+      },
+      "ko": {
+        "value": "전자레인지",
+        "romanization": "jeonjareinji"
+      },
+      "lt": {
+        "value": "Mikrobangų krosnelė"
+      },
+      "lv": {
+        "value": "Mikroviļņu krāsns"
+      },
+      "mn": {
+        "value": "Бичил долгионы зуух",
+        "romanization": "Bichil dolgiony zuukh"
+      },
+      "ms": {
+        "value": "Ketuhar gelombang mikro"
+      },
+      "nb": {
+        "value": "Mikrobølgeovn",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Magnetron",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kuchenka mikrofalowa"
+      },
+      "pt-BR": {
+        "value": "Micro-ondas",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Micro-ondas",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cuptor cu microunde"
+      },
+      "ru": {
+        "value": "Микроволновая печь",
+        "romanization": "Mikrovolnovaya pech"
+      },
+      "sk": {
+        "value": "Mikrovlnná rúra"
+      },
+      "sl": {
+        "value": "Mikrovalovna pečica"
+      },
+      "sq": {
+        "value": "Mikrovalë"
+      },
+      "sv": {
+        "value": "Mikrovågsugn",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Maikrowevu"
+      },
+      "th": {
+        "value": "ไมโครเวฟ",
+        "romanization": "maikhrowep"
+      },
+      "tr": {
+        "value": "Mikrodalga"
+      },
+      "uk": {
+        "value": "Мікрохвильова піч",
+        "romanization": "Mikrokhvylova pich"
+      },
+      "ur": {
+        "value": "مائیکروویو",
+        "romanization": "māikrovev"
+      },
+      "uz": {
+        "value": "Mikroto‘lqinli pech"
+      },
+      "vi": {
+        "value": "Lò vi sóng"
+      },
+      "zh": {
+        "value": "微波炉",
+        "romanization": "wēibōlú"
+      }
+    },
+    "blender": {
+      "with_image": true,
+      "ar": {
+        "value": "خلاط",
+        "romanization": "khallat"
+      },
+      "az": {
+        "value": "Blender"
+      },
+      "be": {
+        "value": "Блендэр"
+      },
+      "bg": {
+        "value": "Блендер",
+        "romanization": "Blender"
+      },
+      "bn": {
+        "value": "ব্লেন্ডার",
+        "romanization": "blenḍar"
+      },
+      "ca": {
+        "value": "Batedora",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Mixér"
+      },
+      "da": {
+        "value": "Blender",
+        "article": "en"
+      },
+      "de": {
+        "value": "Standmixer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μπλέντερ",
+        "article": "το",
+        "romanization": "Blender"
+      },
+      "en": {
+        "value": "Blender"
+      },
+      "es": {
+        "value": "Batidora",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مخلوط‌کن",
+        "romanization": "makhlutkon"
+      },
+      "fi": {
+        "value": "Tehosekoitin"
+      },
+      "fil": {
+        "value": "Blender"
+      },
+      "fr": {
+        "value": "Mixeur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cumascóir"
+      },
+      "ha": {
+        "value": "Injin markade"
+      },
+      "he": {
+        "value": "בלנדר",
+        "romanization": "blender"
+      },
+      "hi": {
+        "value": "ब्लेंडर",
+        "romanization": "blenḍar"
+      },
+      "hu": {
+        "value": "Turmixgép"
+      },
+      "hr": {
+        "value": "Blender"
+      },
+      "id": {
+        "value": "Blender"
+      },
+      "is": {
+        "value": "Blandari"
+      },
+      "it": {
+        "value": "Frullatore",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ミキサー",
+        "hiragana": "みきさー",
+        "katakana": "ミキサー",
+        "romanization": "mikisā"
+      },
+      "ko": {
+        "value": "블렌더",
+        "romanization": "beullendeo"
+      },
+      "lt": {
+        "value": "Trintuvas"
+      },
+      "lv": {
+        "value": "Blenderis"
+      },
+      "mn": {
+        "value": "Холигч",
+        "romanization": "Kholigch"
+      },
+      "ms": {
+        "value": "Pengisar"
+      },
+      "nb": {
+        "value": "Hurtigmikser",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Blender",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Blender"
+      },
+      "pt-BR": {
+        "value": "Liquidificador",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Liquidificadora",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Blender"
+      },
+      "ru": {
+        "value": "Блендер",
+        "romanization": "Blender"
+      },
+      "sk": {
+        "value": "Mixér"
+      },
+      "sl": {
+        "value": "Mešalnik"
+      },
+      "sq": {
+        "value": "Blender"
+      },
+      "sv": {
+        "value": "Mixer",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Blenda"
+      },
+      "th": {
+        "value": "เครื่องปั่น",
+        "romanization": "khrueang pan"
+      },
+      "tr": {
+        "value": "Blender"
+      },
+      "uk": {
+        "value": "Блендер",
+        "romanization": "Blender"
+      },
+      "ur": {
+        "value": "بلینڈر",
+        "romanization": "blenḍar"
+      },
+      "uz": {
+        "value": "Blender"
+      },
+      "vi": {
+        "value": "Máy xay"
+      },
+      "zh": {
+        "value": "搅拌机",
+        "romanization": "jiǎobànjī"
+      }
+    },
+    "coffee_machine": {
+      "with_image": true,
+      "ar": {
+        "value": "ماكينة تحضير قهوة",
+        "romanization": "makinat tahdir qahwa"
+      },
+      "az": {
+        "value": "Qəhvə maşını"
+      },
+      "be": {
+        "value": "Кава-машына"
+      },
+      "bg": {
+        "value": "Кафемашина",
+        "romanization": "Kafemashina"
+      },
+      "bn": {
+        "value": "কফি মেশিন",
+        "romanization": "kophi meshin"
+      },
+      "ca": {
+        "value": "Màquina de cafè",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kávovar"
+      },
+      "da": {
+        "value": "Kaffemaskine",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kaffeemaschine",
+        "article": "die"
+      },
+      "el": {
+        "value": "Καφετιέρα",
+        "article": "η",
+        "romanization": "Kafetiera"
+      },
+      "en": {
+        "value": "Coffee machine"
+      },
+      "es": {
+        "value": "Cafetera",
+        "article": "la"
+      },
+      "fa": {
+        "value": "قهوه‌ساز",
+        "romanization": "ghahveh-saz"
+      },
+      "fi": {
+        "value": "Kahvinkeitin"
+      },
+      "fil": {
+        "value": "Coffee maker"
+      },
+      "fr": {
+        "value": "Cafetière",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Meaisín caife"
+      },
+      "ha": {
+        "value": "Injin kofi"
+      },
+      "he": {
+        "value": "מכונת קפה",
+        "romanization": "mekhonat kafe"
+      },
+      "hi": {
+        "value": "कॉफ़ी मशीन",
+        "romanization": "kofī mashīn"
+      },
+      "hu": {
+        "value": "Kávéfőző"
+      },
+      "hr": {
+        "value": "Aparat za kavu"
+      },
+      "id": {
+        "value": "Mesin kopi"
+      },
+      "is": {
+        "value": "Kaffivél"
+      },
+      "it": {
+        "value": "Macchina del caffè",
+        "article": "la"
+      },
+      "ja": {
+        "value": "コーヒーメーカー",
+        "hiragana": "こーひーめーかー",
+        "katakana": "コーヒーメーカー",
+        "romanization": "kōhīmēkā"
+      },
+      "ko": {
+        "value": "커피 머신",
+        "romanization": "keopi meosin"
+      },
+      "lt": {
+        "value": "Kavos aparatas"
+      },
+      "lv": {
+        "value": "Kafijas aparāts"
+      },
+      "mn": {
+        "value": "Кофены машин",
+        "romanization": "Kofeny mashin"
+      },
+      "ms": {
+        "value": "Mesin kopi"
+      },
+      "nb": {
+        "value": "Kaffetrakter",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Koffiezetapparaat",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Ekspres do kawy"
+      },
+      "pt-BR": {
+        "value": "Cafeteira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Máquina de café",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cafetieră"
+      },
+      "ru": {
+        "value": "Кофеварка",
+        "romanization": "Kofevarka"
+      },
+      "sk": {
+        "value": "Kávovar"
+      },
+      "sl": {
+        "value": "Kavni aparat"
+      },
+      "sq": {
+        "value": "Makinë kafeje"
+      },
+      "sv": {
+        "value": "Kaffebryggare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mashine ya kahawa"
+      },
+      "th": {
+        "value": "เครื่องชงกาแฟ",
+        "romanization": "khrueang chong kafae"
+      },
+      "tr": {
+        "value": "Kahve makinesi"
+      },
+      "uk": {
+        "value": "Кавоварка",
+        "romanization": "Kavovarka"
+      },
+      "ur": {
+        "value": "کافی مشین",
+        "romanization": "kāfī mashīn"
+      },
+      "uz": {
+        "value": "Qahva mashinasi"
+      },
+      "vi": {
+        "value": "Máy pha cà phê"
+      },
+      "zh": {
+        "value": "咖啡机",
+        "romanization": "kāfēijī"
+      }
+    },
+    "dishwasher": {
+      "with_image": true,
+      "ar": {
+        "value": "غسالة أطباق",
+        "romanization": "ghassalat atbaq"
+      },
+      "az": {
+        "value": "Qabyuyan maşın"
+      },
+      "be": {
+        "value": "Посудамыйная машына"
+      },
+      "bg": {
+        "value": "Съдомиялна машина",
+        "romanization": "Sadomiyalna mashina"
+      },
+      "bn": {
+        "value": "ডিশওয়াশার",
+        "romanization": "ḍishoyashar"
+      },
+      "ca": {
+        "value": "Rentavaixelles",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Myčka nádobí"
+      },
+      "da": {
+        "value": "Opvaskemaskine",
+        "article": "en"
+      },
+      "de": {
+        "value": "Geschirrspüler",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πλυντήριο πιάτων",
+        "article": "το",
+        "romanization": "Plyndirio piaton"
+      },
+      "en": {
+        "value": "Dishwasher"
+      },
+      "es": {
+        "value": "Lavavajillas",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ماشین ظرفشویی",
+        "romanization": "mashin-e zarfshuyi"
+      },
+      "fi": {
+        "value": "Astianpesukone"
+      },
+      "fil": {
+        "value": "Dishwasher"
+      },
+      "fr": {
+        "value": "Lave-vaisselle",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Miasniteoir"
+      },
+      "ha": {
+        "value": "Injin wanke kwanoni"
+      },
+      "he": {
+        "value": "מדיח כלים",
+        "romanization": "mediakh kelim"
+      },
+      "hi": {
+        "value": "डिशवॉशर",
+        "romanization": "ḍishvoshar"
+      },
+      "hu": {
+        "value": "Mosogatógép"
+      },
+      "hr": {
+        "value": "Perilica posuđa"
+      },
+      "id": {
+        "value": "Mesin pencuci piring"
+      },
+      "is": {
+        "value": "Uppþvottavél"
+      },
+      "it": {
+        "value": "Lavastoviglie",
+        "article": "la"
+      },
+      "ja": {
+        "value": "食洗機",
+        "hiragana": "しょくせんき",
+        "katakana": "ショクセンキ",
+        "kanji": "食洗機",
+        "romanization": "shokusenki"
+      },
+      "ko": {
+        "value": "식기 세척기",
+        "romanization": "sikgi secheokgi"
+      },
+      "lt": {
+        "value": "Indaplovė"
+      },
+      "lv": {
+        "value": "Trauku mazgājamā mašīna"
+      },
+      "mn": {
+        "value": "Аяга таваг угаагч",
+        "romanization": "Ayaga tavag ugaagch"
+      },
+      "ms": {
+        "value": "Mesin pencuci pinggan"
+      },
+      "nb": {
+        "value": "Oppvaskmaskin",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vaatwasser",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zmywarka"
+      },
+      "pt-BR": {
+        "value": "Lava-louças",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Máquina de lavar loiça",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Mașină de spălat vase"
+      },
+      "ru": {
+        "value": "Посудомоечная машина",
+        "romanization": "Posudomoyechnaya mashina"
+      },
+      "sk": {
+        "value": "Umývačka riadu"
+      },
+      "sl": {
+        "value": "Pomivalni stroj"
+      },
+      "sq": {
+        "value": "Lavastovilje"
+      },
+      "sv": {
+        "value": "Diskmaskin",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mashine ya kuosha vyombo"
+      },
+      "th": {
+        "value": "เครื่องล้างจาน",
+        "romanization": "khrueang lang chan"
+      },
+      "tr": {
+        "value": "Bulaşık makinesi"
+      },
+      "uk": {
+        "value": "Посудомийна машина",
+        "romanization": "Posudomyyna mashyna"
+      },
+      "ur": {
+        "value": "ڈش واشر",
+        "romanization": "ḍish vāshar"
+      },
+      "uz": {
+        "value": "Idish yuvish mashinasi"
+      },
+      "vi": {
+        "value": "Máy rửa bát"
+      },
+      "zh": {
+        "value": "洗碗机",
+        "romanization": "xǐwǎnjī"
+      }
+    },
+    "toaster": {
+      "with_image": true,
+      "ar": {
+        "value": "محمصة",
+        "romanization": "mihmasa"
+      },
+      "az": {
+        "value": "Toster"
+      },
+      "be": {
+        "value": "Тостар"
+      },
+      "bg": {
+        "value": "Тостер",
+        "romanization": "Toster"
+      },
+      "bn": {
+        "value": "টোস্টার",
+        "romanization": "ṭosṭar"
+      },
+      "ca": {
+        "value": "Torradora",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Toustovač"
+      },
+      "da": {
+        "value": "Brødrister",
+        "article": "en"
+      },
+      "de": {
+        "value": "Toaster",
+        "article": "der"
+      },
+      "el": {
+        "value": "Φρυγανιέρα",
+        "article": "η",
+        "romanization": "Fryganiera"
+      },
+      "en": {
+        "value": "Toaster"
+      },
+      "es": {
+        "value": "Tostadora",
+        "article": "la"
+      },
+      "fa": {
+        "value": "توستر",
+        "romanization": "toster"
+      },
+      "fi": {
+        "value": "Leivänpaahdin"
+      },
+      "fil": {
+        "value": "Tostador"
+      },
+      "fr": {
+        "value": "Grille-pain",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tóstaer"
+      },
+      "ha": {
+        "value": "Injin gasa burodi"
+      },
+      "he": {
+        "value": "טוסטר",
+        "romanization": "toster"
+      },
+      "hi": {
+        "value": "टोस्टर",
+        "romanization": "ṭosṭar"
+      },
+      "hu": {
+        "value": "Kenyérpirító"
+      },
+      "hr": {
+        "value": "Toster"
+      },
+      "id": {
+        "value": "Pemanggang roti"
+      },
+      "is": {
+        "value": "Brauðrist"
+      },
+      "it": {
+        "value": "Tostapane",
+        "article": "il"
+      },
+      "ja": {
+        "value": "トースター",
+        "hiragana": "とーすたー",
+        "katakana": "トースター",
+        "romanization": "tōsutā"
+      },
+      "ko": {
+        "value": "토스터",
+        "romanization": "toseuteo"
+      },
+      "lt": {
+        "value": "Skrudintuvas"
+      },
+      "lv": {
+        "value": "Tosteris"
+      },
+      "mn": {
+        "value": "Талх шарагч",
+        "romanization": "Talkh sharagch"
+      },
+      "ms": {
+        "value": "Pembakar roti"
+      },
+      "nb": {
+        "value": "Brødrister",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Broodrooster",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Toster"
+      },
+      "pt-BR": {
+        "value": "Torradeira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Torradeira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Prăjitor de pâine"
+      },
+      "ru": {
+        "value": "Тостер",
+        "romanization": "Toster"
+      },
+      "sk": {
+        "value": "Hriankovač"
+      },
+      "sl": {
+        "value": "Opekač kruha"
+      },
+      "sq": {
+        "value": "Tostier"
+      },
+      "sv": {
+        "value": "Brödrost",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tosta"
+      },
+      "th": {
+        "value": "เครื่องปิ้งขนมปัง",
+        "romanization": "khrueang ping khanom pang"
+      },
+      "tr": {
+        "value": "Ekmek kızartma makinesi"
+      },
+      "uk": {
+        "value": "Тостер",
+        "romanization": "Toster"
+      },
+      "ur": {
+        "value": "ٹوسٹر",
+        "romanization": "ṭosṭar"
+      },
+      "uz": {
+        "value": "Toster"
+      },
+      "vi": {
+        "value": "Máy nướng bánh"
+      },
+      "zh": {
+        "value": "烤面包机",
+        "romanization": "kǎomiànbāojī"
+      }
+    },
+    "pantry": {
+      "with_image": true,
+      "ar": {
+        "value": "مخزن",
+        "romanization": "makhzan"
+      },
+      "az": {
+        "value": "Kiler"
+      },
+      "be": {
+        "value": "Кладоўка"
+      },
+      "bg": {
+        "value": "Килер",
+        "romanization": "Kiler"
+      },
+      "bn": {
+        "value": "ভাঁড়ার ঘর",
+        "romanization": "bhanṛar ghor"
+      },
+      "ca": {
+        "value": "Rebost",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Spíž"
+      },
+      "da": {
+        "value": "Spisekammer",
+        "article": "et"
+      },
+      "de": {
+        "value": "Speisekammer",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κελάρι",
+        "article": "το",
+        "romanization": "Kelari"
+      },
+      "en": {
+        "value": "Pantry"
+      },
+      "es": {
+        "value": "Despensa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "انباری",
+        "romanization": "anbari"
+      },
+      "fi": {
+        "value": "Ruokakomero"
+      },
+      "fil": {
+        "value": "Paminggalan"
+      },
+      "fr": {
+        "value": "Garde-manger",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Pantrach"
+      },
+      "ha": {
+        "value": "Ɗakin ajiyar abinci"
+      },
+      "he": {
+        "value": "מזווה",
+        "romanization": "mezave"
+      },
+      "hi": {
+        "value": "पेंट्री",
+        "romanization": "penṭrī"
+      },
+      "hu": {
+        "value": "Kamra"
+      },
+      "hr": {
+        "value": "Ostava"
+      },
+      "id": {
+        "value": "Gudang makanan"
+      },
+      "is": {
+        "value": "Búr"
+      },
+      "it": {
+        "value": "Dispensa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "パントリー",
+        "hiragana": "ぱんとりー",
+        "katakana": "パントリー",
+        "romanization": "pantorī"
+      },
+      "ko": {
+        "value": "팬트리",
+        "romanization": "paenteuri"
+      },
+      "lt": {
+        "value": "Sandėliukas"
+      },
+      "lv": {
+        "value": "Pārtikas pieliekamais"
+      },
+      "mn": {
+        "value": "Хүнсний агуулах",
+        "romanization": "Khünsniy aguulakh"
+      },
+      "ms": {
+        "value": "Stor makanan"
+      },
+      "nb": {
+        "value": "Spiskammer",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Voorraadkast",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Spiżarnia"
+      },
+      "pt-BR": {
+        "value": "Despensa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Despensa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Cămară"
+      },
+      "ru": {
+        "value": "Кладовая",
+        "romanization": "Kladovaya"
+      },
+      "sk": {
+        "value": "Špajza"
+      },
+      "sl": {
+        "value": "Shramba"
+      },
+      "sq": {
+        "value": "Dhomë ushqimesh"
+      },
+      "sv": {
+        "value": "Skafferi",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kabati la vyakula"
+      },
+      "th": {
+        "value": "ห้องเก็บของ",
+        "romanization": "hong kep khong"
+      },
+      "tr": {
+        "value": "Kiler"
+      },
+      "uk": {
+        "value": "Комора",
+        "romanization": "Komora"
+      },
+      "ur": {
+        "value": "پینٹری",
+        "romanization": "penṭrī"
+      },
+      "uz": {
+        "value": "Ombor"
+      },
+      "vi": {
+        "value": "Tủ đựng thức ăn"
+      },
+      "zh": {
+        "value": "食品储藏室",
+        "romanization": "shípǐn chǔcángshì"
+      }
+    },
+    "sink": {
+      "with_image": true,
+      "ar": {
+        "value": "حوض",
+        "romanization": "hawd"
+      },
+      "az": {
+        "value": "Mətbəx lavabosu"
+      },
+      "be": {
+        "value": "Ракавіна"
+      },
+      "bg": {
+        "value": "Мивка",
+        "romanization": "Mivka"
+      },
+      "bn": {
+        "value": "সিঙ্ক",
+        "romanization": "singk"
+      },
+      "ca": {
+        "value": "Pica",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Dřez"
+      },
+      "da": {
+        "value": "Vask",
+        "article": "en"
+      },
+      "de": {
+        "value": "Spülbecken",
+        "article": "das"
+      },
+      "el": {
+        "value": "Νεροχύτης",
+        "article": "ο",
+        "romanization": "Nerochytis"
+      },
+      "en": {
+        "value": "Sink"
+      },
+      "es": {
+        "value": "Fregadero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سینک",
+        "romanization": "sink"
+      },
+      "fi": {
+        "value": "Tiskiallas"
+      },
+      "fil": {
+        "value": "Lababo"
+      },
+      "fr": {
+        "value": "Évier",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Doirteal"
+      },
+      "ha": {
+        "value": "Sinki"
+      },
+      "he": {
+        "value": "כיור",
+        "romanization": "kiyor"
+      },
+      "hi": {
+        "value": "सिंक",
+        "romanization": "sink"
+      },
+      "hu": {
+        "value": "Mosogató"
+      },
+      "hr": {
+        "value": "Sudoper"
+      },
+      "id": {
+        "value": "Wastafel"
+      },
+      "is": {
+        "value": "Vaskur"
+      },
+      "it": {
+        "value": "Lavello",
+        "article": "il"
+      },
+      "ja": {
+        "value": "流し台",
+        "hiragana": "ながしだい",
+        "katakana": "ナガシダイ",
+        "kanji": "流し台",
+        "romanization": "nagashidai"
+      },
+      "ko": {
+        "value": "싱크대",
+        "romanization": "singkeudae"
+      },
+      "lt": {
+        "value": "Kriauklė"
+      },
+      "lv": {
+        "value": "Izlietne"
+      },
+      "mn": {
+        "value": "Угаалтуур",
+        "romanization": "Ugaaltuur"
+      },
+      "ms": {
+        "value": "Sinki"
+      },
+      "nb": {
+        "value": "Vask",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Gootsteen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zlew"
+      },
+      "pt-BR": {
+        "value": "Pia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Lava-loiça",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Chiuvetă"
+      },
+      "ru": {
+        "value": "Раковина",
+        "romanization": "Rakovina"
+      },
+      "sk": {
+        "value": "Drez"
+      },
+      "sl": {
+        "value": "Pomivalno korito"
+      },
+      "sq": {
+        "value": "Lavaman"
+      },
+      "sv": {
+        "value": "Vask",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sinki"
+      },
+      "th": {
+        "value": "อ่างล้างจาน",
+        "romanization": "ang lang chan"
+      },
+      "tr": {
+        "value": "Evye"
+      },
+      "uk": {
+        "value": "Раковина",
+        "romanization": "Rakovyna"
+      },
+      "ur": {
+        "value": "سنک",
+        "romanization": "sink"
+      },
+      "uz": {
+        "value": "Rakovina"
+      },
+      "vi": {
+        "value": "Bồn rửa"
+      },
+      "zh": {
+        "value": "水槽",
+        "romanization": "shuǐcáo"
+      }
+    },
+    "bottle_opener": {
+      "with_image": true,
+      "ar": {
+        "value": "فتاحة زجاجات",
+        "romanization": "fattahat zujajat"
+      },
+      "az": {
+        "value": "Şüşə açacağı"
+      },
+      "be": {
+        "value": "Адкрывашка"
+      },
+      "bg": {
+        "value": "Отварачка за бутилки",
+        "romanization": "Otvarachka za butilki"
+      },
+      "bn": {
+        "value": "বোতল খোলার যন্ত্র",
+        "romanization": "botol kholar jontro"
+      },
+      "ca": {
+        "value": "Obreampolles",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Otvírák na lahve"
+      },
+      "da": {
+        "value": "Flaskeåbner",
+        "article": "en"
+      },
+      "de": {
+        "value": "Flaschenöffner",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ανοιχτήρι μπουκαλιών",
+        "article": "το",
+        "romanization": "Anoichtiri boukalion"
+      },
+      "en": {
+        "value": "Bottle opener"
+      },
+      "es": {
+        "value": "Abrebotellas",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بطری بازکن",
+        "romanization": "botri bazkon"
+      },
+      "fi": {
+        "value": "Pullonavaaja"
+      },
+      "fil": {
+        "value": "Pambukas ng bote"
+      },
+      "fr": {
+        "value": "Décapsuleur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Osclóir buidéal"
+      },
+      "ha": {
+        "value": "Buɗa kwalba"
+      },
+      "he": {
+        "value": "פותחן בקבוקים",
+        "romanization": "potkhan bakbukim"
+      },
+      "hi": {
+        "value": "बोतल खोलने वाला",
+        "romanization": "botal kholne vālā"
+      },
+      "hu": {
+        "value": "Üvegnyitó"
+      },
+      "hr": {
+        "value": "Otvarač za boce"
+      },
+      "id": {
+        "value": "Pembuka botol"
+      },
+      "is": {
+        "value": "Upptakari"
+      },
+      "it": {
+        "value": "Apribottiglie",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "栓抜き",
+        "hiragana": "せんぬき",
+        "katakana": "センヌキ",
+        "kanji": "栓抜き",
+        "romanization": "sennuki"
+      },
+      "ko": {
+        "value": "병 따개",
+        "romanization": "byeong ttagae"
+      },
+      "lt": {
+        "value": "Butelių atidarytuvas"
+      },
+      "lv": {
+        "value": "Pudeļu attaisāmais"
+      },
+      "mn": {
+        "value": "Лонх онгойлгогч",
+        "romanization": "Lonkh ongoylgogch"
+      },
+      "ms": {
+        "value": "Pembuka botol"
+      },
+      "nb": {
+        "value": "Flaskeåpner",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Flesopener",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Otwieracz do butelek"
+      },
+      "pt-BR": {
+        "value": "Abridor de garrafa",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Abre-garrafas",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Desfăcător de sticle"
+      },
+      "ru": {
+        "value": "Открывалка для бутылок",
+        "romanization": "Otkryvalka dlya butylok"
+      },
+      "sk": {
+        "value": "Otvárač na fľaše"
+      },
+      "sl": {
+        "value": "Odpirač za steklenice"
+      },
+      "sq": {
+        "value": "Hapëse shishe"
+      },
+      "sv": {
+        "value": "Flasköppnare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kifungua chupa"
+      },
+      "th": {
+        "value": "ที่เปิดขวด",
+        "romanization": "thi poet khuat"
+      },
+      "tr": {
+        "value": "Şişe açacağı"
+      },
+      "uk": {
+        "value": "Відкривачка для пляшок",
+        "romanization": "Vidkryvachka dlya plyashok"
+      },
+      "ur": {
+        "value": "بوتل کھولنے والا",
+        "romanization": "botal kholne vālā"
+      },
+      "uz": {
+        "value": "Shisha ochgich"
+      },
+      "vi": {
+        "value": "Đồ mở nắp chai"
+      },
+      "zh": {
+        "value": "开瓶器",
+        "romanization": "kāipíngqì"
+      }
+    },
+    "dish_rack": {
+      "with_image": true,
+      "ar": {
+        "value": "رف الأطباق",
+        "romanization": "raff al-atbaq"
+      },
+      "az": {
+        "value": "Qab qurutma rəfi"
+      },
+      "be": {
+        "value": "Сушыльнік для посуду"
+      },
+      "bg": {
+        "value": "Сушилник за съдове",
+        "romanization": "Sushilnik za sadove"
+      },
+      "bn": {
+        "value": "ডিশ রাক",
+        "romanization": "ḍish rak"
+      },
+      "ca": {
+        "value": "Escorreplats",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Odkapávač"
+      },
+      "da": {
+        "value": "Opvaskestativ",
+        "article": "et"
+      },
+      "de": {
+        "value": "Geschirrständer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πιατοθήκη",
+        "article": "η",
+        "romanization": "Piatothiki"
+      },
+      "en": {
+        "value": "Dish rack"
+      },
+      "es": {
+        "value": "Escurridor de platos",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آبچکان",
+        "romanization": "abchekan"
+      },
+      "fi": {
+        "value": "Astiankuivausteline"
+      },
+      "fil": {
+        "value": "Patungan ng pinggan"
+      },
+      "fr": {
+        "value": "Égouttoir à vaisselle",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Raca mias"
+      },
+      "ha": {
+        "value": "Ragar faranti"
+      },
+      "he": {
+        "value": "מייבש כלים",
+        "romanization": "meyavesh kelim"
+      },
+      "hi": {
+        "value": "बर्तन सुखाने का रैक",
+        "romanization": "bartan sukhāne kā raik"
+      },
+      "hu": {
+        "value": "Edényszárító"
+      },
+      "hr": {
+        "value": "Stalak za suđe"
+      },
+      "id": {
+        "value": "Rak piring"
+      },
+      "is": {
+        "value": "Uppþvottagrind"
+      },
+      "it": {
+        "value": "Scolapiatti",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "水切りラック",
+        "hiragana": "みずきりらっく",
+        "katakana": "ミズキリラック",
+        "kanji": "水切りラック",
+        "romanization": "mizukirirakku"
+      },
+      "ko": {
+        "value": "접시 건조대",
+        "romanization": "jeopsi geonjodae"
+      },
+      "lt": {
+        "value": "Indų džiovyklė"
+      },
+      "lv": {
+        "value": "Trauku žāvētājs"
+      },
+      "mn": {
+        "value": "Аяга таваг хатаагч",
+        "romanization": "Ayaga tavag khataagch"
+      },
+      "ms": {
+        "value": "Rak pinggan"
+      },
+      "nb": {
+        "value": "Oppvaskstativ",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Afdruiprek",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Suszarka do naczyń"
+      },
+      "pt-BR": {
+        "value": "Escorredor de pratos",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Escorredor de loiça",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Scurgător de vase"
+      },
+      "ru": {
+        "value": "Сушилка для посуды",
+        "romanization": "Sushilka dlya posudy"
+      },
+      "sk": {
+        "value": "Sušiak na riad"
+      },
+      "sl": {
+        "value": "Odcejalnik za posodo"
+      },
+      "sq": {
+        "value": "Mbajtëse pjatash"
+      },
+      "sv": {
+        "value": "Diskställ",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Rafu ya vyombo"
+      },
+      "th": {
+        "value": "ชั้นวางจาน",
+        "romanization": "chan wang chan"
+      },
+      "tr": {
+        "value": "Tabak kurutma rafı"
+      },
+      "uk": {
+        "value": "Сушарка для посуду",
+        "romanization": "Susharka dlya posudu"
+      },
+      "ur": {
+        "value": "ڈش ریک",
+        "romanization": "ḍish raik"
+      },
+      "uz": {
+        "value": "Idish quritgich"
+      },
+      "vi": {
+        "value": "Giá để bát"
+      },
+      "zh": {
+        "value": "碗碟架",
+        "romanization": "wǎndiéjià"
+      }
+    },
+    "sieve": {
+      "with_image": true,
+      "ar": {
+        "value": "مصفاة",
+        "romanization": "misfa"
+      },
+      "az": {
+        "value": "Süzgəc"
+      },
+      "be": {
+        "value": "Сіта"
+      },
+      "bg": {
+        "value": "Сито",
+        "romanization": "Sito"
+      },
+      "bn": {
+        "value": "চালনি",
+        "romanization": "chalni"
+      },
+      "ca": {
+        "value": "Colador",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Síto"
+      },
+      "da": {
+        "value": "Si",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sieb",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σουρωτήρι",
+        "article": "το",
+        "romanization": "Sourotiri"
+      },
+      "en": {
+        "value": "Sieve"
+      },
+      "es": {
+        "value": "Colador",
+        "article": "el"
+      },
+      "fa": {
+        "value": "صافی",
+        "romanization": "safi"
+      },
+      "fi": {
+        "value": "Siivilä"
+      },
+      "fil": {
+        "value": "Salaan"
+      },
+      "fr": {
+        "value": "Tamis",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Criathar"
+      },
+      "ha": {
+        "value": "Matatara"
+      },
+      "he": {
+        "value": "מסננת",
+        "romanization": "mesanenet"
+      },
+      "hi": {
+        "value": "छलनी",
+        "romanization": "chhalnī"
+      },
+      "hu": {
+        "value": "Szita"
+      },
+      "hr": {
+        "value": "Sito"
+      },
+      "id": {
+        "value": "Saringan"
+      },
+      "is": {
+        "value": "Sigti"
+      },
+      "it": {
+        "value": "Setaccio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ふるい",
+        "hiragana": "ふるい",
+        "katakana": "フルイ",
+        "kanji": "篩",
+        "romanization": "furui"
+      },
+      "ko": {
+        "value": "체",
+        "romanization": "che"
+      },
+      "lt": {
+        "value": "Sietelis"
+      },
+      "lv": {
+        "value": "Siets"
+      },
+      "mn": {
+        "value": "Шигшүүр",
+        "romanization": "Shigshüür"
+      },
+      "ms": {
+        "value": "Penapis"
+      },
+      "nb": {
+        "value": "Sil",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Zeef",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sitko"
+      },
+      "pt-BR": {
+        "value": "Peneira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Peneira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sită"
+      },
+      "ru": {
+        "value": "Сито",
+        "romanization": "Sito"
+      },
+      "sk": {
+        "value": "Sitko"
+      },
+      "sl": {
+        "value": "Cedilo"
+      },
+      "sq": {
+        "value": "Sitë"
+      },
+      "sv": {
+        "value": "Sil",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chujio"
+      },
+      "th": {
+        "value": "ตะแกรงร่อน",
+        "romanization": "takraeng ron"
+      },
+      "tr": {
+        "value": "Süzgeç"
+      },
+      "uk": {
+        "value": "Сито",
+        "romanization": "Syto"
+      },
+      "ur": {
+        "value": "چھلنی",
+        "romanization": "chhalnī"
+      },
+      "uz": {
+        "value": "Elek"
+      },
+      "vi": {
+        "value": "Sàng"
+      },
+      "zh": {
+        "value": "筛子",
+        "romanization": "shāizi"
+      }
+    }
+  }
+}

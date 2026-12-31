@@ -1,0 +1,3520 @@
+{
+  "default": {
+    "i": {
+      "ar": {
+        "value": "أنا",
+        "romanization": "ana"
+      },
+      "az": {
+        "value": "Mən"
+      },
+      "be": {
+        "value": "Я"
+      },
+      "bg": {
+        "value": "Аз",
+        "romanization": "Az"
+      },
+      "bn": {
+        "value": "আমি",
+        "romanization": "ami"
+      },
+      "ca": {
+        "value": "Jo"
+      },
+      "cs": {
+        "value": "Já"
+      },
+      "da": {
+        "value": "Jeg"
+      },
+      "de": {
+        "value": "ich"
+      },
+      "el": {
+        "value": "Εγώ",
+        "romanization": "Ego"
+      },
+      "en": {
+        "value": "I"
+      },
+      "es": {
+        "value": "Yo"
+      },
+      "fa": {
+        "value": "من",
+        "romanization": "man"
+      },
+      "fi": {
+        "value": "Minä"
+      },
+      "fil": {
+        "value": "Ako"
+      },
+      "fr": {
+        "value": "Je"
+      },
+      "ga": {
+        "value": "Mé"
+      },
+      "ha": {
+        "value": "Ni"
+      },
+      "he": {
+        "value": "אני",
+        "romanization": "ani"
+      },
+      "hi": {
+        "value": "मैं",
+        "romanization": "main"
+      },
+      "hu": {
+        "value": "Én"
+      },
+      "hr": {
+        "value": "Ja"
+      },
+      "id": {
+        "value": "Saya"
+      },
+      "is": {
+        "value": "Ég"
+      },
+      "it": {
+        "value": "Io"
+      },
+      "ja": {
+        "value": "私",
+        "hiragana": "わたし",
+        "katakana": "ワタシ",
+        "kanji": "私",
+        "romanization": "watashi"
+      },
+      "ko": {
+        "value": "나",
+        "romanization": "na"
+      },
+      "lt": {
+        "value": "Aš"
+      },
+      "lv": {
+        "value": "Es"
+      },
+      "mn": {
+        "value": "Би",
+        "romanization": "Bi"
+      },
+      "ms": {
+        "value": "Saya",
+        "description": "kata ganti peribadi"
+      },
+      "nb": {
+        "value": "Jeg"
+      },
+      "nl": {
+        "value": "Ik"
+      },
+      "pl": {
+        "value": "Ja"
+      },
+      "pt-BR": {
+        "value": "Eu"
+      },
+      "pt-PT": {
+        "value": "Eu"
+      },
+      "ro": {
+        "value": "Eu"
+      },
+      "ru": {
+        "value": "Я",
+        "romanization": "Ya"
+      },
+      "sk": {
+        "value": "Ja"
+      },
+      "sl": {
+        "value": "Jaz"
+      },
+      "sq": {
+        "value": "Unë"
+      },
+      "sv": {
+        "value": "Jag"
+      },
+      "sw": {
+        "value": "Mimi"
+      },
+      "th": {
+        "value": "ฉัน",
+        "romanization": "chan"
+      },
+      "tr": {
+        "value": "Ben"
+      },
+      "uk": {
+        "value": "Я",
+        "romanization": "Ya"
+      },
+      "ur": {
+        "value": "میں",
+        "romanization": "main"
+      },
+      "uz": {
+        "value": "Men"
+      },
+      "vi": {
+        "value": "Tôi"
+      },
+      "zh": {
+        "value": "我",
+        "romanization": "wǒ"
+      }
+    },
+    "you": {
+      "ar": {
+        "value": "أنت/أنتم",
+        "romanization": "anta/antum"
+      },
+      "az": {
+        "value": "Sən/Siz"
+      },
+      "be": {
+        "value": "Ты/Вы"
+      },
+      "bg": {
+        "value": "Ти/Вие",
+        "romanization": "Ti/Vie"
+      },
+      "bn": {
+        "value": "আপনি/আপনারা",
+        "romanization": "apni/apnara"
+      },
+      "ca": {
+        "value": "Tu/Vosaltres"
+      },
+      "cs": {
+        "value": "Ty/Vy"
+      },
+      "da": {
+        "value": "Du/I"
+      },
+      "de": {
+        "value": "du/ihr"
+      },
+      "el": {
+        "value": "Εσύ/Εσείς",
+        "romanization": "Esy/Eseis"
+      },
+      "en": {
+        "value": "You"
+      },
+      "es": {
+        "value": "Tú/Vosotros"
+      },
+      "fa": {
+        "value": "تو/شما",
+        "romanization": "to/shoma"
+      },
+      "fi": {
+        "value": "Sinä/Te"
+      },
+      "fil": {
+        "value": "Ikaw/Kayo"
+      },
+      "fr": {
+        "value": "Tu/Vous"
+      },
+      "ga": {
+        "value": "Tú/Sibh"
+      },
+      "ha": {
+        "value": "Kai/Ku"
+      },
+      "he": {
+        "value": "אתה/אתם",
+        "romanization": "ata/atem"
+      },
+      "hi": {
+        "value": "आप",
+        "romanization": "āp"
+      },
+      "hu": {
+        "value": "Te/Ti"
+      },
+      "hr": {
+        "value": "Ti/Vi"
+      },
+      "id": {
+        "value": "Anda/Kalian"
+      },
+      "is": {
+        "value": "Þú/Þið"
+      },
+      "it": {
+        "value": "Tu/Voi"
+      },
+      "ja": {
+        "value": "あなた/あなたたち",
+        "hiragana": "あなた/あなたたち",
+        "katakana": "アナタ/アナタタチ",
+        "kanji": "貴方/貴方達",
+        "romanization": "anata/anatatachi"
+      },
+      "ko": {
+        "value": "너/너희",
+        "romanization": "neo/neohui"
+      },
+      "lt": {
+        "value": "Tu/Jūs"
+      },
+      "lv": {
+        "value": "Tu/Jūs"
+      },
+      "mn": {
+        "value": "Чи/Та нар",
+        "romanization": "Chi/Ta nar"
+      },
+      "ms": {
+        "value": "Anda",
+        "description": "kata ganti peribadi"
+      },
+      "nb": {
+        "value": "Du/Dere"
+      },
+      "nl": {
+        "value": "Jij/Jullie"
+      },
+      "pl": {
+        "value": "Ty/Wy"
+      },
+      "pt-BR": {
+        "value": "Você/Vocês"
+      },
+      "pt-PT": {
+        "value": "Tu/Vocês"
+      },
+      "ro": {
+        "value": "Tu/Voi"
+      },
+      "ru": {
+        "value": "Ты/Вы",
+        "romanization": "Ty/Vy"
+      },
+      "sk": {
+        "value": "Ty/Vy"
+      },
+      "sl": {
+        "value": "Ti/Vi"
+      },
+      "sq": {
+        "value": "Ti/Ju"
+      },
+      "sv": {
+        "value": "Du/Ni"
+      },
+      "sw": {
+        "value": "Wewe/Nyinyi"
+      },
+      "th": {
+        "value": "คุณ/พวกคุณ",
+        "romanization": "khun/phuak khun"
+      },
+      "tr": {
+        "value": "Sen/Siz"
+      },
+      "uk": {
+        "value": "Ти/Ви",
+        "romanization": "Ty/Vy"
+      },
+      "ur": {
+        "value": "آپ/آپ لوگ",
+        "romanization": "āp/āp log"
+      },
+      "uz": {
+        "value": "Sen/Siz"
+      },
+      "vi": {
+        "value": "Bạn/Các bạn"
+      },
+      "zh": {
+        "value": "你/你们",
+        "romanization": "nǐ/nǐmen"
+      },
+      "not_applicable_to": [
+        "ar",
+        "az",
+        "be",
+        "bg",
+        "bn",
+        "ca",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "es",
+        "fa",
+        "fi",
+        "fil",
+        "fr",
+        "ga",
+        "ha",
+        "he",
+        "hu",
+        "hr",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "ko",
+        "lt",
+        "lv",
+        "mn",
+        "nb",
+        "nl",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sq",
+        "sv",
+        "sw",
+        "th",
+        "tr",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "zh"
+      ]
+    },
+    "you_singular": {
+      "ar": {
+        "value": "أنت",
+        "romanization": "anta"
+      },
+      "az": {
+        "value": "Sən"
+      },
+      "be": {
+        "value": "Ты"
+      },
+      "bg": {
+        "value": "Ти",
+        "romanization": "Ti"
+      },
+      "bn": {
+        "value": "আপনি",
+        "romanization": "apni"
+      },
+      "ca": {
+        "value": "Tu"
+      },
+      "cs": {
+        "value": "Ty"
+      },
+      "da": {
+        "value": "Du"
+      },
+      "de": {
+        "value": "du"
+      },
+      "el": {
+        "value": "Εσύ",
+        "romanization": "Esy"
+      },
+      "en": {
+        "value": "You",
+        "description": "singular"
+      },
+      "es": {
+        "value": "Tú",
+        "similar": "your"
+      },
+      "fa": {
+        "value": "تو",
+        "romanization": "to"
+      },
+      "fi": {
+        "value": "Sinä"
+      },
+      "fil": {
+        "value": "Ikaw"
+      },
+      "fr": {
+        "value": "Tu"
+      },
+      "ga": {
+        "value": "Tú"
+      },
+      "ha": {
+        "value": "Kai"
+      },
+      "he": {
+        "value": "אתה",
+        "romanization": "ata"
+      },
+      "hi": {
+        "value": "आप",
+        "description": "एकवचन",
+        "romanization": "āp"
+      },
+      "hu": {
+        "value": "Te"
+      },
+      "hr": {
+        "value": "Ti"
+      },
+      "id": {
+        "value": "Anda"
+      },
+      "is": {
+        "value": "Þú"
+      },
+      "it": {
+        "value": "Tu"
+      },
+      "ja": {
+        "value": "あなた",
+        "hiragana": "あなた",
+        "katakana": "アナタ",
+        "kanji": "貴方",
+        "romanization": "anata"
+      },
+      "ko": {
+        "value": "너",
+        "romanization": "neo"
+      },
+      "lt": {
+        "value": "Tu"
+      },
+      "lv": {
+        "value": "Tu"
+      },
+      "mn": {
+        "value": "Чи",
+        "romanization": "Chi"
+      },
+      "ms": {
+        "value": "Anda",
+        "description": "kata ganti peribadi - tunggal"
+      },
+      "nb": {
+        "value": "Du"
+      },
+      "nl": {
+        "value": "Jij"
+      },
+      "pl": {
+        "value": "Ty"
+      },
+      "pt-BR": {
+        "value": "Você"
+      },
+      "pt-PT": {
+        "value": "Tu"
+      },
+      "ro": {
+        "value": "Tu"
+      },
+      "ru": {
+        "value": "Ты",
+        "romanization": "Ty"
+      },
+      "sk": {
+        "value": "Ty"
+      },
+      "sl": {
+        "value": "Ti"
+      },
+      "sq": {
+        "value": "Ti"
+      },
+      "sv": {
+        "value": "Du"
+      },
+      "sw": {
+        "value": "Wewe"
+      },
+      "th": {
+        "value": "คุณ",
+        "romanization": "khun"
+      },
+      "tr": {
+        "value": "Sen"
+      },
+      "uk": {
+        "value": "Ти",
+        "romanization": "Ty"
+      },
+      "ur": {
+        "value": "آپ",
+        "romanization": "āp"
+      },
+      "uz": {
+        "value": "Sen"
+      },
+      "vi": {
+        "value": "Bạn"
+      },
+      "zh": {
+        "value": "你",
+        "romanization": "nǐ"
+      },
+      "not_applicable_to": [
+        "en",
+        "hi",
+        "ms"
+      ]
+    },
+    "he": {
+      "ar": {
+        "value": "هو",
+        "romanization": "huwa"
+      },
+      "az": {
+        "value": "O",
+        "description": "kişi"
+      },
+      "be": {
+        "value": "Ён"
+      },
+      "bg": {
+        "value": "Той",
+        "romanization": "Toy"
+      },
+      "bn": {
+        "value": "তিনি",
+        "description": "পুরুষ",
+        "romanization": "tini"
+      },
+      "ca": {
+        "value": "Ell"
+      },
+      "cs": {
+        "value": "On"
+      },
+      "da": {
+        "value": "Han"
+      },
+      "de": {
+        "value": "er"
+      },
+      "el": {
+        "value": "Αυτός",
+        "romanization": "Aftos"
+      },
+      "en": {
+        "value": "He"
+      },
+      "es": {
+        "value": "Él"
+      },
+      "fa": {
+        "value": "او",
+        "description": "ضمیر شخصی - مردانه",
+        "romanization": "u"
+      },
+      "fi": {
+        "value": "Hän",
+        "description": "maskuliininen"
+      },
+      "fil": {
+        "value": "Siya",
+        "description": "Isang lalaki"
+      },
+      "fr": {
+        "value": "Il",
+        "similar": "they_male"
+      },
+      "ga": {
+        "value": "Sé"
+      },
+      "ha": {
+        "value": "Shi"
+      },
+      "he": {
+        "value": "הוא",
+        "romanization": "hu"
+      },
+      "hi": {
+        "value": "वह",
+        "description": "पुल्लिंग",
+        "romanization": "vah"
+      },
+      "hu": {
+        "value": "Ő",
+        "description": "férfi"
+      },
+      "hr": {
+        "value": "On"
+      },
+      "id": {
+        "value": "Dia",
+        "description": "kata ganti orang - pria"
+      },
+      "is": {
+        "value": "Hann"
+      },
+      "it": {
+        "value": "Lui"
+      },
+      "ja": {
+        "value": "彼",
+        "hiragana": "かれ",
+        "katakana": "カレ",
+        "kanji": "彼",
+        "romanization": "kare"
+      },
+      "ko": {
+        "value": "그",
+        "romanization": "geu"
+      },
+      "lt": {
+        "value": "Jis"
+      },
+      "lv": {
+        "value": "Viņš"
+      },
+      "mn": {
+        "value": "Тэр",
+        "description": "эрэгтэй хүн",
+        "romanization": "Ter"
+      },
+      "ms": {
+        "value": "Dia",
+        "description": "kata ganti peribadi - lelaki"
+      },
+      "nb": {
+        "value": "Han"
+      },
+      "nl": {
+        "value": "Hij"
+      },
+      "pl": {
+        "value": "On"
+      },
+      "pt-BR": {
+        "value": "Ele"
+      },
+      "pt-PT": {
+        "value": "Ele"
+      },
+      "ro": {
+        "value": "El"
+      },
+      "ru": {
+        "value": "Он",
+        "romanization": "On"
+      },
+      "sk": {
+        "value": "On"
+      },
+      "sl": {
+        "value": "On"
+      },
+      "sq": {
+        "value": "Ai"
+      },
+      "sv": {
+        "value": "Han"
+      },
+      "sw": {
+        "value": "Yeye",
+        "description": "mwanaume"
+      },
+      "th": {
+        "value": "เขา",
+        "romanization": "khao"
+      },
+      "tr": {
+        "value": "O",
+        "description": "erkek"
+      },
+      "uk": {
+        "value": "Він",
+        "romanization": "Vin"
+      },
+      "ur": {
+        "value": "وہ",
+        "description": "مذکر",
+        "romanization": "woh"
+      },
+      "uz": {
+        "value": "U",
+        "description": "erkak"
+      },
+      "vi": {
+        "value": "Anh ấy"
+      },
+      "zh": {
+        "value": "他",
+        "similar": "she",
+        "romanization": "tā"
+      },
+      "not_applicable_to": [
+        "az",
+        "bn",
+        "fa",
+        "fi",
+        "fil",
+        "hi",
+        "hu",
+        "id",
+        "mn",
+        "ms",
+        "sw",
+        "tr",
+        "ur",
+        "uz"
+      ]
+    },
+    "she": {
+      "ar": {
+        "value": "هي",
+        "romanization": "hiya"
+      },
+      "az": {
+        "value": "O",
+        "description": "qadın"
+      },
+      "be": {
+        "value": "Яна"
+      },
+      "bg": {
+        "value": "Тя",
+        "romanization": "Tya"
+      },
+      "bn": {
+        "value": "তিনি",
+        "description": "মহিলা",
+        "romanization": "tini"
+      },
+      "ca": {
+        "value": "Ella"
+      },
+      "cs": {
+        "value": "Ona"
+      },
+      "da": {
+        "value": "Hun"
+      },
+      "de": {
+        "value": "sie",
+        "description": "Singular - weiblich"
+      },
+      "el": {
+        "value": "Αυτή",
+        "romanization": "Afti"
+      },
+      "en": {
+        "value": "She"
+      },
+      "es": {
+        "value": "Ella"
+      },
+      "fa": {
+        "value": "او",
+        "description": "ضمیر شخصی - زنانه",
+        "romanization": "u"
+      },
+      "fi": {
+        "value": "Hän",
+        "description": "feminiininen"
+      },
+      "fil": {
+        "value": "Siya",
+        "description": "Isang babae"
+      },
+      "fr": {
+        "value": "Elle",
+        "similar": "they_female"
+      },
+      "ga": {
+        "value": "Sí"
+      },
+      "ha": {
+        "value": "Ita"
+      },
+      "he": {
+        "value": "היא",
+        "romanization": "hi"
+      },
+      "hi": {
+        "value": "वह",
+        "description": "स्त्रीलिंग",
+        "romanization": "vah"
+      },
+      "hu": {
+        "value": "Ő",
+        "description": "nő"
+      },
+      "hr": {
+        "value": "Ona"
+      },
+      "id": {
+        "value": "Dia",
+        "description": "kata ganti orang - wanita"
+      },
+      "is": {
+        "value": "Hún"
+      },
+      "it": {
+        "value": "Lei"
+      },
+      "ja": {
+        "value": "彼女",
+        "hiragana": "かのじょ",
+        "katakana": "カノジョ",
+        "kanji": "彼女",
+        "romanization": "kanojo"
+      },
+      "ko": {
+        "value": "그녀",
+        "romanization": "geunyeo"
+      },
+      "lt": {
+        "value": "Ji"
+      },
+      "lv": {
+        "value": "Viņa",
+        "description": "sieviešu dzimte, vienskaitlis"
+      },
+      "mn": {
+        "value": "Тэр",
+        "description": "эмэгтэй хүн",
+        "romanization": "Ter"
+      },
+      "ms": {
+        "value": "Dia",
+        "description": "kata ganti peribadi - wanita"
+      },
+      "nb": {
+        "value": "Hun"
+      },
+      "nl": {
+        "value": "Zij",
+        "description": "Enkelvoud - vrouwelijk"
+      },
+      "pl": {
+        "value": "Ona"
+      },
+      "pt-BR": {
+        "value": "Ela"
+      },
+      "pt-PT": {
+        "value": "Ela"
+      },
+      "ro": {
+        "value": "Ea"
+      },
+      "ru": {
+        "value": "Она",
+        "romanization": "Ona"
+      },
+      "sk": {
+        "value": "Ona"
+      },
+      "sl": {
+        "value": "Ona"
+      },
+      "sq": {
+        "value": "Ajo"
+      },
+      "sv": {
+        "value": "Hon"
+      },
+      "sw": {
+        "value": "Yeye",
+        "description": "mwanamke"
+      },
+      "th": {
+        "value": "เธอ",
+        "romanization": "thoe"
+      },
+      "tr": {
+        "value": "O",
+        "description": "kadın"
+      },
+      "uk": {
+        "value": "Вона",
+        "romanization": "Vona"
+      },
+      "ur": {
+        "value": "وہ",
+        "description": "مؤنث",
+        "romanization": "woh"
+      },
+      "uz": {
+        "value": "U",
+        "description": "ayol"
+      },
+      "vi": {
+        "value": "Cô ấy"
+      },
+      "zh": {
+        "value": "她",
+        "similar": "he",
+        "romanization": "tā"
+      },
+      "not_applicable_to": [
+        "az",
+        "bn",
+        "fa",
+        "fi",
+        "fil",
+        "hi",
+        "hu",
+        "id",
+        "mn",
+        "ms",
+        "sw",
+        "tr",
+        "ur",
+        "uz"
+      ]
+    },
+    "he_she": {
+      "ar": {
+        "value": "هو/هي",
+        "romanization": "huwa/hiya"
+      },
+      "az": {
+        "value": "O"
+      },
+      "be": {
+        "value": "Ён/Яна"
+      },
+      "bg": {
+        "value": "Той/Тя",
+        "romanization": "Toy/Tya"
+      },
+      "bn": {
+        "value": "তিনি",
+        "romanization": "tini"
+      },
+      "ca": {
+        "value": "Ell/Ella"
+      },
+      "cs": {
+        "value": "On/Ona"
+      },
+      "da": {
+        "value": "Han/Hun"
+      },
+      "de": {
+        "value": "er/sie"
+      },
+      "el": {
+        "value": "Αυτός/Αυτή",
+        "romanization": "Aftos/Afti"
+      },
+      "en": {
+        "value": "He/She"
+      },
+      "es": {
+        "value": "Él/Ella"
+      },
+      "fa": {
+        "value": "او",
+        "romanization": "u"
+      },
+      "fi": {
+        "value": "Hän"
+      },
+      "fil": {
+        "value": "Siya"
+      },
+      "fr": {
+        "value": "Il/Elle"
+      },
+      "ga": {
+        "value": "Sé/Sí"
+      },
+      "ha": {
+        "value": "Shi/Ita"
+      },
+      "he": {
+        "value": "הוא/היא",
+        "romanization": "hu/hi"
+      },
+      "hi": {
+        "value": "वह",
+        "romanization": "vah"
+      },
+      "hu": {
+        "value": "Ő"
+      },
+      "hr": {
+        "value": "On/Ona"
+      },
+      "id": {
+        "value": "Dia"
+      },
+      "is": {
+        "value": "Hann/Hún"
+      },
+      "it": {
+        "value": "Lui/Lei"
+      },
+      "ja": {
+        "value": "彼/彼女",
+        "hiragana": "かれ/かのじょ",
+        "katakana": "カレ/カノジョ",
+        "kanji": "彼/彼女",
+        "romanization": "kare/kanojo"
+      },
+      "ko": {
+        "value": "그/그녀",
+        "romanization": "geu/geunyeo"
+      },
+      "lt": {
+        "value": "Jis/Ji"
+      },
+      "lv": {
+        "value": "Viņš/Viņa"
+      },
+      "mn": {
+        "value": "Тэр",
+        "romanization": "Ter"
+      },
+      "ms": {
+        "value": "Dia",
+        "description": "kata ganti peribadi - lelaki/wanita"
+      },
+      "nb": {
+        "value": "Han/Hun"
+      },
+      "nl": {
+        "value": "Hij/Zij"
+      },
+      "pl": {
+        "value": "On/Ona"
+      },
+      "pt-BR": {
+        "value": "Ele/Ela"
+      },
+      "pt-PT": {
+        "value": "Ele/Ela"
+      },
+      "ro": {
+        "value": "El/Ea"
+      },
+      "ru": {
+        "value": "Он/Она",
+        "romanization": "On/Ona"
+      },
+      "sk": {
+        "value": "On/Ona"
+      },
+      "sl": {
+        "value": "On/Ona"
+      },
+      "sq": {
+        "value": "Ai/Ajo"
+      },
+      "sv": {
+        "value": "Han/Hon"
+      },
+      "sw": {
+        "value": "Yeye"
+      },
+      "th": {
+        "value": "เขา/เธอ",
+        "romanization": "khao/thoe"
+      },
+      "tr": {
+        "value": "O"
+      },
+      "uk": {
+        "value": "Він/Вона",
+        "romanization": "Vin/Vona"
+      },
+      "ur": {
+        "value": "وہ",
+        "description": "واحد",
+        "romanization": "woh"
+      },
+      "uz": {
+        "value": "U"
+      },
+      "vi": {
+        "value": "Anh ấy/Cô ấy"
+      },
+      "zh": {
+        "value": "他/她",
+        "romanization": "tā"
+      },
+      "not_applicable_to": [
+        "ar",
+        "be",
+        "bg",
+        "ca",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fr",
+        "ga",
+        "ha",
+        "he",
+        "hr",
+        "is",
+        "it",
+        "ja",
+        "ko",
+        "lt",
+        "lv",
+        "nb",
+        "nl",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sq",
+        "sv",
+        "th",
+        "uk",
+        "vi",
+        "zh"
+      ]
+    },
+    "we": {
+      "ar": {
+        "value": "نحن",
+        "romanization": "nahnu"
+      },
+      "az": {
+        "value": "Biz"
+      },
+      "be": {
+        "value": "Мы"
+      },
+      "bg": {
+        "value": "Ние",
+        "romanization": "Nie"
+      },
+      "bn": {
+        "value": "আমরা",
+        "romanization": "amra"
+      },
+      "ca": {
+        "value": "Nosaltres"
+      },
+      "cs": {
+        "value": "My"
+      },
+      "da": {
+        "value": "Vi"
+      },
+      "de": {
+        "value": "wir"
+      },
+      "el": {
+        "value": "Εμείς",
+        "romanization": "Emeis"
+      },
+      "en": {
+        "value": "We"
+      },
+      "es": {
+        "value": "Nosotros"
+      },
+      "fa": {
+        "value": "ما",
+        "romanization": "ma"
+      },
+      "fi": {
+        "value": "Me"
+      },
+      "fil": {
+        "value": "Tayo"
+      },
+      "fr": {
+        "value": "Nous"
+      },
+      "ga": {
+        "value": "Muid"
+      },
+      "ha": {
+        "value": "Mu"
+      },
+      "he": {
+        "value": "אנחנו",
+        "romanization": "anakhnu"
+      },
+      "hi": {
+        "value": "हम",
+        "romanization": "ham"
+      },
+      "hu": {
+        "value": "Mi"
+      },
+      "hr": {
+        "value": "Mi"
+      },
+      "id": {
+        "value": "Kita"
+      },
+      "is": {
+        "value": "Við"
+      },
+      "it": {
+        "value": "Noi"
+      },
+      "ja": {
+        "value": "私たち",
+        "hiragana": "わたしたち",
+        "katakana": "ワタシタチ",
+        "kanji": "私たち",
+        "romanization": "watashitachi"
+      },
+      "ko": {
+        "value": "우리",
+        "romanization": "uri"
+      },
+      "lt": {
+        "value": "Mes"
+      },
+      "lv": {
+        "value": "Mēs"
+      },
+      "mn": {
+        "value": "Бид",
+        "romanization": "Bid"
+      },
+      "ms": {
+        "value": "Kita",
+        "description": "kata ganti peribadi"
+      },
+      "nb": {
+        "value": "Vi"
+      },
+      "nl": {
+        "value": "Wij"
+      },
+      "pl": {
+        "value": "My"
+      },
+      "pt-BR": {
+        "value": "Nós"
+      },
+      "pt-PT": {
+        "value": "Nós"
+      },
+      "ro": {
+        "value": "Noi"
+      },
+      "ru": {
+        "value": "Мы",
+        "romanization": "My"
+      },
+      "sk": {
+        "value": "My"
+      },
+      "sl": {
+        "value": "Mi"
+      },
+      "sq": {
+        "value": "Ne"
+      },
+      "sv": {
+        "value": "Vi"
+      },
+      "sw": {
+        "value": "Sisi"
+      },
+      "th": {
+        "value": "เรา",
+        "romanization": "rao"
+      },
+      "tr": {
+        "value": "Biz"
+      },
+      "uk": {
+        "value": "Ми",
+        "romanization": "My"
+      },
+      "ur": {
+        "value": "ہم",
+        "romanization": "ham"
+      },
+      "uz": {
+        "value": "Biz"
+      },
+      "vi": {
+        "value": "Chúng ta"
+      },
+      "zh": {
+        "value": "我们",
+        "romanization": "wǒmen"
+      }
+    },
+    "you_plural": {
+      "ar": {
+        "value": "أنتم",
+        "romanization": "antum"
+      },
+      "az": {
+        "value": "Siz"
+      },
+      "be": {
+        "value": "Вы"
+      },
+      "bg": {
+        "value": "Вие",
+        "romanization": "Vie"
+      },
+      "bn": {
+        "value": "আপনারা",
+        "romanization": "apnara"
+      },
+      "ca": {
+        "value": "Vosaltres"
+      },
+      "cs": {
+        "value": "Vy"
+      },
+      "da": {
+        "value": "I"
+      },
+      "de": {
+        "value": "ihr",
+        "description": "Personalpronomen - Plural"
+      },
+      "el": {
+        "value": "Εσείς",
+        "romanization": "Eseis"
+      },
+      "en": {
+        "value": "You",
+        "description": "plural"
+      },
+      "es": {
+        "value": "Vosotros"
+      },
+      "fa": {
+        "value": "شما",
+        "romanization": "shoma"
+      },
+      "fi": {
+        "value": "Te"
+      },
+      "fil": {
+        "value": "Kayo"
+      },
+      "fr": {
+        "value": "Vous"
+      },
+      "ga": {
+        "value": "Sibh"
+      },
+      "ha": {
+        "value": "Ku"
+      },
+      "he": {
+        "value": "אתם",
+        "romanization": "atem"
+      },
+      "hi": {
+        "value": "आप",
+        "description": "बहुवचन",
+        "romanization": "āp"
+      },
+      "hu": {
+        "value": "Ti"
+      },
+      "hr": {
+        "value": "Vi"
+      },
+      "id": {
+        "value": "Kalian"
+      },
+      "is": {
+        "value": "Þið"
+      },
+      "it": {
+        "value": "Voi"
+      },
+      "ja": {
+        "value": "あなたたち",
+        "hiragana": "あなたたち",
+        "katakana": "アナタタチ",
+        "kanji": "貴方達",
+        "romanization": "anatatachi"
+      },
+      "ko": {
+        "value": "너희",
+        "romanization": "neohui"
+      },
+      "lt": {
+        "value": "Jūs"
+      },
+      "lv": {
+        "value": "Jūs"
+      },
+      "mn": {
+        "value": "Та нар",
+        "romanization": "Ta nar"
+      },
+      "ms": {
+        "value": "Anda",
+        "description": "kata ganti peribadi - majmuk"
+      },
+      "nb": {
+        "value": "Dere"
+      },
+      "nl": {
+        "value": "Jullie"
+      },
+      "pl": {
+        "value": "Wy"
+      },
+      "pt-BR": {
+        "value": "Vocês"
+      },
+      "pt-PT": {
+        "value": "Vocês"
+      },
+      "ro": {
+        "value": "Voi"
+      },
+      "ru": {
+        "value": "Вы",
+        "romanization": "Vy"
+      },
+      "sk": {
+        "value": "Vy"
+      },
+      "sl": {
+        "value": "Vi"
+      },
+      "sq": {
+        "value": "Ju"
+      },
+      "sv": {
+        "value": "Ni"
+      },
+      "sw": {
+        "value": "Nyinyi"
+      },
+      "th": {
+        "value": "พวกคุณ",
+        "romanization": "phuak khun"
+      },
+      "tr": {
+        "value": "Siz"
+      },
+      "uk": {
+        "value": "Ви",
+        "romanization": "Vy"
+      },
+      "ur": {
+        "value": "آپ لوگ",
+        "romanization": "āp log"
+      },
+      "uz": {
+        "value": "Siz"
+      },
+      "vi": {
+        "value": "Các bạn"
+      },
+      "zh": {
+        "value": "你们",
+        "romanization": "nǐmen"
+      },
+      "not_applicable_to": [
+        "en",
+        "hi",
+        "ms"
+      ]
+    },
+    "they": {
+      "ar": {
+        "value": "هم/هن",
+        "romanization": "hum/hunna"
+      },
+      "az": {
+        "value": "Onlar"
+      },
+      "be": {
+        "value": "Яны"
+      },
+      "bg": {
+        "value": "Те",
+        "description": "мъже и жени",
+        "romanization": "Te"
+      },
+      "bn": {
+        "value": "তারা",
+        "romanization": "tara"
+      },
+      "ca": {
+        "value": "Ells/Elles"
+      },
+      "cs": {
+        "value": "Oni/Ony"
+      },
+      "da": {
+        "value": "De"
+      },
+      "de": {
+        "value": "sie",
+        "description": "Plural - weiblich/männlich"
+      },
+      "el": {
+        "value": "Αυτοί/Αυτές",
+        "romanization": "Aftoi/Aftes"
+      },
+      "en": {
+        "value": "They"
+      },
+      "es": {
+        "value": "Ellos/Ellas"
+      },
+      "fa": {
+        "value": "آنها",
+        "romanization": "anha"
+      },
+      "fi": {
+        "value": "He"
+      },
+      "fil": {
+        "value": "Sila"
+      },
+      "fr": {
+        "value": "Ils/Elles"
+      },
+      "ga": {
+        "value": "Siad"
+      },
+      "ha": {
+        "value": "Su"
+      },
+      "he": {
+        "value": "הם/הן",
+        "romanization": "hem/hen"
+      },
+      "hi": {
+        "value": "वे",
+        "romanization": "ve"
+      },
+      "hu": {
+        "value": "Ők"
+      },
+      "hr": {
+        "value": "Oni/One"
+      },
+      "id": {
+        "value": "Mereka"
+      },
+      "is": {
+        "value": "Þau"
+      },
+      "it": {
+        "value": "Loro",
+        "description": "soggetto: essi/esse"
+      },
+      "ja": {
+        "value": "彼ら/彼女ら",
+        "hiragana": "かれら/かのじょら",
+        "katakana": "カレラ/カノジョラ",
+        "kanji": "彼ら/彼女ら",
+        "romanization": "karera/kanojora"
+      },
+      "ko": {
+        "value": "그들/그녀들",
+        "romanization": "geudeul/geunyeodeul"
+      },
+      "lt": {
+        "value": "Jie/Jos"
+      },
+      "lv": {
+        "value": "Viņi/Viņas"
+      },
+      "mn": {
+        "value": "Тэд",
+        "romanization": "Ted"
+      },
+      "ms": {
+        "value": "Mereka",
+        "description": "kata ganti peribadi"
+      },
+      "nb": {
+        "value": "De"
+      },
+      "nl": {
+        "value": "Zij",
+        "description": "meervoud"
+      },
+      "pl": {
+        "value": "Oni/One"
+      },
+      "pt-BR": {
+        "value": "Eles/Elas"
+      },
+      "pt-PT": {
+        "value": "Eles/Elas"
+      },
+      "ro": {
+        "value": "Ei/Ele"
+      },
+      "ru": {
+        "value": "Они",
+        "romanization": "Oni"
+      },
+      "sk": {
+        "value": "Oni/Ony"
+      },
+      "sl": {
+        "value": "Oni/One"
+      },
+      "sq": {
+        "value": "Ata/Ato"
+      },
+      "sv": {
+        "value": "De"
+      },
+      "sw": {
+        "value": "Wao"
+      },
+      "th": {
+        "value": "พวกเขา/พวกเธอ",
+        "romanization": "phuak khao/phuak thoe"
+      },
+      "tr": {
+        "value": "Onlar"
+      },
+      "uk": {
+        "value": "Вони",
+        "romanization": "Vony"
+      },
+      "ur": {
+        "value": "وہ",
+        "description": "جمع",
+        "romanization": "woh"
+      },
+      "uz": {
+        "value": "Ular"
+      },
+      "vi": {
+        "value": "Họ"
+      },
+      "zh": {
+        "value": "他们/她们",
+        "romanization": "tāmen"
+      },
+      "not_applicable_to": [
+        "ar",
+        "ca",
+        "cs",
+        "el",
+        "es",
+        "fr",
+        "he",
+        "hr",
+        "ja",
+        "ko",
+        "lt",
+        "lv",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sl",
+        "sq",
+        "th",
+        "zh"
+      ]
+    },
+    "they_male": {
+      "ar": {
+        "value": "هم",
+        "romanization": "hum"
+      },
+      "az": {
+        "value": "Onlar",
+        "description": "kişilər"
+      },
+      "be": {
+        "value": "Яны",
+        "description": "мужчынскі"
+      },
+      "bg": {
+        "value": "Те",
+        "description": "мъже",
+        "romanization": "Te"
+      },
+      "bn": {
+        "value": "তারা",
+        "description": "পুরুষ",
+        "romanization": "tara"
+      },
+      "ca": {
+        "value": "Ells"
+      },
+      "cs": {
+        "value": "Oni"
+      },
+      "da": {
+        "value": "De",
+        "description": "maskulin"
+      },
+      "de": {
+        "value": "sie",
+        "description": "Plural - männlich"
+      },
+      "el": {
+        "value": "Αυτοί",
+        "romanization": "Aftoi"
+      },
+      "en": {
+        "value": "They",
+        "description": "men"
+      },
+      "es": {
+        "value": "Ellos"
+      },
+      "fa": {
+        "value": "آنها",
+        "description": "ضمیر شخصی - مردانه",
+        "romanization": "anha"
+      },
+      "fi": {
+        "value": "He",
+        "description": "maskuliininen"
+      },
+      "fil": {
+        "value": "Sila",
+        "description": "lalaki"
+      },
+      "fr": {
+        "value": "Ils",
+        "similar": "he"
+      },
+      "ga": {
+        "value": "Siad",
+        "description": "firinscneach"
+      },
+      "ha": {
+        "value": "Su",
+        "description": "maza"
+      },
+      "he": {
+        "value": "הם",
+        "romanization": "hem"
+      },
+      "hi": {
+        "value": "वे",
+        "description": "पुल्लिंग",
+        "romanization": "ve"
+      },
+      "hu": {
+        "value": "Ők",
+        "description": "férfiak"
+      },
+      "hr": {
+        "value": "Oni"
+      },
+      "id": {
+        "value": "Mereka",
+        "description": "pria"
+      },
+      "is": {
+        "value": "Þeir"
+      },
+      "it": {
+        "value": "Loro",
+        "description": "uomini"
+      },
+      "ja": {
+        "value": "彼ら",
+        "hiragana": "かれら",
+        "katakana": "カレラ",
+        "kanji": "彼ら",
+        "romanization": "karera"
+      },
+      "ko": {
+        "value": "그들",
+        "romanization": "geudeul"
+      },
+      "lt": {
+        "value": "Jie"
+      },
+      "lv": {
+        "value": "Viņi"
+      },
+      "mn": {
+        "value": "Тэд",
+        "description": "эрэгтэй эсвэл холимог бүлэг",
+        "romanization": "Ted"
+      },
+      "ms": {
+        "value": "Mereka",
+        "description": "kata ganti peribadi - lelaki"
+      },
+      "nb": {
+        "value": "De",
+        "description": "maskulin"
+      },
+      "nl": {
+        "value": "Zij",
+        "description": "mannen"
+      },
+      "pl": {
+        "value": "Oni"
+      },
+      "pt-BR": {
+        "value": "Eles"
+      },
+      "pt-PT": {
+        "value": "Eles"
+      },
+      "ro": {
+        "value": "Ei",
+        "description": "pronume personal - plural - masculin"
+      },
+      "ru": {
+        "value": "Они",
+        "description": "мужчины",
+        "romanization": "Oni"
+      },
+      "sk": {
+        "value": "Oni"
+      },
+      "sl": {
+        "value": "Oni"
+      },
+      "sq": {
+        "value": "Ata"
+      },
+      "sv": {
+        "value": "De",
+        "description": "maskulin"
+      },
+      "sw": {
+        "value": "Wao",
+        "description": "wanaume"
+      },
+      "th": {
+        "value": "พวกเขา",
+        "romanization": "phuak khao"
+      },
+      "tr": {
+        "value": "Onlar",
+        "description": "erkek"
+      },
+      "uk": {
+        "value": "Вони",
+        "description": "чоловіки",
+        "romanization": "Vony"
+      },
+      "ur": {
+        "value": "وہ",
+        "description": "مذکر، جمع",
+        "romanization": "woh"
+      },
+      "uz": {
+        "value": "Ular",
+        "description": "erkak"
+      },
+      "vi": {
+        "value": "Họ",
+        "description": "nam"
+      },
+      "zh": {
+        "value": "他们",
+        "romanization": "tāmen"
+      },
+      "not_applicable_to": [
+        "az",
+        "be",
+        "bg",
+        "bn",
+        "da",
+        "de",
+        "en",
+        "fa",
+        "fi",
+        "fil",
+        "ga",
+        "ha",
+        "hi",
+        "hu",
+        "id",
+        "it",
+        "mn",
+        "ms",
+        "nb",
+        "nl",
+        "ru",
+        "sv",
+        "sw",
+        "tr",
+        "uk",
+        "ur",
+        "uz",
+        "vi"
+      ]
+    },
+    "they_female": {
+      "ar": {
+        "value": "هن",
+        "romanization": "hunna"
+      },
+      "az": {
+        "value": "Onlar",
+        "description": "qadınlar"
+      },
+      "be": {
+        "value": "Яны",
+        "description": "жаночы"
+      },
+      "bg": {
+        "value": "Те",
+        "description": "жени",
+        "romanization": "Te"
+      },
+      "bn": {
+        "value": "তারা",
+        "description": "মহিলা",
+        "romanization": "tara"
+      },
+      "ca": {
+        "value": "Elles"
+      },
+      "cs": {
+        "value": "Ony"
+      },
+      "da": {
+        "value": "De",
+        "description": "feminin"
+      },
+      "de": {
+        "value": "sie",
+        "description": "Plural - weiblich"
+      },
+      "el": {
+        "value": "Αυτές",
+        "romanization": "Aftes"
+      },
+      "en": {
+        "value": "They",
+        "description": "women"
+      },
+      "es": {
+        "value": "Ellas"
+      },
+      "fa": {
+        "value": "آنها",
+        "description": "ضمیر شخصی - زنانه",
+        "romanization": "anha"
+      },
+      "fi": {
+        "value": "He",
+        "description": "feminiininen"
+      },
+      "fil": {
+        "value": "Sila",
+        "description": "babae"
+      },
+      "fr": {
+        "value": "Elles",
+        "similar": "she"
+      },
+      "ga": {
+        "value": "Siad",
+        "description": "baininscneach"
+      },
+      "ha": {
+        "value": "Su",
+        "description": "mata"
+      },
+      "he": {
+        "value": "הן",
+        "romanization": "hen"
+      },
+      "hi": {
+        "value": "वे",
+        "description": "स्त्रीलिंग",
+        "romanization": "ve"
+      },
+      "hu": {
+        "value": "Ők",
+        "description": "nők"
+      },
+      "hr": {
+        "value": "One"
+      },
+      "id": {
+        "value": "Mereka",
+        "description": "wanita"
+      },
+      "is": {
+        "value": "Þær"
+      },
+      "it": {
+        "value": "Loro",
+        "description": "donne"
+      },
+      "ja": {
+        "value": "彼女ら",
+        "hiragana": "かのじょら",
+        "katakana": "カノジョラ",
+        "kanji": "彼女ら",
+        "romanization": "kanojora"
+      },
+      "ko": {
+        "value": "그녀들",
+        "romanization": "geunyeodeul"
+      },
+      "lt": {
+        "value": "Jos",
+        "description": "moteriškoji giminė, daugiskaita"
+      },
+      "lv": {
+        "value": "Viņas",
+        "description": "sieviešu dzimte, daudzskaitlis"
+      },
+      "mn": {
+        "value": "Тэд",
+        "description": "эмэгтэй бүлэг",
+        "romanization": "Ted"
+      },
+      "ms": {
+        "value": "Mereka",
+        "description": "kata ganti peribadi - wanita"
+      },
+      "nb": {
+        "value": "De",
+        "description": "feminin"
+      },
+      "nl": {
+        "value": "Zij",
+        "description": "vrouwen"
+      },
+      "pl": {
+        "value": "One"
+      },
+      "pt-BR": {
+        "value": "Elas"
+      },
+      "pt-PT": {
+        "value": "Elas"
+      },
+      "ro": {
+        "value": "Ele"
+      },
+      "ru": {
+        "value": "Они",
+        "description": "женщины",
+        "romanization": "Oni"
+      },
+      "sk": {
+        "value": "Ony"
+      },
+      "sl": {
+        "value": "One"
+      },
+      "sq": {
+        "value": "Ato"
+      },
+      "sv": {
+        "value": "De",
+        "description": "feminin"
+      },
+      "sw": {
+        "value": "Wao",
+        "description": "wanawake"
+      },
+      "th": {
+        "value": "พวกเธอ",
+        "romanization": "phuak thoe"
+      },
+      "tr": {
+        "value": "Onlar",
+        "description": "kadın"
+      },
+      "uk": {
+        "value": "Вони",
+        "description": "жінки",
+        "romanization": "Vony"
+      },
+      "ur": {
+        "value": "وہ",
+        "description": "مؤنث، جمع",
+        "romanization": "woh"
+      },
+      "uz": {
+        "value": "Ular",
+        "description": "ayol"
+      },
+      "vi": {
+        "value": "Họ",
+        "description": "nữ"
+      },
+      "zh": {
+        "value": "她们",
+        "romanization": "tāmen"
+      },
+      "not_applicable_to": [
+        "az",
+        "be",
+        "bg",
+        "bn",
+        "da",
+        "de",
+        "en",
+        "fa",
+        "fi",
+        "fil",
+        "ga",
+        "ha",
+        "hi",
+        "hu",
+        "id",
+        "it",
+        "mn",
+        "ms",
+        "nb",
+        "nl",
+        "ru",
+        "sv",
+        "sw",
+        "tr",
+        "uk",
+        "ur",
+        "uz",
+        "vi"
+      ]
+    },
+    "my": {
+      "ar": {
+        "value": "لي",
+        "romanization": "li"
+      },
+      "az": {
+        "value": "Mənim"
+      },
+      "be": {
+        "value": "Мой"
+      },
+      "bg": {
+        "value": "Мой",
+        "romanization": "Moy"
+      },
+      "bn": {
+        "value": "আমার",
+        "romanization": "amar"
+      },
+      "ca": {
+        "value": "El meu"
+      },
+      "cs": {
+        "value": "Můj"
+      },
+      "da": {
+        "value": "Min"
+      },
+      "de": {
+        "value": "mein"
+      },
+      "el": {
+        "value": "Μου",
+        "romanization": "Mou"
+      },
+      "en": {
+        "value": "My"
+      },
+      "es": {
+        "value": "Mi"
+      },
+      "fa": {
+        "value": "مال من",
+        "romanization": "mal-e man"
+      },
+      "fi": {
+        "value": "Minun"
+      },
+      "fil": {
+        "value": "Akin"
+      },
+      "fr": {
+        "value": "Mon"
+      },
+      "ga": {
+        "value": "Mo"
+      },
+      "ha": {
+        "value": "Nawa"
+      },
+      "he": {
+        "value": "שלי",
+        "romanization": "sheli"
+      },
+      "hi": {
+        "value": "मेरा",
+        "romanization": "merā"
+      },
+      "hu": {
+        "value": "Enyém"
+      },
+      "hr": {
+        "value": "Moj"
+      },
+      "id": {
+        "value": "Milikku"
+      },
+      "is": {
+        "value": "Minn"
+      },
+      "it": {
+        "value": "Mio"
+      },
+      "ja": {
+        "value": "私の",
+        "hiragana": "わたしの",
+        "katakana": "ワタシノ",
+        "kanji": "私の",
+        "romanization": "watashi no"
+      },
+      "ko": {
+        "value": "나의",
+        "romanization": "naui"
+      },
+      "lt": {
+        "value": "Mano"
+      },
+      "lv": {
+        "value": "Mans"
+      },
+      "mn": {
+        "value": "Миний",
+        "romanization": "Miniy"
+      },
+      "ms": {
+        "value": "Saya",
+        "description": "kata ganti posesif"
+      },
+      "nb": {
+        "value": "Min"
+      },
+      "nl": {
+        "value": "Mijn"
+      },
+      "pl": {
+        "value": "Mój"
+      },
+      "pt-BR": {
+        "value": "Meu"
+      },
+      "pt-PT": {
+        "value": "Meu"
+      },
+      "ro": {
+        "value": "Meu"
+      },
+      "ru": {
+        "value": "Мой",
+        "romanization": "Moy"
+      },
+      "sk": {
+        "value": "Môj"
+      },
+      "sl": {
+        "value": "Moj"
+      },
+      "sq": {
+        "value": "Im"
+      },
+      "sv": {
+        "value": "Min"
+      },
+      "sw": {
+        "value": "Yangu"
+      },
+      "th": {
+        "value": "ของฉัน",
+        "romanization": "khong chan"
+      },
+      "tr": {
+        "value": "Benim"
+      },
+      "uk": {
+        "value": "Мій",
+        "romanization": "Miy"
+      },
+      "ur": {
+        "value": "میرا",
+        "romanization": "merā"
+      },
+      "uz": {
+        "value": "Mening"
+      },
+      "vi": {
+        "value": "Của tôi"
+      },
+      "zh": {
+        "value": "我的",
+        "romanization": "wǒ de"
+      }
+    },
+    "your": {
+      "ar": {
+        "value": "لك",
+        "romanization": "laka"
+      },
+      "az": {
+        "value": "Sənin"
+      },
+      "be": {
+        "value": "Ваш"
+      },
+      "bg": {
+        "value": "Ваш",
+        "romanization": "Vash"
+      },
+      "bn": {
+        "value": "আপনার",
+        "romanization": "apnar"
+      },
+      "ca": {
+        "value": "El teu"
+      },
+      "cs": {
+        "value": "Tvůj"
+      },
+      "da": {
+        "value": "Din"
+      },
+      "de": {
+        "value": "dein"
+      },
+      "el": {
+        "value": "Σου",
+        "romanization": "Sou"
+      },
+      "en": {
+        "value": "Your"
+      },
+      "es": {
+        "value": "Tu",
+        "similar": "you_singular"
+      },
+      "fa": {
+        "value": "مال تو",
+        "romanization": "mal-e to"
+      },
+      "fi": {
+        "value": "Sinun"
+      },
+      "fil": {
+        "value": "Iyo"
+      },
+      "fr": {
+        "value": "Ton"
+      },
+      "ga": {
+        "value": "Do"
+      },
+      "ha": {
+        "value": "Naka"
+      },
+      "he": {
+        "value": "שלך",
+        "romanization": "shelakha"
+      },
+      "hi": {
+        "value": "आपका",
+        "romanization": "āpakā"
+      },
+      "hu": {
+        "value": "Tiéd"
+      },
+      "hr": {
+        "value": "Tvoj"
+      },
+      "id": {
+        "value": "Milikmu"
+      },
+      "is": {
+        "value": "Þinn"
+      },
+      "it": {
+        "value": "Tuo"
+      },
+      "ja": {
+        "value": "あなたの",
+        "hiragana": "あなたの",
+        "katakana": "アナタノ",
+        "kanji": "貴方の",
+        "romanization": "anata no"
+      },
+      "ko": {
+        "value": "너의",
+        "romanization": "neoui"
+      },
+      "lt": {
+        "value": "Tavo"
+      },
+      "lv": {
+        "value": "Tavs"
+      },
+      "mn": {
+        "value": "Чиний",
+        "romanization": "Chiniy"
+      },
+      "ms": {
+        "value": "Anda",
+        "description": "kata ganti posesif"
+      },
+      "nb": {
+        "value": "Din"
+      },
+      "nl": {
+        "value": "Jouw"
+      },
+      "pl": {
+        "value": "Twój"
+      },
+      "pt-BR": {
+        "value": "Seu"
+      },
+      "pt-PT": {
+        "value": "Teu"
+      },
+      "ro": {
+        "value": "Tău"
+      },
+      "ru": {
+        "value": "Твой",
+        "romanization": "Tvoy"
+      },
+      "sk": {
+        "value": "Tvoj"
+      },
+      "sl": {
+        "value": "Tvoj"
+      },
+      "sq": {
+        "value": "Yt"
+      },
+      "sv": {
+        "value": "Din"
+      },
+      "sw": {
+        "value": "Yako"
+      },
+      "th": {
+        "value": "ของคุณ",
+        "romanization": "khong khun"
+      },
+      "tr": {
+        "value": "Senin"
+      },
+      "uk": {
+        "value": "Твій",
+        "romanization": "Tviy"
+      },
+      "ur": {
+        "value": "آپ کا",
+        "romanization": "āp kā"
+      },
+      "uz": {
+        "value": "Sening"
+      },
+      "vi": {
+        "value": "Của bạn"
+      },
+      "zh": {
+        "value": "你的",
+        "romanization": "nǐ de"
+      }
+    },
+    "his": {
+      "ar": {
+        "value": "له",
+        "romanization": "lahu"
+      },
+      "az": {
+        "value": "Onun",
+        "description": "kişinin"
+      },
+      "be": {
+        "value": "Яго"
+      },
+      "bg": {
+        "value": "Негов",
+        "romanization": "Negov"
+      },
+      "bn": {
+        "value": "তার",
+        "description": "পুরুষের",
+        "romanization": "tar"
+      },
+      "ca": {
+        "value": "El seu",
+        "description": "Ell"
+      },
+      "cs": {
+        "value": "Jeho"
+      },
+      "da": {
+        "value": "Hans"
+      },
+      "de": {
+        "value": "sein"
+      },
+      "el": {
+        "value": "Του",
+        "romanization": "Tou"
+      },
+      "en": {
+        "value": "His"
+      },
+      "es": {
+        "value": "Su",
+        "description": "singular - masculino"
+      },
+      "fa": {
+        "value": "مال او",
+        "description": "ضمایر ملکی - مردانه",
+        "romanization": "mal-e u"
+      },
+      "fi": {
+        "value": "Hänen",
+        "description": "maskuliininen"
+      },
+      "fil": {
+        "value": "Kanya",
+        "description": "lalaki"
+      },
+      "fr": {
+        "value": "Son"
+      },
+      "ga": {
+        "value": "A",
+        "description": "firinscneach - uatha"
+      },
+      "ha": {
+        "value": "Nasa"
+      },
+      "he": {
+        "value": "שלו",
+        "romanization": "shelo"
+      },
+      "hi": {
+        "value": "उसका",
+        "description": "पुरुष",
+        "romanization": "uskā"
+      },
+      "hu": {
+        "value": "Övé",
+        "description": "férfi"
+      },
+      "hr": {
+        "value": "Njegov"
+      },
+      "id": {
+        "value": "Miliknya",
+        "description": "kata ganti posesif - pria"
+      },
+      "is": {
+        "value": "Hans"
+      },
+      "it": {
+        "value": "Suo",
+        "description": "di lui"
+      },
+      "ja": {
+        "value": "彼の",
+        "hiragana": "かれの",
+        "katakana": "カレノ",
+        "kanji": "彼の",
+        "romanization": "kare no"
+      },
+      "ko": {
+        "value": "그의",
+        "romanization": "geuui"
+      },
+      "lt": {
+        "value": "Jo"
+      },
+      "lv": {
+        "value": "Viņa",
+        "description": "vīriešu dzimte, vienskaitļa ģenitīvs"
+      },
+      "mn": {
+        "value": "Түүний",
+        "description": "эрэгтэй хүний харьяалал",
+        "romanization": "Tüüniy"
+      },
+      "ms": {
+        "value": "Dia",
+        "description": "kata ganti posesif - lelaki"
+      },
+      "nb": {
+        "value": "Hans"
+      },
+      "nl": {
+        "value": "Zijn"
+      },
+      "pl": {
+        "value": "Jego"
+      },
+      "pt-BR": {
+        "value": "Dele"
+      },
+      "pt-PT": {
+        "value": "Dele"
+      },
+      "ro": {
+        "value": "Lui"
+      },
+      "ru": {
+        "value": "Его",
+        "romanization": "Yego"
+      },
+      "sk": {
+        "value": "Jeho"
+      },
+      "sl": {
+        "value": "Njegov"
+      },
+      "sq": {
+        "value": "I tij"
+      },
+      "sv": {
+        "value": "Hans"
+      },
+      "sw": {
+        "value": "Yake",
+        "description": "ya mwanaume"
+      },
+      "th": {
+        "value": "ของเขา",
+        "romanization": "khong khao"
+      },
+      "tr": {
+        "value": "Onun",
+        "description": "erkek"
+      },
+      "uk": {
+        "value": "Його",
+        "romanization": "Yoho"
+      },
+      "ur": {
+        "value": "اس کا",
+        "description": "مذکر",
+        "romanization": "us kā"
+      },
+      "uz": {
+        "value": "Uning",
+        "description": "erkakning"
+      },
+      "vi": {
+        "value": "Của anh ấy"
+      },
+      "zh": {
+        "value": "他的",
+        "romanization": "tā de"
+      },
+      "not_applicable_to": [
+        "az",
+        "bn",
+        "ca",
+        "es",
+        "fa",
+        "fi",
+        "fil",
+        "ga",
+        "hi",
+        "hu",
+        "id",
+        "it",
+        "mn",
+        "ms",
+        "sw",
+        "tr",
+        "ur",
+        "uz"
+      ]
+    },
+    "her": {
+      "ar": {
+        "value": "لها",
+        "romanization": "laha"
+      },
+      "az": {
+        "value": "Onun",
+        "description": "qadının"
+      },
+      "be": {
+        "value": "Яе"
+      },
+      "bg": {
+        "value": "Неин",
+        "romanization": "Nein"
+      },
+      "bn": {
+        "value": "তার",
+        "description": "মহিলার",
+        "romanization": "tar"
+      },
+      "ca": {
+        "value": "El seu",
+        "description": "Ella"
+      },
+      "cs": {
+        "value": "Její"
+      },
+      "da": {
+        "value": "Hendes"
+      },
+      "de": {
+        "value": "ihr",
+        "description": "Possessivpronomen - weiblich - Singular"
+      },
+      "el": {
+        "value": "Της",
+        "romanization": "Tis"
+      },
+      "en": {
+        "value": "Her"
+      },
+      "es": {
+        "value": "Su",
+        "description": "singular - femenino"
+      },
+      "fa": {
+        "value": "مال او",
+        "description": "ضمایر ملکی - زنانه",
+        "romanization": "mal-e u"
+      },
+      "fi": {
+        "value": "Hänen",
+        "description": "feminiininen"
+      },
+      "fil": {
+        "value": "Kanya",
+        "description": "babae"
+      },
+      "fr": {
+        "value": "Sa"
+      },
+      "ga": {
+        "value": "A",
+        "description": "baininscneach - uatha"
+      },
+      "ha": {
+        "value": "Nata"
+      },
+      "he": {
+        "value": "שלה",
+        "romanization": "shela"
+      },
+      "hi": {
+        "value": "उसका",
+        "description": "स्त्री",
+        "romanization": "uskā"
+      },
+      "hu": {
+        "value": "Övé",
+        "description": "nő"
+      },
+      "hr": {
+        "value": "Njezin"
+      },
+      "id": {
+        "value": "Miliknya",
+        "description": "kata ganti posesif - wanita"
+      },
+      "is": {
+        "value": "Hennar"
+      },
+      "it": {
+        "value": "Suo",
+        "description": "di lei"
+      },
+      "ja": {
+        "value": "彼女の",
+        "hiragana": "かのじょの",
+        "katakana": "カノジョノ",
+        "kanji": "彼女の",
+        "romanization": "kanojo no"
+      },
+      "ko": {
+        "value": "그녀의",
+        "romanization": "geunyeoui"
+      },
+      "lt": {
+        "value": "Jos",
+        "description": "moteriškoji giminė, vienaskaitos kilmininkas"
+      },
+      "lv": {
+        "value": "Viņas",
+        "description": "sieviešu dzimte, vienskaitļa ģenitīvs"
+      },
+      "mn": {
+        "value": "Түүний",
+        "description": "эмэгтэй хүний харьяалал",
+        "romanization": "Tüüniy"
+      },
+      "ms": {
+        "value": "Dia",
+        "description": "kata ganti posesif - wanita"
+      },
+      "nb": {
+        "value": "Hennes"
+      },
+      "nl": {
+        "value": "Haar"
+      },
+      "pl": {
+        "value": "Jej"
+      },
+      "pt-BR": {
+        "value": "Dela"
+      },
+      "pt-PT": {
+        "value": "Dela"
+      },
+      "ro": {
+        "value": "Ei",
+        "description": "pronume posesiv - singular - feminin"
+      },
+      "ru": {
+        "value": "Её",
+        "romanization": "Yeyë"
+      },
+      "sk": {
+        "value": "Jej"
+      },
+      "sl": {
+        "value": "Njen"
+      },
+      "sq": {
+        "value": "I saj"
+      },
+      "sv": {
+        "value": "Hennes"
+      },
+      "sw": {
+        "value": "Yake",
+        "description": "ya mwanamke"
+      },
+      "th": {
+        "value": "ของเธอ",
+        "romanization": "khong thoe"
+      },
+      "tr": {
+        "value": "Onun",
+        "description": "kadın"
+      },
+      "uk": {
+        "value": "Її",
+        "romanization": "Yiyi"
+      },
+      "ur": {
+        "value": "اس کا",
+        "description": "مؤنث",
+        "romanization": "us kā"
+      },
+      "uz": {
+        "value": "Uning",
+        "description": "ayolning"
+      },
+      "vi": {
+        "value": "Của cô ấy"
+      },
+      "zh": {
+        "value": "她的",
+        "romanization": "tā de"
+      },
+      "not_applicable_to": [
+        "az",
+        "bn",
+        "ca",
+        "es",
+        "fa",
+        "fi",
+        "fil",
+        "ga",
+        "hi",
+        "hu",
+        "id",
+        "it",
+        "mn",
+        "ms",
+        "sw",
+        "tr",
+        "ur",
+        "uz"
+      ]
+    },
+    "his_her": {
+      "ar": {
+        "value": "له/لها",
+        "romanization": "lahu/laha"
+      },
+      "az": {
+        "value": "Onun"
+      },
+      "be": {
+        "value": "Яго/Яе"
+      },
+      "bg": {
+        "value": "Негов/Неин",
+        "romanization": "Negov/Nein"
+      },
+      "bn": {
+        "value": "তার",
+        "romanization": "tar"
+      },
+      "ca": {
+        "value": "El seu",
+        "description": "Ell/Ella"
+      },
+      "cs": {
+        "value": "Jeho/Její"
+      },
+      "da": {
+        "value": "Hans/Hendes"
+      },
+      "de": {
+        "value": "sein/ihr"
+      },
+      "el": {
+        "value": "Του/Της",
+        "romanization": "Tou/Tis"
+      },
+      "en": {
+        "value": "His/Her"
+      },
+      "es": {
+        "value": "Su",
+        "description": "singular"
+      },
+      "fa": {
+        "value": "مال او",
+        "romanization": "mal-e u"
+      },
+      "fi": {
+        "value": "Hänen"
+      },
+      "fil": {
+        "value": "Kanya"
+      },
+      "fr": {
+        "value": "Son/Sa"
+      },
+      "ga": {
+        "value": "A",
+        "description": "uatha"
+      },
+      "ha": {
+        "value": "Nasa/Nata"
+      },
+      "he": {
+        "value": "שלו/שלה",
+        "romanization": "shelo/shela"
+      },
+      "hi": {
+        "value": "उसका",
+        "romanization": "uskā"
+      },
+      "hu": {
+        "value": "Övé"
+      },
+      "hr": {
+        "value": "Njegov/Njezin"
+      },
+      "id": {
+        "value": "Miliknya"
+      },
+      "is": {
+        "value": "Hans/Hennar"
+      },
+      "it": {
+        "value": "Suo"
+      },
+      "ja": {
+        "value": "彼の/彼女の",
+        "hiragana": "かれの/かのじょの",
+        "katakana": "カレノ/カノジョノ",
+        "kanji": "彼の/彼女の",
+        "romanization": "kare no/kanojo no"
+      },
+      "ko": {
+        "value": "그의/그녀의",
+        "romanization": "geuui/geunyeoui"
+      },
+      "lt": {
+        "value": "Jo/Jos"
+      },
+      "lv": {
+        "value": "Viņa/Viņas"
+      },
+      "mn": {
+        "value": "Түүний",
+        "romanization": "Tüüniy"
+      },
+      "ms": {
+        "value": "Dia",
+        "description": "kata ganti posesif - lelaki/wanita"
+      },
+      "nb": {
+        "value": "Hans/Hennes"
+      },
+      "nl": {
+        "value": "Zijn/Haar"
+      },
+      "pl": {
+        "value": "Jego/Jej"
+      },
+      "pt-BR": {
+        "value": "Dele/Dela"
+      },
+      "pt-PT": {
+        "value": "Dele/Dela"
+      },
+      "ro": {
+        "value": "Lui/Ei"
+      },
+      "ru": {
+        "value": "Его/Её",
+        "romanization": "Yego/Yeyë"
+      },
+      "sk": {
+        "value": "Jeho/Jej"
+      },
+      "sl": {
+        "value": "Njegov/Njen"
+      },
+      "sq": {
+        "value": "I tij/E saj"
+      },
+      "sv": {
+        "value": "Hans/Hennes"
+      },
+      "sw": {
+        "value": "Yake"
+      },
+      "th": {
+        "value": "ของเขา/ของเธอ",
+        "romanization": "khong khao/khong thoe"
+      },
+      "tr": {
+        "value": "Onun"
+      },
+      "uk": {
+        "value": "Його/Її",
+        "romanization": "Yoho/Yiyi"
+      },
+      "ur": {
+        "value": "اس کا",
+        "romanization": "us kā"
+      },
+      "uz": {
+        "value": "Uning"
+      },
+      "vi": {
+        "value": "Của anh ấy/Của cô ấy"
+      },
+      "zh": {
+        "value": "他的/她的",
+        "romanization": "tā de"
+      },
+      "not_applicable_to": [
+        "ar",
+        "be",
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "fr",
+        "ha",
+        "he",
+        "hr",
+        "is",
+        "ja",
+        "ko",
+        "lt",
+        "lv",
+        "nb",
+        "nl",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sq",
+        "sv",
+        "th",
+        "uk",
+        "vi",
+        "zh"
+      ]
+    },
+    "our": {
+      "ar": {
+        "value": "لنا",
+        "romanization": "lana"
+      },
+      "az": {
+        "value": "Bizim"
+      },
+      "be": {
+        "value": "Наш"
+      },
+      "bg": {
+        "value": "Наш",
+        "romanization": "Nash"
+      },
+      "bn": {
+        "value": "আমাদের",
+        "romanization": "amader"
+      },
+      "ca": {
+        "value": "El nostre"
+      },
+      "cs": {
+        "value": "Náš"
+      },
+      "da": {
+        "value": "Vores"
+      },
+      "de": {
+        "value": "unser"
+      },
+      "el": {
+        "value": "Μας",
+        "romanization": "Mas"
+      },
+      "en": {
+        "value": "Our"
+      },
+      "es": {
+        "value": "Nuestro"
+      },
+      "fa": {
+        "value": "مال ما",
+        "romanization": "mal-e ma"
+      },
+      "fi": {
+        "value": "Meidän"
+      },
+      "fil": {
+        "value": "Atin"
+      },
+      "fr": {
+        "value": "Notre"
+      },
+      "ga": {
+        "value": "Ár"
+      },
+      "ha": {
+        "value": "Namu"
+      },
+      "he": {
+        "value": "שלנו",
+        "romanization": "shelanu"
+      },
+      "hi": {
+        "value": "हमारा",
+        "romanization": "hamārā"
+      },
+      "hu": {
+        "value": "Miénk"
+      },
+      "hr": {
+        "value": "Naš"
+      },
+      "id": {
+        "value": "Milik kita"
+      },
+      "is": {
+        "value": "Okkar"
+      },
+      "it": {
+        "value": "Nostro"
+      },
+      "ja": {
+        "value": "私たちの",
+        "hiragana": "わたしたちの",
+        "katakana": "ワタシタチノ",
+        "kanji": "私たちの",
+        "romanization": "watashitachi no"
+      },
+      "ko": {
+        "value": "우리의",
+        "romanization": "uriui"
+      },
+      "lt": {
+        "value": "Mūsų"
+      },
+      "lv": {
+        "value": "Mūsu"
+      },
+      "mn": {
+        "value": "Бидний",
+        "romanization": "Bidniy"
+      },
+      "ms": {
+        "value": "Kita",
+        "description": "kata ganti posesif"
+      },
+      "nb": {
+        "value": "Vår"
+      },
+      "nl": {
+        "value": "Onze"
+      },
+      "pl": {
+        "value": "Nasz"
+      },
+      "pt-BR": {
+        "value": "Nosso"
+      },
+      "pt-PT": {
+        "value": "Nosso"
+      },
+      "ro": {
+        "value": "Nostru"
+      },
+      "ru": {
+        "value": "Наш",
+        "romanization": "Nash"
+      },
+      "sk": {
+        "value": "Náš"
+      },
+      "sl": {
+        "value": "Naš"
+      },
+      "sq": {
+        "value": "Ynë"
+      },
+      "sv": {
+        "value": "Vår"
+      },
+      "sw": {
+        "value": "Yetu"
+      },
+      "th": {
+        "value": "ของเรา",
+        "romanization": "khong rao"
+      },
+      "tr": {
+        "value": "Bizim"
+      },
+      "uk": {
+        "value": "Наш",
+        "romanization": "Nash"
+      },
+      "ur": {
+        "value": "ہمارا",
+        "romanization": "hamārā"
+      },
+      "uz": {
+        "value": "Bizning"
+      },
+      "vi": {
+        "value": "Của chúng ta"
+      },
+      "zh": {
+        "value": "我们的",
+        "romanization": "wǒmen de"
+      }
+    },
+    "their": {
+      "ar": {
+        "value": "لهم",
+        "romanization": "lahum"
+      },
+      "az": {
+        "value": "Onların"
+      },
+      "be": {
+        "value": "Іх"
+      },
+      "bg": {
+        "value": "Техен",
+        "romanization": "Tehen"
+      },
+      "bn": {
+        "value": "তাদের",
+        "romanization": "tader"
+      },
+      "ca": {
+        "value": "El seu",
+        "description": "Ells/Elles"
+      },
+      "cs": {
+        "value": "Jejich"
+      },
+      "da": {
+        "value": "Deres"
+      },
+      "de": {
+        "value": "ihr",
+        "description": "Possessivpronomen - Plural"
+      },
+      "el": {
+        "value": "Τους",
+        "romanization": "Tous"
+      },
+      "en": {
+        "value": "Their"
+      },
+      "es": {
+        "value": "Su",
+        "description": "plural"
+      },
+      "fa": {
+        "value": "مال آنها",
+        "romanization": "mal-e anha"
+      },
+      "fi": {
+        "value": "Heidän"
+      },
+      "fil": {
+        "value": "Kanila"
+      },
+      "fr": {
+        "value": "Leur"
+      },
+      "ga": {
+        "value": "A",
+        "description": "iolra"
+      },
+      "ha": {
+        "value": "Nasu"
+      },
+      "he": {
+        "value": "שלהם",
+        "romanization": "shelahem"
+      },
+      "hi": {
+        "value": "उनका",
+        "romanization": "unakā"
+      },
+      "hu": {
+        "value": "Övék"
+      },
+      "hr": {
+        "value": "Njihov"
+      },
+      "id": {
+        "value": "Milik mereka"
+      },
+      "is": {
+        "value": "Þeirra"
+      },
+      "it": {
+        "value": "Loro",
+        "description": "possessivo"
+      },
+      "ja": {
+        "value": "彼らの",
+        "hiragana": "かれらの",
+        "katakana": "カレラノ",
+        "kanji": "彼らの",
+        "romanization": "karera no"
+      },
+      "ko": {
+        "value": "그들의",
+        "romanization": "geudeurui"
+      },
+      "lt": {
+        "value": "Jų"
+      },
+      "lv": {
+        "value": "Viņu"
+      },
+      "mn": {
+        "value": "Тэдний",
+        "romanization": "Tedniy"
+      },
+      "ms": {
+        "value": "Mereka",
+        "description": "kata ganti posesif"
+      },
+      "nb": {
+        "value": "Deres"
+      },
+      "nl": {
+        "value": "Hun"
+      },
+      "pl": {
+        "value": "Ich"
+      },
+      "pt-BR": {
+        "value": "Deles"
+      },
+      "pt-PT": {
+        "value": "Deles"
+      },
+      "ro": {
+        "value": "Lor"
+      },
+      "ru": {
+        "value": "Их",
+        "romanization": "Ikh"
+      },
+      "sk": {
+        "value": "Ich"
+      },
+      "sl": {
+        "value": "Njihov"
+      },
+      "sq": {
+        "value": "I tyre"
+      },
+      "sv": {
+        "value": "Deras"
+      },
+      "sw": {
+        "value": "Yao"
+      },
+      "th": {
+        "value": "ของพวกเขา",
+        "romanization": "khong phuak khao"
+      },
+      "tr": {
+        "value": "Onların"
+      },
+      "uk": {
+        "value": "Їхній",
+        "romanization": "Yikhniy"
+      },
+      "ur": {
+        "value": "ان کا",
+        "romanization": "un kā"
+      },
+      "uz": {
+        "value": "Ularning"
+      },
+      "vi": {
+        "value": "Của họ"
+      },
+      "zh": {
+        "value": "他们的",
+        "romanization": "tāmen de"
+      }
+    }
+  }
+}

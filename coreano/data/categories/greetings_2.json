@@ -1,0 +1,1362 @@
+{
+  "default": {
+    "welcome": {
+      "ar": {
+        "value": "أهلا بك",
+        "romanization": "ahlan bika"
+      },
+      "az": {
+        "value": "Xoş gəlmisiniz"
+      },
+      "be": {
+        "value": "Вітаем"
+      },
+      "bg": {
+        "value": "Добре дошли",
+        "romanization": "Dobre doshli"
+      },
+      "bn": {
+        "value": "স্বাগতম",
+        "romanization": "sbagotom"
+      },
+      "ca": {
+        "value": "Benvingut"
+      },
+      "cs": {
+        "value": "Vítejte"
+      },
+      "da": {
+        "value": "Velkommen"
+      },
+      "de": {
+        "value": "Willkommen"
+      },
+      "el": {
+        "value": "Καλώς ήρθατε",
+        "romanization": "Kalos irthate"
+      },
+      "en": {
+        "value": "Welcome"
+      },
+      "es": {
+        "value": "Bienvenido"
+      },
+      "fa": {
+        "value": "خوش‌آمدید",
+        "romanization": "khosh amadid"
+      },
+      "fi": {
+        "value": "Tervetuloa"
+      },
+      "fil": {
+        "value": "Maligayang pagdating"
+      },
+      "fr": {
+        "value": "Bienvenue"
+      },
+      "ga": {
+        "value": "Fáilte"
+      },
+      "ha": {
+        "value": "Barka da zuwa"
+      },
+      "he": {
+        "value": "ברוך הבא",
+        "romanization": "barukh haba"
+      },
+      "hi": {
+        "value": "स्वागत",
+        "romanization": "svāgat"
+      },
+      "hu": {
+        "value": "Üdvözlünk"
+      },
+      "hr": {
+        "value": "Dobrodošli"
+      },
+      "id": {
+        "value": "Selamat datang"
+      },
+      "is": {
+        "value": "Velkomin"
+      },
+      "it": {
+        "value": "Benvenuto"
+      },
+      "ja": {
+        "value": "ようこそ",
+        "hiragana": "ようこそ",
+        "katakana": "ヨウコソ",
+        "romanization": "yōkoso"
+      },
+      "ko": {
+        "value": "환영합니다",
+        "romanization": "hwanyeonghamnida"
+      },
+      "lt": {
+        "value": "Sveiki atvykę"
+      },
+      "lv": {
+        "value": "Laipni lūdzam"
+      },
+      "mn": {
+        "value": "Тавтай морил",
+        "romanization": "Tavtay moril"
+      },
+      "ms": {
+        "value": "Selamat datang"
+      },
+      "nb": {
+        "value": "Velkommen"
+      },
+      "nl": {
+        "value": "Welkom"
+      },
+      "pl": {
+        "value": "Witaj"
+      },
+      "pt-BR": {
+        "value": "Bem-vindo"
+      },
+      "pt-PT": {
+        "value": "Bem-vindo"
+      },
+      "ro": {
+        "value": "Bine ai venit"
+      },
+      "ru": {
+        "value": "Добро пожаловать",
+        "romanization": "Dobro pozhalovat"
+      },
+      "sk": {
+        "value": "Vitajte"
+      },
+      "sl": {
+        "value": "Dobrodošli"
+      },
+      "sq": {
+        "value": "Mirë se vini"
+      },
+      "sv": {
+        "value": "Välkommen"
+      },
+      "sw": {
+        "value": "Karibu"
+      },
+      "th": {
+        "value": "ยินดีต้อนรับ",
+        "romanization": "yindi tonrap"
+      },
+      "tr": {
+        "value": "Hoş geldin"
+      },
+      "uk": {
+        "value": "Ласкаво просимо",
+        "romanization": "Laskavo prosymo"
+      },
+      "ur": {
+        "value": "خوش آمدید",
+        "romanization": "khush āmdīd"
+      },
+      "uz": {
+        "value": "Xush kelibsiz"
+      },
+      "vi": {
+        "value": "Chào mừng"
+      },
+      "zh": {
+        "value": "欢迎",
+        "romanization": "huānyíng"
+      }
+    },
+    "nice_to_meet_you": {
+      "ar": {
+        "value": "تشرفت بمعرفتك",
+        "romanization": "tasharraftu bima'rifatika"
+      },
+      "az": {
+        "value": "Tanış olduğuma şadam"
+      },
+      "be": {
+        "value": "Рады пазнаёміцца"
+      },
+      "bg": {
+        "value": "Приятно ми е",
+        "romanization": "Priyatno mi e"
+      },
+      "bn": {
+        "value": "আপনার সাথে পরিচিত হতে পেরে খুশি হয়েছি",
+        "romanization": "apnar sathe porichit hote pere khushi hoyechhi"
+      },
+      "ca": {
+        "value": "Encantat de conèixer-te"
+      },
+      "cs": {
+        "value": "Těší mě"
+      },
+      "da": {
+        "value": "Rart at møde dig"
+      },
+      "de": {
+        "value": "Freut mich"
+      },
+      "el": {
+        "value": "Χαίρω πολύ",
+        "romanization": "Chairo poly"
+      },
+      "en": {
+        "value": "Nice to meet you"
+      },
+      "es": {
+        "value": "Encantado de conocerte"
+      },
+      "fa": {
+        "value": "از آشنایی با شما خوشبختم",
+        "romanization": "az ashnayi ba shoma khoshbakhtam"
+      },
+      "fi": {
+        "value": "Hauska tavata"
+      },
+      "fil": {
+        "value": "Ikinagagalak kitang makilala"
+      },
+      "fr": {
+        "value": "Enchanté"
+      },
+      "ga": {
+        "value": "Tá áthas orm bualadh leat"
+      },
+      "ha": {
+        "value": "Na ji dadin haduwa da kai"
+      },
+      "he": {
+        "value": "נעים להכיר",
+        "romanization": "na'im lehakir"
+      },
+      "hi": {
+        "value": "आपसे मिलकर खुशी हुई",
+        "romanization": "āpse milkar khushī huī"
+      },
+      "hu": {
+        "value": "Örvendek"
+      },
+      "hr": {
+        "value": "Drago mi je"
+      },
+      "id": {
+        "value": "Senang bertemu Anda"
+      },
+      "is": {
+        "value": "Gaman að kynnast þér"
+      },
+      "it": {
+        "value": "Piacere di conoscerti"
+      },
+      "ja": {
+        "value": "はじめまして",
+        "hiragana": "はじめまして",
+        "katakana": "ハジメマシテ",
+        "romanization": "hajimemashite"
+      },
+      "ko": {
+        "value": "만나서 반갑습니다",
+        "romanization": "mannaseo bangapseumnida"
+      },
+      "lt": {
+        "value": "Malonu susipažinti"
+      },
+      "lv": {
+        "value": "Prieks iepazīties"
+      },
+      "mn": {
+        "value": "Танилцсандаа таатай байна",
+        "romanization": "Taniltssandaa taatay bayna"
+      },
+      "ms": {
+        "value": "Senang berjumpa dengan anda"
+      },
+      "nb": {
+        "value": "Hyggelig å møte deg"
+      },
+      "nl": {
+        "value": "Aangenaam kennis te maken"
+      },
+      "pl": {
+        "value": "Miło mi cię poznać"
+      },
+      "pt-BR": {
+        "value": "Prazer em conhecer"
+      },
+      "pt-PT": {
+        "value": "Muito prazer"
+      },
+      "ro": {
+        "value": "Îmi pare bine de cunoștință"
+      },
+      "ru": {
+        "value": "Приятно познакомиться",
+        "romanization": "Priyatno poznakomitsya"
+      },
+      "sk": {
+        "value": "Teší ma"
+      },
+      "sl": {
+        "value": "Me veseli"
+      },
+      "sq": {
+        "value": "Gëzohem që u njohëm"
+      },
+      "sv": {
+        "value": "Trevligt att träffas"
+      },
+      "sw": {
+        "value": "Nimefurahi kukutana nawe"
+      },
+      "th": {
+        "value": "ยินดีที่ได้รู้จัก",
+        "romanization": "yindi thi dai ru chak"
+      },
+      "tr": {
+        "value": "Memnun oldum"
+      },
+      "uk": {
+        "value": "Приємно познайомитися",
+        "romanization": "Pryyemno poznayomytysya"
+      },
+      "ur": {
+        "value": "آپ سے مل کر خوشی ہوئی",
+        "romanization": "āp se mil kar khushī huī"
+      },
+      "uz": {
+        "value": "Tanishganimdan xursandman"
+      },
+      "vi": {
+        "value": "Rất vui được gặp bạn"
+      },
+      "zh": {
+        "value": "很高兴认识你",
+        "romanization": "hěn gāoxìng rènshí nǐ"
+      }
+    },
+    "see_you_soon": {
+      "ar": {
+        "value": "أراك قريبا",
+        "romanization": "araka qariban"
+      },
+      "az": {
+        "value": "Tezliklə görüşərik"
+      },
+      "be": {
+        "value": "Да хуткай сустрэчы"
+      },
+      "bg": {
+        "value": "До скоро",
+        "romanization": "Do skoro"
+      },
+      "bn": {
+        "value": "শীঘ্রই দেখা হবে",
+        "romanization": "shighroi dekha hobe"
+      },
+      "ca": {
+        "value": "Fins aviat"
+      },
+      "cs": {
+        "value": "Brzy se uvidíme"
+      },
+      "da": {
+        "value": "Vi ses snart"
+      },
+      "de": {
+        "value": "Bis bald"
+      },
+      "el": {
+        "value": "Τα λέμε σύντομα",
+        "romanization": "Ta leme syndoma"
+      },
+      "en": {
+        "value": "See you soon"
+      },
+      "es": {
+        "value": "Hasta pronto"
+      },
+      "fa": {
+        "value": "به امید دیدار",
+        "romanization": "be omid-e didar"
+      },
+      "fi": {
+        "value": "Nähdään pian"
+      },
+      "fil": {
+        "value": "Hanggang sa muli"
+      },
+      "fr": {
+        "value": "À bientôt"
+      },
+      "ga": {
+        "value": "Slán go fóill"
+      },
+      "ha": {
+        "value": "Sai an jima"
+      },
+      "he": {
+        "value": "נתראה בקרוב",
+        "romanization": "nitra'e bekarov"
+      },
+      "hi": {
+        "value": "जल्द ही फिर मिलेंगे",
+        "romanization": "jald hī phir milenge"
+      },
+      "hu": {
+        "value": "Hamarosan találkozunk"
+      },
+      "hr": {
+        "value": "Vidimo se uskoro"
+      },
+      "id": {
+        "value": "Sampai jumpa lagi"
+      },
+      "is": {
+        "value": "Sjáumst fljótlega"
+      },
+      "it": {
+        "value": "Ci vediamo presto"
+      },
+      "ja": {
+        "value": "また後で",
+        "hiragana": "またあとで",
+        "katakana": "マタアトデ",
+        "kanji": "また後で",
+        "romanization": "mata ato de"
+      },
+      "ko": {
+        "value": "이따 봐요",
+        "romanization": "itta bwayo"
+      },
+      "lt": {
+        "value": "Iki pasimatymo"
+      },
+      "lv": {
+        "value": "Uz drīzu redzēšanos"
+      },
+      "mn": {
+        "value": "Удахгүй уулзъя",
+        "romanization": "Udakhgüy uulzya"
+      },
+      "ms": {
+        "value": "Jumpa lagi"
+      },
+      "nb": {
+        "value": "Vi ses snart"
+      },
+      "nl": {
+        "value": "Tot snel"
+      },
+      "pl": {
+        "value": "Do zobaczenia wkrótce"
+      },
+      "pt-BR": {
+        "value": "Até logo"
+      },
+      "pt-PT": {
+        "value": "Até logo"
+      },
+      "ro": {
+        "value": "Pe curând"
+      },
+      "ru": {
+        "value": "До скорого",
+        "romanization": "Do skorogo"
+      },
+      "sk": {
+        "value": "Uvidíme sa čoskoro"
+      },
+      "sl": {
+        "value": "Se vidimo kmalu"
+      },
+      "sq": {
+        "value": "Shihemi së shpejti"
+      },
+      "sv": {
+        "value": "Vi ses snart"
+      },
+      "sw": {
+        "value": "Tutaonana hivi karibuni"
+      },
+      "th": {
+        "value": "แล้วเจอกัน",
+        "romanization": "laeo choe kan"
+      },
+      "tr": {
+        "value": "Yakında görüşürüz"
+      },
+      "uk": {
+        "value": "До зустрічі",
+        "romanization": "Do zustrichi"
+      },
+      "ur": {
+        "value": "جلد ملیں گے",
+        "romanization": "jald milenge"
+      },
+      "uz": {
+        "value": "Tez orada ko‘rishamiz"
+      },
+      "vi": {
+        "value": "Hẹn gặp lại"
+      },
+      "zh": {
+        "value": "回头见",
+        "romanization": "huítóu jiàn"
+      }
+    },
+    "good_luck": {
+      "ar": {
+        "value": "حظا سعيدا",
+        "romanization": "hazzan sa'idan"
+      },
+      "az": {
+        "value": "Uğurlar"
+      },
+      "be": {
+        "value": "Шчасця"
+      },
+      "bg": {
+        "value": "Късмет",
+        "romanization": "Kasmet"
+      },
+      "bn": {
+        "value": "শুভকামনা",
+        "romanization": "shubhkamna"
+      },
+      "ca": {
+        "value": "Bona sort"
+      },
+      "cs": {
+        "value": "Hodně štěstí"
+      },
+      "da": {
+        "value": "Held og lykke"
+      },
+      "de": {
+        "value": "Viel Glück"
+      },
+      "el": {
+        "value": "Καλή τύχη",
+        "romanization": "Kali tychi"
+      },
+      "en": {
+        "value": "Good luck"
+      },
+      "es": {
+        "value": "Buena suerte"
+      },
+      "fa": {
+        "value": "موفق باشید",
+        "romanization": "movafagh bashid"
+      },
+      "fi": {
+        "value": "Onnea"
+      },
+      "fil": {
+        "value": "Suwertehin ka sana"
+      },
+      "fr": {
+        "value": "Bonne chance"
+      },
+      "ga": {
+        "value": "Ádh mór"
+      },
+      "ha": {
+        "value": "Sa’a"
+      },
+      "he": {
+        "value": "בהצלחה",
+        "romanization": "behatslakha"
+      },
+      "hi": {
+        "value": "शुभकामनाएँ",
+        "romanization": "shubhkāmnāen"
+      },
+      "hu": {
+        "value": "Sok szerencsét"
+      },
+      "hr": {
+        "value": "Sretno"
+      },
+      "id": {
+        "value": "Semoga berhasil"
+      },
+      "is": {
+        "value": "Gangi þér vel"
+      },
+      "it": {
+        "value": "Buona fortuna"
+      },
+      "ja": {
+        "value": "頑張って",
+        "hiragana": "がんばって",
+        "katakana": "ガンバッテ",
+        "kanji": "頑張って",
+        "romanization": "ganbatte"
+      },
+      "ko": {
+        "value": "파이팅",
+        "romanization": "paiting"
+      },
+      "lt": {
+        "value": "Sėkmės"
+      },
+      "lv": {
+        "value": "Lai veicas"
+      },
+      "mn": {
+        "value": "Амжилт хүсье",
+        "romanization": "Amjilt khüsiye"
+      },
+      "ms": {
+        "value": "Semoga berjaya"
+      },
+      "nb": {
+        "value": "Lykke til"
+      },
+      "nl": {
+        "value": "Veel succes"
+      },
+      "pl": {
+        "value": "Powodzenia"
+      },
+      "pt-BR": {
+        "value": "Boa sorte"
+      },
+      "pt-PT": {
+        "value": "Boa sorte"
+      },
+      "ro": {
+        "value": "Mult noroc"
+      },
+      "ru": {
+        "value": "Удачи",
+        "romanization": "Udachi"
+      },
+      "sk": {
+        "value": "Veľa šťastia"
+      },
+      "sl": {
+        "value": "Srečno"
+      },
+      "sq": {
+        "value": "Fat të mbarë"
+      },
+      "sv": {
+        "value": "Lycka till"
+      },
+      "sw": {
+        "value": "Bahati njema"
+      },
+      "th": {
+        "value": "โชคดี",
+        "romanization": "chok di"
+      },
+      "tr": {
+        "value": "İyi şanslar"
+      },
+      "uk": {
+        "value": "Щасти",
+        "romanization": "Shchasty"
+      },
+      "ur": {
+        "value": "خوش قسمتی",
+        "romanization": "khush qismatī"
+      },
+      "uz": {
+        "value": "Omad"
+      },
+      "vi": {
+        "value": "Chúc may mắn"
+      },
+      "zh": {
+        "value": "祝你好运",
+        "romanization": "zhù nǐ hǎoyùn"
+      }
+    },
+    "i_love_you": {
+      "ar": {
+        "value": "أحبك",
+        "romanization": "uhibbuka"
+      },
+      "az": {
+        "value": "Səni sevirəm"
+      },
+      "be": {
+        "value": "Я кахаю цябе"
+      },
+      "bg": {
+        "value": "Обичам те",
+        "romanization": "Obicham te"
+      },
+      "bn": {
+        "value": "আমি তোমাকে ভালোবাসি",
+        "romanization": "ami tomake bhalobasi"
+      },
+      "ca": {
+        "value": "T’estimo"
+      },
+      "cs": {
+        "value": "Miluju tě"
+      },
+      "da": {
+        "value": "Jeg elsker dig"
+      },
+      "de": {
+        "value": "Ich liebe dich"
+      },
+      "el": {
+        "value": "Σ' αγαπώ",
+        "romanization": "S' agapo"
+      },
+      "en": {
+        "value": "I love you"
+      },
+      "es": {
+        "value": "Te quiero"
+      },
+      "fa": {
+        "value": "دوستت دارم",
+        "romanization": "dustat daram"
+      },
+      "fi": {
+        "value": "Rakastan sinua"
+      },
+      "fil": {
+        "value": "Mahal kita"
+      },
+      "fr": {
+        "value": "Je t’aime"
+      },
+      "ga": {
+        "value": "Tá grá agam duit"
+      },
+      "ha": {
+        "value": "Ina son ka"
+      },
+      "he": {
+        "value": "אני אוהב אותך",
+        "romanization": "ani ohev otkha"
+      },
+      "hi": {
+        "value": "मैं तुमसे प्यार करता हूँ",
+        "romanization": "main tumse pyār kartā hūn"
+      },
+      "hu": {
+        "value": "Szeretlek"
+      },
+      "hr": {
+        "value": "Volim te"
+      },
+      "id": {
+        "value": "Aku cinta kamu"
+      },
+      "is": {
+        "value": "Ég elska þig"
+      },
+      "it": {
+        "value": "Ti amo"
+      },
+      "ja": {
+        "value": "愛してる",
+        "hiragana": "あいしてる",
+        "katakana": "アイシテル",
+        "kanji": "愛してる",
+        "romanization": "aishiteru"
+      },
+      "ko": {
+        "value": "사랑해",
+        "romanization": "saranghae"
+      },
+      "lt": {
+        "value": "Aš tave myliu"
+      },
+      "lv": {
+        "value": "Es tevi mīlu"
+      },
+      "mn": {
+        "value": "Би чамд хайртай",
+        "romanization": "Bi chamd khayrtay"
+      },
+      "ms": {
+        "value": "Saya sayang awak"
+      },
+      "nb": {
+        "value": "Jeg elsker deg"
+      },
+      "nl": {
+        "value": "Ik hou van je"
+      },
+      "pl": {
+        "value": "Kocham cię"
+      },
+      "pt-BR": {
+        "value": "Eu te amo"
+      },
+      "pt-PT": {
+        "value": "Amo-te"
+      },
+      "ro": {
+        "value": "Te iubesc"
+      },
+      "ru": {
+        "value": "Я тебя люблю",
+        "romanization": "Ya tebya lyublyu"
+      },
+      "sk": {
+        "value": "Ľúbim ťa"
+      },
+      "sl": {
+        "value": "Ljubim te"
+      },
+      "sq": {
+        "value": "Të dua"
+      },
+      "sv": {
+        "value": "Jag älskar dig"
+      },
+      "sw": {
+        "value": "Nakupenda"
+      },
+      "th": {
+        "value": "ฉันรักคุณ",
+        "romanization": "chan rak khun"
+      },
+      "tr": {
+        "value": "Seni seviyorum"
+      },
+      "uk": {
+        "value": "Я тебе кохаю",
+        "romanization": "Ya tebe kokhayu"
+      },
+      "ur": {
+        "value": "مجھے تم سے محبت ہے",
+        "romanization": "mujhe tum se mohabbat hai"
+      },
+      "uz": {
+        "value": "Seni sevaman"
+      },
+      "vi": {
+        "value": "Tớ yêu cậu"
+      },
+      "zh": {
+        "value": "我爱你",
+        "romanization": "wǒ ài nǐ"
+      }
+    },
+    "dont_know": {
+      "ar": {
+        "value": "لا أعلم",
+        "romanization": "la a'lam"
+      },
+      "az": {
+        "value": "Bilmirəm"
+      },
+      "be": {
+        "value": "Я не ведаю"
+      },
+      "bg": {
+        "value": "Не знам",
+        "romanization": "Ne znam"
+      },
+      "bn": {
+        "value": "আমি জানি না",
+        "romanization": "ami jani na"
+      },
+      "ca": {
+        "value": "No ho sé"
+      },
+      "cs": {
+        "value": "Nevím"
+      },
+      "da": {
+        "value": "Jeg ved det ikke"
+      },
+      "de": {
+        "value": "Ich weiß es nicht"
+      },
+      "el": {
+        "value": "Δεν ξέρω",
+        "romanization": "Den xero"
+      },
+      "en": {
+        "value": "I don’t know"
+      },
+      "es": {
+        "value": "No sé"
+      },
+      "fa": {
+        "value": "نمی‌دانم",
+        "romanization": "nemidanam"
+      },
+      "fi": {
+        "value": "En tiedä"
+      },
+      "fil": {
+        "value": "Hindi ko alam"
+      },
+      "fr": {
+        "value": "Je ne sais pas"
+      },
+      "ga": {
+        "value": "Níl a fhios agam"
+      },
+      "ha": {
+        "value": "Ban sani ba"
+      },
+      "he": {
+        "value": "אני לא יודע",
+        "romanization": "ani lo yodea"
+      },
+      "hi": {
+        "value": "मुझे नहीं पता",
+        "romanization": "mujhe nahīn patā"
+      },
+      "hu": {
+        "value": "Nem tudom"
+      },
+      "hr": {
+        "value": "Ne znam"
+      },
+      "id": {
+        "value": "Saya tidak tahu"
+      },
+      "is": {
+        "value": "Ég veit ekki"
+      },
+      "it": {
+        "value": "Non lo so"
+      },
+      "ja": {
+        "value": "分かりません",
+        "hiragana": "わかりません",
+        "katakana": "ワカリマセン",
+        "kanji": "分かりません",
+        "romanization": "wakarimasen"
+      },
+      "ko": {
+        "value": "모르겠어요",
+        "romanization": "moreugesseoyo"
+      },
+      "lt": {
+        "value": "Nežinau"
+      },
+      "lv": {
+        "value": "Es nezinu"
+      },
+      "mn": {
+        "value": "Би мэдэхгүй",
+        "romanization": "Bi medekhgüy"
+      },
+      "ms": {
+        "value": "Saya tidak tahu"
+      },
+      "nb": {
+        "value": "Jeg vet ikke"
+      },
+      "nl": {
+        "value": "Ik weet het niet"
+      },
+      "pl": {
+        "value": "Nie wiem"
+      },
+      "pt-BR": {
+        "value": "Eu não sei"
+      },
+      "pt-PT": {
+        "value": "Não sei"
+      },
+      "ro": {
+        "value": "Nu știu"
+      },
+      "ru": {
+        "value": "Я не знаю",
+        "romanization": "Ya ne znayu"
+      },
+      "sk": {
+        "value": "Neviem"
+      },
+      "sl": {
+        "value": "Ne vem"
+      },
+      "sq": {
+        "value": "Nuk e di"
+      },
+      "sv": {
+        "value": "Jag vet inte"
+      },
+      "sw": {
+        "value": "Sijui"
+      },
+      "th": {
+        "value": "ฉันไม่รู้",
+        "romanization": "chan mai ru"
+      },
+      "tr": {
+        "value": "Bilmiyorum"
+      },
+      "uk": {
+        "value": "Я не знаю",
+        "romanization": "Ya ne znayu"
+      },
+      "ur": {
+        "value": "مجھے نہیں پتا",
+        "romanization": "mujhe nahīn patā"
+      },
+      "uz": {
+        "value": "Bilmayman"
+      },
+      "vi": {
+        "value": "Tôi không biết"
+      },
+      "zh": {
+        "value": "我不知道",
+        "romanization": "wǒ bù zhīdào"
+      }
+    },
+    "maybe": {
+      "ar": {
+        "value": "ربما",
+        "romanization": "rubbama"
+      },
+      "az": {
+        "value": "Bəlkə"
+      },
+      "be": {
+        "value": "Магчыма"
+      },
+      "bg": {
+        "value": "Може би",
+        "romanization": "Mozhe bi"
+      },
+      "bn": {
+        "value": "হয়তো",
+        "romanization": "hoyto"
+      },
+      "ca": {
+        "value": "Potser"
+      },
+      "cs": {
+        "value": "Možná"
+      },
+      "da": {
+        "value": "Måske"
+      },
+      "de": {
+        "value": "Vielleicht"
+      },
+      "el": {
+        "value": "Ίσως",
+        "romanization": "Isos"
+      },
+      "en": {
+        "value": "Maybe"
+      },
+      "es": {
+        "value": "Quizás"
+      },
+      "fa": {
+        "value": "شاید",
+        "romanization": "shayad"
+      },
+      "fi": {
+        "value": "Ehkä"
+      },
+      "fil": {
+        "value": "Siguro"
+      },
+      "fr": {
+        "value": "Peut-être"
+      },
+      "ga": {
+        "value": "B’fhéidir"
+      },
+      "ha": {
+        "value": "Wataƙila"
+      },
+      "he": {
+        "value": "אולי",
+        "romanization": "ulai"
+      },
+      "hi": {
+        "value": "शायद",
+        "romanization": "shāyad"
+      },
+      "hu": {
+        "value": "Talán"
+      },
+      "hr": {
+        "value": "Možda"
+      },
+      "id": {
+        "value": "Mungkin"
+      },
+      "is": {
+        "value": "Kannski"
+      },
+      "it": {
+        "value": "Forse"
+      },
+      "ja": {
+        "value": "たぶん",
+        "hiragana": "たぶん",
+        "katakana": "タブン",
+        "kanji": "多分",
+        "romanization": "tabun"
+      },
+      "ko": {
+        "value": "아마도",
+        "romanization": "amado"
+      },
+      "lt": {
+        "value": "Galbūt"
+      },
+      "lv": {
+        "value": "Varbūt"
+      },
+      "mn": {
+        "value": "Магадгүй",
+        "romanization": "Magadgüy"
+      },
+      "ms": {
+        "value": "Mungkin"
+      },
+      "nb": {
+        "value": "Kanskje"
+      },
+      "nl": {
+        "value": "Misschien"
+      },
+      "pl": {
+        "value": "Być może"
+      },
+      "pt-BR": {
+        "value": "Talvez"
+      },
+      "pt-PT": {
+        "value": "Talvez"
+      },
+      "ro": {
+        "value": "Poate"
+      },
+      "ru": {
+        "value": "Может быть",
+        "romanization": "Mozhet byt"
+      },
+      "sk": {
+        "value": "Možno"
+      },
+      "sl": {
+        "value": "Morda"
+      },
+      "sq": {
+        "value": "Ndoshta"
+      },
+      "sv": {
+        "value": "Kanske"
+      },
+      "sw": {
+        "value": "Labda"
+      },
+      "th": {
+        "value": "อาจจะ",
+        "romanization": "at cha"
+      },
+      "tr": {
+        "value": "Belki"
+      },
+      "uk": {
+        "value": "Можливо",
+        "romanization": "Mozhlyvo"
+      },
+      "ur": {
+        "value": "شاید",
+        "romanization": "shāyad"
+      },
+      "uz": {
+        "value": "Balki"
+      },
+      "vi": {
+        "value": "Có thể"
+      },
+      "zh": {
+        "value": "也许",
+        "romanization": "yěxǔ"
+      }
+    },
+    "for_sure": {
+      "ar": {
+        "value": "بالتأكيد",
+        "romanization": "bit-ta'kid"
+      },
+      "az": {
+        "value": "Əlbəttə"
+      },
+      "be": {
+        "value": "Безумоўна"
+      },
+      "bg": {
+        "value": "Със сигурност",
+        "romanization": "Sas sigurnost"
+      },
+      "bn": {
+        "value": "নিশ্চিতভাবে",
+        "romanization": "nishchitobhabe"
+      },
+      "ca": {
+        "value": "És clar"
+      },
+      "cs": {
+        "value": "Určitě"
+      },
+      "da": {
+        "value": "Helt sikkert"
+      },
+      "de": {
+        "value": "Auf jeden Fall"
+      },
+      "el": {
+        "value": "Σίγουρα",
+        "romanization": "Sigoura"
+      },
+      "en": {
+        "value": "For sure"
+      },
+      "es": {
+        "value": "Por supuesto"
+      },
+      "fa": {
+        "value": "حتماً",
+        "romanization": "hatman"
+      },
+      "fi": {
+        "value": "Varmasti"
+      },
+      "fil": {
+        "value": "Sigurado"
+      },
+      "fr": {
+        "value": "Bien sûr"
+      },
+      "ga": {
+        "value": "Cinnte"
+      },
+      "ha": {
+        "value": "Tabbas"
+      },
+      "he": {
+        "value": "בטח",
+        "romanization": "betakh"
+      },
+      "hi": {
+        "value": "निश्चित रूप से",
+        "romanization": "nishchit rūp se"
+      },
+      "hu": {
+        "value": "Biztosan"
+      },
+      "hr": {
+        "value": "Svakako"
+      },
+      "id": {
+        "value": "Tentu saja"
+      },
+      "is": {
+        "value": "Örugglega"
+      },
+      "it": {
+        "value": "Certamente"
+      },
+      "ja": {
+        "value": "もちろん",
+        "hiragana": "もちろん",
+        "katakana": "モチロン",
+        "kanji": "勿論",
+        "romanization": "mochiron"
+      },
+      "ko": {
+        "value": "물론이죠",
+        "romanization": "mullonijyo"
+      },
+      "lt": {
+        "value": "Tikrai"
+      },
+      "lv": {
+        "value": "Noteikti"
+      },
+      "mn": {
+        "value": "Мэдээж",
+        "romanization": "Medeej"
+      },
+      "ms": {
+        "value": "Semestinya"
+      },
+      "nb": {
+        "value": "Helt sikkert"
+      },
+      "nl": {
+        "value": "Zeker weten"
+      },
+      "pl": {
+        "value": "Na pewno"
+      },
+      "pt-BR": {
+        "value": "Com certeza"
+      },
+      "pt-PT": {
+        "value": "Com certeza"
+      },
+      "ro": {
+        "value": "Cu siguranță"
+      },
+      "ru": {
+        "value": "Конечно",
+        "romanization": "Konechno"
+      },
+      "sk": {
+        "value": "Určite"
+      },
+      "sl": {
+        "value": "Seveda"
+      },
+      "sq": {
+        "value": "Sigurisht"
+      },
+      "sv": {
+        "value": "Absolut"
+      },
+      "sw": {
+        "value": "Bila shaka"
+      },
+      "th": {
+        "value": "แน่นอน",
+        "romanization": "nae non"
+      },
+      "tr": {
+        "value": "Tabii ki"
+      },
+      "uk": {
+        "value": "Звичайно",
+        "romanization": "Zvychayno"
+      },
+      "ur": {
+        "value": "یقینا",
+        "romanization": "yaqīnan"
+      },
+      "uz": {
+        "value": "Albatta"
+      },
+      "vi": {
+        "value": "Chắc chắn"
+      },
+      "zh": {
+        "value": "当然",
+        "romanization": "dāngrán"
+      }
+    }
+  }
+}

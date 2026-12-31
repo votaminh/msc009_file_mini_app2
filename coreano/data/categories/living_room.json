@@ -1,0 +1,3100 @@
+{
+  "default": {
+    "table": {
+      "with_image": true,
+      "ar": {
+        "value": "طاولة",
+        "romanization": "tawila"
+      },
+      "az": {
+        "value": "Masa"
+      },
+      "be": {
+        "value": "Стол"
+      },
+      "bg": {
+        "value": "Маса",
+        "romanization": "Masa"
+      },
+      "bn": {
+        "value": "টেবিল",
+        "romanization": "ṭebil"
+      },
+      "ca": {
+        "value": "Taula",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Stůl"
+      },
+      "da": {
+        "value": "Bord",
+        "article": "et"
+      },
+      "de": {
+        "value": "Tisch",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τραπέζι",
+        "article": "το",
+        "romanization": "Trapezi"
+      },
+      "en": {
+        "value": "Table"
+      },
+      "es": {
+        "value": "Mesa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "میز",
+        "romanization": "miz"
+      },
+      "fi": {
+        "value": "Pöytä"
+      },
+      "fil": {
+        "value": "Mesa"
+      },
+      "fr": {
+        "value": "Table",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Bord"
+      },
+      "ha": {
+        "value": "Tebur"
+      },
+      "he": {
+        "value": "שולחן",
+        "romanization": "shulkhan"
+      },
+      "hi": {
+        "value": "मेज़",
+        "romanization": "mez"
+      },
+      "hu": {
+        "value": "Asztal"
+      },
+      "hr": {
+        "value": "Stol"
+      },
+      "id": {
+        "value": "Meja"
+      },
+      "is": {
+        "value": "Borð"
+      },
+      "it": {
+        "value": "Tavolo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "テーブル",
+        "hiragana": "てーぶる",
+        "katakana": "テーブル",
+        "romanization": "tēburu"
+      },
+      "ko": {
+        "value": "탁자",
+        "romanization": "takja"
+      },
+      "lt": {
+        "value": "Stalas"
+      },
+      "lv": {
+        "value": "Galds"
+      },
+      "mn": {
+        "value": "Ширээ",
+        "romanization": "Shiree"
+      },
+      "ms": {
+        "value": "Meja"
+      },
+      "nb": {
+        "value": "Bord",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Tafel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Stół"
+      },
+      "pt-BR": {
+        "value": "Mesa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Mesa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Masă"
+      },
+      "ru": {
+        "value": "Стол",
+        "romanization": "Stol"
+      },
+      "sk": {
+        "value": "Stôl"
+      },
+      "sl": {
+        "value": "Miza"
+      },
+      "sq": {
+        "value": "Tavolinë"
+      },
+      "sv": {
+        "value": "Bord",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Meza"
+      },
+      "th": {
+        "value": "โต๊ะ",
+        "romanization": "to"
+      },
+      "tr": {
+        "value": "Masa"
+      },
+      "uk": {
+        "value": "Стіл",
+        "romanization": "Stil"
+      },
+      "ur": {
+        "value": "میز",
+        "romanization": "mez"
+      },
+      "uz": {
+        "value": "Stol"
+      },
+      "vi": {
+        "value": "Bàn"
+      },
+      "zh": {
+        "value": "桌子",
+        "romanization": "zhuōzi"
+      }
+    },
+    "chair": {
+      "with_image": true,
+      "ar": {
+        "value": "كرسي",
+        "romanization": "kursi"
+      },
+      "az": {
+        "value": "Stul"
+      },
+      "be": {
+        "value": "Крэсла"
+      },
+      "bg": {
+        "value": "Стол",
+        "romanization": "Stol"
+      },
+      "bn": {
+        "value": "চেয়ার",
+        "romanization": "cheyar"
+      },
+      "ca": {
+        "value": "Cadira",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Židle"
+      },
+      "da": {
+        "value": "Stol",
+        "article": "en"
+      },
+      "de": {
+        "value": "Stuhl",
+        "article": "der"
+      },
+      "el": {
+        "value": "Καρέκλα",
+        "article": "η",
+        "romanization": "Karekla"
+      },
+      "en": {
+        "value": "Chair"
+      },
+      "es": {
+        "value": "Silla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "صندلی",
+        "romanization": "sandali"
+      },
+      "fi": {
+        "value": "Tuoli"
+      },
+      "fil": {
+        "value": "Silya"
+      },
+      "fr": {
+        "value": "Chaise",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cathaoir"
+      },
+      "ha": {
+        "value": "Kujera"
+      },
+      "he": {
+        "value": "כיסא",
+        "romanization": "kise"
+      },
+      "hi": {
+        "value": "कुर्सी",
+        "romanization": "kursī"
+      },
+      "hu": {
+        "value": "Szék"
+      },
+      "hr": {
+        "value": "Stolica"
+      },
+      "id": {
+        "value": "Kursi"
+      },
+      "is": {
+        "value": "Stóll"
+      },
+      "it": {
+        "value": "Sedia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "椅子",
+        "hiragana": "いす",
+        "katakana": "イス",
+        "kanji": "椅子",
+        "romanization": "isu"
+      },
+      "ko": {
+        "value": "의자",
+        "romanization": "uija"
+      },
+      "lt": {
+        "value": "Kėdė"
+      },
+      "lv": {
+        "value": "Krēsls"
+      },
+      "mn": {
+        "value": "Сандал",
+        "romanization": "Sandal"
+      },
+      "ms": {
+        "value": "Kerusi"
+      },
+      "nb": {
+        "value": "Stol",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Stoel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Krzesło"
+      },
+      "pt-BR": {
+        "value": "Cadeira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Cadeira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Scaun"
+      },
+      "ru": {
+        "value": "Стул",
+        "romanization": "Stul"
+      },
+      "sk": {
+        "value": "Stolička"
+      },
+      "sl": {
+        "value": "Stol"
+      },
+      "sq": {
+        "value": "Karrige"
+      },
+      "sv": {
+        "value": "Stol",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiti"
+      },
+      "th": {
+        "value": "เก้าอี้",
+        "romanization": "kao i"
+      },
+      "tr": {
+        "value": "Sandalye"
+      },
+      "uk": {
+        "value": "Стілець",
+        "romanization": "Stilets"
+      },
+      "ur": {
+        "value": "کرسی",
+        "romanization": "kursī"
+      },
+      "uz": {
+        "value": "Stul"
+      },
+      "vi": {
+        "value": "Ghế"
+      },
+      "zh": {
+        "value": "椅子",
+        "romanization": "yǐzi"
+      }
+    },
+    "sofa": {
+      "with_image": true,
+      "ar": {
+        "value": "أريكة",
+        "romanization": "arika"
+      },
+      "az": {
+        "value": "Divan"
+      },
+      "be": {
+        "value": "Канапа"
+      },
+      "bg": {
+        "value": "Диван",
+        "romanization": "Divan"
+      },
+      "bn": {
+        "value": "সোফা",
+        "romanization": "sopha"
+      },
+      "ca": {
+        "value": "Sofà",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Pohovka"
+      },
+      "da": {
+        "value": "Sofa",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sofa",
+        "article": "das"
+      },
+      "el": {
+        "value": "Καναπές",
+        "article": "ο",
+        "romanization": "Kanapes"
+      },
+      "en": {
+        "value": "Sofa"
+      },
+      "es": {
+        "value": "Sofá",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مبل",
+        "romanization": "mobl"
+      },
+      "fi": {
+        "value": "Sohva"
+      },
+      "fil": {
+        "value": "Sofa"
+      },
+      "fr": {
+        "value": "Canapé",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Tolg"
+      },
+      "ha": {
+        "value": "Kujerar falo"
+      },
+      "he": {
+        "value": "ספה",
+        "romanization": "sapa"
+      },
+      "hi": {
+        "value": "सोफ़ा",
+        "romanization": "sofā"
+      },
+      "hu": {
+        "value": "Kanapé"
+      },
+      "hr": {
+        "value": "Kauč"
+      },
+      "id": {
+        "value": "Sofa"
+      },
+      "is": {
+        "value": "Sófi"
+      },
+      "it": {
+        "value": "Divano",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ソファー",
+        "hiragana": "そふぁー",
+        "katakana": "ソファー",
+        "romanization": "sofā"
+      },
+      "ko": {
+        "value": "소파",
+        "romanization": "sopa"
+      },
+      "lt": {
+        "value": "Sofa"
+      },
+      "lv": {
+        "value": "Dīvāns"
+      },
+      "mn": {
+        "value": "Буйдан",
+        "romanization": "Buydan"
+      },
+      "ms": {
+        "value": "Sofa"
+      },
+      "nb": {
+        "value": "Sofa",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bank",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sofa"
+      },
+      "pt-BR": {
+        "value": "Sofá",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Sofá",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Canapea"
+      },
+      "ru": {
+        "value": "Диван",
+        "romanization": "Divan"
+      },
+      "sk": {
+        "value": "Sofa"
+      },
+      "sl": {
+        "value": "Kavč"
+      },
+      "sq": {
+        "value": "Divan"
+      },
+      "sv": {
+        "value": "Soffa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kochi"
+      },
+      "th": {
+        "value": "โซฟา",
+        "romanization": "sofa"
+      },
+      "tr": {
+        "value": "Kanepe"
+      },
+      "uk": {
+        "value": "Диван",
+        "romanization": "Dyvan"
+      },
+      "ur": {
+        "value": "صوفہ",
+        "romanization": "sofā"
+      },
+      "uz": {
+        "value": "Divan"
+      },
+      "vi": {
+        "value": "Ghế sô pha"
+      },
+      "zh": {
+        "value": "沙发",
+        "romanization": "shāfā"
+      }
+    },
+    "tv": {
+      "with_image": true,
+      "ar": {
+        "value": "تلفاز",
+        "romanization": "tilfaz"
+      },
+      "az": {
+        "value": "Televizor"
+      },
+      "be": {
+        "value": "Тэлевізар"
+      },
+      "bg": {
+        "value": "Телевизор",
+        "romanization": "Televizor"
+      },
+      "bn": {
+        "value": "টিভি",
+        "romanization": "ṭibhi"
+      },
+      "ca": {
+        "value": "TV",
+        "article": "la",
+        "word_with_article": "TV"
+      },
+      "cs": {
+        "value": "Televizor"
+      },
+      "da": {
+        "value": "Fjernsyn",
+        "article": "et"
+      },
+      "de": {
+        "value": "Fernseher",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τηλεόραση",
+        "article": "η",
+        "romanization": "Tileorasi"
+      },
+      "en": {
+        "value": "TV"
+      },
+      "es": {
+        "value": "Televisor",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تلویزیون",
+        "romanization": "televizyon"
+      },
+      "fi": {
+        "value": "Televisio"
+      },
+      "fil": {
+        "value": "TV"
+      },
+      "fr": {
+        "value": "Télévision",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Teilifís"
+      },
+      "ha": {
+        "value": "Talabijin"
+      },
+      "he": {
+        "value": "טלוויזיה",
+        "romanization": "televizya"
+      },
+      "hi": {
+        "value": "टीवी",
+        "romanization": "ṭīvī"
+      },
+      "hu": {
+        "value": "TV"
+      },
+      "hr": {
+        "value": "Televizor"
+      },
+      "id": {
+        "value": "Televisi"
+      },
+      "is": {
+        "value": "Sjónvarp"
+      },
+      "it": {
+        "value": "Televisore",
+        "article": "il"
+      },
+      "ja": {
+        "value": "テレビ",
+        "hiragana": "てれび",
+        "katakana": "テレビ",
+        "romanization": "terebi"
+      },
+      "ko": {
+        "value": "텔레비전",
+        "romanization": "tellebijeon"
+      },
+      "lt": {
+        "value": "Televizorius"
+      },
+      "lv": {
+        "value": "Televizors"
+      },
+      "mn": {
+        "value": "Телевиз",
+        "romanization": "Televiz"
+      },
+      "ms": {
+        "value": "TV"
+      },
+      "nb": {
+        "value": "TV",
+        "article": "en",
+        "word_with_article": "TV"
+      },
+      "nl": {
+        "value": "Televisie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Telewizor"
+      },
+      "pt-BR": {
+        "value": "Televisão",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Televisão",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Televizor"
+      },
+      "ru": {
+        "value": "Телевизор",
+        "romanization": "Televizor"
+      },
+      "sk": {
+        "value": "Televízor"
+      },
+      "sl": {
+        "value": "Televizor"
+      },
+      "sq": {
+        "value": "Televizor"
+      },
+      "sv": {
+        "value": "TV",
+        "article": "en",
+        "word_with_article": "TV"
+      },
+      "sw": {
+        "value": "Runinga"
+      },
+      "th": {
+        "value": "โทรทัศน์",
+        "romanization": "thorathat"
+      },
+      "tr": {
+        "value": "Televizyon"
+      },
+      "uk": {
+        "value": "Телевізор",
+        "romanization": "Televizor"
+      },
+      "ur": {
+        "value": "ٹی وی",
+        "romanization": "ṭīvī"
+      },
+      "uz": {
+        "value": "Televizor"
+      },
+      "vi": {
+        "value": "Tivi"
+      },
+      "zh": {
+        "value": "电视",
+        "romanization": "diànshì"
+      }
+    },
+    "lamp": {
+      "with_image": true,
+      "ar": {
+        "value": "مصباح",
+        "romanization": "misbah"
+      },
+      "az": {
+        "value": "Lampa"
+      },
+      "be": {
+        "value": "Лямпа"
+      },
+      "bg": {
+        "value": "Лампа",
+        "romanization": "Lampa"
+      },
+      "bn": {
+        "value": "ল্যাম্প",
+        "romanization": "lamp"
+      },
+      "ca": {
+        "value": "Llum",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Lampa"
+      },
+      "da": {
+        "value": "Lampe",
+        "article": "en"
+      },
+      "de": {
+        "value": "Lampe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φωτιστικό",
+        "article": "το",
+        "romanization": "Fotistiko"
+      },
+      "en": {
+        "value": "Lamp"
+      },
+      "es": {
+        "value": "Lámpara",
+        "article": "la"
+      },
+      "fa": {
+        "value": "چراغ",
+        "romanization": "cheragh"
+      },
+      "fi": {
+        "value": "Lamppu"
+      },
+      "fil": {
+        "value": "Lampara"
+      },
+      "fr": {
+        "value": "Lampe",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Lampa"
+      },
+      "ha": {
+        "value": "Fitila"
+      },
+      "he": {
+        "value": "מנורה",
+        "romanization": "menora"
+      },
+      "hi": {
+        "value": "लैंप",
+        "romanization": "laimp"
+      },
+      "hu": {
+        "value": "Lámpa"
+      },
+      "hr": {
+        "value": "Svjetiljka"
+      },
+      "id": {
+        "value": "Lampu"
+      },
+      "is": {
+        "value": "Lampi"
+      },
+      "it": {
+        "value": "Lampada",
+        "article": "la"
+      },
+      "ja": {
+        "value": "フロアランプ",
+        "hiragana": "ふろあらんぷ",
+        "katakana": "フロアランプ",
+        "romanization": "furoaranpu"
+      },
+      "ko": {
+        "value": "램프",
+        "romanization": "raempeu"
+      },
+      "lt": {
+        "value": "Lempa"
+      },
+      "lv": {
+        "value": "Lampa"
+      },
+      "mn": {
+        "value": "Чийдэн",
+        "romanization": "Chiyden"
+      },
+      "ms": {
+        "value": "Lampu"
+      },
+      "nb": {
+        "value": "Lampe",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Lamp",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lampa"
+      },
+      "pt-BR": {
+        "value": "Luminária",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Candeeiro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Lampă"
+      },
+      "ru": {
+        "value": "Лампа",
+        "romanization": "Lampa"
+      },
+      "sk": {
+        "value": "Lampa"
+      },
+      "sl": {
+        "value": "Svetilka"
+      },
+      "sq": {
+        "value": "Llambë"
+      },
+      "sv": {
+        "value": "Lampa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Taa"
+      },
+      "th": {
+        "value": "โคมไฟ",
+        "romanization": "khomfai"
+      },
+      "tr": {
+        "value": "Lamba"
+      },
+      "uk": {
+        "value": "Лампа",
+        "romanization": "Lampa"
+      },
+      "ur": {
+        "value": "لیمپ",
+        "romanization": "laimp"
+      },
+      "uz": {
+        "value": "Chiroq"
+      },
+      "vi": {
+        "value": "Đèn"
+      },
+      "zh": {
+        "value": "灯",
+        "romanization": "dēng"
+      }
+    },
+    "armchair": {
+      "with_image": true,
+      "ar": {
+        "value": "كرسي ذو ذراعين",
+        "romanization": "kursi dhu dhira'ayn"
+      },
+      "az": {
+        "value": "Kreslo"
+      },
+      "be": {
+        "value": "Фатэль"
+      },
+      "bg": {
+        "value": "Фотьойл",
+        "romanization": "Fotyoyl"
+      },
+      "bn": {
+        "value": "আর্মচেয়ার",
+        "romanization": "armocheyar"
+      },
+      "ca": {
+        "value": "Butaca",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Křeslo"
+      },
+      "da": {
+        "value": "Lænestol",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sessel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πολυθρόνα",
+        "article": "η",
+        "romanization": "Polythrona"
+      },
+      "en": {
+        "value": "Armchair"
+      },
+      "es": {
+        "value": "Sillón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "صندلی راحتی",
+        "romanization": "sandali-ye rahati"
+      },
+      "fi": {
+        "value": "Nojatuoli"
+      },
+      "fil": {
+        "value": "Silyon"
+      },
+      "fr": {
+        "value": "Fauteuil",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cathaoir uillinne"
+      },
+      "ha": {
+        "value": "Kujerar hannu"
+      },
+      "he": {
+        "value": "כורסה",
+        "romanization": "kursa"
+      },
+      "hi": {
+        "value": "आरामकुर्सी",
+        "romanization": "ārāmkursī"
+      },
+      "hu": {
+        "value": "Fotel"
+      },
+      "hr": {
+        "value": "Fotelja"
+      },
+      "id": {
+        "value": "Kursi berlengan"
+      },
+      "is": {
+        "value": "Hægindastóll"
+      },
+      "it": {
+        "value": "Poltrona",
+        "article": "la"
+      },
+      "ja": {
+        "value": "肘掛け椅子",
+        "hiragana": "ひじかけいす",
+        "katakana": "ヒジカケイス",
+        "kanji": "肘掛け椅子",
+        "romanization": "hijikakeisu"
+      },
+      "ko": {
+        "value": "안락의자",
+        "romanization": "allaguija"
+      },
+      "lt": {
+        "value": "Fotelis"
+      },
+      "lv": {
+        "value": "Atzveltnes krēsls"
+      },
+      "mn": {
+        "value": "Түшлэгтэй сандал",
+        "romanization": "Tüshlegtey sandal"
+      },
+      "ms": {
+        "value": "Kerusi berlengan"
+      },
+      "nb": {
+        "value": "Lenestol",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Fauteuil",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Fotel"
+      },
+      "pt-BR": {
+        "value": "Poltrona",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Poltrona",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Fotoliu"
+      },
+      "ru": {
+        "value": "Кресло",
+        "romanization": "Kreslo"
+      },
+      "sk": {
+        "value": "Kreslo"
+      },
+      "sl": {
+        "value": "Fotelj"
+      },
+      "sq": {
+        "value": "Kolltuk"
+      },
+      "sv": {
+        "value": "Fåtölj",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiti cha mkono"
+      },
+      "th": {
+        "value": "เก้าอี้นวม",
+        "romanization": "kao i nuam"
+      },
+      "tr": {
+        "value": "Koltuk"
+      },
+      "uk": {
+        "value": "Крісло",
+        "romanization": "Krislo"
+      },
+      "ur": {
+        "value": "آرم چیئر",
+        "romanization": "ārm cheyar"
+      },
+      "uz": {
+        "value": "Kreslo"
+      },
+      "vi": {
+        "value": "Ghế bành"
+      },
+      "zh": {
+        "value": "扶手椅",
+        "romanization": "fúshǒuyǐ"
+      }
+    },
+    "shelf": {
+      "with_image": true,
+      "ar": {
+        "value": "رف",
+        "romanization": "raff"
+      },
+      "az": {
+        "value": "Rəf"
+      },
+      "be": {
+        "value": "Паліца"
+      },
+      "bg": {
+        "value": "Рафт",
+        "romanization": "Raft"
+      },
+      "bn": {
+        "value": "তাক",
+        "romanization": "tak"
+      },
+      "ca": {
+        "value": "Prestatge",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Police"
+      },
+      "da": {
+        "value": "Hylde",
+        "article": "en"
+      },
+      "de": {
+        "value": "Regal",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ράφι",
+        "article": "το",
+        "romanization": "Rafi"
+      },
+      "en": {
+        "value": "Shelf"
+      },
+      "es": {
+        "value": "Estante",
+        "article": "el"
+      },
+      "fa": {
+        "value": "قفسه",
+        "romanization": "ghafaseh"
+      },
+      "fi": {
+        "value": "Hylly"
+      },
+      "fil": {
+        "value": "Istante"
+      },
+      "fr": {
+        "value": "Étagère",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Seilf"
+      },
+      "ha": {
+        "value": "Shiryayye"
+      },
+      "he": {
+        "value": "מדף",
+        "romanization": "madaf"
+      },
+      "hi": {
+        "value": "शेल्फ़",
+        "romanization": "shelf"
+      },
+      "hu": {
+        "value": "Polc"
+      },
+      "hr": {
+        "value": "Polica"
+      },
+      "id": {
+        "value": "Rak"
+      },
+      "is": {
+        "value": "Hilla"
+      },
+      "it": {
+        "value": "Scaffale",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "棚",
+        "hiragana": "たな",
+        "katakana": "タナ",
+        "kanji": "棚",
+        "romanization": "tana"
+      },
+      "ko": {
+        "value": "선반",
+        "romanization": "seonban"
+      },
+      "lt": {
+        "value": "Lentyna"
+      },
+      "lv": {
+        "value": "Plaukts"
+      },
+      "mn": {
+        "value": "Тавиур",
+        "romanization": "Taviur"
+      },
+      "ms": {
+        "value": "Rak"
+      },
+      "nb": {
+        "value": "Hylle",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Plank",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Półka"
+      },
+      "pt-BR": {
+        "value": "Prateleira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Prateleira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Raft"
+      },
+      "ru": {
+        "value": "Полка",
+        "romanization": "Polka"
+      },
+      "sk": {
+        "value": "Polica"
+      },
+      "sl": {
+        "value": "Polica"
+      },
+      "sq": {
+        "value": "Raft"
+      },
+      "sv": {
+        "value": "Hylla",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Rafu"
+      },
+      "th": {
+        "value": "ชั้นวางของ",
+        "romanization": "chan wang khong"
+      },
+      "tr": {
+        "value": "Raf"
+      },
+      "uk": {
+        "value": "Полиця",
+        "romanization": "Polytsya"
+      },
+      "ur": {
+        "value": "شیلف",
+        "romanization": "shelf"
+      },
+      "uz": {
+        "value": "Raf"
+      },
+      "vi": {
+        "value": "Kệ"
+      },
+      "zh": {
+        "value": "架子",
+        "romanization": "jiàzi"
+      }
+    },
+    "rug": {
+      "with_image": true,
+      "ar": {
+        "value": "سجادة",
+        "romanization": "sajjada"
+      },
+      "az": {
+        "value": "Xalça"
+      },
+      "be": {
+        "value": "Дыван"
+      },
+      "bg": {
+        "value": "Килим",
+        "romanization": "Kilim"
+      },
+      "bn": {
+        "value": "গালিচা",
+        "romanization": "galicha"
+      },
+      "ca": {
+        "value": "Catifa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Koberec"
+      },
+      "da": {
+        "value": "Gulvtæppe",
+        "article": "et"
+      },
+      "de": {
+        "value": "Teppich",
+        "article": "der"
+      },
+      "el": {
+        "value": "Χαλί",
+        "article": "το",
+        "romanization": "Chali"
+      },
+      "en": {
+        "value": "Rug"
+      },
+      "es": {
+        "value": "Alfombra",
+        "article": "la"
+      },
+      "fa": {
+        "value": "قالیچه",
+        "romanization": "ghalicheh"
+      },
+      "fi": {
+        "value": "Matto"
+      },
+      "fil": {
+        "value": "Alpombra"
+      },
+      "fr": {
+        "value": "Tapis",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ruga"
+      },
+      "ha": {
+        "value": "Tabarma"
+      },
+      "he": {
+        "value": "שטיח",
+        "romanization": "shatiakh"
+      },
+      "hi": {
+        "value": "गलीचा",
+        "romanization": "galīchā"
+      },
+      "hu": {
+        "value": "Szőnyeg"
+      },
+      "hr": {
+        "value": "Tepih"
+      },
+      "id": {
+        "value": "Karpet"
+      },
+      "is": {
+        "value": "Motta"
+      },
+      "it": {
+        "value": "Tappeto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ラグマット",
+        "hiragana": "らぐまっと",
+        "katakana": "ラグマット",
+        "romanization": "ragumatto"
+      },
+      "ko": {
+        "value": "러그",
+        "romanization": "reogeu"
+      },
+      "lt": {
+        "value": "Kilimėlis"
+      },
+      "lv": {
+        "value": "Paklājs"
+      },
+      "mn": {
+        "value": "Хивс",
+        "romanization": "Khivs"
+      },
+      "ms": {
+        "value": "Ambal"
+      },
+      "nb": {
+        "value": "Gulvteppe",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Vloerkleed",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Dywan"
+      },
+      "pt-BR": {
+        "value": "Tapete",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Tapete",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Covor"
+      },
+      "ru": {
+        "value": "Коврик",
+        "romanization": "Kovrik"
+      },
+      "sk": {
+        "value": "Koberček"
+      },
+      "sl": {
+        "value": "Preproga"
+      },
+      "sq": {
+        "value": "Qilim"
+      },
+      "sv": {
+        "value": "Matta",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Zulia"
+      },
+      "th": {
+        "value": "พรม",
+        "romanization": "phrom"
+      },
+      "tr": {
+        "value": "Halı"
+      },
+      "uk": {
+        "value": "Килимок",
+        "romanization": "Kylymok"
+      },
+      "ur": {
+        "value": "قالین",
+        "romanization": "qālīn"
+      },
+      "uz": {
+        "value": "Gilam"
+      },
+      "vi": {
+        "value": "Thảm"
+      },
+      "zh": {
+        "value": "小地毯",
+        "romanization": "xiǎo dìtǎn"
+      }
+    },
+    "curtains": {
+      "with_image": true,
+      "ar": {
+        "value": "ستائر",
+        "romanization": "sata'ir"
+      },
+      "az": {
+        "value": "Pərdələr"
+      },
+      "be": {
+        "value": "Фіранкі"
+      },
+      "bg": {
+        "value": "Завеси",
+        "romanization": "Zavesi"
+      },
+      "bn": {
+        "value": "পর্দা",
+        "romanization": "porda"
+      },
+      "ca": {
+        "value": "Cortines",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Závěsy"
+      },
+      "da": {
+        "value": "Gardiner"
+      },
+      "de": {
+        "value": "Vorhänge",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κουρτίνες",
+        "article": "οι",
+        "romanization": "Kourtines"
+      },
+      "en": {
+        "value": "Curtains"
+      },
+      "es": {
+        "value": "Cortinas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "پرده‌ها",
+        "romanization": "pardeha"
+      },
+      "fi": {
+        "value": "Verhot"
+      },
+      "fil": {
+        "value": "Kurtina"
+      },
+      "fr": {
+        "value": "Rideaux",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Cuirtíní"
+      },
+      "ha": {
+        "value": "Labule"
+      },
+      "he": {
+        "value": "וילונות",
+        "romanization": "vilonot"
+      },
+      "hi": {
+        "value": "पर्दे",
+        "romanization": "parde"
+      },
+      "hu": {
+        "value": "Függöny"
+      },
+      "hr": {
+        "value": "Zavjese"
+      },
+      "id": {
+        "value": "Tirai"
+      },
+      "is": {
+        "value": "Gluggatjöld"
+      },
+      "it": {
+        "value": "Tende",
+        "article": "le"
+      },
+      "ja": {
+        "value": "カーテン",
+        "hiragana": "かーてん",
+        "katakana": "カーテン",
+        "romanization": "kāten"
+      },
+      "ko": {
+        "value": "커튼",
+        "romanization": "keoteun"
+      },
+      "lt": {
+        "value": "Užuolaidos"
+      },
+      "lv": {
+        "value": "Aizkari"
+      },
+      "mn": {
+        "value": "Хөшиг",
+        "romanization": "Khöshig"
+      },
+      "ms": {
+        "value": "Langsir"
+      },
+      "nb": {
+        "value": "Gardiner"
+      },
+      "nl": {
+        "value": "Gordijnen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zasłony"
+      },
+      "pt-BR": {
+        "value": "Cortinas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Cortinas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Draperii"
+      },
+      "ru": {
+        "value": "Шторы",
+        "romanization": "Shtory"
+      },
+      "sk": {
+        "value": "Závesy"
+      },
+      "sl": {
+        "value": "Zavese"
+      },
+      "sq": {
+        "value": "Perde"
+      },
+      "sv": {
+        "value": "Gardiner"
+      },
+      "sw": {
+        "value": "Pazia"
+      },
+      "th": {
+        "value": "ผ้าม่าน",
+        "romanization": "pha man"
+      },
+      "tr": {
+        "value": "Perde"
+      },
+      "uk": {
+        "value": "Штори",
+        "romanization": "Shtory"
+      },
+      "ur": {
+        "value": "پردے",
+        "romanization": "parde"
+      },
+      "uz": {
+        "value": "Parda"
+      },
+      "vi": {
+        "value": "Rèm"
+      },
+      "zh": {
+        "value": "窗帘",
+        "romanization": "chuānglián"
+      }
+    },
+    "cushions": {
+      "with_image": true,
+      "ar": {
+        "value": "وسائد",
+        "romanization": "wasa'id"
+      },
+      "az": {
+        "value": "Yastıqlar"
+      },
+      "be": {
+        "value": "Падушкі"
+      },
+      "bg": {
+        "value": "Възглавници",
+        "romanization": "Vazglavnitsi"
+      },
+      "bn": {
+        "value": "কুশন",
+        "romanization": "kushon"
+      },
+      "ca": {
+        "value": "Coixins",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Polštářky"
+      },
+      "da": {
+        "value": "Sofapuder"
+      },
+      "de": {
+        "value": "Kissen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μαξιλάρια",
+        "article": "τα",
+        "romanization": "Maxilaria"
+      },
+      "en": {
+        "value": "Cushions"
+      },
+      "es": {
+        "value": "Cojines",
+        "article": "los"
+      },
+      "fa": {
+        "value": "کوسن‌ها",
+        "romanization": "kusanha"
+      },
+      "fi": {
+        "value": "Tyynyt"
+      },
+      "fil": {
+        "value": "Throw pillow"
+      },
+      "fr": {
+        "value": "Coussins",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Cúisíní"
+      },
+      "ha": {
+        "value": "Matashin zama"
+      },
+      "he": {
+        "value": "כריות",
+        "romanization": "kariyot"
+      },
+      "hi": {
+        "value": "कुशन",
+        "romanization": "kushan"
+      },
+      "hu": {
+        "value": "Párnák"
+      },
+      "hr": {
+        "value": "Jastuci"
+      },
+      "id": {
+        "value": "Bantal sofa"
+      },
+      "is": {
+        "value": "Púðar"
+      },
+      "it": {
+        "value": "Cuscini",
+        "article": "i"
+      },
+      "ja": {
+        "value": "クッション",
+        "hiragana": "くっしょん",
+        "katakana": "クッション",
+        "romanization": "kusshon"
+      },
+      "ko": {
+        "value": "쿠션",
+        "romanization": "kusyeon"
+      },
+      "lt": {
+        "value": "Pagalvėlės"
+      },
+      "lv": {
+        "value": "Spilveni"
+      },
+      "mn": {
+        "value": "Буйдангийн дэр",
+        "romanization": "Buydangiyn der"
+      },
+      "ms": {
+        "value": "Kusyen"
+      },
+      "nb": {
+        "value": "Puter"
+      },
+      "nl": {
+        "value": "Kussens",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Poduszki na sofę"
+      },
+      "pt-BR": {
+        "value": "Almofadas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Almofadas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Perne"
+      },
+      "ru": {
+        "value": "Диванные подушки",
+        "romanization": "Divannyye podushki"
+      },
+      "sk": {
+        "value": "Vankúše"
+      },
+      "sl": {
+        "value": "Blazine"
+      },
+      "sq": {
+        "value": "Jastëkë"
+      },
+      "sv": {
+        "value": "Soffkuddar"
+      },
+      "sw": {
+        "value": "Mto wa mapambo"
+      },
+      "th": {
+        "value": "เบาะ",
+        "romanization": "bo"
+      },
+      "tr": {
+        "value": "Kırlent"
+      },
+      "uk": {
+        "value": "Декоративні подушки",
+        "romanization": "Dekoratyvni podushky"
+      },
+      "ur": {
+        "value": "کشنز",
+        "romanization": "kushanz"
+      },
+      "uz": {
+        "value": "Yostiqlar"
+      },
+      "vi": {
+        "value": "Đệm"
+      },
+      "zh": {
+        "value": "靠垫",
+        "romanization": "kàodiàn"
+      }
+    },
+    "painting": {
+      "with_image": true,
+      "ar": {
+        "value": "لوحة",
+        "romanization": "lawha"
+      },
+      "az": {
+        "value": "Tablo"
+      },
+      "be": {
+        "value": "Карціна"
+      },
+      "bg": {
+        "value": "Картина",
+        "romanization": "Kartina"
+      },
+      "bn": {
+        "value": "ছবি",
+        "romanization": "chhobi"
+      },
+      "ca": {
+        "value": "Quadre",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Obraz"
+      },
+      "da": {
+        "value": "Maleri",
+        "article": "et"
+      },
+      "de": {
+        "value": "Gemälde",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πίνακας",
+        "article": "ο",
+        "romanization": "Pinakas"
+      },
+      "en": {
+        "value": "Painting"
+      },
+      "es": {
+        "value": "Cuadro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تابلو نقاشی",
+        "romanization": "tablo-ye naghashi"
+      },
+      "fi": {
+        "value": "Maalaus"
+      },
+      "fil": {
+        "value": "Painting"
+      },
+      "fr": {
+        "value": "Tableau",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Pictiúr"
+      },
+      "ha": {
+        "value": "Hoton bango"
+      },
+      "he": {
+        "value": "תמונה",
+        "romanization": "tmuna"
+      },
+      "hi": {
+        "value": "पेंटिंग",
+        "romanization": "penṭing"
+      },
+      "hu": {
+        "value": "Festmény"
+      },
+      "hr": {
+        "value": "Slika"
+      },
+      "id": {
+        "value": "Lukisan"
+      },
+      "is": {
+        "value": "Málverk"
+      },
+      "it": {
+        "value": "Quadro",
+        "article": "il"
+      },
+      "ja": {
+        "value": "絵画",
+        "hiragana": "かいが",
+        "katakana": "カイガ",
+        "kanji": "絵画",
+        "romanization": "kaiga"
+      },
+      "ko": {
+        "value": "그림",
+        "romanization": "geurim"
+      },
+      "lt": {
+        "value": "Paveikslas"
+      },
+      "lv": {
+        "value": "Glezna"
+      },
+      "mn": {
+        "value": "Ханын зураг",
+        "romanization": "Khanyn zurag"
+      },
+      "ms": {
+        "value": "Lukisan"
+      },
+      "nb": {
+        "value": "Bilde",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Schilderij",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Obraz"
+      },
+      "pt-BR": {
+        "value": "Quadro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Quadro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tablou"
+      },
+      "ru": {
+        "value": "Картина",
+        "romanization": "Kartina"
+      },
+      "sk": {
+        "value": "Obraz"
+      },
+      "sl": {
+        "value": "Slika"
+      },
+      "sq": {
+        "value": "Tablo"
+      },
+      "sv": {
+        "value": "Tavla",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mchoro wa rangi"
+      },
+      "th": {
+        "value": "ภาพวาด",
+        "romanization": "phap wat"
+      },
+      "tr": {
+        "value": "Tablo"
+      },
+      "uk": {
+        "value": "Картина",
+        "romanization": "Kartyna"
+      },
+      "ur": {
+        "value": "پینٹنگ",
+        "romanization": "penṭing"
+      },
+      "uz": {
+        "value": "Rasm"
+      },
+      "vi": {
+        "value": "Bức tranh"
+      },
+      "zh": {
+        "value": "画",
+        "romanization": "huà"
+      }
+    },
+    "frame": {
+      "with_image": true,
+      "ar": {
+        "value": "برواز",
+        "romanization": "birwaz"
+      },
+      "az": {
+        "value": "Çərçivə"
+      },
+      "be": {
+        "value": "Рама"
+      },
+      "bg": {
+        "value": "Рамка",
+        "romanization": "Ramka"
+      },
+      "bn": {
+        "value": "ফ্রেম",
+        "romanization": "phrem"
+      },
+      "ca": {
+        "value": "Marc",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Rám"
+      },
+      "da": {
+        "value": "Ramme",
+        "article": "en"
+      },
+      "de": {
+        "value": "Rahmen",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κορνίζα",
+        "article": "η",
+        "romanization": "Korniza"
+      },
+      "en": {
+        "value": "Frame"
+      },
+      "es": {
+        "value": "Marco",
+        "article": "el"
+      },
+      "fa": {
+        "value": "قاب عکس",
+        "romanization": "ghab-e aks"
+      },
+      "fi": {
+        "value": "Kehys"
+      },
+      "fil": {
+        "value": "Frame"
+      },
+      "fr": {
+        "value": "Cadre",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Fráma"
+      },
+      "ha": {
+        "value": "Firam"
+      },
+      "he": {
+        "value": "מסגרת",
+        "romanization": "misgeret"
+      },
+      "hi": {
+        "value": "फ़्रेम",
+        "romanization": "frem"
+      },
+      "hu": {
+        "value": "Képkeret"
+      },
+      "hr": {
+        "value": "Okvir"
+      },
+      "id": {
+        "value": "Bingkai"
+      },
+      "is": {
+        "value": "Rammi"
+      },
+      "it": {
+        "value": "Cornice",
+        "article": "la"
+      },
+      "ja": {
+        "value": "額縁",
+        "hiragana": "がくぶち",
+        "katakana": "ガクブチ",
+        "kanji": "額縁",
+        "romanization": "gakubuchi"
+      },
+      "ko": {
+        "value": "액자",
+        "romanization": "aekja"
+      },
+      "lt": {
+        "value": "Rėmas"
+      },
+      "lv": {
+        "value": "Rāmis"
+      },
+      "mn": {
+        "value": "Хүрээ",
+        "romanization": "Khüree"
+      },
+      "ms": {
+        "value": "Bingkai"
+      },
+      "nb": {
+        "value": "Ramme",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Lijst",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ramka"
+      },
+      "pt-BR": {
+        "value": "Moldura",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Moldura",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Ramă"
+      },
+      "ru": {
+        "value": "Рамка",
+        "romanization": "Ramka"
+      },
+      "sk": {
+        "value": "Rám"
+      },
+      "sl": {
+        "value": "Okvir"
+      },
+      "sq": {
+        "value": "Kornizë"
+      },
+      "sv": {
+        "value": "Ram",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Fremu"
+      },
+      "th": {
+        "value": "กรอบรูป",
+        "romanization": "krop rup"
+      },
+      "tr": {
+        "value": "Çerçeve"
+      },
+      "uk": {
+        "value": "Рамка",
+        "romanization": "Ramka"
+      },
+      "ur": {
+        "value": "فریم",
+        "romanization": "frem"
+      },
+      "uz": {
+        "value": "Romka"
+      },
+      "vi": {
+        "value": "Khung"
+      },
+      "zh": {
+        "value": "相框",
+        "romanization": "xiàngkuàng"
+      }
+    },
+    "vase": {
+      "with_image": true,
+      "ar": {
+        "value": "مزهرية",
+        "romanization": "mazhariya"
+      },
+      "az": {
+        "value": "Vaza"
+      },
+      "be": {
+        "value": "Ваза"
+      },
+      "bg": {
+        "value": "Ваза",
+        "romanization": "Vaza"
+      },
+      "bn": {
+        "value": "ফুলদানি",
+        "romanization": "phuldani"
+      },
+      "ca": {
+        "value": "Gerro",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Váza"
+      },
+      "da": {
+        "value": "Vase",
+        "article": "en"
+      },
+      "de": {
+        "value": "Vase",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βάζο",
+        "article": "το",
+        "romanization": "Vazo"
+      },
+      "en": {
+        "value": "Vase"
+      },
+      "es": {
+        "value": "Jarrón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "گلدان",
+        "romanization": "goldan"
+      },
+      "fi": {
+        "value": "Maljakko"
+      },
+      "fil": {
+        "value": "Plorera"
+      },
+      "fr": {
+        "value": "Vase",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Vása"
+      },
+      "ha": {
+        "value": "Butar furanni"
+      },
+      "he": {
+        "value": "אגרטל",
+        "romanization": "agartal"
+      },
+      "hi": {
+        "value": "गुलदान",
+        "romanization": "guldān"
+      },
+      "hu": {
+        "value": "Váza"
+      },
+      "hr": {
+        "value": "Vaza"
+      },
+      "id": {
+        "value": "Vas"
+      },
+      "is": {
+        "value": "Vasi"
+      },
+      "it": {
+        "value": "Vaso",
+        "article": "il"
+      },
+      "ja": {
+        "value": "花瓶",
+        "hiragana": "かびん",
+        "katakana": "カビン",
+        "kanji": "花瓶",
+        "romanization": "kabin"
+      },
+      "ko": {
+        "value": "꽃병",
+        "romanization": "kkotbyeong"
+      },
+      "lt": {
+        "value": "Vaza"
+      },
+      "lv": {
+        "value": "Vāze"
+      },
+      "mn": {
+        "value": "Ваар",
+        "romanization": "Vaar"
+      },
+      "ms": {
+        "value": "Vas"
+      },
+      "nb": {
+        "value": "Vase",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vaas",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wazon"
+      },
+      "pt-BR": {
+        "value": "Vaso de flores",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Jarra",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Vază"
+      },
+      "ru": {
+        "value": "Ваза",
+        "romanization": "Vaza"
+      },
+      "sk": {
+        "value": "Váza"
+      },
+      "sl": {
+        "value": "Vaza"
+      },
+      "sq": {
+        "value": "Vazo"
+      },
+      "sv": {
+        "value": "Vas",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chombo cha maua"
+      },
+      "th": {
+        "value": "แจกัน",
+        "romanization": "chaekan"
+      },
+      "tr": {
+        "value": "Vazo"
+      },
+      "uk": {
+        "value": "Ваза",
+        "romanization": "Vaza"
+      },
+      "ur": {
+        "value": "گلدان",
+        "romanization": "guldān"
+      },
+      "uz": {
+        "value": "Guldon"
+      },
+      "vi": {
+        "value": "Lọ hoa"
+      },
+      "zh": {
+        "value": "花瓶",
+        "romanization": "huāpíng"
+      }
+    },
+    "keys": {
+      "with_image": true,
+      "ar": {
+        "value": "مفاتيح",
+        "romanization": "mafatih"
+      },
+      "az": {
+        "value": "Açarlar"
+      },
+      "be": {
+        "value": "Ключы"
+      },
+      "bg": {
+        "value": "Ключове",
+        "romanization": "Klyuchove"
+      },
+      "bn": {
+        "value": "চাবি",
+        "romanization": "chabi"
+      },
+      "ca": {
+        "value": "Claus",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Klíče"
+      },
+      "da": {
+        "value": "Nøgler"
+      },
+      "de": {
+        "value": "Schlüssel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κλειδιά",
+        "article": "τα",
+        "romanization": "Kleidia"
+      },
+      "en": {
+        "value": "Keys"
+      },
+      "es": {
+        "value": "Llaves",
+        "article": "las"
+      },
+      "fa": {
+        "value": "کلیدها",
+        "romanization": "kelidha"
+      },
+      "fi": {
+        "value": "Avaimet"
+      },
+      "fil": {
+        "value": "Susi"
+      },
+      "fr": {
+        "value": "Clés",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Eochracha"
+      },
+      "ha": {
+        "value": "Makullai"
+      },
+      "he": {
+        "value": "מפתחות",
+        "romanization": "maftekhot"
+      },
+      "hi": {
+        "value": "चाबियाँ",
+        "romanization": "chābiyān"
+      },
+      "hu": {
+        "value": "Kulcsok"
+      },
+      "hr": {
+        "value": "Ključevi"
+      },
+      "id": {
+        "value": "Kunci"
+      },
+      "is": {
+        "value": "Lyklar"
+      },
+      "it": {
+        "value": "Chiavi",
+        "article": "le"
+      },
+      "ja": {
+        "value": "鍵",
+        "hiragana": "かぎ",
+        "katakana": "カギ",
+        "kanji": "鍵",
+        "romanization": "kagi"
+      },
+      "ko": {
+        "value": "열쇠",
+        "romanization": "yeolsoe"
+      },
+      "lt": {
+        "value": "Raktai"
+      },
+      "lv": {
+        "value": "Atslēgas"
+      },
+      "mn": {
+        "value": "Түлхүүр",
+        "romanization": "Tülkhüür"
+      },
+      "ms": {
+        "value": "Kunci"
+      },
+      "nb": {
+        "value": "Nøkler"
+      },
+      "nl": {
+        "value": "Sleutels",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Klucze"
+      },
+      "pt-BR": {
+        "value": "Chaves",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Chaves",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Chei"
+      },
+      "ru": {
+        "value": "Ключи",
+        "romanization": "Klyuchi"
+      },
+      "sk": {
+        "value": "Kľúče"
+      },
+      "sl": {
+        "value": "Ključi"
+      },
+      "sq": {
+        "value": "Çelësa"
+      },
+      "sv": {
+        "value": "Nycklar"
+      },
+      "sw": {
+        "value": "Funguo"
+      },
+      "th": {
+        "value": "กุญแจ",
+        "romanization": "kun chae"
+      },
+      "tr": {
+        "value": "Anahtar"
+      },
+      "uk": {
+        "value": "Ключі",
+        "romanization": "Klyuchi"
+      },
+      "ur": {
+        "value": "چابیاں",
+        "romanization": "chābiyān"
+      },
+      "uz": {
+        "value": "Kalitlar"
+      },
+      "vi": {
+        "value": "Chìa khóa"
+      },
+      "zh": {
+        "value": "钥匙",
+        "romanization": "yàoshi"
+      }
+    },
+    "remote_control": {
+      "with_image": true,
+      "ar": {
+        "value": "جهاز التحكم عن بعد",
+        "romanization": "jihaz at-tahakkum 'an bu'd"
+      },
+      "az": {
+        "value": "Pult"
+      },
+      "be": {
+        "value": "Пульт дыстанцыйнага кіравання"
+      },
+      "bg": {
+        "value": "Дистанционно",
+        "romanization": "Distantsionno"
+      },
+      "bn": {
+        "value": "রিমোট কন্ট্রোল",
+        "romanization": "rimoṭ konṭrol"
+      },
+      "ca": {
+        "value": "Comandament",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Dálkové ovládání"
+      },
+      "da": {
+        "value": "Fjernbetjening",
+        "article": "en"
+      },
+      "de": {
+        "value": "Fernbedienung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τηλεχειριστήριο",
+        "article": "το",
+        "romanization": "Tilecheiristirio"
+      },
+      "en": {
+        "value": "Remote control"
+      },
+      "es": {
+        "value": "Mando a distancia",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ریموت کنترل",
+        "romanization": "rimot kontrol"
+      },
+      "fi": {
+        "value": "Kaukosäädin"
+      },
+      "fil": {
+        "value": "Remote control"
+      },
+      "fr": {
+        "value": "Télécommande",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cianrialtán"
+      },
+      "ha": {
+        "value": "Na’urar sarrafa nesa"
+      },
+      "he": {
+        "value": "שלט רחוק",
+        "romanization": "shelet rakhok"
+      },
+      "hi": {
+        "value": "रिमोट कंट्रोल",
+        "romanization": "rimoṭ kanṭrol"
+      },
+      "hu": {
+        "value": "Távirányító"
+      },
+      "hr": {
+        "value": "Daljinski upravljač"
+      },
+      "id": {
+        "value": "Remote"
+      },
+      "is": {
+        "value": "Fjarstýring"
+      },
+      "it": {
+        "value": "Telecomando",
+        "article": "il"
+      },
+      "ja": {
+        "value": "リモコン",
+        "hiragana": "りもこん",
+        "katakana": "リモコン",
+        "romanization": "rimokon"
+      },
+      "ko": {
+        "value": "리모컨",
+        "romanization": "rimokeon"
+      },
+      "lt": {
+        "value": "Nuotolinio valdymo pultas"
+      },
+      "lv": {
+        "value": "Tālvadības pults"
+      },
+      "mn": {
+        "value": "Алсын удирдлага",
+        "romanization": "Alsyn udirdlaga"
+      },
+      "ms": {
+        "value": "Alat kawalan jauh"
+      },
+      "nb": {
+        "value": "Fjernkontroll",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Afstandsbediening",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pilot"
+      },
+      "pt-BR": {
+        "value": "Controle remoto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Comando",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Telecomandă"
+      },
+      "ru": {
+        "value": "Пульт",
+        "romanization": "Pult"
+      },
+      "sk": {
+        "value": "Diaľkové ovládanie"
+      },
+      "sl": {
+        "value": "Daljinec"
+      },
+      "sq": {
+        "value": "Telekomandë"
+      },
+      "sv": {
+        "value": "Fjärrkontroll",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kidhibiti cha mbali"
+      },
+      "th": {
+        "value": "รีโมท",
+        "romanization": "rimot"
+      },
+      "tr": {
+        "value": "Uzaktan kumanda"
+      },
+      "uk": {
+        "value": "Пульт",
+        "romanization": "Pult"
+      },
+      "ur": {
+        "value": "ریموٹ کنٹرول",
+        "romanization": "rimoṭ kanṭrol"
+      },
+      "uz": {
+        "value": "Pult"
+      },
+      "vi": {
+        "value": "Điều khiển từ xa"
+      },
+      "zh": {
+        "value": "遥控器",
+        "romanization": "yáokòngqì"
+      }
+    },
+    "stool": {
+      "with_image": true,
+      "ar": {
+        "value": "مقعد بلا ظهر",
+        "romanization": "maq'ad bila zahr"
+      },
+      "az": {
+        "value": "Taburet"
+      },
+      "be": {
+        "value": "Зэдлік"
+      },
+      "bg": {
+        "value": "Табуретка",
+        "romanization": "Taburetka"
+      },
+      "bn": {
+        "value": "স্টুল",
+        "romanization": "sṭul"
+      },
+      "ca": {
+        "value": "Tamboret",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Stolička"
+      },
+      "da": {
+        "value": "Skammel",
+        "article": "en"
+      },
+      "de": {
+        "value": "Hocker",
+        "article": "der"
+      },
+      "el": {
+        "value": "Σκαμπό",
+        "article": "το",
+        "romanization": "Skambo"
+      },
+      "en": {
+        "value": "Stool"
+      },
+      "es": {
+        "value": "Taburete",
+        "article": "el"
+      },
+      "fa": {
+        "value": "چهارپایه",
+        "romanization": "chaharpayeh"
+      },
+      "fi": {
+        "value": "Jakkara"
+      },
+      "fil": {
+        "value": "Bangkito"
+      },
+      "fr": {
+        "value": "Tabouret",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Stól"
+      },
+      "ha": {
+        "value": "Kujera maras baya"
+      },
+      "he": {
+        "value": "שרפרף",
+        "romanization": "shrafraf"
+      },
+      "hi": {
+        "value": "स्टूल",
+        "romanization": "sṭūl"
+      },
+      "hu": {
+        "value": "Hokedli"
+      },
+      "hr": {
+        "value": "Tabure"
+      },
+      "id": {
+        "value": "Bangku"
+      },
+      "is": {
+        "value": "Kollur"
+      },
+      "it": {
+        "value": "Sgabello",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "スツール",
+        "hiragana": "すつーる",
+        "katakana": "スツール",
+        "romanization": "sutsūru"
+      },
+      "ko": {
+        "value": "스툴",
+        "romanization": "seutul"
+      },
+      "lt": {
+        "value": "Taburetė"
+      },
+      "lv": {
+        "value": "Taburete"
+      },
+      "mn": {
+        "value": "Түшлэггүй сандал",
+        "romanization": "Tüshleggüy sandal"
+      },
+      "ms": {
+        "value": "Bangku"
+      },
+      "nb": {
+        "value": "Krakk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kruk",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Stołek"
+      },
+      "pt-BR": {
+        "value": "Banqueta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Banco",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Taburet"
+      },
+      "ru": {
+        "value": "Табурет",
+        "romanization": "Taburet"
+      },
+      "sk": {
+        "value": "Stolček"
+      },
+      "sl": {
+        "value": "Stolček"
+      },
+      "sq": {
+        "value": "Stol"
+      },
+      "sv": {
+        "value": "Pall",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kigoda"
+      },
+      "th": {
+        "value": "ม้านั่ง",
+        "romanization": "ma nang"
+      },
+      "tr": {
+        "value": "Tabure"
+      },
+      "uk": {
+        "value": "Табурет",
+        "romanization": "Taburet"
+      },
+      "ur": {
+        "value": "اسٹول",
+        "romanization": "sṭūl"
+      },
+      "uz": {
+        "value": "Taburetka"
+      },
+      "vi": {
+        "value": "Ghế đẩu"
+      },
+      "zh": {
+        "value": "凳子",
+        "romanization": "dèngzi"
+      }
+    },
+    "fireplace": {
+      "with_image": true,
+      "ar": {
+        "value": "مدفأة",
+        "romanization": "midfa'a"
+      },
+      "az": {
+        "value": "Kamin"
+      },
+      "be": {
+        "value": "Камін"
+      },
+      "bg": {
+        "value": "Камина",
+        "romanization": "Kamina"
+      },
+      "bn": {
+        "value": "ফায়ারপ্লেস",
+        "romanization": "phayarples"
+      },
+      "ca": {
+        "value": "Llar de foc",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Krb"
+      },
+      "da": {
+        "value": "Pejs",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kamin",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τζάκι",
+        "article": "το",
+        "romanization": "Tzaki"
+      },
+      "en": {
+        "value": "Fireplace"
+      },
+      "es": {
+        "value": "Chimenea",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شومینه",
+        "romanization": "shumineh"
+      },
+      "fi": {
+        "value": "Takka"
+      },
+      "fil": {
+        "value": "Fireplace"
+      },
+      "fr": {
+        "value": "Cheminée",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Tinteán"
+      },
+      "ha": {
+        "value": "Murhu"
+      },
+      "he": {
+        "value": "קמין",
+        "romanization": "kamin"
+      },
+      "hi": {
+        "value": "अंगीठी",
+        "romanization": "angīṭhī"
+      },
+      "hu": {
+        "value": "Kandalló"
+      },
+      "hr": {
+        "value": "Kamin"
+      },
+      "id": {
+        "value": "Perapian"
+      },
+      "is": {
+        "value": "Arinn"
+      },
+      "it": {
+        "value": "Caminetto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "暖炉",
+        "hiragana": "だんろ",
+        "katakana": "ダンロ",
+        "kanji": "暖炉",
+        "romanization": "danro"
+      },
+      "ko": {
+        "value": "벽난로",
+        "romanization": "byeongnallo"
+      },
+      "lt": {
+        "value": "Židinys"
+      },
+      "lv": {
+        "value": "Kamīns"
+      },
+      "mn": {
+        "value": "Задгай зуух",
+        "romanization": "Zadgay zuukh"
+      },
+      "ms": {
+        "value": "Pendiang"
+      },
+      "nb": {
+        "value": "Peis",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Open haard",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kominek"
+      },
+      "pt-BR": {
+        "value": "Lareira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Lareira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Șemineu"
+      },
+      "ru": {
+        "value": "Камин",
+        "romanization": "Kamin"
+      },
+      "sk": {
+        "value": "Krb"
+      },
+      "sl": {
+        "value": "Kamin"
+      },
+      "sq": {
+        "value": "Oxhak"
+      },
+      "sv": {
+        "value": "Öppen spis",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mahali pa moto"
+      },
+      "th": {
+        "value": "เตาผิง",
+        "romanization": "tao phing"
+      },
+      "tr": {
+        "value": "Şömine"
+      },
+      "uk": {
+        "value": "Камін",
+        "romanization": "Kamin"
+      },
+      "ur": {
+        "value": "فائر پلیس",
+        "romanization": "fāyar ples"
+      },
+      "uz": {
+        "value": "Kamin"
+      },
+      "vi": {
+        "value": "Lò sưởi"
+      },
+      "zh": {
+        "value": "壁炉",
+        "romanization": "bìlú"
+      }
+    }
+  }
+}

@@ -1,0 +1,2747 @@
+{
+  "default": {
+    "bird": {
+      "with_image": true,
+      "ar": {
+        "value": "طائر",
+        "romanization": "ta'ir"
+      },
+      "az": {
+        "value": "Quş"
+      },
+      "be": {
+        "value": "Птушка"
+      },
+      "bg": {
+        "value": "Птица",
+        "romanization": "Ptitsa"
+      },
+      "bn": {
+        "value": "পাখি",
+        "romanization": "pakhi"
+      },
+      "ca": {
+        "value": "Ocell",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Pták"
+      },
+      "da": {
+        "value": "Fugl",
+        "article": "en"
+      },
+      "de": {
+        "value": "Vogel",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πουλί",
+        "article": "το",
+        "romanization": "Pouli"
+      },
+      "en": {
+        "value": "Bird"
+      },
+      "es": {
+        "value": "Pájaro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پرنده",
+        "romanization": "parandeh"
+      },
+      "fi": {
+        "value": "Lintu"
+      },
+      "fil": {
+        "value": "Ibon"
+      },
+      "fr": {
+        "value": "Oiseau",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Éan"
+      },
+      "ha": {
+        "value": "Tsuntsu"
+      },
+      "he": {
+        "value": "ציפור",
+        "romanization": "tsipor"
+      },
+      "hi": {
+        "value": "पक्षी",
+        "romanization": "pakshī"
+      },
+      "hu": {
+        "value": "Madár"
+      },
+      "hr": {
+        "value": "Ptica"
+      },
+      "id": {
+        "value": "Burung"
+      },
+      "is": {
+        "value": "Fugl"
+      },
+      "it": {
+        "value": "Uccello",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "鳥",
+        "hiragana": "とり",
+        "katakana": "トリ",
+        "kanji": "鳥",
+        "romanization": "tori"
+      },
+      "ko": {
+        "value": "새",
+        "romanization": "sae"
+      },
+      "lt": {
+        "value": "Paukštis"
+      },
+      "lv": {
+        "value": "Putns"
+      },
+      "mn": {
+        "value": "Шувуу",
+        "romanization": "Shuvuu"
+      },
+      "ms": {
+        "value": "Burung"
+      },
+      "nb": {
+        "value": "Fugl",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vogel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ptak"
+      },
+      "pt-BR": {
+        "value": "Pássaro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pássaro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pasăre"
+      },
+      "ru": {
+        "value": "Птица",
+        "romanization": "Ptitsa"
+      },
+      "sk": {
+        "value": "Vták"
+      },
+      "sl": {
+        "value": "Ptica"
+      },
+      "sq": {
+        "value": "Zog"
+      },
+      "sv": {
+        "value": "Fågel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ndege"
+      },
+      "th": {
+        "value": "นก",
+        "romanization": "nok"
+      },
+      "tr": {
+        "value": "Kuş"
+      },
+      "uk": {
+        "value": "Птах",
+        "romanization": "Ptakh"
+      },
+      "ur": {
+        "value": "پرندہ",
+        "romanization": "parindā"
+      },
+      "uz": {
+        "value": "Qush"
+      },
+      "vi": {
+        "value": "Chim"
+      },
+      "zh": {
+        "value": "鸟",
+        "romanization": "niǎo"
+      }
+    },
+    "chicken": {
+      "with_image": true,
+      "ar": {
+        "value": "دجاجة",
+        "romanization": "dajaja"
+      },
+      "az": {
+        "value": "Toyuq"
+      },
+      "be": {
+        "value": "Курыца"
+      },
+      "bg": {
+        "value": "Пиле",
+        "romanization": "Pile"
+      },
+      "bn": {
+        "value": "মুরগি",
+        "romanization": "murgi"
+      },
+      "ca": {
+        "value": "Gallina",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Slepice"
+      },
+      "da": {
+        "value": "Høne",
+        "article": "en"
+      },
+      "de": {
+        "value": "Huhn",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κότα",
+        "article": "η",
+        "romanization": "Kota"
+      },
+      "en": {
+        "value": "Chicken"
+      },
+      "es": {
+        "value": "Gallina",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مرغ",
+        "romanization": "morgh"
+      },
+      "fi": {
+        "value": "Kana"
+      },
+      "fil": {
+        "value": "Manok"
+      },
+      "fr": {
+        "value": "Poule",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Sicín"
+      },
+      "ha": {
+        "value": "Kaza"
+      },
+      "he": {
+        "value": "תרנגולת",
+        "romanization": "tarnegolet"
+      },
+      "hi": {
+        "value": "मुर्गी",
+        "romanization": "murgī"
+      },
+      "hu": {
+        "value": "Tyúk"
+      },
+      "hr": {
+        "value": "Kokoš"
+      },
+      "id": {
+        "value": "Ayam"
+      },
+      "is": {
+        "value": "Hæna"
+      },
+      "it": {
+        "value": "Gallina",
+        "article": "la"
+      },
+      "ja": {
+        "value": "鶏",
+        "hiragana": "にわとり",
+        "katakana": "ニワトリ",
+        "kanji": "鶏",
+        "romanization": "niwatori"
+      },
+      "ko": {
+        "value": "닭",
+        "romanization": "dak"
+      },
+      "lt": {
+        "value": "Višta"
+      },
+      "lv": {
+        "value": "Vista"
+      },
+      "mn": {
+        "value": "Тахиа",
+        "romanization": "Takhia"
+      },
+      "ms": {
+        "value": "Ayam"
+      },
+      "nb": {
+        "value": "Høne",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Kip",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kurczak"
+      },
+      "pt-BR": {
+        "value": "Galinha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Galinha",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Găină"
+      },
+      "ru": {
+        "value": "Курица",
+        "romanization": "Kuritsa"
+      },
+      "sk": {
+        "value": "Kura"
+      },
+      "sl": {
+        "value": "Kokoš"
+      },
+      "sq": {
+        "value": "Pulë"
+      },
+      "sv": {
+        "value": "Höna",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kuku"
+      },
+      "th": {
+        "value": "ไก่",
+        "romanization": "kai"
+      },
+      "tr": {
+        "value": "Tavuk"
+      },
+      "uk": {
+        "value": "Курка",
+        "romanization": "Kurka"
+      },
+      "ur": {
+        "value": "مرغی",
+        "romanization": "murghī"
+      },
+      "uz": {
+        "value": "Tovuq"
+      },
+      "vi": {
+        "value": "Gà"
+      },
+      "zh": {
+        "value": "鸡",
+        "romanization": "jī"
+      }
+    },
+    "duck": {
+      "with_image": true,
+      "ar": {
+        "value": "بطة",
+        "romanization": "batta"
+      },
+      "az": {
+        "value": "Ördək"
+      },
+      "be": {
+        "value": "Качка"
+      },
+      "bg": {
+        "value": "Патица",
+        "romanization": "Patitsa"
+      },
+      "bn": {
+        "value": "হাঁস",
+        "romanization": "hans"
+      },
+      "ca": {
+        "value": "Ànec",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Kachna"
+      },
+      "da": {
+        "value": "And",
+        "article": "en"
+      },
+      "de": {
+        "value": "Ente",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πάπια",
+        "article": "η",
+        "romanization": "Papia"
+      },
+      "en": {
+        "value": "Duck"
+      },
+      "es": {
+        "value": "Pato",
+        "article": "el"
+      },
+      "fa": {
+        "value": "اردک",
+        "romanization": "ordak"
+      },
+      "fi": {
+        "value": "Ankka"
+      },
+      "fil": {
+        "value": "Pato"
+      },
+      "fr": {
+        "value": "Canard",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Lacha"
+      },
+      "ha": {
+        "value": "Agwagwa"
+      },
+      "he": {
+        "value": "ברווז",
+        "romanization": "barvaz"
+      },
+      "hi": {
+        "value": "बत्तख",
+        "romanization": "battakh"
+      },
+      "hu": {
+        "value": "Kacsa"
+      },
+      "hr": {
+        "value": "Patka"
+      },
+      "id": {
+        "value": "Bebek"
+      },
+      "is": {
+        "value": "Önd"
+      },
+      "it": {
+        "value": "Anatra",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "アヒル",
+        "hiragana": "あひる",
+        "katakana": "アヒル",
+        "kanji": "家鴨",
+        "romanization": "ahiru"
+      },
+      "ko": {
+        "value": "오리",
+        "romanization": "ori"
+      },
+      "lt": {
+        "value": "Antis"
+      },
+      "lv": {
+        "value": "Pīle"
+      },
+      "mn": {
+        "value": "Нугас",
+        "romanization": "Nugas"
+      },
+      "ms": {
+        "value": "Itik"
+      },
+      "nb": {
+        "value": "And",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Eend",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kaczka"
+      },
+      "pt-BR": {
+        "value": "Pato",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pato",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Rață"
+      },
+      "ru": {
+        "value": "Утка",
+        "romanization": "Utka"
+      },
+      "sk": {
+        "value": "Kačka"
+      },
+      "sl": {
+        "value": "Raca"
+      },
+      "sq": {
+        "value": "Rosë"
+      },
+      "sv": {
+        "value": "Anka",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bata"
+      },
+      "th": {
+        "value": "เป็ด",
+        "romanization": "pet"
+      },
+      "tr": {
+        "value": "Ördek"
+      },
+      "uk": {
+        "value": "Качка",
+        "romanization": "Kachka"
+      },
+      "ur": {
+        "value": "بطخ",
+        "romanization": "batakh"
+      },
+      "uz": {
+        "value": "O‘rdak"
+      },
+      "vi": {
+        "value": "Vịt"
+      },
+      "zh": {
+        "value": "鸭子",
+        "romanization": "yāzi"
+      }
+    },
+    "eagle": {
+      "with_image": true,
+      "ar": {
+        "value": "عقاب",
+        "romanization": "uqab"
+      },
+      "az": {
+        "value": "Qartal"
+      },
+      "be": {
+        "value": "Арол"
+      },
+      "bg": {
+        "value": "Орел",
+        "romanization": "Orel"
+      },
+      "bn": {
+        "value": "ঈগল",
+        "romanization": "igol"
+      },
+      "ca": {
+        "value": "Àguila",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Orel"
+      },
+      "da": {
+        "value": "Ørn",
+        "article": "en"
+      },
+      "de": {
+        "value": "Adler",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αετός",
+        "article": "ο",
+        "romanization": "Aetos"
+      },
+      "en": {
+        "value": "Eagle"
+      },
+      "es": {
+        "value": "Águila",
+        "article": "el"
+      },
+      "fa": {
+        "value": "عقاب",
+        "romanization": "oghab"
+      },
+      "fi": {
+        "value": "Kotka"
+      },
+      "fil": {
+        "value": "Agila"
+      },
+      "fr": {
+        "value": "Aigle",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Iolar"
+      },
+      "ha": {
+        "value": "Gaggafa"
+      },
+      "he": {
+        "value": "עיט",
+        "romanization": "ayit"
+      },
+      "hi": {
+        "value": "गरुड़",
+        "romanization": "garuṛ"
+      },
+      "hu": {
+        "value": "Sas"
+      },
+      "hr": {
+        "value": "Orao"
+      },
+      "id": {
+        "value": "Rajawali"
+      },
+      "is": {
+        "value": "Örn"
+      },
+      "it": {
+        "value": "Aquila",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ワシ",
+        "hiragana": "わし",
+        "katakana": "ワシ",
+        "kanji": "鷲",
+        "romanization": "washi"
+      },
+      "ko": {
+        "value": "독수리",
+        "romanization": "doksuri"
+      },
+      "lt": {
+        "value": "Erelis"
+      },
+      "lv": {
+        "value": "Ērglis"
+      },
+      "mn": {
+        "value": "Бүргэд",
+        "romanization": "Bürged"
+      },
+      "ms": {
+        "value": "Helang"
+      },
+      "nb": {
+        "value": "Ørn",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Arend",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Orzeł"
+      },
+      "pt-BR": {
+        "value": "Águia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Águia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Acvilă"
+      },
+      "ru": {
+        "value": "Орёл",
+        "romanization": "Orël"
+      },
+      "sk": {
+        "value": "Orol"
+      },
+      "sl": {
+        "value": "Orel"
+      },
+      "sq": {
+        "value": "Shqiponjë"
+      },
+      "sv": {
+        "value": "Örn",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tai"
+      },
+      "th": {
+        "value": "นกอินทรี",
+        "romanization": "nok insi"
+      },
+      "tr": {
+        "value": "Kartal"
+      },
+      "uk": {
+        "value": "Орел",
+        "romanization": "Orel"
+      },
+      "ur": {
+        "value": "عقاب",
+        "romanization": "uqāb"
+      },
+      "uz": {
+        "value": "Burgut"
+      },
+      "vi": {
+        "value": "Chim đại bàng"
+      },
+      "zh": {
+        "value": "老鹰",
+        "romanization": "lǎoyīng"
+      }
+    },
+    "owl": {
+      "with_image": true,
+      "ar": {
+        "value": "بومة",
+        "romanization": "buma"
+      },
+      "az": {
+        "value": "Bayquş"
+      },
+      "be": {
+        "value": "Сава"
+      },
+      "bg": {
+        "value": "Сова",
+        "romanization": "Sova"
+      },
+      "bn": {
+        "value": "পেঁচা",
+        "romanization": "pencha"
+      },
+      "ca": {
+        "value": "Mussol",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sova"
+      },
+      "da": {
+        "value": "Ugle",
+        "article": "en"
+      },
+      "de": {
+        "value": "Eule",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κουκουβάγια",
+        "article": "η",
+        "romanization": "Koukouvagia"
+      },
+      "en": {
+        "value": "Owl"
+      },
+      "es": {
+        "value": "Búho",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جغد",
+        "romanization": "joghd"
+      },
+      "fi": {
+        "value": "Pöllö"
+      },
+      "fil": {
+        "value": "Kuwago"
+      },
+      "fr": {
+        "value": "Hibou",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ulchabhán"
+      },
+      "ha": {
+        "value": "Mujiya"
+      },
+      "he": {
+        "value": "ינשוף",
+        "romanization": "yanshuf"
+      },
+      "hi": {
+        "value": "उल्लू",
+        "romanization": "ullū"
+      },
+      "hu": {
+        "value": "Bagoly"
+      },
+      "hr": {
+        "value": "Sova"
+      },
+      "id": {
+        "value": "Burung hantu"
+      },
+      "is": {
+        "value": "Ugla"
+      },
+      "it": {
+        "value": "Gufo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "フクロウ",
+        "hiragana": "ふくろう",
+        "katakana": "フクロウ",
+        "kanji": "梟",
+        "romanization": "fukurō"
+      },
+      "ko": {
+        "value": "부엉이",
+        "romanization": "bueongi"
+      },
+      "lt": {
+        "value": "Pelėda"
+      },
+      "lv": {
+        "value": "Pūce"
+      },
+      "mn": {
+        "value": "Шар шувуу",
+        "romanization": "Shar shuvuu"
+      },
+      "ms": {
+        "value": "Burung hantu"
+      },
+      "nb": {
+        "value": "Ugle",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Uil",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sowa"
+      },
+      "pt-BR": {
+        "value": "Coruja",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Coruja",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Bufniță"
+      },
+      "ru": {
+        "value": "Сова",
+        "romanization": "Sova"
+      },
+      "sk": {
+        "value": "Sova"
+      },
+      "sl": {
+        "value": "Sova"
+      },
+      "sq": {
+        "value": "Buf"
+      },
+      "sv": {
+        "value": "Uggla",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bundi"
+      },
+      "th": {
+        "value": "นกฮูก",
+        "romanization": "nok huk"
+      },
+      "tr": {
+        "value": "Baykuş"
+      },
+      "uk": {
+        "value": "Сова",
+        "romanization": "Sova"
+      },
+      "ur": {
+        "value": "الو",
+        "romanization": "ullū"
+      },
+      "uz": {
+        "value": "Boyqush"
+      },
+      "vi": {
+        "value": "Cú"
+      },
+      "zh": {
+        "value": "猫头鹰",
+        "romanization": "māotóuyīng"
+      }
+    },
+    "parrot": {
+      "with_image": true,
+      "ar": {
+        "value": "ببغاء",
+        "romanization": "babbagha'"
+      },
+      "az": {
+        "value": "Tutuquşu"
+      },
+      "be": {
+        "value": "Папугай"
+      },
+      "bg": {
+        "value": "Папагал",
+        "romanization": "Papagal"
+      },
+      "bn": {
+        "value": "টিয়া",
+        "romanization": "ṭiya"
+      },
+      "ca": {
+        "value": "Lloro",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Papoušek"
+      },
+      "da": {
+        "value": "Papegøje",
+        "article": "en"
+      },
+      "de": {
+        "value": "Papagei",
+        "article": "der"
+      },
+      "el": {
+        "value": "Παπαγάλος",
+        "article": "ο",
+        "romanization": "Papagalos"
+      },
+      "en": {
+        "value": "Parrot"
+      },
+      "es": {
+        "value": "Loro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "طوطی",
+        "romanization": "tuti"
+      },
+      "fi": {
+        "value": "Papukaija"
+      },
+      "fil": {
+        "value": "Loro"
+      },
+      "fr": {
+        "value": "Perroquet",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Pearóid"
+      },
+      "ha": {
+        "value": "Aku"
+      },
+      "he": {
+        "value": "תוכי",
+        "romanization": "tuki"
+      },
+      "hi": {
+        "value": "तोता",
+        "romanization": "totā"
+      },
+      "hu": {
+        "value": "Papagáj"
+      },
+      "hr": {
+        "value": "Papiga"
+      },
+      "id": {
+        "value": "Burung beo"
+      },
+      "is": {
+        "value": "Páfagaukur"
+      },
+      "it": {
+        "value": "Pappagallo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "オウム",
+        "hiragana": "おうむ",
+        "katakana": "オウム",
+        "kanji": "鸚鵡",
+        "romanization": "ōmu"
+      },
+      "ko": {
+        "value": "앵무새",
+        "romanization": "aengmusae"
+      },
+      "lt": {
+        "value": "Papūga"
+      },
+      "lv": {
+        "value": "Papagailis"
+      },
+      "mn": {
+        "value": "Тоть",
+        "romanization": "Toti"
+      },
+      "ms": {
+        "value": "Burung bayan"
+      },
+      "nb": {
+        "value": "Papegøye",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Papegaai",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Papuga"
+      },
+      "pt-BR": {
+        "value": "Papagaio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Papagaio",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Papagal"
+      },
+      "ru": {
+        "value": "Попугай",
+        "romanization": "Popugay"
+      },
+      "sk": {
+        "value": "Papagáj"
+      },
+      "sl": {
+        "value": "Papiga"
+      },
+      "sq": {
+        "value": "Papagall"
+      },
+      "sv": {
+        "value": "Papegoja",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kasuku"
+      },
+      "th": {
+        "value": "นกแก้ว",
+        "romanization": "nok kaeo"
+      },
+      "tr": {
+        "value": "Papağan"
+      },
+      "uk": {
+        "value": "Папуга",
+        "romanization": "Papuha"
+      },
+      "ur": {
+        "value": "طوطا",
+        "romanization": "totā"
+      },
+      "uz": {
+        "value": "To‘ti"
+      },
+      "vi": {
+        "value": "Vẹt"
+      },
+      "zh": {
+        "value": "鹦鹉",
+        "romanization": "yīngwǔ"
+      }
+    },
+    "penguin": {
+      "with_image": true,
+      "ar": {
+        "value": "بطريق",
+        "romanization": "batriq"
+      },
+      "az": {
+        "value": "Pinqvin"
+      },
+      "be": {
+        "value": "Пінгвін"
+      },
+      "bg": {
+        "value": "Пингвин",
+        "romanization": "Pingvin"
+      },
+      "bn": {
+        "value": "পেঙ্গুইন",
+        "romanization": "penguin"
+      },
+      "ca": {
+        "value": "Pingüí",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Tučňák"
+      },
+      "da": {
+        "value": "Pingvin",
+        "article": "en"
+      },
+      "de": {
+        "value": "Pinguin",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πιγκουίνος",
+        "article": "ο",
+        "romanization": "Pingouinos"
+      },
+      "en": {
+        "value": "Penguin"
+      },
+      "es": {
+        "value": "Pingüino",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پنگوئن",
+        "romanization": "pengu'en"
+      },
+      "fi": {
+        "value": "Pingviini"
+      },
+      "fil": {
+        "value": "Penguin"
+      },
+      "fr": {
+        "value": "Manchot",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Piongain"
+      },
+      "ha": {
+        "value": "Pengin"
+      },
+      "he": {
+        "value": "פינגווין",
+        "romanization": "pingvin"
+      },
+      "hi": {
+        "value": "पेंगुइन",
+        "romanization": "penguin"
+      },
+      "hu": {
+        "value": "Pingvin"
+      },
+      "hr": {
+        "value": "Pingvin"
+      },
+      "id": {
+        "value": "Penguin"
+      },
+      "is": {
+        "value": "Mörgæs"
+      },
+      "it": {
+        "value": "Pinguino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ペンギン",
+        "hiragana": "ぺんぎん",
+        "katakana": "ペンギン",
+        "romanization": "pengin"
+      },
+      "ko": {
+        "value": "펭귄",
+        "romanization": "penggwin"
+      },
+      "lt": {
+        "value": "Pingvinas"
+      },
+      "lv": {
+        "value": "Pingvīns"
+      },
+      "mn": {
+        "value": "Оцон шувуу",
+        "romanization": "Otson shuvuu"
+      },
+      "ms": {
+        "value": "Penguin"
+      },
+      "nb": {
+        "value": "Pingvin",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Pinguïn",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pingwin"
+      },
+      "pt-BR": {
+        "value": "Pinguim",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pinguim",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pinguin"
+      },
+      "ru": {
+        "value": "Пингвин",
+        "romanization": "Pingvin"
+      },
+      "sk": {
+        "value": "Tučniak"
+      },
+      "sl": {
+        "value": "Pingvin"
+      },
+      "sq": {
+        "value": "Pinguin"
+      },
+      "sv": {
+        "value": "Pingvin",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Pengwini"
+      },
+      "th": {
+        "value": "เพนกวิน",
+        "romanization": "phenkwin"
+      },
+      "tr": {
+        "value": "Penguen"
+      },
+      "uk": {
+        "value": "Пінгвін",
+        "romanization": "Pinhvin"
+      },
+      "ur": {
+        "value": "پینگوئن",
+        "romanization": "penguin"
+      },
+      "uz": {
+        "value": "Pingvin"
+      },
+      "vi": {
+        "value": "Chim cánh cụt"
+      },
+      "zh": {
+        "value": "企鹅",
+        "romanization": "qǐ'é"
+      }
+    },
+    "rooster": {
+      "with_image": true,
+      "ar": {
+        "value": "ديك",
+        "romanization": "dik"
+      },
+      "az": {
+        "value": "Xoruz"
+      },
+      "be": {
+        "value": "Певень"
+      },
+      "bg": {
+        "value": "Петел",
+        "romanization": "Petel"
+      },
+      "bn": {
+        "value": "মোরগ",
+        "romanization": "morog"
+      },
+      "ca": {
+        "value": "Gall",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kohout"
+      },
+      "da": {
+        "value": "Hane",
+        "article": "en"
+      },
+      "de": {
+        "value": "Hahn",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κόκορας",
+        "article": "ο",
+        "romanization": "Kokoras"
+      },
+      "en": {
+        "value": "Rooster"
+      },
+      "es": {
+        "value": "Gallo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "خروس",
+        "romanization": "khorus"
+      },
+      "fi": {
+        "value": "Kukko"
+      },
+      "fil": {
+        "value": "Tandang"
+      },
+      "fr": {
+        "value": "Coq",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Coileach"
+      },
+      "ha": {
+        "value": "Zakara"
+      },
+      "he": {
+        "value": "תרנגול",
+        "romanization": "tarnegol"
+      },
+      "hi": {
+        "value": "मुर्गा",
+        "romanization": "murgā"
+      },
+      "hu": {
+        "value": "Kakas"
+      },
+      "hr": {
+        "value": "Pijetao"
+      },
+      "id": {
+        "value": "Ayam jantan"
+      },
+      "is": {
+        "value": "Hani"
+      },
+      "it": {
+        "value": "Gallo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "雄鶏",
+        "hiragana": "おんどり",
+        "katakana": "オンドリ",
+        "kanji": "雄鶏",
+        "romanization": "ondori"
+      },
+      "ko": {
+        "value": "수탉",
+        "romanization": "sutak"
+      },
+      "lt": {
+        "value": "Gaidys"
+      },
+      "lv": {
+        "value": "Gailis"
+      },
+      "mn": {
+        "value": "Азарган тахиа",
+        "romanization": "Azargan takhia"
+      },
+      "ms": {
+        "value": "Ayam jantan"
+      },
+      "nb": {
+        "value": "Hane",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Haan",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kogut"
+      },
+      "pt-BR": {
+        "value": "Galo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Galo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cocoș"
+      },
+      "ru": {
+        "value": "Петух",
+        "romanization": "Petukh"
+      },
+      "sk": {
+        "value": "Kohút"
+      },
+      "sl": {
+        "value": "Petelin"
+      },
+      "sq": {
+        "value": "Gjel"
+      },
+      "sv": {
+        "value": "Tupp",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jogoo"
+      },
+      "th": {
+        "value": "ไก่ตัวผู้",
+        "romanization": "kai tua phu"
+      },
+      "tr": {
+        "value": "Horoz"
+      },
+      "uk": {
+        "value": "Півень",
+        "romanization": "Piven"
+      },
+      "ur": {
+        "value": "مرغا",
+        "romanization": "murghā"
+      },
+      "uz": {
+        "value": "Xo‘roz"
+      },
+      "vi": {
+        "value": "Gà trống"
+      },
+      "zh": {
+        "value": "公鸡",
+        "romanization": "gōngjī"
+      }
+    },
+    "swan": {
+      "with_image": true,
+      "ar": {
+        "value": "تم",
+        "romanization": "tamm"
+      },
+      "az": {
+        "value": "Qu quşu"
+      },
+      "be": {
+        "value": "Лебедзь"
+      },
+      "bg": {
+        "value": "Лебед",
+        "romanization": "Lebed"
+      },
+      "bn": {
+        "value": "মরাল",
+        "romanization": "moral"
+      },
+      "ca": {
+        "value": "Cigne",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Labuť"
+      },
+      "da": {
+        "value": "Svane",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schwan",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κύκνος",
+        "article": "ο",
+        "romanization": "Kyknos"
+      },
+      "en": {
+        "value": "Swan"
+      },
+      "es": {
+        "value": "Cisne",
+        "article": "el"
+      },
+      "fa": {
+        "value": "قو",
+        "romanization": "ghu"
+      },
+      "fi": {
+        "value": "Joutsen"
+      },
+      "fil": {
+        "value": "Sisne"
+      },
+      "fr": {
+        "value": "Cygne",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Eala"
+      },
+      "ha": {
+        "value": "Agwagwan fari"
+      },
+      "he": {
+        "value": "ברבור",
+        "romanization": "barbur"
+      },
+      "hi": {
+        "value": "हंस",
+        "romanization": "hans"
+      },
+      "hu": {
+        "value": "Hattyú"
+      },
+      "hr": {
+        "value": "Labud"
+      },
+      "id": {
+        "value": "Angsa"
+      },
+      "is": {
+        "value": "Svanur"
+      },
+      "it": {
+        "value": "Cigno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "白鳥",
+        "hiragana": "はくちょう",
+        "katakana": "ハクチョウ",
+        "kanji": "白鳥",
+        "romanization": "hakuchō"
+      },
+      "ko": {
+        "value": "백조",
+        "romanization": "baekjo"
+      },
+      "lt": {
+        "value": "Gulbė"
+      },
+      "lv": {
+        "value": "Gulbis"
+      },
+      "mn": {
+        "value": "Хун",
+        "romanization": "Khun"
+      },
+      "ms": {
+        "value": "Angsa"
+      },
+      "nb": {
+        "value": "Svane",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Zwaan",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Łabędź"
+      },
+      "pt-BR": {
+        "value": "Cisne",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cisne",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Lebădă"
+      },
+      "ru": {
+        "value": "Лебедь",
+        "romanization": "Lebed"
+      },
+      "sk": {
+        "value": "Labuť"
+      },
+      "sl": {
+        "value": "Labod"
+      },
+      "sq": {
+        "value": "Mjellmë"
+      },
+      "sv": {
+        "value": "Svan",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bata-maji"
+      },
+      "th": {
+        "value": "หงส์",
+        "romanization": "hong"
+      },
+      "tr": {
+        "value": "Kuğu"
+      },
+      "uk": {
+        "value": "Лебідь",
+        "romanization": "Lebid"
+      },
+      "ur": {
+        "value": "راج ہنس",
+        "romanization": "rāj hans"
+      },
+      "uz": {
+        "value": "Oqqush"
+      },
+      "vi": {
+        "value": "Thiên nga"
+      },
+      "zh": {
+        "value": "天鹅",
+        "romanization": "tiān'é"
+      }
+    },
+    "turkey": {
+      "with_image": true,
+      "ar": {
+        "value": "ديك رومي",
+        "romanization": "dik rumi"
+      },
+      "az": {
+        "value": "Hind toyuğu"
+      },
+      "be": {
+        "value": "Індычка"
+      },
+      "bg": {
+        "value": "Пуйка",
+        "romanization": "Puyka"
+      },
+      "bn": {
+        "value": "টার্কি",
+        "romanization": "ṭarki"
+      },
+      "ca": {
+        "value": "Gall dindi",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Krocan"
+      },
+      "da": {
+        "value": "Kalkun",
+        "article": "en"
+      },
+      "de": {
+        "value": "Truthuhn",
+        "article": "das"
+      },
+      "el": {
+        "value": "Γαλοπούλα",
+        "article": "η",
+        "romanization": "Galopoula"
+      },
+      "en": {
+        "value": "Turkey"
+      },
+      "es": {
+        "value": "Pavo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بوقلمون",
+        "romanization": "bughalamun"
+      },
+      "fi": {
+        "value": "Kalkkuna"
+      },
+      "fil": {
+        "value": "Pabo"
+      },
+      "fr": {
+        "value": "Dinde",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Turcaí"
+      },
+      "ha": {
+        "value": "Tarki"
+      },
+      "he": {
+        "value": "תרנגול הודו",
+        "romanization": "tarnegol hodu"
+      },
+      "hi": {
+        "value": "टर्की",
+        "romanization": "ṭarkī"
+      },
+      "hu": {
+        "value": "Pulyka"
+      },
+      "hr": {
+        "value": "Puran"
+      },
+      "id": {
+        "value": "Kalkun"
+      },
+      "is": {
+        "value": "Kalkúnn"
+      },
+      "it": {
+        "value": "Tacchino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "七面鳥",
+        "hiragana": "しちめんちょう",
+        "katakana": "シチメンチョウ",
+        "kanji": "七面鳥",
+        "romanization": "shichimenchō"
+      },
+      "ko": {
+        "value": "칠면조",
+        "romanization": "chilmyeonjo"
+      },
+      "lt": {
+        "value": "Kalakutas"
+      },
+      "lv": {
+        "value": "Tītars"
+      },
+      "mn": {
+        "value": "Цацагт хяруул",
+        "romanization": "Tsatsagt khyaruul"
+      },
+      "ms": {
+        "value": "Ayam belanda"
+      },
+      "nb": {
+        "value": "Kalkun",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kalkoen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Indyk"
+      },
+      "pt-BR": {
+        "value": "Peru",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Peru",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Curcan"
+      },
+      "ru": {
+        "value": "Индюк",
+        "romanization": "Indyuk"
+      },
+      "sk": {
+        "value": "Morka"
+      },
+      "sl": {
+        "value": "Puran"
+      },
+      "sq": {
+        "value": "Gjeldeti"
+      },
+      "sv": {
+        "value": "Kalkon",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bata mzinga"
+      },
+      "th": {
+        "value": "ไก่งวง",
+        "romanization": "kai nguang"
+      },
+      "tr": {
+        "value": "Hindi"
+      },
+      "uk": {
+        "value": "Індик",
+        "romanization": "Indyk"
+      },
+      "ur": {
+        "value": "فیل مرغ",
+        "romanization": "fīl murgh"
+      },
+      "uz": {
+        "value": "Kurka"
+      },
+      "vi": {
+        "value": "Gà tây"
+      },
+      "zh": {
+        "value": "火鸡",
+        "romanization": "huǒjī"
+      }
+    },
+    "flamingo": {
+      "with_image": true,
+      "ar": {
+        "value": "فلامنجو",
+        "romanization": "flamingu"
+      },
+      "az": {
+        "value": "Flaminqo"
+      },
+      "be": {
+        "value": "Фламінга"
+      },
+      "bg": {
+        "value": "Фламинго",
+        "romanization": "Flamingo"
+      },
+      "bn": {
+        "value": "ফ্লামিঙ্গো",
+        "romanization": "phlamingo"
+      },
+      "ca": {
+        "value": "Flamenc",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Plameňák"
+      },
+      "da": {
+        "value": "Flamingo",
+        "article": "en"
+      },
+      "de": {
+        "value": "Flamingo",
+        "article": "der"
+      },
+      "el": {
+        "value": "Φλαμίνγκο",
+        "article": "το",
+        "romanization": "Flamingo"
+      },
+      "en": {
+        "value": "Flamingo"
+      },
+      "es": {
+        "value": "Flamenco",
+        "article": "el"
+      },
+      "fa": {
+        "value": "فلامینگو",
+        "romanization": "flamingo"
+      },
+      "fi": {
+        "value": "Flamingo"
+      },
+      "fil": {
+        "value": "Flamingo"
+      },
+      "fr": {
+        "value": "Flamant",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Lasairéan"
+      },
+      "ha": {
+        "value": "Flamingo"
+      },
+      "he": {
+        "value": "פלמינגו",
+        "romanization": "flamingo"
+      },
+      "hi": {
+        "value": "फ़्लेमिंगो",
+        "romanization": "flemingo"
+      },
+      "hu": {
+        "value": "Flamingó"
+      },
+      "hr": {
+        "value": "Flamingo"
+      },
+      "id": {
+        "value": "Flamingo"
+      },
+      "is": {
+        "value": "Flamingói"
+      },
+      "it": {
+        "value": "Fenicottero",
+        "article": "il"
+      },
+      "ja": {
+        "value": "フラミンゴ",
+        "hiragana": "ふらみんご",
+        "katakana": "フラミンゴ",
+        "romanization": "furamingo"
+      },
+      "ko": {
+        "value": "플라밍고",
+        "romanization": "peullaminggo"
+      },
+      "lt": {
+        "value": "Flamingas"
+      },
+      "lv": {
+        "value": "Flamings"
+      },
+      "mn": {
+        "value": "Фламинго",
+        "romanization": "Flamingo"
+      },
+      "ms": {
+        "value": "Flamingo"
+      },
+      "nb": {
+        "value": "Flamingo",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Flamingo",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Flaming"
+      },
+      "pt-BR": {
+        "value": "Flamingo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Flamingo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Flamingo"
+      },
+      "ru": {
+        "value": "Фламинго",
+        "romanization": "Flamingo"
+      },
+      "sk": {
+        "value": "Plameniak"
+      },
+      "sl": {
+        "value": "Flamingo"
+      },
+      "sq": {
+        "value": "Flamingo"
+      },
+      "sv": {
+        "value": "Flamingo",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Flamingo"
+      },
+      "th": {
+        "value": "ฟลามิงโก",
+        "romanization": "flamingko"
+      },
+      "tr": {
+        "value": "Flamingo"
+      },
+      "uk": {
+        "value": "Фламінго",
+        "romanization": "Flaminho"
+      },
+      "ur": {
+        "value": "فلیمنگو",
+        "romanization": "flemingo"
+      },
+      "uz": {
+        "value": "Flamingo"
+      },
+      "vi": {
+        "value": "Hồng hạc"
+      },
+      "zh": {
+        "value": "火烈鸟",
+        "romanization": "huǒlièniǎo"
+      }
+    },
+    "crow": {
+      "with_image": true,
+      "ar": {
+        "value": "غراب",
+        "romanization": "ghurab"
+      },
+      "az": {
+        "value": "Qarğa"
+      },
+      "be": {
+        "value": "Варона"
+      },
+      "bg": {
+        "value": "Врана",
+        "romanization": "Vrana"
+      },
+      "bn": {
+        "value": "কাক",
+        "romanization": "kak"
+      },
+      "ca": {
+        "value": "Corb",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Vrána"
+      },
+      "da": {
+        "value": "Krage",
+        "article": "en"
+      },
+      "de": {
+        "value": "Krähe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κοράκι",
+        "article": "το",
+        "romanization": "Koraki"
+      },
+      "en": {
+        "value": "Crow"
+      },
+      "es": {
+        "value": "Cuervo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کلاغ",
+        "romanization": "kalagh"
+      },
+      "fi": {
+        "value": "Varis"
+      },
+      "fil": {
+        "value": "Uwak"
+      },
+      "fr": {
+        "value": "Corbeau",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Préachán"
+      },
+      "ha": {
+        "value": "Hankaka"
+      },
+      "he": {
+        "value": "עורב",
+        "romanization": "orev"
+      },
+      "hi": {
+        "value": "कौवा",
+        "romanization": "kauvā"
+      },
+      "hu": {
+        "value": "Varjú"
+      },
+      "hr": {
+        "value": "Vrana"
+      },
+      "id": {
+        "value": "Gagak"
+      },
+      "is": {
+        "value": "Kráka"
+      },
+      "it": {
+        "value": "Corvo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "カラス",
+        "hiragana": "からす",
+        "katakana": "カラス",
+        "kanji": "烏",
+        "romanization": "karasu"
+      },
+      "ko": {
+        "value": "까마귀",
+        "romanization": "kkamagwi"
+      },
+      "lt": {
+        "value": "Varna"
+      },
+      "lv": {
+        "value": "Vārna"
+      },
+      "mn": {
+        "value": "Хэрээ",
+        "romanization": "Kheree"
+      },
+      "ms": {
+        "value": "Gagak"
+      },
+      "nb": {
+        "value": "Kråke",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Kraai",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wrona"
+      },
+      "pt-BR": {
+        "value": "Corvo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Corvo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cioară"
+      },
+      "ru": {
+        "value": "Ворона",
+        "romanization": "Vorona"
+      },
+      "sk": {
+        "value": "Vrana"
+      },
+      "sl": {
+        "value": "Vrana"
+      },
+      "sq": {
+        "value": "Sorrë"
+      },
+      "sv": {
+        "value": "Kråka",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kunguru"
+      },
+      "th": {
+        "value": "อีกา",
+        "romanization": "ika"
+      },
+      "tr": {
+        "value": "Karga"
+      },
+      "uk": {
+        "value": "Ворона",
+        "romanization": "Vorona"
+      },
+      "ur": {
+        "value": "کوا",
+        "romanization": "kawwā"
+      },
+      "uz": {
+        "value": "Qarg‘a"
+      },
+      "vi": {
+        "value": "Chim quạ"
+      },
+      "zh": {
+        "value": "乌鸦",
+        "romanization": "wūyā"
+      }
+    },
+    "peacock": {
+      "with_image": true,
+      "ar": {
+        "value": "طاووس",
+        "romanization": "tawus"
+      },
+      "az": {
+        "value": "Tovuz quşu"
+      },
+      "be": {
+        "value": "Паўлін"
+      },
+      "bg": {
+        "value": "Паун",
+        "romanization": "Paun"
+      },
+      "bn": {
+        "value": "ময়ূর",
+        "romanization": "moyur"
+      },
+      "ca": {
+        "value": "Paó",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Páv"
+      },
+      "da": {
+        "value": "Påfugl",
+        "article": "en"
+      },
+      "de": {
+        "value": "Pfau",
+        "article": "der"
+      },
+      "el": {
+        "value": "Παγώνι",
+        "article": "το",
+        "romanization": "Pagoni"
+      },
+      "en": {
+        "value": "Peacock"
+      },
+      "es": {
+        "value": "Pavo real",
+        "article": "el"
+      },
+      "fa": {
+        "value": "طاووس",
+        "romanization": "tavus"
+      },
+      "fi": {
+        "value": "Riikinkukko"
+      },
+      "fil": {
+        "value": "Paboreal"
+      },
+      "fr": {
+        "value": "Paon",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Péacóg"
+      },
+      "ha": {
+        "value": "Dawisu"
+      },
+      "he": {
+        "value": "טווס",
+        "romanization": "tavas"
+      },
+      "hi": {
+        "value": "मोर",
+        "romanization": "mor"
+      },
+      "hu": {
+        "value": "Páva"
+      },
+      "hr": {
+        "value": "Paun"
+      },
+      "id": {
+        "value": "Merak"
+      },
+      "is": {
+        "value": "Páfugl"
+      },
+      "it": {
+        "value": "Pavone",
+        "article": "il"
+      },
+      "ja": {
+        "value": "孔雀",
+        "hiragana": "くじゃく",
+        "katakana": "クジャク",
+        "kanji": "孔雀",
+        "romanization": "kujaku"
+      },
+      "ko": {
+        "value": "공작",
+        "romanization": "gongjak"
+      },
+      "lt": {
+        "value": "Povas"
+      },
+      "lv": {
+        "value": "Pāvs"
+      },
+      "mn": {
+        "value": "Тогос",
+        "romanization": "Togos"
+      },
+      "ms": {
+        "value": "Merak"
+      },
+      "nb": {
+        "value": "Påfugl",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Pauw",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Paw"
+      },
+      "pt-BR": {
+        "value": "Pavão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pavão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Păun"
+      },
+      "ru": {
+        "value": "Павлин",
+        "romanization": "Pavlin"
+      },
+      "sk": {
+        "value": "Páv"
+      },
+      "sl": {
+        "value": "Pav"
+      },
+      "sq": {
+        "value": "Pallua"
+      },
+      "sv": {
+        "value": "Påfågel",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tausi"
+      },
+      "th": {
+        "value": "นกยูง",
+        "romanization": "nok yung"
+      },
+      "tr": {
+        "value": "Tavus kuşu"
+      },
+      "uk": {
+        "value": "Павич",
+        "romanization": "Pavych"
+      },
+      "ur": {
+        "value": "مور",
+        "romanization": "mor"
+      },
+      "uz": {
+        "value": "Tovus"
+      },
+      "vi": {
+        "value": "Công"
+      },
+      "zh": {
+        "value": "孔雀",
+        "romanization": "kǒngquè"
+      }
+    },
+    "ostrich": {
+      "with_image": true,
+      "ar": {
+        "value": "نعامة",
+        "romanization": "na'ama"
+      },
+      "az": {
+        "value": "Dəvəquşu"
+      },
+      "be": {
+        "value": "Страус"
+      },
+      "bg": {
+        "value": "Щраус",
+        "romanization": "Shtraus"
+      },
+      "bn": {
+        "value": "উটপাখি",
+        "romanization": "uṭpakhi"
+      },
+      "ca": {
+        "value": "Estruç",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Pštros"
+      },
+      "da": {
+        "value": "Struds",
+        "article": "en"
+      },
+      "de": {
+        "value": "Strauß",
+        "article": "der"
+      },
+      "el": {
+        "value": "Στρουθοκάμηλος",
+        "article": "η",
+        "romanization": "Strouthokamilos"
+      },
+      "en": {
+        "value": "Ostrich"
+      },
+      "es": {
+        "value": "Avestruz",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شترمرغ",
+        "romanization": "shotormorgh"
+      },
+      "fi": {
+        "value": "Strutsi"
+      },
+      "fil": {
+        "value": "Abestrus"
+      },
+      "fr": {
+        "value": "Autruche",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ostrais"
+      },
+      "ha": {
+        "value": "Jimina"
+      },
+      "he": {
+        "value": "יען",
+        "romanization": "ya'en"
+      },
+      "hi": {
+        "value": "शुतुरमुर्ग",
+        "romanization": "shuturmurg"
+      },
+      "hu": {
+        "value": "Strucc"
+      },
+      "hr": {
+        "value": "Noj"
+      },
+      "id": {
+        "value": "Burung unta"
+      },
+      "is": {
+        "value": "Strútur"
+      },
+      "it": {
+        "value": "Struzzo",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "ダチョウ",
+        "hiragana": "だちょう",
+        "katakana": "ダチョウ",
+        "kanji": "駝鳥",
+        "romanization": "dachō"
+      },
+      "ko": {
+        "value": "타조",
+        "romanization": "tajo"
+      },
+      "lt": {
+        "value": "Strutis"
+      },
+      "lv": {
+        "value": "Strauss"
+      },
+      "mn": {
+        "value": "Тэмээн хяруул",
+        "romanization": "Temeen khyaruul"
+      },
+      "ms": {
+        "value": "Burung unta"
+      },
+      "nb": {
+        "value": "Struts",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Struisvogel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Struś"
+      },
+      "pt-BR": {
+        "value": "Avestruz",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Avestruz",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Struț"
+      },
+      "ru": {
+        "value": "Страус",
+        "romanization": "Straus"
+      },
+      "sk": {
+        "value": "Pštros"
+      },
+      "sl": {
+        "value": "Noj"
+      },
+      "sq": {
+        "value": "Struc"
+      },
+      "sv": {
+        "value": "Struts",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mbuni"
+      },
+      "th": {
+        "value": "นกกระจอกเทศ",
+        "romanization": "nok krachok thet"
+      },
+      "tr": {
+        "value": "Devekuşu"
+      },
+      "uk": {
+        "value": "Страус",
+        "romanization": "Straus"
+      },
+      "ur": {
+        "value": "شترمرغ",
+        "romanization": "shutarmurgh"
+      },
+      "uz": {
+        "value": "Tuyaqush"
+      },
+      "vi": {
+        "value": "Đà điểu"
+      },
+      "zh": {
+        "value": "鸵鸟",
+        "romanization": "tuóniǎo"
+      }
+    },
+    "goose": {
+      "with_image": true,
+      "ar": {
+        "value": "إوزة",
+        "romanization": "iwazza"
+      },
+      "az": {
+        "value": "Qaz"
+      },
+      "be": {
+        "value": "Гусь"
+      },
+      "bg": {
+        "value": "Гъска",
+        "romanization": "Gaska"
+      },
+      "bn": {
+        "value": "রাজহাঁস",
+        "romanization": "rajhans"
+      },
+      "ca": {
+        "value": "Oca",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Husa"
+      },
+      "da": {
+        "value": "Gås",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gans",
+        "article": "die"
+      },
+      "el": {
+        "value": "Χήνα",
+        "article": "η",
+        "romanization": "China"
+      },
+      "en": {
+        "value": "Goose"
+      },
+      "es": {
+        "value": "Ganso",
+        "article": "el"
+      },
+      "fa": {
+        "value": "غاز",
+        "romanization": "ghaz"
+      },
+      "fi": {
+        "value": "Hanhi"
+      },
+      "fil": {
+        "value": "Gansa"
+      },
+      "fr": {
+        "value": "Oie",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Gé"
+      },
+      "ha": {
+        "value": "Agwagwan daji"
+      },
+      "he": {
+        "value": "אווז",
+        "romanization": "avaz"
+      },
+      "hi": {
+        "value": "कलहंस",
+        "romanization": "kalhans"
+      },
+      "hu": {
+        "value": "Liba"
+      },
+      "hr": {
+        "value": "Guska"
+      },
+      "id": {
+        "value": "Soang"
+      },
+      "is": {
+        "value": "Gæs"
+      },
+      "it": {
+        "value": "Oca",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ガチョウ",
+        "hiragana": "がちょう",
+        "katakana": "ガチョウ",
+        "kanji": "鵞鳥",
+        "romanization": "gachō"
+      },
+      "ko": {
+        "value": "거위",
+        "romanization": "geowi"
+      },
+      "lt": {
+        "value": "Žąsis"
+      },
+      "lv": {
+        "value": "Zoss"
+      },
+      "mn": {
+        "value": "Галуу",
+        "romanization": "Galuu"
+      },
+      "ms": {
+        "value": "Soang"
+      },
+      "nb": {
+        "value": "Gås",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Gans",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Gęś"
+      },
+      "pt-BR": {
+        "value": "Ganso",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ganso",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Gâscă"
+      },
+      "ru": {
+        "value": "Гусь",
+        "romanization": "Gus"
+      },
+      "sk": {
+        "value": "Hus"
+      },
+      "sl": {
+        "value": "Gos"
+      },
+      "sq": {
+        "value": "Patë"
+      },
+      "sv": {
+        "value": "Gås",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bata bukini"
+      },
+      "th": {
+        "value": "ห่าน",
+        "romanization": "han"
+      },
+      "tr": {
+        "value": "Kaz"
+      },
+      "uk": {
+        "value": "Гуска",
+        "romanization": "Huska"
+      },
+      "ur": {
+        "value": "قاز",
+        "romanization": "qāz"
+      },
+      "uz": {
+        "value": "G‘oz"
+      },
+      "vi": {
+        "value": "Ngỗng"
+      },
+      "zh": {
+        "value": "鹅",
+        "romanization": "é"
+      }
+    }
+  }
+}

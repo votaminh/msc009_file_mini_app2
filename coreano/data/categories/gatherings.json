@@ -1,0 +1,1641 @@
+{
+  "default": {
+    "party": {
+      "ar": {
+        "value": "حفلة",
+        "romanization": "hafla"
+      },
+      "az": {
+        "value": "Məclis"
+      },
+      "be": {
+        "value": "Вечарынка"
+      },
+      "bg": {
+        "value": "Парти",
+        "romanization": "Parti"
+      },
+      "bn": {
+        "value": "পার্টি",
+        "romanization": "parṭi"
+      },
+      "ca": {
+        "value": "Festa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Večírek"
+      },
+      "da": {
+        "value": "Fest",
+        "article": "en"
+      },
+      "de": {
+        "value": "Party",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πάρτι",
+        "article": "το",
+        "romanization": "Parti"
+      },
+      "en": {
+        "value": "Party"
+      },
+      "es": {
+        "value": "Fiesta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مهمانی",
+        "romanization": "mehmani"
+      },
+      "fi": {
+        "value": "Juhlat"
+      },
+      "fil": {
+        "value": "Handaan"
+      },
+      "fr": {
+        "value": "Fête",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cóisir"
+      },
+      "ha": {
+        "value": "Biki"
+      },
+      "he": {
+        "value": "מסיבה",
+        "romanization": "mesiba"
+      },
+      "hi": {
+        "value": "पार्टी",
+        "romanization": "pārṭī"
+      },
+      "hu": {
+        "value": "Buli"
+      },
+      "hr": {
+        "value": "Zabava"
+      },
+      "id": {
+        "value": "Pesta"
+      },
+      "is": {
+        "value": "Veisla"
+      },
+      "it": {
+        "value": "Festa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "パーティー",
+        "hiragana": "ぱーてぃー",
+        "katakana": "パーティー",
+        "romanization": "pātī"
+      },
+      "ko": {
+        "value": "파티",
+        "romanization": "pati"
+      },
+      "lt": {
+        "value": "Vakarėlis"
+      },
+      "lv": {
+        "value": "Ballīte"
+      },
+      "mn": {
+        "value": "Үдэшлэг",
+        "romanization": "Üdeshleg"
+      },
+      "ms": {
+        "value": "Parti"
+      },
+      "nb": {
+        "value": "Fest",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Feestje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Impreza"
+      },
+      "pt-BR": {
+        "value": "Festa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Festa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Petrecere"
+      },
+      "ru": {
+        "value": "Вечеринка",
+        "romanization": "Vecherinka"
+      },
+      "sk": {
+        "value": "Párty"
+      },
+      "sl": {
+        "value": "Zabava"
+      },
+      "sq": {
+        "value": "Festë"
+      },
+      "sv": {
+        "value": "Fest",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sherehe"
+      },
+      "th": {
+        "value": "ปาร์ตี้",
+        "romanization": "pati"
+      },
+      "tr": {
+        "value": "Parti"
+      },
+      "uk": {
+        "value": "Вечірка",
+        "romanization": "Vechirka"
+      },
+      "ur": {
+        "value": "پارٹی",
+        "romanization": "pārṭī"
+      },
+      "uz": {
+        "value": "Ziyofat"
+      },
+      "vi": {
+        "value": "Tiệc"
+      },
+      "zh": {
+        "value": "派对",
+        "romanization": "pàiduì"
+      }
+    },
+    "birthday_party": {
+      "with_image": true,
+      "ar": {
+        "value": "حفلة عيد ميلاد",
+        "romanization": "haflat id milad"
+      },
+      "az": {
+        "value": "Ad günü məclisi"
+      },
+      "be": {
+        "value": "Дзень нараджэння"
+      },
+      "bg": {
+        "value": "Парти за рожден ден",
+        "romanization": "Parti za rozhden den"
+      },
+      "bn": {
+        "value": "জন্মদিনের পার্টি",
+        "romanization": "jonmodiner parṭi"
+      },
+      "ca": {
+        "value": "Festa d’aniversari",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Narozeninová oslava"
+      },
+      "da": {
+        "value": "Fødselsdagsfest",
+        "article": "en"
+      },
+      "de": {
+        "value": "Geburtstagsfeier",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πάρτι γενεθλίων",
+        "article": "το",
+        "romanization": "Parti genethlion"
+      },
+      "en": {
+        "value": "Birthday party"
+      },
+      "es": {
+        "value": "Fiesta de cumpleaños",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مهمانی تولد",
+        "romanization": "mehmani-ye tavallod"
+      },
+      "fi": {
+        "value": "Syntymäpäiväjuhlat"
+      },
+      "fil": {
+        "value": "Handaan ng kaarawan"
+      },
+      "fr": {
+        "value": "Fête d’anniversaire",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cóisir breithlá"
+      },
+      "ha": {
+        "value": "Bikin ranar haihuwa"
+      },
+      "he": {
+        "value": "מסיבת יום הולדת",
+        "romanization": "mesibat yom huledet"
+      },
+      "hi": {
+        "value": "जन्मदिन की पार्टी",
+        "romanization": "janmadin kī pārṭī"
+      },
+      "hu": {
+        "value": "Szülinapi buli"
+      },
+      "hr": {
+        "value": "Rođendanska zabava"
+      },
+      "id": {
+        "value": "Pesta ulang tahun"
+      },
+      "is": {
+        "value": "Afmælisveisla"
+      },
+      "it": {
+        "value": "Festa di compleanno",
+        "article": "la"
+      },
+      "ja": {
+        "value": "誕生日パーティー",
+        "hiragana": "たんじょうびぱーてぃー",
+        "katakana": "タンジョウビパーティー",
+        "kanji": "誕生日パーティー",
+        "romanization": "tanjōbipātī"
+      },
+      "ko": {
+        "value": "생일 파티",
+        "romanization": "saengil pati"
+      },
+      "lt": {
+        "value": "Gimtadienio vakarėlis"
+      },
+      "lv": {
+        "value": "Dzimšanas dienas ballīte"
+      },
+      "mn": {
+        "value": "Төрсөн өдрийн үдэшлэг",
+        "romanization": "Törsön ödriyn üdeshleg"
+      },
+      "ms": {
+        "value": "Parti hari lahir"
+      },
+      "nb": {
+        "value": "Bursdagsfest",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Verjaardagsfeestje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Przyjęcie urodzinowe"
+      },
+      "pt-BR": {
+        "value": "Festa de aniversário",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Festa de aniversário",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Petrecere de ziua de naștere"
+      },
+      "ru": {
+        "value": "День рождения",
+        "romanization": "Den rozhdeniya"
+      },
+      "sk": {
+        "value": "Narodeninová párty"
+      },
+      "sl": {
+        "value": "Rojstnodnevna zabava"
+      },
+      "sq": {
+        "value": "Festë ditëlindjeje"
+      },
+      "sv": {
+        "value": "Födelsedagsfest",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sherehe ya kuzaliwa"
+      },
+      "th": {
+        "value": "งานเลี้ยงวันเกิด",
+        "romanization": "ngan liang wan koet"
+      },
+      "tr": {
+        "value": "Doğum günü partisi"
+      },
+      "uk": {
+        "value": "День народження",
+        "romanization": "Den narodzhennya"
+      },
+      "ur": {
+        "value": "سالگرہ پارٹی",
+        "romanization": "sālgirah pārṭī"
+      },
+      "uz": {
+        "value": "Tug‘ilgan kun ziyofati"
+      },
+      "vi": {
+        "value": "Tiệc sinh nhật"
+      },
+      "zh": {
+        "value": "生日派对",
+        "romanization": "shēngrì pàiduì"
+      }
+    },
+    "barbecue": {
+      "with_image": true,
+      "ar": {
+        "value": "شواء",
+        "romanization": "shiwa'"
+      },
+      "az": {
+        "value": "Manqal"
+      },
+      "be": {
+        "value": "Барбекю"
+      },
+      "bg": {
+        "value": "Барбекю",
+        "romanization": "Barbekyu"
+      },
+      "bn": {
+        "value": "বারবিকিউ",
+        "romanization": "barbikiu"
+      },
+      "ca": {
+        "value": "Barbacoa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Grilování"
+      },
+      "da": {
+        "value": "Grillfest",
+        "article": "en"
+      },
+      "de": {
+        "value": "Grillfest",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μπάρμπεκιου",
+        "article": "το",
+        "romanization": "Barbekiou"
+      },
+      "en": {
+        "value": "Barbecue"
+      },
+      "es": {
+        "value": "Barbacoa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کباب‌پزان",
+        "romanization": "kababpazan"
+      },
+      "fi": {
+        "value": "Grillijuhlat"
+      },
+      "fil": {
+        "value": "Barbecue"
+      },
+      "fr": {
+        "value": "Barbecue",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Beárbaiciú"
+      },
+      "ha": {
+        "value": "Gasa nama"
+      },
+      "he": {
+        "value": "על האש",
+        "romanization": "al ha'esh"
+      },
+      "hi": {
+        "value": "बारबेक्यू",
+        "romanization": "bārbekyū"
+      },
+      "hu": {
+        "value": "Grillparti"
+      },
+      "hr": {
+        "value": "Roštilj"
+      },
+      "id": {
+        "value": "Barbekyu"
+      },
+      "is": {
+        "value": "Grillveisla"
+      },
+      "it": {
+        "value": "Grigliata",
+        "article": "la"
+      },
+      "ja": {
+        "value": "バーベキュー",
+        "hiragana": "ばーべきゅー",
+        "katakana": "バーベキュー",
+        "romanization": "bābekyū"
+      },
+      "ko": {
+        "value": "바비큐",
+        "romanization": "babikyu"
+      },
+      "lt": {
+        "value": "Barbekiu"
+      },
+      "lv": {
+        "value": "Bārbekjū"
+      },
+      "mn": {
+        "value": "Шорлогийн үдэшлэг",
+        "romanization": "Shorlogiyn üdeshleg"
+      },
+      "ms": {
+        "value": "Barbeku"
+      },
+      "nb": {
+        "value": "Grillfest",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Barbecue",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Grill"
+      },
+      "pt-BR": {
+        "value": "Churrasco",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Churrasco",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Grătar"
+      },
+      "ru": {
+        "value": "Барбекю",
+        "romanization": "Barbekyu"
+      },
+      "sk": {
+        "value": "Grilovačka"
+      },
+      "sl": {
+        "value": "Žar"
+      },
+      "sq": {
+        "value": "Barbekju"
+      },
+      "sv": {
+        "value": "Grillfest",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Nyama choma"
+      },
+      "th": {
+        "value": "บาร์บีคิว",
+        "romanization": "babikhio"
+      },
+      "tr": {
+        "value": "Mangal"
+      },
+      "uk": {
+        "value": "Барбекю",
+        "romanization": "Barbekyu"
+      },
+      "ur": {
+        "value": "باربی کیو",
+        "romanization": "bārbī kyū"
+      },
+      "uz": {
+        "value": "Barbekyu"
+      },
+      "vi": {
+        "value": "Tiệc nướng ngoài trời"
+      },
+      "zh": {
+        "value": "烧烤",
+        "romanization": "shāokǎo"
+      }
+    },
+    "picnic": {
+      "with_image": true,
+      "ar": {
+        "value": "نزهة",
+        "romanization": "nuzha"
+      },
+      "az": {
+        "value": "Piknik"
+      },
+      "be": {
+        "value": "Пікнік"
+      },
+      "bg": {
+        "value": "Пикник",
+        "romanization": "Piknik"
+      },
+      "bn": {
+        "value": "পিকনিক",
+        "romanization": "piknik"
+      },
+      "ca": {
+        "value": "Pícnic",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Piknik"
+      },
+      "da": {
+        "value": "Picnic",
+        "article": "en"
+      },
+      "de": {
+        "value": "Picknick",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πικνίκ",
+        "article": "το",
+        "romanization": "Piknik"
+      },
+      "en": {
+        "value": "Picnic"
+      },
+      "es": {
+        "value": "Picnic",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پیک‌نیک",
+        "romanization": "piknik"
+      },
+      "fi": {
+        "value": "Piknik"
+      },
+      "fil": {
+        "value": "Piknik"
+      },
+      "fr": {
+        "value": "Pique-nique",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Picnic"
+      },
+      "ha": {
+        "value": "Fikinik"
+      },
+      "he": {
+        "value": "פיקניק",
+        "romanization": "piknik"
+      },
+      "hi": {
+        "value": "पिकनिक",
+        "romanization": "piknik"
+      },
+      "hu": {
+        "value": "Piknik"
+      },
+      "hr": {
+        "value": "Piknik"
+      },
+      "id": {
+        "value": "Piknik"
+      },
+      "is": {
+        "value": "Lautarferð"
+      },
+      "it": {
+        "value": "Picnic",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ピクニック",
+        "hiragana": "ぴくにっく",
+        "katakana": "ピクニック",
+        "romanization": "pikunikku"
+      },
+      "ko": {
+        "value": "소풍",
+        "romanization": "sopung"
+      },
+      "lt": {
+        "value": "Piknikas"
+      },
+      "lv": {
+        "value": "Pikniks"
+      },
+      "mn": {
+        "value": "Зугаалга",
+        "romanization": "Zugaalga"
+      },
+      "ms": {
+        "value": "Piknik"
+      },
+      "nb": {
+        "value": "Piknik",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Picknick",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Piknik"
+      },
+      "pt-BR": {
+        "value": "Piquenique",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Piquenique",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Picnic"
+      },
+      "ru": {
+        "value": "Пикник",
+        "romanization": "Piknik"
+      },
+      "sk": {
+        "value": "Piknik"
+      },
+      "sl": {
+        "value": "Piknik"
+      },
+      "sq": {
+        "value": "Piknik"
+      },
+      "sv": {
+        "value": "Picknick",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Pikniki"
+      },
+      "th": {
+        "value": "ปิกนิก",
+        "romanization": "piknik"
+      },
+      "tr": {
+        "value": "Piknik"
+      },
+      "uk": {
+        "value": "Пікнік",
+        "romanization": "Piknik"
+      },
+      "ur": {
+        "value": "پکنک",
+        "romanization": "piknik"
+      },
+      "uz": {
+        "value": "Piknik"
+      },
+      "vi": {
+        "value": "Dã ngoại"
+      },
+      "zh": {
+        "value": "野餐",
+        "romanization": "yěcān"
+      }
+    },
+    "festival": {
+      "ar": {
+        "value": "مهرجان",
+        "romanization": "mahrajan"
+      },
+      "az": {
+        "value": "Festival"
+      },
+      "be": {
+        "value": "Фестываль"
+      },
+      "bg": {
+        "value": "Фестивал",
+        "romanization": "Festival"
+      },
+      "bn": {
+        "value": "উৎসব",
+        "romanization": "utsob"
+      },
+      "ca": {
+        "value": "Festival",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Festival"
+      },
+      "da": {
+        "value": "Festival",
+        "article": "en"
+      },
+      "de": {
+        "value": "Festival",
+        "article": "das"
+      },
+      "el": {
+        "value": "Φεστιβάλ",
+        "article": "το",
+        "romanization": "Festival"
+      },
+      "en": {
+        "value": "Festival"
+      },
+      "es": {
+        "value": "Festival",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جشنواره",
+        "romanization": "jashnvareh"
+      },
+      "fi": {
+        "value": "Festivaali"
+      },
+      "fil": {
+        "value": "Pista"
+      },
+      "fr": {
+        "value": "Festival",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Féile"
+      },
+      "ha": {
+        "value": "Biki"
+      },
+      "he": {
+        "value": "פסטיבל",
+        "romanization": "festival"
+      },
+      "hi": {
+        "value": "उत्सव",
+        "romanization": "utsav"
+      },
+      "hu": {
+        "value": "Fesztivál"
+      },
+      "hr": {
+        "value": "Festival"
+      },
+      "id": {
+        "value": "Festival"
+      },
+      "is": {
+        "value": "Hátíð"
+      },
+      "it": {
+        "value": "Festival",
+        "article": "il"
+      },
+      "ja": {
+        "value": "祭り",
+        "hiragana": "まつり",
+        "katakana": "マツリ",
+        "kanji": "祭り",
+        "romanization": "matsuri"
+      },
+      "ko": {
+        "value": "축제",
+        "romanization": "chukje"
+      },
+      "lt": {
+        "value": "Festivalis"
+      },
+      "lv": {
+        "value": "Festivāls"
+      },
+      "mn": {
+        "value": "Наадам",
+        "romanization": "Naadam"
+      },
+      "ms": {
+        "value": "Festival"
+      },
+      "nb": {
+        "value": "Festival",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Festival",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Festiwal"
+      },
+      "pt-BR": {
+        "value": "Festival",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Festival",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Festival"
+      },
+      "ru": {
+        "value": "Фестиваль",
+        "romanization": "Festival"
+      },
+      "sk": {
+        "value": "Festival"
+      },
+      "sl": {
+        "value": "Festival"
+      },
+      "sq": {
+        "value": "Festival"
+      },
+      "sv": {
+        "value": "Festival",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tamasha"
+      },
+      "th": {
+        "value": "เทศกาล",
+        "romanization": "thetsakan"
+      },
+      "tr": {
+        "value": "Festival"
+      },
+      "uk": {
+        "value": "Фестиваль",
+        "romanization": "Festyval"
+      },
+      "ur": {
+        "value": "فیسٹیول",
+        "romanization": "fesṭival"
+      },
+      "uz": {
+        "value": "Festival"
+      },
+      "vi": {
+        "value": "Lễ hội"
+      },
+      "zh": {
+        "value": "节日",
+        "romanization": "jiérì"
+      }
+    },
+    "movie_night": {
+      "with_image": true,
+      "ar": {
+        "value": "ليلة أفلام",
+        "romanization": "laylat aflam"
+      },
+      "az": {
+        "value": "Film gecəsi"
+      },
+      "be": {
+        "value": "Кінавечар"
+      },
+      "bg": {
+        "value": "Филмова вечер",
+        "romanization": "Filmova vecher"
+      },
+      "bn": {
+        "value": "মুভি নাইট",
+        "romanization": "mubhi naiṭ"
+      },
+      "ca": {
+        "value": "Nit de cinema",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Filmový večer"
+      },
+      "da": {
+        "value": "Filmaften",
+        "article": "en"
+      },
+      "de": {
+        "value": "Filmabend",
+        "article": "der"
+      },
+      "el": {
+        "value": "Βραδιά ταινιών",
+        "article": "η",
+        "romanization": "Vradia tainion"
+      },
+      "en": {
+        "value": "Movie night"
+      },
+      "es": {
+        "value": "Noche de cine",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شب فیلم",
+        "romanization": "shab-e film"
+      },
+      "fi": {
+        "value": "Elokuvailta"
+      },
+      "fil": {
+        "value": "Gabi ng pelikula"
+      },
+      "fr": {
+        "value": "Soirée cinéma",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Oíche scannán"
+      },
+      "ha": {
+        "value": "Daren fina-finai"
+      },
+      "he": {
+        "value": "ערב סרטים",
+        "romanization": "erev sratim"
+      },
+      "hi": {
+        "value": "मूवी नाइट",
+        "romanization": "mūvī nāiṭ"
+      },
+      "hu": {
+        "value": "Filmest"
+      },
+      "hr": {
+        "value": "Filmska večer"
+      },
+      "id": {
+        "value": "Malam film"
+      },
+      "is": {
+        "value": "Bíókvöld"
+      },
+      "it": {
+        "value": "Serata cinema",
+        "article": "la"
+      },
+      "ja": {
+        "value": "映画ナイト",
+        "hiragana": "えいがないと",
+        "katakana": "エイガナイト",
+        "kanji": "映画ナイト",
+        "romanization": "eiganaito"
+      },
+      "ko": {
+        "value": "영화의 밤",
+        "romanization": "yeonghwaui bam"
+      },
+      "lt": {
+        "value": "Filmų vakaras"
+      },
+      "lv": {
+        "value": "Filmu vakars"
+      },
+      "mn": {
+        "value": "Киноны үдэш",
+        "romanization": "Kinony üdesh"
+      },
+      "ms": {
+        "value": "Malam filem"
+      },
+      "nb": {
+        "value": "Filmkveld",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Filmavond",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wieczór filmowy"
+      },
+      "pt-BR": {
+        "value": "Noite de filmes",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Noite de cinema",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Seară de film"
+      },
+      "ru": {
+        "value": "Киновечер",
+        "romanization": "Kinovecher"
+      },
+      "sk": {
+        "value": "Filmový večer"
+      },
+      "sl": {
+        "value": "Filmski večer"
+      },
+      "sq": {
+        "value": "Mbrëmje filmi"
+      },
+      "sv": {
+        "value": "Filmkväll",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Usiku wa Sinema"
+      },
+      "th": {
+        "value": "คืนดูหนัง",
+        "romanization": "khuen du nang"
+      },
+      "tr": {
+        "value": "Film gecesi"
+      },
+      "uk": {
+        "value": "Кіновечір",
+        "romanization": "Kinovechir"
+      },
+      "ur": {
+        "value": "مووی نائٹ",
+        "romanization": "mūvī nāiṭ"
+      },
+      "uz": {
+        "value": "Kino kechasi"
+      },
+      "vi": {
+        "value": "Đêm xem phim"
+      },
+      "zh": {
+        "value": "电影之夜",
+        "romanization": "diànyǐng zhīyè"
+      }
+    },
+    "pool_party": {
+      "with_image": true,
+      "ar": {
+        "value": "حفلة على المسبح",
+        "romanization": "haflat 'ala al-masbah"
+      },
+      "az": {
+        "value": "Hovuz əyləncəsi"
+      },
+      "be": {
+        "value": "Вечарынка каля басейна"
+      },
+      "bg": {
+        "value": "Парти край басейна",
+        "romanization": "Parti kray baseyna"
+      },
+      "bn": {
+        "value": "পুল পার্টি",
+        "romanization": "pul parṭi"
+      },
+      "ca": {
+        "value": "Festa a la piscina",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Párty u bazénu"
+      },
+      "da": {
+        "value": "Poolparty",
+        "article": "et"
+      },
+      "de": {
+        "value": "Poolparty",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πάρτι στην πισίνα",
+        "article": "το",
+        "romanization": "Parti stin pisina"
+      },
+      "en": {
+        "value": "Pool party"
+      },
+      "es": {
+        "value": "Fiesta en la piscina",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مهمانی استخر",
+        "romanization": "mehmani-ye estakhr"
+      },
+      "fi": {
+        "value": "Uima-allasjuhlat"
+      },
+      "fil": {
+        "value": "Pool party"
+      },
+      "fr": {
+        "value": "Pool party",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cóisir linn snámha"
+      },
+      "ha": {
+        "value": "Bikin waha"
+      },
+      "he": {
+        "value": "מסיבת בריכה",
+        "romanization": "mesibat brekha"
+      },
+      "hi": {
+        "value": "पूल पार्टी",
+        "romanization": "pūl pārṭī"
+      },
+      "hu": {
+        "value": "Medencés buli"
+      },
+      "hr": {
+        "value": "Zabava na bazenu"
+      },
+      "id": {
+        "value": "Pesta kolam renang"
+      },
+      "is": {
+        "value": "Sundlaugarveisla"
+      },
+      "it": {
+        "value": "Festa in piscina",
+        "article": "la"
+      },
+      "ja": {
+        "value": "プールパーティー",
+        "hiragana": "ぷーるぱーてぃー",
+        "katakana": "プールパーティー",
+        "romanization": "pūrupātī"
+      },
+      "ko": {
+        "value": "수영장 파티",
+        "romanization": "suyeongjang pati"
+      },
+      "lt": {
+        "value": "Vakarėlis prie baseino"
+      },
+      "lv": {
+        "value": "Baseina ballīte"
+      },
+      "mn": {
+        "value": "Усан саны үдэшлэг",
+        "romanization": "Usan sany üdeshleg"
+      },
+      "ms": {
+        "value": "Pesta kolam renang"
+      },
+      "nb": {
+        "value": "Bassengfest",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Zwembadfeestje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Impreza przy basenie"
+      },
+      "pt-BR": {
+        "value": "Festa na piscina",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Festa na piscina",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Petrecere la piscină"
+      },
+      "ru": {
+        "value": "Вечеринка у бассейна",
+        "romanization": "Vecherinka u basseyna"
+      },
+      "sk": {
+        "value": "Párty pri bazéne"
+      },
+      "sl": {
+        "value": "Zabava ob bazenu"
+      },
+      "sq": {
+        "value": "Festë në pishinë"
+      },
+      "sv": {
+        "value": "Poolparty",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Sherehe ya bwawa"
+      },
+      "th": {
+        "value": "ปาร์ตี้สระว่ายน้ำ",
+        "romanization": "pati sa wai nam"
+      },
+      "tr": {
+        "value": "Havuz partisi"
+      },
+      "uk": {
+        "value": "Вечірка біля басейну",
+        "romanization": "Vechirka bilya baseynu"
+      },
+      "ur": {
+        "value": "پول پارٹی",
+        "romanization": "pūl pārṭī"
+      },
+      "uz": {
+        "value": "Basseyn ziyofati"
+      },
+      "vi": {
+        "value": "Tiệc bể bơi"
+      },
+      "zh": {
+        "value": "泳池派对",
+        "romanization": "yǒngchí pàiduì"
+      }
+    },
+    "surprise_party": {
+      "ar": {
+        "value": "حفلة مفاجئة",
+        "romanization": "haflat mufaji'a"
+      },
+      "az": {
+        "value": "Sürpriz məclis"
+      },
+      "be": {
+        "value": "Вечарынка-сюрпрыз"
+      },
+      "bg": {
+        "value": "Парти изненада",
+        "romanization": "Parti iznenada"
+      },
+      "bn": {
+        "value": "সারপ্রাইজ পার্টি",
+        "romanization": "sarpraij parṭi"
+      },
+      "ca": {
+        "value": "Festa sorpresa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Párty s překvapením"
+      },
+      "da": {
+        "value": "Overraskelsesfest",
+        "article": "en"
+      },
+      "de": {
+        "value": "Überraschungsparty",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πάρτι-έκπληξη",
+        "article": "το",
+        "romanization": "Parti-ekplixi"
+      },
+      "en": {
+        "value": "Surprise party"
+      },
+      "es": {
+        "value": "Fiesta sorpresa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مهمانی غافلگیری",
+        "romanization": "mehmani-ye ghafelgiri"
+      },
+      "fi": {
+        "value": "Yllätysjuhlat"
+      },
+      "fil": {
+        "value": "Surprise party"
+      },
+      "fr": {
+        "value": "Fête surprise",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cóisir iontais"
+      },
+      "ha": {
+        "value": "Bikin ban mamaki"
+      },
+      "he": {
+        "value": "מסיבת הפתעה",
+        "romanization": "mesibat hafta'a"
+      },
+      "hi": {
+        "value": "सरप्राइज़ पार्टी",
+        "romanization": "sarprāiz pārṭī"
+      },
+      "hu": {
+        "value": "Meglepetésbuli"
+      },
+      "hr": {
+        "value": "Zabava iznenađenja"
+      },
+      "id": {
+        "value": "Pesta kejutan"
+      },
+      "is": {
+        "value": "Óvænt veisla"
+      },
+      "it": {
+        "value": "Festa a sorpresa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "サプライズパーティー",
+        "hiragana": "さぷらいずぱーてぃー",
+        "katakana": "サプライズパーティー",
+        "romanization": "sapuraizupātī"
+      },
+      "ko": {
+        "value": "깜짝 파티",
+        "romanization": "kkamjjak pati"
+      },
+      "lt": {
+        "value": "Staigmenų vakarėlis"
+      },
+      "lv": {
+        "value": "Pārsteiguma ballīte"
+      },
+      "mn": {
+        "value": "Гэнэтийн үдэшлэг",
+        "romanization": "Genetiyn üdeshleg"
+      },
+      "ms": {
+        "value": "Pesta kejutan"
+      },
+      "nb": {
+        "value": "Overraskelsesfest",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Verrassingsfeestje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Przyjęcie-niespodzianka"
+      },
+      "pt-BR": {
+        "value": "Festa surpresa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Festa surpresa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Petrecere surpriză"
+      },
+      "ru": {
+        "value": "Вечеринка-сюрприз",
+        "romanization": "Vecherinka-syurpriz"
+      },
+      "sk": {
+        "value": "Párty s prekvapením"
+      },
+      "sl": {
+        "value": "Zabava presenečenja"
+      },
+      "sq": {
+        "value": "Festë surprizë"
+      },
+      "sv": {
+        "value": "Överraskningsfest",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sherehe ya mshangao"
+      },
+      "th": {
+        "value": "ปาร์ตี้เซอร์ไพรส์",
+        "romanization": "pati soephrai"
+      },
+      "tr": {
+        "value": "Sürpriz parti"
+      },
+      "uk": {
+        "value": "Вечірка-сюрприз",
+        "romanization": "Vechirka-syurpryz"
+      },
+      "ur": {
+        "value": "سرپرائز پارٹی",
+        "romanization": "sarprāiz pārṭī"
+      },
+      "uz": {
+        "value": "Syurpriz ziyofati"
+      },
+      "vi": {
+        "value": "Tiệc bất ngờ"
+      },
+      "zh": {
+        "value": "惊喜派对",
+        "romanization": "jīngxǐ pàiduì"
+      }
+    },
+    "live_concert": {
+      "ar": {
+        "value": "حفلة موسيقية مباشرة",
+        "romanization": "haflat musiqiyya mubashira"
+      },
+      "az": {
+        "value": "Canlı konsert"
+      },
+      "be": {
+        "value": "Жывы канцэрт"
+      },
+      "bg": {
+        "value": "Концерт на живо",
+        "romanization": "Kontsert na zhivo"
+      },
+      "bn": {
+        "value": "লাইভ কনসার্ট",
+        "romanization": "laibh konsarṭ"
+      },
+      "ca": {
+        "value": "Concert en directe",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Živý koncert"
+      },
+      "da": {
+        "value": "Livekoncert",
+        "article": "en"
+      },
+      "de": {
+        "value": "Live-Konzert",
+        "article": "das"
+      },
+      "el": {
+        "value": "Συναυλία",
+        "article": "η",
+        "romanization": "Synavlia"
+      },
+      "en": {
+        "value": "Live concert"
+      },
+      "es": {
+        "value": "Concierto en directo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کنسرت زنده",
+        "romanization": "konsert-e zendeh"
+      },
+      "fi": {
+        "value": "Live-konsertti"
+      },
+      "fil": {
+        "value": "Live concert"
+      },
+      "fr": {
+        "value": "Concert",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ceolchoirm bheo"
+      },
+      "ha": {
+        "value": "Kidan kai tsaye"
+      },
+      "he": {
+        "value": "הופעה חיה",
+        "romanization": "hofa'a khaya"
+      },
+      "hi": {
+        "value": "लाइव कॉन्सर्ट",
+        "romanization": "lāiv konsarṭ"
+      },
+      "hu": {
+        "value": "Élő koncert"
+      },
+      "hr": {
+        "value": "Koncert uživo"
+      },
+      "id": {
+        "value": "Konser langsung"
+      },
+      "is": {
+        "value": "Tónleikar"
+      },
+      "it": {
+        "value": "Concerto dal vivo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ライブコンサート",
+        "hiragana": "らいぶこんさーと",
+        "katakana": "ライブコンサート",
+        "romanization": "raibukonsāto"
+      },
+      "ko": {
+        "value": "라이브 콘서트",
+        "romanization": "raibeu konseoteu"
+      },
+      "lt": {
+        "value": "Gyvas koncertas"
+      },
+      "lv": {
+        "value": "Koncerts"
+      },
+      "mn": {
+        "value": "Амьд тоглолт",
+        "romanization": "Amid toglolt"
+      },
+      "ms": {
+        "value": "Konsert langsung"
+      },
+      "nb": {
+        "value": "Livekonsert",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Liveconcert",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Koncert na żywo"
+      },
+      "pt-BR": {
+        "value": "Show ao vivo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Concerto ao vivo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Concert live"
+      },
+      "ru": {
+        "value": "Живой концерт",
+        "romanization": "Zhivoy kontsert"
+      },
+      "sk": {
+        "value": "Živý koncert"
+      },
+      "sl": {
+        "value": "Koncert v živo"
+      },
+      "sq": {
+        "value": "Koncert live"
+      },
+      "sv": {
+        "value": "Livekonsert",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tamasha la muziki wa moja kwa moja"
+      },
+      "th": {
+        "value": "คอนเสิร์ตสด",
+        "romanization": "khonsoet sot"
+      },
+      "tr": {
+        "value": "Canlı konser"
+      },
+      "uk": {
+        "value": "Живий концерт",
+        "romanization": "Zhyvyy kontsert"
+      },
+      "ur": {
+        "value": "لائیو کنسرٹ",
+        "romanization": "lāiv kansarṭ"
+      },
+      "uz": {
+        "value": "Jonli kontsert"
+      },
+      "vi": {
+        "value": "Buổi hòa nhạc trực tiếp"
+      },
+      "zh": {
+        "value": "现场音乐会",
+        "romanization": "xiànchǎng yīnyuèhuì"
+      }
+    }
+  }
+}

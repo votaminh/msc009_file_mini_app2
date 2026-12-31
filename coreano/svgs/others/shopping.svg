@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" version="1.1" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="linearGradient75">
+      <stop stop-color="#ffdb65" offset="0"/>
+      <stop stop-color="#ffd132" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient6" x1="12.449" x2="47.551" y1="53.367" y2="20.633" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+      <stop stop-color="#5d5df3" offset="0"/>
+      <stop stop-color="#e68df4" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient77" x1="35.009" x2="22.991" y1="-4.0535" y2="37.858" gradientUnits="userSpaceOnUse" xlink:href="#linearGradient75"/>
+    <linearGradient id="linearGradient78" x1="35.009" x2="22.991" y1="-4.0535" y2="37.858" gradientTransform="translate(-.70312)" gradientUnits="userSpaceOnUse" xlink:href="#linearGradient75"/>
+    <linearGradient id="linearGradient79" x1="35.009" x2="22.991" y1="-4.0535" y2="37.858" gradientTransform="translate(.70312)" gradientUnits="userSpaceOnUse" xlink:href="#linearGradient75"/>
+  </defs>
+  <path d="m44 15h4.41c1.5779 0.0017 2.8848 1.2256 2.99 2.8l7.6532 38.154c0.1201 1.7324-1.2545 3.203-2.991 3.2l-51.822-0.10236c-1.7365 3e-3 -3.1111-1.4676-2.991-3.2l7.3505-38.051c0.1052-1.5744 1.4121-2.7983 2.99-2.8z" fill="url(#linearGradient6)"/>
+  <path d="m19.238 15c0.036421-5.5227 5.167-10.47 10.69-10.47 5.5228 0 10.852 4.9474 10.803 10.47l-0.05118 5.8463c-0.009667 1.1045 0.21557 1.1537 1.3201 1.1537s2.7165-0.33248 2.7165-1.437v-5.563c0-7.732-6.9845-14-14.716-14s-15.022 6.2689-14.905 14l0.07238 4.7829c0.016709 1.1044 1.7278 2.2171 2.8323 2.2171s1.1966-0.7507 1.2039-1.8552z" fill="url(#linearGradient77)" stroke-width=".9375"/>
+  <path d="m19.297 18.54a4 4 0 1 1-4 0z" fill="url(#linearGradient78)" filter="url(#filter75)"/>
+  <path d="m44.703 18.54a4 4 0 1 1-4 0z" fill="url(#linearGradient79)" filter="url(#filter72)"/>
+</svg>

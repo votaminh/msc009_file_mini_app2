@@ -1,0 +1,3449 @@
+{
+  "default": {
+    "toys": {
+      "ar": {
+        "value": "ألعاب أطفال",
+        "romanization": "al'ab atfal"
+      },
+      "az": {
+        "value": "Oyuncaqlar"
+      },
+      "be": {
+        "value": "Цацкі"
+      },
+      "bg": {
+        "value": "Играчки",
+        "romanization": "Igrachki"
+      },
+      "bn": {
+        "value": "খেলনা",
+        "romanization": "khelona"
+      },
+      "ca": {
+        "value": "Joguines",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Hračky"
+      },
+      "da": {
+        "value": "Legetøj"
+      },
+      "de": {
+        "value": "Spielzeug",
+        "article": "das"
+      },
+      "el": {
+        "value": "Παιχνίδια",
+        "article": "τα",
+        "romanization": "Paichnidia"
+      },
+      "en": {
+        "value": "Toys"
+      },
+      "es": {
+        "value": "Juguetes",
+        "article": "los"
+      },
+      "fa": {
+        "value": "اسباب‌بازی‌ها",
+        "romanization": "asbab baziha"
+      },
+      "fi": {
+        "value": "Lelut"
+      },
+      "fil": {
+        "value": "Laruan"
+      },
+      "fr": {
+        "value": "Jouets",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Bréagáin"
+      },
+      "ha": {
+        "value": "Kayan wasa"
+      },
+      "he": {
+        "value": "צעצועים",
+        "romanization": "tsa'atsu'im"
+      },
+      "hi": {
+        "value": "खिलौने",
+        "romanization": "khilaune"
+      },
+      "hu": {
+        "value": "Játékok"
+      },
+      "hr": {
+        "value": "Igračke"
+      },
+      "id": {
+        "value": "Mainan"
+      },
+      "is": {
+        "value": "Leikföng"
+      },
+      "it": {
+        "value": "Giocattoli",
+        "article": "i"
+      },
+      "ja": {
+        "value": "おもちゃ",
+        "hiragana": "おもちゃ",
+        "katakana": "オモチャ",
+        "kanji": "玩具",
+        "romanization": "omocha"
+      },
+      "ko": {
+        "value": "장난감",
+        "romanization": "jangnangam"
+      },
+      "lt": {
+        "value": "Žaislai"
+      },
+      "lv": {
+        "value": "Rotaļlietas"
+      },
+      "mn": {
+        "value": "Тоглоом",
+        "romanization": "Togloom"
+      },
+      "ms": {
+        "value": "Mainan"
+      },
+      "nb": {
+        "value": "Leker"
+      },
+      "nl": {
+        "value": "Speelgoed",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Zabawki"
+      },
+      "pt-BR": {
+        "value": "Brinquedos",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Brinquedos",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Jucării"
+      },
+      "ru": {
+        "value": "Игрушки",
+        "romanization": "Igrushki"
+      },
+      "sk": {
+        "value": "Hračky"
+      },
+      "sl": {
+        "value": "Igrače"
+      },
+      "sq": {
+        "value": "Lodra"
+      },
+      "sv": {
+        "value": "Leksaker"
+      },
+      "sw": {
+        "value": "Vichezeo"
+      },
+      "th": {
+        "value": "ของเล่น",
+        "romanization": "khong len"
+      },
+      "tr": {
+        "value": "Oyuncak"
+      },
+      "uk": {
+        "value": "Іграшки",
+        "romanization": "Ihrashky"
+      },
+      "ur": {
+        "value": "کھلونے",
+        "romanization": "khilaune"
+      },
+      "uz": {
+        "value": "O‘yinchoqlar"
+      },
+      "vi": {
+        "value": "Đồ chơi"
+      },
+      "zh": {
+        "value": "玩具",
+        "romanization": "wánjù"
+      }
+    },
+    "doll": {
+      "with_image": true,
+      "ar": {
+        "value": "دمية",
+        "romanization": "dumya"
+      },
+      "az": {
+        "value": "Gəlincik"
+      },
+      "be": {
+        "value": "Лялька"
+      },
+      "bg": {
+        "value": "Кукла",
+        "romanization": "Kukla"
+      },
+      "bn": {
+        "value": "পুতুল",
+        "romanization": "putul"
+      },
+      "ca": {
+        "value": "Nina",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Panenka"
+      },
+      "da": {
+        "value": "Dukke",
+        "article": "en"
+      },
+      "de": {
+        "value": "Puppe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κούκλα",
+        "article": "η",
+        "romanization": "Koukla"
+      },
+      "en": {
+        "value": "Doll"
+      },
+      "es": {
+        "value": "Muñeca",
+        "article": "la"
+      },
+      "fa": {
+        "value": "عروسک",
+        "romanization": "arusak"
+      },
+      "fi": {
+        "value": "Nukke"
+      },
+      "fil": {
+        "value": "Manika"
+      },
+      "fr": {
+        "value": "Poupée",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Bábóg"
+      },
+      "ha": {
+        "value": "Yar tsana"
+      },
+      "he": {
+        "value": "בובה",
+        "romanization": "buba"
+      },
+      "hi": {
+        "value": "गुड़िया",
+        "romanization": "guṛiyā"
+      },
+      "hu": {
+        "value": "Baba"
+      },
+      "hr": {
+        "value": "Lutka"
+      },
+      "id": {
+        "value": "Boneka"
+      },
+      "is": {
+        "value": "Dúkka"
+      },
+      "it": {
+        "value": "Bambola",
+        "article": "la"
+      },
+      "ja": {
+        "value": "人形",
+        "hiragana": "にんぎょう",
+        "katakana": "ニンギョウ",
+        "kanji": "人形",
+        "romanization": "ningyō"
+      },
+      "ko": {
+        "value": "인형",
+        "romanization": "inhyeong"
+      },
+      "lt": {
+        "value": "Lėlė"
+      },
+      "lv": {
+        "value": "Lelle"
+      },
+      "mn": {
+        "value": "Хүүхэлдэй",
+        "romanization": "Khüükheldey"
+      },
+      "ms": {
+        "value": "Anak patung"
+      },
+      "nb": {
+        "value": "Dukke",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Pop",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lalka"
+      },
+      "pt-BR": {
+        "value": "Boneca",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Boneca",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Păpușă"
+      },
+      "ru": {
+        "value": "Кукла",
+        "romanization": "Kukla"
+      },
+      "sk": {
+        "value": "Bábika"
+      },
+      "sl": {
+        "value": "Punčka"
+      },
+      "sq": {
+        "value": "Kukull"
+      },
+      "sv": {
+        "value": "Docka",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Doli"
+      },
+      "th": {
+        "value": "ตุ๊กตา",
+        "romanization": "tukkata"
+      },
+      "tr": {
+        "value": "Oyuncak bebek"
+      },
+      "uk": {
+        "value": "Лялька",
+        "romanization": "Lyalka"
+      },
+      "ur": {
+        "value": "گڑیا",
+        "romanization": "guṛiyā"
+      },
+      "uz": {
+        "value": "Qo‘g‘irchoq"
+      },
+      "vi": {
+        "value": "Búp bê"
+      },
+      "zh": {
+        "value": "娃娃",
+        "romanization": "wáwa"
+      }
+    },
+    "teddy_bear": {
+      "with_image": true,
+      "ar": {
+        "value": "دب تيدي",
+        "romanization": "dubb tidi"
+      },
+      "az": {
+        "value": "Ayıcıq"
+      },
+      "be": {
+        "value": "Плюшавы мішка"
+      },
+      "bg": {
+        "value": "Плюшено мече",
+        "romanization": "Plyusheno meche"
+      },
+      "bn": {
+        "value": "টেডি বিয়ার",
+        "romanization": "ṭeḍi biyar"
+      },
+      "ca": {
+        "value": "Osset de peluix",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Medvídek"
+      },
+      "da": {
+        "value": "Bamse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Teddybär",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αρκουδάκι",
+        "article": "το",
+        "romanization": "Arkoudaki"
+      },
+      "en": {
+        "value": "Teddy bear"
+      },
+      "es": {
+        "value": "Oso de peluche",
+        "article": "el"
+      },
+      "fa": {
+        "value": "خرس عروسکی",
+        "romanization": "khers-e arusaki"
+      },
+      "fi": {
+        "value": "Nalle"
+      },
+      "fil": {
+        "value": "Teddy bear"
+      },
+      "fr": {
+        "value": "Ours en peluche",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Béar teidí"
+      },
+      "ha": {
+        "value": "Beyar ƙirƙira"
+      },
+      "he": {
+        "value": "דובי",
+        "romanization": "dubi"
+      },
+      "hi": {
+        "value": "टेडी बियर",
+        "romanization": "ṭeḍī biyar"
+      },
+      "hu": {
+        "value": "Plüssmaci"
+      },
+      "hr": {
+        "value": "Medvjedić"
+      },
+      "id": {
+        "value": "Boneka beruang"
+      },
+      "is": {
+        "value": "Bangsi"
+      },
+      "it": {
+        "value": "Orsacchiotto",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "テディベア",
+        "hiragana": "てでぃべあ",
+        "katakana": "テディベア",
+        "romanization": "tedibea"
+      },
+      "ko": {
+        "value": "곰인형",
+        "romanization": "gominhyeong"
+      },
+      "lt": {
+        "value": "Pliušinis meškiukas"
+      },
+      "lv": {
+        "value": "Plīša lācis"
+      },
+      "mn": {
+        "value": "Чихмэл баавгай",
+        "romanization": "Chikhmel baavgay"
+      },
+      "ms": {
+        "value": "Beruang teddy"
+      },
+      "nb": {
+        "value": "Teddybjørn",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Teddybeer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Miś"
+      },
+      "pt-BR": {
+        "value": "Urso de pelúcia",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Urso de peluche",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ursuleț de pluș"
+      },
+      "ru": {
+        "value": "Плюшевый мишка",
+        "romanization": "Plyushevyy mishka"
+      },
+      "sk": {
+        "value": "Medvedík"
+      },
+      "sl": {
+        "value": "Plišasti medvedek"
+      },
+      "sq": {
+        "value": "Ari prej pelushi"
+      },
+      "sv": {
+        "value": "Nallebjörn",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Dubu wa kuchezea"
+      },
+      "th": {
+        "value": "ตุ๊กตาหมี",
+        "romanization": "tukkata mi"
+      },
+      "tr": {
+        "value": "Oyuncak ayı"
+      },
+      "uk": {
+        "value": "Плюшевий ведмедик",
+        "romanization": "Plyushevyy vedmedyk"
+      },
+      "ur": {
+        "value": "ٹیڈی بیئر",
+        "romanization": "ṭeḍī bīyar"
+      },
+      "uz": {
+        "value": "Ayiqcha"
+      },
+      "vi": {
+        "value": "Gấu bông"
+      },
+      "zh": {
+        "value": "泰迪熊",
+        "romanization": "tàidí xióng"
+      }
+    },
+    "toy_car": {
+      "with_image": true,
+      "ar": {
+        "value": "لعبة سيارة",
+        "romanization": "lu'bat sayyara"
+      },
+      "az": {
+        "value": "Oyuncaq maşın"
+      },
+      "be": {
+        "value": "Цацачная машына"
+      },
+      "bg": {
+        "value": "Играчка кола",
+        "romanization": "Igrachka kola"
+      },
+      "bn": {
+        "value": "খেলনা গাড়ি",
+        "romanization": "khelona gaṛi"
+      },
+      "ca": {
+        "value": "Cotxe de joguina",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Autíčko"
+      },
+      "da": {
+        "value": "Legetøjsbil",
+        "article": "en"
+      },
+      "de": {
+        "value": "Spielzeugauto",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αυτοκινητάκι",
+        "article": "το",
+        "romanization": "Aftokinitaki"
+      },
+      "en": {
+        "value": "Toy car"
+      },
+      "es": {
+        "value": "Coche de juguete",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ماشین اسباب‌بازی",
+        "romanization": "mashin-e asbab bazi"
+      },
+      "fi": {
+        "value": "Leluauto"
+      },
+      "fil": {
+        "value": "Laruang kotse"
+      },
+      "fr": {
+        "value": "Voiture miniature",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Carr bréige"
+      },
+      "ha": {
+        "value": "Motar wasa"
+      },
+      "he": {
+        "value": "מכונית צעצוע",
+        "romanization": "mekhonit tsa'atsua"
+      },
+      "hi": {
+        "value": "खिलौना कार",
+        "romanization": "khilaunā kār"
+      },
+      "hu": {
+        "value": "Játékautó"
+      },
+      "hr": {
+        "value": "Autić"
+      },
+      "id": {
+        "value": "Mobil mainan"
+      },
+      "is": {
+        "value": "Leikfangabíll"
+      },
+      "it": {
+        "value": "Macchinina",
+        "article": "la"
+      },
+      "ja": {
+        "value": "おもちゃの車",
+        "hiragana": "おもちゃのくるま",
+        "katakana": "オモチャノクルマ",
+        "kanji": "玩具の車",
+        "romanization": "omocha no kuruma"
+      },
+      "ko": {
+        "value": "장난감 자동차",
+        "romanization": "jangnangam jadongcha"
+      },
+      "lt": {
+        "value": "Žaislinis automobilis"
+      },
+      "lv": {
+        "value": "Rotaļu mašīna"
+      },
+      "mn": {
+        "value": "Тоглоомон машин",
+        "romanization": "Togloomon mashin"
+      },
+      "ms": {
+        "value": "Kereta mainan"
+      },
+      "nb": {
+        "value": "Lekebil",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Speelgoedauto",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Autko"
+      },
+      "pt-BR": {
+        "value": "Carrinho de brinquedo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Carrinho",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Mașinuță de jucărie"
+      },
+      "ru": {
+        "value": "Игрушечная машина",
+        "romanization": "Igrushechnaya mashina"
+      },
+      "sk": {
+        "value": "Autíčko"
+      },
+      "sl": {
+        "value": "Avtomobilček"
+      },
+      "sq": {
+        "value": "Makinë lodër"
+      },
+      "sv": {
+        "value": "Leksaksbil",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Gari la kuchezea"
+      },
+      "th": {
+        "value": "รถของเล่น",
+        "romanization": "rot khong len"
+      },
+      "tr": {
+        "value": "Oyuncak araba"
+      },
+      "uk": {
+        "value": "Іграшковий автомобіль",
+        "romanization": "Ihrashkovyy avtomobil"
+      },
+      "ur": {
+        "value": "کھلونا کار",
+        "romanization": "khilaunā kār"
+      },
+      "uz": {
+        "value": "O‘yinchoq mashina"
+      },
+      "vi": {
+        "value": "Ô tô đồ chơi"
+      },
+      "zh": {
+        "value": "玩具车",
+        "romanization": "wánjùchē"
+      }
+    },
+    "puzzle": {
+      "with_image": true,
+      "ar": {
+        "value": "بازل",
+        "romanization": "bazil"
+      },
+      "az": {
+        "value": "Pazl"
+      },
+      "be": {
+        "value": "Пазл"
+      },
+      "bg": {
+        "value": "Пъзел",
+        "romanization": "Pazel"
+      },
+      "bn": {
+        "value": "পাজল",
+        "romanization": "pajol"
+      },
+      "ca": {
+        "value": "Trencaclosques",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Puzzle"
+      },
+      "da": {
+        "value": "Puslespil",
+        "article": "et"
+      },
+      "de": {
+        "value": "Puzzle",
+        "article": "das"
+      },
+      "el": {
+        "value": "Παζλ",
+        "article": "το",
+        "romanization": "Pazl"
+      },
+      "en": {
+        "value": "Puzzle"
+      },
+      "es": {
+        "value": "Puzle",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پازل",
+        "romanization": "pazel"
+      },
+      "fi": {
+        "value": "Palapeli"
+      },
+      "fil": {
+        "value": "Puzzle"
+      },
+      "fr": {
+        "value": "Puzzle",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Míreanna mearaí"
+      },
+      "ha": {
+        "value": "Wasan haɗa hoto"
+      },
+      "he": {
+        "value": "פאזל",
+        "romanization": "pazel"
+      },
+      "hi": {
+        "value": "पहेली",
+        "romanization": "pahelī"
+      },
+      "hu": {
+        "value": "Kirakós"
+      },
+      "hr": {
+        "value": "Slagalica"
+      },
+      "id": {
+        "value": "Puzzle"
+      },
+      "is": {
+        "value": "Púsluspil"
+      },
+      "it": {
+        "value": "Puzzle",
+        "article": "il"
+      },
+      "ja": {
+        "value": "パズル",
+        "hiragana": "ぱずる",
+        "katakana": "パズル",
+        "romanization": "pazuru"
+      },
+      "ko": {
+        "value": "퍼즐",
+        "romanization": "peojeul"
+      },
+      "lt": {
+        "value": "Dėlionė"
+      },
+      "lv": {
+        "value": "Puzle"
+      },
+      "mn": {
+        "value": "Эвлүүлдэг зураг",
+        "romanization": "Evlüüldeg zurag"
+      },
+      "ms": {
+        "value": "Susun suai gambar"
+      },
+      "nb": {
+        "value": "Puslespill",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Puzzel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Puzzle"
+      },
+      "pt-BR": {
+        "value": "Quebra-cabeça",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Puzzle",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Puzzle"
+      },
+      "ru": {
+        "value": "Пазл",
+        "romanization": "Pazl"
+      },
+      "sk": {
+        "value": "Puzzle"
+      },
+      "sl": {
+        "value": "Sestavljanka"
+      },
+      "sq": {
+        "value": "Puzzle"
+      },
+      "sv": {
+        "value": "Pussel",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Fumbo la picha"
+      },
+      "th": {
+        "value": "จิ๊กซอว์",
+        "romanization": "chikso"
+      },
+      "tr": {
+        "value": "Yapboz"
+      },
+      "uk": {
+        "value": "Пазл",
+        "romanization": "Pazl"
+      },
+      "ur": {
+        "value": "پزل",
+        "romanization": "pazal"
+      },
+      "uz": {
+        "value": "Pazl"
+      },
+      "vi": {
+        "value": "Đồ chơi ghép hình"
+      },
+      "zh": {
+        "value": "拼图",
+        "romanization": "pīntú"
+      }
+    },
+    "building_blocks": {
+      "with_image": true,
+      "ar": {
+        "value": "مكعبات البناء",
+        "romanization": "muka'abat al-bina'"
+      },
+      "az": {
+        "value": "Tikinti blokları"
+      },
+      "be": {
+        "value": "Будаўнічыя блокі"
+      },
+      "bg": {
+        "value": "Конструктор",
+        "romanization": "Konstruktor"
+      },
+      "bn": {
+        "value": "বিল্ডিং ব্লক",
+        "romanization": "bilḍing blok"
+      },
+      "ca": {
+        "value": "Blocs de construcció",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Stavební kostky"
+      },
+      "da": {
+        "value": "Byggeklodser"
+      },
+      "de": {
+        "value": "Bauklötze",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τουβλάκια",
+        "article": "τα",
+        "romanization": "Touvlakia"
+      },
+      "en": {
+        "value": "Building blocks"
+      },
+      "es": {
+        "value": "Bloques de construcción",
+        "article": "los"
+      },
+      "fa": {
+        "value": "آجرهای اسباب‌بازی",
+        "romanization": "ajorha-ye asbab bazi"
+      },
+      "fi": {
+        "value": "Rakennuspalikat"
+      },
+      "fil": {
+        "value": "Blocks"
+      },
+      "fr": {
+        "value": "Blocs de construction",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Blocanna tógála"
+      },
+      "ha": {
+        "value": "Tubalan gini"
+      },
+      "he": {
+        "value": "קוביות",
+        "romanization": "kubiyot"
+      },
+      "hi": {
+        "value": "बिल्डिंग ब्लॉक्स",
+        "romanization": "bilḍing bloks"
+      },
+      "hu": {
+        "value": "Építőkockák"
+      },
+      "hr": {
+        "value": "Građevni blokovi"
+      },
+      "id": {
+        "value": "Balok mainan"
+      },
+      "is": {
+        "value": "Byggingarkubbar"
+      },
+      "it": {
+        "value": "Mattoncini",
+        "article": "i"
+      },
+      "ja": {
+        "value": "積み木",
+        "hiragana": "つみき",
+        "katakana": "ツミキ",
+        "kanji": "積み木",
+        "romanization": "tsumiki"
+      },
+      "ko": {
+        "value": "블록",
+        "romanization": "beullok"
+      },
+      "lt": {
+        "value": "Kaladėlės"
+      },
+      "lv": {
+        "value": "Būvklucīši"
+      },
+      "mn": {
+        "value": "Эвлүүлдэг блок",
+        "romanization": "Evlüüldeg blok"
+      },
+      "ms": {
+        "value": "Blok binaan"
+      },
+      "nb": {
+        "value": "Byggeklosser"
+      },
+      "nl": {
+        "value": "Bouwblokken",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Klocki"
+      },
+      "pt-BR": {
+        "value": "Blocos de montar",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Blocos de construção",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Cuburi de construcție"
+      },
+      "ru": {
+        "value": "Детские кубики",
+        "romanization": "Detskiye kubiki"
+      },
+      "sk": {
+        "value": "Stavebné kocky"
+      },
+      "sl": {
+        "value": "Kocke za sestavljanje"
+      },
+      "sq": {
+        "value": "Blloqe ndërtimi"
+      },
+      "sv": {
+        "value": "Byggklossar"
+      },
+      "sw": {
+        "value": "Vitalu vya kujenga"
+      },
+      "th": {
+        "value": "บล็อกของเล่น",
+        "romanization": "blok khong len"
+      },
+      "tr": {
+        "value": "Yapı blokları"
+      },
+      "uk": {
+        "value": "Дитячі кубики",
+        "romanization": "Dytyachi kubyky"
+      },
+      "ur": {
+        "value": "بلڈنگ بلاکس",
+        "romanization": "bilḍing bloks"
+      },
+      "uz": {
+        "value": "Qurilish bloklari"
+      },
+      "vi": {
+        "value": "Đồ chơi gỗ xếp nhà"
+      },
+      "zh": {
+        "value": "积木",
+        "romanization": "jīmù"
+      }
+    },
+    "crayons": {
+      "with_image": true,
+      "ar": {
+        "value": "أقلام شمعية",
+        "romanization": "aqlam sham'iya"
+      },
+      "az": {
+        "value": "Mum qələmləri"
+      },
+      "be": {
+        "value": "Каляровыя алоўкі"
+      },
+      "bg": {
+        "value": "Пастели",
+        "romanization": "Pasteli"
+      },
+      "bn": {
+        "value": "ক্রেয়ন",
+        "romanization": "kreyon"
+      },
+      "ca": {
+        "value": "Ceres",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Voskovky"
+      },
+      "da": {
+        "value": "Farvekridt"
+      },
+      "de": {
+        "value": "Wachsmalstifte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κηρομπογιές",
+        "article": "οι",
+        "romanization": "Kirombogies"
+      },
+      "en": {
+        "value": "Crayons"
+      },
+      "es": {
+        "value": "Ceras de colores",
+        "article": "las"
+      },
+      "fa": {
+        "value": "مدادهای شمعی",
+        "romanization": "medadha-ye sham'i"
+      },
+      "fi": {
+        "value": "Vahaliidut"
+      },
+      "fil": {
+        "value": "Krayola"
+      },
+      "fr": {
+        "value": "Crayons de cire",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Criáin"
+      },
+      "ha": {
+        "value": "Fensirorin launi"
+      },
+      "he": {
+        "value": "צבעי שעווה",
+        "romanization": "tsiv'ei sha'ava"
+      },
+      "hi": {
+        "value": "क्रेयॉन",
+        "romanization": "kreyon"
+      },
+      "hu": {
+        "value": "Zsírkréták"
+      },
+      "hr": {
+        "value": "Bojice"
+      },
+      "id": {
+        "value": "Krayon"
+      },
+      "is": {
+        "value": "Vaxlitir"
+      },
+      "it": {
+        "value": "Pastelli a cera",
+        "article": "i"
+      },
+      "ja": {
+        "value": "クレヨン",
+        "hiragana": "くれよん",
+        "katakana": "クレヨン",
+        "romanization": "kureyon"
+      },
+      "ko": {
+        "value": "크레용",
+        "romanization": "keureyong"
+      },
+      "lt": {
+        "value": "Vaškinės kreidelės"
+      },
+      "lv": {
+        "value": "Krītiņi"
+      },
+      "mn": {
+        "value": "Лаван харандаа",
+        "romanization": "Lavan kharandaa"
+      },
+      "ms": {
+        "value": "Krayon"
+      },
+      "nb": {
+        "value": "Fargestifter"
+      },
+      "nl": {
+        "value": "Waskrijtjes",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kredki"
+      },
+      "pt-BR": {
+        "value": "Giz de cera",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Lápis de cera",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Creioane cerate"
+      },
+      "ru": {
+        "value": "Восковые мелки",
+        "romanization": "Voskovyye melki"
+      },
+      "sk": {
+        "value": "Voskovky"
+      },
+      "sl": {
+        "value": "Voščenke"
+      },
+      "sq": {
+        "value": "Lapsa dylli"
+      },
+      "sv": {
+        "value": "Kritor"
+      },
+      "sw": {
+        "value": "Rangi za nta"
+      },
+      "th": {
+        "value": "ดินสอสี",
+        "romanization": "dinso si"
+      },
+      "tr": {
+        "value": "Mum boya"
+      },
+      "uk": {
+        "value": "Воскові олівці",
+        "romanization": "Voskovi olivtsi"
+      },
+      "ur": {
+        "value": "کریونز",
+        "romanization": "kreyonz"
+      },
+      "uz": {
+        "value": "Rangli qalamlar"
+      },
+      "vi": {
+        "value": "Bút chì màu"
+      },
+      "zh": {
+        "value": "蜡笔",
+        "romanization": "làbǐ"
+      }
+    },
+    "playground": {
+      "with_image": true,
+      "ar": {
+        "value": "ملعب أطفال",
+        "romanization": "mal'ab atfal"
+      },
+      "az": {
+        "value": "Uşaq meydançası"
+      },
+      "be": {
+        "value": "Гульнявая пляцоўка"
+      },
+      "bg": {
+        "value": "Детска площадка",
+        "romanization": "Detska ploshtadka"
+      },
+      "bn": {
+        "value": "খেলার মাঠ",
+        "romanization": "khelar maṭh"
+      },
+      "ca": {
+        "value": "Parc infantil",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Dětské hřiště"
+      },
+      "da": {
+        "value": "Legeplads",
+        "article": "en"
+      },
+      "de": {
+        "value": "Spielplatz",
+        "article": "der"
+      },
+      "el": {
+        "value": "Παιδική χαρά",
+        "article": "η",
+        "romanization": "Paidiki chara"
+      },
+      "en": {
+        "value": "Playground"
+      },
+      "es": {
+        "value": "Parque infantil",
+        "article": "el"
+      },
+      "fa": {
+        "value": "زمین بازی",
+        "romanization": "zamin-e bazi"
+      },
+      "fi": {
+        "value": "Leikkikenttä"
+      },
+      "fil": {
+        "value": "Palaruan"
+      },
+      "fr": {
+        "value": "Aire de jeux",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Clós súgartha"
+      },
+      "ha": {
+        "value": "Filin wasa"
+      },
+      "he": {
+        "value": "מגרש משחקים",
+        "romanization": "migrash mis'khakim"
+      },
+      "hi": {
+        "value": "खेल का मैदान",
+        "romanization": "khel kā maidān"
+      },
+      "hu": {
+        "value": "Játszótér"
+      },
+      "hr": {
+        "value": "Igralište"
+      },
+      "id": {
+        "value": "Taman bermain"
+      },
+      "is": {
+        "value": "Leikvöllur"
+      },
+      "it": {
+        "value": "Parco giochi",
+        "article": "il"
+      },
+      "ja": {
+        "value": "遊び場",
+        "hiragana": "あそびば",
+        "katakana": "アソビバ",
+        "kanji": "遊び場",
+        "romanization": "asobiba"
+      },
+      "ko": {
+        "value": "놀이터",
+        "romanization": "noriteo"
+      },
+      "lt": {
+        "value": "Žaidimų aikštelė"
+      },
+      "lv": {
+        "value": "Rotaļu laukums"
+      },
+      "mn": {
+        "value": "Тоглоомын талбай",
+        "romanization": "Togloomyn talbay"
+      },
+      "ms": {
+        "value": "Taman permainan"
+      },
+      "nb": {
+        "value": "Lekeplass",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Speeltuin",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Plac zabaw"
+      },
+      "pt-BR": {
+        "value": "Parquinho",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Parque infantil",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Teren de joacă"
+      },
+      "ru": {
+        "value": "Игровая площадка",
+        "romanization": "Igrovaya ploshchadka"
+      },
+      "sk": {
+        "value": "Ihrisko"
+      },
+      "sl": {
+        "value": "Otroško igrišče"
+      },
+      "sq": {
+        "value": "Park lojërash"
+      },
+      "sv": {
+        "value": "Lekplats",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Uwanja wa kuchezea watoto"
+      },
+      "th": {
+        "value": "สนามเด็กเล่น",
+        "romanization": "sanam dek len"
+      },
+      "tr": {
+        "value": "Çocuk parkı"
+      },
+      "uk": {
+        "value": "Дитячий майданчик",
+        "romanization": "Dytyachyy maydanchyk"
+      },
+      "ur": {
+        "value": "کھیل کا میدان",
+        "romanization": "khel kā maidān"
+      },
+      "uz": {
+        "value": "Bolalar maydonchasi"
+      },
+      "vi": {
+        "value": "Sân chơi"
+      },
+      "zh": {
+        "value": "游乐场",
+        "romanization": "yóulèchǎng"
+      }
+    },
+    "childrens_games": {
+      "ar": {
+        "value": "ألعاب الأطفال",
+        "romanization": "al'ab al-atfal"
+      },
+      "az": {
+        "value": "Uşaq oyunları"
+      },
+      "be": {
+        "value": "Дзіцячыя гульні"
+      },
+      "bg": {
+        "value": "Детски игри",
+        "romanization": "Detski igri"
+      },
+      "bn": {
+        "value": "শিশুদের খেলা",
+        "romanization": "shishuder khela"
+      },
+      "ca": {
+        "value": "Jocs infantils",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Dětské hry"
+      },
+      "da": {
+        "value": "Børnespil"
+      },
+      "de": {
+        "value": "Kinderspiele",
+        "article": "die"
+      },
+      "el": {
+        "value": "Παιδικά παιχνίδια",
+        "article": "τα",
+        "romanization": "Paidika paichnidia"
+      },
+      "en": {
+        "value": "Children’s games"
+      },
+      "es": {
+        "value": "Juegos infantiles",
+        "article": "los"
+      },
+      "fa": {
+        "value": "بازی‌های کودکانه",
+        "romanization": "bazi-ha-ye kudakaneh"
+      },
+      "fi": {
+        "value": "Lasten pelit"
+      },
+      "fil": {
+        "value": "Laro ng mga bata"
+      },
+      "fr": {
+        "value": "Jeux d’enfants",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Cluichí do pháistí"
+      },
+      "ha": {
+        "value": "Wasannin yara"
+      },
+      "he": {
+        "value": "משחקי ילדים",
+        "romanization": "mis'khakei yeladim"
+      },
+      "hi": {
+        "value": "बच्चों के खेल",
+        "romanization": "bachchon ke khel"
+      },
+      "hu": {
+        "value": "Gyerekjátékok"
+      },
+      "hr": {
+        "value": "Dječje igre"
+      },
+      "id": {
+        "value": "Permainan anak-anak"
+      },
+      "is": {
+        "value": "Barnaleikir"
+      },
+      "it": {
+        "value": "Giochi per bambini",
+        "article": "i"
+      },
+      "ja": {
+        "value": "子供の遊び",
+        "hiragana": "こどものあそび",
+        "katakana": "コドモノアソビ",
+        "kanji": "子供の遊び",
+        "romanization": "kodomo no asobi"
+      },
+      "ko": {
+        "value": "어린이 놀이",
+        "romanization": "eorini nori"
+      },
+      "lt": {
+        "value": "Vaikų žaidimai"
+      },
+      "lv": {
+        "value": "Bērnu spēles"
+      },
+      "mn": {
+        "value": "Хүүхдийн тоглоом",
+        "romanization": "Khüükhdiyn togloom"
+      },
+      "ms": {
+        "value": "Permainan kanak-kanak"
+      },
+      "nb": {
+        "value": "Barneleker"
+      },
+      "nl": {
+        "value": "Kinderspelletjes",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zabawy dziecięce"
+      },
+      "pt-BR": {
+        "value": "Jogos infantis",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Jogos infantis",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Jocuri pentru copii"
+      },
+      "ru": {
+        "value": "Детские игры",
+        "romanization": "Detskiye igry"
+      },
+      "sk": {
+        "value": "Detské hry"
+      },
+      "sl": {
+        "value": "Otroške igre"
+      },
+      "sq": {
+        "value": "Lojëra për fëmijë"
+      },
+      "sv": {
+        "value": "Barnlekar"
+      },
+      "sw": {
+        "value": "Michezo ya watoto"
+      },
+      "th": {
+        "value": "เกมสำหรับเด็ก",
+        "romanization": "kem samrap dek"
+      },
+      "tr": {
+        "value": "Çocuk oyunları"
+      },
+      "uk": {
+        "value": "Дитячі ігри",
+        "romanization": "Dytyachi ihry"
+      },
+      "ur": {
+        "value": "بچوں کے کھیل",
+        "romanization": "bachchon ke khel"
+      },
+      "uz": {
+        "value": "Bolalar o‘yinlari"
+      },
+      "vi": {
+        "value": "Trò chơi trẻ em"
+      },
+      "zh": {
+        "value": "儿童游戏",
+        "romanization": "értóng yóuxì"
+      }
+    },
+    "diaper": {
+      "with_image": true,
+      "ar": {
+        "value": "حفاضة",
+        "romanization": "hifada"
+      },
+      "az": {
+        "value": "Uşaq bezi"
+      },
+      "be": {
+        "value": "Падгузнік"
+      },
+      "bg": {
+        "value": "Пелена",
+        "romanization": "Pelena"
+      },
+      "bn": {
+        "value": "ডায়াপার",
+        "romanization": "ḍayapar"
+      },
+      "ca": {
+        "value": "Bolquer",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Plenka"
+      },
+      "da": {
+        "value": "Ble",
+        "article": "en"
+      },
+      "de": {
+        "value": "Windel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πάνα",
+        "article": "η",
+        "romanization": "Pana"
+      },
+      "en": {
+        "value": "Diaper"
+      },
+      "es": {
+        "value": "Pañal",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پوشک",
+        "romanization": "pushak"
+      },
+      "fi": {
+        "value": "Vaippa"
+      },
+      "fil": {
+        "value": "Lampin"
+      },
+      "fr": {
+        "value": "Couche",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Clúidín"
+      },
+      "ha": {
+        "value": "Bante"
+      },
+      "he": {
+        "value": "חיתול",
+        "romanization": "khitul"
+      },
+      "hi": {
+        "value": "डायपर",
+        "romanization": "ḍāyapar"
+      },
+      "hu": {
+        "value": "Pelenka"
+      },
+      "hr": {
+        "value": "Pelena"
+      },
+      "id": {
+        "value": "Popok"
+      },
+      "is": {
+        "value": "Bleyja"
+      },
+      "it": {
+        "value": "Pannolino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "おむつ",
+        "hiragana": "おむつ",
+        "katakana": "オムツ",
+        "romanization": "omutsu"
+      },
+      "ko": {
+        "value": "기저귀",
+        "romanization": "gijeogwi"
+      },
+      "lt": {
+        "value": "Sauskelnės"
+      },
+      "lv": {
+        "value": "Autiņbiksītes"
+      },
+      "mn": {
+        "value": "Живх",
+        "romanization": "Jivkh"
+      },
+      "ms": {
+        "value": "Lampin"
+      },
+      "nb": {
+        "value": "Bleie",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Luier",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pielucha"
+      },
+      "pt-BR": {
+        "value": "Fralda",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Fralda",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Scutec"
+      },
+      "ru": {
+        "value": "Подгузник",
+        "romanization": "Podguznik"
+      },
+      "sk": {
+        "value": "Plienka"
+      },
+      "sl": {
+        "value": "Plenica"
+      },
+      "sq": {
+        "value": "Pelenë"
+      },
+      "sv": {
+        "value": "Blöja",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Nepi"
+      },
+      "th": {
+        "value": "ผ้าอ้อม",
+        "romanization": "pha om"
+      },
+      "tr": {
+        "value": "Bebek bezi"
+      },
+      "uk": {
+        "value": "Підгузок",
+        "romanization": "Pidhuzok"
+      },
+      "ur": {
+        "value": "ڈایپر",
+        "romanization": "ḍāyapar"
+      },
+      "uz": {
+        "value": "Taglik"
+      },
+      "vi": {
+        "value": "Tã"
+      },
+      "zh": {
+        "value": "尿布",
+        "romanization": "niàobù"
+      }
+    },
+    "pacifier": {
+      "with_image": true,
+      "ar": {
+        "value": "لهاية",
+        "romanization": "lahhaya"
+      },
+      "az": {
+        "value": "Əmzik"
+      },
+      "be": {
+        "value": "Саска"
+      },
+      "bg": {
+        "value": "Залъгалка",
+        "romanization": "Zalagalka"
+      },
+      "bn": {
+        "value": "চুষনি",
+        "romanization": "chushni"
+      },
+      "ca": {
+        "value": "Xumet",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Dudlík"
+      },
+      "da": {
+        "value": "Sut",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schnuller",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πιπίλα",
+        "article": "η",
+        "romanization": "Pipila"
+      },
+      "en": {
+        "value": "Pacifier"
+      },
+      "es": {
+        "value": "Chupete",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پستانک",
+        "romanization": "pestanak"
+      },
+      "fi": {
+        "value": "Tutti"
+      },
+      "fil": {
+        "value": "Tsupon"
+      },
+      "fr": {
+        "value": "Tétine",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Gobán"
+      },
+      "ha": {
+        "value": "Nonon roba"
+      },
+      "he": {
+        "value": "מוצץ",
+        "romanization": "motsets"
+      },
+      "hi": {
+        "value": "चुसनी",
+        "romanization": "chusnī"
+      },
+      "hu": {
+        "value": "Cumi"
+      },
+      "hr": {
+        "value": "Duda varalica"
+      },
+      "id": {
+        "value": "Empeng"
+      },
+      "is": {
+        "value": "Snuð"
+      },
+      "it": {
+        "value": "Ciuccio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "おしゃぶり",
+        "hiragana": "おしゃぶり",
+        "katakana": "オシャブリ",
+        "romanization": "oshaburi"
+      },
+      "ko": {
+        "value": "공갈 젖꼭지",
+        "romanization": "gonggal jeotkkokji"
+      },
+      "lt": {
+        "value": "Čiulptukas"
+      },
+      "lv": {
+        "value": "Knupītis"
+      },
+      "mn": {
+        "value": "Соосог",
+        "romanization": "Soosog"
+      },
+      "ms": {
+        "value": "Puting"
+      },
+      "nb": {
+        "value": "Smokk",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Fopspeen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Smoczek"
+      },
+      "pt-BR": {
+        "value": "Chupeta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Chupeta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Suzetă"
+      },
+      "ru": {
+        "value": "Соска",
+        "romanization": "Soska"
+      },
+      "sk": {
+        "value": "Cumlík"
+      },
+      "sl": {
+        "value": "Duda"
+      },
+      "sq": {
+        "value": "Thithkë"
+      },
+      "sv": {
+        "value": "Napp",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Nyonyo bandia"
+      },
+      "th": {
+        "value": "จุกนมเด็ก",
+        "romanization": "chuk nom dek"
+      },
+      "tr": {
+        "value": "Emzik"
+      },
+      "uk": {
+        "value": "Пустушка",
+        "romanization": "Pustushka"
+      },
+      "ur": {
+        "value": "چوسنی",
+        "romanization": "chūsnī"
+      },
+      "uz": {
+        "value": "So‘rg‘ich"
+      },
+      "vi": {
+        "value": "Núm vú giả"
+      },
+      "zh": {
+        "value": "奶嘴",
+        "romanization": "nǎizuǐ"
+      }
+    },
+    "baby_bottle": {
+      "with_image": true,
+      "ar": {
+        "value": "رضاعة",
+        "romanization": "radda'a"
+      },
+      "az": {
+        "value": "Biberon"
+      },
+      "be": {
+        "value": "Дзіцячая бутэлька"
+      },
+      "bg": {
+        "value": "Бебешко шише",
+        "romanization": "Bebeshko shishe"
+      },
+      "bn": {
+        "value": "ফিডার",
+        "romanization": "phiḍar"
+      },
+      "ca": {
+        "value": "Biberó",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kojenecká láhev"
+      },
+      "da": {
+        "value": "Sutteflaske",
+        "article": "en"
+      },
+      "de": {
+        "value": "Babyflasche",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μπιμπερό",
+        "article": "το",
+        "romanization": "Bibero"
+      },
+      "en": {
+        "value": "Baby bottle"
+      },
+      "es": {
+        "value": "Biberón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شیشه شیر",
+        "romanization": "shisheh shir"
+      },
+      "fi": {
+        "value": "Tuttipullo"
+      },
+      "fil": {
+        "value": "Bote ng gatas"
+      },
+      "fr": {
+        "value": "Biberon",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Buidéal linbh"
+      },
+      "ha": {
+        "value": "Kwalbar jariri"
+      },
+      "he": {
+        "value": "בקבוק תינוק",
+        "romanization": "bakbuk tinok"
+      },
+      "hi": {
+        "value": "दूध की बोतल",
+        "romanization": "dūdh kī botal"
+      },
+      "hu": {
+        "value": "Cumisüveg"
+      },
+      "hr": {
+        "value": "Bočica za bebe"
+      },
+      "id": {
+        "value": "Botol bayi"
+      },
+      "is": {
+        "value": "Peli"
+      },
+      "it": {
+        "value": "Biberon",
+        "article": "il"
+      },
+      "ja": {
+        "value": "哺乳瓶",
+        "hiragana": "ほにゅうびん",
+        "katakana": "ホニュウビン",
+        "kanji": "哺乳瓶",
+        "romanization": "honyūbin"
+      },
+      "ko": {
+        "value": "젖병",
+        "romanization": "jeotbyeong"
+      },
+      "lt": {
+        "value": "Kūdikių buteliukas"
+      },
+      "lv": {
+        "value": "Barošanas pudelīte"
+      },
+      "mn": {
+        "value": "Угж",
+        "romanization": "Ugj"
+      },
+      "ms": {
+        "value": "Botol bayi"
+      },
+      "nb": {
+        "value": "Tåteflaske",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Babyfles",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Butelka do karmienia"
+      },
+      "pt-BR": {
+        "value": "Mamadeira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Biberão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Biberon"
+      },
+      "ru": {
+        "value": "Детская бутылочка",
+        "romanization": "Detskaya butylochka"
+      },
+      "sk": {
+        "value": "Detská fľaša"
+      },
+      "sl": {
+        "value": "Steklenička za dojenčka"
+      },
+      "sq": {
+        "value": "Shishe foshnje"
+      },
+      "sv": {
+        "value": "Nappflaska",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chupa ya mtoto"
+      },
+      "th": {
+        "value": "ขวดนมเด็ก",
+        "romanization": "khuat nom dek"
+      },
+      "tr": {
+        "value": "Biberon"
+      },
+      "uk": {
+        "value": "Дитяча пляшечка",
+        "romanization": "Dytyacha plyashechka"
+      },
+      "ur": {
+        "value": "بچے کی بوتل",
+        "romanization": "bachche kī botal"
+      },
+      "uz": {
+        "value": "Bola shishasi"
+      },
+      "vi": {
+        "value": "Bình sữa"
+      },
+      "zh": {
+        "value": "婴儿奶瓶",
+        "romanization": "yīng'ér nǎipíng"
+      }
+    },
+    "baby_crib": {
+      "with_image": true,
+      "ar": {
+        "value": "مهد الطفل",
+        "romanization": "mahd at-tifl"
+      },
+      "az": {
+        "value": "Körpə beşiyi"
+      },
+      "be": {
+        "value": "Дзіцячая кроватка"
+      },
+      "bg": {
+        "value": "Бебешко креватче",
+        "romanization": "Bebeshko krevatche"
+      },
+      "bn": {
+        "value": "শিশুর খাট",
+        "romanization": "shishur khaṭ"
+      },
+      "ca": {
+        "value": "Bressol",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Dětská postýlka"
+      },
+      "da": {
+        "value": "Tremmeseng",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gitterbett",
+        "article": "das"
+      },
+      "el": {
+        "value": "Βρεφική κούνια",
+        "article": "η",
+        "romanization": "Vrefiki kounia"
+      },
+      "en": {
+        "value": "Baby crib"
+      },
+      "es": {
+        "value": "Cuna",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تخت بچه",
+        "romanization": "takht-e bacheh"
+      },
+      "fi": {
+        "value": "Pinnasänky"
+      },
+      "fil": {
+        "value": "Kuna"
+      },
+      "fr": {
+        "value": "Lit à barreaux",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cliabhán linbh"
+      },
+      "ha": {
+        "value": "Gadon jariri"
+      },
+      "he": {
+        "value": "מיטת תינוק",
+        "romanization": "mitat tinok"
+      },
+      "hi": {
+        "value": "पालना",
+        "romanization": "pālnā"
+      },
+      "hu": {
+        "value": "Kiságy"
+      },
+      "hr": {
+        "value": "Dječji krevetić"
+      },
+      "id": {
+        "value": "Boks bayi"
+      },
+      "is": {
+        "value": "Rimlarúm"
+      },
+      "it": {
+        "value": "Culla",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ベビーベッド",
+        "hiragana": "べびーべっど",
+        "katakana": "ベビーベッド",
+        "romanization": "bebībeddo"
+      },
+      "ko": {
+        "value": "아기 침대",
+        "romanization": "agi chimdae"
+      },
+      "lt": {
+        "value": "Kūdikio lovytė"
+      },
+      "lv": {
+        "value": "Bērnu gultiņa"
+      },
+      "mn": {
+        "value": "Хүүхдийн ор",
+        "romanization": "Khüükhdiyn or"
+      },
+      "ms": {
+        "value": "Katil bayi"
+      },
+      "nb": {
+        "value": "Barneseng",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Babybed",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Łóżeczko"
+      },
+      "pt-BR": {
+        "value": "Berço",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Berço",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pătuț pentru bebeluși"
+      },
+      "ru": {
+        "value": "Детская кроватка",
+        "romanization": "Detskaya krovatka"
+      },
+      "sk": {
+        "value": "Detská postieľka"
+      },
+      "sl": {
+        "value": "Otroška posteljica"
+      },
+      "sq": {
+        "value": "Djep"
+      },
+      "sv": {
+        "value": "Spjälsäng",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kitanda cha mtoto"
+      },
+      "th": {
+        "value": "เตียงเด็กอ่อน",
+        "romanization": "tiang dek on"
+      },
+      "tr": {
+        "value": "Beşik"
+      },
+      "uk": {
+        "value": "Дитяче ліжечко",
+        "romanization": "Dytyache lizhechko"
+      },
+      "ur": {
+        "value": "بچے کا پالنا",
+        "romanization": "bachche kā pālnā"
+      },
+      "uz": {
+        "value": "Bola beshigi"
+      },
+      "vi": {
+        "value": "Nôi em bé"
+      },
+      "zh": {
+        "value": "婴儿床",
+        "romanization": "yīng'érchuáng"
+      }
+    },
+    "baby_stroller": {
+      "with_image": true,
+      "ar": {
+        "value": "عربة أطفال",
+        "romanization": "arabat atfal"
+      },
+      "az": {
+        "value": "Uşaq arabası"
+      },
+      "be": {
+        "value": "Дзіцячая каляска"
+      },
+      "bg": {
+        "value": "Бебешка количка",
+        "romanization": "Bebeshka kolichka"
+      },
+      "bn": {
+        "value": "বেবি স্ট্রোলার",
+        "romanization": "bebi sṭrolar"
+      },
+      "ca": {
+        "value": "Cotxet de bebè",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Dětský kočárek"
+      },
+      "da": {
+        "value": "Klapvogn",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kinderwagen",
+        "article": "der"
+      },
+      "el": {
+        "value": "Βρεφικό καροτσάκι",
+        "article": "το",
+        "romanization": "Vrefiko karotsaki"
+      },
+      "en": {
+        "value": "Baby stroller"
+      },
+      "es": {
+        "value": "Carrito de bebé",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کالسکه بچه",
+        "romanization": "kaleskeh-ye bacheh"
+      },
+      "fi": {
+        "value": "Lastenvaunut"
+      },
+      "fil": {
+        "value": "Stroller"
+      },
+      "fr": {
+        "value": "Poussette",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Naíchóiste"
+      },
+      "ha": {
+        "value": "Keken jariri"
+      },
+      "he": {
+        "value": "עגלת תינוק",
+        "romanization": "aglat tinok"
+      },
+      "hi": {
+        "value": "प्रैम",
+        "romanization": "praim"
+      },
+      "hu": {
+        "value": "Babakocsi"
+      },
+      "hr": {
+        "value": "Dječja kolica"
+      },
+      "id": {
+        "value": "Kereta bayi"
+      },
+      "is": {
+        "value": "Kerra"
+      },
+      "it": {
+        "value": "Passeggino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ベビーカー",
+        "hiragana": "べびーかー",
+        "katakana": "ベビーカー",
+        "romanization": "bebīkā"
+      },
+      "ko": {
+        "value": "유모차",
+        "romanization": "yumocha"
+      },
+      "lt": {
+        "value": "Vaikiškas vežimėlis"
+      },
+      "lv": {
+        "value": "Bērnu rati"
+      },
+      "mn": {
+        "value": "Хүүхдийн тэрэг",
+        "romanization": "Khüükhdiyn tereg"
+      },
+      "ms": {
+        "value": "Kereta sorong bayi"
+      },
+      "nb": {
+        "value": "Barnevogn",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Kinderwagen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wózek dziecięcy"
+      },
+      "pt-BR": {
+        "value": "Carrinho de bebê",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Carrinho de bebé",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cărucior pentru bebeluși"
+      },
+      "ru": {
+        "value": "Детская коляска",
+        "romanization": "Detskaya kolyaska"
+      },
+      "sk": {
+        "value": "Detský kočík"
+      },
+      "sl": {
+        "value": "Otroški voziček"
+      },
+      "sq": {
+        "value": "Karrocë për fëmijë"
+      },
+      "sv": {
+        "value": "Barnvagn",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Gari la mtoto"
+      },
+      "th": {
+        "value": "รถเข็นเด็ก",
+        "romanization": "rot khen dek"
+      },
+      "tr": {
+        "value": "Bebek arabası"
+      },
+      "uk": {
+        "value": "Дитяча коляска",
+        "romanization": "Dytyacha kolyaska"
+      },
+      "ur": {
+        "value": "بچے کی گاڑی",
+        "romanization": "bachche kī gāṛī"
+      },
+      "uz": {
+        "value": "Bola aravachasi"
+      },
+      "vi": {
+        "value": "Xe đẩy em bé"
+      },
+      "zh": {
+        "value": "婴儿车",
+        "romanization": "yīng'érchē"
+      }
+    },
+    "wet_wipes": {
+      "with_image": true,
+      "ar": {
+        "value": "مناديل مبللة",
+        "romanization": "manadil muballala"
+      },
+      "az": {
+        "value": "Nəm salfetlər"
+      },
+      "be": {
+        "value": "Вільготныя сурвэткі"
+      },
+      "bg": {
+        "value": "Влажни кърпички",
+        "romanization": "Vlazhni karpichki"
+      },
+      "bn": {
+        "value": "ওয়েট ওয়াইপস",
+        "romanization": "oyeṭ oyaipos"
+      },
+      "ca": {
+        "value": "Tovalloletes humides",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Vlhčené ubrousky"
+      },
+      "da": {
+        "value": "Vådservietter"
+      },
+      "de": {
+        "value": "Feuchttücher",
+        "article": "die"
+      },
+      "el": {
+        "value": "Υγρά μαντηλάκια",
+        "article": "τα",
+        "romanization": "Ygra mandilakia"
+      },
+      "en": {
+        "value": "Wet wipes"
+      },
+      "es": {
+        "value": "Toallitas húmedas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "دستمال مرطوب",
+        "romanization": "dastmal-e martub"
+      },
+      "fi": {
+        "value": "Kosteuspyyhkeet"
+      },
+      "fil": {
+        "value": "Wet wipes"
+      },
+      "fr": {
+        "value": "Lingettes",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Ceirtíní fliucha"
+      },
+      "ha": {
+        "value": "Tawul mai laushi"
+      },
+      "he": {
+        "value": "מגבונים לחים",
+        "romanization": "magvonim lakhim"
+      },
+      "hi": {
+        "value": "वेट वाइप्स",
+        "romanization": "veṭ vāips"
+      },
+      "hu": {
+        "value": "Nedves törlőkendők"
+      },
+      "hr": {
+        "value": "Vlažne maramice"
+      },
+      "id": {
+        "value": "Tisu basah"
+      },
+      "is": {
+        "value": "Blautþurrkur"
+      },
+      "it": {
+        "value": "Salviettine umidificate",
+        "article": "le"
+      },
+      "ja": {
+        "value": "ウェットティッシュ",
+        "hiragana": "うぇっとてぃっしゅ",
+        "katakana": "ウェットティッシュ",
+        "romanization": "wettotisshu"
+      },
+      "ko": {
+        "value": "물티슈",
+        "romanization": "multisyu"
+      },
+      "lt": {
+        "value": "Drėgnos servetėlės"
+      },
+      "lv": {
+        "value": "Mitrās salvetes"
+      },
+      "mn": {
+        "value": "Нойтон арчдас",
+        "romanization": "Noyton archdas"
+      },
+      "ms": {
+        "value": "Tisu lap basah"
+      },
+      "nb": {
+        "value": "Våtservietter"
+      },
+      "nl": {
+        "value": "Vochtige doekjes",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Chusteczki nawilżane"
+      },
+      "pt-BR": {
+        "value": "Lenços umedecidos",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Toalhitas húmidas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Șervețele umede"
+      },
+      "ru": {
+        "value": "Влажные салфетки",
+        "romanization": "Vlazhnyye salfetki"
+      },
+      "sk": {
+        "value": "Vlhčené obrúsky"
+      },
+      "sl": {
+        "value": "Vlažni robčki"
+      },
+      "sq": {
+        "value": "Peceta të lagura"
+      },
+      "sv": {
+        "value": "Våtservetter"
+      },
+      "sw": {
+        "value": "Vitambaa vya unyevu"
+      },
+      "th": {
+        "value": "ทิชชู่เปียก",
+        "romanization": "thitchu piak"
+      },
+      "tr": {
+        "value": "Islak mendil"
+      },
+      "uk": {
+        "value": "Вологі серветки",
+        "romanization": "Volohi servetky"
+      },
+      "ur": {
+        "value": "گیلے وائپس",
+        "romanization": "gīle vāips"
+      },
+      "uz": {
+        "value": "Nam salfetkalar"
+      },
+      "vi": {
+        "value": "Khăn ướt"
+      },
+      "zh": {
+        "value": "湿纸巾",
+        "romanization": "shīzhǐjīn"
+      }
+    },
+    "baby_powder": {
+      "ar": {
+        "value": "بودرة الأطفال",
+        "romanization": "budrat al-atfal"
+      },
+      "az": {
+        "value": "Körpə pudrası"
+      },
+      "be": {
+        "value": "Дзіцячая прысыпка"
+      },
+      "bg": {
+        "value": "Бебешка пудра",
+        "romanization": "Bebeshka pudra"
+      },
+      "bn": {
+        "value": "শিশুর পাউডার",
+        "romanization": "shishur pauḍar"
+      },
+      "ca": {
+        "value": "Talc",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Dětský zásyp"
+      },
+      "da": {
+        "value": "Babypudder",
+        "article": "et"
+      },
+      "de": {
+        "value": "Babypuder",
+        "article": "der"
+      },
+      "el": {
+        "value": "Βρεφική πούδρα",
+        "article": "η",
+        "romanization": "Vrefiki poudra"
+      },
+      "en": {
+        "value": "Baby powder"
+      },
+      "es": {
+        "value": "Talco para bebés",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پودر بچه",
+        "romanization": "pudr-e bacheh"
+      },
+      "fi": {
+        "value": "Talkki"
+      },
+      "fil": {
+        "value": "Baby powder"
+      },
+      "fr": {
+        "value": "Talc",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Púdar linbh"
+      },
+      "ha": {
+        "value": "Foda"
+      },
+      "he": {
+        "value": "טלק",
+        "romanization": "talk"
+      },
+      "hi": {
+        "value": "बेबी पाउडर",
+        "romanization": "bebī pāuḍar"
+      },
+      "hu": {
+        "value": "Hintőpor"
+      },
+      "hr": {
+        "value": "Puder za bebe"
+      },
+      "id": {
+        "value": "Bedak bayi"
+      },
+      "is": {
+        "value": "Barnapúður"
+      },
+      "it": {
+        "value": "Talco",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ベビーパウダー",
+        "hiragana": "べびーぱうだー",
+        "katakana": "ベビーパウダー",
+        "romanization": "bebīpaudā"
+      },
+      "ko": {
+        "value": "베이비 파우더",
+        "romanization": "beibi paudeo"
+      },
+      "lt": {
+        "value": "Kūdikių pudra"
+      },
+      "lv": {
+        "value": "Bērnu pūderis"
+      },
+      "mn": {
+        "value": "Хүүхдийн нунтаг",
+        "romanization": "Khüükhdiyn nuntag"
+      },
+      "ms": {
+        "value": "Bedak bayi"
+      },
+      "nb": {
+        "value": "Babypudder",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Babypoeder",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Zasypka"
+      },
+      "pt-BR": {
+        "value": "Talco para bebê",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pó de talco",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Pudră pentru bebeluși"
+      },
+      "ru": {
+        "value": "Детская присыпка",
+        "romanization": "Detskaya prisypka"
+      },
+      "sk": {
+        "value": "Detský púder"
+      },
+      "sl": {
+        "value": "Otroški puder"
+      },
+      "sq": {
+        "value": "Pudër për foshnje"
+      },
+      "sv": {
+        "value": "Babypuder",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Poda ya mtoto"
+      },
+      "th": {
+        "value": "แป้งเด็ก",
+        "romanization": "paeng dek"
+      },
+      "tr": {
+        "value": "Bebek pudrası"
+      },
+      "uk": {
+        "value": "Дитяча присипка",
+        "romanization": "Dytyacha prysypka"
+      },
+      "ur": {
+        "value": "بچے کا پاؤڈر",
+        "romanization": "bachche kā pāuḍar"
+      },
+      "uz": {
+        "value": "Bola kukuni"
+      },
+      "vi": {
+        "value": "Phấn em bé"
+      },
+      "zh": {
+        "value": "婴儿爽身粉",
+        "romanization": "yīng'ér shuǎngshēnfěn"
+      }
+    },
+    "rattle": {
+      "with_image": true,
+      "ar": {
+        "value": "خشخيشة أطفال",
+        "romanization": "khashkhishat atfal"
+      },
+      "az": {
+        "value": "Çıngırdaq"
+      },
+      "be": {
+        "value": "Пагрэмушка"
+      },
+      "bg": {
+        "value": "Дрънкалка",
+        "romanization": "Drankalka"
+      },
+      "bn": {
+        "value": "ঝুনঝুনি",
+        "romanization": "jhunjhuni"
+      },
+      "ca": {
+        "value": "Sonall",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Chrastítko"
+      },
+      "da": {
+        "value": "Rangle",
+        "article": "en"
+      },
+      "de": {
+        "value": "Rassel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κουδουνίστρα",
+        "article": "η",
+        "romanization": "Koudounistra"
+      },
+      "en": {
+        "value": "Rattle"
+      },
+      "es": {
+        "value": "Sonajero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جغجغه",
+        "romanization": "jeghjegheh"
+      },
+      "fi": {
+        "value": "Helistin"
+      },
+      "fil": {
+        "value": "Rattle"
+      },
+      "fr": {
+        "value": "Hochet",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Gligín"
+      },
+      "ha": {
+        "value": "Caccakki"
+      },
+      "he": {
+        "value": "רעשן",
+        "romanization": "ra'ashan"
+      },
+      "hi": {
+        "value": "झुनझुना",
+        "romanization": "jhunjhunā"
+      },
+      "hu": {
+        "value": "Csörgő"
+      },
+      "hr": {
+        "value": "Zvečka"
+      },
+      "id": {
+        "value": "Kerincingan"
+      },
+      "is": {
+        "value": "Hringla"
+      },
+      "it": {
+        "value": "Sonaglino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ガラガラ",
+        "hiragana": "がらがら",
+        "katakana": "ガラガラ",
+        "romanization": "garagara"
+      },
+      "ko": {
+        "value": "딸랑이",
+        "romanization": "ttallangi"
+      },
+      "lt": {
+        "value": "Barškutis"
+      },
+      "lv": {
+        "value": "Grabulis"
+      },
+      "mn": {
+        "value": "Шижигнүүр",
+        "romanization": "Shijignüür"
+      },
+      "ms": {
+        "value": "Kerincingan"
+      },
+      "nb": {
+        "value": "Skrangle",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Rammelaar",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Grzechotka"
+      },
+      "pt-BR": {
+        "value": "Chocalho",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Roca",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Zornăitoare"
+      },
+      "ru": {
+        "value": "Погремушка",
+        "romanization": "Pogremushka"
+      },
+      "sk": {
+        "value": "Hrkálka"
+      },
+      "sl": {
+        "value": "Ropotuljica"
+      },
+      "sq": {
+        "value": "Çingël"
+      },
+      "sv": {
+        "value": "Skallra",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Njuga ya mtoto"
+      },
+      "th": {
+        "value": "ของเล่นเขย่า",
+        "romanization": "khong len khaya"
+      },
+      "tr": {
+        "value": "Çıngırak"
+      },
+      "uk": {
+        "value": "Брязкальце",
+        "romanization": "Bryazkaltse"
+      },
+      "ur": {
+        "value": "جھنجھنا",
+        "romanization": "jhunjhunā"
+      },
+      "uz": {
+        "value": "Shaqildoq"
+      },
+      "vi": {
+        "value": "Cái lúc lắc"
+      },
+      "zh": {
+        "value": "拨浪鼓",
+        "romanization": "bōlànggǔ"
+      }
+    },
+    "modeling_clay": {
+      "ar": {
+        "value": "صلصال",
+        "romanization": "salsal"
+      },
+      "az": {
+        "value": "Plastilin"
+      },
+      "be": {
+        "value": "Пластылін"
+      },
+      "bg": {
+        "value": "Пластилин",
+        "romanization": "Plastilin"
+      },
+      "bn": {
+        "value": "মডেলিং ক্লে",
+        "romanization": "moḍeling kle"
+      },
+      "ca": {
+        "value": "Plastilina",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Modelína"
+      },
+      "da": {
+        "value": "Modellervoks"
+      },
+      "de": {
+        "value": "Knetmasse",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πλαστελίνη",
+        "article": "η",
+        "romanization": "Plastelini"
+      },
+      "en": {
+        "value": "Modeling clay"
+      },
+      "es": {
+        "value": "Plastilina",
+        "article": "la"
+      },
+      "fa": {
+        "value": "خمیر بازی",
+        "romanization": "khamir-e bazi"
+      },
+      "fi": {
+        "value": "Muovailuvaha"
+      },
+      "fil": {
+        "value": "Clay"
+      },
+      "fr": {
+        "value": "Pâte à modeler",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Marla"
+      },
+      "ha": {
+        "value": "Yumbu"
+      },
+      "he": {
+        "value": "פלסטלינה",
+        "romanization": "plastelina"
+      },
+      "hi": {
+        "value": "मॉडलिंग क्ले",
+        "romanization": "moḍling kle"
+      },
+      "hu": {
+        "value": "Gyurma"
+      },
+      "hr": {
+        "value": "Plastelin"
+      },
+      "id": {
+        "value": "Plastisin"
+      },
+      "is": {
+        "value": "Leir"
+      },
+      "it": {
+        "value": "Plastilina",
+        "article": "la"
+      },
+      "ja": {
+        "value": "粘土",
+        "hiragana": "ねんど",
+        "katakana": "ネンド",
+        "kanji": "粘土",
+        "romanization": "nendo"
+      },
+      "ko": {
+        "value": "찰흙",
+        "romanization": "chalheuk"
+      },
+      "lt": {
+        "value": "Modelinas"
+      },
+      "lv": {
+        "value": "Plastilīns"
+      },
+      "mn": {
+        "value": "Баримлын шавар",
+        "romanization": "Barimlyn shavar"
+      },
+      "ms": {
+        "value": "Plastisin"
+      },
+      "nb": {
+        "value": "Modelleire"
+      },
+      "nl": {
+        "value": "Boetseerklei",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Plastelina"
+      },
+      "pt-BR": {
+        "value": "Massa de modelar",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Plasticina",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Plastilină"
+      },
+      "ru": {
+        "value": "Пластилин для лепки",
+        "romanization": "Plastilin dlya lepki"
+      },
+      "sk": {
+        "value": "Modelovacia hmota"
+      },
+      "sl": {
+        "value": "Modelirna masa"
+      },
+      "sq": {
+        "value": "Plastelinë"
+      },
+      "sv": {
+        "value": "Modellera"
+      },
+      "sw": {
+        "value": "Udongo wa kuchezea"
+      },
+      "th": {
+        "value": "ดินน้ำมัน",
+        "romanization": "din namman"
+      },
+      "tr": {
+        "value": "Oyun hamuru"
+      },
+      "uk": {
+        "value": "Пластилін",
+        "romanization": "Plastylin"
+      },
+      "ur": {
+        "value": "ماڈلنگ کلے",
+        "romanization": "moḍling kle"
+      },
+      "uz": {
+        "value": "Plastilin"
+      },
+      "vi": {
+        "value": "Đất nặn"
+      },
+      "zh": {
+        "value": "橡皮泥",
+        "romanization": "xiàngpíní"
+      }
+    },
+    "water_gun": {
+      "with_image": true,
+      "ar": {
+        "value": "مسدس مائي",
+        "romanization": "musaddas ma'i"
+      },
+      "az": {
+        "value": "Su tapançası"
+      },
+      "be": {
+        "value": "Водны пісталет"
+      },
+      "bg": {
+        "value": "Воден пистолет",
+        "romanization": "Voden pistolet"
+      },
+      "bn": {
+        "value": "পানির বন্দুক",
+        "romanization": "panir bonduk"
+      },
+      "ca": {
+        "value": "Pistola d’aigua",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Vodní pistole"
+      },
+      "da": {
+        "value": "Vandpistol",
+        "article": "en"
+      },
+      "de": {
+        "value": "Wasserpistole",
+        "article": "die"
+      },
+      "el": {
+        "value": "Νεροπίστολο",
+        "article": "το",
+        "romanization": "Neropistolo"
+      },
+      "en": {
+        "value": "Water gun"
+      },
+      "es": {
+        "value": "Pistola de agua",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تفنگ آب‌پاش",
+        "romanization": "tofang-e abpash"
+      },
+      "fi": {
+        "value": "Vesipyssy"
+      },
+      "fil": {
+        "value": "Water gun"
+      },
+      "fr": {
+        "value": "Pistolet à eau",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Gunna uisce"
+      },
+      "ha": {
+        "value": "Bindigar ruwa"
+      },
+      "he": {
+        "value": "אקדח מים",
+        "romanization": "ekdakh mayim"
+      },
+      "hi": {
+        "value": "पिचकारी",
+        "romanization": "pichkārī"
+      },
+      "hu": {
+        "value": "Vízpisztoly"
+      },
+      "hr": {
+        "value": "Vodeni pištolj"
+      },
+      "id": {
+        "value": "Pistol air"
+      },
+      "is": {
+        "value": "Vatnsbyssa"
+      },
+      "it": {
+        "value": "Pistola ad acqua",
+        "article": "la"
+      },
+      "ja": {
+        "value": "水鉄砲",
+        "hiragana": "みずでっぽう",
+        "katakana": "ミズデッポウ",
+        "kanji": "水鉄砲",
+        "romanization": "mizudeppō"
+      },
+      "ko": {
+        "value": "물총",
+        "romanization": "mulchong"
+      },
+      "lt": {
+        "value": "Vandens pistoletas"
+      },
+      "lv": {
+        "value": "Ūdens pistole"
+      },
+      "mn": {
+        "value": "Усан буу",
+        "romanization": "Usan buu"
+      },
+      "ms": {
+        "value": "Pistol air"
+      },
+      "nb": {
+        "value": "Vannpistol",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Waterpistool",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Pistolet wodny"
+      },
+      "pt-BR": {
+        "value": "Pistola de água",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pistola de água",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pistol cu apă"
+      },
+      "ru": {
+        "value": "Водяной пистолет",
+        "romanization": "Vodyanoy pistolet"
+      },
+      "sk": {
+        "value": "Vodná pištoľ"
+      },
+      "sl": {
+        "value": "Vodna pištola"
+      },
+      "sq": {
+        "value": "Armë uji"
+      },
+      "sv": {
+        "value": "Vattenpistol",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bastola ya maji"
+      },
+      "th": {
+        "value": "ปืนฉีดน้ำ",
+        "romanization": "puen chit nam"
+      },
+      "tr": {
+        "value": "Su tabancası"
+      },
+      "uk": {
+        "value": "Водяний пістолет",
+        "romanization": "Vodyanyy pistolet"
+      },
+      "ur": {
+        "value": "واٹر گن",
+        "romanization": "vāṭar gan"
+      },
+      "uz": {
+        "value": "Suv quroli"
+      },
+      "vi": {
+        "value": "Súng nước"
+      },
+      "zh": {
+        "value": "水枪",
+        "romanization": "shuǐqiāng"
+      }
+    }
+  }
+}

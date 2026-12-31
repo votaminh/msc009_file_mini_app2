@@ -1,0 +1,1634 @@
+{
+  "default": {
+    "dot": {
+      "with_image": true,
+      "ar": {
+        "value": "نقطة",
+        "romanization": "nuqta"
+      },
+      "az": {
+        "value": "Nöqtə"
+      },
+      "be": {
+        "value": "Кропка"
+      },
+      "bg": {
+        "value": "Точка",
+        "romanization": "Tochka"
+      },
+      "bn": {
+        "value": "ডট",
+        "romanization": "ḍoṭ"
+      },
+      "ca": {
+        "value": "Punt",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Tečka"
+      },
+      "da": {
+        "value": "Punktum",
+        "article": "et"
+      },
+      "de": {
+        "value": "Punkt",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τελεία",
+        "article": "η",
+        "romanization": "Teleia"
+      },
+      "en": {
+        "value": "Period"
+      },
+      "es": {
+        "value": "Punto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "نقطه",
+        "romanization": "noghte"
+      },
+      "fi": {
+        "value": "Piste"
+      },
+      "fil": {
+        "value": "Tuldok"
+      },
+      "fr": {
+        "value": "Point",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ponc"
+      },
+      "ha": {
+        "value": "Digo"
+      },
+      "he": {
+        "value": "נקודה",
+        "romanization": "nekuda"
+      },
+      "hi": {
+        "value": "पूर्णविराम",
+        "romanization": "pūrṇavirām"
+      },
+      "hu": {
+        "value": "Pont"
+      },
+      "hr": {
+        "value": "Točka"
+      },
+      "id": {
+        "value": "Titik"
+      },
+      "is": {
+        "value": "Punktur"
+      },
+      "it": {
+        "value": "Punto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ピリオド",
+        "hiragana": "ぴりおど",
+        "katakana": "ピリオド",
+        "romanization": "piriodo"
+      },
+      "ko": {
+        "value": "점",
+        "romanization": "jeom"
+      },
+      "lt": {
+        "value": "Taškas"
+      },
+      "lv": {
+        "value": "Punkts"
+      },
+      "mn": {
+        "value": "Цэг",
+        "romanization": "Tseg"
+      },
+      "ms": {
+        "value": "Noktah"
+      },
+      "nb": {
+        "value": "Punktum",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Punt",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kropka"
+      },
+      "pt-BR": {
+        "value": "Ponto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ponto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Punct"
+      },
+      "ru": {
+        "value": "Точка",
+        "romanization": "Tochka"
+      },
+      "sk": {
+        "value": "Bodka"
+      },
+      "sl": {
+        "value": "Pika"
+      },
+      "sq": {
+        "value": "Pikë"
+      },
+      "sv": {
+        "value": "Punkt",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Nukta"
+      },
+      "th": {
+        "value": "จุด",
+        "romanization": "chut"
+      },
+      "tr": {
+        "value": "Nokta"
+      },
+      "uk": {
+        "value": "Крапка",
+        "romanization": "Krapka"
+      },
+      "ur": {
+        "value": "نقطہ",
+        "romanization": "nuqta"
+      },
+      "uz": {
+        "value": "Nuqta"
+      },
+      "vi": {
+        "value": "Chấm"
+      },
+      "zh": {
+        "value": "句号",
+        "romanization": "jùhào"
+      }
+    },
+    "comma": {
+      "with_image": true,
+      "ar": {
+        "value": "فاصلة",
+        "romanization": "fasila"
+      },
+      "az": {
+        "value": "Vergül"
+      },
+      "be": {
+        "value": "Коска"
+      },
+      "bg": {
+        "value": "Запетая",
+        "romanization": "Zapetaya"
+      },
+      "bn": {
+        "value": "কমা",
+        "romanization": "koma"
+      },
+      "ca": {
+        "value": "Coma",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Čárka"
+      },
+      "da": {
+        "value": "Komma",
+        "article": "et"
+      },
+      "de": {
+        "value": "Komma",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κόμμα",
+        "article": "το",
+        "romanization": "Komma"
+      },
+      "en": {
+        "value": "Comma"
+      },
+      "es": {
+        "value": "Coma",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ویرگول",
+        "romanization": "virgul"
+      },
+      "fi": {
+        "value": "Pilkku"
+      },
+      "fil": {
+        "value": "Kuwit"
+      },
+      "fr": {
+        "value": "Virgule",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Camóg"
+      },
+      "ha": {
+        "value": "Waƙafi"
+      },
+      "he": {
+        "value": "פסיק",
+        "romanization": "psik"
+      },
+      "hi": {
+        "value": "अल्पविराम",
+        "romanization": "alpavirām"
+      },
+      "hu": {
+        "value": "Vessző"
+      },
+      "hr": {
+        "value": "Zarez"
+      },
+      "id": {
+        "value": "Koma"
+      },
+      "is": {
+        "value": "Komma"
+      },
+      "it": {
+        "value": "Virgola",
+        "article": "la"
+      },
+      "ja": {
+        "value": "コンマ",
+        "hiragana": "こんま",
+        "katakana": "コンマ",
+        "romanization": "konma"
+      },
+      "ko": {
+        "value": "쉼표",
+        "romanization": "swimpyo"
+      },
+      "lt": {
+        "value": "Kablelis"
+      },
+      "lv": {
+        "value": "Komats"
+      },
+      "mn": {
+        "value": "Таслал",
+        "romanization": "Taslal"
+      },
+      "ms": {
+        "value": "Koma"
+      },
+      "nb": {
+        "value": "Komma",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Komma",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przecinek"
+      },
+      "pt-BR": {
+        "value": "Vírgula",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Vírgula",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Virgulă"
+      },
+      "ru": {
+        "value": "Запятая",
+        "romanization": "Zapyataya"
+      },
+      "sk": {
+        "value": "Čiarka"
+      },
+      "sl": {
+        "value": "Vejica"
+      },
+      "sq": {
+        "value": "Presje"
+      },
+      "sv": {
+        "value": "Komma",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Alama ya mkato"
+      },
+      "th": {
+        "value": "จุลภาค",
+        "romanization": "chunlaphak"
+      },
+      "tr": {
+        "value": "Virgül"
+      },
+      "uk": {
+        "value": "Кома",
+        "romanization": "Koma"
+      },
+      "ur": {
+        "value": "سکتہ",
+        "romanization": "sakta"
+      },
+      "uz": {
+        "value": "Vergul"
+      },
+      "vi": {
+        "value": "Dấu phẩy"
+      },
+      "zh": {
+        "value": "逗号",
+        "romanization": "dòuhào"
+      }
+    },
+    "question_mark": {
+      "with_image": true,
+      "ar": {
+        "value": "علامة استفهام",
+        "romanization": "alamat istifham"
+      },
+      "az": {
+        "value": "Sual işarəsi"
+      },
+      "be": {
+        "value": "Знак пытання"
+      },
+      "bg": {
+        "value": "Въпросителен знак",
+        "romanization": "Vaprositelen znak"
+      },
+      "bn": {
+        "value": "প্রশ্নবোধক চিহ্ন",
+        "romanization": "proshnobodhok chinno"
+      },
+      "ca": {
+        "value": "Signe d’interrogació",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Otazník"
+      },
+      "da": {
+        "value": "Spørgsmålstegn",
+        "article": "et"
+      },
+      "de": {
+        "value": "Fragezeichen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ερωτηματικό",
+        "article": "το",
+        "romanization": "Erotimatiko"
+      },
+      "en": {
+        "value": "Question mark"
+      },
+      "es": {
+        "value": "Signo de interrogación",
+        "article": "el"
+      },
+      "fa": {
+        "value": "علامت سؤال",
+        "romanization": "alamat-e so'al"
+      },
+      "fi": {
+        "value": "Kysymysmerkki"
+      },
+      "fil": {
+        "value": "Tandang pananong"
+      },
+      "fr": {
+        "value": "Point d’interrogation",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Comhartha ceiste"
+      },
+      "ha": {
+        "value": "Alamar tambaya"
+      },
+      "he": {
+        "value": "סימן שאלה",
+        "romanization": "siman she'ela"
+      },
+      "hi": {
+        "value": "प्रश्नचिह्न",
+        "romanization": "prashnachihn"
+      },
+      "hu": {
+        "value": "Kérdőjel"
+      },
+      "hr": {
+        "value": "Upitnik"
+      },
+      "id": {
+        "value": "Tanda tanya"
+      },
+      "is": {
+        "value": "Spurningarmerki"
+      },
+      "it": {
+        "value": "Punto interrogativo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "疑問符",
+        "hiragana": "ぎもんふ",
+        "katakana": "ギモンフ",
+        "kanji": "疑問符",
+        "romanization": "gimonfu"
+      },
+      "ko": {
+        "value": "물음표",
+        "romanization": "mureumpyo"
+      },
+      "lt": {
+        "value": "Klaustukas"
+      },
+      "lv": {
+        "value": "Jautājuma zīme"
+      },
+      "mn": {
+        "value": "Асуултын тэмдэг",
+        "romanization": "Asuultyn temdeg"
+      },
+      "ms": {
+        "value": "Tanda soal"
+      },
+      "nb": {
+        "value": "Spørsmålstegn",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Vraagteken",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Znak zapytania"
+      },
+      "pt-BR": {
+        "value": "Ponto de interrogação",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ponto de interrogação",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Semnul întrebării"
+      },
+      "ru": {
+        "value": "Вопросительный знак",
+        "romanization": "Voprositelnyy znak"
+      },
+      "sk": {
+        "value": "Otáznik"
+      },
+      "sl": {
+        "value": "Vprašaj"
+      },
+      "sq": {
+        "value": "Pikëpyetje"
+      },
+      "sv": {
+        "value": "Frågetecken",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Alama ya swali"
+      },
+      "th": {
+        "value": "เครื่องหมายคำถาม",
+        "romanization": "khrueangmai khamtham"
+      },
+      "tr": {
+        "value": "Soru işareti"
+      },
+      "uk": {
+        "value": "Знак питання",
+        "romanization": "Znak pytannya"
+      },
+      "ur": {
+        "value": "سوالیہ نشان",
+        "romanization": "sawāliya nishān"
+      },
+      "uz": {
+        "value": "Savol belgisi"
+      },
+      "vi": {
+        "value": "Dấu hỏi"
+      },
+      "zh": {
+        "value": "问号",
+        "romanization": "wènhào"
+      }
+    },
+    "exclamation_mark": {
+      "with_image": true,
+      "ar": {
+        "value": "علامة تعجب",
+        "romanization": "alamat ta'ajjub"
+      },
+      "az": {
+        "value": "Nida işarəsi"
+      },
+      "be": {
+        "value": "Клічны знак"
+      },
+      "bg": {
+        "value": "Удивителен знак",
+        "romanization": "Udivitelen znak"
+      },
+      "bn": {
+        "value": "বিস্ময়সূচক চিহ্ন",
+        "romanization": "bismoysuchok chinno"
+      },
+      "ca": {
+        "value": "Signe d’exclamació",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Vykřičník"
+      },
+      "da": {
+        "value": "Udråbstegn",
+        "article": "et"
+      },
+      "de": {
+        "value": "Ausrufezeichen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Θαυμαστικό",
+        "article": "το",
+        "romanization": "Thavmastiko"
+      },
+      "en": {
+        "value": "Exclamation mark"
+      },
+      "es": {
+        "value": "Signo de exclamación",
+        "article": "el"
+      },
+      "fa": {
+        "value": "علامت تعجب",
+        "romanization": "alamat-e ta'ajjob"
+      },
+      "fi": {
+        "value": "Huutomerkki"
+      },
+      "fil": {
+        "value": "Tandang padamdam"
+      },
+      "fr": {
+        "value": "Point d’exclamation",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Comhartha uaillbhreasa"
+      },
+      "ha": {
+        "value": "Alamar motsin rai"
+      },
+      "he": {
+        "value": "סימן קריאה",
+        "romanization": "siman kri'a"
+      },
+      "hi": {
+        "value": "विस्मयादिबोधक चिह्न",
+        "romanization": "vismayādibodhak chihn"
+      },
+      "hu": {
+        "value": "Felkiáltójel"
+      },
+      "hr": {
+        "value": "Uskličnik"
+      },
+      "id": {
+        "value": "Tanda seru"
+      },
+      "is": {
+        "value": "Upphrópunarmerki"
+      },
+      "it": {
+        "value": "Punto esclamativo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "感嘆符",
+        "hiragana": "かんたんふ",
+        "katakana": "カンタンフ",
+        "kanji": "感嘆符",
+        "romanization": "kantanfu"
+      },
+      "ko": {
+        "value": "느낌표",
+        "romanization": "neukkimpyo"
+      },
+      "lt": {
+        "value": "Šauktukas"
+      },
+      "lv": {
+        "value": "Izsaukuma zīme"
+      },
+      "mn": {
+        "value": "Анхаарлын тэмдэг",
+        "romanization": "Ankhaarlyn temdeg"
+      },
+      "ms": {
+        "value": "Tanda seru"
+      },
+      "nb": {
+        "value": "Utropstegn",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Uitroepteken",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Wykrzyknik"
+      },
+      "pt-BR": {
+        "value": "Ponto de exclamação",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ponto de exclamação",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Semnul exclamării"
+      },
+      "ru": {
+        "value": "Восклицательный знак",
+        "romanization": "Vosklitsatelnyy znak"
+      },
+      "sk": {
+        "value": "Výkričník"
+      },
+      "sl": {
+        "value": "Klicaj"
+      },
+      "sq": {
+        "value": "Pikëçuditëse"
+      },
+      "sv": {
+        "value": "Utropstecken",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Alama ya mshangao"
+      },
+      "th": {
+        "value": "เครื่องหมายตกใจ",
+        "romanization": "khrueangmai tokchai"
+      },
+      "tr": {
+        "value": "Ünlem işareti"
+      },
+      "uk": {
+        "value": "Знак оклику",
+        "romanization": "Znak oklyku"
+      },
+      "ur": {
+        "value": "علامت تعجب",
+        "romanization": "alāmat-e-ta'ajjub"
+      },
+      "uz": {
+        "value": "Undov belgisi"
+      },
+      "vi": {
+        "value": "Dấu chấm than"
+      },
+      "zh": {
+        "value": "感叹号",
+        "romanization": "gǎntànhào"
+      }
+    },
+    "parentheses": {
+      "with_image": true,
+      "ar": {
+        "value": "قوسين",
+        "romanization": "qawsayn"
+      },
+      "az": {
+        "value": "Mötərizələr"
+      },
+      "be": {
+        "value": "Дужкі"
+      },
+      "bg": {
+        "value": "Скоби",
+        "romanization": "Skobi"
+      },
+      "bn": {
+        "value": "প্রথম বন্ধনী",
+        "romanization": "prothom bondhoni"
+      },
+      "ca": {
+        "value": "Parèntesis",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Závorky"
+      },
+      "da": {
+        "value": "Parenteser"
+      },
+      "de": {
+        "value": "Klammern",
+        "article": "die"
+      },
+      "el": {
+        "value": "Παρενθέσεις",
+        "article": "οι",
+        "romanization": "Parentheseis"
+      },
+      "en": {
+        "value": "Parentheses"
+      },
+      "es": {
+        "value": "Paréntesis",
+        "article": "los"
+      },
+      "fa": {
+        "value": "پرانتز",
+        "romanization": "parantez"
+      },
+      "fi": {
+        "value": "Sulkeet"
+      },
+      "fil": {
+        "value": "Panaklong"
+      },
+      "fr": {
+        "value": "Parenthèses",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Lúibíní"
+      },
+      "ha": {
+        "value": "Maƙallan baka"
+      },
+      "he": {
+        "value": "סוגריים",
+        "romanization": "sugrayim"
+      },
+      "hi": {
+        "value": "कोष्ठक",
+        "romanization": "koshṭhak"
+      },
+      "hu": {
+        "value": "Zárójelek"
+      },
+      "hr": {
+        "value": "Zagrade"
+      },
+      "id": {
+        "value": "Tanda kurung"
+      },
+      "is": {
+        "value": "Svigar"
+      },
+      "it": {
+        "value": "Parentesi",
+        "article": "le"
+      },
+      "ja": {
+        "value": "括弧",
+        "hiragana": "かっこ",
+        "katakana": "カッコ",
+        "kanji": "括弧",
+        "romanization": "kakko"
+      },
+      "ko": {
+        "value": "괄호",
+        "romanization": "gwalho"
+      },
+      "lt": {
+        "value": "Skliaustai"
+      },
+      "lv": {
+        "value": "Iekavas"
+      },
+      "mn": {
+        "value": "Хаалт",
+        "romanization": "Khaalt"
+      },
+      "ms": {
+        "value": "Tanda kurung"
+      },
+      "nb": {
+        "value": "Parenteser"
+      },
+      "nl": {
+        "value": "Haakjes",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Nawiasy"
+      },
+      "pt-BR": {
+        "value": "Parênteses",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Parênteses",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Paranteze"
+      },
+      "ru": {
+        "value": "Скобки",
+        "romanization": "Skobki"
+      },
+      "sk": {
+        "value": "Zátvorky"
+      },
+      "sl": {
+        "value": "Oklepaji"
+      },
+      "sq": {
+        "value": "Kllapa"
+      },
+      "sv": {
+        "value": "Parenteser"
+      },
+      "sw": {
+        "value": "Mabano"
+      },
+      "th": {
+        "value": "วงเล็บ",
+        "romanization": "wonglep"
+      },
+      "tr": {
+        "value": "Parantez"
+      },
+      "uk": {
+        "value": "Дужки",
+        "romanization": "Duzhky"
+      },
+      "ur": {
+        "value": "قوسین",
+        "romanization": "qausain"
+      },
+      "uz": {
+        "value": "Qavslar"
+      },
+      "vi": {
+        "value": "Dấu ngoặc đơn"
+      },
+      "zh": {
+        "value": "圆括号",
+        "romanization": "yuánkuòhào"
+      }
+    },
+    "quotation_marks": {
+      "with_image": true,
+      "ar": {
+        "value": "علامات اقتباس",
+        "romanization": "alamat iqtibas"
+      },
+      "az": {
+        "value": "Dırnaq işarələri"
+      },
+      "be": {
+        "value": "Лапкі"
+      },
+      "bg": {
+        "value": "Кавички",
+        "romanization": "Kavichki"
+      },
+      "bn": {
+        "value": "উদ্ধৃতি চিহ্ন",
+        "romanization": "uddhriti chinno"
+      },
+      "ca": {
+        "value": "Cometes",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Uvozovky"
+      },
+      "da": {
+        "value": "Anførselstegn"
+      },
+      "de": {
+        "value": "Anführungszeichen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Εισαγωγικά",
+        "article": "τα",
+        "romanization": "Eisagogika"
+      },
+      "en": {
+        "value": "Quotation marks"
+      },
+      "es": {
+        "value": "Comillas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "گیومه",
+        "romanization": "giyume"
+      },
+      "fi": {
+        "value": "Lainausmerkit"
+      },
+      "fil": {
+        "value": "Panipi"
+      },
+      "fr": {
+        "value": "Guillemets",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Comharthaí athfhriotail"
+      },
+      "ha": {
+        "value": "Alamun zance"
+      },
+      "he": {
+        "value": "מרכאות",
+        "romanization": "merkha'ot"
+      },
+      "hi": {
+        "value": "उद्धरण चिह्न",
+        "romanization": "uddharaṇ chihn"
+      },
+      "hu": {
+        "value": "Idézőjelek"
+      },
+      "hr": {
+        "value": "Navodnici"
+      },
+      "id": {
+        "value": "Tanda kutip"
+      },
+      "is": {
+        "value": "Gæsalappir"
+      },
+      "it": {
+        "value": "Virgolette",
+        "article": "le"
+      },
+      "ja": {
+        "value": "引用符",
+        "hiragana": "いんようふ",
+        "katakana": "インヨウフ",
+        "kanji": "引用符",
+        "romanization": "in'yōfu"
+      },
+      "ko": {
+        "value": "따옴표",
+        "romanization": "ttaompyo"
+      },
+      "lt": {
+        "value": "Kabutės"
+      },
+      "lv": {
+        "value": "Pēdiņas"
+      },
+      "mn": {
+        "value": "Хашилт",
+        "romanization": "Khashilt"
+      },
+      "ms": {
+        "value": "Tanda petik"
+      },
+      "nb": {
+        "value": "Anførselstegn"
+      },
+      "nl": {
+        "value": "Aanhalingstekens",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Cudzysłów"
+      },
+      "pt-BR": {
+        "value": "Aspas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Aspas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Ghilimele"
+      },
+      "ru": {
+        "value": "Кавычки",
+        "romanization": "Kavychki"
+      },
+      "sk": {
+        "value": "Úvodzovky"
+      },
+      "sl": {
+        "value": "Narekovaji"
+      },
+      "sq": {
+        "value": "Thonjëza"
+      },
+      "sv": {
+        "value": "Anföringstecken"
+      },
+      "sw": {
+        "value": "Alama za nukuu"
+      },
+      "th": {
+        "value": "อัญประกาศ",
+        "romanization": "anyaprakat"
+      },
+      "tr": {
+        "value": "Tırnak işareti"
+      },
+      "uk": {
+        "value": "Лапки",
+        "romanization": "Lapky"
+      },
+      "ur": {
+        "value": "قولیہ علامات",
+        "romanization": "qauliya alāmāt"
+      },
+      "uz": {
+        "value": "Qo‘shtirnoq"
+      },
+      "vi": {
+        "value": "Dấu ngoặc kép"
+      },
+      "zh": {
+        "value": "引号",
+        "romanization": "yǐnhào"
+      }
+    },
+    "hyphen": {
+      "with_image": true,
+      "ar": {
+        "value": "شرطة",
+        "romanization": "shurta"
+      },
+      "az": {
+        "value": "Defis"
+      },
+      "be": {
+        "value": "Дэфіс"
+      },
+      "bg": {
+        "value": "Тире",
+        "romanization": "Tire"
+      },
+      "bn": {
+        "value": "হাইফেন",
+        "romanization": "haiphen"
+      },
+      "ca": {
+        "value": "Guió",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Spojovník"
+      },
+      "da": {
+        "value": "Bindestreg",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bindestrich",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ενωτικό",
+        "article": "το",
+        "romanization": "Enotiko"
+      },
+      "en": {
+        "value": "Hyphen"
+      },
+      "es": {
+        "value": "Guion",
+        "article": "el"
+      },
+      "fa": {
+        "value": "خط تیره",
+        "romanization": "khat-e tire"
+      },
+      "fi": {
+        "value": "Yhdysmerkki"
+      },
+      "fil": {
+        "value": "Gitling"
+      },
+      "fr": {
+        "value": "Trait d’union",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Fleiscín"
+      },
+      "ha": {
+        "value": "Ɗan layi"
+      },
+      "he": {
+        "value": "מקף",
+        "romanization": "makaf"
+      },
+      "hi": {
+        "value": "हाइफ़न",
+        "romanization": "hāifan"
+      },
+      "hu": {
+        "value": "Kötőjel"
+      },
+      "hr": {
+        "value": "Crtica"
+      },
+      "id": {
+        "value": "Tanda hubung"
+      },
+      "is": {
+        "value": "Bandstrik"
+      },
+      "it": {
+        "value": "Trattino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ハイフン",
+        "hiragana": "はいふん",
+        "katakana": "ハイフン",
+        "romanization": "haifun"
+      },
+      "ko": {
+        "value": "하이픈",
+        "romanization": "haipeun"
+      },
+      "lt": {
+        "value": "Brūkšnelis"
+      },
+      "lv": {
+        "value": "Defise"
+      },
+      "mn": {
+        "value": "Дефис",
+        "romanization": "Defis"
+      },
+      "ms": {
+        "value": "Sempang"
+      },
+      "nb": {
+        "value": "Bindestrek",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Koppelteken",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Łącznik"
+      },
+      "pt-BR": {
+        "value": "Hífen",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Hífen",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cratimă"
+      },
+      "ru": {
+        "value": "Дефис",
+        "romanization": "Defis"
+      },
+      "sk": {
+        "value": "Spojovník"
+      },
+      "sl": {
+        "value": "Vezaj"
+      },
+      "sq": {
+        "value": "Vizë"
+      },
+      "sv": {
+        "value": "Bindestreck",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kistari"
+      },
+      "th": {
+        "value": "ยัติภังค์",
+        "romanization": "yattiphang"
+      },
+      "tr": {
+        "value": "Kısa çizgi"
+      },
+      "uk": {
+        "value": "Дефіс",
+        "romanization": "Defis"
+      },
+      "ur": {
+        "value": "ہائیفن",
+        "romanization": "hāifan"
+      },
+      "uz": {
+        "value": "Defis"
+      },
+      "vi": {
+        "value": "Dấu gạch nối"
+      },
+      "zh": {
+        "value": "连字符",
+        "romanization": "liánzìfú"
+      }
+    },
+    "percent": {
+      "with_image": true,
+      "ar": {
+        "value": "علامة النسبة المئوية",
+        "romanization": "alamat an-nisba al-mi'awiyya"
+      },
+      "az": {
+        "value": "Faiz işarəsi"
+      },
+      "be": {
+        "value": "Працэнт"
+      },
+      "bg": {
+        "value": "Процент",
+        "romanization": "Protsent"
+      },
+      "bn": {
+        "value": "শতাংশ",
+        "romanization": "shotangsho"
+      },
+      "ca": {
+        "value": "Percentatge",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Procento"
+      },
+      "da": {
+        "value": "Procenttegn",
+        "article": "et"
+      },
+      "de": {
+        "value": "Prozentzeichen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τοις εκατό",
+        "romanization": "Tois ekato"
+      },
+      "en": {
+        "value": "Percent"
+      },
+      "es": {
+        "value": "Por ciento"
+      },
+      "fa": {
+        "value": "درصد",
+        "romanization": "darsad"
+      },
+      "fi": {
+        "value": "Prosentti"
+      },
+      "fil": {
+        "value": "Porsyento"
+      },
+      "fr": {
+        "value": "Pour cent"
+      },
+      "ga": {
+        "value": "Céatadán"
+      },
+      "ha": {
+        "value": "Kashi"
+      },
+      "he": {
+        "value": "אחוז",
+        "romanization": "akhuz"
+      },
+      "hi": {
+        "value": "प्रतिशत",
+        "romanization": "pratishat"
+      },
+      "hu": {
+        "value": "Százalékjel"
+      },
+      "hr": {
+        "value": "Postotak"
+      },
+      "id": {
+        "value": "Persen"
+      },
+      "is": {
+        "value": "Prósentumerki"
+      },
+      "it": {
+        "value": "Percentuale",
+        "article": "la"
+      },
+      "ja": {
+        "value": "パーセント",
+        "hiragana": "ぱーせんと",
+        "katakana": "パーセント",
+        "romanization": "pāsento"
+      },
+      "ko": {
+        "value": "퍼센트",
+        "romanization": "peosenteu"
+      },
+      "lt": {
+        "value": "Procentas"
+      },
+      "lv": {
+        "value": "Procents"
+      },
+      "mn": {
+        "value": "Хувь",
+        "romanization": "Khuvi"
+      },
+      "ms": {
+        "value": "Peratus"
+      },
+      "nb": {
+        "value": "Prosent",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Procentteken",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Procent"
+      },
+      "pt-BR": {
+        "value": "Porcentagem",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Percentagem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Procent"
+      },
+      "ru": {
+        "value": "Процент",
+        "romanization": "Protsent"
+      },
+      "sk": {
+        "value": "Percento"
+      },
+      "sl": {
+        "value": "Odstotek"
+      },
+      "sq": {
+        "value": "Përqindje"
+      },
+      "sv": {
+        "value": "Procenttecken",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Asilimia"
+      },
+      "th": {
+        "value": "เปอร์เซ็นต์",
+        "romanization": "poesen"
+      },
+      "tr": {
+        "value": "Yüzde işareti"
+      },
+      "uk": {
+        "value": "Відсоток",
+        "romanization": "Vidsotok"
+      },
+      "ur": {
+        "value": "فیصد",
+        "romanization": "fīsad"
+      },
+      "uz": {
+        "value": "Foiz"
+      },
+      "vi": {
+        "value": "Phần trăm"
+      },
+      "zh": {
+        "value": "百分号",
+        "romanization": "bǎifēnhào"
+      }
+    },
+    "equals": {
+      "with_image": true,
+      "ar": {
+        "value": "علامة يساوي",
+        "romanization": "alamat yusawi"
+      },
+      "az": {
+        "value": "Bərabər işarəsi"
+      },
+      "be": {
+        "value": "Знак роўнасці"
+      },
+      "bg": {
+        "value": "Равно",
+        "romanization": "Ravno"
+      },
+      "bn": {
+        "value": "সমান",
+        "romanization": "soman"
+      },
+      "ca": {
+        "value": "Igual"
+      },
+      "cs": {
+        "value": "Rovnítko"
+      },
+      "da": {
+        "value": "Lighedstegn",
+        "article": "et"
+      },
+      "de": {
+        "value": "Gleichheitszeichen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ίσον",
+        "romanization": "Ison"
+      },
+      "en": {
+        "value": "Equals"
+      },
+      "es": {
+        "value": "Signo igual",
+        "article": "el"
+      },
+      "fa": {
+        "value": "علامت برابر",
+        "romanization": "alamat-e barabar"
+      },
+      "fi": {
+        "value": "Yhtäsuuruusmerkki"
+      },
+      "fil": {
+        "value": "Katumbas"
+      },
+      "fr": {
+        "value": "Signe égal",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Comhartha comhionann"
+      },
+      "ha": {
+        "value": "Daidai"
+      },
+      "he": {
+        "value": "שווה",
+        "romanization": "shave"
+      },
+      "hi": {
+        "value": "बराबर का चिह्न",
+        "romanization": "barābar kā chihn"
+      },
+      "hu": {
+        "value": "Egyenlőségjel"
+      },
+      "hr": {
+        "value": "Jednako"
+      },
+      "id": {
+        "value": "Tanda sama dengan"
+      },
+      "is": {
+        "value": "Samasemmerki"
+      },
+      "it": {
+        "value": "Segno di uguale",
+        "article": "il"
+      },
+      "ja": {
+        "value": "等号",
+        "hiragana": "とうごう",
+        "katakana": "トウゴウ",
+        "kanji": "等号",
+        "romanization": "tōgō"
+      },
+      "ko": {
+        "value": "등호",
+        "romanization": "deungho"
+      },
+      "lt": {
+        "value": "Lygu"
+      },
+      "lv": {
+        "value": "Vienādības zīme"
+      },
+      "mn": {
+        "value": "Тэнцүүгийн тэмдэг",
+        "romanization": "Tentsüügiyn temdeg"
+      },
+      "ms": {
+        "value": "Tanda sama dengan"
+      },
+      "nb": {
+        "value": "Likhetstegn",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Gelijkteken",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Znak równości"
+      },
+      "pt-BR": {
+        "value": "Igual"
+      },
+      "pt-PT": {
+        "value": "Igual"
+      },
+      "ro": {
+        "value": "Semnul egal"
+      },
+      "ru": {
+        "value": "Знак равенства",
+        "romanization": "Znak ravenstva"
+      },
+      "sk": {
+        "value": "Znak rovnosti"
+      },
+      "sl": {
+        "value": "Enačaj"
+      },
+      "sq": {
+        "value": "Baraz"
+      },
+      "sv": {
+        "value": "Likhetstecken",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Alama ya usawa"
+      },
+      "th": {
+        "value": "เครื่องหมายเท่ากับ",
+        "romanization": "khrueangmai thaokap"
+      },
+      "tr": {
+        "value": "Eşittir işareti"
+      },
+      "uk": {
+        "value": "Знак рівності",
+        "romanization": "Znak rivnosti"
+      },
+      "ur": {
+        "value": "برابر",
+        "romanization": "barābar"
+      },
+      "uz": {
+        "value": "Tenglik"
+      },
+      "vi": {
+        "value": "Dấu bằng"
+      },
+      "zh": {
+        "value": "等号",
+        "romanization": "děnghào"
+      }
+    }
+  }
+}

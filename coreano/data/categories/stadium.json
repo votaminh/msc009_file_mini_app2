@@ -1,0 +1,3092 @@
+{
+  "default": {
+    "field": {
+      "with_image": true,
+      "ar": {
+        "value": "ملعب",
+        "romanization": "mal'ab"
+      },
+      "az": {
+        "value": "Saha"
+      },
+      "be": {
+        "value": "Поле"
+      },
+      "bg": {
+        "value": "Поле",
+        "romanization": "Pole"
+      },
+      "bn": {
+        "value": "মাঠ",
+        "romanization": "maṭh"
+      },
+      "ca": {
+        "value": "Camp",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Hřiště"
+      },
+      "da": {
+        "value": "Bane",
+        "article": "en"
+      },
+      "de": {
+        "value": "Spielfeld",
+        "article": "das"
+      },
+      "el": {
+        "value": "Γήπεδο",
+        "article": "το",
+        "romanization": "Gipedo"
+      },
+      "en": {
+        "value": "Field"
+      },
+      "es": {
+        "value": "Campo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "زمین بازی",
+        "romanization": "zamin-e bazi"
+      },
+      "fi": {
+        "value": "Kenttä"
+      },
+      "fil": {
+        "value": "Field"
+      },
+      "fr": {
+        "value": "Terrain",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Páirc"
+      },
+      "ha": {
+        "value": "Filin wasa"
+      },
+      "he": {
+        "value": "מגרש",
+        "romanization": "migrash"
+      },
+      "hi": {
+        "value": "मैदान",
+        "romanization": "maidān"
+      },
+      "hu": {
+        "value": "Pálya"
+      },
+      "hr": {
+        "value": "Igralište"
+      },
+      "id": {
+        "value": "Lapangan"
+      },
+      "is": {
+        "value": "Völlur"
+      },
+      "it": {
+        "value": "Campo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "フィールド",
+        "hiragana": "ふぃーるど",
+        "katakana": "フィールド",
+        "romanization": "fīrudo"
+      },
+      "ko": {
+        "value": "그라운드",
+        "romanization": "geuraundeu"
+      },
+      "lt": {
+        "value": "Aikštė"
+      },
+      "lv": {
+        "value": "Laukums"
+      },
+      "mn": {
+        "value": "Талбай",
+        "romanization": "Talbay"
+      },
+      "ms": {
+        "value": "Padang"
+      },
+      "nb": {
+        "value": "Bane",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Veld",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Boisko"
+      },
+      "pt-BR": {
+        "value": "Campo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Campo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Teren"
+      },
+      "ru": {
+        "value": "Поле",
+        "romanization": "Pole"
+      },
+      "sk": {
+        "value": "Ihrisko"
+      },
+      "sl": {
+        "value": "Igrišče"
+      },
+      "sq": {
+        "value": "Fushë"
+      },
+      "sv": {
+        "value": "Plan",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Uwanja"
+      },
+      "th": {
+        "value": "สนาม",
+        "romanization": "sanam"
+      },
+      "tr": {
+        "value": "Saha"
+      },
+      "uk": {
+        "value": "Поле",
+        "romanization": "Pole"
+      },
+      "ur": {
+        "value": "میدان",
+        "romanization": "maidān"
+      },
+      "uz": {
+        "value": "Maydon"
+      },
+      "vi": {
+        "value": "Sân thi đấu"
+      },
+      "zh": {
+        "value": "球场",
+        "romanization": "qiúchǎng"
+      }
+    },
+    "goal": {
+      "with_image": true,
+      "ar": {
+        "value": "مرمى",
+        "romanization": "marma"
+      },
+      "az": {
+        "value": "Qapı"
+      },
+      "be": {
+        "value": "Вароты"
+      },
+      "bg": {
+        "value": "Врата",
+        "romanization": "Vrata"
+      },
+      "bn": {
+        "value": "গোল",
+        "romanization": "gol"
+      },
+      "ca": {
+        "value": "Porteria",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Branka"
+      },
+      "da": {
+        "value": "Mål",
+        "article": "et"
+      },
+      "de": {
+        "value": "Tor",
+        "article": "das"
+      },
+      "el": {
+        "value": "Γκολ",
+        "article": "το",
+        "romanization": "Gol"
+      },
+      "en": {
+        "value": "Goal"
+      },
+      "es": {
+        "value": "Portería",
+        "article": "la"
+      },
+      "fa": {
+        "value": "گل",
+        "romanization": "gol"
+      },
+      "fi": {
+        "value": "Maali"
+      },
+      "fil": {
+        "value": "Gol"
+      },
+      "fr": {
+        "value": "But",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cúl"
+      },
+      "ha": {
+        "value": "Raga"
+      },
+      "he": {
+        "value": "שער",
+        "romanization": "sha'ar"
+      },
+      "hi": {
+        "value": "गोल",
+        "romanization": "gol"
+      },
+      "hu": {
+        "value": "Kapu"
+      },
+      "hr": {
+        "value": "Gol"
+      },
+      "id": {
+        "value": "Gawang"
+      },
+      "is": {
+        "value": "Mark"
+      },
+      "it": {
+        "value": "Porta",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ゴール",
+        "hiragana": "ごーる",
+        "katakana": "ゴール",
+        "romanization": "gōru"
+      },
+      "ko": {
+        "value": "골대",
+        "romanization": "goldae"
+      },
+      "lt": {
+        "value": "Vartai"
+      },
+      "lv": {
+        "value": "Vārti"
+      },
+      "mn": {
+        "value": "Хаалга",
+        "romanization": "Khaalga"
+      },
+      "ms": {
+        "value": "Gol"
+      },
+      "nb": {
+        "value": "Mål",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Doel",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Bramka"
+      },
+      "pt-BR": {
+        "value": "Gol",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Baliza",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Poartă"
+      },
+      "ru": {
+        "value": "Ворота",
+        "romanization": "Vorota"
+      },
+      "sk": {
+        "value": "Bránka"
+      },
+      "sl": {
+        "value": "Gol"
+      },
+      "sq": {
+        "value": "Portë"
+      },
+      "sv": {
+        "value": "Mål",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Goli"
+      },
+      "th": {
+        "value": "ประตู",
+        "romanization": "pratu"
+      },
+      "tr": {
+        "value": "Kale"
+      },
+      "uk": {
+        "value": "Ворота",
+        "romanization": "Vorota"
+      },
+      "ur": {
+        "value": "گول",
+        "romanization": "gol"
+      },
+      "uz": {
+        "value": "Darvoza"
+      },
+      "vi": {
+        "value": "Khung thành"
+      },
+      "zh": {
+        "value": "球门",
+        "romanization": "qiúmén"
+      }
+    },
+    "stand": {
+      "ar": {
+        "value": "مدرج",
+        "romanization": "mudarraj"
+      },
+      "az": {
+        "value": "Tribuna"
+      },
+      "be": {
+        "value": "Трыбуна"
+      },
+      "bg": {
+        "value": "Трибуна",
+        "romanization": "Tribuna"
+      },
+      "bn": {
+        "value": "গ্যালারি",
+        "romanization": "galari"
+      },
+      "ca": {
+        "value": "Grada",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Tribuna"
+      },
+      "da": {
+        "value": "Tribune",
+        "article": "en"
+      },
+      "de": {
+        "value": "Tribüne",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κερκίδα",
+        "article": "η",
+        "romanization": "Kerkida"
+      },
+      "en": {
+        "value": "Stand"
+      },
+      "es": {
+        "value": "Grada",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سکو",
+        "romanization": "seku"
+      },
+      "fi": {
+        "value": "Katsomo"
+      },
+      "fil": {
+        "value": "Bleachers"
+      },
+      "fr": {
+        "value": "Tribune",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Seastán"
+      },
+      "ha": {
+        "value": "Banayen ’yan kallo"
+      },
+      "he": {
+        "value": "יציע",
+        "romanization": "yatsia"
+      },
+      "hi": {
+        "value": "स्टैंड",
+        "romanization": "sṭainḍ"
+      },
+      "hu": {
+        "value": "Lelátó"
+      },
+      "hr": {
+        "value": "Tribina"
+      },
+      "id": {
+        "value": "Tribun"
+      },
+      "is": {
+        "value": "Stúka"
+      },
+      "it": {
+        "value": "Tribuna",
+        "article": "la"
+      },
+      "ja": {
+        "value": "スタンド",
+        "hiragana": "すたんど",
+        "katakana": "スタンド",
+        "romanization": "sutando"
+      },
+      "ko": {
+        "value": "관중석",
+        "romanization": "gwanjungseok"
+      },
+      "lt": {
+        "value": "Tribūna"
+      },
+      "lv": {
+        "value": "Tribīnes"
+      },
+      "mn": {
+        "value": "Үзэгчдийн суудал",
+        "romanization": "Üzegchdiyn suudal"
+      },
+      "ms": {
+        "value": "Tempat duduk penonton"
+      },
+      "nb": {
+        "value": "Tribune",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Tribune",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Trybuna"
+      },
+      "pt-BR": {
+        "value": "Arquibancada",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bancada",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Tribună"
+      },
+      "ru": {
+        "value": "Трибуна",
+        "romanization": "Tribuna"
+      },
+      "sk": {
+        "value": "Tribúna"
+      },
+      "sl": {
+        "value": "Tribuna"
+      },
+      "sq": {
+        "value": "Tribunë"
+      },
+      "sv": {
+        "value": "Läktare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jukwaa la watazamaji"
+      },
+      "th": {
+        "value": "อัฒจันทร์",
+        "romanization": "atthachan"
+      },
+      "tr": {
+        "value": "Tribün"
+      },
+      "uk": {
+        "value": "Трибуна",
+        "romanization": "Trybuna"
+      },
+      "ur": {
+        "value": "اسٹینڈ",
+        "romanization": "sṭainḍ"
+      },
+      "uz": {
+        "value": "Tribuna"
+      },
+      "vi": {
+        "value": "Khán đài"
+      },
+      "zh": {
+        "value": "看台",
+        "romanization": "kàntái"
+      }
+    },
+    "seat": {
+      "ar": {
+        "value": "مقعد",
+        "romanization": "maq'ad"
+      },
+      "az": {
+        "value": "Oturacaq"
+      },
+      "be": {
+        "value": "Сядзенне"
+      },
+      "bg": {
+        "value": "Място",
+        "romanization": "Myasto"
+      },
+      "bn": {
+        "value": "আসন",
+        "romanization": "ason"
+      },
+      "ca": {
+        "value": "Seient",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sedadlo"
+      },
+      "da": {
+        "value": "Sæde",
+        "article": "et"
+      },
+      "de": {
+        "value": "Sitzplatz",
+        "article": "der"
+      },
+      "el": {
+        "value": "Θέση",
+        "article": "η",
+        "romanization": "Thesi"
+      },
+      "en": {
+        "value": "Seat"
+      },
+      "es": {
+        "value": "Asiento",
+        "article": "el"
+      },
+      "fa": {
+        "value": "صندلی",
+        "romanization": "sandali"
+      },
+      "fi": {
+        "value": "Istuin"
+      },
+      "fil": {
+        "value": "Upuan"
+      },
+      "fr": {
+        "value": "Siège",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Suíochán"
+      },
+      "ha": {
+        "value": "Kujera"
+      },
+      "he": {
+        "value": "מושב",
+        "romanization": "moshav"
+      },
+      "hi": {
+        "value": "सीट",
+        "romanization": "sīṭ"
+      },
+      "hu": {
+        "value": "Ülés"
+      },
+      "hr": {
+        "value": "Sjedalo"
+      },
+      "id": {
+        "value": "Tempat duduk"
+      },
+      "is": {
+        "value": "Sæti"
+      },
+      "it": {
+        "value": "Posto a sedere",
+        "article": "il"
+      },
+      "ja": {
+        "value": "座席",
+        "hiragana": "ざせき",
+        "katakana": "ザセキ",
+        "kanji": "座席",
+        "romanization": "zaseki"
+      },
+      "ko": {
+        "value": "좌석",
+        "romanization": "jwaseok"
+      },
+      "lt": {
+        "value": "Sėdynė"
+      },
+      "lv": {
+        "value": "Sēdeklis"
+      },
+      "mn": {
+        "value": "Суудал",
+        "romanization": "Suudal"
+      },
+      "ms": {
+        "value": "Tempat duduk"
+      },
+      "nb": {
+        "value": "Sete",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Zitplaats",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Miejsce"
+      },
+      "pt-BR": {
+        "value": "Assento",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Lugar",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Scaun"
+      },
+      "ru": {
+        "value": "Место",
+        "romanization": "Mesto"
+      },
+      "sk": {
+        "value": "Sedadlo"
+      },
+      "sl": {
+        "value": "Sedež"
+      },
+      "sq": {
+        "value": "Vend"
+      },
+      "sv": {
+        "value": "Sittplats",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiti"
+      },
+      "th": {
+        "value": "ที่นั่ง",
+        "romanization": "thi nang"
+      },
+      "tr": {
+        "value": "Koltuk"
+      },
+      "uk": {
+        "value": "Місце",
+        "romanization": "Mistse"
+      },
+      "ur": {
+        "value": "سیٹ",
+        "romanization": "sīṭ"
+      },
+      "uz": {
+        "value": "O‘rindiq"
+      },
+      "vi": {
+        "value": "Ghế"
+      },
+      "zh": {
+        "value": "座位",
+        "romanization": "zuòwèi"
+      }
+    },
+    "row": {
+      "ar": {
+        "value": "صف",
+        "romanization": "saff"
+      },
+      "az": {
+        "value": "Sıra"
+      },
+      "be": {
+        "value": "Рад"
+      },
+      "bg": {
+        "value": "Ред",
+        "romanization": "Red"
+      },
+      "bn": {
+        "value": "সারি",
+        "romanization": "sari"
+      },
+      "ca": {
+        "value": "Fila",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Řada"
+      },
+      "da": {
+        "value": "Række",
+        "article": "en"
+      },
+      "de": {
+        "value": "Reihe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σειρά",
+        "article": "η",
+        "romanization": "Seira"
+      },
+      "en": {
+        "value": "Row"
+      },
+      "es": {
+        "value": "Fila",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ردیف",
+        "romanization": "radif"
+      },
+      "fi": {
+        "value": "Rivi"
+      },
+      "fil": {
+        "value": "Hanay"
+      },
+      "fr": {
+        "value": "Rangée",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Sraith"
+      },
+      "ha": {
+        "value": "Layin zama"
+      },
+      "he": {
+        "value": "שורה",
+        "romanization": "shura"
+      },
+      "hi": {
+        "value": "पंक्ति",
+        "romanization": "pankti"
+      },
+      "hu": {
+        "value": "Sor"
+      },
+      "hr": {
+        "value": "Red"
+      },
+      "id": {
+        "value": "Baris"
+      },
+      "is": {
+        "value": "Röð"
+      },
+      "it": {
+        "value": "Fila",
+        "article": "la"
+      },
+      "ja": {
+        "value": "列",
+        "hiragana": "れつ",
+        "katakana": "レツ",
+        "kanji": "列",
+        "romanization": "retsu"
+      },
+      "ko": {
+        "value": "열",
+        "romanization": "yeol"
+      },
+      "lt": {
+        "value": "Eilė"
+      },
+      "lv": {
+        "value": "Rinda"
+      },
+      "mn": {
+        "value": "Эгнээ",
+        "romanization": "Egnee"
+      },
+      "ms": {
+        "value": "Baris"
+      },
+      "nb": {
+        "value": "Rad",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Rij",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Rząd"
+      },
+      "pt-BR": {
+        "value": "Fila",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Fila",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Rând"
+      },
+      "ru": {
+        "value": "Ряд",
+        "romanization": "Ryad"
+      },
+      "sk": {
+        "value": "Rad"
+      },
+      "sl": {
+        "value": "Vrsta"
+      },
+      "sq": {
+        "value": "Rresht"
+      },
+      "sv": {
+        "value": "Rad",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Safu"
+      },
+      "th": {
+        "value": "แถว",
+        "romanization": "thaeo"
+      },
+      "tr": {
+        "value": "Sıra"
+      },
+      "uk": {
+        "value": "Ряд",
+        "romanization": "Ryad"
+      },
+      "ur": {
+        "value": "قطار",
+        "romanization": "qatār"
+      },
+      "uz": {
+        "value": "Qator"
+      },
+      "vi": {
+        "value": "Hàng ghế"
+      },
+      "zh": {
+        "value": "排",
+        "romanization": "pái"
+      }
+    },
+    "scoreboard": {
+      "with_image": true,
+      "ar": {
+        "value": "لوحة النتائج",
+        "romanization": "lawhat an-nata'ij"
+      },
+      "az": {
+        "value": "Elektron tablo"
+      },
+      "be": {
+        "value": "Табло"
+      },
+      "bg": {
+        "value": "Табло за резултати",
+        "romanization": "Tablo za rezultati"
+      },
+      "bn": {
+        "value": "স্কোরবোর্ড",
+        "romanization": "skoroborḍ"
+      },
+      "ca": {
+        "value": "Marcador",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Výsledková tabule"
+      },
+      "da": {
+        "value": "Resultattavle",
+        "article": "en"
+      },
+      "de": {
+        "value": "Anzeigetafel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ταμπλό αποτελεσμάτων",
+        "article": "το",
+        "romanization": "Tablo apotelesmaton"
+      },
+      "en": {
+        "value": "Scoreboard"
+      },
+      "es": {
+        "value": "Marcador",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تابلوی امتیازات",
+        "romanization": "tabloye emtiazat"
+      },
+      "fi": {
+        "value": "Tulostaulu"
+      },
+      "fil": {
+        "value": "Scoreboard"
+      },
+      "fr": {
+        "value": "Tableau d’affichage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Scórchlár"
+      },
+      "ha": {
+        "value": "Allon sakamako"
+      },
+      "he": {
+        "value": "לוח תוצאות",
+        "romanization": "luakh totsaot"
+      },
+      "hi": {
+        "value": "स्कोरबोर्ड",
+        "romanization": "skorborḍ"
+      },
+      "hu": {
+        "value": "Eredményjelző"
+      },
+      "hr": {
+        "value": "Rezultatska tablica"
+      },
+      "id": {
+        "value": "Papan skor"
+      },
+      "is": {
+        "value": "Stigatafla"
+      },
+      "it": {
+        "value": "Tabellone segnapunti",
+        "article": "il"
+      },
+      "ja": {
+        "value": "得点板",
+        "hiragana": "とくてんばん",
+        "katakana": "トクテンバン",
+        "kanji": "得点板",
+        "romanization": "tokutenban"
+      },
+      "ko": {
+        "value": "점수판",
+        "romanization": "jeomsupan"
+      },
+      "lt": {
+        "value": "Švieslentė"
+      },
+      "lv": {
+        "value": "Rezultātu tablo"
+      },
+      "mn": {
+        "value": "Онооны самбар",
+        "romanization": "Onoony sambar"
+      },
+      "ms": {
+        "value": "Papan skor"
+      },
+      "nb": {
+        "value": "Resultattavle",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Scorebord",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Tablica wyników"
+      },
+      "pt-BR": {
+        "value": "Placar eletrônico",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Marcador eletrónico",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tabelă de scor"
+      },
+      "ru": {
+        "value": "Табло",
+        "romanization": "Tablo"
+      },
+      "sk": {
+        "value": "Tabuľa skóre"
+      },
+      "sl": {
+        "value": "Semafor"
+      },
+      "sq": {
+        "value": "Tabelë rezultati"
+      },
+      "sv": {
+        "value": "Poängtavla",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ubao wa matokeo"
+      },
+      "th": {
+        "value": "กระดานคะแนน",
+        "romanization": "kradan khanaen"
+      },
+      "tr": {
+        "value": "Skor tabelası"
+      },
+      "uk": {
+        "value": "Табло",
+        "romanization": "Tablo"
+      },
+      "ur": {
+        "value": "اسکور بورڈ",
+        "romanization": "skor borḍ"
+      },
+      "uz": {
+        "value": "Elektron tablo"
+      },
+      "vi": {
+        "value": "Bảng điểm điện tử"
+      },
+      "zh": {
+        "value": "记分牌",
+        "romanization": "jìfēnpái"
+      }
+    },
+    "locker_room": {
+      "ar": {
+        "value": "غرفة تبديل الملابس",
+        "romanization": "ghurfat tabdil al-malabis"
+      },
+      "az": {
+        "value": "Soyunub-geyinmə otağı"
+      },
+      "be": {
+        "value": "Раздзявальня"
+      },
+      "bg": {
+        "value": "Съблекалня",
+        "romanization": "Sablekalnya"
+      },
+      "bn": {
+        "value": "লকার রুম",
+        "romanization": "lokar rum"
+      },
+      "ca": {
+        "value": "Vestuari",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Šatna"
+      },
+      "da": {
+        "value": "Omklædningsrum",
+        "article": "et"
+      },
+      "de": {
+        "value": "Umkleideraum",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αποδυτήρια",
+        "article": "τα",
+        "romanization": "Apodytiria"
+      },
+      "en": {
+        "value": "Locker room"
+      },
+      "es": {
+        "value": "Vestuario",
+        "article": "el"
+      },
+      "fa": {
+        "value": "رختکن",
+        "romanization": "rakhtkan"
+      },
+      "fi": {
+        "value": "Pukuhuone"
+      },
+      "fil": {
+        "value": "Silid-bihisan"
+      },
+      "fr": {
+        "value": "Vestiaire",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Seomra feistis"
+      },
+      "ha": {
+        "value": "Ɗakin canza kaya"
+      },
+      "he": {
+        "value": "חדר הלבשה",
+        "romanization": "khadar halbasha"
+      },
+      "hi": {
+        "value": "लॉकर रूम",
+        "romanization": "lokar rūm"
+      },
+      "hu": {
+        "value": "Öltöző"
+      },
+      "hr": {
+        "value": "Svlačionica"
+      },
+      "id": {
+        "value": "Ruang ganti"
+      },
+      "is": {
+        "value": "Búningsklefi"
+      },
+      "it": {
+        "value": "Spogliatoio",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "ロッカールーム",
+        "hiragana": "ろっかーるーむ",
+        "katakana": "ロッカールーム",
+        "romanization": "rokkārūmu"
+      },
+      "ko": {
+        "value": "탈의실",
+        "romanization": "taruisil"
+      },
+      "lt": {
+        "value": "Persirengimo kambarys"
+      },
+      "lv": {
+        "value": "Ģērbtuve"
+      },
+      "mn": {
+        "value": "Хувцас солих өрөө",
+        "romanization": "Khuvtsas solikh öröö"
+      },
+      "ms": {
+        "value": "Bilik persalinan"
+      },
+      "nb": {
+        "value": "Garderobe",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Kleedkamer",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Szatnia"
+      },
+      "pt-BR": {
+        "value": "Vestiário",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Balneário",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Vestiar"
+      },
+      "ru": {
+        "value": "Раздевалка",
+        "romanization": "Razdevalka"
+      },
+      "sk": {
+        "value": "Šatňa"
+      },
+      "sl": {
+        "value": "Slačilnica"
+      },
+      "sq": {
+        "value": "Dhomë zhveshjeje"
+      },
+      "sv": {
+        "value": "Omklädningsrum",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Chumba cha kubadilishia nguo"
+      },
+      "th": {
+        "value": "ห้องแต่งตัว",
+        "romanization": "hong taeng tua"
+      },
+      "tr": {
+        "value": "Soyunma odası"
+      },
+      "uk": {
+        "value": "Роздягальня",
+        "romanization": "Rozdyahalnya"
+      },
+      "ur": {
+        "value": "لاکر روم",
+        "romanization": "lokar rūm"
+      },
+      "uz": {
+        "value": "Kiyinish xonasi"
+      },
+      "vi": {
+        "value": "Phòng thay đồ"
+      },
+      "zh": {
+        "value": "更衣室",
+        "romanization": "gēngyīshì"
+      }
+    },
+    "player": {
+      "ar": {
+        "value": "لاعب",
+        "romanization": "la'ib"
+      },
+      "az": {
+        "value": "Oyunçu"
+      },
+      "be": {
+        "value": "Гулец"
+      },
+      "bg": {
+        "value": "Играч",
+        "romanization": "Igrach"
+      },
+      "bn": {
+        "value": "খেলোয়াড়",
+        "romanization": "kheloyaṛ"
+      },
+      "ca": {
+        "value": "Jugador",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Hráč"
+      },
+      "da": {
+        "value": "Spiller",
+        "article": "en"
+      },
+      "de": {
+        "value": "Spieler",
+        "article": "der"
+      },
+      "el": {
+        "value": "Παίκτης",
+        "article": "ο",
+        "romanization": "Paiktis"
+      },
+      "en": {
+        "value": "Player"
+      },
+      "es": {
+        "value": "Jugador",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بازیکن",
+        "romanization": "bazikon"
+      },
+      "fi": {
+        "value": "Pelaaja"
+      },
+      "fil": {
+        "value": "Manlalaro"
+      },
+      "fr": {
+        "value": "Joueur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Imreoir"
+      },
+      "ha": {
+        "value": "Ɗan wasa"
+      },
+      "he": {
+        "value": "שחקן",
+        "romanization": "sakhkan"
+      },
+      "hi": {
+        "value": "खिलाड़ी",
+        "romanization": "khilāṛī"
+      },
+      "hu": {
+        "value": "Játékos"
+      },
+      "hr": {
+        "value": "Igrač"
+      },
+      "id": {
+        "value": "Pemain"
+      },
+      "is": {
+        "value": "Leikmaður"
+      },
+      "it": {
+        "value": "Giocatore",
+        "article": "il"
+      },
+      "ja": {
+        "value": "選手",
+        "hiragana": "せんしゅ",
+        "katakana": "センシュ",
+        "kanji": "選手",
+        "romanization": "senshu"
+      },
+      "ko": {
+        "value": "선수",
+        "romanization": "seonsu"
+      },
+      "lt": {
+        "value": "Žaidėjas"
+      },
+      "lv": {
+        "value": "Spēlētājs"
+      },
+      "mn": {
+        "value": "Тоглогч",
+        "romanization": "Toglogch"
+      },
+      "ms": {
+        "value": "Pemain"
+      },
+      "nb": {
+        "value": "Spiller",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Speler",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zawodnik"
+      },
+      "pt-BR": {
+        "value": "Jogador",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Jogador",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Jucător"
+      },
+      "ru": {
+        "value": "Игрок",
+        "romanization": "Igrok"
+      },
+      "sk": {
+        "value": "Hráč"
+      },
+      "sl": {
+        "value": "Igralec"
+      },
+      "sq": {
+        "value": "Lojtar"
+      },
+      "sv": {
+        "value": "Spelare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mchezaji"
+      },
+      "th": {
+        "value": "ผู้เล่น",
+        "romanization": "phu len"
+      },
+      "tr": {
+        "value": "Oyuncu"
+      },
+      "uk": {
+        "value": "Гравець",
+        "romanization": "Hravets"
+      },
+      "ur": {
+        "value": "کھلاڑی",
+        "romanization": "khilāṛī"
+      },
+      "uz": {
+        "value": "O‘yinchi"
+      },
+      "vi": {
+        "value": "Cầu thủ"
+      },
+      "zh": {
+        "value": "球员",
+        "romanization": "qiúyuán"
+      }
+    },
+    "coach": {
+      "ar": {
+        "value": "مدرب",
+        "romanization": "mudarrib"
+      },
+      "az": {
+        "value": "Məşqçi"
+      },
+      "be": {
+        "value": "Трэнер"
+      },
+      "bg": {
+        "value": "Треньор",
+        "romanization": "Trenyor"
+      },
+      "bn": {
+        "value": "কোচ",
+        "romanization": "koch"
+      },
+      "ca": {
+        "value": "Entrenador",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Trenér"
+      },
+      "da": {
+        "value": "Træner",
+        "article": "en"
+      },
+      "de": {
+        "value": "Trainer",
+        "article": "der"
+      },
+      "el": {
+        "value": "Προπονητής",
+        "article": "ο",
+        "romanization": "Proponitis"
+      },
+      "en": {
+        "value": "Coach"
+      },
+      "es": {
+        "value": "Entrenador",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مربی",
+        "romanization": "morabbi"
+      },
+      "fi": {
+        "value": "Valmentaja"
+      },
+      "fil": {
+        "value": "Coach"
+      },
+      "fr": {
+        "value": "Entraîneur",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Traenálaí"
+      },
+      "ha": {
+        "value": "Koci"
+      },
+      "he": {
+        "value": "מאמן",
+        "romanization": "me'amen"
+      },
+      "hi": {
+        "value": "कोच",
+        "romanization": "koch"
+      },
+      "hu": {
+        "value": "Edző"
+      },
+      "hr": {
+        "value": "Trener"
+      },
+      "id": {
+        "value": "Pelatih"
+      },
+      "is": {
+        "value": "Þjálfari"
+      },
+      "it": {
+        "value": "Allenatore",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "監督",
+        "hiragana": "かんとく",
+        "katakana": "カントク",
+        "kanji": "監督",
+        "romanization": "kantoku"
+      },
+      "ko": {
+        "value": "코치",
+        "romanization": "kochi"
+      },
+      "lt": {
+        "value": "Treneris"
+      },
+      "lv": {
+        "value": "Treneris"
+      },
+      "mn": {
+        "value": "Дасгалжуулагч",
+        "romanization": "Dasgaljuulagch"
+      },
+      "ms": {
+        "value": "Jurulatih"
+      },
+      "nb": {
+        "value": "Trener",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Coach",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Trener"
+      },
+      "pt-BR": {
+        "value": "Treinador",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Treinador",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Antrenor"
+      },
+      "ru": {
+        "value": "Тренер",
+        "romanization": "Trener"
+      },
+      "sk": {
+        "value": "Tréner"
+      },
+      "sl": {
+        "value": "Trener"
+      },
+      "sq": {
+        "value": "Trajner"
+      },
+      "sv": {
+        "value": "Tränare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kocha"
+      },
+      "th": {
+        "value": "โค้ช",
+        "romanization": "khot"
+      },
+      "tr": {
+        "value": "Antrenör"
+      },
+      "uk": {
+        "value": "Тренер",
+        "romanization": "Trener"
+      },
+      "ur": {
+        "value": "کوچ",
+        "romanization": "koch"
+      },
+      "uz": {
+        "value": "Murabbiy"
+      },
+      "vi": {
+        "value": "Huấn luyện viên"
+      },
+      "zh": {
+        "value": "教练",
+        "romanization": "jiàoliàn"
+      }
+    },
+    "referee": {
+      "ar": {
+        "value": "حكم",
+        "romanization": "hakam"
+      },
+      "az": {
+        "value": "Hakim"
+      },
+      "be": {
+        "value": "Суддзя"
+      },
+      "bg": {
+        "value": "Съдия",
+        "romanization": "Sadiya"
+      },
+      "bn": {
+        "value": "রেফারি",
+        "romanization": "rephari"
+      },
+      "ca": {
+        "value": "Àrbitre",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Rozhodčí"
+      },
+      "da": {
+        "value": "Dommer",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schiedsrichter",
+        "article": "der"
+      },
+      "el": {
+        "value": "Διαιτητής",
+        "article": "ο",
+        "romanization": "Diaititis"
+      },
+      "en": {
+        "value": "Referee"
+      },
+      "es": {
+        "value": "Árbitro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "داور",
+        "romanization": "davar"
+      },
+      "fi": {
+        "value": "Erotuomari"
+      },
+      "fil": {
+        "value": "Referee"
+      },
+      "fr": {
+        "value": "Arbitre",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Réiteoir"
+      },
+      "ha": {
+        "value": "Alkalin wasa"
+      },
+      "he": {
+        "value": "שופט",
+        "romanization": "shofet"
+      },
+      "hi": {
+        "value": "रेफ़री",
+        "romanization": "refrī"
+      },
+      "hu": {
+        "value": "Játékvezető"
+      },
+      "hr": {
+        "value": "Sudac"
+      },
+      "id": {
+        "value": "Wasit"
+      },
+      "is": {
+        "value": "Dómari"
+      },
+      "it": {
+        "value": "Arbitro",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "審判",
+        "hiragana": "しんぱん",
+        "katakana": "シンパン",
+        "kanji": "審判",
+        "romanization": "shinpan"
+      },
+      "ko": {
+        "value": "심판",
+        "romanization": "simpan"
+      },
+      "lt": {
+        "value": "Teisėjas"
+      },
+      "lv": {
+        "value": "Tiesnesis"
+      },
+      "mn": {
+        "value": "Шүүгч",
+        "romanization": "Shüügch"
+      },
+      "ms": {
+        "value": "Pengadil"
+      },
+      "nb": {
+        "value": "Dommer",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Scheidsrechter",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sędzia"
+      },
+      "pt-BR": {
+        "value": "Árbitro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Árbitro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Arbitru"
+      },
+      "ru": {
+        "value": "Судья",
+        "romanization": "Sudya"
+      },
+      "sk": {
+        "value": "Rozhodca"
+      },
+      "sl": {
+        "value": "Sodnik"
+      },
+      "sq": {
+        "value": "Gjyqtar"
+      },
+      "sv": {
+        "value": "Domare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mwamuzi"
+      },
+      "th": {
+        "value": "ผู้ตัดสิน",
+        "romanization": "phu tat sin"
+      },
+      "tr": {
+        "value": "Hakem"
+      },
+      "uk": {
+        "value": "Суддя",
+        "romanization": "Suddya"
+      },
+      "ur": {
+        "value": "ریفری",
+        "romanization": "refrī"
+      },
+      "uz": {
+        "value": "Hakam"
+      },
+      "vi": {
+        "value": "Trọng tài"
+      },
+      "zh": {
+        "value": "裁判",
+        "romanization": "cáipàn"
+      }
+    },
+    "fans": {
+      "with_image": true,
+      "ar": {
+        "value": "مشجعون",
+        "romanization": "mushajji'un"
+      },
+      "az": {
+        "value": "Azarkeşlər"
+      },
+      "be": {
+        "value": "Заўзятары"
+      },
+      "bg": {
+        "value": "Фенове",
+        "romanization": "Fenove"
+      },
+      "bn": {
+        "value": "ভক্তরা",
+        "romanization": "bhoktora"
+      },
+      "ca": {
+        "value": "Aficionats",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Fanoušci"
+      },
+      "da": {
+        "value": "Fans"
+      },
+      "de": {
+        "value": "Fans",
+        "article": "die"
+      },
+      "el": {
+        "value": "Οπαδοί",
+        "article": "οι",
+        "romanization": "Opadoi"
+      },
+      "en": {
+        "value": "Fans"
+      },
+      "es": {
+        "value": "Aficionados",
+        "article": "los"
+      },
+      "fa": {
+        "value": "هواداران",
+        "romanization": "havadaran"
+      },
+      "fi": {
+        "value": "Fanit"
+      },
+      "fil": {
+        "value": "Tagahanga"
+      },
+      "fr": {
+        "value": "Supporters",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Lucht tacaíochta"
+      },
+      "ha": {
+        "value": "Magoya baya"
+      },
+      "he": {
+        "value": "אוהדים",
+        "romanization": "ohadim"
+      },
+      "hi": {
+        "value": "प्रशंसक",
+        "romanization": "prashansak"
+      },
+      "hu": {
+        "value": "Szurkolók"
+      },
+      "hr": {
+        "value": "Navijači"
+      },
+      "id": {
+        "value": "Penggemar"
+      },
+      "is": {
+        "value": "Aðdáendur"
+      },
+      "it": {
+        "value": "Tifosi",
+        "article": "i"
+      },
+      "ja": {
+        "value": "ファン",
+        "hiragana": "ふぁん",
+        "katakana": "ファン",
+        "romanization": "fan"
+      },
+      "ko": {
+        "value": "팬",
+        "romanization": "paen"
+      },
+      "lt": {
+        "value": "Sirgaliai"
+      },
+      "lv": {
+        "value": "Līdzjutēji"
+      },
+      "mn": {
+        "value": "Хөгжөөн дэмжигчид",
+        "romanization": "Khögjöön demjigchid"
+      },
+      "ms": {
+        "value": "Peminat"
+      },
+      "nb": {
+        "value": "Fans"
+      },
+      "nl": {
+        "value": "Fans",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kibice"
+      },
+      "pt-BR": {
+        "value": "Torcedores",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Adeptos",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Fani"
+      },
+      "ru": {
+        "value": "Болельщики",
+        "romanization": "Bolelshchiki"
+      },
+      "sk": {
+        "value": "Fanúšikovia"
+      },
+      "sl": {
+        "value": "Navijači"
+      },
+      "sq": {
+        "value": "Tifozë"
+      },
+      "sv": {
+        "value": "Supportrar"
+      },
+      "sw": {
+        "value": "Mashabiki"
+      },
+      "th": {
+        "value": "แฟนๆ",
+        "romanization": "faen faen"
+      },
+      "tr": {
+        "value": "Taraftarlar"
+      },
+      "uk": {
+        "value": "Вболівальники",
+        "romanization": "Vbolivalnyky"
+      },
+      "ur": {
+        "value": "فینز",
+        "romanization": "fainz"
+      },
+      "uz": {
+        "value": "Muxlislar"
+      },
+      "vi": {
+        "value": "Người hâm mộ"
+      },
+      "zh": {
+        "value": "球迷",
+        "romanization": "qiúmí"
+      }
+    },
+    "crowd": {
+      "ar": {
+        "value": "حشد",
+        "romanization": "hashd"
+      },
+      "az": {
+        "value": "İzdiham"
+      },
+      "be": {
+        "value": "Натоўп"
+      },
+      "bg": {
+        "value": "Тълпа",
+        "romanization": "Talpa"
+      },
+      "bn": {
+        "value": "ভিড়",
+        "romanization": "bhiṛ"
+      },
+      "ca": {
+        "value": "Multitud",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Dav"
+      },
+      "da": {
+        "value": "Publikum",
+        "article": "et"
+      },
+      "de": {
+        "value": "Menschenmenge",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πλήθος",
+        "article": "το",
+        "romanization": "Plithos"
+      },
+      "en": {
+        "value": "Crowd"
+      },
+      "es": {
+        "value": "Multitud",
+        "article": "la"
+      },
+      "fa": {
+        "value": "جمعیت",
+        "romanization": "jam'iyat"
+      },
+      "fi": {
+        "value": "Väkijoukko"
+      },
+      "fil": {
+        "value": "Madla"
+      },
+      "fr": {
+        "value": "Foule",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Slua"
+      },
+      "ha": {
+        "value": "Tarun jama’a"
+      },
+      "he": {
+        "value": "קהל",
+        "romanization": "kahal"
+      },
+      "hi": {
+        "value": "भीड़",
+        "romanization": "bhīṛ"
+      },
+      "hu": {
+        "value": "Tömeg"
+      },
+      "hr": {
+        "value": "Mnoštvo"
+      },
+      "id": {
+        "value": "Kerumunan"
+      },
+      "is": {
+        "value": "Mannfjöldi"
+      },
+      "it": {
+        "value": "Folla",
+        "article": "la"
+      },
+      "ja": {
+        "value": "観衆",
+        "hiragana": "かんしゅう",
+        "katakana": "カンシュウ",
+        "kanji": "観衆",
+        "romanization": "kanshū"
+      },
+      "ko": {
+        "value": "군중",
+        "romanization": "gunjung"
+      },
+      "lt": {
+        "value": "Minia"
+      },
+      "lv": {
+        "value": "Pūlis"
+      },
+      "mn": {
+        "value": "Цугласан олон",
+        "romanization": "Tsuglasan olon"
+      },
+      "ms": {
+        "value": "Orang ramai"
+      },
+      "nb": {
+        "value": "Publikum",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Menigte",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Tłum"
+      },
+      "pt-BR": {
+        "value": "Multidão",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Multidão",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Mulțime"
+      },
+      "ru": {
+        "value": "Толпа",
+        "romanization": "Tolpa"
+      },
+      "sk": {
+        "value": "Dav"
+      },
+      "sl": {
+        "value": "Množica"
+      },
+      "sq": {
+        "value": "Turmë"
+      },
+      "sv": {
+        "value": "Folkmassa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Umati"
+      },
+      "th": {
+        "value": "ฝูงชน",
+        "romanization": "fung chon"
+      },
+      "tr": {
+        "value": "Kalabalık"
+      },
+      "uk": {
+        "value": "Натовп",
+        "romanization": "Natovp"
+      },
+      "ur": {
+        "value": "ہجوم",
+        "romanization": "hujūm"
+      },
+      "uz": {
+        "value": "Olomon"
+      },
+      "vi": {
+        "value": "Đám đông"
+      },
+      "zh": {
+        "value": "人群",
+        "romanization": "rénqún"
+      }
+    },
+    "ticket": {
+      "ar": {
+        "value": "تذكرة",
+        "romanization": "tadhkira"
+      },
+      "az": {
+        "value": "Bilet"
+      },
+      "be": {
+        "value": "Квіток"
+      },
+      "bg": {
+        "value": "Билет",
+        "romanization": "Bilet"
+      },
+      "bn": {
+        "value": "টিকিট",
+        "romanization": "ṭikiṭ"
+      },
+      "ca": {
+        "value": "Entrada",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Vstupenka"
+      },
+      "da": {
+        "value": "Adgangsbillet",
+        "article": "en"
+      },
+      "de": {
+        "value": "Eintrittskarte",
+        "article": "die"
+      },
+      "el": {
+        "value": "Εισιτήριο",
+        "article": "το",
+        "romanization": "Eisitirio"
+      },
+      "en": {
+        "value": "Ticket"
+      },
+      "es": {
+        "value": "Entrada",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بلیت",
+        "romanization": "belit"
+      },
+      "fi": {
+        "value": "Pääsylippu"
+      },
+      "fil": {
+        "value": "Tiket"
+      },
+      "fr": {
+        "value": "Billet",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ticéad"
+      },
+      "ha": {
+        "value": "Tikiti"
+      },
+      "he": {
+        "value": "כרטיס",
+        "romanization": "kartis"
+      },
+      "hi": {
+        "value": "टिकट",
+        "romanization": "ṭikaṭ"
+      },
+      "hu": {
+        "value": "Jegy"
+      },
+      "hr": {
+        "value": "Ulaznica"
+      },
+      "id": {
+        "value": "Tiket masuk"
+      },
+      "is": {
+        "value": "Miði"
+      },
+      "it": {
+        "value": "Biglietto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "チケット",
+        "hiragana": "ちけっと",
+        "katakana": "チケット",
+        "romanization": "chiketto"
+      },
+      "ko": {
+        "value": "티켓",
+        "romanization": "tiket"
+      },
+      "lt": {
+        "value": "Bilietas"
+      },
+      "lv": {
+        "value": "Biļete"
+      },
+      "mn": {
+        "value": "Тасалбар",
+        "romanization": "Tasalbar"
+      },
+      "ms": {
+        "value": "Tiket"
+      },
+      "nb": {
+        "value": "Billett",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Ticket",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Bilet"
+      },
+      "pt-BR": {
+        "value": "Ingresso",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Bilhete",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Bilet"
+      },
+      "ru": {
+        "value": "Билет",
+        "romanization": "Bilet"
+      },
+      "sk": {
+        "value": "Vstupenka"
+      },
+      "sl": {
+        "value": "Vstopnica"
+      },
+      "sq": {
+        "value": "Biletë"
+      },
+      "sv": {
+        "value": "Biljett",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tiketi"
+      },
+      "th": {
+        "value": "ตั๋ว",
+        "romanization": "tua"
+      },
+      "tr": {
+        "value": "Bilet"
+      },
+      "uk": {
+        "value": "Квиток",
+        "romanization": "Kvytok"
+      },
+      "ur": {
+        "value": "ٹکٹ",
+        "romanization": "ṭikaṭ"
+      },
+      "uz": {
+        "value": "Chipta"
+      },
+      "vi": {
+        "value": "Vé"
+      },
+      "zh": {
+        "value": "门票",
+        "romanization": "ménpiào"
+      }
+    },
+    "whistle": {
+      "with_image": true,
+      "ar": {
+        "value": "صفارة",
+        "romanization": "saffara"
+      },
+      "az": {
+        "value": "Fit"
+      },
+      "be": {
+        "value": "Свісток"
+      },
+      "bg": {
+        "value": "Свирка",
+        "romanization": "Svirka"
+      },
+      "bn": {
+        "value": "বাঁশি",
+        "romanization": "banshi"
+      },
+      "ca": {
+        "value": "Xiulet",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Píšťalka"
+      },
+      "da": {
+        "value": "Fløjte",
+        "article": "en"
+      },
+      "de": {
+        "value": "Pfeife",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σφυρίχτρα",
+        "article": "η",
+        "romanization": "Sfyrichtra"
+      },
+      "en": {
+        "value": "Whistle"
+      },
+      "es": {
+        "value": "Silbato",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سوت",
+        "romanization": "sut"
+      },
+      "fi": {
+        "value": "Pilli"
+      },
+      "fil": {
+        "value": "Pito"
+      },
+      "fr": {
+        "value": "Sifflet",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Feadóg"
+      },
+      "ha": {
+        "value": "Ƙahon alƙali"
+      },
+      "he": {
+        "value": "משרוקית",
+        "romanization": "mashrokit"
+      },
+      "hi": {
+        "value": "सीटी",
+        "romanization": "sīṭī"
+      },
+      "hu": {
+        "value": "Síp"
+      },
+      "hr": {
+        "value": "Zviždaljka"
+      },
+      "id": {
+        "value": "Peluit"
+      },
+      "is": {
+        "value": "Flauta"
+      },
+      "it": {
+        "value": "Fischietto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ホイッスル",
+        "hiragana": "ほいっする",
+        "katakana": "ホイッスル",
+        "romanization": "hoissuru"
+      },
+      "ko": {
+        "value": "호루라기",
+        "romanization": "horuragi"
+      },
+      "lt": {
+        "value": "Švilpukas"
+      },
+      "lv": {
+        "value": "Svilpe"
+      },
+      "mn": {
+        "value": "Шүгэл",
+        "romanization": "Shügel"
+      },
+      "ms": {
+        "value": "Wisel"
+      },
+      "nb": {
+        "value": "Fløyte",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Fluitje",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Gwizdek"
+      },
+      "pt-BR": {
+        "value": "Apito",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Apito",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Fluier"
+      },
+      "ru": {
+        "value": "Свисток",
+        "romanization": "Svistok"
+      },
+      "sk": {
+        "value": "Píšťalka"
+      },
+      "sl": {
+        "value": "Piščalka"
+      },
+      "sq": {
+        "value": "Bilbil"
+      },
+      "sv": {
+        "value": "Visselpipa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Filimbi"
+      },
+      "th": {
+        "value": "นกหวีด",
+        "romanization": "nok wit"
+      },
+      "tr": {
+        "value": "Düdük"
+      },
+      "uk": {
+        "value": "Свисток",
+        "romanization": "Svystok"
+      },
+      "ur": {
+        "value": "سیٹی",
+        "romanization": "sīṭī"
+      },
+      "uz": {
+        "value": "Hushtak"
+      },
+      "vi": {
+        "value": "Còi"
+      },
+      "zh": {
+        "value": "哨子",
+        "romanization": "shàozi"
+      }
+    },
+    "flag": {
+      "ar": {
+        "value": "علم",
+        "romanization": "alam"
+      },
+      "az": {
+        "value": "Bayraq"
+      },
+      "be": {
+        "value": "Сцяг"
+      },
+      "bg": {
+        "value": "Знаме",
+        "romanization": "Zname"
+      },
+      "bn": {
+        "value": "পতাকা",
+        "romanization": "potaka"
+      },
+      "ca": {
+        "value": "Bandera",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Vlajka"
+      },
+      "da": {
+        "value": "Flag",
+        "article": "et"
+      },
+      "de": {
+        "value": "Flagge",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σημαία",
+        "article": "η",
+        "romanization": "Simaia"
+      },
+      "en": {
+        "value": "Flag"
+      },
+      "es": {
+        "value": "Bandera",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پرچم",
+        "romanization": "parcham"
+      },
+      "fi": {
+        "value": "Lippu"
+      },
+      "fil": {
+        "value": "Watawat"
+      },
+      "fr": {
+        "value": "Drapeau",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bratach"
+      },
+      "ha": {
+        "value": "Tuta"
+      },
+      "he": {
+        "value": "דגל",
+        "romanization": "degel"
+      },
+      "hi": {
+        "value": "झंडा",
+        "romanization": "jhanḍā"
+      },
+      "hu": {
+        "value": "Zászló"
+      },
+      "hr": {
+        "value": "Zastava"
+      },
+      "id": {
+        "value": "Bendera"
+      },
+      "is": {
+        "value": "Fáni"
+      },
+      "it": {
+        "value": "Bandiera",
+        "article": "la"
+      },
+      "ja": {
+        "value": "旗",
+        "hiragana": "はた",
+        "katakana": "ハタ",
+        "kanji": "旗",
+        "romanization": "hata"
+      },
+      "ko": {
+        "value": "깃발",
+        "romanization": "gitbal"
+      },
+      "lt": {
+        "value": "Vėliava"
+      },
+      "lv": {
+        "value": "Karogs"
+      },
+      "mn": {
+        "value": "Туг",
+        "romanization": "Tug"
+      },
+      "ms": {
+        "value": "Bendera"
+      },
+      "nb": {
+        "value": "Flagg",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Vlag",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Flaga"
+      },
+      "pt-BR": {
+        "value": "Bandeira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bandeira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Steag"
+      },
+      "ru": {
+        "value": "Флаг",
+        "romanization": "Flag"
+      },
+      "sk": {
+        "value": "Vlajka"
+      },
+      "sl": {
+        "value": "Zastava"
+      },
+      "sq": {
+        "value": "Flamur"
+      },
+      "sv": {
+        "value": "Flagga",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bendera"
+      },
+      "th": {
+        "value": "ธง",
+        "romanization": "thong"
+      },
+      "tr": {
+        "value": "Bayrak"
+      },
+      "uk": {
+        "value": "Прапор",
+        "romanization": "Prapor"
+      },
+      "ur": {
+        "value": "جھنڈا",
+        "romanization": "jhanḍā"
+      },
+      "uz": {
+        "value": "Bayroq"
+      },
+      "vi": {
+        "value": "Cờ"
+      },
+      "zh": {
+        "value": "旗帜",
+        "romanization": "qízhì"
+      }
+    },
+    "match": {
+      "ar": {
+        "value": "مباراة",
+        "romanization": "mubara"
+      },
+      "az": {
+        "value": "Oyun"
+      },
+      "be": {
+        "value": "Матч"
+      },
+      "bg": {
+        "value": "Мач",
+        "romanization": "Mach"
+      },
+      "bn": {
+        "value": "ম্যাচ",
+        "romanization": "mach"
+      },
+      "ca": {
+        "value": "Partit",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Zápas"
+      },
+      "da": {
+        "value": "Kamp",
+        "article": "en"
+      },
+      "de": {
+        "value": "Spiel",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αγώνας",
+        "article": "ο",
+        "romanization": "Agonas"
+      },
+      "en": {
+        "value": "Match"
+      },
+      "es": {
+        "value": "Partido",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مسابقه",
+        "romanization": "mosabegheh"
+      },
+      "fi": {
+        "value": "Ottelu"
+      },
+      "fil": {
+        "value": "Laban"
+      },
+      "fr": {
+        "value": "Match",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cluiche"
+      },
+      "ha": {
+        "value": "Wasa"
+      },
+      "he": {
+        "value": "משחק",
+        "romanization": "miskhak"
+      },
+      "hi": {
+        "value": "मैच",
+        "romanization": "maich"
+      },
+      "hu": {
+        "value": "Mérkőzés"
+      },
+      "hr": {
+        "value": "Utakmica"
+      },
+      "id": {
+        "value": "Pertandingan"
+      },
+      "is": {
+        "value": "Leikur"
+      },
+      "it": {
+        "value": "Partita",
+        "article": "la"
+      },
+      "ja": {
+        "value": "試合",
+        "hiragana": "しあい",
+        "katakana": "シアイ",
+        "kanji": "試合",
+        "romanization": "shiai"
+      },
+      "ko": {
+        "value": "경기",
+        "romanization": "gyeonggi"
+      },
+      "lt": {
+        "value": "Rungtynės"
+      },
+      "lv": {
+        "value": "Spēle"
+      },
+      "mn": {
+        "value": "Тоглолт",
+        "romanization": "Toglolt"
+      },
+      "ms": {
+        "value": "Perlawanan"
+      },
+      "nb": {
+        "value": "Kamp",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Wedstrijd",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Mecz"
+      },
+      "pt-BR": {
+        "value": "Partida",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Jogo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Meci"
+      },
+      "ru": {
+        "value": "Матч",
+        "romanization": "Match"
+      },
+      "sk": {
+        "value": "Zápas"
+      },
+      "sl": {
+        "value": "Tekma"
+      },
+      "sq": {
+        "value": "Ndeshje"
+      },
+      "sv": {
+        "value": "Match",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mechi"
+      },
+      "th": {
+        "value": "การแข่งขัน",
+        "romanization": "kan khaeng khan"
+      },
+      "tr": {
+        "value": "Maç"
+      },
+      "uk": {
+        "value": "Матч",
+        "romanization": "Match"
+      },
+      "ur": {
+        "value": "میچ",
+        "romanization": "maich"
+      },
+      "uz": {
+        "value": "O‘yin"
+      },
+      "vi": {
+        "value": "Trận đấu"
+      },
+      "zh": {
+        "value": "比赛",
+        "romanization": "bǐsài"
+      }
+    },
+    "tournament": {
+      "ar": {
+        "value": "بطولة",
+        "romanization": "butula"
+      },
+      "az": {
+        "value": "Turnir"
+      },
+      "be": {
+        "value": "Турнір"
+      },
+      "bg": {
+        "value": "Турнир",
+        "romanization": "Turnir"
+      },
+      "bn": {
+        "value": "টুর্নামেন্ট",
+        "romanization": "ṭurnamenṭ"
+      },
+      "ca": {
+        "value": "Torneig",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Turnaj"
+      },
+      "da": {
+        "value": "Turnering",
+        "article": "en"
+      },
+      "de": {
+        "value": "Turnier",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τουρνουά",
+        "article": "το",
+        "romanization": "Tournoua"
+      },
+      "en": {
+        "value": "Tournament"
+      },
+      "es": {
+        "value": "Torneo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تورنمنت",
+        "romanization": "tornament"
+      },
+      "fi": {
+        "value": "Turnaus"
+      },
+      "fil": {
+        "value": "Torneyo"
+      },
+      "fr": {
+        "value": "Tournoi",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Comórtas"
+      },
+      "ha": {
+        "value": "Gasa"
+      },
+      "he": {
+        "value": "טורניר",
+        "romanization": "turnir"
+      },
+      "hi": {
+        "value": "टूर्नामेंट",
+        "romanization": "ṭūrnāmenṭ"
+      },
+      "hu": {
+        "value": "Torna"
+      },
+      "hr": {
+        "value": "Turnir"
+      },
+      "id": {
+        "value": "Turnamen"
+      },
+      "is": {
+        "value": "Mót"
+      },
+      "it": {
+        "value": "Torneo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "トーナメント",
+        "hiragana": "とーなめんと",
+        "katakana": "トーナメント",
+        "romanization": "tōnamento"
+      },
+      "ko": {
+        "value": "토너먼트",
+        "romanization": "toneomeonteu"
+      },
+      "lt": {
+        "value": "Turnyras"
+      },
+      "lv": {
+        "value": "Turnīrs"
+      },
+      "mn": {
+        "value": "Тэмцээн",
+        "romanization": "Temtseen"
+      },
+      "ms": {
+        "value": "Kejohanan"
+      },
+      "nb": {
+        "value": "Turnering",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Toernooi",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Turniej"
+      },
+      "pt-BR": {
+        "value": "Torneio",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Torneio",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Turneu"
+      },
+      "ru": {
+        "value": "Турнир",
+        "romanization": "Turnir"
+      },
+      "sk": {
+        "value": "Turnaj"
+      },
+      "sl": {
+        "value": "Turnir"
+      },
+      "sq": {
+        "value": "Turnir"
+      },
+      "sv": {
+        "value": "Turnering",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mashindano"
+      },
+      "th": {
+        "value": "ทัวร์นาเมนต์",
+        "romanization": "thuanamen"
+      },
+      "tr": {
+        "value": "Turnuva"
+      },
+      "uk": {
+        "value": "Турнір",
+        "romanization": "Turnir"
+      },
+      "ur": {
+        "value": "ٹورنامنٹ",
+        "romanization": "ṭūrnāmenṭ"
+      },
+      "uz": {
+        "value": "Turnir"
+      },
+      "vi": {
+        "value": "Giải đấu"
+      },
+      "zh": {
+        "value": "锦标赛",
+        "romanization": "jǐnbiāosài"
+      }
+    }
+  }
+}

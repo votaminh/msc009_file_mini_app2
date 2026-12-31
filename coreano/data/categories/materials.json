@@ -1,0 +1,1802 @@
+{
+  "default": {
+    "paper": {
+      "with_image": true,
+      "ar": {
+        "value": "ورق",
+        "romanization": "waraq"
+      },
+      "az": {
+        "value": "Kağız"
+      },
+      "be": {
+        "value": "Папера"
+      },
+      "bg": {
+        "value": "Хартия",
+        "romanization": "Hartiya"
+      },
+      "bn": {
+        "value": "কাগজ",
+        "romanization": "kagoj"
+      },
+      "ca": {
+        "value": "Paper",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Papír"
+      },
+      "da": {
+        "value": "Papir"
+      },
+      "de": {
+        "value": "Papier",
+        "article": "das"
+      },
+      "el": {
+        "value": "Χαρτί",
+        "article": "το",
+        "romanization": "Charti"
+      },
+      "en": {
+        "value": "Paper"
+      },
+      "es": {
+        "value": "Papel",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کاغذ",
+        "romanization": "kaghaz"
+      },
+      "fi": {
+        "value": "Paperi"
+      },
+      "fil": {
+        "value": "Papel"
+      },
+      "fr": {
+        "value": "Papier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Páipéar"
+      },
+      "ha": {
+        "value": "Takarda"
+      },
+      "he": {
+        "value": "נייר",
+        "romanization": "niyar"
+      },
+      "hi": {
+        "value": "कागज़",
+        "romanization": "kāgaz"
+      },
+      "hu": {
+        "value": "Papír"
+      },
+      "hr": {
+        "value": "Papir"
+      },
+      "id": {
+        "value": "Kertas"
+      },
+      "is": {
+        "value": "Pappír"
+      },
+      "it": {
+        "value": "Carta",
+        "article": "la"
+      },
+      "ja": {
+        "value": "紙",
+        "hiragana": "かみ",
+        "katakana": "カミ",
+        "kanji": "紙",
+        "romanization": "kami"
+      },
+      "ko": {
+        "value": "종이",
+        "romanization": "jongi"
+      },
+      "lt": {
+        "value": "Popierius"
+      },
+      "lv": {
+        "value": "Papīrs"
+      },
+      "mn": {
+        "value": "Цаас",
+        "romanization": "Tsaas"
+      },
+      "ms": {
+        "value": "Kertas"
+      },
+      "nb": {
+        "value": "Papir"
+      },
+      "nl": {
+        "value": "Papier",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Papier"
+      },
+      "pt-BR": {
+        "value": "Papel",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Papel",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Hârtie"
+      },
+      "ru": {
+        "value": "Бумага",
+        "romanization": "Bumaga"
+      },
+      "sk": {
+        "value": "Papier"
+      },
+      "sl": {
+        "value": "Papir"
+      },
+      "sq": {
+        "value": "Letër"
+      },
+      "sv": {
+        "value": "Papper"
+      },
+      "sw": {
+        "value": "Karatasi"
+      },
+      "th": {
+        "value": "กระดาษ",
+        "romanization": "kradat"
+      },
+      "tr": {
+        "value": "Kâğıt"
+      },
+      "uk": {
+        "value": "Папір",
+        "romanization": "Papir"
+      },
+      "ur": {
+        "value": "کاغذ",
+        "romanization": "kāghaz"
+      },
+      "uz": {
+        "value": "Qog‘oz"
+      },
+      "vi": {
+        "value": "Giấy"
+      },
+      "zh": {
+        "value": "纸",
+        "romanization": "zhǐ"
+      }
+    },
+    "plastic": {
+      "with_image": true,
+      "ar": {
+        "value": "بلاستيك",
+        "romanization": "bilastik"
+      },
+      "az": {
+        "value": "Plastik"
+      },
+      "be": {
+        "value": "Пластык"
+      },
+      "bg": {
+        "value": "Пластмаса",
+        "romanization": "Plastmasa"
+      },
+      "bn": {
+        "value": "প্লাস্টিক",
+        "romanization": "plasṭik"
+      },
+      "ca": {
+        "value": "Plàstic",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Plast"
+      },
+      "da": {
+        "value": "Plastik"
+      },
+      "de": {
+        "value": "Kunststoff",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πλαστικό",
+        "article": "το",
+        "romanization": "Plastiko"
+      },
+      "en": {
+        "value": "Plastic"
+      },
+      "es": {
+        "value": "Plástico",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پلاستیک",
+        "romanization": "pelastik"
+      },
+      "fi": {
+        "value": "Muovi"
+      },
+      "fil": {
+        "value": "Plastik"
+      },
+      "fr": {
+        "value": "Plastique",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Plaisteach"
+      },
+      "ha": {
+        "value": "Filastik"
+      },
+      "he": {
+        "value": "פלסטיק",
+        "romanization": "plastik"
+      },
+      "hi": {
+        "value": "प्लास्टिक",
+        "romanization": "plāsṭik"
+      },
+      "hu": {
+        "value": "Műanyag"
+      },
+      "hr": {
+        "value": "Plastika"
+      },
+      "id": {
+        "value": "Plastik"
+      },
+      "is": {
+        "value": "Plast"
+      },
+      "it": {
+        "value": "Plastica",
+        "article": "la"
+      },
+      "ja": {
+        "value": "プラスチック",
+        "hiragana": "ぷらすちっく",
+        "katakana": "プラスチック",
+        "romanization": "purasuchikku"
+      },
+      "ko": {
+        "value": "플라스틱",
+        "romanization": "peullaseutik"
+      },
+      "lt": {
+        "value": "Plastikas"
+      },
+      "lv": {
+        "value": "Plastmasa"
+      },
+      "mn": {
+        "value": "Хуванцар",
+        "romanization": "Khuvantsar"
+      },
+      "ms": {
+        "value": "Plastik"
+      },
+      "nb": {
+        "value": "Plast"
+      },
+      "nl": {
+        "value": "Plastic",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Plastik"
+      },
+      "pt-BR": {
+        "value": "Plástico",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Plástico",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Plastic"
+      },
+      "ru": {
+        "value": "Пластик",
+        "romanization": "Plastik"
+      },
+      "sk": {
+        "value": "Plast"
+      },
+      "sl": {
+        "value": "Plastika"
+      },
+      "sq": {
+        "value": "Plastikë"
+      },
+      "sv": {
+        "value": "Plast"
+      },
+      "sw": {
+        "value": "Plastiki"
+      },
+      "th": {
+        "value": "พลาสติก",
+        "romanization": "phlatsatik"
+      },
+      "tr": {
+        "value": "Plastik"
+      },
+      "uk": {
+        "value": "Пластмаса",
+        "romanization": "Plastmasa"
+      },
+      "ur": {
+        "value": "پلاسٹک",
+        "romanization": "plāsṭik"
+      },
+      "uz": {
+        "value": "Plastik"
+      },
+      "vi": {
+        "value": "Nhựa"
+      },
+      "zh": {
+        "value": "塑料",
+        "romanization": "sùliào"
+      }
+    },
+    "glass": {
+      "with_image": true,
+      "ar": {
+        "value": "زجاج",
+        "romanization": "zujaj"
+      },
+      "az": {
+        "value": "Şüşə"
+      },
+      "be": {
+        "value": "Шкло"
+      },
+      "bg": {
+        "value": "Стъкло",
+        "romanization": "Staklo"
+      },
+      "bn": {
+        "value": "কাচ",
+        "romanization": "kach"
+      },
+      "ca": {
+        "value": "Vidre",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sklo"
+      },
+      "da": {
+        "value": "Glas"
+      },
+      "de": {
+        "value": "Glas",
+        "article": "das"
+      },
+      "el": {
+        "value": "Γυαλί",
+        "article": "το",
+        "romanization": "Gyali"
+      },
+      "en": {
+        "value": "Glass"
+      },
+      "es": {
+        "value": "Vidrio",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شیشه",
+        "romanization": "shishe"
+      },
+      "fi": {
+        "value": "Lasi"
+      },
+      "fil": {
+        "value": "Salamin"
+      },
+      "fr": {
+        "value": "Verre",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Gloine"
+      },
+      "ha": {
+        "value": "Gilashi"
+      },
+      "he": {
+        "value": "זכוכית",
+        "romanization": "zekhukhit"
+      },
+      "hi": {
+        "value": "काँच",
+        "romanization": "kānch"
+      },
+      "hu": {
+        "value": "Üveg"
+      },
+      "hr": {
+        "value": "Staklo"
+      },
+      "id": {
+        "value": "Kaca"
+      },
+      "is": {
+        "value": "Gler"
+      },
+      "it": {
+        "value": "Vetro",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ガラス",
+        "hiragana": "がらす",
+        "katakana": "ガラス",
+        "romanization": "garasu"
+      },
+      "ko": {
+        "value": "유리",
+        "romanization": "yuri"
+      },
+      "lt": {
+        "value": "Stiklas"
+      },
+      "lv": {
+        "value": "Stikls"
+      },
+      "mn": {
+        "value": "Шил",
+        "romanization": "Shil"
+      },
+      "ms": {
+        "value": "Kaca"
+      },
+      "nb": {
+        "value": "Glass"
+      },
+      "nl": {
+        "value": "Glas",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Szkło"
+      },
+      "pt-BR": {
+        "value": "Vidro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Vidro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Sticlă"
+      },
+      "ru": {
+        "value": "Стекло",
+        "romanization": "Steklo"
+      },
+      "sk": {
+        "value": "Sklo"
+      },
+      "sl": {
+        "value": "Steklo"
+      },
+      "sq": {
+        "value": "Qelq"
+      },
+      "sv": {
+        "value": "Glas"
+      },
+      "sw": {
+        "value": "Kioo"
+      },
+      "th": {
+        "value": "แก้ว",
+        "romanization": "kaeo"
+      },
+      "tr": {
+        "value": "Cam"
+      },
+      "uk": {
+        "value": "Скло",
+        "romanization": "Sklo"
+      },
+      "ur": {
+        "value": "شیشہ",
+        "romanization": "shīsha"
+      },
+      "uz": {
+        "value": "Shisha"
+      },
+      "vi": {
+        "value": "Thủy tinh"
+      },
+      "zh": {
+        "value": "玻璃",
+        "romanization": "bōlí"
+      }
+    },
+    "wood": {
+      "with_image": true,
+      "ar": {
+        "value": "خشب",
+        "romanization": "khashab"
+      },
+      "az": {
+        "value": "Taxta"
+      },
+      "be": {
+        "value": "Драўніна"
+      },
+      "bg": {
+        "value": "Дърво",
+        "romanization": "Darvo"
+      },
+      "bn": {
+        "value": "কাঠ",
+        "romanization": "kaṭh"
+      },
+      "ca": {
+        "value": "Fusta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Dřevo"
+      },
+      "da": {
+        "value": "Træ"
+      },
+      "de": {
+        "value": "Holz",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ξύλο",
+        "article": "το",
+        "romanization": "Xylo"
+      },
+      "en": {
+        "value": "Wood"
+      },
+      "es": {
+        "value": "Madera",
+        "article": "la"
+      },
+      "fa": {
+        "value": "چوب",
+        "romanization": "chub"
+      },
+      "fi": {
+        "value": "Puu"
+      },
+      "fil": {
+        "value": "Kahoy"
+      },
+      "fr": {
+        "value": "Bois",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Adhmad"
+      },
+      "ha": {
+        "value": "Itace"
+      },
+      "he": {
+        "value": "עץ",
+        "romanization": "ets"
+      },
+      "hi": {
+        "value": "लकड़ी",
+        "romanization": "lakṛī"
+      },
+      "hu": {
+        "value": "Fa"
+      },
+      "hr": {
+        "value": "Drvo"
+      },
+      "id": {
+        "value": "Kayu"
+      },
+      "is": {
+        "value": "Viður"
+      },
+      "it": {
+        "value": "Legno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "木材",
+        "hiragana": "もくざい",
+        "katakana": "モクザイ",
+        "kanji": "木材",
+        "romanization": "mokuzai"
+      },
+      "ko": {
+        "value": "목재",
+        "romanization": "mokjae"
+      },
+      "lt": {
+        "value": "Mediena"
+      },
+      "lv": {
+        "value": "Koks"
+      },
+      "mn": {
+        "value": "Мод",
+        "romanization": "Mod"
+      },
+      "ms": {
+        "value": "Kayu"
+      },
+      "nb": {
+        "value": "Tre"
+      },
+      "nl": {
+        "value": "Hout",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Drewno"
+      },
+      "pt-BR": {
+        "value": "Madeira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Madeira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Lemn"
+      },
+      "ru": {
+        "value": "Дерево",
+        "romanization": "Derevo"
+      },
+      "sk": {
+        "value": "Drevo"
+      },
+      "sl": {
+        "value": "Les"
+      },
+      "sq": {
+        "value": "Dru"
+      },
+      "sv": {
+        "value": "Trä"
+      },
+      "sw": {
+        "value": "Mbao"
+      },
+      "th": {
+        "value": "ไม้",
+        "romanization": "mai"
+      },
+      "tr": {
+        "value": "Ahşap"
+      },
+      "uk": {
+        "value": "Деревина",
+        "romanization": "Derevyna"
+      },
+      "ur": {
+        "value": "لکڑی",
+        "romanization": "lakṛī"
+      },
+      "uz": {
+        "value": "Yog‘och"
+      },
+      "vi": {
+        "value": "Gỗ"
+      },
+      "zh": {
+        "value": "木头",
+        "romanization": "mùtou"
+      }
+    },
+    "gold": {
+      "with_image": true,
+      "ar": {
+        "value": "ذهب",
+        "romanization": "dhahab"
+      },
+      "az": {
+        "value": "Qızıl"
+      },
+      "be": {
+        "value": "Золата"
+      },
+      "bg": {
+        "value": "Злато",
+        "romanization": "Zlato"
+      },
+      "bn": {
+        "value": "সোনা",
+        "romanization": "sona"
+      },
+      "ca": {
+        "value": "Or",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Zlato"
+      },
+      "da": {
+        "value": "Guld"
+      },
+      "de": {
+        "value": "Gold",
+        "article": "das"
+      },
+      "el": {
+        "value": "Χρυσός",
+        "article": "ο",
+        "romanization": "Chrysos"
+      },
+      "en": {
+        "value": "Gold"
+      },
+      "es": {
+        "value": "Oro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "طلا",
+        "romanization": "tala"
+      },
+      "fi": {
+        "value": "Kulta"
+      },
+      "fil": {
+        "value": "Ginto"
+      },
+      "fr": {
+        "value": "Or",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ór"
+      },
+      "ha": {
+        "value": "Zinariya"
+      },
+      "he": {
+        "value": "זהב",
+        "romanization": "zahav"
+      },
+      "hi": {
+        "value": "सोना",
+        "romanization": "sonā"
+      },
+      "hu": {
+        "value": "Arany"
+      },
+      "hr": {
+        "value": "Zlato"
+      },
+      "id": {
+        "value": "Emas"
+      },
+      "is": {
+        "value": "Gull"
+      },
+      "it": {
+        "value": "Oro",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "金",
+        "hiragana": "きん",
+        "katakana": "キン",
+        "kanji": "金",
+        "romanization": "kin"
+      },
+      "ko": {
+        "value": "금",
+        "romanization": "geum"
+      },
+      "lt": {
+        "value": "Auksas"
+      },
+      "lv": {
+        "value": "Zelts"
+      },
+      "mn": {
+        "value": "Алт",
+        "romanization": "Alt"
+      },
+      "ms": {
+        "value": "Emas"
+      },
+      "nb": {
+        "value": "Gull"
+      },
+      "nl": {
+        "value": "Goud",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Złoto"
+      },
+      "pt-BR": {
+        "value": "Ouro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ouro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Aur"
+      },
+      "ru": {
+        "value": "Золото",
+        "romanization": "Zoloto"
+      },
+      "sk": {
+        "value": "Zlato"
+      },
+      "sl": {
+        "value": "Zlato"
+      },
+      "sq": {
+        "value": "Ar"
+      },
+      "sv": {
+        "value": "Guld"
+      },
+      "sw": {
+        "value": "Dhahabu"
+      },
+      "th": {
+        "value": "ทองคำ",
+        "romanization": "thongkham"
+      },
+      "tr": {
+        "value": "Altın"
+      },
+      "uk": {
+        "value": "Золото",
+        "romanization": "Zoloto"
+      },
+      "ur": {
+        "value": "سونا",
+        "romanization": "sonā"
+      },
+      "uz": {
+        "value": "Oltin"
+      },
+      "vi": {
+        "value": "Vàng"
+      },
+      "zh": {
+        "value": "金子",
+        "romanization": "jīnzi"
+      }
+    },
+    "silver": {
+      "with_image": true,
+      "ar": {
+        "value": "فضة",
+        "romanization": "fidda"
+      },
+      "az": {
+        "value": "Gümüş"
+      },
+      "be": {
+        "value": "Срэбра"
+      },
+      "bg": {
+        "value": "Сребро",
+        "romanization": "Srebro"
+      },
+      "bn": {
+        "value": "রূপা",
+        "romanization": "rupa"
+      },
+      "ca": {
+        "value": "Plata",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Stříbro"
+      },
+      "da": {
+        "value": "Sølv"
+      },
+      "de": {
+        "value": "Silber",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ασήμι",
+        "article": "το",
+        "romanization": "Asimi"
+      },
+      "en": {
+        "value": "Silver"
+      },
+      "es": {
+        "value": "Plata",
+        "article": "la"
+      },
+      "fa": {
+        "value": "نقره",
+        "romanization": "noghre"
+      },
+      "fi": {
+        "value": "Hopea"
+      },
+      "fil": {
+        "value": "Pilak"
+      },
+      "fr": {
+        "value": "Argent",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Airgead"
+      },
+      "ha": {
+        "value": "Azurfa"
+      },
+      "he": {
+        "value": "כסף",
+        "romanization": "kesef"
+      },
+      "hi": {
+        "value": "चाँदी",
+        "romanization": "chāndī"
+      },
+      "hu": {
+        "value": "Ezüst"
+      },
+      "hr": {
+        "value": "Srebro"
+      },
+      "id": {
+        "value": "Perak"
+      },
+      "is": {
+        "value": "Silfur"
+      },
+      "it": {
+        "value": "Argento",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "銀",
+        "hiragana": "ぎん",
+        "katakana": "ギン",
+        "kanji": "銀",
+        "romanization": "gin"
+      },
+      "ko": {
+        "value": "은",
+        "romanization": "eun"
+      },
+      "lt": {
+        "value": "Sidabras"
+      },
+      "lv": {
+        "value": "Sudrabs"
+      },
+      "mn": {
+        "value": "Мөнгө",
+        "romanization": "Möngö"
+      },
+      "ms": {
+        "value": "Perak"
+      },
+      "nb": {
+        "value": "Sølv"
+      },
+      "nl": {
+        "value": "Zilver",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Srebro"
+      },
+      "pt-BR": {
+        "value": "Prata",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Prata",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Argint"
+      },
+      "ru": {
+        "value": "Серебро",
+        "romanization": "Serebro"
+      },
+      "sk": {
+        "value": "Striebro"
+      },
+      "sl": {
+        "value": "Srebro"
+      },
+      "sq": {
+        "value": "Argjend"
+      },
+      "sv": {
+        "value": "Silver"
+      },
+      "sw": {
+        "value": "Fedha"
+      },
+      "th": {
+        "value": "เงิน",
+        "romanization": "ngoen"
+      },
+      "tr": {
+        "value": "Gümüş"
+      },
+      "uk": {
+        "value": "Срібло",
+        "romanization": "Sriblo"
+      },
+      "ur": {
+        "value": "چاندی",
+        "romanization": "chāndī"
+      },
+      "uz": {
+        "value": "Kumush"
+      },
+      "vi": {
+        "value": "Bạc"
+      },
+      "zh": {
+        "value": "银",
+        "romanization": "yín"
+      }
+    },
+    "metal": {
+      "with_image": true,
+      "ar": {
+        "value": "معدن",
+        "romanization": "ma'dan"
+      },
+      "az": {
+        "value": "Metal"
+      },
+      "be": {
+        "value": "Метал"
+      },
+      "bg": {
+        "value": "Метал",
+        "romanization": "Metal"
+      },
+      "bn": {
+        "value": "ধাতু",
+        "romanization": "dhatu"
+      },
+      "ca": {
+        "value": "Metall",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kov"
+      },
+      "da": {
+        "value": "Metal"
+      },
+      "de": {
+        "value": "Metall",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μέταλλο",
+        "article": "το",
+        "romanization": "Metallo"
+      },
+      "en": {
+        "value": "Metal"
+      },
+      "es": {
+        "value": "Metal",
+        "article": "el"
+      },
+      "fa": {
+        "value": "فلز",
+        "romanization": "felez"
+      },
+      "fi": {
+        "value": "Metalli"
+      },
+      "fil": {
+        "value": "Metal"
+      },
+      "fr": {
+        "value": "Métal",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Miotal"
+      },
+      "ha": {
+        "value": "Ƙarfe"
+      },
+      "he": {
+        "value": "מתכת",
+        "romanization": "matekhet"
+      },
+      "hi": {
+        "value": "धातु",
+        "romanization": "dhātu"
+      },
+      "hu": {
+        "value": "Fém"
+      },
+      "hr": {
+        "value": "Metal"
+      },
+      "id": {
+        "value": "Logam"
+      },
+      "is": {
+        "value": "Málmur"
+      },
+      "it": {
+        "value": "Metallo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "金属",
+        "hiragana": "きんぞく",
+        "katakana": "キンゾク",
+        "kanji": "金属",
+        "romanization": "kinzoku"
+      },
+      "ko": {
+        "value": "금속",
+        "romanization": "geumsok"
+      },
+      "lt": {
+        "value": "Metalas"
+      },
+      "lv": {
+        "value": "Metāls"
+      },
+      "mn": {
+        "value": "Металл",
+        "romanization": "Metall"
+      },
+      "ms": {
+        "value": "Logam"
+      },
+      "nb": {
+        "value": "Metall"
+      },
+      "nl": {
+        "value": "Metaal",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Metal"
+      },
+      "pt-BR": {
+        "value": "Metal",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Metal",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Metal"
+      },
+      "ru": {
+        "value": "Металл",
+        "romanization": "Metall"
+      },
+      "sk": {
+        "value": "Kov"
+      },
+      "sl": {
+        "value": "Kovina"
+      },
+      "sq": {
+        "value": "Metal"
+      },
+      "sv": {
+        "value": "Metall"
+      },
+      "sw": {
+        "value": "Metali"
+      },
+      "th": {
+        "value": "โลหะ",
+        "romanization": "loha"
+      },
+      "tr": {
+        "value": "Metal"
+      },
+      "uk": {
+        "value": "Метал",
+        "romanization": "Metal"
+      },
+      "ur": {
+        "value": "دھات",
+        "romanization": "dhāt"
+      },
+      "uz": {
+        "value": "Metall"
+      },
+      "vi": {
+        "value": "Kim loại"
+      },
+      "zh": {
+        "value": "金属",
+        "romanization": "jīnshǔ"
+      }
+    },
+    "stone": {
+      "with_image": true,
+      "ar": {
+        "value": "حجر",
+        "romanization": "hajar"
+      },
+      "az": {
+        "value": "Daş"
+      },
+      "be": {
+        "value": "Камень"
+      },
+      "bg": {
+        "value": "Камък",
+        "romanization": "Kamak"
+      },
+      "bn": {
+        "value": "পাথর",
+        "romanization": "pathor"
+      },
+      "ca": {
+        "value": "Pedra",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Kámen"
+      },
+      "da": {
+        "value": "Sten"
+      },
+      "de": {
+        "value": "Stein",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πέτρα",
+        "article": "η",
+        "romanization": "Petra"
+      },
+      "en": {
+        "value": "Stone"
+      },
+      "es": {
+        "value": "Piedra",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سنگ",
+        "romanization": "sang"
+      },
+      "fi": {
+        "value": "Kivi"
+      },
+      "fil": {
+        "value": "Bato"
+      },
+      "fr": {
+        "value": "Pierre",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cloch"
+      },
+      "ha": {
+        "value": "Dutse"
+      },
+      "he": {
+        "value": "אבן",
+        "romanization": "even"
+      },
+      "hi": {
+        "value": "पत्थर",
+        "romanization": "patthar"
+      },
+      "hu": {
+        "value": "Kő"
+      },
+      "hr": {
+        "value": "Kamen"
+      },
+      "id": {
+        "value": "Batu"
+      },
+      "is": {
+        "value": "Steinn"
+      },
+      "it": {
+        "value": "Pietra",
+        "article": "la"
+      },
+      "ja": {
+        "value": "石",
+        "hiragana": "いし",
+        "katakana": "イシ",
+        "kanji": "石",
+        "romanization": "ishi"
+      },
+      "ko": {
+        "value": "돌",
+        "romanization": "dol"
+      },
+      "lt": {
+        "value": "Akmuo"
+      },
+      "lv": {
+        "value": "Akmens"
+      },
+      "mn": {
+        "value": "Чулуу",
+        "romanization": "Chuluu"
+      },
+      "ms": {
+        "value": "Batu"
+      },
+      "nb": {
+        "value": "Stein"
+      },
+      "nl": {
+        "value": "Steen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kamień"
+      },
+      "pt-BR": {
+        "value": "Pedra",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pedra",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Piatră"
+      },
+      "ru": {
+        "value": "Камень",
+        "romanization": "Kamen"
+      },
+      "sk": {
+        "value": "Kameň"
+      },
+      "sl": {
+        "value": "Kamen"
+      },
+      "sq": {
+        "value": "Gur"
+      },
+      "sv": {
+        "value": "Sten"
+      },
+      "sw": {
+        "value": "Jiwe"
+      },
+      "th": {
+        "value": "หิน",
+        "romanization": "hin"
+      },
+      "tr": {
+        "value": "Taş"
+      },
+      "uk": {
+        "value": "Камінь",
+        "romanization": "Kamin"
+      },
+      "ur": {
+        "value": "پتھر",
+        "romanization": "patthar"
+      },
+      "uz": {
+        "value": "Tosh"
+      },
+      "vi": {
+        "value": "Đá"
+      },
+      "zh": {
+        "value": "石头",
+        "romanization": "shítou"
+      }
+    },
+    "cotton": {
+      "with_image": true,
+      "ar": {
+        "value": "قطن",
+        "romanization": "qutn"
+      },
+      "az": {
+        "value": "Pambıq"
+      },
+      "be": {
+        "value": "Бавоўна"
+      },
+      "bg": {
+        "value": "Памук",
+        "romanization": "Pamuk"
+      },
+      "bn": {
+        "value": "তুলা",
+        "romanization": "tula"
+      },
+      "ca": {
+        "value": "Cotó",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bavlna"
+      },
+      "da": {
+        "value": "Bomuld"
+      },
+      "de": {
+        "value": "Baumwolle",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βαμβάκι",
+        "article": "το",
+        "romanization": "Vamvaki"
+      },
+      "en": {
+        "value": "Cotton"
+      },
+      "es": {
+        "value": "Algodón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پنبه",
+        "romanization": "panbe"
+      },
+      "fi": {
+        "value": "Puuvilla"
+      },
+      "fil": {
+        "value": "Bulak"
+      },
+      "fr": {
+        "value": "Coton",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cadás"
+      },
+      "ha": {
+        "value": "Auduga"
+      },
+      "he": {
+        "value": "כותנה",
+        "romanization": "kutna"
+      },
+      "hi": {
+        "value": "कपास",
+        "romanization": "kapās"
+      },
+      "hu": {
+        "value": "Pamut"
+      },
+      "hr": {
+        "value": "Pamuk"
+      },
+      "id": {
+        "value": "Kapas"
+      },
+      "is": {
+        "value": "Bómull"
+      },
+      "it": {
+        "value": "Cotone",
+        "article": "il"
+      },
+      "ja": {
+        "value": "綿",
+        "hiragana": "めん",
+        "katakana": "メン",
+        "kanji": "綿",
+        "romanization": "men"
+      },
+      "ko": {
+        "value": "면",
+        "romanization": "myeon"
+      },
+      "lt": {
+        "value": "Medvilnė"
+      },
+      "lv": {
+        "value": "Kokvilna"
+      },
+      "mn": {
+        "value": "Хөвөн",
+        "romanization": "Khövön"
+      },
+      "ms": {
+        "value": "Kapas"
+      },
+      "nb": {
+        "value": "Bomull"
+      },
+      "nl": {
+        "value": "Katoen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Bawełna"
+      },
+      "pt-BR": {
+        "value": "Algodão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Algodão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Bumbac"
+      },
+      "ru": {
+        "value": "Хлопок",
+        "romanization": "Khlopok"
+      },
+      "sk": {
+        "value": "Bavlna"
+      },
+      "sl": {
+        "value": "Bombaž"
+      },
+      "sq": {
+        "value": "Pambuk"
+      },
+      "sv": {
+        "value": "Bomull"
+      },
+      "sw": {
+        "value": "Pamba"
+      },
+      "th": {
+        "value": "ฝ้าย",
+        "romanization": "fai"
+      },
+      "tr": {
+        "value": "Pamuk"
+      },
+      "uk": {
+        "value": "Бавовна",
+        "romanization": "Bavovna"
+      },
+      "ur": {
+        "value": "روئی",
+        "romanization": "rūī"
+      },
+      "uz": {
+        "value": "Paxta"
+      },
+      "vi": {
+        "value": "Bông"
+      },
+      "zh": {
+        "value": "棉花",
+        "romanization": "miánhuā"
+      }
+    },
+    "leather": {
+      "with_image": true,
+      "ar": {
+        "value": "جلد",
+        "romanization": "jild"
+      },
+      "az": {
+        "value": "Dəri"
+      },
+      "be": {
+        "value": "Скура"
+      },
+      "bg": {
+        "value": "Кожа",
+        "romanization": "Kozha"
+      },
+      "bn": {
+        "value": "চামড়া",
+        "romanization": "chamṛa"
+      },
+      "ca": {
+        "value": "Cuir",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kůže"
+      },
+      "da": {
+        "value": "Læder"
+      },
+      "de": {
+        "value": "Leder",
+        "article": "das"
+      },
+      "el": {
+        "value": "Δέρμα",
+        "article": "το",
+        "romanization": "Derma"
+      },
+      "en": {
+        "value": "Leather"
+      },
+      "es": {
+        "value": "Cuero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "چرم",
+        "romanization": "charm"
+      },
+      "fi": {
+        "value": "Nahka"
+      },
+      "fil": {
+        "value": "Katad"
+      },
+      "fr": {
+        "value": "Cuir",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Leathar"
+      },
+      "ha": {
+        "value": "Fata"
+      },
+      "he": {
+        "value": "עור",
+        "romanization": "or"
+      },
+      "hi": {
+        "value": "चमड़ा",
+        "romanization": "chamṛā"
+      },
+      "hu": {
+        "value": "Bőr"
+      },
+      "hr": {
+        "value": "Koža"
+      },
+      "id": {
+        "value": "Kulit"
+      },
+      "is": {
+        "value": "Leður"
+      },
+      "it": {
+        "value": "Cuoio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "革",
+        "hiragana": "かわ",
+        "katakana": "カワ",
+        "kanji": "革",
+        "romanization": "kawa"
+      },
+      "ko": {
+        "value": "가죽",
+        "romanization": "gajuk"
+      },
+      "lt": {
+        "value": "Oda"
+      },
+      "lv": {
+        "value": "Āda"
+      },
+      "mn": {
+        "value": "Арьс",
+        "romanization": "Aris"
+      },
+      "ms": {
+        "value": "Kulit"
+      },
+      "nb": {
+        "value": "Lær"
+      },
+      "nl": {
+        "value": "Leer",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Skóra"
+      },
+      "pt-BR": {
+        "value": "Couro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Couro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Piele"
+      },
+      "ru": {
+        "value": "Кожа",
+        "romanization": "Kozha"
+      },
+      "sk": {
+        "value": "Koža"
+      },
+      "sl": {
+        "value": "Usnje"
+      },
+      "sq": {
+        "value": "Lëkurë"
+      },
+      "sv": {
+        "value": "Läder"
+      },
+      "sw": {
+        "value": "Ngozi"
+      },
+      "th": {
+        "value": "หนังสัตว์",
+        "romanization": "nang sat"
+      },
+      "tr": {
+        "value": "Deri"
+      },
+      "uk": {
+        "value": "Шкіра",
+        "romanization": "Shkira"
+      },
+      "ur": {
+        "value": "چمڑا",
+        "romanization": "chamṛā"
+      },
+      "uz": {
+        "value": "Charm"
+      },
+      "vi": {
+        "value": "Da thuộc"
+      },
+      "zh": {
+        "value": "皮革",
+        "romanization": "pígé"
+      }
+    }
+  }
+}

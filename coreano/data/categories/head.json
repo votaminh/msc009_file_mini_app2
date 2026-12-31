@@ -1,0 +1,2791 @@
+{
+  "default": {
+    "eyes": {
+      "with_image": true,
+      "ar": {
+        "value": "عيون",
+        "romanization": "uyun"
+      },
+      "az": {
+        "value": "Gözlər"
+      },
+      "be": {
+        "value": "Вока"
+      },
+      "bg": {
+        "value": "Очи",
+        "romanization": "Ochi"
+      },
+      "bn": {
+        "value": "চোখ",
+        "romanization": "chokh"
+      },
+      "ca": {
+        "value": "Ulls",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Oči"
+      },
+      "da": {
+        "value": "Øjne"
+      },
+      "de": {
+        "value": "Augen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μάτια",
+        "article": "τα",
+        "romanization": "Matia"
+      },
+      "en": {
+        "value": "Eyes"
+      },
+      "es": {
+        "value": "Ojos",
+        "article": "los"
+      },
+      "fa": {
+        "value": "چشم‌ها",
+        "romanization": "cheshm-ha"
+      },
+      "fi": {
+        "value": "Silmät"
+      },
+      "fil": {
+        "value": "Mata"
+      },
+      "fr": {
+        "value": "Yeux",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Súile"
+      },
+      "ha": {
+        "value": "Idanu"
+      },
+      "he": {
+        "value": "עיניים",
+        "romanization": "einayim"
+      },
+      "hi": {
+        "value": "आँखें",
+        "romanization": "ānkhen"
+      },
+      "hu": {
+        "value": "Szemek"
+      },
+      "hr": {
+        "value": "Oči"
+      },
+      "id": {
+        "value": "Mata"
+      },
+      "is": {
+        "value": "Augu"
+      },
+      "it": {
+        "value": "Occhi",
+        "article": "gli"
+      },
+      "ja": {
+        "value": "目",
+        "hiragana": "め",
+        "katakana": "メ",
+        "kanji": "目",
+        "romanization": "me"
+      },
+      "ko": {
+        "value": "눈",
+        "romanization": "nun"
+      },
+      "lt": {
+        "value": "Akys"
+      },
+      "lv": {
+        "value": "Acis"
+      },
+      "mn": {
+        "value": "Нүд",
+        "romanization": "Nüd"
+      },
+      "ms": {
+        "value": "Mata"
+      },
+      "nb": {
+        "value": "Øyne"
+      },
+      "nl": {
+        "value": "Ogen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Oczy"
+      },
+      "pt-BR": {
+        "value": "Olhos",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Olhos",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Ochi"
+      },
+      "ru": {
+        "value": "Глаза",
+        "romanization": "Glaza"
+      },
+      "sk": {
+        "value": "Oči"
+      },
+      "sl": {
+        "value": "Oči"
+      },
+      "sq": {
+        "value": "Sy"
+      },
+      "sv": {
+        "value": "Ögon"
+      },
+      "sw": {
+        "value": "Macho"
+      },
+      "th": {
+        "value": "ดวงตา",
+        "romanization": "duang ta"
+      },
+      "tr": {
+        "value": "Göz"
+      },
+      "uk": {
+        "value": "Очі",
+        "romanization": "Ochi"
+      },
+      "ur": {
+        "value": "آنکھیں",
+        "romanization": "ānkhen"
+      },
+      "uz": {
+        "value": "Ko‘zlar"
+      },
+      "vi": {
+        "value": "Mắt"
+      },
+      "zh": {
+        "value": "眼睛",
+        "romanization": "yǎnjīng"
+      }
+    },
+    "nose": {
+      "with_image": true,
+      "ar": {
+        "value": "أنف",
+        "romanization": "anf"
+      },
+      "az": {
+        "value": "Burun"
+      },
+      "be": {
+        "value": "Нос"
+      },
+      "bg": {
+        "value": "Нос",
+        "romanization": "Nos"
+      },
+      "bn": {
+        "value": "নাক",
+        "romanization": "nak"
+      },
+      "ca": {
+        "value": "Nas",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Nos"
+      },
+      "da": {
+        "value": "Næse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Nase",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μύτη",
+        "article": "η",
+        "romanization": "Myti"
+      },
+      "en": {
+        "value": "Nose"
+      },
+      "es": {
+        "value": "Nariz",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بینی",
+        "romanization": "bini"
+      },
+      "fi": {
+        "value": "Nenä"
+      },
+      "fil": {
+        "value": "Ilong"
+      },
+      "fr": {
+        "value": "Nez",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Srón"
+      },
+      "ha": {
+        "value": "Hanci"
+      },
+      "he": {
+        "value": "אף",
+        "romanization": "af"
+      },
+      "hi": {
+        "value": "नाक",
+        "romanization": "nāk"
+      },
+      "hu": {
+        "value": "Orr"
+      },
+      "hr": {
+        "value": "Nos"
+      },
+      "id": {
+        "value": "Hidung"
+      },
+      "is": {
+        "value": "Nef"
+      },
+      "it": {
+        "value": "Naso",
+        "article": "il"
+      },
+      "ja": {
+        "value": "鼻",
+        "hiragana": "はな",
+        "katakana": "ハナ",
+        "kanji": "鼻",
+        "romanization": "hana"
+      },
+      "ko": {
+        "value": "코",
+        "romanization": "ko"
+      },
+      "lt": {
+        "value": "Nosis"
+      },
+      "lv": {
+        "value": "Deguns"
+      },
+      "mn": {
+        "value": "Хамар",
+        "romanization": "Khamar"
+      },
+      "ms": {
+        "value": "Hidung"
+      },
+      "nb": {
+        "value": "Nese",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Neus",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Nos"
+      },
+      "pt-BR": {
+        "value": "Nariz",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Nariz",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Nas"
+      },
+      "ru": {
+        "value": "Нос",
+        "romanization": "Nos"
+      },
+      "sk": {
+        "value": "Nos"
+      },
+      "sl": {
+        "value": "Nos"
+      },
+      "sq": {
+        "value": "Hundë"
+      },
+      "sv": {
+        "value": "Näsa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Pua"
+      },
+      "th": {
+        "value": "จมูก",
+        "romanization": "chamuk"
+      },
+      "tr": {
+        "value": "Burun"
+      },
+      "uk": {
+        "value": "Ніс",
+        "romanization": "Nis"
+      },
+      "ur": {
+        "value": "ناک",
+        "romanization": "nāk"
+      },
+      "uz": {
+        "value": "Burun"
+      },
+      "vi": {
+        "value": "Mũi"
+      },
+      "zh": {
+        "value": "鼻子",
+        "romanization": "bízi"
+      }
+    },
+    "mouth": {
+      "ar": {
+        "value": "فم",
+        "romanization": "fam"
+      },
+      "az": {
+        "value": "Ağız"
+      },
+      "be": {
+        "value": "Рот"
+      },
+      "bg": {
+        "value": "Уста",
+        "romanization": "Usta"
+      },
+      "bn": {
+        "value": "মুখ",
+        "romanization": "mukh"
+      },
+      "ca": {
+        "value": "Boca",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Ústa"
+      },
+      "da": {
+        "value": "Mund",
+        "article": "en"
+      },
+      "de": {
+        "value": "Mund",
+        "article": "der"
+      },
+      "el": {
+        "value": "Στόμα",
+        "article": "το",
+        "romanization": "Stoma"
+      },
+      "en": {
+        "value": "Mouth"
+      },
+      "es": {
+        "value": "Boca",
+        "article": "la"
+      },
+      "fa": {
+        "value": "دهان",
+        "romanization": "dahan"
+      },
+      "fi": {
+        "value": "Suu"
+      },
+      "fil": {
+        "value": "Bibig"
+      },
+      "fr": {
+        "value": "Bouche",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Béal"
+      },
+      "ha": {
+        "value": "Baki"
+      },
+      "he": {
+        "value": "פה",
+        "romanization": "pe"
+      },
+      "hi": {
+        "value": "मुँह",
+        "romanization": "munh"
+      },
+      "hu": {
+        "value": "Száj"
+      },
+      "hr": {
+        "value": "Usta"
+      },
+      "id": {
+        "value": "Mulut"
+      },
+      "is": {
+        "value": "Munnur"
+      },
+      "it": {
+        "value": "Bocca",
+        "article": "la"
+      },
+      "ja": {
+        "value": "口",
+        "hiragana": "くち",
+        "katakana": "クチ",
+        "kanji": "口",
+        "romanization": "kuchi"
+      },
+      "ko": {
+        "value": "입",
+        "romanization": "ip"
+      },
+      "lt": {
+        "value": "Burna"
+      },
+      "lv": {
+        "value": "Mute"
+      },
+      "mn": {
+        "value": "Ам",
+        "romanization": "Am"
+      },
+      "ms": {
+        "value": "Mulut"
+      },
+      "nb": {
+        "value": "Munn",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Mond",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Usta"
+      },
+      "pt-BR": {
+        "value": "Boca",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Boca",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Gură"
+      },
+      "ru": {
+        "value": "Рот",
+        "romanization": "Rot"
+      },
+      "sk": {
+        "value": "Ústa"
+      },
+      "sl": {
+        "value": "Usta"
+      },
+      "sq": {
+        "value": "Gojë"
+      },
+      "sv": {
+        "value": "Mun",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mdomo"
+      },
+      "th": {
+        "value": "ปาก",
+        "romanization": "pak"
+      },
+      "tr": {
+        "value": "Ağız"
+      },
+      "uk": {
+        "value": "Рот",
+        "romanization": "Rot"
+      },
+      "ur": {
+        "value": "منہ",
+        "romanization": "munh"
+      },
+      "uz": {
+        "value": "Og‘iz"
+      },
+      "vi": {
+        "value": "Miệng"
+      },
+      "zh": {
+        "value": "嘴",
+        "romanization": "zuǐ"
+      }
+    },
+    "lips": {
+      "ar": {
+        "value": "شفاه",
+        "romanization": "shifah"
+      },
+      "az": {
+        "value": "Dodaqlar"
+      },
+      "be": {
+        "value": "Вусны"
+      },
+      "bg": {
+        "value": "Устни",
+        "romanization": "Ustni"
+      },
+      "bn": {
+        "value": "ঠোঁট",
+        "romanization": "ṭhonṭ"
+      },
+      "ca": {
+        "value": "Llavis",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Rty"
+      },
+      "da": {
+        "value": "Læber"
+      },
+      "de": {
+        "value": "Lippen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Χείλη",
+        "article": "τα",
+        "romanization": "Cheili"
+      },
+      "en": {
+        "value": "Lips"
+      },
+      "es": {
+        "value": "Labios",
+        "article": "los"
+      },
+      "fa": {
+        "value": "لب‌ها",
+        "romanization": "lab-ha"
+      },
+      "fi": {
+        "value": "Huulet"
+      },
+      "fil": {
+        "value": "Labi"
+      },
+      "fr": {
+        "value": "Lèvres",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Beola"
+      },
+      "ha": {
+        "value": "Leɓɓa"
+      },
+      "he": {
+        "value": "שפתיים",
+        "romanization": "sfatayim"
+      },
+      "hi": {
+        "value": "होंठ",
+        "romanization": "honṭh"
+      },
+      "hu": {
+        "value": "Ajkak"
+      },
+      "hr": {
+        "value": "Usne"
+      },
+      "id": {
+        "value": "Bibir"
+      },
+      "is": {
+        "value": "Varir"
+      },
+      "it": {
+        "value": "Labbra",
+        "article": "le"
+      },
+      "ja": {
+        "value": "唇",
+        "hiragana": "くちびる",
+        "katakana": "クチビル",
+        "kanji": "唇",
+        "romanization": "kuchibiru"
+      },
+      "ko": {
+        "value": "입술",
+        "romanization": "ipsul"
+      },
+      "lt": {
+        "value": "Lūpos"
+      },
+      "lv": {
+        "value": "Lūpas"
+      },
+      "mn": {
+        "value": "Уруул",
+        "romanization": "Uruul"
+      },
+      "ms": {
+        "value": "Bibir"
+      },
+      "nb": {
+        "value": "Lepper"
+      },
+      "nl": {
+        "value": "Lippen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wargi"
+      },
+      "pt-BR": {
+        "value": "Lábios",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Lábios",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Buze"
+      },
+      "ru": {
+        "value": "Губы",
+        "romanization": "Guby"
+      },
+      "sk": {
+        "value": "Pery"
+      },
+      "sl": {
+        "value": "Ustnice"
+      },
+      "sq": {
+        "value": "Buzë"
+      },
+      "sv": {
+        "value": "Läppar"
+      },
+      "sw": {
+        "value": "Midomo"
+      },
+      "th": {
+        "value": "ริมฝีปาก",
+        "romanization": "rim fi pak"
+      },
+      "tr": {
+        "value": "Dudak"
+      },
+      "uk": {
+        "value": "Губи",
+        "romanization": "Huby"
+      },
+      "ur": {
+        "value": "ہونٹ",
+        "romanization": "honṭ"
+      },
+      "uz": {
+        "value": "Lablar"
+      },
+      "vi": {
+        "value": "Môi"
+      },
+      "zh": {
+        "value": "嘴唇",
+        "romanization": "zuǐchún"
+      }
+    },
+    "teeth": {
+      "with_image": true,
+      "ar": {
+        "value": "أسنان",
+        "romanization": "asnan"
+      },
+      "az": {
+        "value": "Dişlər"
+      },
+      "be": {
+        "value": "Зубы"
+      },
+      "bg": {
+        "value": "Зъби",
+        "romanization": "Zabi"
+      },
+      "bn": {
+        "value": "দাঁত",
+        "romanization": "dant"
+      },
+      "ca": {
+        "value": "Dents",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Zuby"
+      },
+      "da": {
+        "value": "Tænder"
+      },
+      "de": {
+        "value": "Zähne",
+        "article": "die"
+      },
+      "el": {
+        "value": "Δόντια",
+        "article": "τα",
+        "romanization": "Dondia"
+      },
+      "en": {
+        "value": "Teeth"
+      },
+      "es": {
+        "value": "Dientes",
+        "article": "los"
+      },
+      "fa": {
+        "value": "دندان‌ها",
+        "romanization": "dandan-ha"
+      },
+      "fi": {
+        "value": "Hampaat"
+      },
+      "fil": {
+        "value": "Ngipin"
+      },
+      "fr": {
+        "value": "Dents",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Fiacla"
+      },
+      "ha": {
+        "value": "Hakora"
+      },
+      "he": {
+        "value": "שיניים",
+        "romanization": "shinayim"
+      },
+      "hi": {
+        "value": "दाँत",
+        "romanization": "dānt"
+      },
+      "hu": {
+        "value": "Fogak"
+      },
+      "hr": {
+        "value": "Zubi"
+      },
+      "id": {
+        "value": "Gigi"
+      },
+      "is": {
+        "value": "Tennur"
+      },
+      "it": {
+        "value": "Denti",
+        "article": "i"
+      },
+      "ja": {
+        "value": "歯",
+        "hiragana": "は",
+        "katakana": "ハ",
+        "kanji": "歯",
+        "romanization": "ha"
+      },
+      "ko": {
+        "value": "이",
+        "romanization": "i"
+      },
+      "lt": {
+        "value": "Dantys"
+      },
+      "lv": {
+        "value": "Zobi"
+      },
+      "mn": {
+        "value": "Шүд",
+        "romanization": "Shüd"
+      },
+      "ms": {
+        "value": "Gigi"
+      },
+      "nb": {
+        "value": "Tenner"
+      },
+      "nl": {
+        "value": "Tanden",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Zęby"
+      },
+      "pt-BR": {
+        "value": "Dentes",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Dentes",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Dinți"
+      },
+      "ru": {
+        "value": "Зубы",
+        "romanization": "Zuby"
+      },
+      "sk": {
+        "value": "Zuby"
+      },
+      "sl": {
+        "value": "Zobje"
+      },
+      "sq": {
+        "value": "Dhëmbë"
+      },
+      "sv": {
+        "value": "Tänder"
+      },
+      "sw": {
+        "value": "Meno"
+      },
+      "th": {
+        "value": "ฟัน",
+        "romanization": "fan"
+      },
+      "tr": {
+        "value": "Diş"
+      },
+      "uk": {
+        "value": "Зуби",
+        "romanization": "Zuby"
+      },
+      "ur": {
+        "value": "دانت",
+        "romanization": "dānt"
+      },
+      "uz": {
+        "value": "Tishlar"
+      },
+      "vi": {
+        "value": "Răng"
+      },
+      "zh": {
+        "value": "牙齿",
+        "romanization": "yáchǐ"
+      }
+    },
+    "tongue": {
+      "with_image": true,
+      "ar": {
+        "value": "لسان",
+        "romanization": "lisan"
+      },
+      "az": {
+        "value": "Dil"
+      },
+      "be": {
+        "value": "Язык"
+      },
+      "bg": {
+        "value": "Език",
+        "romanization": "Ezik"
+      },
+      "bn": {
+        "value": "জিহ্বা",
+        "romanization": "jihba"
+      },
+      "ca": {
+        "value": "Llengua",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Jazyk"
+      },
+      "da": {
+        "value": "Tunge",
+        "article": "en"
+      },
+      "de": {
+        "value": "Zunge",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γλώσσα",
+        "article": "η",
+        "romanization": "Glossa"
+      },
+      "en": {
+        "value": "Tongue"
+      },
+      "es": {
+        "value": "Lengua",
+        "article": "la"
+      },
+      "fa": {
+        "value": "زبان",
+        "romanization": "zaban"
+      },
+      "fi": {
+        "value": "Kieli"
+      },
+      "fil": {
+        "value": "Dila"
+      },
+      "fr": {
+        "value": "Langue",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Teanga"
+      },
+      "ha": {
+        "value": "Harshe"
+      },
+      "he": {
+        "value": "לשון",
+        "romanization": "lashon"
+      },
+      "hi": {
+        "value": "जीभ",
+        "romanization": "jībh"
+      },
+      "hu": {
+        "value": "Nyelv"
+      },
+      "hr": {
+        "value": "Jezik"
+      },
+      "id": {
+        "value": "Lidah"
+      },
+      "is": {
+        "value": "Tunga"
+      },
+      "it": {
+        "value": "Lingua",
+        "article": "la"
+      },
+      "ja": {
+        "value": "舌",
+        "hiragana": "した",
+        "katakana": "シタ",
+        "kanji": "舌",
+        "romanization": "shita"
+      },
+      "ko": {
+        "value": "혀",
+        "romanization": "hyeo"
+      },
+      "lt": {
+        "value": "Liežuvis"
+      },
+      "lv": {
+        "value": "Mēle"
+      },
+      "mn": {
+        "value": "Хэл",
+        "romanization": "Khel"
+      },
+      "ms": {
+        "value": "Lidah"
+      },
+      "nb": {
+        "value": "Tunge",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Tong",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Język"
+      },
+      "pt-BR": {
+        "value": "Língua",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Língua",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Limbă"
+      },
+      "ru": {
+        "value": "Язык",
+        "romanization": "Yazyk"
+      },
+      "sk": {
+        "value": "Jazyk"
+      },
+      "sl": {
+        "value": "Jezik"
+      },
+      "sq": {
+        "value": "Gjuhë"
+      },
+      "sv": {
+        "value": "Tunga",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ulimi"
+      },
+      "th": {
+        "value": "ลิ้น",
+        "romanization": "lin"
+      },
+      "tr": {
+        "value": "Dil"
+      },
+      "uk": {
+        "value": "Язик",
+        "romanization": "Yazyk"
+      },
+      "ur": {
+        "value": "زبان",
+        "romanization": "zabān"
+      },
+      "uz": {
+        "value": "Til"
+      },
+      "vi": {
+        "value": "Lưỡi"
+      },
+      "zh": {
+        "value": "舌头",
+        "romanization": "shétou"
+      }
+    },
+    "ear": {
+      "with_image": true,
+      "ar": {
+        "value": "أذن",
+        "romanization": "udhun"
+      },
+      "az": {
+        "value": "Qulaq"
+      },
+      "be": {
+        "value": "Вуха"
+      },
+      "bg": {
+        "value": "Ухо",
+        "romanization": "Uho"
+      },
+      "bn": {
+        "value": "কান",
+        "romanization": "kan"
+      },
+      "ca": {
+        "value": "Orella",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Ucho"
+      },
+      "da": {
+        "value": "Øre",
+        "article": "et"
+      },
+      "de": {
+        "value": "Ohr",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αυτί",
+        "article": "το",
+        "romanization": "Afti"
+      },
+      "en": {
+        "value": "Ear"
+      },
+      "es": {
+        "value": "Oreja",
+        "article": "la"
+      },
+      "fa": {
+        "value": "گوش",
+        "romanization": "gush"
+      },
+      "fi": {
+        "value": "Korva"
+      },
+      "fil": {
+        "value": "Tainga"
+      },
+      "fr": {
+        "value": "Oreille",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Cluas"
+      },
+      "ha": {
+        "value": "Kunne"
+      },
+      "he": {
+        "value": "אוזן",
+        "romanization": "ozen"
+      },
+      "hi": {
+        "value": "कान",
+        "romanization": "kān"
+      },
+      "hu": {
+        "value": "Fül"
+      },
+      "hr": {
+        "value": "Uho"
+      },
+      "id": {
+        "value": "Telinga"
+      },
+      "is": {
+        "value": "Eyra"
+      },
+      "it": {
+        "value": "Orecchio",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "耳",
+        "hiragana": "みみ",
+        "katakana": "ミミ",
+        "kanji": "耳",
+        "romanization": "mimi"
+      },
+      "ko": {
+        "value": "귀",
+        "romanization": "gwi"
+      },
+      "lt": {
+        "value": "Ausis"
+      },
+      "lv": {
+        "value": "Auss"
+      },
+      "mn": {
+        "value": "Чих",
+        "romanization": "Chikh"
+      },
+      "ms": {
+        "value": "Telinga"
+      },
+      "nb": {
+        "value": "Øre",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Oor",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Ucho"
+      },
+      "pt-BR": {
+        "value": "Orelha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Orelha",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Ureche"
+      },
+      "ru": {
+        "value": "Ухо",
+        "romanization": "Ukho"
+      },
+      "sk": {
+        "value": "Ucho"
+      },
+      "sl": {
+        "value": "Uho"
+      },
+      "sq": {
+        "value": "Vesh"
+      },
+      "sv": {
+        "value": "Öra",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Sikio"
+      },
+      "th": {
+        "value": "หู",
+        "romanization": "hu"
+      },
+      "tr": {
+        "value": "Kulak"
+      },
+      "uk": {
+        "value": "Вухо",
+        "romanization": "Vukho"
+      },
+      "ur": {
+        "value": "کان",
+        "romanization": "kān"
+      },
+      "uz": {
+        "value": "Quloq"
+      },
+      "vi": {
+        "value": "Tai"
+      },
+      "zh": {
+        "value": "耳朵",
+        "romanization": "ěrduǒ"
+      }
+    },
+    "hair": {
+      "with_image": true,
+      "ar": {
+        "value": "شعر",
+        "romanization": "sha'r"
+      },
+      "az": {
+        "value": "Saç"
+      },
+      "be": {
+        "value": "Валасы"
+      },
+      "bg": {
+        "value": "Коса",
+        "romanization": "Kosa"
+      },
+      "bn": {
+        "value": "চুল",
+        "romanization": "chul"
+      },
+      "ca": {
+        "value": "Cabell",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Vlasy"
+      },
+      "da": {
+        "value": "Hår"
+      },
+      "de": {
+        "value": "Haare",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μαλλιά",
+        "article": "τα",
+        "romanization": "Mallia"
+      },
+      "en": {
+        "value": "Hair"
+      },
+      "es": {
+        "value": "Pelo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مو",
+        "romanization": "mu"
+      },
+      "fi": {
+        "value": "Hiukset"
+      },
+      "fil": {
+        "value": "Buhok"
+      },
+      "fr": {
+        "value": "Cheveux",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Gruaig"
+      },
+      "ha": {
+        "value": "Gashi"
+      },
+      "he": {
+        "value": "שיער",
+        "romanization": "se'ar"
+      },
+      "hi": {
+        "value": "बाल",
+        "romanization": "bāl"
+      },
+      "hu": {
+        "value": "Haj"
+      },
+      "hr": {
+        "value": "Kosa"
+      },
+      "id": {
+        "value": "Rambut"
+      },
+      "is": {
+        "value": "Hár"
+      },
+      "it": {
+        "value": "Capelli",
+        "article": "i"
+      },
+      "ja": {
+        "value": "髪",
+        "hiragana": "かみ",
+        "katakana": "カミ",
+        "kanji": "髪",
+        "romanization": "kami"
+      },
+      "ko": {
+        "value": "머리카락",
+        "romanization": "meorikarak"
+      },
+      "lt": {
+        "value": "Plaukai"
+      },
+      "lv": {
+        "value": "Mati"
+      },
+      "mn": {
+        "value": "Үс",
+        "romanization": "Üs"
+      },
+      "ms": {
+        "value": "Rambut"
+      },
+      "nb": {
+        "value": "Hår"
+      },
+      "nl": {
+        "value": "Haar",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Włosy"
+      },
+      "pt-BR": {
+        "value": "Cabelo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cabelo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Păr"
+      },
+      "ru": {
+        "value": "Волосы",
+        "romanization": "Volosy"
+      },
+      "sk": {
+        "value": "Vlasy"
+      },
+      "sl": {
+        "value": "Lasje"
+      },
+      "sq": {
+        "value": "Flokë"
+      },
+      "sv": {
+        "value": "Hår"
+      },
+      "sw": {
+        "value": "Nywele"
+      },
+      "th": {
+        "value": "ผม",
+        "romanization": "phom"
+      },
+      "tr": {
+        "value": "Saç"
+      },
+      "uk": {
+        "value": "Волосся",
+        "romanization": "Volossya"
+      },
+      "ur": {
+        "value": "بال",
+        "romanization": "bāl"
+      },
+      "uz": {
+        "value": "Soch"
+      },
+      "vi": {
+        "value": "Tóc"
+      },
+      "zh": {
+        "value": "头发",
+        "romanization": "tóufà"
+      }
+    },
+    "cheek": {
+      "ar": {
+        "value": "خد",
+        "romanization": "khadd"
+      },
+      "az": {
+        "value": "Yanaq"
+      },
+      "be": {
+        "value": "Шчака"
+      },
+      "bg": {
+        "value": "Буза",
+        "romanization": "Buza"
+      },
+      "bn": {
+        "value": "গাল",
+        "romanization": "gal"
+      },
+      "ca": {
+        "value": "Galta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Tvář"
+      },
+      "da": {
+        "value": "Kind",
+        "article": "en"
+      },
+      "de": {
+        "value": "Wange",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μάγουλο",
+        "article": "το",
+        "romanization": "Magoulo"
+      },
+      "en": {
+        "value": "Cheek"
+      },
+      "es": {
+        "value": "Mejilla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "گونه",
+        "romanization": "guneh"
+      },
+      "fi": {
+        "value": "Poski"
+      },
+      "fil": {
+        "value": "Pisngi"
+      },
+      "fr": {
+        "value": "Joue",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Leiceann"
+      },
+      "ha": {
+        "value": "Kunci"
+      },
+      "he": {
+        "value": "לחי",
+        "romanization": "lekhi"
+      },
+      "hi": {
+        "value": "गाल",
+        "romanization": "gāl"
+      },
+      "hu": {
+        "value": "Orca"
+      },
+      "hr": {
+        "value": "Obraz"
+      },
+      "id": {
+        "value": "Pipi"
+      },
+      "is": {
+        "value": "Kinn"
+      },
+      "it": {
+        "value": "Guancia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "頬",
+        "hiragana": "ほお",
+        "katakana": "ホオ",
+        "kanji": "頬",
+        "romanization": "hō"
+      },
+      "ko": {
+        "value": "뺨",
+        "romanization": "ppyam"
+      },
+      "lt": {
+        "value": "Skruostas"
+      },
+      "lv": {
+        "value": "Vaigs"
+      },
+      "mn": {
+        "value": "Хацар",
+        "romanization": "Khatsar"
+      },
+      "ms": {
+        "value": "Pipi"
+      },
+      "nb": {
+        "value": "Kinn",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Wang",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Policzek"
+      },
+      "pt-BR": {
+        "value": "Bochecha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bochecha",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Obraz"
+      },
+      "ru": {
+        "value": "Щека",
+        "romanization": "Shcheka"
+      },
+      "sk": {
+        "value": "Líce"
+      },
+      "sl": {
+        "value": "Lice"
+      },
+      "sq": {
+        "value": "Faqe"
+      },
+      "sv": {
+        "value": "Kind",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Shavu"
+      },
+      "th": {
+        "value": "แก้ม",
+        "romanization": "kaem"
+      },
+      "tr": {
+        "value": "Yanak"
+      },
+      "uk": {
+        "value": "Щока",
+        "romanization": "Shchoka"
+      },
+      "ur": {
+        "value": "گال",
+        "romanization": "gāl"
+      },
+      "uz": {
+        "value": "Yonoq"
+      },
+      "vi": {
+        "value": "Má"
+      },
+      "zh": {
+        "value": "脸颊",
+        "romanization": "liǎnjiá"
+      }
+    },
+    "forehead": {
+      "ar": {
+        "value": "جبهة",
+        "romanization": "jabha"
+      },
+      "az": {
+        "value": "Alın"
+      },
+      "be": {
+        "value": "Лоб"
+      },
+      "bg": {
+        "value": "Чело",
+        "romanization": "Chelo"
+      },
+      "bn": {
+        "value": "কপাল",
+        "romanization": "kopal"
+      },
+      "ca": {
+        "value": "Front",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Čelo"
+      },
+      "da": {
+        "value": "Pande",
+        "article": "en"
+      },
+      "de": {
+        "value": "Stirn",
+        "article": "die"
+      },
+      "el": {
+        "value": "Μέτωπο",
+        "article": "το",
+        "romanization": "Metopo"
+      },
+      "en": {
+        "value": "Forehead"
+      },
+      "es": {
+        "value": "Frente",
+        "article": "la"
+      },
+      "fa": {
+        "value": "پیشانی",
+        "romanization": "pishani"
+      },
+      "fi": {
+        "value": "Otsa"
+      },
+      "fil": {
+        "value": "Noo"
+      },
+      "fr": {
+        "value": "Front",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Éadan"
+      },
+      "ha": {
+        "value": "Goshi"
+      },
+      "he": {
+        "value": "מצח",
+        "romanization": "metsakh"
+      },
+      "hi": {
+        "value": "माथा",
+        "romanization": "māthā"
+      },
+      "hu": {
+        "value": "Homlok"
+      },
+      "hr": {
+        "value": "Čelo"
+      },
+      "id": {
+        "value": "Dahi"
+      },
+      "is": {
+        "value": "Enni"
+      },
+      "it": {
+        "value": "Fronte",
+        "article": "la"
+      },
+      "ja": {
+        "value": "おでこ",
+        "hiragana": "おでこ",
+        "katakana": "オデコ",
+        "romanization": "odeko"
+      },
+      "ko": {
+        "value": "이마",
+        "romanization": "ima"
+      },
+      "lt": {
+        "value": "Kakta"
+      },
+      "lv": {
+        "value": "Piere"
+      },
+      "mn": {
+        "value": "Дух",
+        "romanization": "Dukh"
+      },
+      "ms": {
+        "value": "Dahi"
+      },
+      "nb": {
+        "value": "Panne",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Voorhoofd",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Czoło"
+      },
+      "pt-BR": {
+        "value": "Testa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Testa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Frunte"
+      },
+      "ru": {
+        "value": "Лоб",
+        "romanization": "Lob"
+      },
+      "sk": {
+        "value": "Čelo"
+      },
+      "sl": {
+        "value": "Čelo"
+      },
+      "sq": {
+        "value": "Ballë"
+      },
+      "sv": {
+        "value": "Panna",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Paji la uso"
+      },
+      "th": {
+        "value": "หน้าผาก",
+        "romanization": "na phak"
+      },
+      "tr": {
+        "value": "Alın"
+      },
+      "uk": {
+        "value": "Лоб",
+        "romanization": "Lob"
+      },
+      "ur": {
+        "value": "پیشانی",
+        "romanization": "peshānī"
+      },
+      "uz": {
+        "value": "Peshona"
+      },
+      "vi": {
+        "value": "Trán"
+      },
+      "zh": {
+        "value": "前额",
+        "romanization": "qián'é"
+      }
+    },
+    "eyebrow": {
+      "with_image": true,
+      "ar": {
+        "value": "حاجب",
+        "romanization": "hajib"
+      },
+      "az": {
+        "value": "Qaş"
+      },
+      "be": {
+        "value": "Брова"
+      },
+      "bg": {
+        "value": "Вежда",
+        "romanization": "Vezhda"
+      },
+      "bn": {
+        "value": "ভ্রু",
+        "romanization": "bhru"
+      },
+      "ca": {
+        "value": "Cella",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Obočí"
+      },
+      "da": {
+        "value": "Øjenbryn",
+        "article": "et"
+      },
+      "de": {
+        "value": "Augenbraue",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φρύδι",
+        "article": "το",
+        "romanization": "Frydi"
+      },
+      "en": {
+        "value": "Eyebrow"
+      },
+      "es": {
+        "value": "Ceja",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ابرو",
+        "romanization": "abru"
+      },
+      "fi": {
+        "value": "Kulmakarva"
+      },
+      "fil": {
+        "value": "Kilay"
+      },
+      "fr": {
+        "value": "Sourcil",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Mala"
+      },
+      "ha": {
+        "value": "Gashin ido"
+      },
+      "he": {
+        "value": "גבה",
+        "romanization": "gaba"
+      },
+      "hi": {
+        "value": "भौं",
+        "romanization": "bhaun"
+      },
+      "hu": {
+        "value": "Szemöldök"
+      },
+      "hr": {
+        "value": "Obrva"
+      },
+      "id": {
+        "value": "Alis"
+      },
+      "is": {
+        "value": "Augabrún"
+      },
+      "it": {
+        "value": "Sopracciglio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "眉毛",
+        "hiragana": "まゆげ",
+        "katakana": "マユゲ",
+        "kanji": "眉毛",
+        "romanization": "mayuge"
+      },
+      "ko": {
+        "value": "눈썹",
+        "romanization": "nunsseop"
+      },
+      "lt": {
+        "value": "Antakis"
+      },
+      "lv": {
+        "value": "Uzacs"
+      },
+      "mn": {
+        "value": "Хөмсөг",
+        "romanization": "Khömsög"
+      },
+      "ms": {
+        "value": "Bulu kening"
+      },
+      "nb": {
+        "value": "Øyenbryn",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Wenkbrauw",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Brew"
+      },
+      "pt-BR": {
+        "value": "Sobrancelha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Sobrancelha",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sprânceană"
+      },
+      "ru": {
+        "value": "Бровь",
+        "romanization": "Brov"
+      },
+      "sk": {
+        "value": "Obočie"
+      },
+      "sl": {
+        "value": "Obrv"
+      },
+      "sq": {
+        "value": "Vetull"
+      },
+      "sv": {
+        "value": "Ögonbryn",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Nyusi"
+      },
+      "th": {
+        "value": "คิ้ว",
+        "romanization": "khio"
+      },
+      "tr": {
+        "value": "Kaş"
+      },
+      "uk": {
+        "value": "Брова",
+        "romanization": "Brova"
+      },
+      "ur": {
+        "value": "ابرو",
+        "romanization": "abrū"
+      },
+      "uz": {
+        "value": "Qosh"
+      },
+      "vi": {
+        "value": "Lông mày"
+      },
+      "zh": {
+        "value": "眉毛",
+        "romanization": "méimao"
+      }
+    },
+    "beard": {
+      "with_image": true,
+      "ar": {
+        "value": "لحية",
+        "romanization": "lihya"
+      },
+      "az": {
+        "value": "Saqqal"
+      },
+      "be": {
+        "value": "Барада"
+      },
+      "bg": {
+        "value": "Брада",
+        "romanization": "Brada"
+      },
+      "bn": {
+        "value": "দাড়ি",
+        "romanization": "daṛi"
+      },
+      "ca": {
+        "value": "Barba",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Vousy"
+      },
+      "da": {
+        "value": "Skæg",
+        "article": "et"
+      },
+      "de": {
+        "value": "Bart",
+        "article": "der"
+      },
+      "el": {
+        "value": "Γενειάδα",
+        "article": "η",
+        "romanization": "Geneiada"
+      },
+      "en": {
+        "value": "Beard"
+      },
+      "es": {
+        "value": "Barba",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ریش",
+        "romanization": "rish"
+      },
+      "fi": {
+        "value": "Parta"
+      },
+      "fil": {
+        "value": "Balbas"
+      },
+      "fr": {
+        "value": "Barbe",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Féasóg"
+      },
+      "ha": {
+        "value": "Gemu"
+      },
+      "he": {
+        "value": "זקן",
+        "romanization": "zakan"
+      },
+      "hi": {
+        "value": "दाढ़ी",
+        "romanization": "dāṛhī"
+      },
+      "hu": {
+        "value": "Szakáll"
+      },
+      "hr": {
+        "value": "Brada",
+        "description": "Dlake na licu"
+      },
+      "id": {
+        "value": "Janggut"
+      },
+      "is": {
+        "value": "Skegg"
+      },
+      "it": {
+        "value": "Barba",
+        "article": "la"
+      },
+      "ja": {
+        "value": "あごひげ",
+        "hiragana": "あごひげ",
+        "katakana": "アゴヒゲ",
+        "kanji": "顎髭",
+        "romanization": "agohige"
+      },
+      "ko": {
+        "value": "수염",
+        "romanization": "suyeom"
+      },
+      "lt": {
+        "value": "Barzda"
+      },
+      "lv": {
+        "value": "Bārda"
+      },
+      "mn": {
+        "value": "Сахал",
+        "description": "эрүүний үс / доод хэсэг",
+        "romanization": "Sakhal"
+      },
+      "ms": {
+        "value": "Janggut"
+      },
+      "nb": {
+        "value": "Skjegg",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Baard",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Broda"
+      },
+      "pt-BR": {
+        "value": "Barba",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Barba",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Barbă"
+      },
+      "ru": {
+        "value": "Борода",
+        "romanization": "Boroda"
+      },
+      "sk": {
+        "value": "Brada",
+        "description": "Mužské tvárové ochlpenie"
+      },
+      "sl": {
+        "value": "Brada",
+        "description": "obrazne dlake"
+      },
+      "sq": {
+        "value": "Mjekër",
+        "description": "Qimet në fytyrë"
+      },
+      "sv": {
+        "value": "Skägg",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Ndevu"
+      },
+      "th": {
+        "value": "เครา",
+        "romanization": "khrao"
+      },
+      "tr": {
+        "value": "Sakal"
+      },
+      "uk": {
+        "value": "Борода",
+        "romanization": "Boroda"
+      },
+      "ur": {
+        "value": "داڑھی",
+        "romanization": "dāṛhī"
+      },
+      "uz": {
+        "value": "Soqol"
+      },
+      "vi": {
+        "value": "Râu"
+      },
+      "zh": {
+        "value": "胡须",
+        "romanization": "húxū"
+      },
+      "not_applicable_to": [
+        "hr",
+        "sk",
+        "sl",
+        "sq"
+      ]
+    },
+    "chin": {
+      "with_image": true,
+      "ar": {
+        "value": "ذقن",
+        "romanization": "dhaqn"
+      },
+      "az": {
+        "value": "Çənə"
+      },
+      "be": {
+        "value": "Падбародак"
+      },
+      "bg": {
+        "value": "Брадичка",
+        "romanization": "Bradichka"
+      },
+      "bn": {
+        "value": "চিবুক",
+        "romanization": "chibuk"
+      },
+      "ca": {
+        "value": "Barbeta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Brada"
+      },
+      "da": {
+        "value": "Hage",
+        "article": "en"
+      },
+      "de": {
+        "value": "Kinn",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πιγούνι",
+        "article": "το",
+        "romanization": "Pigouni"
+      },
+      "en": {
+        "value": "Chin"
+      },
+      "es": {
+        "value": "Barbilla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "چانه",
+        "romanization": "chaneh"
+      },
+      "fi": {
+        "value": "Leuka"
+      },
+      "fil": {
+        "value": "Baba"
+      },
+      "fr": {
+        "value": "Menton",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Smig"
+      },
+      "ha": {
+        "value": "Ƙuƙuna"
+      },
+      "he": {
+        "value": "סנטר",
+        "romanization": "santer"
+      },
+      "hi": {
+        "value": "ठोड़ी",
+        "romanization": "ṭhoṛī"
+      },
+      "hu": {
+        "value": "Áll"
+      },
+      "hr": {
+        "value": "Brada",
+        "description": "Dio lica ispod usana"
+      },
+      "id": {
+        "value": "Dagu"
+      },
+      "is": {
+        "value": "Haka"
+      },
+      "it": {
+        "value": "Mento",
+        "article": "il"
+      },
+      "ja": {
+        "value": "あご",
+        "hiragana": "あご",
+        "katakana": "アゴ",
+        "kanji": "顎",
+        "romanization": "ago"
+      },
+      "ko": {
+        "value": "턱",
+        "romanization": "teok"
+      },
+      "lt": {
+        "value": "Smakras"
+      },
+      "lv": {
+        "value": "Zods"
+      },
+      "mn": {
+        "value": "Эрүү",
+        "romanization": "Erüü"
+      },
+      "ms": {
+        "value": "Dagu"
+      },
+      "nb": {
+        "value": "Hake",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Kin",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Podbródek"
+      },
+      "pt-BR": {
+        "value": "Queixo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Queixo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Bărbie"
+      },
+      "ru": {
+        "value": "Подбородок",
+        "romanization": "Podborodok"
+      },
+      "sk": {
+        "value": "Brada",
+        "description": "Spodná časť tváre"
+      },
+      "sl": {
+        "value": "Brada",
+        "description": "del obraza"
+      },
+      "sq": {
+        "value": "Mjekër",
+        "description": "Pjesa poshtë gojës"
+      },
+      "sv": {
+        "value": "Haka",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kidevu"
+      },
+      "th": {
+        "value": "คาง",
+        "romanization": "khang"
+      },
+      "tr": {
+        "value": "Çene"
+      },
+      "uk": {
+        "value": "Підборіддя",
+        "romanization": "Pidboriddya"
+      },
+      "ur": {
+        "value": "ٹھوڑی",
+        "romanization": "ṭhoṛī"
+      },
+      "uz": {
+        "value": "Iyak"
+      },
+      "vi": {
+        "value": "Cằm"
+      },
+      "zh": {
+        "value": "下巴",
+        "romanization": "xiàbā"
+      },
+      "not_applicable_to": [
+        "hr",
+        "sk",
+        "sl",
+        "sq"
+      ]
+    },
+    "beard_chin": {
+      "ar": {
+        "value": "لحية/ذقن",
+        "romanization": "lihya/dhaqn"
+      },
+      "az": {
+        "value": "Saqqal/Çənə"
+      },
+      "be": {
+        "value": "Барада/Падбародак"
+      },
+      "bg": {
+        "value": "Брада/Брадичка",
+        "romanization": "Brada/Bradichka"
+      },
+      "bn": {
+        "value": "দাড়ি/চিবুক",
+        "romanization": "daṛi/chibuk"
+      },
+      "ca": {
+        "value": "Barba/Barbeta"
+      },
+      "cs": {
+        "value": "Vousy/Brada"
+      },
+      "da": {
+        "value": "Skæg/Hage"
+      },
+      "de": {
+        "value": "Bart/Kinn"
+      },
+      "el": {
+        "value": "Γενειάδα/Πιγούνι",
+        "romanization": "Geneiada/Pigouni"
+      },
+      "en": {
+        "value": "Beard/Chin"
+      },
+      "es": {
+        "value": "Barba/Barbilla"
+      },
+      "fa": {
+        "value": "ریش/چانه",
+        "romanization": "rish/chaneh"
+      },
+      "fi": {
+        "value": "Parta/Leuka"
+      },
+      "fil": {
+        "value": "Balbas/Baba"
+      },
+      "fr": {
+        "value": "Barbe/Menton"
+      },
+      "ga": {
+        "value": "Féasóg/Smig"
+      },
+      "ha": {
+        "value": "Gemu/Ƙuƙuna"
+      },
+      "he": {
+        "value": "זקן/סנטר",
+        "romanization": "zakan/santer"
+      },
+      "hi": {
+        "value": "दाढ़ी/ठोड़ी",
+        "romanization": "dāṛhī/ṭhoṛī"
+      },
+      "hu": {
+        "value": "Szakáll/Áll"
+      },
+      "hr": {
+        "value": "Brada"
+      },
+      "id": {
+        "value": "Janggut/Dagu"
+      },
+      "is": {
+        "value": "Skegg/Haka"
+      },
+      "it": {
+        "value": "Barba/Mento"
+      },
+      "ja": {
+        "value": "あごひげ/あご",
+        "hiragana": "あごひげ/あご",
+        "katakana": "アゴヒゲ/アゴ",
+        "kanji": "顎髭/顎",
+        "romanization": "agohige/ago"
+      },
+      "ko": {
+        "value": "수염/턱",
+        "romanization": "suyeom/teok"
+      },
+      "lt": {
+        "value": "Barzda/Smakras"
+      },
+      "lv": {
+        "value": "Bārda/Zods"
+      },
+      "mn": {
+        "value": "Сахал/Эрүү",
+        "romanization": "Sakhal/Erüü"
+      },
+      "ms": {
+        "value": "Janggut/Dagu"
+      },
+      "nb": {
+        "value": "Skjegg/Hake"
+      },
+      "nl": {
+        "value": "Baard/Kin"
+      },
+      "pl": {
+        "value": "Broda/Podbródek"
+      },
+      "pt-BR": {
+        "value": "Barba/Queixo"
+      },
+      "pt-PT": {
+        "value": "Barba/Queixo"
+      },
+      "ro": {
+        "value": "Barbă/Bărbie"
+      },
+      "ru": {
+        "value": "Борода/Подбородок",
+        "romanization": "Boroda/Podborodok"
+      },
+      "sk": {
+        "value": "Brada"
+      },
+      "sl": {
+        "value": "Brada"
+      },
+      "sq": {
+        "value": "Mjekër"
+      },
+      "sv": {
+        "value": "Skägg/Haka"
+      },
+      "sw": {
+        "value": "Ndevu/Kidevu"
+      },
+      "th": {
+        "value": "เครา/คาง",
+        "romanization": "khrao/khang"
+      },
+      "tr": {
+        "value": "Sakal/Çene"
+      },
+      "uk": {
+        "value": "Борода/Підборіддя",
+        "romanization": "Boroda/Pidboriddya"
+      },
+      "ur": {
+        "value": "داڑھی/ٹھوڑی",
+        "romanization": "dāṛhī/ṭhoṛī"
+      },
+      "uz": {
+        "value": "Soqol/Iyak"
+      },
+      "vi": {
+        "value": "Râu/Cằm"
+      },
+      "zh": {
+        "value": "胡须/下巴",
+        "romanization": "húxū/xiàbā"
+      },
+      "not_applicable_to": [
+        "ar",
+        "az",
+        "be",
+        "bg",
+        "bn",
+        "ca",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fa",
+        "fi",
+        "fil",
+        "fr",
+        "ga",
+        "ha",
+        "he",
+        "hi",
+        "hu",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "ko",
+        "lt",
+        "lv",
+        "mn",
+        "ms",
+        "nb",
+        "nl",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "ru",
+        "sv",
+        "sw",
+        "th",
+        "tr",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "zh"
+      ]
+    },
+    "mustache": {
+      "with_image": true,
+      "ar": {
+        "value": "شارب",
+        "romanization": "sharib"
+      },
+      "az": {
+        "value": "Bığ"
+      },
+      "be": {
+        "value": "Вусы"
+      },
+      "bg": {
+        "value": "Мустаци",
+        "romanization": "Mustatsi"
+      },
+      "bn": {
+        "value": "গোঁফ",
+        "romanization": "gonph"
+      },
+      "ca": {
+        "value": "Bigoti",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Knír"
+      },
+      "da": {
+        "value": "Overskæg",
+        "article": "et"
+      },
+      "de": {
+        "value": "Schnurrbart",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μουστάκι",
+        "article": "το",
+        "romanization": "Moustaki"
+      },
+      "en": {
+        "value": "Mustache"
+      },
+      "es": {
+        "value": "Bigote",
+        "article": "el"
+      },
+      "fa": {
+        "value": "سبیل",
+        "romanization": "sibil"
+      },
+      "fi": {
+        "value": "Viikset"
+      },
+      "fil": {
+        "value": "Bigote"
+      },
+      "fr": {
+        "value": "Moustache",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Croiméal"
+      },
+      "ha": {
+        "value": "Gashin baki"
+      },
+      "he": {
+        "value": "שפם",
+        "romanization": "safam"
+      },
+      "hi": {
+        "value": "मूँछ",
+        "romanization": "mūnchh"
+      },
+      "hu": {
+        "value": "Bajusz"
+      },
+      "hr": {
+        "value": "Brkovi"
+      },
+      "id": {
+        "value": "Kumis"
+      },
+      "is": {
+        "value": "Yfirvaraskegg"
+      },
+      "it": {
+        "value": "Baffi",
+        "article": "i"
+      },
+      "ja": {
+        "value": "口ひげ",
+        "hiragana": "くちひげ",
+        "katakana": "クチヒゲ",
+        "kanji": "口髭",
+        "romanization": "kuchihige"
+      },
+      "ko": {
+        "value": "콧수염",
+        "romanization": "kotsuyeom"
+      },
+      "lt": {
+        "value": "Ūsai"
+      },
+      "lv": {
+        "value": "Ūsas"
+      },
+      "mn": {
+        "value": "Сахал",
+        "romanization": "Sakhal"
+      },
+      "ms": {
+        "value": "Misai"
+      },
+      "nb": {
+        "value": "Bart",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Snor",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wąsy"
+      },
+      "pt-BR": {
+        "value": "Bigode",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Bigode",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Mustață"
+      },
+      "ru": {
+        "value": "Усы",
+        "romanization": "Usy"
+      },
+      "sk": {
+        "value": "Fúzy"
+      },
+      "sl": {
+        "value": "Brki"
+      },
+      "sq": {
+        "value": "Mustaqe"
+      },
+      "sv": {
+        "value": "Mustasch",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Masharubu"
+      },
+      "th": {
+        "value": "หนวด",
+        "romanization": "nuat"
+      },
+      "tr": {
+        "value": "Bıyık"
+      },
+      "uk": {
+        "value": "Вуса",
+        "romanization": "Vusa"
+      },
+      "ur": {
+        "value": "مونچھ",
+        "romanization": "mūnchh"
+      },
+      "uz": {
+        "value": "Mo‘ylov"
+      },
+      "vi": {
+        "value": "Ria mép"
+      },
+      "zh": {
+        "value": "小胡子",
+        "romanization": "xiǎo húzi"
+      },
+      "not_applicable_to": [
+        "mn"
+      ]
+    }
+  }
+}

@@ -1,0 +1,2188 @@
+{
+  "default": {
+    "mayor": {
+      "ar": {
+        "value": "عمدة",
+        "romanization": "umda"
+      },
+      "az": {
+        "value": "Mer"
+      },
+      "be": {
+        "value": "Мэр"
+      },
+      "bg": {
+        "value": "Кмет",
+        "romanization": "Kmet"
+      },
+      "bn": {
+        "value": "মেয়র",
+        "romanization": "meyor"
+      },
+      "ca": {
+        "value": "Alcalde",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Starosta"
+      },
+      "da": {
+        "value": "Borgmester",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bürgermeister",
+        "article": "der"
+      },
+      "el": {
+        "value": "Δήμαρχος",
+        "article": "ο",
+        "romanization": "Dimarchos"
+      },
+      "en": {
+        "value": "Mayor"
+      },
+      "es": {
+        "value": "Alcalde",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شهردار",
+        "romanization": "shahrdar"
+      },
+      "fi": {
+        "value": "Pormestari"
+      },
+      "fil": {
+        "value": "Alkalde"
+      },
+      "fr": {
+        "value": "Maire",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Méara"
+      },
+      "ha": {
+        "value": "Magajin gari"
+      },
+      "he": {
+        "value": "ראש עיר",
+        "romanization": "rosh ir"
+      },
+      "hi": {
+        "value": "महापौर",
+        "romanization": "mahāpaur"
+      },
+      "hu": {
+        "value": "Polgármester"
+      },
+      "hr": {
+        "value": "Gradonačelnik"
+      },
+      "id": {
+        "value": "Wali kota"
+      },
+      "is": {
+        "value": "Borgarstjóri"
+      },
+      "it": {
+        "value": "Sindaco",
+        "article": "il"
+      },
+      "ja": {
+        "value": "市長",
+        "hiragana": "しちょう",
+        "katakana": "シチョウ",
+        "kanji": "市長",
+        "romanization": "shichō"
+      },
+      "ko": {
+        "value": "시장",
+        "romanization": "sijang"
+      },
+      "lt": {
+        "value": "Meras"
+      },
+      "lv": {
+        "value": "Mērs"
+      },
+      "mn": {
+        "value": "Хотын дарга",
+        "romanization": "Khotyn darga"
+      },
+      "ms": {
+        "value": "Datuk bandar"
+      },
+      "nb": {
+        "value": "Ordfører",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Burgemeester",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Burmistrz"
+      },
+      "pt-BR": {
+        "value": "Prefeito",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Presidente da câmara",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Primar"
+      },
+      "ru": {
+        "value": "Мэр",
+        "romanization": "Mer"
+      },
+      "sk": {
+        "value": "Starosta"
+      },
+      "sl": {
+        "value": "Župan"
+      },
+      "sq": {
+        "value": "Kryetar bashkie"
+      },
+      "sv": {
+        "value": "Borgmästare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Meya"
+      },
+      "th": {
+        "value": "นายกเทศมนตรี",
+        "romanization": "nayok thetsamontri"
+      },
+      "tr": {
+        "value": "Belediye başkanı"
+      },
+      "uk": {
+        "value": "Міський голова",
+        "romanization": "Miskyy holova"
+      },
+      "ur": {
+        "value": "میئر",
+        "romanization": "meyar"
+      },
+      "uz": {
+        "value": "Hokim"
+      },
+      "vi": {
+        "value": "Thị trưởng"
+      },
+      "zh": {
+        "value": "市长",
+        "romanization": "shìzhǎng"
+      }
+    },
+    "governor": {
+      "ar": {
+        "value": "حاكم",
+        "romanization": "hakim"
+      },
+      "az": {
+        "value": "Qubernator"
+      },
+      "be": {
+        "value": "Губернатар"
+      },
+      "bg": {
+        "value": "Губернатор",
+        "romanization": "Gubernator"
+      },
+      "bn": {
+        "value": "গভর্নর",
+        "romanization": "gobhornor"
+      },
+      "ca": {
+        "value": "Governador",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Guvernér"
+      },
+      "da": {
+        "value": "Guvernør",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gouverneur",
+        "article": "der"
+      },
+      "el": {
+        "value": "Κυβερνήτης",
+        "article": "ο",
+        "romanization": "Kyvernitis"
+      },
+      "en": {
+        "value": "Governor"
+      },
+      "es": {
+        "value": "Gobernador",
+        "article": "el"
+      },
+      "fa": {
+        "value": "فرماندار",
+        "romanization": "farmandar"
+      },
+      "fi": {
+        "value": "Kuvernööri"
+      },
+      "fil": {
+        "value": "Gobernador"
+      },
+      "fr": {
+        "value": "Gouverneur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Gobharnóir"
+      },
+      "ha": {
+        "value": "Gwamna"
+      },
+      "he": {
+        "value": "מושל",
+        "romanization": "moshel"
+      },
+      "hi": {
+        "value": "राज्यपाल",
+        "romanization": "rājyapāl"
+      },
+      "hu": {
+        "value": "Kormányzó"
+      },
+      "hr": {
+        "value": "Guverner"
+      },
+      "id": {
+        "value": "Gubernur"
+      },
+      "is": {
+        "value": "Ríkisstjóri"
+      },
+      "it": {
+        "value": "Governatore",
+        "article": "il"
+      },
+      "ja": {
+        "value": "知事",
+        "hiragana": "ちじ",
+        "katakana": "チジ",
+        "kanji": "知事",
+        "romanization": "chiji"
+      },
+      "ko": {
+        "value": "지사",
+        "romanization": "jisa"
+      },
+      "lt": {
+        "value": "Gubernatorius"
+      },
+      "lv": {
+        "value": "Gubernators"
+      },
+      "mn": {
+        "value": "Засаг дарга",
+        "romanization": "Zasag darga"
+      },
+      "ms": {
+        "value": "Gabenor"
+      },
+      "nb": {
+        "value": "Guvernør",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Gouverneur",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Gubernator"
+      },
+      "pt-BR": {
+        "value": "Governador",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Governador",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Guvernator"
+      },
+      "ru": {
+        "value": "Губернатор",
+        "romanization": "Gubernator"
+      },
+      "sk": {
+        "value": "Guvernér"
+      },
+      "sl": {
+        "value": "Guverner"
+      },
+      "sq": {
+        "value": "Guvernator"
+      },
+      "sv": {
+        "value": "Guvernör",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Gavana"
+      },
+      "th": {
+        "value": "ผู้ว่าราชการ",
+        "romanization": "phu wa ratchakan"
+      },
+      "tr": {
+        "value": "Vali"
+      },
+      "uk": {
+        "value": "Губернатор",
+        "romanization": "Hubernator"
+      },
+      "ur": {
+        "value": "گورنر",
+        "romanization": "gawarnar"
+      },
+      "uz": {
+        "value": "Gubernator"
+      },
+      "vi": {
+        "value": "Thống đốc"
+      },
+      "zh": {
+        "value": "州长",
+        "romanization": "zhōuzhǎng"
+      }
+    },
+    "prime_minister": {
+      "ar": {
+        "value": "رئيس الوزراء",
+        "romanization": "ra'is al-wuzara'"
+      },
+      "az": {
+        "value": "Baş nazir"
+      },
+      "be": {
+        "value": "Прэм’ер-міністр"
+      },
+      "bg": {
+        "value": "Министър-председател",
+        "romanization": "Ministar-predsedatel"
+      },
+      "bn": {
+        "value": "প্রধানমন্ত্রী",
+        "romanization": "prodhanmontri"
+      },
+      "ca": {
+        "value": "Primer ministre",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Předseda vlády"
+      },
+      "da": {
+        "value": "Statsminister",
+        "article": "en"
+      },
+      "de": {
+        "value": "Premierminister",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πρωθυπουργός",
+        "article": "ο",
+        "romanization": "Prothypourgos"
+      },
+      "en": {
+        "value": "Prime minister"
+      },
+      "es": {
+        "value": "Primer ministro",
+        "article": "el"
+      },
+      "fa": {
+        "value": "نخست‌وزیر",
+        "romanization": "nakhost-vazir"
+      },
+      "fi": {
+        "value": "Pääministeri"
+      },
+      "fil": {
+        "value": "Punong ministro"
+      },
+      "fr": {
+        "value": "Premier ministre",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Príomh-Aire"
+      },
+      "ha": {
+        "value": "Firayim minista"
+      },
+      "he": {
+        "value": "ראש ממשלה",
+        "romanization": "rosh memshala"
+      },
+      "hi": {
+        "value": "प्रधानमंत्री",
+        "romanization": "pradhānmantrī"
+      },
+      "hu": {
+        "value": "Miniszterelnök"
+      },
+      "hr": {
+        "value": "Premijer"
+      },
+      "id": {
+        "value": "Perdana Menteri"
+      },
+      "is": {
+        "value": "Forsætisráðherra"
+      },
+      "it": {
+        "value": "Primo ministro",
+        "article": "il"
+      },
+      "ja": {
+        "value": "総理大臣",
+        "hiragana": "そうりだいじん",
+        "katakana": "ソウリダイジン",
+        "kanji": "総理大臣",
+        "romanization": "sōridaijin"
+      },
+      "ko": {
+        "value": "총리",
+        "romanization": "chongni"
+      },
+      "lt": {
+        "value": "Ministras pirmininkas"
+      },
+      "lv": {
+        "value": "Ministru prezidents"
+      },
+      "mn": {
+        "value": "Ерөнхий сайд",
+        "romanization": "Yerönkhiy sayd"
+      },
+      "ms": {
+        "value": "Perdana Menteri"
+      },
+      "nb": {
+        "value": "Statsminister",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Premier",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Premier"
+      },
+      "pt-BR": {
+        "value": "Primeiro-ministro",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Primeiro-ministro",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Prim-ministru"
+      },
+      "ru": {
+        "value": "Премьер-министр",
+        "romanization": "Premyer-ministr"
+      },
+      "sk": {
+        "value": "Premiér"
+      },
+      "sl": {
+        "value": "Predsednik vlade"
+      },
+      "sq": {
+        "value": "Kryeministër"
+      },
+      "sv": {
+        "value": "Premiärminister",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Waziri mkuu"
+      },
+      "th": {
+        "value": "นายกรัฐมนตรี",
+        "romanization": "nayok ratthamontri"
+      },
+      "tr": {
+        "value": "Başbakan"
+      },
+      "uk": {
+        "value": "Прем’єр-міністр",
+        "romanization": "Premyer-ministr"
+      },
+      "ur": {
+        "value": "وزیر اعظم",
+        "romanization": "wazīr-e-azam"
+      },
+      "uz": {
+        "value": "Bosh vazir"
+      },
+      "vi": {
+        "value": "Thủ tướng"
+      },
+      "zh": {
+        "value": "总理",
+        "romanization": "zǒnglǐ"
+      }
+    },
+    "president": {
+      "ar": {
+        "value": "رئيس",
+        "romanization": "ra'is"
+      },
+      "az": {
+        "value": "Prezident"
+      },
+      "be": {
+        "value": "Прэзідэнт"
+      },
+      "bg": {
+        "value": "Президент",
+        "romanization": "Prezident"
+      },
+      "bn": {
+        "value": "রাষ্ট্রপতি",
+        "romanization": "rashṭropoti"
+      },
+      "ca": {
+        "value": "President",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Prezident"
+      },
+      "da": {
+        "value": "Præsident",
+        "article": "en"
+      },
+      "de": {
+        "value": "Präsident",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πρόεδρος",
+        "article": "ο",
+        "romanization": "Proedros"
+      },
+      "en": {
+        "value": "President"
+      },
+      "es": {
+        "value": "Presidente",
+        "article": "el"
+      },
+      "fa": {
+        "value": "رئیس جمهور",
+        "romanization": "ra'is-e jomhur"
+      },
+      "fi": {
+        "value": "Presidentti"
+      },
+      "fil": {
+        "value": "Pangulo"
+      },
+      "fr": {
+        "value": "Président",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Uachtarán"
+      },
+      "ha": {
+        "value": "Shugaban ƙasa"
+      },
+      "he": {
+        "value": "נשיא",
+        "romanization": "nasi"
+      },
+      "hi": {
+        "value": "राष्ट्रपति",
+        "romanization": "rāshṭrapati"
+      },
+      "hu": {
+        "value": "Elnök"
+      },
+      "hr": {
+        "value": "Predsjednik"
+      },
+      "id": {
+        "value": "Presiden"
+      },
+      "is": {
+        "value": "Forseti"
+      },
+      "it": {
+        "value": "Presidente",
+        "article": "il"
+      },
+      "ja": {
+        "value": "大統領",
+        "hiragana": "だいとうりょう",
+        "katakana": "ダイトウリョウ",
+        "kanji": "大統領",
+        "romanization": "daitōryō"
+      },
+      "ko": {
+        "value": "대통령",
+        "romanization": "daetongnyeong"
+      },
+      "lt": {
+        "value": "Prezidentas"
+      },
+      "lv": {
+        "value": "Prezidents"
+      },
+      "mn": {
+        "value": "Ерөнхийлөгч",
+        "romanization": "Yerönkhiylögch"
+      },
+      "ms": {
+        "value": "Presiden"
+      },
+      "nb": {
+        "value": "President",
+        "article": "en"
+      },
+      "nl": {
+        "value": "President",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Prezydent"
+      },
+      "pt-BR": {
+        "value": "Presidente",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Presidente",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Președinte"
+      },
+      "ru": {
+        "value": "Президент",
+        "romanization": "Prezident"
+      },
+      "sk": {
+        "value": "Prezident"
+      },
+      "sl": {
+        "value": "Predsednik"
+      },
+      "sq": {
+        "value": "President"
+      },
+      "sv": {
+        "value": "President",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Rais"
+      },
+      "th": {
+        "value": "ประธานาธิบดี",
+        "romanization": "prathanathibodi"
+      },
+      "tr": {
+        "value": "Cumhurbaşkanı"
+      },
+      "uk": {
+        "value": "Президент",
+        "romanization": "Prezydent"
+      },
+      "ur": {
+        "value": "صدر",
+        "romanization": "sadar"
+      },
+      "uz": {
+        "value": "Prezident"
+      },
+      "vi": {
+        "value": "Tổng thống"
+      },
+      "zh": {
+        "value": "总统",
+        "romanization": "zǒngtǒng"
+      }
+    },
+    "judge": {
+      "with_image": true,
+      "ar": {
+        "value": "قاضي",
+        "romanization": "qadi"
+      },
+      "az": {
+        "value": "Hakim"
+      },
+      "be": {
+        "value": "Суддзя"
+      },
+      "bg": {
+        "value": "Съдия",
+        "romanization": "Sadiya"
+      },
+      "bn": {
+        "value": "বিচারক",
+        "romanization": "bicharok"
+      },
+      "ca": {
+        "value": "Jutge",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Soudce"
+      },
+      "da": {
+        "value": "Dommer",
+        "article": "en"
+      },
+      "de": {
+        "value": "Richter",
+        "article": "der"
+      },
+      "el": {
+        "value": "Δικαστής",
+        "article": "ο",
+        "romanization": "Dikastis"
+      },
+      "en": {
+        "value": "Judge"
+      },
+      "es": {
+        "value": "Juez",
+        "article": "el"
+      },
+      "fa": {
+        "value": "قاضی",
+        "romanization": "ghazi"
+      },
+      "fi": {
+        "value": "Tuomari"
+      },
+      "fil": {
+        "value": "Hukom"
+      },
+      "fr": {
+        "value": "Juge",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Breitheamh"
+      },
+      "ha": {
+        "value": "Alƙali"
+      },
+      "he": {
+        "value": "שופט",
+        "romanization": "shofet"
+      },
+      "hi": {
+        "value": "न्यायाधीश",
+        "romanization": "nyāyādhīsh"
+      },
+      "hu": {
+        "value": "Bíró"
+      },
+      "hr": {
+        "value": "Sudac"
+      },
+      "id": {
+        "value": "Hakim"
+      },
+      "is": {
+        "value": "Dómari"
+      },
+      "it": {
+        "value": "Giudice",
+        "article": "il"
+      },
+      "ja": {
+        "value": "裁判官",
+        "hiragana": "さいばんかん",
+        "katakana": "サイバンカン",
+        "kanji": "裁判官",
+        "romanization": "saibankan"
+      },
+      "ko": {
+        "value": "판사",
+        "romanization": "pansa"
+      },
+      "lt": {
+        "value": "Teisėjas"
+      },
+      "lv": {
+        "value": "Tiesnesis"
+      },
+      "mn": {
+        "value": "Шүүгч",
+        "romanization": "Shüügch"
+      },
+      "ms": {
+        "value": "Hakim"
+      },
+      "nb": {
+        "value": "Dommer",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Rechter",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sędzia"
+      },
+      "pt-BR": {
+        "value": "Juiz",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Juiz",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Judecător"
+      },
+      "ru": {
+        "value": "Судья",
+        "romanization": "Sudya"
+      },
+      "sk": {
+        "value": "Sudca"
+      },
+      "sl": {
+        "value": "Sodnik"
+      },
+      "sq": {
+        "value": "Gjyqtar"
+      },
+      "sv": {
+        "value": "Domare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jaji"
+      },
+      "th": {
+        "value": "ผู้พิพากษา",
+        "romanization": "phu phiphaksa"
+      },
+      "tr": {
+        "value": "Hâkim"
+      },
+      "uk": {
+        "value": "Суддя",
+        "romanization": "Suddya"
+      },
+      "ur": {
+        "value": "جج",
+        "romanization": "jaj"
+      },
+      "uz": {
+        "value": "Sudya"
+      },
+      "vi": {
+        "value": "Quan tòa"
+      },
+      "zh": {
+        "value": "法官",
+        "romanization": "fǎguān"
+      }
+    },
+    "congress": {
+      "ar": {
+        "value": "كونجرس",
+        "romanization": "kunjris"
+      },
+      "az": {
+        "value": "Konqres"
+      },
+      "be": {
+        "value": "Кангрэс"
+      },
+      "bg": {
+        "value": "Конгрес",
+        "romanization": "Kongres"
+      },
+      "bn": {
+        "value": "সংসদ",
+        "romanization": "songsod"
+      },
+      "ca": {
+        "value": "Congrés",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Parlament"
+      },
+      "da": {
+        "value": "Kongres",
+        "article": "en"
+      },
+      "de": {
+        "value": "Parlament",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κογκρέσο",
+        "article": "το",
+        "romanization": "Kongreso"
+      },
+      "en": {
+        "value": "Congress"
+      },
+      "es": {
+        "value": "Congreso",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کنگره",
+        "romanization": "kongereh"
+      },
+      "fi": {
+        "value": "Kongressi"
+      },
+      "fil": {
+        "value": "Kongreso"
+      },
+      "fr": {
+        "value": "Congrès",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Comhdháil"
+      },
+      "ha": {
+        "value": "Majalisa"
+      },
+      "he": {
+        "value": "קונגרס",
+        "romanization": "kongres"
+      },
+      "hi": {
+        "value": "संसद",
+        "romanization": "sansad"
+      },
+      "hu": {
+        "value": "Országgyűlés"
+      },
+      "hr": {
+        "value": "Parlament"
+      },
+      "id": {
+        "value": "Kongres"
+      },
+      "is": {
+        "value": "Þing"
+      },
+      "it": {
+        "value": "Congresso",
+        "article": "il"
+      },
+      "ja": {
+        "value": "議会",
+        "hiragana": "ぎかい",
+        "katakana": "ギカイ",
+        "kanji": "議会",
+        "romanization": "gikai"
+      },
+      "ko": {
+        "value": "의회",
+        "romanization": "uihoe"
+      },
+      "lt": {
+        "value": "Parlamentas"
+      },
+      "lv": {
+        "value": "Kongress"
+      },
+      "mn": {
+        "value": "Парламент",
+        "romanization": "Parlament"
+      },
+      "ms": {
+        "value": "Kongres"
+      },
+      "nb": {
+        "value": "Parlament",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Parlement",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kongres"
+      },
+      "pt-BR": {
+        "value": "Congresso",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Parlamento",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Parlament"
+      },
+      "ru": {
+        "value": "Конгресс",
+        "romanization": "Kongress"
+      },
+      "sk": {
+        "value": "Parlament"
+      },
+      "sl": {
+        "value": "Parlament"
+      },
+      "sq": {
+        "value": "Kongres"
+      },
+      "sv": {
+        "value": "Parlament",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Bunge"
+      },
+      "th": {
+        "value": "สภานิติบัญญัติ",
+        "romanization": "sapha nitibanyat"
+      },
+      "tr": {
+        "value": "Meclis"
+      },
+      "uk": {
+        "value": "Конгрес",
+        "romanization": "Konhres"
+      },
+      "ur": {
+        "value": "کانگریس",
+        "romanization": "kāngres"
+      },
+      "uz": {
+        "value": "Kongress"
+      },
+      "vi": {
+        "value": "Quốc hội"
+      },
+      "zh": {
+        "value": "国会",
+        "romanization": "guóhuì"
+      }
+    },
+    "government": {
+      "ar": {
+        "value": "حكومة",
+        "romanization": "hukuma"
+      },
+      "az": {
+        "value": "Hökumət"
+      },
+      "be": {
+        "value": "Урад"
+      },
+      "bg": {
+        "value": "Правителство",
+        "romanization": "Pravitelstvo"
+      },
+      "bn": {
+        "value": "সরকার",
+        "romanization": "sorkar"
+      },
+      "ca": {
+        "value": "Govern",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Vláda"
+      },
+      "da": {
+        "value": "Regering",
+        "article": "en"
+      },
+      "de": {
+        "value": "Regierung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κυβέρνηση",
+        "article": "η",
+        "romanization": "Kyvernisi"
+      },
+      "en": {
+        "value": "Government"
+      },
+      "es": {
+        "value": "Gobierno",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دولت",
+        "romanization": "dowlat"
+      },
+      "fi": {
+        "value": "Hallitus"
+      },
+      "fil": {
+        "value": "Pamahalaan"
+      },
+      "fr": {
+        "value": "Gouvernement",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Rialtas"
+      },
+      "ha": {
+        "value": "Gwamnati"
+      },
+      "he": {
+        "value": "ממשלה",
+        "romanization": "memshala"
+      },
+      "hi": {
+        "value": "सरकार",
+        "romanization": "sarkār"
+      },
+      "hu": {
+        "value": "Kormány"
+      },
+      "hr": {
+        "value": "Vlada"
+      },
+      "id": {
+        "value": "Pemerintah"
+      },
+      "is": {
+        "value": "Ríkisstjórn"
+      },
+      "it": {
+        "value": "Governo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "政府",
+        "hiragana": "せいふ",
+        "katakana": "セイフ",
+        "kanji": "政府",
+        "romanization": "seifu"
+      },
+      "ko": {
+        "value": "정부",
+        "romanization": "jeongbu"
+      },
+      "lt": {
+        "value": "Vyriausybė"
+      },
+      "lv": {
+        "value": "Valdība"
+      },
+      "mn": {
+        "value": "Засгийн газар",
+        "romanization": "Zasgiyn gazar"
+      },
+      "ms": {
+        "value": "Kerajaan"
+      },
+      "nb": {
+        "value": "Regjering",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Regering",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Rząd"
+      },
+      "pt-BR": {
+        "value": "Governo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Governo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Guvern"
+      },
+      "ru": {
+        "value": "Правительство",
+        "romanization": "Pravitelstvo"
+      },
+      "sk": {
+        "value": "Vláda"
+      },
+      "sl": {
+        "value": "Vlada"
+      },
+      "sq": {
+        "value": "Qeveri"
+      },
+      "sv": {
+        "value": "Regering",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Serikali"
+      },
+      "th": {
+        "value": "รัฐบาล",
+        "romanization": "ratthaban"
+      },
+      "tr": {
+        "value": "Hükümet"
+      },
+      "uk": {
+        "value": "Уряд",
+        "romanization": "Uryad"
+      },
+      "ur": {
+        "value": "حکومت",
+        "romanization": "hukūmat"
+      },
+      "uz": {
+        "value": "Hukumat"
+      },
+      "vi": {
+        "value": "Chính phủ"
+      },
+      "zh": {
+        "value": "政府",
+        "romanization": "zhèngfǔ"
+      }
+    },
+    "constitution": {
+      "ar": {
+        "value": "دستور",
+        "romanization": "dustur"
+      },
+      "az": {
+        "value": "Konstitusiya"
+      },
+      "be": {
+        "value": "Канстытуцыя"
+      },
+      "bg": {
+        "value": "Конституция",
+        "romanization": "Konstitutsiya"
+      },
+      "bn": {
+        "value": "সংবিধান",
+        "romanization": "songbidhan"
+      },
+      "ca": {
+        "value": "Constitució",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Ústava"
+      },
+      "da": {
+        "value": "Forfatning",
+        "article": "en"
+      },
+      "de": {
+        "value": "Verfassung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σύνταγμα",
+        "article": "το",
+        "romanization": "Syndagma"
+      },
+      "en": {
+        "value": "Constitution"
+      },
+      "es": {
+        "value": "Constitución",
+        "article": "la"
+      },
+      "fa": {
+        "value": "قانون اساسی",
+        "romanization": "ghanun-e asasi"
+      },
+      "fi": {
+        "value": "Perustuslaki"
+      },
+      "fil": {
+        "value": "Saligang Batas"
+      },
+      "fr": {
+        "value": "Constitution",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Bunreacht"
+      },
+      "ha": {
+        "value": "Kundin tsarin mulki"
+      },
+      "he": {
+        "value": "חוקה",
+        "romanization": "khuka"
+      },
+      "hi": {
+        "value": "संविधान",
+        "romanization": "sanvidhān"
+      },
+      "hu": {
+        "value": "Alkotmány"
+      },
+      "hr": {
+        "value": "Ustav"
+      },
+      "id": {
+        "value": "Konstitusi"
+      },
+      "is": {
+        "value": "Stjórnarskrá"
+      },
+      "it": {
+        "value": "Costituzione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "憲法",
+        "hiragana": "けんぽう",
+        "katakana": "ケンポウ",
+        "kanji": "憲法",
+        "romanization": "kenpō"
+      },
+      "ko": {
+        "value": "헌법",
+        "romanization": "heonbeop"
+      },
+      "lt": {
+        "value": "Konstitucija"
+      },
+      "lv": {
+        "value": "Konstitūcija"
+      },
+      "mn": {
+        "value": "Үндсэн хууль",
+        "romanization": "Ündsen khuuli"
+      },
+      "ms": {
+        "value": "Perlembagaan"
+      },
+      "nb": {
+        "value": "Grunnlov",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Grondwet",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Konstytucja"
+      },
+      "pt-BR": {
+        "value": "Constituição",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Constituição",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Constituție"
+      },
+      "ru": {
+        "value": "Конституция",
+        "romanization": "Konstitutsiya"
+      },
+      "sk": {
+        "value": "Ústava"
+      },
+      "sl": {
+        "value": "Ustava"
+      },
+      "sq": {
+        "value": "Kushtetutë"
+      },
+      "sv": {
+        "value": "Grundlag",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Katiba"
+      },
+      "th": {
+        "value": "รัฐธรรมนูญ",
+        "romanization": "ratthathammanun"
+      },
+      "tr": {
+        "value": "Anayasa"
+      },
+      "uk": {
+        "value": "Конституція",
+        "romanization": "Konstytutsiya"
+      },
+      "ur": {
+        "value": "آئین",
+        "romanization": "āīn"
+      },
+      "uz": {
+        "value": "Konstitutsiya"
+      },
+      "vi": {
+        "value": "Hiến pháp"
+      },
+      "zh": {
+        "value": "宪法",
+        "romanization": "xiànfǎ"
+      }
+    },
+    "law": {
+      "ar": {
+        "value": "قانون",
+        "romanization": "qanun"
+      },
+      "az": {
+        "value": "Qanun"
+      },
+      "be": {
+        "value": "Закон"
+      },
+      "bg": {
+        "value": "Закон",
+        "romanization": "Zakon"
+      },
+      "bn": {
+        "value": "আইন",
+        "romanization": "ain"
+      },
+      "ca": {
+        "value": "Llei",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Zákon"
+      },
+      "da": {
+        "value": "Lov",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gesetz",
+        "article": "das"
+      },
+      "el": {
+        "value": "Νόμος",
+        "article": "ο",
+        "romanization": "Nomos"
+      },
+      "en": {
+        "value": "Law"
+      },
+      "es": {
+        "value": "Ley",
+        "article": "la"
+      },
+      "fa": {
+        "value": "قانون",
+        "romanization": "ghanun"
+      },
+      "fi": {
+        "value": "Laki"
+      },
+      "fil": {
+        "value": "Batas"
+      },
+      "fr": {
+        "value": "Loi",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Dlí"
+      },
+      "ha": {
+        "value": "Doka"
+      },
+      "he": {
+        "value": "חוק",
+        "romanization": "khok"
+      },
+      "hi": {
+        "value": "कानून",
+        "romanization": "kānūn"
+      },
+      "hu": {
+        "value": "Törvény"
+      },
+      "hr": {
+        "value": "Zakon"
+      },
+      "id": {
+        "value": "Hukum"
+      },
+      "is": {
+        "value": "Lög"
+      },
+      "it": {
+        "value": "Legge",
+        "article": "la"
+      },
+      "ja": {
+        "value": "法律",
+        "hiragana": "ほうりつ",
+        "katakana": "ホウリツ",
+        "kanji": "法律",
+        "romanization": "hōritsu"
+      },
+      "ko": {
+        "value": "법",
+        "romanization": "beop"
+      },
+      "lt": {
+        "value": "Įstatymas"
+      },
+      "lv": {
+        "value": "Likums"
+      },
+      "mn": {
+        "value": "Хууль",
+        "romanization": "Khuuli"
+      },
+      "ms": {
+        "value": "Undang-undang"
+      },
+      "nb": {
+        "value": "Lov",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Wet",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Prawo"
+      },
+      "pt-BR": {
+        "value": "Lei",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Lei",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Lege"
+      },
+      "ru": {
+        "value": "Закон",
+        "romanization": "Zakon"
+      },
+      "sk": {
+        "value": "Zákon"
+      },
+      "sl": {
+        "value": "Zakon"
+      },
+      "sq": {
+        "value": "Ligj"
+      },
+      "sv": {
+        "value": "Lag",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sheria"
+      },
+      "th": {
+        "value": "กฎหมาย",
+        "romanization": "kotmai"
+      },
+      "tr": {
+        "value": "Kanun"
+      },
+      "uk": {
+        "value": "Закон",
+        "romanization": "Zakon"
+      },
+      "ur": {
+        "value": "قانون",
+        "romanization": "qānūn"
+      },
+      "uz": {
+        "value": "Qonun"
+      },
+      "vi": {
+        "value": "Luật"
+      },
+      "zh": {
+        "value": "法律",
+        "romanization": "fǎlǜ"
+      }
+    },
+    "legislation": {
+      "ar": {
+        "value": "تشريع",
+        "romanization": "tashri'"
+      },
+      "az": {
+        "value": "Qanunvericilik"
+      },
+      "be": {
+        "value": "Заканадаўства"
+      },
+      "bg": {
+        "value": "Законодателство",
+        "romanization": "Zakonodatelstvo"
+      },
+      "bn": {
+        "value": "আইনপ্রণয়ন",
+        "romanization": "ainopronoyon"
+      },
+      "ca": {
+        "value": "Legislació",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Legislativa"
+      },
+      "da": {
+        "value": "Lovgivning",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gesetzgebung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Νομοθεσία",
+        "article": "η",
+        "romanization": "Nomothesia"
+      },
+      "en": {
+        "value": "Legislation"
+      },
+      "es": {
+        "value": "Legislación",
+        "article": "la"
+      },
+      "fa": {
+        "value": "قانون‌گذاری",
+        "romanization": "ghanun-gozari"
+      },
+      "fi": {
+        "value": "Lainsäädäntö"
+      },
+      "fil": {
+        "value": "Lehislasyon"
+      },
+      "fr": {
+        "value": "Législation",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Reachtaíocht"
+      },
+      "ha": {
+        "value": "Dokoki"
+      },
+      "he": {
+        "value": "חקיקה",
+        "romanization": "khakika"
+      },
+      "hi": {
+        "value": "विधान",
+        "romanization": "vidhān"
+      },
+      "hu": {
+        "value": "Jogszabályok"
+      },
+      "hr": {
+        "value": "Zakonodavstvo"
+      },
+      "id": {
+        "value": "Undang-undang"
+      },
+      "is": {
+        "value": "Löggjöf"
+      },
+      "it": {
+        "value": "Legislazione",
+        "article": "la"
+      },
+      "ja": {
+        "value": "立法",
+        "hiragana": "りっぽう",
+        "katakana": "リッポウ",
+        "kanji": "立法",
+        "romanization": "rippō"
+      },
+      "ko": {
+        "value": "입법",
+        "romanization": "ipbeop"
+      },
+      "lt": {
+        "value": "Teisės aktai"
+      },
+      "lv": {
+        "value": "Likumdošana"
+      },
+      "mn": {
+        "value": "Хууль тогтоомж",
+        "romanization": "Khuuli togtoomj"
+      },
+      "ms": {
+        "value": "Perundangan"
+      },
+      "nb": {
+        "value": "Lovgivning"
+      },
+      "nl": {
+        "value": "Wetgeving",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ustawodawstwo"
+      },
+      "pt-BR": {
+        "value": "Legislação",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Legislação",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Legislație"
+      },
+      "ru": {
+        "value": "Законодательство",
+        "romanization": "Zakonodatelstvo"
+      },
+      "sk": {
+        "value": "Legislatíva"
+      },
+      "sl": {
+        "value": "Zakonodaja"
+      },
+      "sq": {
+        "value": "Legjislacion"
+      },
+      "sv": {
+        "value": "Lagstiftning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Utungaji sheria"
+      },
+      "th": {
+        "value": "การตรากฎหมาย",
+        "romanization": "kan tra kotmai"
+      },
+      "tr": {
+        "value": "Mevzuat"
+      },
+      "uk": {
+        "value": "Законодавство",
+        "romanization": "Zakonodavstvo"
+      },
+      "ur": {
+        "value": "قانون سازی",
+        "romanization": "qānūn sāzī"
+      },
+      "uz": {
+        "value": "Qonunchilik"
+      },
+      "vi": {
+        "value": "Pháp luật"
+      },
+      "zh": {
+        "value": "立法",
+        "romanization": "lìfǎ"
+      }
+    },
+    "election": {
+      "ar": {
+        "value": "انتخاب",
+        "romanization": "intikhab"
+      },
+      "az": {
+        "value": "Seçki"
+      },
+      "be": {
+        "value": "Выбары"
+      },
+      "bg": {
+        "value": "Избори",
+        "romanization": "Izbori"
+      },
+      "bn": {
+        "value": "নির্বাচন",
+        "romanization": "nirbachon"
+      },
+      "ca": {
+        "value": "Elecció",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Volby"
+      },
+      "da": {
+        "value": "Valg",
+        "article": "et"
+      },
+      "de": {
+        "value": "Wahl",
+        "article": "die"
+      },
+      "el": {
+        "value": "Εκλογές",
+        "article": "οι",
+        "romanization": "Ekloges"
+      },
+      "en": {
+        "value": "Election"
+      },
+      "es": {
+        "value": "Elección",
+        "article": "la"
+      },
+      "fa": {
+        "value": "انتخابات",
+        "romanization": "entekhabat"
+      },
+      "fi": {
+        "value": "Vaalit"
+      },
+      "fil": {
+        "value": "Halalan"
+      },
+      "fr": {
+        "value": "Élection",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Toghchán"
+      },
+      "ha": {
+        "value": "Zaɓe"
+      },
+      "he": {
+        "value": "בחירות",
+        "romanization": "bekhirot"
+      },
+      "hi": {
+        "value": "चुनाव",
+        "romanization": "chunāv"
+      },
+      "hu": {
+        "value": "Választás"
+      },
+      "hr": {
+        "value": "Izbori"
+      },
+      "id": {
+        "value": "Pemilihan"
+      },
+      "is": {
+        "value": "Kosning"
+      },
+      "it": {
+        "value": "Elezione",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "選挙",
+        "hiragana": "せんきょ",
+        "katakana": "センキョ",
+        "kanji": "選挙",
+        "romanization": "senkyo"
+      },
+      "ko": {
+        "value": "선거",
+        "romanization": "seongeo"
+      },
+      "lt": {
+        "value": "Rinkimai"
+      },
+      "lv": {
+        "value": "Vēlēšanas"
+      },
+      "mn": {
+        "value": "Сонгууль",
+        "romanization": "Songuuli"
+      },
+      "ms": {
+        "value": "Pilihan raya"
+      },
+      "nb": {
+        "value": "Valg",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Verkiezing",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wybory"
+      },
+      "pt-BR": {
+        "value": "Eleição",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Eleição",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Alegeri"
+      },
+      "ru": {
+        "value": "Выборы",
+        "romanization": "Vybory"
+      },
+      "sk": {
+        "value": "Voľby"
+      },
+      "sl": {
+        "value": "Volitve"
+      },
+      "sq": {
+        "value": "Zgjedhje"
+      },
+      "sv": {
+        "value": "Val",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Uchaguzi"
+      },
+      "th": {
+        "value": "การเลือกตั้ง",
+        "romanization": "kan lueaktang"
+      },
+      "tr": {
+        "value": "Seçim"
+      },
+      "uk": {
+        "value": "Вибори",
+        "romanization": "Vybory"
+      },
+      "ur": {
+        "value": "انتخاب",
+        "romanization": "intikhāb"
+      },
+      "uz": {
+        "value": "Saylov"
+      },
+      "vi": {
+        "value": "Cuộc bầu cử"
+      },
+      "zh": {
+        "value": "选举",
+        "romanization": "xuǎnjǔ"
+      }
+    },
+    "vote": {
+      "ar": {
+        "value": "تصويت",
+        "romanization": "taswit"
+      },
+      "az": {
+        "value": "Səs"
+      },
+      "be": {
+        "value": "Галасаванне"
+      },
+      "bg": {
+        "value": "Гласуване",
+        "romanization": "Glasuvane"
+      },
+      "bn": {
+        "value": "ভোট",
+        "romanization": "bhoṭ"
+      },
+      "ca": {
+        "value": "Vot",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Hlas"
+      },
+      "da": {
+        "value": "Stemme",
+        "article": "en"
+      },
+      "de": {
+        "value": "Stimme",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ψήφος",
+        "article": "η",
+        "romanization": "Psifos"
+      },
+      "en": {
+        "value": "Vote"
+      },
+      "es": {
+        "value": "Voto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "رأی",
+        "romanization": "ra'i"
+      },
+      "fi": {
+        "value": "Äänestys"
+      },
+      "fil": {
+        "value": "Boto"
+      },
+      "fr": {
+        "value": "Vote",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Vóta"
+      },
+      "ha": {
+        "value": "Ƙuri’a"
+      },
+      "he": {
+        "value": "הצבעה",
+        "romanization": "hatsba'a"
+      },
+      "hi": {
+        "value": "वोट",
+        "romanization": "voṭ"
+      },
+      "hu": {
+        "value": "Szavazat"
+      },
+      "hr": {
+        "value": "Glas"
+      },
+      "id": {
+        "value": "Suara"
+      },
+      "is": {
+        "value": "Atkvæði"
+      },
+      "it": {
+        "value": "Voto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "投票",
+        "hiragana": "とうひょう",
+        "katakana": "トウヒョウ",
+        "kanji": "投票",
+        "romanization": "tōhyō"
+      },
+      "ko": {
+        "value": "투표",
+        "romanization": "tupyo"
+      },
+      "lt": {
+        "value": "Balsas"
+      },
+      "lv": {
+        "value": "Balss"
+      },
+      "mn": {
+        "value": "Санал",
+        "romanization": "Sanal"
+      },
+      "ms": {
+        "value": "Undi"
+      },
+      "nb": {
+        "value": "Stemme",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Stem",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Głosowanie"
+      },
+      "pt-BR": {
+        "value": "Voto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Voto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Vot"
+      },
+      "ru": {
+        "value": "Голос",
+        "romanization": "Golos"
+      },
+      "sk": {
+        "value": "Hlas"
+      },
+      "sl": {
+        "value": "Glas"
+      },
+      "sq": {
+        "value": "Votë"
+      },
+      "sv": {
+        "value": "Röst",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kura"
+      },
+      "th": {
+        "value": "ลงคะแนนเสียง",
+        "romanization": "long khanaen siang"
+      },
+      "tr": {
+        "value": "Oy"
+      },
+      "uk": {
+        "value": "Голос",
+        "romanization": "Holos"
+      },
+      "ur": {
+        "value": "ووٹ",
+        "romanization": "voṭ"
+      },
+      "uz": {
+        "value": "Ovoz berish"
+      },
+      "vi": {
+        "value": "Bỏ phiếu"
+      },
+      "zh": {
+        "value": "投票",
+        "romanization": "tóupiào"
+      }
+    }
+  }
+}

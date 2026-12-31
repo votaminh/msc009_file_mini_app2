@@ -1,0 +1,1815 @@
+{
+  "default": {
+    "flight": {
+      "ar": {
+        "value": "رحلة جوية",
+        "romanization": "rihla jawwiya"
+      },
+      "az": {
+        "value": "Uçuş"
+      },
+      "be": {
+        "value": "Рэйс"
+      },
+      "bg": {
+        "value": "Полет",
+        "romanization": "Polet"
+      },
+      "bn": {
+        "value": "ফ্লাইট",
+        "romanization": "phlaiṭ"
+      },
+      "ca": {
+        "value": "Vol",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Let"
+      },
+      "da": {
+        "value": "Flyvning",
+        "article": "en"
+      },
+      "de": {
+        "value": "Flug",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πτήση",
+        "article": "η",
+        "romanization": "Ptisi"
+      },
+      "en": {
+        "value": "Flight"
+      },
+      "es": {
+        "value": "Vuelo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پرواز",
+        "romanization": "parvaz"
+      },
+      "fi": {
+        "value": "Lento"
+      },
+      "fil": {
+        "value": "Flight"
+      },
+      "fr": {
+        "value": "Vol",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Eitilt"
+      },
+      "ha": {
+        "value": "Jirgin sama"
+      },
+      "he": {
+        "value": "טיסה",
+        "romanization": "tisa"
+      },
+      "hi": {
+        "value": "उड़ान",
+        "romanization": "uṛān"
+      },
+      "hu": {
+        "value": "Repülőjárat"
+      },
+      "hr": {
+        "value": "Let"
+      },
+      "id": {
+        "value": "Penerbangan"
+      },
+      "is": {
+        "value": "Flug"
+      },
+      "it": {
+        "value": "Volo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "フライト",
+        "hiragana": "ふらいと",
+        "katakana": "フライト",
+        "romanization": "furaito"
+      },
+      "ko": {
+        "value": "항공편",
+        "romanization": "hanggongpyeon"
+      },
+      "lt": {
+        "value": "Skrydis"
+      },
+      "lv": {
+        "value": "Lidojums"
+      },
+      "mn": {
+        "value": "Нислэг",
+        "romanization": "Nisleg"
+      },
+      "ms": {
+        "value": "Penerbangan"
+      },
+      "nb": {
+        "value": "Flytur",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vlucht",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lot"
+      },
+      "pt-BR": {
+        "value": "Voo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Voo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Zbor"
+      },
+      "ru": {
+        "value": "Рейс",
+        "romanization": "Reys"
+      },
+      "sk": {
+        "value": "Let"
+      },
+      "sl": {
+        "value": "Let"
+      },
+      "sq": {
+        "value": "Fluturim"
+      },
+      "sv": {
+        "value": "Flyg",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Safari ya ndege"
+      },
+      "th": {
+        "value": "เที่ยวบิน",
+        "romanization": "thiao bin"
+      },
+      "tr": {
+        "value": "Uçuş"
+      },
+      "uk": {
+        "value": "Рейс",
+        "romanization": "Reys"
+      },
+      "ur": {
+        "value": "پرواز",
+        "romanization": "parwāz"
+      },
+      "uz": {
+        "value": "Parvoz"
+      },
+      "vi": {
+        "value": "Chuyến bay"
+      },
+      "zh": {
+        "value": "航班",
+        "romanization": "hángbān"
+      }
+    },
+    "seat_belt": {
+      "ar": {
+        "value": "حزام الأمان",
+        "romanization": "hizam al-aman"
+      },
+      "az": {
+        "value": "Təhlükəsizlik kəməri"
+      },
+      "be": {
+        "value": "Пояс бяспекі"
+      },
+      "bg": {
+        "value": "Предпазен колан",
+        "romanization": "Predpazen kolan"
+      },
+      "bn": {
+        "value": "সিট বেল্ট",
+        "romanization": "siṭ belṭ"
+      },
+      "ca": {
+        "value": "Cinturó de seguretat",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Bezpečnostní pás"
+      },
+      "da": {
+        "value": "Sikkerhedssele",
+        "article": "en"
+      },
+      "de": {
+        "value": "Sicherheitsgurt",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ζώνη ασφαλείας",
+        "article": "η",
+        "romanization": "Zoni asfaleias"
+      },
+      "en": {
+        "value": "Seat belt"
+      },
+      "es": {
+        "value": "Cinturón de seguridad",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کمربند ایمنی",
+        "romanization": "kamarband-e imeni"
+      },
+      "fi": {
+        "value": "Turvavyö"
+      },
+      "fil": {
+        "value": "Seatbelt"
+      },
+      "fr": {
+        "value": "Ceinture de sécurité",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Crios sábhála"
+      },
+      "ha": {
+        "value": "Bel ɗin tsaro"
+      },
+      "he": {
+        "value": "חגורת בטיחות",
+        "romanization": "khagorat betikhut"
+      },
+      "hi": {
+        "value": "सीट बेल्ट",
+        "romanization": "sīṭ belṭ"
+      },
+      "hu": {
+        "value": "Biztonsági öv"
+      },
+      "hr": {
+        "value": "Sigurnosni pojas"
+      },
+      "id": {
+        "value": "Sabuk pengaman"
+      },
+      "is": {
+        "value": "Öryggisbelti"
+      },
+      "it": {
+        "value": "Cintura di sicurezza",
+        "article": "la"
+      },
+      "ja": {
+        "value": "シートベルト",
+        "hiragana": "しーとべると",
+        "katakana": "シートベルト",
+        "romanization": "shītoberuto"
+      },
+      "ko": {
+        "value": "안전벨트",
+        "romanization": "anjeonbelteu"
+      },
+      "lt": {
+        "value": "Saugos diržas"
+      },
+      "lv": {
+        "value": "Drošības josta"
+      },
+      "mn": {
+        "value": "Суудлын бүс",
+        "romanization": "Suudlyn büs"
+      },
+      "ms": {
+        "value": "Tali pinggang keledar"
+      },
+      "nb": {
+        "value": "Sikkerhetsbelte",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Veiligheidsgordel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pas bezpieczeństwa"
+      },
+      "pt-BR": {
+        "value": "Cinto de segurança",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cinto de segurança",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Centură de siguranță"
+      },
+      "ru": {
+        "value": "Ремень безопасности",
+        "romanization": "Remen bezopasnosti"
+      },
+      "sk": {
+        "value": "Bezpečnostný pás"
+      },
+      "sl": {
+        "value": "Varnostni pas"
+      },
+      "sq": {
+        "value": "Rrip sigurie"
+      },
+      "sv": {
+        "value": "Säkerhetsbälte",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Mkanda wa usalama"
+      },
+      "th": {
+        "value": "เข็มขัดนิรภัย",
+        "romanization": "khem khat niraphai"
+      },
+      "tr": {
+        "value": "Emniyet kemeri"
+      },
+      "uk": {
+        "value": "Ремінь безпеки",
+        "romanization": "Remin bezpeky"
+      },
+      "ur": {
+        "value": "سیٹ بیلٹ",
+        "romanization": "sīṭ belṭ"
+      },
+      "uz": {
+        "value": "Xavfsizlik kamari"
+      },
+      "vi": {
+        "value": "Dây an toàn"
+      },
+      "zh": {
+        "value": "安全带",
+        "romanization": "ānquándài"
+      }
+    },
+    "takeoff": {
+      "ar": {
+        "value": "إقلاع",
+        "romanization": "iqla'"
+      },
+      "az": {
+        "value": "Uçuşa qalxma"
+      },
+      "be": {
+        "value": "Узлёт"
+      },
+      "bg": {
+        "value": "Излитане",
+        "romanization": "Izlitane"
+      },
+      "bn": {
+        "value": "টেকঅফ",
+        "romanization": "ṭekoph"
+      },
+      "ca": {
+        "value": "Enlairament",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Vzlet"
+      },
+      "da": {
+        "value": "Start",
+        "article": "en"
+      },
+      "de": {
+        "value": "Start",
+        "article": "der"
+      },
+      "el": {
+        "value": "Απογείωση",
+        "article": "η",
+        "romanization": "Apogeiosi"
+      },
+      "en": {
+        "value": "Takeoff"
+      },
+      "es": {
+        "value": "Despegue",
+        "article": "el"
+      },
+      "fa": {
+        "value": "برخاست",
+        "romanization": "barkhast"
+      },
+      "fi": {
+        "value": "Lentoonlähtö"
+      },
+      "fil": {
+        "value": "Takeoff"
+      },
+      "fr": {
+        "value": "Décollage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Éirí de thalamh"
+      },
+      "ha": {
+        "value": "Tashi sama"
+      },
+      "he": {
+        "value": "המראה",
+        "romanization": "hamra'a"
+      },
+      "hi": {
+        "value": "टेकऑफ़",
+        "romanization": "ṭekof"
+      },
+      "hu": {
+        "value": "Felszállás"
+      },
+      "hr": {
+        "value": "Polijetanje"
+      },
+      "id": {
+        "value": "Lepas landas"
+      },
+      "is": {
+        "value": "Flugtak"
+      },
+      "it": {
+        "value": "Decollo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "離陸",
+        "hiragana": "りりく",
+        "katakana": "リリク",
+        "kanji": "離陸",
+        "romanization": "ririku"
+      },
+      "ko": {
+        "value": "이륙",
+        "romanization": "iryuk"
+      },
+      "lt": {
+        "value": "Pakilimas"
+      },
+      "lv": {
+        "value": "Pacelšanās"
+      },
+      "mn": {
+        "value": "Хөөрөлт",
+        "romanization": "Khöörölt"
+      },
+      "ms": {
+        "value": "Berlepas"
+      },
+      "nb": {
+        "value": "Letting",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Opstijgen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Start"
+      },
+      "pt-BR": {
+        "value": "Decolagem",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Descolagem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Decolare"
+      },
+      "ru": {
+        "value": "Взлёт",
+        "romanization": "Vzlët"
+      },
+      "sk": {
+        "value": "Vzlet"
+      },
+      "sl": {
+        "value": "Vzlet"
+      },
+      "sq": {
+        "value": "Ngritje"
+      },
+      "sv": {
+        "value": "Start",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kupaa"
+      },
+      "th": {
+        "value": "การบินขึ้น",
+        "romanization": "kan bin khuen"
+      },
+      "tr": {
+        "value": "Kalkış"
+      },
+      "uk": {
+        "value": "Зліт",
+        "romanization": "Zlit"
+      },
+      "ur": {
+        "value": "ٹیک آف",
+        "romanization": "ṭek āf"
+      },
+      "uz": {
+        "value": "Uchish"
+      },
+      "vi": {
+        "value": "Cất cánh"
+      },
+      "zh": {
+        "value": "起飞",
+        "romanization": "qǐfēi"
+      }
+    },
+    "turbulence": {
+      "ar": {
+        "value": "مطبات هوائية",
+        "romanization": "matabbat hawa'iyya"
+      },
+      "az": {
+        "value": "Turbulensiya"
+      },
+      "be": {
+        "value": "Турбулентнасць"
+      },
+      "bg": {
+        "value": "Турбуленция",
+        "romanization": "Turbulentsiya"
+      },
+      "bn": {
+        "value": "টার্বুলেন্স",
+        "romanization": "ṭarbulens"
+      },
+      "ca": {
+        "value": "Turbulència",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Turbulence"
+      },
+      "da": {
+        "value": "Turbulens"
+      },
+      "de": {
+        "value": "Turbulenzen",
+        "article": "die"
+      },
+      "el": {
+        "value": "Αναταράξεις",
+        "article": "οι",
+        "romanization": "Anataraxeis"
+      },
+      "en": {
+        "value": "Turbulence"
+      },
+      "es": {
+        "value": "Turbulencia",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تلاطم هوایی",
+        "romanization": "talatom-e havayi"
+      },
+      "fi": {
+        "value": "Turbulenssi"
+      },
+      "fil": {
+        "value": "Turbulence"
+      },
+      "fr": {
+        "value": "Turbulence",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Suaiteacht"
+      },
+      "ha": {
+        "value": "Girgizar iska"
+      },
+      "he": {
+        "value": "טורבולנציה",
+        "romanization": "turbulentsia"
+      },
+      "hi": {
+        "value": "टर्ब्युलेंस",
+        "romanization": "ṭarbyulens"
+      },
+      "hu": {
+        "value": "Turbulencia"
+      },
+      "hr": {
+        "value": "Turbulencija"
+      },
+      "id": {
+        "value": "Turbulensi"
+      },
+      "is": {
+        "value": "Ókyrrð"
+      },
+      "it": {
+        "value": "Turbolenza",
+        "article": "la"
+      },
+      "ja": {
+        "value": "乱気流",
+        "hiragana": "らんきりゅう",
+        "katakana": "ランキリュウ",
+        "kanji": "乱気流",
+        "romanization": "rankiryū"
+      },
+      "ko": {
+        "value": "난기류",
+        "romanization": "nangiryu"
+      },
+      "lt": {
+        "value": "Turbulencija"
+      },
+      "lv": {
+        "value": "Turbulence"
+      },
+      "mn": {
+        "value": "Донсолгоо",
+        "romanization": "Donsolgoo"
+      },
+      "ms": {
+        "value": "Turbulens"
+      },
+      "nb": {
+        "value": "Turbulens"
+      },
+      "nl": {
+        "value": "Turbulentie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Turbulencja"
+      },
+      "pt-BR": {
+        "value": "Turbulência",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Turbulência",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Turbulență"
+      },
+      "ru": {
+        "value": "Турбулентность",
+        "romanization": "Turbulentnost"
+      },
+      "sk": {
+        "value": "Turbulencia"
+      },
+      "sl": {
+        "value": "Turbulenca"
+      },
+      "sq": {
+        "value": "Turbullim"
+      },
+      "sv": {
+        "value": "Turbulens"
+      },
+      "sw": {
+        "value": "Mtikisiko wa hewa"
+      },
+      "th": {
+        "value": "ความปั่นป่วนของอากาศ",
+        "romanization": "khwam pan puan khong akat"
+      },
+      "tr": {
+        "value": "Türbülans"
+      },
+      "uk": {
+        "value": "Турбулентність",
+        "romanization": "Turbulentnist"
+      },
+      "ur": {
+        "value": "ہوا کے جھٹکے",
+        "romanization": "hawā ke jhaṭke"
+      },
+      "uz": {
+        "value": "Turbulensiya"
+      },
+      "vi": {
+        "value": "Nhiễu động"
+      },
+      "zh": {
+        "value": "颠簸",
+        "romanization": "diānbǒ"
+      }
+    },
+    "landing": {
+      "ar": {
+        "value": "هبوط",
+        "romanization": "hubut"
+      },
+      "az": {
+        "value": "Eniş"
+      },
+      "be": {
+        "value": "Пасадка"
+      },
+      "bg": {
+        "value": "Кацане",
+        "romanization": "Katsane"
+      },
+      "bn": {
+        "value": "অবতরণ",
+        "romanization": "obotoron"
+      },
+      "ca": {
+        "value": "Aterratge",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Přistání"
+      },
+      "da": {
+        "value": "Landing",
+        "article": "en"
+      },
+      "de": {
+        "value": "Landung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Προσγείωση",
+        "article": "η",
+        "romanization": "Prosgeiosi"
+      },
+      "en": {
+        "value": "Landing"
+      },
+      "es": {
+        "value": "Aterrizaje",
+        "article": "el"
+      },
+      "fa": {
+        "value": "فرود",
+        "romanization": "forud"
+      },
+      "fi": {
+        "value": "Laskeutuminen"
+      },
+      "fil": {
+        "value": "Paglapag"
+      },
+      "fr": {
+        "value": "Atterrissage",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Tuirlingt"
+      },
+      "ha": {
+        "value": "Sauka"
+      },
+      "he": {
+        "value": "נחיתה",
+        "romanization": "nekhita"
+      },
+      "hi": {
+        "value": "लैंडिंग",
+        "romanization": "lainḍing"
+      },
+      "hu": {
+        "value": "Leszállás"
+      },
+      "hr": {
+        "value": "Slijetanje"
+      },
+      "id": {
+        "value": "Pendaratan"
+      },
+      "is": {
+        "value": "Lending"
+      },
+      "it": {
+        "value": "Atterraggio",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "着陸",
+        "hiragana": "ちゃくりく",
+        "katakana": "チャクリク",
+        "kanji": "着陸",
+        "romanization": "chakuriku"
+      },
+      "ko": {
+        "value": "착륙",
+        "romanization": "changnyuk"
+      },
+      "lt": {
+        "value": "Nusileidimas"
+      },
+      "lv": {
+        "value": "Nosēšanās"
+      },
+      "mn": {
+        "value": "Газардалт",
+        "romanization": "Gazardalt"
+      },
+      "ms": {
+        "value": "Pendaratan"
+      },
+      "nb": {
+        "value": "Landing",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Landen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Lądowanie"
+      },
+      "pt-BR": {
+        "value": "Pouso",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Aterragem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Aterizare"
+      },
+      "ru": {
+        "value": "Посадка",
+        "romanization": "Posadka"
+      },
+      "sk": {
+        "value": "Pristátie"
+      },
+      "sl": {
+        "value": "Pristanek"
+      },
+      "sq": {
+        "value": "Ulje"
+      },
+      "sv": {
+        "value": "Landning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kutua"
+      },
+      "th": {
+        "value": "การลงจอด",
+        "romanization": "kan long chot"
+      },
+      "tr": {
+        "value": "İniş"
+      },
+      "uk": {
+        "value": "Приземлення",
+        "romanization": "Pryzemlennya"
+      },
+      "ur": {
+        "value": "لینڈنگ",
+        "romanization": "lainḍing"
+      },
+      "uz": {
+        "value": "Qo‘nish"
+      },
+      "vi": {
+        "value": "Hạ cánh"
+      },
+      "zh": {
+        "value": "降落",
+        "romanization": "jiàngluò"
+      }
+    },
+    "delay": {
+      "ar": {
+        "value": "تأخير",
+        "romanization": "takhir"
+      },
+      "az": {
+        "value": "Gecikmə"
+      },
+      "be": {
+        "value": "Затрымка"
+      },
+      "bg": {
+        "value": "Закъснение",
+        "romanization": "Zakasnenie"
+      },
+      "bn": {
+        "value": "বিলম্ব",
+        "romanization": "bilombo"
+      },
+      "ca": {
+        "value": "Retard",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Zpoždění"
+      },
+      "da": {
+        "value": "Forsinkelse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Verspätung",
+        "article": "die"
+      },
+      "el": {
+        "value": "Καθυστέρηση",
+        "article": "η",
+        "romanization": "Kathysterisi"
+      },
+      "en": {
+        "value": "Delay"
+      },
+      "es": {
+        "value": "Retraso",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تأخیر",
+        "romanization": "takhir"
+      },
+      "fi": {
+        "value": "Viivästys"
+      },
+      "fil": {
+        "value": "Pagkaantala"
+      },
+      "fr": {
+        "value": "Retard",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Moill"
+      },
+      "ha": {
+        "value": "Jinkiri"
+      },
+      "he": {
+        "value": "עיכוב",
+        "romanization": "ikuv"
+      },
+      "hi": {
+        "value": "देरी",
+        "romanization": "derī"
+      },
+      "hu": {
+        "value": "Késés"
+      },
+      "hr": {
+        "value": "Kašnjenje"
+      },
+      "id": {
+        "value": "Keterlambatan"
+      },
+      "is": {
+        "value": "Seinkun"
+      },
+      "it": {
+        "value": "Ritardo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "遅延",
+        "hiragana": "ちえん",
+        "katakana": "チエン",
+        "kanji": "遅延",
+        "romanization": "chien"
+      },
+      "ko": {
+        "value": "지연",
+        "romanization": "jiyeon"
+      },
+      "lt": {
+        "value": "Vėlavimas"
+      },
+      "lv": {
+        "value": "Kavēšanās"
+      },
+      "mn": {
+        "value": "Саатал",
+        "romanization": "Saatal"
+      },
+      "ms": {
+        "value": "Kelewatan"
+      },
+      "nb": {
+        "value": "Forsinkelse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Vertraging",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Opóźnienie"
+      },
+      "pt-BR": {
+        "value": "Atraso",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Atraso",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Întârziere"
+      },
+      "ru": {
+        "value": "Задержка",
+        "romanization": "Zaderzhka"
+      },
+      "sk": {
+        "value": "Meškanie"
+      },
+      "sl": {
+        "value": "Zamuda"
+      },
+      "sq": {
+        "value": "Vonesë"
+      },
+      "sv": {
+        "value": "Försening",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ucheleweshaji"
+      },
+      "th": {
+        "value": "ความล่าช้า",
+        "romanization": "khwam la cha"
+      },
+      "tr": {
+        "value": "Gecikme"
+      },
+      "uk": {
+        "value": "Затримка",
+        "romanization": "Zatrymka"
+      },
+      "ur": {
+        "value": "تاخیر",
+        "romanization": "tākhīr"
+      },
+      "uz": {
+        "value": "Kechikish"
+      },
+      "vi": {
+        "value": "Chậm trễ"
+      },
+      "zh": {
+        "value": "延误",
+        "romanization": "yánwù"
+      }
+    },
+    "direct_flight": {
+      "ar": {
+        "value": "رحلة مباشرة",
+        "romanization": "rihla mubashira"
+      },
+      "az": {
+        "value": "Birbaşa uçuş"
+      },
+      "be": {
+        "value": "Прамы рэйс"
+      },
+      "bg": {
+        "value": "Директен полет",
+        "romanization": "Direkten polet"
+      },
+      "bn": {
+        "value": "ডাইরেক্ট ফ্লাইট",
+        "romanization": "ḍairekṭ phlaiṭ"
+      },
+      "ca": {
+        "value": "Vol directe",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Přímý let"
+      },
+      "da": {
+        "value": "Direkte fly",
+        "article": "et"
+      },
+      "de": {
+        "value": "Direktflug",
+        "article": "der"
+      },
+      "el": {
+        "value": "Απευθείας πτήση",
+        "article": "η",
+        "romanization": "Apeftheias ptisi"
+      },
+      "en": {
+        "value": "Direct flight"
+      },
+      "es": {
+        "value": "Vuelo directo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پرواز مستقیم",
+        "romanization": "parvaz-e mostaghim"
+      },
+      "fi": {
+        "value": "Suora lento"
+      },
+      "fil": {
+        "value": "Direct flight"
+      },
+      "fr": {
+        "value": "Vol direct",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Eitilt dhíreach"
+      },
+      "ha": {
+        "value": "Jirgi kai tsaye"
+      },
+      "he": {
+        "value": "טיסה ישירה",
+        "romanization": "tisa yeshira"
+      },
+      "hi": {
+        "value": "सीधी उड़ान",
+        "romanization": "sīdhī uṛān"
+      },
+      "hu": {
+        "value": "Közvetlen járat"
+      },
+      "hr": {
+        "value": "Izravni let"
+      },
+      "id": {
+        "value": "Penerbangan langsung"
+      },
+      "is": {
+        "value": "Beint flug"
+      },
+      "it": {
+        "value": "Volo diretto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "直行便",
+        "hiragana": "ちょっこうびん",
+        "katakana": "チョッコウビン",
+        "kanji": "直行便",
+        "romanization": "chokkōbin"
+      },
+      "ko": {
+        "value": "직항편",
+        "romanization": "jikangpyeon"
+      },
+      "lt": {
+        "value": "Tiesioginis skrydis"
+      },
+      "lv": {
+        "value": "Tiešais lidojums"
+      },
+      "mn": {
+        "value": "Шууд нислэг",
+        "romanization": "Shuud nisleg"
+      },
+      "ms": {
+        "value": "Penerbangan terus"
+      },
+      "nb": {
+        "value": "Direktefly",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Directe vlucht",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lot bezpośredni"
+      },
+      "pt-BR": {
+        "value": "Voo direto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Voo direto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Zbor direct"
+      },
+      "ru": {
+        "value": "Прямой рейс",
+        "romanization": "Pryamoy reys"
+      },
+      "sk": {
+        "value": "Priamy let"
+      },
+      "sl": {
+        "value": "Neposredni let"
+      },
+      "sq": {
+        "value": "Fluturim direkt"
+      },
+      "sv": {
+        "value": "Direktflyg",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Safari ya moja kwa moja"
+      },
+      "th": {
+        "value": "เที่ยวบินตรง",
+        "romanization": "thiao bin trong"
+      },
+      "tr": {
+        "value": "Direkt uçuş"
+      },
+      "uk": {
+        "value": "Прямий рейс",
+        "romanization": "Pryamyy reys"
+      },
+      "ur": {
+        "value": "براہ راست پرواز",
+        "romanization": "barāh-e-rāst parwāz"
+      },
+      "uz": {
+        "value": "To‘g‘ridan-to‘g‘ri reys"
+      },
+      "vi": {
+        "value": "Chuyến bay thẳng"
+      },
+      "zh": {
+        "value": "直飞航班",
+        "romanization": "zhífēi hángbān"
+      }
+    },
+    "connecting_flight": {
+      "ar": {
+        "value": "رحلة متصلة",
+        "romanization": "rihla muttasila"
+      },
+      "az": {
+        "value": "Transfer uçuşu"
+      },
+      "be": {
+        "value": "Рэйс з перасадкай"
+      },
+      "bg": {
+        "value": "Свързващ полет",
+        "romanization": "Svarzvasht polet"
+      },
+      "bn": {
+        "value": "কানেক্টিং ফ্লাইট",
+        "romanization": "kanekṭing phlaiṭ"
+      },
+      "ca": {
+        "value": "Vol de connexió",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Přestupní let"
+      },
+      "da": {
+        "value": "Forbindelsesfly",
+        "article": "et"
+      },
+      "de": {
+        "value": "Anschlussflug",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πτήση με ανταπόκριση",
+        "article": "η",
+        "romanization": "Ptisi me andapokrisi"
+      },
+      "en": {
+        "value": "Connecting flight"
+      },
+      "es": {
+        "value": "Vuelo de conexión",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پرواز اتصالی",
+        "romanization": "parvaz-e etesali"
+      },
+      "fi": {
+        "value": "Yhteyslento"
+      },
+      "fil": {
+        "value": "Connecting flight"
+      },
+      "fr": {
+        "value": "Vol de correspondance",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Eitilt cheangail"
+      },
+      "ha": {
+        "value": "Jirgin haɗi"
+      },
+      "he": {
+        "value": "טיסת המשך",
+        "romanization": "tisat hemshekh"
+      },
+      "hi": {
+        "value": "कनेक्टिंग फ़्लाइट",
+        "romanization": "kanekṭing flāiṭ"
+      },
+      "hu": {
+        "value": "Csatlakozó járat"
+      },
+      "hr": {
+        "value": "Povezani let"
+      },
+      "id": {
+        "value": "Penerbangan lanjutan"
+      },
+      "is": {
+        "value": "Tengiflug"
+      },
+      "it": {
+        "value": "Volo in coincidenza",
+        "article": "il"
+      },
+      "ja": {
+        "value": "乗り継ぎ便",
+        "hiragana": "のりつぎびん",
+        "katakana": "ノリツギビン",
+        "kanji": "乗り継ぎ便",
+        "romanization": "noritsugibin"
+      },
+      "ko": {
+        "value": "경유편",
+        "romanization": "gyeongyupyeon"
+      },
+      "lt": {
+        "value": "Jungiamasis skrydis"
+      },
+      "lv": {
+        "value": "Savienojošais lidojums"
+      },
+      "mn": {
+        "value": "Дамжих нислэг",
+        "romanization": "Damjikh nisleg"
+      },
+      "ms": {
+        "value": "Penerbangan sambungan"
+      },
+      "nb": {
+        "value": "Forbindelsesfly",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Aansluitende vlucht",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Lot z przesiadką"
+      },
+      "pt-BR": {
+        "value": "Voo de conexão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Voo com escala",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Zbor de legătură"
+      },
+      "ru": {
+        "value": "Стыковочный рейс",
+        "romanization": "Stykovochnyy reys"
+      },
+      "sk": {
+        "value": "Prípojný let"
+      },
+      "sl": {
+        "value": "Povezovalni let"
+      },
+      "sq": {
+        "value": "Fluturim lidhës"
+      },
+      "sv": {
+        "value": "Anslutningsflyg",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Safari ya kuunganisha"
+      },
+      "th": {
+        "value": "เที่ยวบินต่อ",
+        "romanization": "thiao bin to"
+      },
+      "tr": {
+        "value": "Aktarmalı uçuş"
+      },
+      "uk": {
+        "value": "Рейс із пересадкою",
+        "romanization": "Reys iz peresadkoyu"
+      },
+      "ur": {
+        "value": "کنیکٹنگ فلائٹ",
+        "romanization": "kanekṭing flāiṭ"
+      },
+      "uz": {
+        "value": "Ulanish reysi"
+      },
+      "vi": {
+        "value": "Chuyến bay nối chuyến"
+      },
+      "zh": {
+        "value": "转机航班",
+        "romanization": "zhuǎnjī hángbān"
+      }
+    },
+    "round_trip": {
+      "ar": {
+        "value": "ذهاب وعودة",
+        "romanization": "dhahab wa-'awda"
+      },
+      "az": {
+        "value": "Gediş-gəliş"
+      },
+      "be": {
+        "value": "Паездка туды і назад"
+      },
+      "bg": {
+        "value": "Отиване и връщане",
+        "romanization": "Otivane i vrashtane"
+      },
+      "bn": {
+        "value": "রাউন্ড ট্রিপ",
+        "romanization": "raunḍ ṭrip"
+      },
+      "ca": {
+        "value": "Anada i tornada",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Zpáteční cesta"
+      },
+      "da": {
+        "value": "Tur-retur"
+      },
+      "de": {
+        "value": "Hin- und Rückflug",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ταξίδι μετ’ επιστροφής",
+        "article": "το",
+        "romanization": "Taxidi met’ epistrofis"
+      },
+      "en": {
+        "value": "Round trip"
+      },
+      "es": {
+        "value": "Viaje de ida y vuelta",
+        "article": "el"
+      },
+      "fa": {
+        "value": "رفت و برگشت",
+        "romanization": "raft o bargasht"
+      },
+      "fi": {
+        "value": "Meno-paluu"
+      },
+      "fil": {
+        "value": "Round trip"
+      },
+      "fr": {
+        "value": "Aller-retour",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Turas fillte"
+      },
+      "ha": {
+        "value": "Zuwan da dawowa"
+      },
+      "he": {
+        "value": "נסיעה הלוך ושוב",
+        "romanization": "nesia halokh vashov"
+      },
+      "hi": {
+        "value": "आना-जाना",
+        "romanization": "ānā-jānā"
+      },
+      "hu": {
+        "value": "Oda-vissza út"
+      },
+      "hr": {
+        "value": "Povratna karta"
+      },
+      "id": {
+        "value": "Pulang pergi"
+      },
+      "is": {
+        "value": "Fram og til baka"
+      },
+      "it": {
+        "value": "Andata e ritorno",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "往復",
+        "hiragana": "おうふく",
+        "katakana": "オウフク",
+        "kanji": "往復",
+        "romanization": "ōfuku"
+      },
+      "ko": {
+        "value": "왕복",
+        "romanization": "wangbok"
+      },
+      "lt": {
+        "value": "Kelionė į abi puses"
+      },
+      "lv": {
+        "value": "Turp un atpakaļ"
+      },
+      "mn": {
+        "value": "Хоёр талын тасалбар",
+        "romanization": "Khoyor talyn tasalbar"
+      },
+      "ms": {
+        "value": "Perjalanan pergi balik"
+      },
+      "nb": {
+        "value": "Tur-retur"
+      },
+      "nl": {
+        "value": "Retour",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Podróż w obie strony"
+      },
+      "pt-BR": {
+        "value": "Ida e volta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Ida e volta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Dus-întors"
+      },
+      "ru": {
+        "value": "Туда и обратно",
+        "romanization": "Tuda i obratno"
+      },
+      "sk": {
+        "value": "Spiatočná letenka"
+      },
+      "sl": {
+        "value": "Povratna vozovnica"
+      },
+      "sq": {
+        "value": "Udhëtim vajtje-ardhje"
+      },
+      "sv": {
+        "value": "Tur och retur"
+      },
+      "sw": {
+        "value": "Safari ya kwenda na kurudi"
+      },
+      "th": {
+        "value": "ไป-กลับ",
+        "romanization": "pai klap"
+      },
+      "tr": {
+        "value": "Gidiş-dönüş"
+      },
+      "uk": {
+        "value": "Туди й назад",
+        "romanization": "Tudy y nazad"
+      },
+      "ur": {
+        "value": "راؤنڈ ٹرپ",
+        "romanization": "rāunḍ ṭrip"
+      },
+      "uz": {
+        "value": "Borish-kelish"
+      },
+      "vi": {
+        "value": "Khứ hồi"
+      },
+      "zh": {
+        "value": "往返",
+        "romanization": "wǎngfǎn"
+      }
+    },
+    "one-way_ticket": {
+      "ar": {
+        "value": "تذكرة ذهاب فقط",
+        "romanization": "tadhkirat dhahab faqat"
+      },
+      "az": {
+        "value": "Tək tərəfli bilet"
+      },
+      "be": {
+        "value": "Квіток у адзін бок"
+      },
+      "bg": {
+        "value": "Билет в едната посока",
+        "romanization": "Bilet v ednata posoka"
+      },
+      "bn": {
+        "value": "ওয়ান-ওয়ে টিকিট",
+        "romanization": "oyan-oye ṭikiṭ"
+      },
+      "ca": {
+        "value": "Bitllet d’anada",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Jednosměrná letenka"
+      },
+      "da": {
+        "value": "Enkeltbillet",
+        "article": "en"
+      },
+      "de": {
+        "value": "Nur Hinflug"
+      },
+      "el": {
+        "value": "Εισιτήριο απλής μετάβασης",
+        "article": "το",
+        "romanization": "Eisitirio aplis metavasis"
+      },
+      "en": {
+        "value": "One-way ticket"
+      },
+      "es": {
+        "value": "Billete de ida",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بلیت یک‌طرفه",
+        "romanization": "belit-e yek-tarafeh"
+      },
+      "fi": {
+        "value": "Menolippu"
+      },
+      "fil": {
+        "value": "One-way ticket"
+      },
+      "fr": {
+        "value": "Aller simple",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ticéad aonbhealaigh"
+      },
+      "ha": {
+        "value": "Tikitin hanya ɗaya"
+      },
+      "he": {
+        "value": "כרטיס לכיוון אחד",
+        "romanization": "kartis lekivun ekhad"
+      },
+      "hi": {
+        "value": "एक तरफ़ा टिकट",
+        "romanization": "ek tarfā ṭikaṭ"
+      },
+      "hu": {
+        "value": "Egy útra szóló jegy"
+      },
+      "hr": {
+        "value": "Jednosmjerna karta"
+      },
+      "id": {
+        "value": "Tiket sekali jalan"
+      },
+      "is": {
+        "value": "Miði aðra leið"
+      },
+      "it": {
+        "value": "Biglietto di sola andata",
+        "article": "il"
+      },
+      "ja": {
+        "value": "片道切符",
+        "hiragana": "かたみちきっぷ",
+        "katakana": "カタミチキップ",
+        "kanji": "片道切符",
+        "romanization": "katamichikippu"
+      },
+      "ko": {
+        "value": "편도 항공권",
+        "romanization": "pyeondo hanggonggwon"
+      },
+      "lt": {
+        "value": "Bilietas į vieną pusę"
+      },
+      "lv": {
+        "value": "Vienvirziena biļete"
+      },
+      "mn": {
+        "value": "Нэг талын тасалбар",
+        "romanization": "Neg talyn tasalbar"
+      },
+      "ms": {
+        "value": "Tiket sehala"
+      },
+      "nb": {
+        "value": "Enveisbillett",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Enkele reis",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Bilet w jedną stronę"
+      },
+      "pt-BR": {
+        "value": "Passagem só de ida",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bilhete só de ida",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Bilet dus"
+      },
+      "ru": {
+        "value": "Билет в одну сторону",
+        "romanization": "Bilet v odnu storonu"
+      },
+      "sk": {
+        "value": "Jednosmerná letenka"
+      },
+      "sl": {
+        "value": "Enosmerna vozovnica"
+      },
+      "sq": {
+        "value": "Biletë njëdrejtimëshe"
+      },
+      "sv": {
+        "value": "Enkelbiljett",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tiketi ya njia moja"
+      },
+      "th": {
+        "value": "ตั๋วเที่ยวเดียว",
+        "romanization": "tua thiao diao"
+      },
+      "tr": {
+        "value": "Tek yön bilet"
+      },
+      "uk": {
+        "value": "Квиток в один бік",
+        "romanization": "Kvytok v odyn bik"
+      },
+      "ur": {
+        "value": "ون وے ٹکٹ",
+        "romanization": "wan we ṭikaṭ"
+      },
+      "uz": {
+        "value": "Bir tomonlama chipta"
+      },
+      "vi": {
+        "value": "Vé một chiều"
+      },
+      "zh": {
+        "value": "单程票",
+        "romanization": "dānchéngpiào"
+      }
+    }
+  }
+}

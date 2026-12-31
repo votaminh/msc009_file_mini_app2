@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <radialGradient id="radial-gradient" cx="88" cy="88" r="88" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#12bbff" offset="0"/>
+    <stop stop-color="#11b8fb" offset="1"/>
+  </radialGradient>
+  <g transform="scale(2.9091)" stroke-width=".34375" data-name="Layer 2">
+    <g data-name="19.colon">
+      <rect width="176" height="176" rx="88" fill="url(#radial-gradient)" stroke-width=".11816"/>
+      <g fill="#fff" stroke-width=".34375">
+        <path d="m88 76.77a9.34 9.34 0 0 0 6.49-2.32 8.1 8.1 0 0 0 0-11.87 10.26 10.26 0 0 0-13 0 8.1 8.1 0 0 0 0 11.82 9.3 9.3 0 0 0 6.51 2.37z"/>
+        <path d="m94.49 101.55a10.25 10.25 0 0 0-13 0 8.1 8.1 0 0 0 0 11.82 10.26 10.26 0 0 0 13 0 8.1 8.1 0 0 0 0-11.87z"/>
+      </g>
+    </g>
+  </g>
+</svg>

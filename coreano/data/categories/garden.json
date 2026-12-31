@@ -1,0 +1,2369 @@
+{
+  "default": {
+    "shovel": {
+      "with_image": true,
+      "ar": {
+        "value": "مجرفة",
+        "romanization": "mijrafa"
+      },
+      "az": {
+        "value": "Kürək"
+      },
+      "be": {
+        "value": "Рыдлёўка"
+      },
+      "bg": {
+        "value": "Лопата",
+        "romanization": "Lopata"
+      },
+      "bn": {
+        "value": "বেলচা",
+        "romanization": "belcha"
+      },
+      "ca": {
+        "value": "Pala",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Lopata"
+      },
+      "da": {
+        "value": "Skovl",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schaufel",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φτυάρι",
+        "article": "το",
+        "romanization": "Ftyari"
+      },
+      "en": {
+        "value": "Shovel"
+      },
+      "es": {
+        "value": "Pala",
+        "article": "la"
+      },
+      "fa": {
+        "value": "بیل",
+        "romanization": "bil"
+      },
+      "fi": {
+        "value": "Lapio"
+      },
+      "fil": {
+        "value": "Pala"
+      },
+      "fr": {
+        "value": "Pelle",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Sluasaid"
+      },
+      "ha": {
+        "value": "Shebur"
+      },
+      "he": {
+        "value": "את חפירה",
+        "romanization": "et khafira"
+      },
+      "hi": {
+        "value": "फावड़ा",
+        "romanization": "phāvṛā"
+      },
+      "hu": {
+        "value": "Lapát"
+      },
+      "hr": {
+        "value": "Lopata"
+      },
+      "id": {
+        "value": "Sekop"
+      },
+      "is": {
+        "value": "Skófla"
+      },
+      "it": {
+        "value": "Pala",
+        "article": "la"
+      },
+      "ja": {
+        "value": "シャベル",
+        "hiragana": "しゃべる",
+        "katakana": "シャベル",
+        "romanization": "shaberu"
+      },
+      "ko": {
+        "value": "삽",
+        "romanization": "sap"
+      },
+      "lt": {
+        "value": "Kastuvas"
+      },
+      "lv": {
+        "value": "Lāpsta"
+      },
+      "mn": {
+        "value": "Хүрз",
+        "romanization": "Khürz"
+      },
+      "ms": {
+        "value": "Penyodok"
+      },
+      "nb": {
+        "value": "Spade",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Schep",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Łopata"
+      },
+      "pt-BR": {
+        "value": "Pá",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pá",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Lopată"
+      },
+      "ru": {
+        "value": "Лопата",
+        "romanization": "Lopata"
+      },
+      "sk": {
+        "value": "Lopata"
+      },
+      "sl": {
+        "value": "Lopata"
+      },
+      "sq": {
+        "value": "Lopatë"
+      },
+      "sv": {
+        "value": "Spade",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Sepetu"
+      },
+      "th": {
+        "value": "พลั่ว",
+        "romanization": "phlua"
+      },
+      "tr": {
+        "value": "Kürek"
+      },
+      "uk": {
+        "value": "Лопата",
+        "romanization": "Lopata"
+      },
+      "ur": {
+        "value": "بیلچہ",
+        "romanization": "belcha"
+      },
+      "uz": {
+        "value": "Belkurak"
+      },
+      "vi": {
+        "value": "Xẻng"
+      },
+      "zh": {
+        "value": "铲子",
+        "romanization": "chǎnzi"
+      }
+    },
+    "hoe": {
+      "with_image": true,
+      "ar": {
+        "value": "معزقة",
+        "romanization": "mi'zaqa"
+      },
+      "az": {
+        "value": "Toxa"
+      },
+      "be": {
+        "value": "Матыка"
+      },
+      "bg": {
+        "value": "Мотика",
+        "romanization": "Motika"
+      },
+      "bn": {
+        "value": "কোদাল",
+        "romanization": "kodal"
+      },
+      "ca": {
+        "value": "Aixada",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Motyka"
+      },
+      "da": {
+        "value": "Havehakke",
+        "article": "en"
+      },
+      "de": {
+        "value": "Hacke",
+        "article": "die"
+      },
+      "el": {
+        "value": "Τσάπα",
+        "article": "η",
+        "romanization": "Tsapa"
+      },
+      "en": {
+        "value": "Hoe"
+      },
+      "es": {
+        "value": "Azada",
+        "article": "la"
+      },
+      "fa": {
+        "value": "کج‌بیل",
+        "romanization": "kajbil"
+      },
+      "fi": {
+        "value": "Kuokka"
+      },
+      "fil": {
+        "value": "Asarol"
+      },
+      "fr": {
+        "value": "Houe",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Graf"
+      },
+      "ha": {
+        "value": "Fatanya"
+      },
+      "he": {
+        "value": "מעדר",
+        "romanization": "ma'der"
+      },
+      "hi": {
+        "value": "कुदाल",
+        "romanization": "kudāl"
+      },
+      "hu": {
+        "value": "Kapa"
+      },
+      "hr": {
+        "value": "Motika"
+      },
+      "id": {
+        "value": "Cangkul"
+      },
+      "is": {
+        "value": "Garðhaki"
+      },
+      "it": {
+        "value": "Zappa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "鍬",
+        "hiragana": "くわ",
+        "katakana": "クワ",
+        "kanji": "鍬",
+        "romanization": "kuwa"
+      },
+      "ko": {
+        "value": "괭이",
+        "romanization": "gwaengi"
+      },
+      "lt": {
+        "value": "Kauptukas"
+      },
+      "lv": {
+        "value": "Kaplis"
+      },
+      "mn": {
+        "value": "Зээтүү",
+        "romanization": "Zeetüü"
+      },
+      "ms": {
+        "value": "Cangkul"
+      },
+      "nb": {
+        "value": "Hakke",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Schoffel",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Motyka"
+      },
+      "pt-BR": {
+        "value": "Enxada",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Enxada",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Sapă"
+      },
+      "ru": {
+        "value": "Мотыга",
+        "romanization": "Motyga"
+      },
+      "sk": {
+        "value": "Motyka"
+      },
+      "sl": {
+        "value": "Motika"
+      },
+      "sq": {
+        "value": "Motikë"
+      },
+      "sv": {
+        "value": "Hacka",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jembe"
+      },
+      "th": {
+        "value": "จอบ",
+        "romanization": "chop"
+      },
+      "tr": {
+        "value": "Çapa"
+      },
+      "uk": {
+        "value": "Мотика",
+        "romanization": "Motyka"
+      },
+      "ur": {
+        "value": "کدال",
+        "romanization": "kudāl"
+      },
+      "uz": {
+        "value": "Ketmon"
+      },
+      "vi": {
+        "value": "Cuốc"
+      },
+      "zh": {
+        "value": "锄头",
+        "romanization": "chútou"
+      }
+    },
+    "pruning_shears": {
+      "with_image": true,
+      "ar": {
+        "value": "مقص تقليم",
+        "romanization": "miqass taqlim"
+      },
+      "az": {
+        "value": "Budama qayçısı"
+      },
+      "be": {
+        "value": "Секатар"
+      },
+      "bg": {
+        "value": "Ножица за подрязване",
+        "romanization": "Nozhitsa za podryazvane"
+      },
+      "bn": {
+        "value": "ছাঁটাই কাঁচি",
+        "romanization": "chhanṭai kanchi"
+      },
+      "ca": {
+        "value": "Tisores de podar",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Zahradnické nůžky"
+      },
+      "da": {
+        "value": "Beskæresaks",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gartenschere",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κλαδευτήρι",
+        "article": "το",
+        "romanization": "Kladeftiri"
+      },
+      "en": {
+        "value": "Pruning shears"
+      },
+      "es": {
+        "value": "Tijeras de podar",
+        "article": "las"
+      },
+      "fa": {
+        "value": "قیچی هرس",
+        "romanization": "gheychi-ye haras"
+      },
+      "fi": {
+        "value": "Oksasakset"
+      },
+      "fil": {
+        "value": "Gunting pampungos"
+      },
+      "fr": {
+        "value": "Sécateur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Siosúr bearrtha"
+      },
+      "ha": {
+        "value": "Almakashin lambu"
+      },
+      "he": {
+        "value": "מזמרה",
+        "romanization": "mazmera"
+      },
+      "hi": {
+        "value": "प्रूनिंग कैंची",
+        "romanization": "prūning kainchī"
+      },
+      "hu": {
+        "value": "Metszőolló"
+      },
+      "hr": {
+        "value": "Škare za rezidbu"
+      },
+      "id": {
+        "value": "Gunting pangkas"
+      },
+      "is": {
+        "value": "Greinaklippur"
+      },
+      "it": {
+        "value": "Cesoie da potatura",
+        "article": "le"
+      },
+      "ja": {
+        "value": "剪定ばさみ",
+        "hiragana": "せんていばさみ",
+        "katakana": "センテイバサミ",
+        "kanji": "剪定ばさみ",
+        "romanization": "senteibasami"
+      },
+      "ko": {
+        "value": "전정 가위",
+        "romanization": "jeonjeong gawi"
+      },
+      "lt": {
+        "value": "Genėjimo žirklės"
+      },
+      "lv": {
+        "value": "Dārza šķēres"
+      },
+      "mn": {
+        "value": "Мөчир тайрах хайч",
+        "romanization": "Möchir tayrakh khaych"
+      },
+      "ms": {
+        "value": "Gunting pemangkas"
+      },
+      "nb": {
+        "value": "Hagesaks",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Snoeischaar",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Sekator"
+      },
+      "pt-BR": {
+        "value": "Tesoura de poda",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Tesoura de poda",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Foarfecă de grădinărit"
+      },
+      "ru": {
+        "value": "Секатор",
+        "romanization": "Sekator"
+      },
+      "sk": {
+        "value": "Nožnice na prerezávanie"
+      },
+      "sl": {
+        "value": "Škarje za obrezovanje"
+      },
+      "sq": {
+        "value": "Gërshërë krasitjeje"
+      },
+      "sv": {
+        "value": "Sekatör",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mikasi ya kupogea"
+      },
+      "th": {
+        "value": "กรรไกรตัดแต่งกิ่ง",
+        "romanization": "kankrai tat taeng king"
+      },
+      "tr": {
+        "value": "Budama makası"
+      },
+      "uk": {
+        "value": "Секатор",
+        "romanization": "Sekator"
+      },
+      "ur": {
+        "value": "چھانٹنے کی قینچی",
+        "romanization": "chhānṭne kī qainchī"
+      },
+      "uz": {
+        "value": "Bog‘ qaychisi"
+      },
+      "vi": {
+        "value": "Kéo cắt tỉa"
+      },
+      "zh": {
+        "value": "修枝剪",
+        "romanization": "xiūzhījiǎn"
+      }
+    },
+    "gloves": {
+      "with_image": true,
+      "ar": {
+        "value": "قفازات",
+        "romanization": "quffazat"
+      },
+      "az": {
+        "value": "Əlcəklər"
+      },
+      "be": {
+        "value": "Пальчаткі"
+      },
+      "bg": {
+        "value": "Ръкавици",
+        "romanization": "Rakavitsi"
+      },
+      "bn": {
+        "value": "দস্তানা",
+        "romanization": "dostana"
+      },
+      "ca": {
+        "value": "Guants",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Rukavice"
+      },
+      "da": {
+        "value": "Havehandsker"
+      },
+      "de": {
+        "value": "Handschuhe",
+        "article": "die"
+      },
+      "el": {
+        "value": "Γάντια",
+        "article": "τα",
+        "romanization": "Gandia"
+      },
+      "en": {
+        "value": "Gloves"
+      },
+      "es": {
+        "value": "Guantes",
+        "article": "los"
+      },
+      "fa": {
+        "value": "دستکش‌ها",
+        "romanization": "dastkesh-ha"
+      },
+      "fi": {
+        "value": "Käsineet"
+      },
+      "fil": {
+        "value": "Guwantes"
+      },
+      "fr": {
+        "value": "Gants",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Lámhainní"
+      },
+      "ha": {
+        "value": "Safar hannu"
+      },
+      "he": {
+        "value": "כפפות",
+        "romanization": "kfafot"
+      },
+      "hi": {
+        "value": "दस्ताने",
+        "romanization": "dastāne"
+      },
+      "hu": {
+        "value": "Kesztyű"
+      },
+      "hr": {
+        "value": "Rukavice"
+      },
+      "id": {
+        "value": "Sarung tangan"
+      },
+      "is": {
+        "value": "Hanskar"
+      },
+      "it": {
+        "value": "Guanti",
+        "article": "i"
+      },
+      "ja": {
+        "value": "手袋",
+        "hiragana": "てぶくろ",
+        "katakana": "テブクロ",
+        "kanji": "手袋",
+        "romanization": "tebukuro"
+      },
+      "ko": {
+        "value": "장갑",
+        "romanization": "janggap"
+      },
+      "lt": {
+        "value": "Pirštinės"
+      },
+      "lv": {
+        "value": "Cimdi"
+      },
+      "mn": {
+        "value": "Бээлий",
+        "romanization": "Beeliy"
+      },
+      "ms": {
+        "value": "Sarung tangan"
+      },
+      "nb": {
+        "value": "Hansker"
+      },
+      "nl": {
+        "value": "Handschoenen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Rękawice"
+      },
+      "pt-BR": {
+        "value": "Luvas",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Luvas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Mănuși"
+      },
+      "ru": {
+        "value": "Перчатки",
+        "romanization": "Perchatki"
+      },
+      "sk": {
+        "value": "Rukavice"
+      },
+      "sl": {
+        "value": "Rokavice"
+      },
+      "sq": {
+        "value": "Doreza"
+      },
+      "sv": {
+        "value": "Trädgårdshandskar"
+      },
+      "sw": {
+        "value": "Glavu"
+      },
+      "th": {
+        "value": "ถุงมือ",
+        "romanization": "thung mue"
+      },
+      "tr": {
+        "value": "Eldiven"
+      },
+      "uk": {
+        "value": "Рукавички",
+        "romanization": "Rukavychky"
+      },
+      "ur": {
+        "value": "دستانے",
+        "romanization": "dastāne"
+      },
+      "uz": {
+        "value": "Qo‘lqoplar"
+      },
+      "vi": {
+        "value": "Găng tay"
+      },
+      "zh": {
+        "value": "手套",
+        "romanization": "shǒutào"
+      }
+    },
+    "lawn_mower": {
+      "with_image": true,
+      "ar": {
+        "value": "جزازة عشب",
+        "romanization": "jazzazat ushb"
+      },
+      "az": {
+        "value": "Otbiçən"
+      },
+      "be": {
+        "value": "Газонакасілка"
+      },
+      "bg": {
+        "value": "Косачка",
+        "romanization": "Kosachka"
+      },
+      "bn": {
+        "value": "ঘাস কাটার যন্ত্র",
+        "romanization": "ghas kaṭar jontro"
+      },
+      "ca": {
+        "value": "Tallagespa",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sekačka na trávu"
+      },
+      "da": {
+        "value": "Plæneklipper",
+        "article": "en"
+      },
+      "de": {
+        "value": "Rasenmäher",
+        "article": "der"
+      },
+      "el": {
+        "value": "Χλοοκοπτική μηχανή",
+        "article": "η",
+        "romanization": "Chlookoptiki michani"
+      },
+      "en": {
+        "value": "Lawn mower"
+      },
+      "es": {
+        "value": "Cortacésped",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ماشین چمن‌زن",
+        "romanization": "mashin-e chamanzan"
+      },
+      "fi": {
+        "value": "Ruohonleikkuri"
+      },
+      "fil": {
+        "value": "Panggapas ng damo"
+      },
+      "fr": {
+        "value": "Tondeuse à gazon",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Gearrthóir faiche"
+      },
+      "ha": {
+        "value": "Injin yankan ciyawa"
+      },
+      "he": {
+        "value": "מכסחת דשא",
+        "romanization": "mekhsakhat deshe"
+      },
+      "hi": {
+        "value": "घास काटने की मशीन",
+        "romanization": "ghās kāṭne kī mashīn"
+      },
+      "hu": {
+        "value": "Fűnyíró"
+      },
+      "hr": {
+        "value": "Kosilica za travu"
+      },
+      "id": {
+        "value": "Mesin pemotong rumput"
+      },
+      "is": {
+        "value": "Sláttuvél"
+      },
+      "it": {
+        "value": "Tosaerba",
+        "article": "il"
+      },
+      "ja": {
+        "value": "芝刈り機",
+        "hiragana": "しばかりき",
+        "katakana": "シバカリキ",
+        "kanji": "芝刈り機",
+        "romanization": "shibakariki"
+      },
+      "ko": {
+        "value": "잔디 깎는 기계",
+        "romanization": "jandi kkangneun gigye"
+      },
+      "lt": {
+        "value": "Vejapjovė"
+      },
+      "lv": {
+        "value": "Zāles pļāvējs"
+      },
+      "mn": {
+        "value": "Зүлэг хадагч",
+        "romanization": "Züleg khadagch"
+      },
+      "ms": {
+        "value": "Mesin pemotong rumput"
+      },
+      "nb": {
+        "value": "Gressklipper",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Grasmaaier",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Kosiarka"
+      },
+      "pt-BR": {
+        "value": "Cortador de grama",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Corta-relva",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Mașină de tuns iarba"
+      },
+      "ru": {
+        "value": "Газонокосилка",
+        "romanization": "Gazonokosilka"
+      },
+      "sk": {
+        "value": "Kosačka na trávu"
+      },
+      "sl": {
+        "value": "Kosilnica"
+      },
+      "sq": {
+        "value": "Makinë prerëse e barit"
+      },
+      "sv": {
+        "value": "Gräsklippare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mashine ya kukata nyasi"
+      },
+      "th": {
+        "value": "เครื่องตัดหญ้า",
+        "romanization": "khrueang tat ya"
+      },
+      "tr": {
+        "value": "Çim biçme makinesi"
+      },
+      "uk": {
+        "value": "Газонокосарка",
+        "romanization": "Hazonokosarka"
+      },
+      "ur": {
+        "value": "گھاس کاٹنے کی مشین",
+        "romanization": "ghās kāṭne kī mashīn"
+      },
+      "uz": {
+        "value": "Maysazor o‘rish mashinasi"
+      },
+      "vi": {
+        "value": "Máy cắt cỏ"
+      },
+      "zh": {
+        "value": "割草机",
+        "romanization": "gēcǎojī"
+      }
+    },
+    "hose": {
+      "with_image": true,
+      "ar": {
+        "value": "خرطوم",
+        "romanization": "khartum"
+      },
+      "az": {
+        "value": "Şlanq"
+      },
+      "be": {
+        "value": "Шланг"
+      },
+      "bg": {
+        "value": "Маркуч",
+        "romanization": "Markuch"
+      },
+      "bn": {
+        "value": "পানির পাইপ",
+        "romanization": "panir paip"
+      },
+      "ca": {
+        "value": "Mànega",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Hadice"
+      },
+      "da": {
+        "value": "Haveslange",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schlauch",
+        "article": "der"
+      },
+      "el": {
+        "value": "Λάστιχο ποτίσματος",
+        "article": "το",
+        "romanization": "Lasticho potismatos"
+      },
+      "en": {
+        "value": "Hose"
+      },
+      "es": {
+        "value": "Manguera",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شلنگ",
+        "romanization": "shelang"
+      },
+      "fi": {
+        "value": "Letku"
+      },
+      "fil": {
+        "value": "Hose"
+      },
+      "fr": {
+        "value": "Tuyau d’arrosage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Píobán uisce"
+      },
+      "ha": {
+        "value": "Bututun ruwa"
+      },
+      "he": {
+        "value": "צינור השקיה",
+        "romanization": "tsinor hashkaya"
+      },
+      "hi": {
+        "value": "नली",
+        "romanization": "nalī"
+      },
+      "hu": {
+        "value": "Tömlő"
+      },
+      "hr": {
+        "value": "Crijevo"
+      },
+      "id": {
+        "value": "Selang"
+      },
+      "is": {
+        "value": "Slanga"
+      },
+      "it": {
+        "value": "Tubo da giardino",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ホース",
+        "hiragana": "ほーす",
+        "katakana": "ホース",
+        "romanization": "hōsu"
+      },
+      "ko": {
+        "value": "호스",
+        "romanization": "hoseu"
+      },
+      "lt": {
+        "value": "Žarna"
+      },
+      "lv": {
+        "value": "Šļūtene"
+      },
+      "mn": {
+        "value": "Усалгааны хоолой",
+        "romanization": "Usalgaany khooloy"
+      },
+      "ms": {
+        "value": "Hos"
+      },
+      "nb": {
+        "value": "Slange",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Tuinslang",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wąż ogrodowy"
+      },
+      "pt-BR": {
+        "value": "Mangueira",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Mangueira",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Furtun"
+      },
+      "ru": {
+        "value": "Шланг",
+        "romanization": "Shlang"
+      },
+      "sk": {
+        "value": "Hadica"
+      },
+      "sl": {
+        "value": "Cev"
+      },
+      "sq": {
+        "value": "Zorrë uji"
+      },
+      "sv": {
+        "value": "Slang",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Bomba la maji"
+      },
+      "th": {
+        "value": "สายยาง",
+        "romanization": "sai yang"
+      },
+      "tr": {
+        "value": "Hortum"
+      },
+      "uk": {
+        "value": "Шланг",
+        "romanization": "Shlanh"
+      },
+      "ur": {
+        "value": "نلی",
+        "romanization": "nalī"
+      },
+      "uz": {
+        "value": "Shlang"
+      },
+      "vi": {
+        "value": "Vòi nước"
+      },
+      "zh": {
+        "value": "水管",
+        "romanization": "shuǐguǎn"
+      }
+    },
+    "watering_can": {
+      "with_image": true,
+      "ar": {
+        "value": "مرشة",
+        "romanization": "mirashsha"
+      },
+      "az": {
+        "value": "Suvarma qabı"
+      },
+      "be": {
+        "value": "Лейка"
+      },
+      "bg": {
+        "value": "Лейка",
+        "romanization": "Leyka"
+      },
+      "bn": {
+        "value": "পানি দেওয়ার ঝারি",
+        "romanization": "pani deoyar jhari"
+      },
+      "ca": {
+        "value": "Regadora",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Konev"
+      },
+      "da": {
+        "value": "Vandkande",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gießkanne",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ποτιστήρι",
+        "article": "το",
+        "romanization": "Potistiri"
+      },
+      "en": {
+        "value": "Watering can"
+      },
+      "es": {
+        "value": "Regadera",
+        "article": "la"
+      },
+      "fa": {
+        "value": "آب‌پاش",
+        "romanization": "abpash"
+      },
+      "fi": {
+        "value": "Kastelukannu"
+      },
+      "fil": {
+        "value": "Pandilig"
+      },
+      "fr": {
+        "value": "Arrosoir",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Canna uisce"
+      },
+      "ha": {
+        "value": "Bokitin shayarwa"
+      },
+      "he": {
+        "value": "מזלף",
+        "romanization": "mazlef"
+      },
+      "hi": {
+        "value": "वाटरिंग कैन",
+        "romanization": "vāṭaring kain"
+      },
+      "hu": {
+        "value": "Locsolókanna"
+      },
+      "hr": {
+        "value": "Kanta za zalijevanje"
+      },
+      "id": {
+        "value": "Penyiram tanaman"
+      },
+      "is": {
+        "value": "Garðkanna"
+      },
+      "it": {
+        "value": "Annaffiatoio",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "じょうろ",
+        "hiragana": "じょうろ",
+        "katakana": "ジョウロ",
+        "kanji": "如雨露",
+        "romanization": "jōro"
+      },
+      "ko": {
+        "value": "물뿌리개",
+        "romanization": "mulppurigae"
+      },
+      "lt": {
+        "value": "Laistytuvas"
+      },
+      "lv": {
+        "value": "Lejkanna"
+      },
+      "mn": {
+        "value": "Услах сав",
+        "romanization": "Uslakh sav"
+      },
+      "ms": {
+        "value": "Penyiram"
+      },
+      "nb": {
+        "value": "Vannkanne",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Gieter",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Konewka"
+      },
+      "pt-BR": {
+        "value": "Regador",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Regador",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Stropitoare"
+      },
+      "ru": {
+        "value": "Лейка",
+        "romanization": "Leyka"
+      },
+      "sk": {
+        "value": "Krhla"
+      },
+      "sl": {
+        "value": "Zalivalka"
+      },
+      "sq": {
+        "value": "Ujitëse"
+      },
+      "sv": {
+        "value": "Vattenkanna",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chombo cha kumwagilia maji"
+      },
+      "th": {
+        "value": "บัวรดน้ำ",
+        "romanization": "bua rot nam"
+      },
+      "tr": {
+        "value": "Sulama kabı"
+      },
+      "uk": {
+        "value": "Лійка",
+        "romanization": "Liyka"
+      },
+      "ur": {
+        "value": "پانی دینے کا برتن",
+        "romanization": "pānī dene kā bartan"
+      },
+      "uz": {
+        "value": "Sug‘orish chelaki"
+      },
+      "vi": {
+        "value": "Bình tưới cây"
+      },
+      "zh": {
+        "value": "洒水壶",
+        "romanization": "sǎ shuǐhú"
+      }
+    },
+    "wheelbarrow": {
+      "with_image": true,
+      "ar": {
+        "value": "عربة يد",
+        "romanization": "arabat yad"
+      },
+      "az": {
+        "value": "Əl arabası"
+      },
+      "be": {
+        "value": "Тачка"
+      },
+      "bg": {
+        "value": "Ръчна количка",
+        "romanization": "Rachna kolichka"
+      },
+      "bn": {
+        "value": "ঠেলাগাড়ি",
+        "romanization": "ṭhelagaṛi"
+      },
+      "ca": {
+        "value": "Carretó de mà",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kolečko"
+      },
+      "da": {
+        "value": "Trillebør",
+        "article": "en"
+      },
+      "de": {
+        "value": "Schubkarre",
+        "article": "die"
+      },
+      "el": {
+        "value": "Καρότσι κήπου",
+        "article": "το",
+        "romanization": "Karotsi kipou"
+      },
+      "en": {
+        "value": "Wheelbarrow"
+      },
+      "es": {
+        "value": "Carretilla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فرغون",
+        "romanization": "forghun"
+      },
+      "fi": {
+        "value": "Kottikärryt"
+      },
+      "fil": {
+        "value": "Karetilya"
+      },
+      "fr": {
+        "value": "Brouette",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Bara rothaí"
+      },
+      "ha": {
+        "value": "Keken ɗaukar kaya"
+      },
+      "he": {
+        "value": "מריצה",
+        "romanization": "meritsa"
+      },
+      "hi": {
+        "value": "ठेला",
+        "romanization": "ṭhelā"
+      },
+      "hu": {
+        "value": "Talicska"
+      },
+      "hr": {
+        "value": "Ručna kolica"
+      },
+      "id": {
+        "value": "Gerobak dorong"
+      },
+      "is": {
+        "value": "Hjólbörur"
+      },
+      "it": {
+        "value": "Carriola",
+        "article": "la"
+      },
+      "ja": {
+        "value": "手押し車",
+        "hiragana": "ておしぐるま",
+        "katakana": "テオシグルマ",
+        "kanji": "手押し車",
+        "romanization": "teoshiguruma"
+      },
+      "ko": {
+        "value": "외바퀴 수레",
+        "romanization": "oebakwi sure"
+      },
+      "lt": {
+        "value": "Karutis"
+      },
+      "lv": {
+        "value": "Ķerra"
+      },
+      "mn": {
+        "value": "Түрдэг тэрэг",
+        "romanization": "Türdeg tereg"
+      },
+      "ms": {
+        "value": "Kereta sorong"
+      },
+      "nb": {
+        "value": "Trillebår",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Kruiwagen",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Taczka"
+      },
+      "pt-BR": {
+        "value": "Carrinho de mão",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Carrinho de mão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Roabă"
+      },
+      "ru": {
+        "value": "Тачка",
+        "romanization": "Tachka"
+      },
+      "sk": {
+        "value": "Fúrik"
+      },
+      "sl": {
+        "value": "Samokolnica"
+      },
+      "sq": {
+        "value": "Karrocë dore"
+      },
+      "sv": {
+        "value": "Skottkärra",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mkokoteni"
+      },
+      "th": {
+        "value": "รถเข็นสาลี่",
+        "romanization": "rot khen sali"
+      },
+      "tr": {
+        "value": "El arabası"
+      },
+      "uk": {
+        "value": "Тачка",
+        "romanization": "Tachka"
+      },
+      "ur": {
+        "value": "ٹھیلا",
+        "romanization": "ṭhelā"
+      },
+      "uz": {
+        "value": "Zambilg‘altak"
+      },
+      "vi": {
+        "value": "Xe cút kít"
+      },
+      "zh": {
+        "value": "独轮手推车",
+        "romanization": "dúlún shǒutuīchē"
+      }
+    },
+    "seeds": {
+      "with_image": true,
+      "ar": {
+        "value": "بذور",
+        "romanization": "budhur"
+      },
+      "az": {
+        "value": "Toxumlar"
+      },
+      "be": {
+        "value": "Насенне"
+      },
+      "bg": {
+        "value": "Семена",
+        "romanization": "Semena"
+      },
+      "bn": {
+        "value": "বীজ",
+        "romanization": "bij"
+      },
+      "ca": {
+        "value": "Llavors",
+        "article": "les"
+      },
+      "cs": {
+        "value": "Semena"
+      },
+      "da": {
+        "value": "Frø"
+      },
+      "de": {
+        "value": "Saatgut",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σπόροι",
+        "article": "οι",
+        "romanization": "Sporoi"
+      },
+      "en": {
+        "value": "Seeds"
+      },
+      "es": {
+        "value": "Semillas",
+        "article": "las"
+      },
+      "fa": {
+        "value": "بذرها",
+        "romanization": "bazrha"
+      },
+      "fi": {
+        "value": "Siemenet"
+      },
+      "fil": {
+        "value": "Binhi"
+      },
+      "fr": {
+        "value": "Graines",
+        "article": "les"
+      },
+      "ga": {
+        "value": "Síolta"
+      },
+      "ha": {
+        "value": "Iri"
+      },
+      "he": {
+        "value": "זרעים",
+        "romanization": "zra'im"
+      },
+      "hi": {
+        "value": "बीज",
+        "romanization": "bīj"
+      },
+      "hu": {
+        "value": "Magok"
+      },
+      "hr": {
+        "value": "Sjeme"
+      },
+      "id": {
+        "value": "Benih"
+      },
+      "is": {
+        "value": "Fræ"
+      },
+      "it": {
+        "value": "Semi",
+        "article": "i"
+      },
+      "ja": {
+        "value": "種",
+        "hiragana": "たね",
+        "katakana": "タネ",
+        "kanji": "種",
+        "romanization": "tane"
+      },
+      "ko": {
+        "value": "씨앗",
+        "romanization": "ssiat"
+      },
+      "lt": {
+        "value": "Sėklos"
+      },
+      "lv": {
+        "value": "Sēklas"
+      },
+      "mn": {
+        "value": "Үр",
+        "romanization": "Ür"
+      },
+      "ms": {
+        "value": "Benih"
+      },
+      "nb": {
+        "value": "Frø"
+      },
+      "nl": {
+        "value": "Zaden",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Nasiona"
+      },
+      "pt-BR": {
+        "value": "Sementes",
+        "article": "as"
+      },
+      "pt-PT": {
+        "value": "Sementes",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Semințe"
+      },
+      "ru": {
+        "value": "Семена",
+        "romanization": "Semena"
+      },
+      "sk": {
+        "value": "Semená"
+      },
+      "sl": {
+        "value": "Semena"
+      },
+      "sq": {
+        "value": "Fara"
+      },
+      "sv": {
+        "value": "Frön"
+      },
+      "sw": {
+        "value": "Mbegu"
+      },
+      "th": {
+        "value": "เมล็ดพันธุ์",
+        "romanization": "malet phan"
+      },
+      "tr": {
+        "value": "Tohumlar"
+      },
+      "uk": {
+        "value": "Насіння",
+        "romanization": "Nasinnya"
+      },
+      "ur": {
+        "value": "بیج",
+        "romanization": "bīj"
+      },
+      "uz": {
+        "value": "Urug‘lar"
+      },
+      "vi": {
+        "value": "Hạt giống"
+      },
+      "zh": {
+        "value": "种子",
+        "romanization": "zhǒngzi"
+      }
+    },
+    "fertilizer": {
+      "ar": {
+        "value": "سماد",
+        "romanization": "samad"
+      },
+      "az": {
+        "value": "Gübrə"
+      },
+      "be": {
+        "value": "Угнаенне"
+      },
+      "bg": {
+        "value": "Тор",
+        "romanization": "Tor"
+      },
+      "bn": {
+        "value": "সার",
+        "romanization": "sar"
+      },
+      "ca": {
+        "value": "Adob",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Hnojivo"
+      },
+      "da": {
+        "value": "Gødning"
+      },
+      "de": {
+        "value": "Dünger",
+        "article": "der"
+      },
+      "el": {
+        "value": "Λίπασμα",
+        "article": "το",
+        "romanization": "Lipasma"
+      },
+      "en": {
+        "value": "Fertilizer"
+      },
+      "es": {
+        "value": "Fertilizante",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کود",
+        "romanization": "kud"
+      },
+      "fi": {
+        "value": "Lannoite"
+      },
+      "fil": {
+        "value": "Pataba"
+      },
+      "fr": {
+        "value": "Engrais",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Leasachán"
+      },
+      "ha": {
+        "value": "Taki"
+      },
+      "he": {
+        "value": "דשן",
+        "romanization": "deshen"
+      },
+      "hi": {
+        "value": "खाद",
+        "romanization": "khād"
+      },
+      "hu": {
+        "value": "Műtrágya"
+      },
+      "hr": {
+        "value": "Gnojivo"
+      },
+      "id": {
+        "value": "Pupuk"
+      },
+      "is": {
+        "value": "Áburður"
+      },
+      "it": {
+        "value": "Fertilizzante",
+        "article": "il"
+      },
+      "ja": {
+        "value": "肥料",
+        "hiragana": "ひりょう",
+        "katakana": "ヒリョウ",
+        "kanji": "肥料",
+        "romanization": "hiryō"
+      },
+      "ko": {
+        "value": "비료",
+        "romanization": "biryo"
+      },
+      "lt": {
+        "value": "Trąšos"
+      },
+      "lv": {
+        "value": "Mēslojums"
+      },
+      "mn": {
+        "value": "Бордоо",
+        "romanization": "Bordoo"
+      },
+      "ms": {
+        "value": "Baja"
+      },
+      "nb": {
+        "value": "Gjødsel"
+      },
+      "nl": {
+        "value": "Meststof",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Nawóz"
+      },
+      "pt-BR": {
+        "value": "Adubo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Adubo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Îngrășământ"
+      },
+      "ru": {
+        "value": "Удобрение",
+        "romanization": "Udobreniye"
+      },
+      "sk": {
+        "value": "Hnojivo"
+      },
+      "sl": {
+        "value": "Gnojilo"
+      },
+      "sq": {
+        "value": "Pleh"
+      },
+      "sv": {
+        "value": "Gödsel"
+      },
+      "sw": {
+        "value": "Mbolea"
+      },
+      "th": {
+        "value": "ปุ๋ย",
+        "romanization": "pui"
+      },
+      "tr": {
+        "value": "Gübre"
+      },
+      "uk": {
+        "value": "Добриво",
+        "romanization": "Dobryvo"
+      },
+      "ur": {
+        "value": "کھاد",
+        "romanization": "khād"
+      },
+      "uz": {
+        "value": "O‘g‘it"
+      },
+      "vi": {
+        "value": "Phân bón"
+      },
+      "zh": {
+        "value": "肥料",
+        "romanization": "féiliào"
+      }
+    },
+    "pot": {
+      "with_image": true,
+      "ar": {
+        "value": "أصيص",
+        "romanization": "asis"
+      },
+      "az": {
+        "value": "Gül qabı"
+      },
+      "be": {
+        "value": "Гаршчок"
+      },
+      "bg": {
+        "value": "Саксия",
+        "romanization": "Saksiya"
+      },
+      "bn": {
+        "value": "গাছের টব",
+        "romanization": "gachher ṭob"
+      },
+      "ca": {
+        "value": "Test",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Květináč"
+      },
+      "da": {
+        "value": "Urtepotte",
+        "article": "en"
+      },
+      "de": {
+        "value": "Blumentopf",
+        "article": "der"
+      },
+      "el": {
+        "value": "Γλάστρα",
+        "article": "η",
+        "romanization": "Glastra"
+      },
+      "en": {
+        "value": "Pot"
+      },
+      "es": {
+        "value": "Maceta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "گلدان",
+        "romanization": "goldan"
+      },
+      "fi": {
+        "value": "Ruukku"
+      },
+      "fil": {
+        "value": "Paso"
+      },
+      "fr": {
+        "value": "Pot de fleurs",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Pota"
+      },
+      "ha": {
+        "value": "Tukunyar shuka"
+      },
+      "he": {
+        "value": "עציץ",
+        "romanization": "atsits"
+      },
+      "hi": {
+        "value": "गमला",
+        "romanization": "gamlā"
+      },
+      "hu": {
+        "value": "Cserép"
+      },
+      "hr": {
+        "value": "Lonac za cvijeće"
+      },
+      "id": {
+        "value": "Pot"
+      },
+      "is": {
+        "value": "Blómapottur"
+      },
+      "it": {
+        "value": "Vaso",
+        "article": "il"
+      },
+      "ja": {
+        "value": "植木鉢",
+        "hiragana": "うえきばち",
+        "katakana": "ウエキバチ",
+        "kanji": "植木鉢",
+        "romanization": "uekibachi"
+      },
+      "ko": {
+        "value": "화분",
+        "romanization": "hwabun"
+      },
+      "lt": {
+        "value": "Vazonas"
+      },
+      "lv": {
+        "value": "Puķu pods"
+      },
+      "mn": {
+        "value": "Цэцгийн сав",
+        "romanization": "Tsetsgiyn sav"
+      },
+      "ms": {
+        "value": "Pasu"
+      },
+      "nb": {
+        "value": "Blomsterpotte",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Bloempot",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Doniczka"
+      },
+      "pt-BR": {
+        "value": "Vaso",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Vaso",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ghiveci"
+      },
+      "ru": {
+        "value": "Горшок",
+        "romanization": "Gorshok"
+      },
+      "sk": {
+        "value": "Kvetináč"
+      },
+      "sl": {
+        "value": "Cvetlični lonec"
+      },
+      "sq": {
+        "value": "Saksi"
+      },
+      "sv": {
+        "value": "Kruka",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chungu cha maua"
+      },
+      "th": {
+        "value": "กระถางต้นไม้",
+        "romanization": "krathang ton mai"
+      },
+      "tr": {
+        "value": "Saksı"
+      },
+      "uk": {
+        "value": "Горщик",
+        "romanization": "Horshchyk"
+      },
+      "ur": {
+        "value": "گملا",
+        "romanization": "gamlā"
+      },
+      "uz": {
+        "value": "Gul idishi"
+      },
+      "vi": {
+        "value": "Chậu cây"
+      },
+      "zh": {
+        "value": "花盆",
+        "romanization": "huāpén"
+      }
+    },
+    "vegetable_patch": {
+      "ar": {
+        "value": "حديقة خضروات",
+        "romanization": "hadiqat khadrawat"
+      },
+      "az": {
+        "value": "Tərəvəz bağı"
+      },
+      "be": {
+        "value": "Агарод"
+      },
+      "bg": {
+        "value": "Зеленчукова градина",
+        "romanization": "Zelenchukova gradina"
+      },
+      "bn": {
+        "value": "সবজির বাগান",
+        "romanization": "sobjir bagan"
+      },
+      "ca": {
+        "value": "Hort",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Zeleninový záhon"
+      },
+      "da": {
+        "value": "Køkkenhave",
+        "article": "en"
+      },
+      "de": {
+        "value": "Gemüsegarten",
+        "article": "der"
+      },
+      "el": {
+        "value": "Λαχανόκηπος",
+        "article": "ο",
+        "romanization": "Lachanokipos"
+      },
+      "en": {
+        "value": "Vegetable patch"
+      },
+      "es": {
+        "value": "Huerto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "باغچه سبزیجات",
+        "romanization": "baghcheh-ye sabzijat"
+      },
+      "fi": {
+        "value": "Vihannesmaa"
+      },
+      "fil": {
+        "value": "Taniman ng gulay"
+      },
+      "fr": {
+        "value": "Potager",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ceap glasraí"
+      },
+      "ha": {
+        "value": "Gonar kayan lambu"
+      },
+      "he": {
+        "value": "ערוגת ירקות",
+        "romanization": "arugat yerakot"
+      },
+      "hi": {
+        "value": "सब्ज़ी का बगीचा",
+        "romanization": "sabzī kā bagīchā"
+      },
+      "hu": {
+        "value": "Zöldségeskert"
+      },
+      "hr": {
+        "value": "Povrtnjak"
+      },
+      "id": {
+        "value": "Kebun sayur"
+      },
+      "is": {
+        "value": "Grænmetisgarður"
+      },
+      "it": {
+        "value": "Orto",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "家庭菜園",
+        "hiragana": "かていさいえん",
+        "katakana": "カテイサイエン",
+        "kanji": "家庭菜園",
+        "romanization": "kateisaien"
+      },
+      "ko": {
+        "value": "채소밭",
+        "romanization": "chaesobat"
+      },
+      "lt": {
+        "value": "Daržas"
+      },
+      "lv": {
+        "value": "Sakņu dārzs"
+      },
+      "mn": {
+        "value": "Ногооны талбай",
+        "romanization": "Nogoony talbay"
+      },
+      "ms": {
+        "value": "Kebun sayur"
+      },
+      "nb": {
+        "value": "Grønnsakshage",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Moestuin",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Warzywnik"
+      },
+      "pt-BR": {
+        "value": "Horta",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Horta",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Grădină de legume"
+      },
+      "ru": {
+        "value": "Огород",
+        "romanization": "Ogorod"
+      },
+      "sk": {
+        "value": "Zeleninový záhon"
+      },
+      "sl": {
+        "value": "Zelenjavni vrt"
+      },
+      "sq": {
+        "value": "Kopsht perimesh"
+      },
+      "sv": {
+        "value": "Grönsaksland",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Shamba la mboga"
+      },
+      "th": {
+        "value": "แปลงผัก",
+        "romanization": "plaeng phak"
+      },
+      "tr": {
+        "value": "Sebze bahçesi"
+      },
+      "uk": {
+        "value": "Овочева грядка",
+        "romanization": "Ovocheva hryadka"
+      },
+      "ur": {
+        "value": "سبزیوں کا باغ",
+        "romanization": "sabziyon kā bāgh"
+      },
+      "uz": {
+        "value": "Sabzavot bog‘i"
+      },
+      "vi": {
+        "value": "Vườn rau"
+      },
+      "zh": {
+        "value": "菜园",
+        "romanization": "càiyuán"
+      }
+    },
+    "greenhouse": {
+      "ar": {
+        "value": "دفيئة",
+        "romanization": "dafi'a"
+      },
+      "az": {
+        "value": "İstixana"
+      },
+      "be": {
+        "value": "Цепліца"
+      },
+      "bg": {
+        "value": "Оранжерия",
+        "romanization": "Oranzheriya"
+      },
+      "bn": {
+        "value": "গ্রিনহাউস",
+        "romanization": "grinhaus"
+      },
+      "ca": {
+        "value": "Hivernacle",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Skleník"
+      },
+      "da": {
+        "value": "Drivhus",
+        "article": "et"
+      },
+      "de": {
+        "value": "Gewächshaus",
+        "article": "das"
+      },
+      "el": {
+        "value": "Θερμοκήπιο",
+        "article": "το",
+        "romanization": "Thermokipio"
+      },
+      "en": {
+        "value": "Greenhouse"
+      },
+      "es": {
+        "value": "Invernadero",
+        "article": "el"
+      },
+      "fa": {
+        "value": "گلخانه",
+        "romanization": "golkhaneh"
+      },
+      "fi": {
+        "value": "Kasvihuone"
+      },
+      "fil": {
+        "value": "Greenhouse"
+      },
+      "fr": {
+        "value": "Serre",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Teach gloine"
+      },
+      "ha": {
+        "value": "Gidan shuki"
+      },
+      "he": {
+        "value": "חממה",
+        "romanization": "khamama"
+      },
+      "hi": {
+        "value": "ग्रीनहाउस",
+        "romanization": "grīnhāus"
+      },
+      "hu": {
+        "value": "Üvegház"
+      },
+      "hr": {
+        "value": "Staklenik"
+      },
+      "id": {
+        "value": "Rumah kaca"
+      },
+      "is": {
+        "value": "Gróðurhús"
+      },
+      "it": {
+        "value": "Serra",
+        "article": "la"
+      },
+      "ja": {
+        "value": "温室",
+        "hiragana": "おんしつ",
+        "katakana": "オンシツ",
+        "kanji": "温室",
+        "romanization": "onshitsu"
+      },
+      "ko": {
+        "value": "온실",
+        "romanization": "onsil"
+      },
+      "lt": {
+        "value": "Šiltnamis"
+      },
+      "lv": {
+        "value": "Siltumnīca"
+      },
+      "mn": {
+        "value": "Хүлэмж",
+        "romanization": "Khülemj"
+      },
+      "ms": {
+        "value": "Rumah hijau"
+      },
+      "nb": {
+        "value": "Drivhus",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Kas",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Szklarnia"
+      },
+      "pt-BR": {
+        "value": "Estufa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Estufa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Seră"
+      },
+      "ru": {
+        "value": "Теплица",
+        "romanization": "Teplitsa"
+      },
+      "sk": {
+        "value": "Skleník"
+      },
+      "sl": {
+        "value": "Rastlinjak"
+      },
+      "sq": {
+        "value": "Serë"
+      },
+      "sv": {
+        "value": "Växthus",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Banda la kioo"
+      },
+      "th": {
+        "value": "เรือนกระจก",
+        "romanization": "ruean krachok"
+      },
+      "tr": {
+        "value": "Sera"
+      },
+      "uk": {
+        "value": "Теплиця",
+        "romanization": "Teplytsya"
+      },
+      "ur": {
+        "value": "گرین ہاؤس",
+        "romanization": "grīn hāus"
+      },
+      "uz": {
+        "value": "Issiqxona"
+      },
+      "vi": {
+        "value": "Nhà kính"
+      },
+      "zh": {
+        "value": "温室",
+        "romanization": "wēnshì"
+      }
+    }
+  }
+}

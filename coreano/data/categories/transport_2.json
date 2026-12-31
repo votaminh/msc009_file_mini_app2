@@ -1,0 +1,2008 @@
+{
+  "default": {
+    "ambulance": {
+      "with_image": true,
+      "ar": {
+        "value": "سيارة إسعاف",
+        "romanization": "sayyarat is'af"
+      },
+      "az": {
+        "value": "Təcili yardım maşını"
+      },
+      "be": {
+        "value": "Хуткая дапамога"
+      },
+      "bg": {
+        "value": "Линейка",
+        "romanization": "Lineyka"
+      },
+      "bn": {
+        "value": "অ্যাম্বুলেন্স",
+        "romanization": "ambulens"
+      },
+      "ca": {
+        "value": "Ambulància",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Sanitka"
+      },
+      "da": {
+        "value": "Ambulance",
+        "article": "en"
+      },
+      "de": {
+        "value": "Krankenwagen",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ασθενοφόρο",
+        "article": "το",
+        "romanization": "Asthenoforo"
+      },
+      "en": {
+        "value": "Ambulance"
+      },
+      "es": {
+        "value": "Ambulancia",
+        "article": "la"
+      },
+      "fa": {
+        "value": "آمبولانس",
+        "romanization": "ambulans"
+      },
+      "fi": {
+        "value": "Ambulanssi"
+      },
+      "fil": {
+        "value": "Ambulansya"
+      },
+      "fr": {
+        "value": "Ambulance",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Otharcharr"
+      },
+      "ha": {
+        "value": "Motar asibiti"
+      },
+      "he": {
+        "value": "אמבולנס",
+        "romanization": "ambulans"
+      },
+      "hi": {
+        "value": "एम्बुलेंस",
+        "romanization": "embulens"
+      },
+      "hu": {
+        "value": "Mentőautó"
+      },
+      "hr": {
+        "value": "Kola hitne pomoći"
+      },
+      "id": {
+        "value": "Ambulans"
+      },
+      "is": {
+        "value": "Sjúkrabíll"
+      },
+      "it": {
+        "value": "Ambulanza",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "救急車",
+        "hiragana": "きゅうきゅうしゃ",
+        "katakana": "キュウキュウシャ",
+        "kanji": "救急車",
+        "romanization": "kyūkyūsha"
+      },
+      "ko": {
+        "value": "구급차",
+        "romanization": "gugeupcha"
+      },
+      "lt": {
+        "value": "Greitoji pagalba"
+      },
+      "lv": {
+        "value": "Ātrā palīdzība"
+      },
+      "mn": {
+        "value": "Түргэн тусламжийн машин",
+        "romanization": "Türgen tuslamjiyn mashin"
+      },
+      "ms": {
+        "value": "Ambulans"
+      },
+      "nb": {
+        "value": "Ambulanse",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Ambulance",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Karetka"
+      },
+      "pt-BR": {
+        "value": "Ambulância",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Ambulância",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Ambulanță"
+      },
+      "ru": {
+        "value": "Скорая помощь",
+        "romanization": "Skoraya pomoshch"
+      },
+      "sk": {
+        "value": "Sanitka"
+      },
+      "sl": {
+        "value": "Reševalno vozilo"
+      },
+      "sq": {
+        "value": "Ambulancë"
+      },
+      "sv": {
+        "value": "Ambulans",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Ambulansi"
+      },
+      "th": {
+        "value": "รถพยาบาล",
+        "romanization": "rot phayaban"
+      },
+      "tr": {
+        "value": "Ambulans"
+      },
+      "uk": {
+        "value": "Швидка допомога",
+        "romanization": "Shvydka dopomoha"
+      },
+      "ur": {
+        "value": "ایمبولینس",
+        "romanization": "embulens"
+      },
+      "uz": {
+        "value": "Tez yordam"
+      },
+      "vi": {
+        "value": "Xe cứu thương"
+      },
+      "zh": {
+        "value": "救护车",
+        "romanization": "jiùhùchē"
+      }
+    },
+    "bus_stop": {
+      "ar": {
+        "value": "موقف الحافلات",
+        "romanization": "mawqif al-hafilat"
+      },
+      "az": {
+        "value": "Avtobus dayanacağı"
+      },
+      "be": {
+        "value": "Аўтобусны прыпынак"
+      },
+      "bg": {
+        "value": "Автобусна спирка",
+        "romanization": "Avtobusna spirka"
+      },
+      "bn": {
+        "value": "বাস স্টপ",
+        "romanization": "bas sṭop"
+      },
+      "ca": {
+        "value": "Parada d’autobús",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Autobusová zastávka"
+      },
+      "da": {
+        "value": "Busstoppested",
+        "article": "et"
+      },
+      "de": {
+        "value": "Bushaltestelle",
+        "article": "die"
+      },
+      "el": {
+        "value": "Στάση λεωφορείου",
+        "article": "η",
+        "romanization": "Stasi leoforeiou"
+      },
+      "en": {
+        "value": "Bus stop"
+      },
+      "es": {
+        "value": "Parada de autobús",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ایستگاه اتوبوس",
+        "romanization": "istgah-e otobus"
+      },
+      "fi": {
+        "value": "Bussipysäkki"
+      },
+      "fil": {
+        "value": "Hintuan ng bus"
+      },
+      "fr": {
+        "value": "Arrêt de bus",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Stad bus"
+      },
+      "ha": {
+        "value": "Tashar bas"
+      },
+      "he": {
+        "value": "תחנת אוטובוס",
+        "romanization": "takhanat otobus"
+      },
+      "hi": {
+        "value": "बस स्टॉप",
+        "romanization": "bas sṭop"
+      },
+      "hu": {
+        "value": "Buszmegálló"
+      },
+      "hr": {
+        "value": "Autobusna stanica"
+      },
+      "id": {
+        "value": "Halte bus"
+      },
+      "is": {
+        "value": "Biðstöð"
+      },
+      "it": {
+        "value": "Fermata dell’autobus",
+        "article": "la"
+      },
+      "ja": {
+        "value": "バス停",
+        "hiragana": "ばすてい",
+        "katakana": "バステイ",
+        "kanji": "バス停",
+        "romanization": "basutei"
+      },
+      "ko": {
+        "value": "버스 정류장",
+        "romanization": "beoseu jeongnyujang"
+      },
+      "lt": {
+        "value": "Autobusų stotelė"
+      },
+      "lv": {
+        "value": "Autobusa pietura"
+      },
+      "mn": {
+        "value": "Автобусны буудал",
+        "romanization": "Avtobusny buudal"
+      },
+      "ms": {
+        "value": "Hentian bas"
+      },
+      "nb": {
+        "value": "Bussholdeplass",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Bushalte",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Przystanek autobusowy"
+      },
+      "pt-BR": {
+        "value": "Ponto de ônibus",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Paragem de autocarro",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Stație de autobuz"
+      },
+      "ru": {
+        "value": "Автобусная остановка",
+        "romanization": "Avtobusnaya ostanovka"
+      },
+      "sk": {
+        "value": "Autobusová zastávka"
+      },
+      "sl": {
+        "value": "Avtobusno postajališče"
+      },
+      "sq": {
+        "value": "Stacion autobusi"
+      },
+      "sv": {
+        "value": "Busshållplats",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kituo cha basi"
+      },
+      "th": {
+        "value": "ป้ายรถเมล์",
+        "romanization": "pai rot me"
+      },
+      "tr": {
+        "value": "Otobüs durağı"
+      },
+      "uk": {
+        "value": "Автобусна зупинка",
+        "romanization": "Avtobusna zupynka"
+      },
+      "ur": {
+        "value": "بس اسٹاپ",
+        "romanization": "bas isṭāp"
+      },
+      "uz": {
+        "value": "Bekat"
+      },
+      "vi": {
+        "value": "Trạm xe buýt"
+      },
+      "zh": {
+        "value": "公共汽车站",
+        "romanization": "gōnggòng qìchē zhàn"
+      }
+    },
+    "metro_station": {
+      "ar": {
+        "value": "محطة المترو",
+        "romanization": "mahattat al-mitru"
+      },
+      "az": {
+        "value": "Metro stansiyası"
+      },
+      "be": {
+        "value": "Станцыя метро"
+      },
+      "bg": {
+        "value": "Метростанция",
+        "romanization": "Metrostantsiya"
+      },
+      "bn": {
+        "value": "মেট্রো স্টেশন",
+        "romanization": "meṭro sṭeshon"
+      },
+      "ca": {
+        "value": "Estació de metro",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Stanice metra"
+      },
+      "da": {
+        "value": "Metrostation",
+        "article": "en"
+      },
+      "de": {
+        "value": "U-Bahn-Station",
+        "article": "die"
+      },
+      "el": {
+        "value": "Σταθμός μετρό",
+        "article": "ο",
+        "romanization": "Stathmos metro"
+      },
+      "en": {
+        "value": "Metro station"
+      },
+      "es": {
+        "value": "Estación de metro",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ایستگاه مترو",
+        "romanization": "istgah-e metro"
+      },
+      "fi": {
+        "value": "Metroasema"
+      },
+      "fil": {
+        "value": "Istasyon ng metro"
+      },
+      "fr": {
+        "value": "Station de métro",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Stáisiún meitreo"
+      },
+      "ha": {
+        "value": "Tashar jirgin ƙasa"
+      },
+      "he": {
+        "value": "תחנת רכבת תחתית",
+        "romanization": "takhanat rakevet takhtit"
+      },
+      "hi": {
+        "value": "मेट्रो स्टेशन",
+        "romanization": "meṭro sṭeshan"
+      },
+      "hu": {
+        "value": "Metróállomás"
+      },
+      "hr": {
+        "value": "Stanica metroa"
+      },
+      "id": {
+        "value": "Stasiun kereta bawah tanah"
+      },
+      "is": {
+        "value": "Neðanjarðarlestarstöð"
+      },
+      "it": {
+        "value": "Stazione della metropolitana",
+        "article": "la"
+      },
+      "ja": {
+        "value": "地下鉄駅",
+        "hiragana": "ちかてつえき",
+        "katakana": "チカテツエキ",
+        "kanji": "地下鉄駅",
+        "romanization": "chikatetsueki"
+      },
+      "ko": {
+        "value": "지하철역",
+        "romanization": "jihacheollyeok"
+      },
+      "lt": {
+        "value": "Metro stotis"
+      },
+      "lv": {
+        "value": "Metro stacija"
+      },
+      "mn": {
+        "value": "Метроны буудал",
+        "romanization": "Metrony buudal"
+      },
+      "ms": {
+        "value": "Stesen metro"
+      },
+      "nb": {
+        "value": "T-banestasjon",
+        "article": "en",
+        "word_with_article": "T-banestasjon"
+      },
+      "nl": {
+        "value": "Metrostation",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Stacja metra"
+      },
+      "pt-BR": {
+        "value": "Estação de metrô",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Estação de metro",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Stație de metrou"
+      },
+      "ru": {
+        "value": "Станция метро",
+        "romanization": "Stantsiya metro"
+      },
+      "sk": {
+        "value": "Stanica metra"
+      },
+      "sl": {
+        "value": "Postaja metroja"
+      },
+      "sq": {
+        "value": "Stacion metroje"
+      },
+      "sv": {
+        "value": "Tunnelbanestation",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kituo cha metro"
+      },
+      "th": {
+        "value": "สถานีรถไฟใต้ดิน",
+        "romanization": "sathani rotfai taidin"
+      },
+      "tr": {
+        "value": "Metro istasyonu"
+      },
+      "uk": {
+        "value": "Станція метро",
+        "romanization": "Stantsiya metro"
+      },
+      "ur": {
+        "value": "میٹرو اسٹیشن",
+        "romanization": "meṭro isṭeshan"
+      },
+      "uz": {
+        "value": "Metro bekati"
+      },
+      "vi": {
+        "value": "Ga tàu điện ngầm"
+      },
+      "zh": {
+        "value": "地铁站",
+        "romanization": "dìtiězhàn"
+      }
+    },
+    "rented_car": {
+      "ar": {
+        "value": "سيارة للإيجار",
+        "romanization": "sayyara lil-ijar"
+      },
+      "az": {
+        "value": "Kirayə maşın"
+      },
+      "be": {
+        "value": "Арандаваная машына"
+      },
+      "bg": {
+        "value": "Кола под наем",
+        "romanization": "Kola pod naem"
+      },
+      "bn": {
+        "value": "ভাড়া করা গাড়ি",
+        "romanization": "bhaṛa kora gaṛi"
+      },
+      "ca": {
+        "value": "Cotxe llogat",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Pronajaté auto"
+      },
+      "da": {
+        "value": "Lejet bil",
+        "article": "en"
+      },
+      "de": {
+        "value": "Mietwagen",
+        "article": "der"
+      },
+      "el": {
+        "value": "Νοικιασμένο αυτοκίνητο",
+        "article": "το",
+        "romanization": "Noikiasmeno aftokinito"
+      },
+      "en": {
+        "value": "Rented car"
+      },
+      "es": {
+        "value": "Coche de alquiler",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ماشین اجاره‌ای",
+        "romanization": "mashin-e ejarei"
+      },
+      "fi": {
+        "value": "Vuokra-auto"
+      },
+      "fil": {
+        "value": "Inupahang kotse"
+      },
+      "fr": {
+        "value": "Voiture de location",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Carr ar cíos"
+      },
+      "ha": {
+        "value": "Motar haya"
+      },
+      "he": {
+        "value": "מכונית שכורה",
+        "romanization": "mekhonit skhura"
+      },
+      "hi": {
+        "value": "किराये की कार",
+        "romanization": "kirāye kī kār"
+      },
+      "hu": {
+        "value": "Bérelt autó"
+      },
+      "hr": {
+        "value": "Iznajmljeni auto"
+      },
+      "id": {
+        "value": "Mobil sewaan"
+      },
+      "is": {
+        "value": "Bílaleigubíll"
+      },
+      "it": {
+        "value": "Auto a noleggio",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "レンタカー",
+        "hiragana": "れんたかー",
+        "katakana": "レンタカー",
+        "romanization": "rentakā"
+      },
+      "ko": {
+        "value": "렌터카",
+        "romanization": "renteoka"
+      },
+      "lt": {
+        "value": "Nuomojamas automobilis"
+      },
+      "lv": {
+        "value": "Nomāta automašīna"
+      },
+      "mn": {
+        "value": "Түрээсийн машин",
+        "romanization": "Türeesiyn mashin"
+      },
+      "ms": {
+        "value": "Kereta sewa"
+      },
+      "nb": {
+        "value": "Leiebil",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Huurauto",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wynajęty samochód"
+      },
+      "pt-BR": {
+        "value": "Carro alugado",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Carro alugado",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Mașină închiriată"
+      },
+      "ru": {
+        "value": "Арендованный автомобиль",
+        "romanization": "Arendovannyy avtomobil"
+      },
+      "sk": {
+        "value": "Prenajaté auto"
+      },
+      "sl": {
+        "value": "Najet avto"
+      },
+      "sq": {
+        "value": "Makinë me qira"
+      },
+      "sv": {
+        "value": "Hyrbil",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Gari la kukodisha"
+      },
+      "th": {
+        "value": "รถเช่า",
+        "romanization": "rot chao"
+      },
+      "tr": {
+        "value": "Kiralık araba"
+      },
+      "uk": {
+        "value": "Автомобіль напрокат",
+        "romanization": "Avtomobil naprokat"
+      },
+      "ur": {
+        "value": "کرائے کی کار",
+        "romanization": "kirāye kī kār"
+      },
+      "uz": {
+        "value": "Ijaraga olingan mashina"
+      },
+      "vi": {
+        "value": "Xe thuê"
+      },
+      "zh": {
+        "value": "租来的车",
+        "romanization": "zūlái de chē"
+      }
+    },
+    "bullet_train": {
+      "ar": {
+        "value": "قطار سريع",
+        "romanization": "qitar sari'"
+      },
+      "az": {
+        "value": "Sürətli qatar"
+      },
+      "be": {
+        "value": "Кулявы цягнік"
+      },
+      "bg": {
+        "value": "Високоскоростен влак",
+        "romanization": "Visokoskorosten vlak"
+      },
+      "bn": {
+        "value": "বুলেট ট্রেন",
+        "romanization": "buleṭ ṭren"
+      },
+      "ca": {
+        "value": "Tren bala",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Rychlovlak"
+      },
+      "da": {
+        "value": "Højhastighedstog",
+        "article": "et"
+      },
+      "de": {
+        "value": "Hochgeschwindigkeitszug",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τρένο υψηλής ταχύτητας",
+        "article": "το",
+        "romanization": "Treno ypsilis tachytitas"
+      },
+      "en": {
+        "value": "Bullet train"
+      },
+      "es": {
+        "value": "Tren bala",
+        "article": "el"
+      },
+      "fa": {
+        "value": "قطار تندرو",
+        "romanization": "ghatar-e tondro"
+      },
+      "fi": {
+        "value": "Luotijuna"
+      },
+      "fil": {
+        "value": "Bullet train"
+      },
+      "fr": {
+        "value": "Train à grande vitesse",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Traein philéir"
+      },
+      "ha": {
+        "value": "Jirgin ƙasa mai sauri"
+      },
+      "he": {
+        "value": "רכבת מהירה",
+        "romanization": "rakevet mehira"
+      },
+      "hi": {
+        "value": "बुलेट ट्रेन",
+        "romanization": "buleṭ ṭren"
+      },
+      "hu": {
+        "value": "Nagysebességű vonat"
+      },
+      "hr": {
+        "value": "Vlak velike brzine"
+      },
+      "id": {
+        "value": "Kereta cepat"
+      },
+      "is": {
+        "value": "Hraðlest"
+      },
+      "it": {
+        "value": "Treno ad alta velocità",
+        "article": "il"
+      },
+      "ja": {
+        "value": "新幹線",
+        "hiragana": "しんかんせん",
+        "katakana": "シンカンセン",
+        "kanji": "新幹線",
+        "romanization": "shinkansen"
+      },
+      "ko": {
+        "value": "고속 열차",
+        "romanization": "gosok yeolcha"
+      },
+      "lt": {
+        "value": "Greitasis traukinys"
+      },
+      "lv": {
+        "value": "Ātrvilciens"
+      },
+      "mn": {
+        "value": "Хурдны галт тэрэг",
+        "romanization": "Khurdny galt tereg"
+      },
+      "ms": {
+        "value": "Kereta api peluru"
+      },
+      "nb": {
+        "value": "Lyntog",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Hogesnelheidstrein",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Pociąg dużych prędkości"
+      },
+      "pt-BR": {
+        "value": "Trem-bala",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Comboio de alta velocidade",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tren de mare viteză"
+      },
+      "ru": {
+        "value": "Скоростной поезд",
+        "romanization": "Skorostnoy poyezd"
+      },
+      "sk": {
+        "value": "Vysokorýchlostný vlak"
+      },
+      "sl": {
+        "value": "Hitri vlak"
+      },
+      "sq": {
+        "value": "Tren i shpejtë"
+      },
+      "sv": {
+        "value": "Höghastighetståg",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Treni ya mwendo kasi"
+      },
+      "th": {
+        "value": "รถไฟหัวกระสุน",
+        "romanization": "rotfai hua krasun"
+      },
+      "tr": {
+        "value": "Hızlı tren"
+      },
+      "uk": {
+        "value": "Швидкісний поїзд",
+        "romanization": "Shvydkisnyy poyizd"
+      },
+      "ur": {
+        "value": "بلٹ ٹرین",
+        "romanization": "buleṭ ṭren"
+      },
+      "uz": {
+        "value": "Tez yuruvchi poyezd"
+      },
+      "vi": {
+        "value": "Tàu cao tốc"
+      },
+      "zh": {
+        "value": "高铁",
+        "romanization": "gāotiě"
+      }
+    },
+    "jet": {
+      "with_image": true,
+      "ar": {
+        "value": "طائرة نفاثة",
+        "romanization": "ta'ira naffatha"
+      },
+      "az": {
+        "value": "Reaktiv təyyarə"
+      },
+      "be": {
+        "value": "Рэактыўны самалёт"
+      },
+      "bg": {
+        "value": "Реактивен самолет",
+        "romanization": "Reaktiven samolet"
+      },
+      "bn": {
+        "value": "জেট",
+        "romanization": "jeṭ"
+      },
+      "ca": {
+        "value": "Jet",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Tryskové letadlo"
+      },
+      "da": {
+        "value": "Jetfly",
+        "article": "et"
+      },
+      "de": {
+        "value": "Jet",
+        "article": "der"
+      },
+      "el": {
+        "value": "Τζετ",
+        "article": "το",
+        "romanization": "Tzet"
+      },
+      "en": {
+        "value": "Jet"
+      },
+      "es": {
+        "value": "Jet",
+        "article": "el"
+      },
+      "fa": {
+        "value": "جت",
+        "romanization": "jet"
+      },
+      "fi": {
+        "value": "Suihkukone"
+      },
+      "fil": {
+        "value": "Jet"
+      },
+      "fr": {
+        "value": "Jet",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Scairdeitleán"
+      },
+      "ha": {
+        "value": "Jirgin sama mai sauri"
+      },
+      "he": {
+        "value": "מטוס סילון",
+        "romanization": "matos silon"
+      },
+      "hi": {
+        "value": "जेट विमान",
+        "romanization": "jeṭ vimān"
+      },
+      "hu": {
+        "value": "Sugárhajtású repülőgép"
+      },
+      "hr": {
+        "value": "Mlaznjak"
+      },
+      "id": {
+        "value": "Jet"
+      },
+      "is": {
+        "value": "Þota"
+      },
+      "it": {
+        "value": "Jet",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ジェット機",
+        "hiragana": "じぇっとき",
+        "katakana": "ジェットキ",
+        "kanji": "ジェット機",
+        "romanization": "jettoki"
+      },
+      "ko": {
+        "value": "제트기",
+        "romanization": "jeteugi"
+      },
+      "lt": {
+        "value": "Reaktyvinis lėktuvas"
+      },
+      "lv": {
+        "value": "Reaktīvā lidmašīna"
+      },
+      "mn": {
+        "value": "Тийрэлтэт онгоц",
+        "romanization": "Tiyreltet ongots"
+      },
+      "ms": {
+        "value": "Jet"
+      },
+      "nb": {
+        "value": "Jetfly",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Straalvliegtuig",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Odrzutowiec"
+      },
+      "pt-BR": {
+        "value": "Jato",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Jato",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Avion cu reacție"
+      },
+      "ru": {
+        "value": "Реактивный самолёт",
+        "romanization": "Reaktivnyy samolët"
+      },
+      "sk": {
+        "value": "Prúdové lietadlo"
+      },
+      "sl": {
+        "value": "Reaktivno letalo"
+      },
+      "sq": {
+        "value": "Avion reaktiv"
+      },
+      "sv": {
+        "value": "Jet",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jeti"
+      },
+      "th": {
+        "value": "เครื่องบินเจ็ต",
+        "romanization": "khrueang bin chet"
+      },
+      "tr": {
+        "value": "Jet"
+      },
+      "uk": {
+        "value": "Реактивний літак",
+        "romanization": "Reaktyvnyy litak"
+      },
+      "ur": {
+        "value": "جیٹ",
+        "romanization": "jeṭ"
+      },
+      "uz": {
+        "value": "Reaktiv samolyot"
+      },
+      "vi": {
+        "value": "Máy bay phản lực"
+      },
+      "zh": {
+        "value": "喷气式飞机",
+        "romanization": "pēnqìshì fēijī"
+      }
+    },
+    "rocket": {
+      "with_image": true,
+      "ar": {
+        "value": "صاروخ",
+        "romanization": "sarukh"
+      },
+      "az": {
+        "value": "Raket"
+      },
+      "be": {
+        "value": "Ракета"
+      },
+      "bg": {
+        "value": "Ракета",
+        "romanization": "Raketa"
+      },
+      "bn": {
+        "value": "রকেট",
+        "romanization": "rokeṭ"
+      },
+      "ca": {
+        "value": "Coet",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Raketa"
+      },
+      "da": {
+        "value": "Raket",
+        "article": "en"
+      },
+      "de": {
+        "value": "Rakete",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πύραυλος",
+        "article": "ο",
+        "romanization": "Pyravlos"
+      },
+      "en": {
+        "value": "Rocket"
+      },
+      "es": {
+        "value": "Cohete",
+        "article": "el"
+      },
+      "fa": {
+        "value": "موشک",
+        "romanization": "mushak"
+      },
+      "fi": {
+        "value": "Raketti"
+      },
+      "fil": {
+        "value": "Roket"
+      },
+      "fr": {
+        "value": "Fusée",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Roicéad"
+      },
+      "ha": {
+        "value": "Roket"
+      },
+      "he": {
+        "value": "רקטה",
+        "romanization": "raketa"
+      },
+      "hi": {
+        "value": "रॉकेट",
+        "romanization": "rokeṭ"
+      },
+      "hu": {
+        "value": "Rakéta"
+      },
+      "hr": {
+        "value": "Raketa"
+      },
+      "id": {
+        "value": "Roket"
+      },
+      "is": {
+        "value": "Eldflaug"
+      },
+      "it": {
+        "value": "Razzo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ロケット",
+        "hiragana": "ろけっと",
+        "katakana": "ロケット",
+        "romanization": "roketto"
+      },
+      "ko": {
+        "value": "로켓",
+        "romanization": "roket"
+      },
+      "lt": {
+        "value": "Raketa"
+      },
+      "lv": {
+        "value": "Raķete"
+      },
+      "mn": {
+        "value": "Пуужин",
+        "romanization": "Puujin"
+      },
+      "ms": {
+        "value": "Roket"
+      },
+      "nb": {
+        "value": "Rakett",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Raket",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Rakieta"
+      },
+      "pt-BR": {
+        "value": "Foguete",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Foguetão",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Rachetă"
+      },
+      "ru": {
+        "value": "Ракета",
+        "romanization": "Raketa"
+      },
+      "sk": {
+        "value": "Raketa"
+      },
+      "sl": {
+        "value": "Raketa"
+      },
+      "sq": {
+        "value": "Raketë"
+      },
+      "sv": {
+        "value": "Raket",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Roketi"
+      },
+      "th": {
+        "value": "จรวด",
+        "romanization": "charuat"
+      },
+      "tr": {
+        "value": "Roket"
+      },
+      "uk": {
+        "value": "Ракета",
+        "romanization": "Raketa"
+      },
+      "ur": {
+        "value": "راکٹ",
+        "romanization": "rākeṭ"
+      },
+      "uz": {
+        "value": "Raketa"
+      },
+      "vi": {
+        "value": "Tên lửa"
+      },
+      "zh": {
+        "value": "火箭",
+        "romanization": "huǒjiàn"
+      }
+    },
+    "yacht": {
+      "with_image": true,
+      "ar": {
+        "value": "يخت",
+        "romanization": "yakht"
+      },
+      "az": {
+        "value": "Yaxta"
+      },
+      "be": {
+        "value": "Яхта"
+      },
+      "bg": {
+        "value": "Яхта",
+        "romanization": "Yahta"
+      },
+      "bn": {
+        "value": "ইয়ট",
+        "romanization": "iyoṭ"
+      },
+      "ca": {
+        "value": "Iot",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Jachta"
+      },
+      "da": {
+        "value": "Yacht",
+        "article": "en"
+      },
+      "de": {
+        "value": "Yacht",
+        "article": "die"
+      },
+      "el": {
+        "value": "Θαλαμηγός",
+        "article": "η",
+        "romanization": "Thalamigos"
+      },
+      "en": {
+        "value": "Yacht"
+      },
+      "es": {
+        "value": "Yate",
+        "article": "el"
+      },
+      "fa": {
+        "value": "قایق تفریحی",
+        "romanization": "ghayegh-e tafrihi"
+      },
+      "fi": {
+        "value": "Jahti"
+      },
+      "fil": {
+        "value": "Yate"
+      },
+      "fr": {
+        "value": "Yacht",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Luamh"
+      },
+      "ha": {
+        "value": "Jirgin ruwa mai alfarma"
+      },
+      "he": {
+        "value": "יאכטה",
+        "romanization": "yakhta"
+      },
+      "hi": {
+        "value": "यॉट",
+        "romanization": "yoṭ"
+      },
+      "hu": {
+        "value": "Jacht"
+      },
+      "hr": {
+        "value": "Jahta"
+      },
+      "id": {
+        "value": "Yacht"
+      },
+      "is": {
+        "value": "Snekkja"
+      },
+      "it": {
+        "value": "Yacht",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "ヨット",
+        "hiragana": "よっと",
+        "katakana": "ヨット",
+        "romanization": "yotto"
+      },
+      "ko": {
+        "value": "요트",
+        "romanization": "yoteu"
+      },
+      "lt": {
+        "value": "Jachta"
+      },
+      "lv": {
+        "value": "Jahta"
+      },
+      "mn": {
+        "value": "Яхт",
+        "romanization": "Yakht"
+      },
+      "ms": {
+        "value": "Kapal layar"
+      },
+      "nb": {
+        "value": "Yacht",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Jacht",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Jacht"
+      },
+      "pt-BR": {
+        "value": "Iate",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Iate",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Iaht"
+      },
+      "ru": {
+        "value": "Яхта",
+        "romanization": "Yakhta"
+      },
+      "sk": {
+        "value": "Jachta"
+      },
+      "sl": {
+        "value": "Jahta"
+      },
+      "sq": {
+        "value": "Jaht"
+      },
+      "sv": {
+        "value": "Yacht",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Yati"
+      },
+      "th": {
+        "value": "เรือยอร์ช",
+        "romanization": "ruea yot"
+      },
+      "tr": {
+        "value": "Yat"
+      },
+      "uk": {
+        "value": "Яхта",
+        "romanization": "Yakhta"
+      },
+      "ur": {
+        "value": "یاٹ",
+        "romanization": "yāṭ"
+      },
+      "uz": {
+        "value": "Yaxta"
+      },
+      "vi": {
+        "value": "Du thuyền"
+      },
+      "zh": {
+        "value": "游艇",
+        "romanization": "yóutǐng"
+      }
+    },
+    "speedboat": {
+      "ar": {
+        "value": "قارب سريع",
+        "romanization": "qarib sari'"
+      },
+      "az": {
+        "value": "Sürətli qayıq"
+      },
+      "be": {
+        "value": "Хуткая лодка"
+      },
+      "bg": {
+        "value": "Скоростна лодка",
+        "romanization": "Skorostna lodka"
+      },
+      "bn": {
+        "value": "স্পিডবোট",
+        "romanization": "spiḍboṭ"
+      },
+      "ca": {
+        "value": "Llanxa ràpida",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Motorový člun"
+      },
+      "da": {
+        "value": "Speedbåd",
+        "article": "en"
+      },
+      "de": {
+        "value": "Motorboot",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ταχύπλοο",
+        "article": "το",
+        "romanization": "Tachyploo"
+      },
+      "en": {
+        "value": "Speedboat"
+      },
+      "es": {
+        "value": "Lancha",
+        "article": "la"
+      },
+      "fa": {
+        "value": "قایق تندرو",
+        "romanization": "ghayegh-e tondro"
+      },
+      "fi": {
+        "value": "Moottorivene"
+      },
+      "fil": {
+        "value": "Speedboat"
+      },
+      "fr": {
+        "value": "Hors-bord",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Bád luais"
+      },
+      "ha": {
+        "value": "Jirgin ruwa mai sauri"
+      },
+      "he": {
+        "value": "סירת מנוע",
+        "romanization": "sirat mano'a"
+      },
+      "hi": {
+        "value": "स्पीडबोट",
+        "romanization": "spīḍboṭ"
+      },
+      "hu": {
+        "value": "Motorcsónak"
+      },
+      "hr": {
+        "value": "Gliser"
+      },
+      "id": {
+        "value": "Speedboat"
+      },
+      "is": {
+        "value": "Hraðbátur"
+      },
+      "it": {
+        "value": "Motoscafo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "モーターボート",
+        "hiragana": "もーたーぼーと",
+        "katakana": "モーターボート",
+        "romanization": "mōtābōto"
+      },
+      "ko": {
+        "value": "쾌속정",
+        "romanization": "kwaesokjeong"
+      },
+      "lt": {
+        "value": "Greitaeigis kateris"
+      },
+      "lv": {
+        "value": "Motorlaiva"
+      },
+      "mn": {
+        "value": "Хурдны завь",
+        "romanization": "Khurdny zavi"
+      },
+      "ms": {
+        "value": "Bot laju"
+      },
+      "nb": {
+        "value": "Speedbåt",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Speedboot",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Motorówka"
+      },
+      "pt-BR": {
+        "value": "Lancha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Lancha",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Șalupă"
+      },
+      "ru": {
+        "value": "Быстроходный катер",
+        "romanization": "Bystrokhodnyy kater"
+      },
+      "sk": {
+        "value": "Rýchločln"
+      },
+      "sl": {
+        "value": "Gliser"
+      },
+      "sq": {
+        "value": "Skaf"
+      },
+      "sv": {
+        "value": "Snabb motorbåt",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Boti ya mwendo kasi"
+      },
+      "th": {
+        "value": "เรือสปีดโบ๊ต",
+        "romanization": "ruea sapit bot"
+      },
+      "tr": {
+        "value": "Sürat motoru"
+      },
+      "uk": {
+        "value": "Катер",
+        "romanization": "Kater"
+      },
+      "ur": {
+        "value": "اسپیڈ بوٹ",
+        "romanization": "ispīḍ boṭ"
+      },
+      "uz": {
+        "value": "Tez qayiq"
+      },
+      "vi": {
+        "value": "Xuồng máy"
+      },
+      "zh": {
+        "value": "快艇",
+        "romanization": "kuàitǐng"
+      }
+    },
+    "hot_air_balloon": {
+      "with_image": true,
+      "ar": {
+        "value": "منطاد",
+        "romanization": "mintad"
+      },
+      "az": {
+        "value": "İsti hava şarı"
+      },
+      "be": {
+        "value": "Паветраны шар"
+      },
+      "bg": {
+        "value": "Балон с горещ въздух",
+        "romanization": "Balon s goresht vazduh"
+      },
+      "bn": {
+        "value": "গরম বাতাসের বেলুন",
+        "romanization": "gorom bataser belun"
+      },
+      "ca": {
+        "value": "Globus aerostàtic",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Horkovzdušný balón"
+      },
+      "da": {
+        "value": "Varmluftsballon",
+        "article": "en"
+      },
+      "de": {
+        "value": "Heißluftballon",
+        "article": "der"
+      },
+      "el": {
+        "value": "Αερόστατο",
+        "article": "το",
+        "romanization": "Aerostato"
+      },
+      "en": {
+        "value": "Hot-air balloon"
+      },
+      "es": {
+        "value": "Globo aerostático",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بالن",
+        "romanization": "balon"
+      },
+      "fi": {
+        "value": "Kuumailmapallo"
+      },
+      "fil": {
+        "value": "Lobong may mainit na hangin"
+      },
+      "fr": {
+        "value": "Montgolfière",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Balún aer te"
+      },
+      "ha": {
+        "value": "Balon iska mai zafi"
+      },
+      "he": {
+        "value": "כדור פורח",
+        "romanization": "kadur poreakh"
+      },
+      "hi": {
+        "value": "गर्म हवा का गुब्बारा",
+        "romanization": "garm havā kā gubbārā"
+      },
+      "hu": {
+        "value": "Hőlégballon"
+      },
+      "hr": {
+        "value": "Balon na vrući zrak"
+      },
+      "id": {
+        "value": "Balon udara"
+      },
+      "is": {
+        "value": "Loftbelgur"
+      },
+      "it": {
+        "value": "Mongolfiera",
+        "article": "la"
+      },
+      "ja": {
+        "value": "熱気球",
+        "hiragana": "ねつききゅう",
+        "katakana": "ネツキキュウ",
+        "kanji": "熱気球",
+        "romanization": "netsukikyū"
+      },
+      "ko": {
+        "value": "열기구",
+        "romanization": "yeolgigu"
+      },
+      "lt": {
+        "value": "Karšto oro balionas"
+      },
+      "lv": {
+        "value": "Karstā gaisa balons"
+      },
+      "mn": {
+        "value": "Халуун агаарын бөмбөлөг",
+        "romanization": "Khaluun agaaryn bömbölög"
+      },
+      "ms": {
+        "value": "Belon udara panas"
+      },
+      "nb": {
+        "value": "Varmluftsballong",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Heteluchtballon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Balon na gorące powietrze"
+      },
+      "pt-BR": {
+        "value": "Balão de ar quente",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Balão de ar quente",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Balon cu aer cald"
+      },
+      "ru": {
+        "value": "Воздушный шар",
+        "romanization": "Vozdushnyy shar"
+      },
+      "sk": {
+        "value": "Teplovzdušný balón"
+      },
+      "sl": {
+        "value": "Balon na vroč zrak"
+      },
+      "sq": {
+        "value": "Balon me ajër të nxehtë"
+      },
+      "sv": {
+        "value": "Varmluftsballong",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Puto la hewa moto"
+      },
+      "th": {
+        "value": "บอลลูนลมร้อน",
+        "romanization": "bonlun lom ron"
+      },
+      "tr": {
+        "value": "Sıcak hava balonu"
+      },
+      "uk": {
+        "value": "Повітряна куля",
+        "romanization": "Povitryana kulya"
+      },
+      "ur": {
+        "value": "گرم ہوا کا غبارہ",
+        "romanization": "garm hawā kā ghubārā"
+      },
+      "uz": {
+        "value": "Havo shari"
+      },
+      "vi": {
+        "value": "Khinh khí cầu"
+      },
+      "zh": {
+        "value": "热气球",
+        "romanization": "rèqìqiú"
+      }
+    },
+    "spaceship": {
+      "ar": {
+        "value": "سفينة فضاء",
+        "romanization": "safinat fada'"
+      },
+      "az": {
+        "value": "Kosmik gəmi"
+      },
+      "be": {
+        "value": "Касмічны карабель"
+      },
+      "bg": {
+        "value": "Космически кораб",
+        "romanization": "Kosmicheski korab"
+      },
+      "bn": {
+        "value": "মহাকাশযান",
+        "romanization": "mohakashjan"
+      },
+      "ca": {
+        "value": "Nau espacial",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Vesmírná loď"
+      },
+      "da": {
+        "value": "Rumskib",
+        "article": "et"
+      },
+      "de": {
+        "value": "Raumschiff",
+        "article": "das"
+      },
+      "el": {
+        "value": "Διαστημόπλοιο",
+        "article": "το",
+        "romanization": "Diastimoploio"
+      },
+      "en": {
+        "value": "Spaceship"
+      },
+      "es": {
+        "value": "Nave espacial",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سفینه فضایی",
+        "romanization": "safineye fazayi"
+      },
+      "fi": {
+        "value": "Avaruusalus"
+      },
+      "fil": {
+        "value": "Sasakyang pangkalawakan"
+      },
+      "fr": {
+        "value": "Vaisseau spatial",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Spásárthach"
+      },
+      "ha": {
+        "value": "Jirgin sararin samaniya"
+      },
+      "he": {
+        "value": "חללית",
+        "romanization": "khalalit"
+      },
+      "hi": {
+        "value": "अंतरिक्ष यान",
+        "romanization": "antariksh yān"
+      },
+      "hu": {
+        "value": "Űrhajó"
+      },
+      "hr": {
+        "value": "Svemirski brod"
+      },
+      "id": {
+        "value": "Pesawat luar angkasa"
+      },
+      "is": {
+        "value": "Geimskip"
+      },
+      "it": {
+        "value": "Navicella spaziale",
+        "article": "la"
+      },
+      "ja": {
+        "value": "宇宙船",
+        "hiragana": "うちゅうせん",
+        "katakana": "ウチュウセン",
+        "kanji": "宇宙船",
+        "romanization": "uchūsen"
+      },
+      "ko": {
+        "value": "우주선",
+        "romanization": "ujuseon"
+      },
+      "lt": {
+        "value": "Erdvėlaivis"
+      },
+      "lv": {
+        "value": "Kosmosa kuģis"
+      },
+      "mn": {
+        "value": "Сансрын хөлөг",
+        "romanization": "Sansryn khölög"
+      },
+      "ms": {
+        "value": "Kapal angkasa lepas"
+      },
+      "nb": {
+        "value": "Romskip",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Ruimteschip",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Statek kosmiczny"
+      },
+      "pt-BR": {
+        "value": "Nave espacial",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Nave espacial",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Navă spațială"
+      },
+      "ru": {
+        "value": "Космический корабль",
+        "romanization": "Kosmicheskiy korabl"
+      },
+      "sk": {
+        "value": "Vesmírna loď"
+      },
+      "sl": {
+        "value": "Vesoljska ladja"
+      },
+      "sq": {
+        "value": "Anije kozmike"
+      },
+      "sv": {
+        "value": "Rymdfarkost",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chombo cha anga"
+      },
+      "th": {
+        "value": "ยานอวกาศ",
+        "romanization": "yan awakat"
+      },
+      "tr": {
+        "value": "Uzay gemisi"
+      },
+      "uk": {
+        "value": "Космічний корабель",
+        "romanization": "Kosmichnyy korabel"
+      },
+      "ur": {
+        "value": "خلائی جہاز",
+        "romanization": "khalāī jahāz"
+      },
+      "uz": {
+        "value": "Kosmik kema"
+      },
+      "vi": {
+        "value": "Tàu vũ trụ"
+      },
+      "zh": {
+        "value": "飞船",
+        "romanization": "fēichuán"
+      }
+    }
+  }
+}

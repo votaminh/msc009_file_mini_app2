@@ -1,0 +1,2683 @@
+{
+  "default": {
+    "reading": {
+      "with_image": true,
+      "ar": {
+        "value": "قراءة",
+        "romanization": "qira'a"
+      },
+      "az": {
+        "value": "Oxuma"
+      },
+      "be": {
+        "value": "Чытанне"
+      },
+      "bg": {
+        "value": "Четене",
+        "romanization": "Chetene"
+      },
+      "bn": {
+        "value": "পড়া",
+        "romanization": "poṛa"
+      },
+      "ca": {
+        "value": "Lectura",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Čtení"
+      },
+      "da": {
+        "value": "Læsning"
+      },
+      "de": {
+        "value": "Lesen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ανάγνωση",
+        "article": "η",
+        "romanization": "Anagnosi"
+      },
+      "en": {
+        "value": "Reading"
+      },
+      "es": {
+        "value": "Lectura",
+        "article": "la"
+      },
+      "fa": {
+        "value": "مطالعه",
+        "romanization": "motale'eh"
+      },
+      "fi": {
+        "value": "Lukeminen"
+      },
+      "fil": {
+        "value": "Pagbabasa"
+      },
+      "fr": {
+        "value": "Lecture",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Léitheoireacht"
+      },
+      "ha": {
+        "value": "Karatu"
+      },
+      "he": {
+        "value": "קריאה",
+        "romanization": "kri'a"
+      },
+      "hi": {
+        "value": "पढ़ना",
+        "romanization": "paṛhnā"
+      },
+      "hu": {
+        "value": "Olvasás"
+      },
+      "hr": {
+        "value": "Čitanje"
+      },
+      "id": {
+        "value": "Membaca"
+      },
+      "is": {
+        "value": "Lestur"
+      },
+      "it": {
+        "value": "Lettura",
+        "article": "la"
+      },
+      "ja": {
+        "value": "読書",
+        "hiragana": "どくしょ",
+        "katakana": "ドクショ",
+        "kanji": "読書",
+        "romanization": "dokusho"
+      },
+      "ko": {
+        "value": "독서",
+        "romanization": "dokseo"
+      },
+      "lt": {
+        "value": "Skaitymas"
+      },
+      "lv": {
+        "value": "Lasīšana"
+      },
+      "mn": {
+        "value": "Унших",
+        "romanization": "Unshikh"
+      },
+      "ms": {
+        "value": "Membaca"
+      },
+      "nb": {
+        "value": "Lesing"
+      },
+      "nl": {
+        "value": "Lezen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Czytanie"
+      },
+      "pt-BR": {
+        "value": "Leitura",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Leitura",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Citit"
+      },
+      "ru": {
+        "value": "Чтение",
+        "romanization": "Chteniye"
+      },
+      "sk": {
+        "value": "Čítanie"
+      },
+      "sl": {
+        "value": "Branje"
+      },
+      "sq": {
+        "value": "Lexim"
+      },
+      "sv": {
+        "value": "Läsning"
+      },
+      "sw": {
+        "value": "Kusoma"
+      },
+      "th": {
+        "value": "การอ่าน",
+        "romanization": "kan an"
+      },
+      "tr": {
+        "value": "Okuma"
+      },
+      "uk": {
+        "value": "Читання",
+        "romanization": "Chytannya"
+      },
+      "ur": {
+        "value": "پڑھنا",
+        "romanization": "paṛhnā"
+      },
+      "uz": {
+        "value": "O‘qish"
+      },
+      "vi": {
+        "value": "Đọc sách"
+      },
+      "zh": {
+        "value": "阅读",
+        "romanization": "yuèdú"
+      }
+    },
+    "writing": {
+      "ar": {
+        "value": "كتابة",
+        "romanization": "kitaba"
+      },
+      "az": {
+        "value": "Yazı"
+      },
+      "be": {
+        "value": "Пісьмо"
+      },
+      "bg": {
+        "value": "Писане",
+        "romanization": "Pisane"
+      },
+      "bn": {
+        "value": "লেখা",
+        "romanization": "lekha"
+      },
+      "ca": {
+        "value": "Escriptura",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Psaní"
+      },
+      "da": {
+        "value": "Skrivning"
+      },
+      "de": {
+        "value": "Schreiben",
+        "article": "das"
+      },
+      "el": {
+        "value": "Συγγραφή",
+        "article": "η",
+        "romanization": "Syngrafi"
+      },
+      "en": {
+        "value": "Writing"
+      },
+      "es": {
+        "value": "Escritura",
+        "article": "la"
+      },
+      "fa": {
+        "value": "نوشتن",
+        "romanization": "neveshtan"
+      },
+      "fi": {
+        "value": "Kirjoittaminen"
+      },
+      "fil": {
+        "value": "Pagsusulat"
+      },
+      "fr": {
+        "value": "Écriture",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Scríbhneoireacht"
+      },
+      "ha": {
+        "value": "Rubutu"
+      },
+      "he": {
+        "value": "כתיבה",
+        "romanization": "ktiva"
+      },
+      "hi": {
+        "value": "लिखना",
+        "romanization": "likhnā"
+      },
+      "hu": {
+        "value": "Írás"
+      },
+      "hr": {
+        "value": "Pisanje"
+      },
+      "id": {
+        "value": "Menulis"
+      },
+      "is": {
+        "value": "Ritun"
+      },
+      "it": {
+        "value": "Scrittura",
+        "article": "la"
+      },
+      "ja": {
+        "value": "執筆",
+        "hiragana": "しっぴつ",
+        "katakana": "シッピツ",
+        "kanji": "執筆",
+        "romanization": "shippitsu"
+      },
+      "ko": {
+        "value": "글쓰기",
+        "romanization": "geulsseugi"
+      },
+      "lt": {
+        "value": "Rašymas"
+      },
+      "lv": {
+        "value": "Rakstīšana"
+      },
+      "mn": {
+        "value": "Бичих",
+        "romanization": "Bichikh"
+      },
+      "ms": {
+        "value": "Menulis"
+      },
+      "nb": {
+        "value": "Skriving"
+      },
+      "nl": {
+        "value": "Schrijven",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Pisanie"
+      },
+      "pt-BR": {
+        "value": "Escrita",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Escrita",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Scris"
+      },
+      "ru": {
+        "value": "Писательство",
+        "romanization": "Pisatelstvo"
+      },
+      "sk": {
+        "value": "Písanie"
+      },
+      "sl": {
+        "value": "Pisanje"
+      },
+      "sq": {
+        "value": "Shkrim"
+      },
+      "sv": {
+        "value": "Skrivande"
+      },
+      "sw": {
+        "value": "Kuandika"
+      },
+      "th": {
+        "value": "การเขียน",
+        "romanization": "kan khian"
+      },
+      "tr": {
+        "value": "Yazma"
+      },
+      "uk": {
+        "value": "Письменництво",
+        "romanization": "Pysmennytstvo"
+      },
+      "ur": {
+        "value": "لکھنا",
+        "romanization": "likhnā"
+      },
+      "uz": {
+        "value": "Yozish"
+      },
+      "vi": {
+        "value": "Viết"
+      },
+      "zh": {
+        "value": "写作",
+        "romanization": "xiězuò"
+      }
+    },
+    "drawing": {
+      "ar": {
+        "value": "رسم",
+        "romanization": "rasm"
+      },
+      "az": {
+        "value": "Rəsm çəkmə"
+      },
+      "be": {
+        "value": "Маляванне"
+      },
+      "bg": {
+        "value": "Рисуване",
+        "romanization": "Risuvane"
+      },
+      "bn": {
+        "value": "আঁকা",
+        "romanization": "anka"
+      },
+      "ca": {
+        "value": "Dibuix",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Kreslení"
+      },
+      "da": {
+        "value": "Tegning"
+      },
+      "de": {
+        "value": "Zeichnen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Σχέδιο",
+        "article": "το",
+        "romanization": "Schedio"
+      },
+      "en": {
+        "value": "Drawing"
+      },
+      "es": {
+        "value": "Dibujo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "طراحی",
+        "romanization": "tarrahi"
+      },
+      "fi": {
+        "value": "Piirtäminen"
+      },
+      "fil": {
+        "value": "Pagguhit"
+      },
+      "fr": {
+        "value": "Dessin",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Líníocht"
+      },
+      "ha": {
+        "value": "Yin zane"
+      },
+      "he": {
+        "value": "רישום",
+        "romanization": "rishum"
+      },
+      "hi": {
+        "value": "चित्र",
+        "romanization": "chitra"
+      },
+      "hu": {
+        "value": "Rajzolás"
+      },
+      "hr": {
+        "value": "Crtanje"
+      },
+      "id": {
+        "value": "Menggambar"
+      },
+      "is": {
+        "value": "Teikning"
+      },
+      "it": {
+        "value": "Disegno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "お絵描き",
+        "hiragana": "おえかき",
+        "katakana": "オエカキ",
+        "kanji": "お絵描き",
+        "romanization": "oekaki"
+      },
+      "ko": {
+        "value": "그리기",
+        "romanization": "geurigi"
+      },
+      "lt": {
+        "value": "Piešimas"
+      },
+      "lv": {
+        "value": "Zīmēšana"
+      },
+      "mn": {
+        "value": "Зурах",
+        "romanization": "Zurakh"
+      },
+      "ms": {
+        "value": "Melukis"
+      },
+      "nb": {
+        "value": "Tegning"
+      },
+      "nl": {
+        "value": "Tekenen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Rysowanie"
+      },
+      "pt-BR": {
+        "value": "Desenho",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Desenho",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Desen"
+      },
+      "ru": {
+        "value": "Рисование",
+        "romanization": "Risovaniye"
+      },
+      "sk": {
+        "value": "Kreslenie"
+      },
+      "sl": {
+        "value": "Risanje"
+      },
+      "sq": {
+        "value": "Vizatim"
+      },
+      "sv": {
+        "value": "Teckning"
+      },
+      "sw": {
+        "value": "Kuchora"
+      },
+      "th": {
+        "value": "การวาดภาพ",
+        "romanization": "kan wat phap"
+      },
+      "tr": {
+        "value": "Çizim"
+      },
+      "uk": {
+        "value": "Малювання",
+        "romanization": "Malyuvannya"
+      },
+      "ur": {
+        "value": "ڈرائنگ",
+        "romanization": "ḍrāing"
+      },
+      "uz": {
+        "value": "Chizish"
+      },
+      "vi": {
+        "value": "Vẽ tranh"
+      },
+      "zh": {
+        "value": "画画",
+        "romanization": "huàhuà"
+      }
+    },
+    "painting": {
+      "with_image": true,
+      "ar": {
+        "value": "رسم بالألوان",
+        "romanization": "rasm bi-al-alwan"
+      },
+      "az": {
+        "value": "Boyama"
+      },
+      "be": {
+        "value": "Жывапіс"
+      },
+      "bg": {
+        "value": "Живопис",
+        "romanization": "Zhivopis"
+      },
+      "bn": {
+        "value": "পেইন্টিং",
+        "romanization": "peinṭing"
+      },
+      "ca": {
+        "value": "Pintura",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Malování"
+      },
+      "da": {
+        "value": "Male"
+      },
+      "de": {
+        "value": "Malen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ζωγραφική",
+        "article": "η",
+        "romanization": "Zografiki"
+      },
+      "en": {
+        "value": "Painting"
+      },
+      "es": {
+        "value": "Pintura",
+        "article": "la"
+      },
+      "fa": {
+        "value": "نقاشی با رنگ",
+        "romanization": "naghashi ba rang"
+      },
+      "fi": {
+        "value": "Maalaaminen"
+      },
+      "fil": {
+        "value": "Pagpipinta"
+      },
+      "fr": {
+        "value": "Peinture",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Péintéireacht"
+      },
+      "ha": {
+        "value": "Yin zanen fenti"
+      },
+      "he": {
+        "value": "ציור",
+        "romanization": "tsiyur"
+      },
+      "hi": {
+        "value": "पेंटिंग",
+        "romanization": "penṭing"
+      },
+      "hu": {
+        "value": "Festés"
+      },
+      "hr": {
+        "value": "Slikanje"
+      },
+      "id": {
+        "value": "Melukis"
+      },
+      "is": {
+        "value": "Málun"
+      },
+      "it": {
+        "value": "Pittura",
+        "article": "la"
+      },
+      "ja": {
+        "value": "絵画",
+        "hiragana": "かいが",
+        "katakana": "カイガ",
+        "kanji": "絵画",
+        "romanization": "kaiga"
+      },
+      "ko": {
+        "value": "그림 그리기",
+        "romanization": "geurim geurigi"
+      },
+      "lt": {
+        "value": "Tapyba"
+      },
+      "lv": {
+        "value": "Gleznošana"
+      },
+      "mn": {
+        "value": "Уран зураг зурах",
+        "romanization": "Uran zurag zurakh"
+      },
+      "ms": {
+        "value": "Catan"
+      },
+      "nb": {
+        "value": "Male"
+      },
+      "nl": {
+        "value": "Schilderen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Malowanie"
+      },
+      "pt-BR": {
+        "value": "Pintura",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pintura",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pictură"
+      },
+      "ru": {
+        "value": "Живопись",
+        "romanization": "Zhivopis"
+      },
+      "sk": {
+        "value": "Maľovanie"
+      },
+      "sl": {
+        "value": "Slikanje"
+      },
+      "sq": {
+        "value": "Pikturim"
+      },
+      "sv": {
+        "value": "Måleri"
+      },
+      "sw": {
+        "value": "Uchoraji wa rangi"
+      },
+      "th": {
+        "value": "การระบายสี",
+        "romanization": "kan rabai si"
+      },
+      "tr": {
+        "value": "Resim yapma"
+      },
+      "uk": {
+        "value": "Живопис",
+        "romanization": "Zhyvopys"
+      },
+      "ur": {
+        "value": "پینٹنگ",
+        "romanization": "penṭing"
+      },
+      "uz": {
+        "value": "Rassomlik"
+      },
+      "vi": {
+        "value": "Hội họa"
+      },
+      "zh": {
+        "value": "油画",
+        "romanization": "yóuhuà"
+      }
+    },
+    "photography": {
+      "with_image": true,
+      "ar": {
+        "value": "تصوير فوتوغرافي",
+        "romanization": "taswir futughrafi"
+      },
+      "az": {
+        "value": "Fotoqrafiya"
+      },
+      "be": {
+        "value": "Фатаграфія"
+      },
+      "bg": {
+        "value": "Фотография",
+        "romanization": "Fotografiya"
+      },
+      "bn": {
+        "value": "ফটোগ্রাফি",
+        "romanization": "phoṭographi"
+      },
+      "ca": {
+        "value": "Fotografia",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Fotografování"
+      },
+      "da": {
+        "value": "Fotografering"
+      },
+      "de": {
+        "value": "Fotografie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Φωτογραφία",
+        "article": "η",
+        "romanization": "Fotografia"
+      },
+      "en": {
+        "value": "Photography"
+      },
+      "es": {
+        "value": "Fotografía",
+        "article": "la"
+      },
+      "fa": {
+        "value": "عکاسی",
+        "romanization": "akkasi"
+      },
+      "fi": {
+        "value": "Valokuvaus"
+      },
+      "fil": {
+        "value": "Potograpiya"
+      },
+      "fr": {
+        "value": "Photographie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Grianghrafadóireacht"
+      },
+      "ha": {
+        "value": "Ɗaukar hoto"
+      },
+      "he": {
+        "value": "צילום",
+        "romanization": "tsilum"
+      },
+      "hi": {
+        "value": "फ़ोटोग्राफ़ी",
+        "romanization": "foṭogrāfī"
+      },
+      "hu": {
+        "value": "Fényképezés"
+      },
+      "hr": {
+        "value": "Fotografija"
+      },
+      "id": {
+        "value": "Fotografi"
+      },
+      "is": {
+        "value": "Ljósmyndun"
+      },
+      "it": {
+        "value": "Fotografia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "写真",
+        "hiragana": "しゃしん",
+        "katakana": "シャシン",
+        "kanji": "写真",
+        "romanization": "shashin"
+      },
+      "ko": {
+        "value": "사진 촬영",
+        "romanization": "sajin chwaryeong"
+      },
+      "lt": {
+        "value": "Fotografija"
+      },
+      "lv": {
+        "value": "Fotografēšana"
+      },
+      "mn": {
+        "value": "Гэрэл зураг авах",
+        "romanization": "Gerel zurag avakh"
+      },
+      "ms": {
+        "value": "Fotografi"
+      },
+      "nb": {
+        "value": "Fotografering"
+      },
+      "nl": {
+        "value": "Fotografie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Fotografia"
+      },
+      "pt-BR": {
+        "value": "Fotografia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Fotografia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Fotografie"
+      },
+      "ru": {
+        "value": "Фотография",
+        "romanization": "Fotografiya"
+      },
+      "sk": {
+        "value": "Fotografovanie"
+      },
+      "sl": {
+        "value": "Fotografija"
+      },
+      "sq": {
+        "value": "Fotografi"
+      },
+      "sv": {
+        "value": "Fotografi"
+      },
+      "sw": {
+        "value": "Upigaji picha"
+      },
+      "th": {
+        "value": "การถ่ายภาพ",
+        "romanization": "kan thai phap"
+      },
+      "tr": {
+        "value": "Fotoğrafçılık"
+      },
+      "uk": {
+        "value": "Фотографія",
+        "romanization": "Fotohrafiya"
+      },
+      "ur": {
+        "value": "فوٹوگرافی",
+        "romanization": "foṭogrāfī"
+      },
+      "uz": {
+        "value": "Fotografiya"
+      },
+      "vi": {
+        "value": "Nhiếp ảnh"
+      },
+      "zh": {
+        "value": "摄影",
+        "romanization": "shèyǐng"
+      }
+    },
+    "gardening": {
+      "with_image": true,
+      "ar": {
+        "value": "بستنة",
+        "romanization": "bastana"
+      },
+      "az": {
+        "value": "Bağçılıq"
+      },
+      "be": {
+        "value": "Садоўніцтва"
+      },
+      "bg": {
+        "value": "Градинарство",
+        "romanization": "Gradinarstvo"
+      },
+      "bn": {
+        "value": "বাগান করা",
+        "romanization": "bagan kora"
+      },
+      "ca": {
+        "value": "Jardineria",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Zahradničení"
+      },
+      "da": {
+        "value": "Havearbejde"
+      },
+      "de": {
+        "value": "Gartenarbeit",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κηπουρική",
+        "article": "η",
+        "romanization": "Kipouriki"
+      },
+      "en": {
+        "value": "Gardening"
+      },
+      "es": {
+        "value": "Jardinería",
+        "article": "la"
+      },
+      "fa": {
+        "value": "باغبانی",
+        "romanization": "baghbani"
+      },
+      "fi": {
+        "value": "Puutarhanhoito"
+      },
+      "fil": {
+        "value": "Paghahalaman"
+      },
+      "fr": {
+        "value": "Jardinage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Garraíodóireacht"
+      },
+      "ha": {
+        "value": "Aikin lambu"
+      },
+      "he": {
+        "value": "גינון",
+        "romanization": "ginun"
+      },
+      "hi": {
+        "value": "बागवानी",
+        "romanization": "bāgvānī"
+      },
+      "hu": {
+        "value": "Kertészkedés"
+      },
+      "hr": {
+        "value": "Vrtlarstvo"
+      },
+      "id": {
+        "value": "Berkebun"
+      },
+      "is": {
+        "value": "Garðyrkja"
+      },
+      "it": {
+        "value": "Giardinaggio",
+        "article": "il"
+      },
+      "ja": {
+        "value": "園芸",
+        "hiragana": "えんげい",
+        "katakana": "エンゲイ",
+        "kanji": "園芸",
+        "romanization": "engei"
+      },
+      "ko": {
+        "value": "정원 가꾸기",
+        "romanization": "jeongwon gakkugi"
+      },
+      "lt": {
+        "value": "Sodininkystė"
+      },
+      "lv": {
+        "value": "Dārzkopība"
+      },
+      "mn": {
+        "value": "Цэцэг ногоо тарих",
+        "romanization": "Tsetseg nogoo tarikh"
+      },
+      "ms": {
+        "value": "Berkebun"
+      },
+      "nb": {
+        "value": "Hagearbeid"
+      },
+      "nl": {
+        "value": "Tuinieren",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Ogrodnictwo"
+      },
+      "pt-BR": {
+        "value": "Jardinagem",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Jardinagem",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Grădinărit"
+      },
+      "ru": {
+        "value": "Садоводство",
+        "romanization": "Sadovodstvo"
+      },
+      "sk": {
+        "value": "Záhradkárstvo"
+      },
+      "sl": {
+        "value": "Vrtnarjenje"
+      },
+      "sq": {
+        "value": "Kopshtari"
+      },
+      "sv": {
+        "value": "Trädgårdsarbete"
+      },
+      "sw": {
+        "value": "Kilimo cha bustani"
+      },
+      "th": {
+        "value": "การทำสวน",
+        "romanization": "kan tham suan"
+      },
+      "tr": {
+        "value": "Bahçecilik"
+      },
+      "uk": {
+        "value": "Садівництво",
+        "romanization": "Sadivnytstvo"
+      },
+      "ur": {
+        "value": "باغبانی",
+        "romanization": "bāghbānī"
+      },
+      "uz": {
+        "value": "Bog‘dorchilik"
+      },
+      "vi": {
+        "value": "Làm vườn"
+      },
+      "zh": {
+        "value": "园艺",
+        "romanization": "yuányì"
+      }
+    },
+    "cooking": {
+      "with_image": true,
+      "ar": {
+        "value": "طبخ",
+        "romanization": "tabkh"
+      },
+      "az": {
+        "value": "Yemək bişirmə"
+      },
+      "be": {
+        "value": "Кулінарыя"
+      },
+      "bg": {
+        "value": "Готвене",
+        "romanization": "Gotvene"
+      },
+      "bn": {
+        "value": "রান্না",
+        "romanization": "ranna"
+      },
+      "ca": {
+        "value": "Cuina",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Vaření"
+      },
+      "da": {
+        "value": "Madlavning"
+      },
+      "de": {
+        "value": "Kochen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μαγειρική",
+        "article": "η",
+        "romanization": "Mageiriki"
+      },
+      "en": {
+        "value": "Cooking"
+      },
+      "es": {
+        "value": "Cocinar"
+      },
+      "fa": {
+        "value": "آشپزی",
+        "romanization": "ashpazi"
+      },
+      "fi": {
+        "value": "Ruoanlaitto"
+      },
+      "fil": {
+        "value": "Pagluluto"
+      },
+      "fr": {
+        "value": "Cuisine",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cócaireacht"
+      },
+      "ha": {
+        "value": "Dafa abinci"
+      },
+      "he": {
+        "value": "בישול",
+        "romanization": "bishul"
+      },
+      "hi": {
+        "value": "खाना बनाना",
+        "romanization": "khānā banānā"
+      },
+      "hu": {
+        "value": "Főzés"
+      },
+      "hr": {
+        "value": "Kuhanje"
+      },
+      "id": {
+        "value": "Memasak"
+      },
+      "is": {
+        "value": "Eldamennska"
+      },
+      "it": {
+        "value": "Cucina",
+        "article": "la"
+      },
+      "ja": {
+        "value": "料理",
+        "hiragana": "りょうり",
+        "katakana": "リョウリ",
+        "kanji": "料理",
+        "romanization": "ryōri"
+      },
+      "ko": {
+        "value": "요리",
+        "romanization": "yori"
+      },
+      "lt": {
+        "value": "Maisto gaminimas"
+      },
+      "lv": {
+        "value": "Ēdiena gatavošana"
+      },
+      "mn": {
+        "value": "Хоол хийх",
+        "romanization": "Khool khiykh"
+      },
+      "ms": {
+        "value": "Memasak"
+      },
+      "nb": {
+        "value": "Matlaging"
+      },
+      "nl": {
+        "value": "Koken",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Gotowanie"
+      },
+      "pt-BR": {
+        "value": "Culinária",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Culinária",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Gătit"
+      },
+      "ru": {
+        "value": "Кулинария",
+        "romanization": "Kulinariya"
+      },
+      "sk": {
+        "value": "Varenie"
+      },
+      "sl": {
+        "value": "Kuhanje"
+      },
+      "sq": {
+        "value": "Gatim"
+      },
+      "sv": {
+        "value": "Matlagning"
+      },
+      "sw": {
+        "value": "Kupika"
+      },
+      "th": {
+        "value": "การทำอาหาร",
+        "romanization": "kan tham ahan"
+      },
+      "tr": {
+        "value": "Yemek pişirme"
+      },
+      "uk": {
+        "value": "Кулінарія",
+        "romanization": "Kulinariya"
+      },
+      "ur": {
+        "value": "کھانا پکانا",
+        "romanization": "khānā pakānā"
+      },
+      "uz": {
+        "value": "Oshpazlik"
+      },
+      "vi": {
+        "value": "Nấu ăn"
+      },
+      "zh": {
+        "value": "烹饪",
+        "romanization": "pēngrèn"
+      }
+    },
+    "dancing": {
+      "with_image": true,
+      "ar": {
+        "value": "رقص",
+        "romanization": "raqs"
+      },
+      "az": {
+        "value": "Rəqs"
+      },
+      "be": {
+        "value": "Танцы"
+      },
+      "bg": {
+        "value": "Танци",
+        "romanization": "Tantsi"
+      },
+      "bn": {
+        "value": "নাচ",
+        "romanization": "nach"
+      },
+      "ca": {
+        "value": "Dansa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Tanec"
+      },
+      "da": {
+        "value": "Dans"
+      },
+      "de": {
+        "value": "Tanzen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Χορός",
+        "article": "ο",
+        "romanization": "Choros"
+      },
+      "en": {
+        "value": "Dancing"
+      },
+      "es": {
+        "value": "Baile",
+        "article": "el"
+      },
+      "fa": {
+        "value": "رقص",
+        "romanization": "raghs"
+      },
+      "fi": {
+        "value": "Tanssi"
+      },
+      "fil": {
+        "value": "Pagsasayaw"
+      },
+      "fr": {
+        "value": "Danse",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Damhsa"
+      },
+      "ha": {
+        "value": "Rawa"
+      },
+      "he": {
+        "value": "ריקוד",
+        "romanization": "rikud"
+      },
+      "hi": {
+        "value": "नृत्य",
+        "romanization": "nritya"
+      },
+      "hu": {
+        "value": "Tánc"
+      },
+      "hr": {
+        "value": "Plesanje"
+      },
+      "id": {
+        "value": "Menari"
+      },
+      "is": {
+        "value": "Dans"
+      },
+      "it": {
+        "value": "Danza",
+        "article": "la"
+      },
+      "ja": {
+        "value": "ダンス",
+        "hiragana": "だんす",
+        "katakana": "ダンス",
+        "romanization": "dansu"
+      },
+      "ko": {
+        "value": "춤",
+        "romanization": "chum"
+      },
+      "lt": {
+        "value": "Šokiai"
+      },
+      "lv": {
+        "value": "Dejošana"
+      },
+      "mn": {
+        "value": "Бүжиглэх",
+        "romanization": "Büjiglekh"
+      },
+      "ms": {
+        "value": "Menari"
+      },
+      "nb": {
+        "value": "Dans"
+      },
+      "nl": {
+        "value": "Dansen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Taniec"
+      },
+      "pt-BR": {
+        "value": "Dança",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Dança",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Dans"
+      },
+      "ru": {
+        "value": "Танцы",
+        "romanization": "Tantsy"
+      },
+      "sk": {
+        "value": "Tancovanie"
+      },
+      "sl": {
+        "value": "Ples"
+      },
+      "sq": {
+        "value": "Vallëzim"
+      },
+      "sv": {
+        "value": "Dans"
+      },
+      "sw": {
+        "value": "Kucheza dansi"
+      },
+      "th": {
+        "value": "การเต้นรำ",
+        "romanization": "kan ten ram"
+      },
+      "tr": {
+        "value": "Dans"
+      },
+      "uk": {
+        "value": "Танці",
+        "romanization": "Tantsi"
+      },
+      "ur": {
+        "value": "رقص",
+        "romanization": "raqs"
+      },
+      "uz": {
+        "value": "Raqs"
+      },
+      "vi": {
+        "value": "Nhảy múa"
+      },
+      "zh": {
+        "value": "跳舞",
+        "romanization": "tiàowǔ"
+      }
+    },
+    "singing": {
+      "with_image": true,
+      "ar": {
+        "value": "غناء",
+        "romanization": "ghina'"
+      },
+      "az": {
+        "value": "Mahnı oxuma"
+      },
+      "be": {
+        "value": "Спевы"
+      },
+      "bg": {
+        "value": "Пеене",
+        "romanization": "Peene"
+      },
+      "bn": {
+        "value": "গান গাওয়া",
+        "romanization": "gan gaoya"
+      },
+      "ca": {
+        "value": "Cant",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Zpěv"
+      },
+      "da": {
+        "value": "Sang"
+      },
+      "de": {
+        "value": "Singen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τραγούδι",
+        "article": "το",
+        "romanization": "Tragoudi"
+      },
+      "en": {
+        "value": "Singing"
+      },
+      "es": {
+        "value": "Canto",
+        "article": "el"
+      },
+      "fa": {
+        "value": "آواز خواندن",
+        "romanization": "avaz khandan"
+      },
+      "fi": {
+        "value": "Laulaminen"
+      },
+      "fil": {
+        "value": "Pag-awit"
+      },
+      "fr": {
+        "value": "Chant",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Amhránaíocht"
+      },
+      "ha": {
+        "value": "Raira waƙa"
+      },
+      "he": {
+        "value": "שירה",
+        "romanization": "shira"
+      },
+      "hi": {
+        "value": "गायन",
+        "romanization": "gāyan"
+      },
+      "hu": {
+        "value": "Éneklés"
+      },
+      "hr": {
+        "value": "Pjevanje"
+      },
+      "id": {
+        "value": "Bernyanyi"
+      },
+      "is": {
+        "value": "Söngur"
+      },
+      "it": {
+        "value": "Canto",
+        "article": "il"
+      },
+      "ja": {
+        "value": "歌うこと",
+        "hiragana": "うたうこと",
+        "katakana": "ウタウコト",
+        "kanji": "歌うこと",
+        "romanization": "utau koto"
+      },
+      "ko": {
+        "value": "노래 부르기",
+        "romanization": "norae bureugi"
+      },
+      "lt": {
+        "value": "Dainavimas"
+      },
+      "lv": {
+        "value": "Dziedāšana"
+      },
+      "mn": {
+        "value": "Дуулах",
+        "romanization": "Duulakh"
+      },
+      "ms": {
+        "value": "Menyanyi"
+      },
+      "nb": {
+        "value": "Sang"
+      },
+      "nl": {
+        "value": "Zingen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Śpiewanie"
+      },
+      "pt-BR": {
+        "value": "Canto",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Canto",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cântat"
+      },
+      "ru": {
+        "value": "Пение",
+        "romanization": "Peniye"
+      },
+      "sk": {
+        "value": "Spievanie"
+      },
+      "sl": {
+        "value": "Petje"
+      },
+      "sq": {
+        "value": "Këndim"
+      },
+      "sv": {
+        "value": "Sång"
+      },
+      "sw": {
+        "value": "Kuimba"
+      },
+      "th": {
+        "value": "การร้องเพลง",
+        "romanization": "kan rong phleng"
+      },
+      "tr": {
+        "value": "Şarkı söyleme"
+      },
+      "uk": {
+        "value": "Спів",
+        "romanization": "Spiv"
+      },
+      "ur": {
+        "value": "گانا",
+        "romanization": "gānā"
+      },
+      "uz": {
+        "value": "Qo‘shiq aytish"
+      },
+      "vi": {
+        "value": "Hát"
+      },
+      "zh": {
+        "value": "唱歌",
+        "romanization": "chànggē"
+      }
+    },
+    "playing_music": {
+      "with_image": true,
+      "ar": {
+        "value": "عزف",
+        "romanization": "azf"
+      },
+      "az": {
+        "value": "Musiqi aləti çalmaq"
+      },
+      "be": {
+        "value": "Іграць на музычным інструменце"
+      },
+      "bg": {
+        "value": "Свирене на музикални инструменти",
+        "romanization": "Svirene na muzikalni instrumenti"
+      },
+      "bn": {
+        "value": "বাদ্যযন্ত্র বাজানো",
+        "romanization": "baddojontro bajano"
+      },
+      "ca": {
+        "value": "Tocar un instrument"
+      },
+      "cs": {
+        "value": "Hraní na hudební nástroj"
+      },
+      "da": {
+        "value": "Spille et instrument"
+      },
+      "de": {
+        "value": "Ein Instrument spielen"
+      },
+      "el": {
+        "value": "Παίξιμο μουσικού οργάνου",
+        "article": "το",
+        "romanization": "Paiximo mousikou organou"
+      },
+      "en": {
+        "value": "Playing an instrument"
+      },
+      "es": {
+        "value": "Tocar un instrumento"
+      },
+      "fa": {
+        "value": "نواختن ساز",
+        "romanization": "navakhtan-e saz"
+      },
+      "fi": {
+        "value": "Soittaminen"
+      },
+      "fil": {
+        "value": "Pagtugtog ng instrumento"
+      },
+      "fr": {
+        "value": "Jouer d’un instrument"
+      },
+      "ga": {
+        "value": "Seinm uirlise"
+      },
+      "ha": {
+        "value": "Buga kayan kiɗa"
+      },
+      "he": {
+        "value": "נגינה",
+        "romanization": "negina"
+      },
+      "hi": {
+        "value": "वाद्ययंत्र बजाना",
+        "romanization": "vādyayantra bajānā"
+      },
+      "hu": {
+        "value": "Zenélés"
+      },
+      "hr": {
+        "value": "Sviranje instrumenta"
+      },
+      "id": {
+        "value": "Bermain alat musik"
+      },
+      "is": {
+        "value": "Hljóðfæraleikur"
+      },
+      "it": {
+        "value": "Suonare uno strumento"
+      },
+      "ja": {
+        "value": "楽器演奏",
+        "hiragana": "がっきえんそう",
+        "katakana": "ガッキエンソウ",
+        "kanji": "楽器演奏",
+        "romanization": "gakkiensō"
+      },
+      "ko": {
+        "value": "악기 연주",
+        "romanization": "akgi yeonju"
+      },
+      "lt": {
+        "value": "Grojimas instrumentu"
+      },
+      "lv": {
+        "value": "Muzicēšana"
+      },
+      "mn": {
+        "value": "Хөгжим тоглох",
+        "romanization": "Khögjim toglokh"
+      },
+      "ms": {
+        "value": "Bermain alat muzik"
+      },
+      "nb": {
+        "value": "Spille et instrument"
+      },
+      "nl": {
+        "value": "Een instrument bespelen"
+      },
+      "pl": {
+        "value": "Granie na instrumencie"
+      },
+      "pt-BR": {
+        "value": "Tocar instrumento"
+      },
+      "pt-PT": {
+        "value": "Tocar um instrumento"
+      },
+      "ro": {
+        "value": "Cântat la un instrument"
+      },
+      "ru": {
+        "value": "Игра на музыкальном инструменте",
+        "romanization": "Igra na muzykalnom instrumente"
+      },
+      "sk": {
+        "value": "Hranie na hudobný nástroj"
+      },
+      "sl": {
+        "value": "Igranje instrumenta"
+      },
+      "sq": {
+        "value": "Luajtja e një instrumenti"
+      },
+      "sv": {
+        "value": "Att spela ett instrument"
+      },
+      "sw": {
+        "value": "Kupiga chombo cha muziki"
+      },
+      "th": {
+        "value": "เล่นเครื่องดนตรี",
+        "romanization": "len khrueang dontri"
+      },
+      "tr": {
+        "value": "Enstrüman çalma"
+      },
+      "uk": {
+        "value": "Гра на музичному інструменті",
+        "romanization": "Hra na muzychnomu instrumenti"
+      },
+      "ur": {
+        "value": "موسیقی کا آلہ بجانا",
+        "romanization": "mausīqī kā āla bajānā"
+      },
+      "uz": {
+        "value": "Musiqa asbobida chalish"
+      },
+      "vi": {
+        "value": "Chơi nhạc cụ"
+      },
+      "zh": {
+        "value": "演奏乐器",
+        "romanization": "yǎnzòu yuèqì"
+      }
+    },
+    "traveling": {
+      "with_image": true,
+      "ar": {
+        "value": "سفر",
+        "romanization": "safar"
+      },
+      "az": {
+        "value": "Səyahət"
+      },
+      "be": {
+        "value": "Падарожжа"
+      },
+      "bg": {
+        "value": "Пътуване",
+        "romanization": "Patuvane"
+      },
+      "bn": {
+        "value": "ভ্রমণ",
+        "romanization": "bhromon"
+      },
+      "ca": {
+        "value": "Viatjar"
+      },
+      "cs": {
+        "value": "Cestování"
+      },
+      "da": {
+        "value": "Rejse"
+      },
+      "de": {
+        "value": "Reisen",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ταξίδι",
+        "article": "το",
+        "romanization": "Taxidi"
+      },
+      "en": {
+        "value": "Traveling"
+      },
+      "es": {
+        "value": "Viajar"
+      },
+      "fa": {
+        "value": "سفر",
+        "romanization": "safar"
+      },
+      "fi": {
+        "value": "Matkustaminen"
+      },
+      "fil": {
+        "value": "Paglalakbay"
+      },
+      "fr": {
+        "value": "Voyage",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Taisteal"
+      },
+      "ha": {
+        "value": "Tafiya"
+      },
+      "he": {
+        "value": "טיול",
+        "romanization": "tiyul"
+      },
+      "hi": {
+        "value": "यात्रा करना",
+        "romanization": "yātrā karnā"
+      },
+      "hu": {
+        "value": "Utazás"
+      },
+      "hr": {
+        "value": "Putovanje"
+      },
+      "id": {
+        "value": "Bepergian"
+      },
+      "is": {
+        "value": "Ferðalög"
+      },
+      "it": {
+        "value": "Viaggiare"
+      },
+      "ja": {
+        "value": "旅行",
+        "hiragana": "りょこう",
+        "katakana": "リョコウ",
+        "kanji": "旅行",
+        "romanization": "ryokō"
+      },
+      "ko": {
+        "value": "여행",
+        "romanization": "yeohaeng"
+      },
+      "lt": {
+        "value": "Keliavimas"
+      },
+      "lv": {
+        "value": "Ceļošana"
+      },
+      "mn": {
+        "value": "Аялах",
+        "romanization": "Ayalakh"
+      },
+      "ms": {
+        "value": "Melancong"
+      },
+      "nb": {
+        "value": "Reise"
+      },
+      "nl": {
+        "value": "Reizen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Podróżowanie"
+      },
+      "pt-BR": {
+        "value": "Viagem",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Viajar"
+      },
+      "ro": {
+        "value": "Călătorit"
+      },
+      "ru": {
+        "value": "Путешествия",
+        "romanization": "Puteshestviya"
+      },
+      "sk": {
+        "value": "Cestovanie"
+      },
+      "sl": {
+        "value": "Potovanje"
+      },
+      "sq": {
+        "value": "Udhëtim"
+      },
+      "sv": {
+        "value": "Resa"
+      },
+      "sw": {
+        "value": "Kusafiri"
+      },
+      "th": {
+        "value": "การท่องเที่ยว",
+        "romanization": "kan thong thiao"
+      },
+      "tr": {
+        "value": "Seyahat"
+      },
+      "uk": {
+        "value": "Подорожі",
+        "romanization": "Podorozhi"
+      },
+      "ur": {
+        "value": "سفر",
+        "romanization": "safar"
+      },
+      "uz": {
+        "value": "Sayohat"
+      },
+      "vi": {
+        "value": "Du lịch"
+      },
+      "zh": {
+        "value": "旅行",
+        "romanization": "lǚxíng"
+      }
+    },
+    "hiking": {
+      "ar": {
+        "value": "مشي لمسافات طويلة",
+        "romanization": "mashy limasafat tawila"
+      },
+      "az": {
+        "value": "Piyada yürüş"
+      },
+      "be": {
+        "value": "Пешы турызм"
+      },
+      "bg": {
+        "value": "Пешеходен туризъм",
+        "romanization": "Peshehoden turizam"
+      },
+      "bn": {
+        "value": "হাইকিং",
+        "romanization": "haiking"
+      },
+      "ca": {
+        "value": "Senderisme",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Turistika"
+      },
+      "da": {
+        "value": "Vandring"
+      },
+      "de": {
+        "value": "Wandern",
+        "article": "das"
+      },
+      "el": {
+        "value": "Πεζοπορία",
+        "article": "η",
+        "romanization": "Pezoporia"
+      },
+      "en": {
+        "value": "Hiking"
+      },
+      "es": {
+        "value": "Senderismo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کوهپیمایی",
+        "romanization": "kuhpeymayi"
+      },
+      "fi": {
+        "value": "Vaellus"
+      },
+      "fil": {
+        "value": "Hiking"
+      },
+      "fr": {
+        "value": "Randonnée",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Siúlóireacht"
+      },
+      "ha": {
+        "value": "Hawan dutse"
+      },
+      "he": {
+        "value": "טיול רגלי",
+        "romanization": "tiyul ragli"
+      },
+      "hi": {
+        "value": "ट्रेकिंग",
+        "romanization": "ṭreking"
+      },
+      "hu": {
+        "value": "Túrázás"
+      },
+      "hr": {
+        "value": "Planinarenje"
+      },
+      "id": {
+        "value": "Mendaki"
+      },
+      "is": {
+        "value": "Gönguferð"
+      },
+      "it": {
+        "value": "Escursionismo",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "ハイキング",
+        "hiragana": "はいきんぐ",
+        "katakana": "ハイキング",
+        "romanization": "haikingu"
+      },
+      "ko": {
+        "value": "하이킹",
+        "romanization": "haiking"
+      },
+      "lt": {
+        "value": "Žygiai pėsčiomis"
+      },
+      "lv": {
+        "value": "Pārgājiens"
+      },
+      "mn": {
+        "value": "Явган аялал",
+        "romanization": "Yavgan ayalal"
+      },
+      "ms": {
+        "value": "Mendaki"
+      },
+      "nb": {
+        "value": "Fottur"
+      },
+      "nl": {
+        "value": "Wandelen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Wędrówki"
+      },
+      "pt-BR": {
+        "value": "Trilha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Caminhadas",
+        "article": "as"
+      },
+      "ro": {
+        "value": "Drumeții"
+      },
+      "ru": {
+        "value": "Пеший туризм",
+        "romanization": "Peshiy turizm"
+      },
+      "sk": {
+        "value": "Turistika"
+      },
+      "sl": {
+        "value": "Pohodništvo"
+      },
+      "sq": {
+        "value": "Ecje në natyrë"
+      },
+      "sv": {
+        "value": "Vandring"
+      },
+      "sw": {
+        "value": "Kutembea milimani"
+      },
+      "th": {
+        "value": "การเดินป่า",
+        "romanization": "kan doen pa"
+      },
+      "tr": {
+        "value": "Doğa yürüyüşü"
+      },
+      "uk": {
+        "value": "Піші прогулянки",
+        "romanization": "Pishi prohulyanky"
+      },
+      "ur": {
+        "value": "پہاڑی چڑھائی",
+        "romanization": "pahāṛī chaṛhāī"
+      },
+      "uz": {
+        "value": "Piyoda sayr"
+      },
+      "vi": {
+        "value": "Đi bộ đường dài"
+      },
+      "zh": {
+        "value": "徒步旅行",
+        "romanization": "túbù lǚxíng"
+      }
+    },
+    "fishing": {
+      "ar": {
+        "value": "صيد السمك",
+        "romanization": "sayd as-samak"
+      },
+      "az": {
+        "value": "Balıqçılıq"
+      },
+      "be": {
+        "value": "Рыбалка"
+      },
+      "bg": {
+        "value": "Риболов",
+        "romanization": "Ribolov"
+      },
+      "bn": {
+        "value": "মাছ ধরা",
+        "romanization": "machh dhora"
+      },
+      "ca": {
+        "value": "Pesca",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Rybaření"
+      },
+      "da": {
+        "value": "Fiskeri"
+      },
+      "de": {
+        "value": "Angeln",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ψάρεμα",
+        "article": "το",
+        "romanization": "Psarema"
+      },
+      "en": {
+        "value": "Fishing"
+      },
+      "es": {
+        "value": "Pesca",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ماهیگیری",
+        "romanization": "mahigiri"
+      },
+      "fi": {
+        "value": "Kalastus"
+      },
+      "fil": {
+        "value": "Pangingisda"
+      },
+      "fr": {
+        "value": "Pêche",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Iascaireacht"
+      },
+      "ha": {
+        "value": "Kama kifi"
+      },
+      "he": {
+        "value": "דיג",
+        "romanization": "dayig"
+      },
+      "hi": {
+        "value": "मछली पकड़ना",
+        "romanization": "machhlī pakaṛnā"
+      },
+      "hu": {
+        "value": "Horgászat"
+      },
+      "hr": {
+        "value": "Ribolov"
+      },
+      "id": {
+        "value": "Memancing"
+      },
+      "is": {
+        "value": "Veiði"
+      },
+      "it": {
+        "value": "Pesca",
+        "article": "la"
+      },
+      "ja": {
+        "value": "釣り",
+        "hiragana": "つり",
+        "katakana": "ツリ",
+        "kanji": "釣り",
+        "romanization": "tsuri"
+      },
+      "ko": {
+        "value": "낚시",
+        "romanization": "naksi"
+      },
+      "lt": {
+        "value": "Žvejyba"
+      },
+      "lv": {
+        "value": "Makšķerēšana"
+      },
+      "mn": {
+        "value": "Загас барих",
+        "romanization": "Zagas barikh"
+      },
+      "ms": {
+        "value": "Memancing"
+      },
+      "nb": {
+        "value": "Fiske"
+      },
+      "nl": {
+        "value": "Vissen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Wędkarstwo"
+      },
+      "pt-BR": {
+        "value": "Pesca",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Pesca",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Pescuit"
+      },
+      "ru": {
+        "value": "Рыбалка",
+        "romanization": "Rybalka"
+      },
+      "sk": {
+        "value": "Rybárčenie"
+      },
+      "sl": {
+        "value": "Ribolov"
+      },
+      "sq": {
+        "value": "Peshkim"
+      },
+      "sv": {
+        "value": "Fiske"
+      },
+      "sw": {
+        "value": "Uvuvi"
+      },
+      "th": {
+        "value": "การตกปลา",
+        "romanization": "kan tok pla"
+      },
+      "tr": {
+        "value": "Balık tutma"
+      },
+      "uk": {
+        "value": "Риболовля",
+        "romanization": "Rybolovlya"
+      },
+      "ur": {
+        "value": "ماہی گیری",
+        "romanization": "māhī gīrī"
+      },
+      "uz": {
+        "value": "Baliq ovlash"
+      },
+      "vi": {
+        "value": "Câu cá"
+      },
+      "zh": {
+        "value": "钓鱼",
+        "romanization": "diàoyú"
+      }
+    },
+    "cycling": {
+      "with_image": true,
+      "ar": {
+        "value": "ركوب الدراجات",
+        "romanization": "rukub ad-darrajat"
+      },
+      "az": {
+        "value": "Velosiped sürmə"
+      },
+      "be": {
+        "value": "Веласпорт"
+      },
+      "bg": {
+        "value": "Колоездене",
+        "romanization": "Koloezdene"
+      },
+      "bn": {
+        "value": "সাইকেল চালানো",
+        "romanization": "saikel chalano"
+      },
+      "ca": {
+        "value": "Ciclisme",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Cyklistika"
+      },
+      "da": {
+        "value": "Cykling"
+      },
+      "de": {
+        "value": "Radfahren",
+        "article": "das"
+      },
+      "el": {
+        "value": "Ποδηλασία",
+        "article": "η",
+        "romanization": "Podilasia"
+      },
+      "en": {
+        "value": "Cycling"
+      },
+      "es": {
+        "value": "Ciclismo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "دوچرخه‌سواری",
+        "romanization": "docharkheh-savari"
+      },
+      "fi": {
+        "value": "Pyöräily"
+      },
+      "fil": {
+        "value": "Pagbibisikleta"
+      },
+      "fr": {
+        "value": "Cyclisme",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Rothaíocht"
+      },
+      "ha": {
+        "value": "Hawan keke"
+      },
+      "he": {
+        "value": "רכיבה על אופניים",
+        "romanization": "rekhiva al ofanayim"
+      },
+      "hi": {
+        "value": "साइकिल चलाना",
+        "romanization": "sāikil chalānā"
+      },
+      "hu": {
+        "value": "Kerékpározás"
+      },
+      "hr": {
+        "value": "Biciklizam"
+      },
+      "id": {
+        "value": "Bersepeda"
+      },
+      "is": {
+        "value": "Hjólreiðar"
+      },
+      "it": {
+        "value": "Ciclismo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "サイクリング",
+        "hiragana": "さいくりんぐ",
+        "katakana": "サイクリング",
+        "romanization": "saikuringu"
+      },
+      "ko": {
+        "value": "자전거 타기",
+        "romanization": "jajeongeo tagi"
+      },
+      "lt": {
+        "value": "Važiavimas dviračiu"
+      },
+      "lv": {
+        "value": "Riteņbraukšana"
+      },
+      "mn": {
+        "value": "Дугуй унах",
+        "romanization": "Duguy unakh"
+      },
+      "ms": {
+        "value": "Berbasikal"
+      },
+      "nb": {
+        "value": "Sykling"
+      },
+      "nl": {
+        "value": "Fietsen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Jazda na rowerze"
+      },
+      "pt-BR": {
+        "value": "Ciclismo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Ciclismo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ciclism"
+      },
+      "ru": {
+        "value": "Велоспорт",
+        "romanization": "Velosport"
+      },
+      "sk": {
+        "value": "Cyklistika"
+      },
+      "sl": {
+        "value": "Kolesarjenje"
+      },
+      "sq": {
+        "value": "Çiklizëm"
+      },
+      "sv": {
+        "value": "Cykling"
+      },
+      "sw": {
+        "value": "Kuendesha baiskeli"
+      },
+      "th": {
+        "value": "การปั่นจักรยาน",
+        "romanization": "kan pan chakkrayan"
+      },
+      "tr": {
+        "value": "Bisiklet sürme"
+      },
+      "uk": {
+        "value": "Велоспорт",
+        "romanization": "Velosport"
+      },
+      "ur": {
+        "value": "سائیکل چلانا",
+        "romanization": "sāikil chalānā"
+      },
+      "uz": {
+        "value": "Velosiped haydash"
+      },
+      "vi": {
+        "value": "Đạp xe"
+      },
+      "zh": {
+        "value": "骑行",
+        "romanization": "qíxíng"
+      }
+    },
+    "collecting": {
+      "ar": {
+        "value": "جمع المقتنيات",
+        "romanization": "jam' al-muqtanayat"
+      },
+      "az": {
+        "value": "Kolleksiya toplamaq"
+      },
+      "be": {
+        "value": "Калекцыянаванне"
+      },
+      "bg": {
+        "value": "Колекциониране",
+        "romanization": "Kolektsionirane"
+      },
+      "bn": {
+        "value": "সংগ্রহ",
+        "romanization": "songgroho"
+      },
+      "ca": {
+        "value": "Col·leccionisme",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Sběratelství"
+      },
+      "da": {
+        "value": "Samle på ting"
+      },
+      "de": {
+        "value": "Sammeln",
+        "article": "das"
+      },
+      "el": {
+        "value": "Συλλογή",
+        "article": "η",
+        "romanization": "Syllogi"
+      },
+      "en": {
+        "value": "Collecting"
+      },
+      "es": {
+        "value": "Coleccionismo",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کلکسیون‌سازی",
+        "romanization": "kolleksion-sazi"
+      },
+      "fi": {
+        "value": "Keräily"
+      },
+      "fil": {
+        "value": "Pangongolekta"
+      },
+      "fr": {
+        "value": "Collection",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Bailiú"
+      },
+      "ha": {
+        "value": "Tattarawa"
+      },
+      "he": {
+        "value": "אספנות",
+        "romanization": "asfanut"
+      },
+      "hi": {
+        "value": "संग्रह करना",
+        "romanization": "sangrah karnā"
+      },
+      "hu": {
+        "value": "Gyűjtés"
+      },
+      "hr": {
+        "value": "Sakupljanje"
+      },
+      "id": {
+        "value": "Mengoleksi"
+      },
+      "is": {
+        "value": "Söfnun"
+      },
+      "it": {
+        "value": "Collezionismo",
+        "article": "il"
+      },
+      "ja": {
+        "value": "収集",
+        "hiragana": "しゅうしゅう",
+        "katakana": "シュウシュウ",
+        "kanji": "収集",
+        "romanization": "shūshū"
+      },
+      "ko": {
+        "value": "수집",
+        "romanization": "sujip"
+      },
+      "lt": {
+        "value": "Kolekcionavimas"
+      },
+      "lv": {
+        "value": "Kolekcionēšana"
+      },
+      "mn": {
+        "value": "Цуглуулах",
+        "romanization": "Tsugluulakh"
+      },
+      "ms": {
+        "value": "Mengumpul"
+      },
+      "nb": {
+        "value": "Samling"
+      },
+      "nl": {
+        "value": "Verzamelen",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Kolekcjonowanie"
+      },
+      "pt-BR": {
+        "value": "Colecionismo",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Colecionismo",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Colecționare"
+      },
+      "ru": {
+        "value": "Коллекционирование",
+        "romanization": "Kollektsionirovaniye"
+      },
+      "sk": {
+        "value": "Zbieranie"
+      },
+      "sl": {
+        "value": "Zbiranje"
+      },
+      "sq": {
+        "value": "Koleksionim"
+      },
+      "sv": {
+        "value": "Samlande"
+      },
+      "sw": {
+        "value": "Kukusanya"
+      },
+      "th": {
+        "value": "การสะสม",
+        "romanization": "kan sasom"
+      },
+      "tr": {
+        "value": "Koleksiyonculuk"
+      },
+      "uk": {
+        "value": "Колекціонування",
+        "romanization": "Kolektsionuvannya"
+      },
+      "ur": {
+        "value": "چیزیں جمع کرنا",
+        "romanization": "chīzen jama' karnā"
+      },
+      "uz": {
+        "value": "Kolleksionerlik"
+      },
+      "vi": {
+        "value": "Sưu tầm"
+      },
+      "zh": {
+        "value": "收藏",
+        "romanization": "shōucáng"
+      }
+    }
+  }
+}

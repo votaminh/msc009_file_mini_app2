@@ -1,0 +1,2373 @@
+{
+  "default": {
+    "king": {
+      "with_image": true,
+      "ar": {
+        "value": "ملك",
+        "romanization": "malik"
+      },
+      "az": {
+        "value": "Kral"
+      },
+      "be": {
+        "value": "Кароль"
+      },
+      "bg": {
+        "value": "Крал",
+        "romanization": "Kral"
+      },
+      "bn": {
+        "value": "রাজা",
+        "romanization": "raja"
+      },
+      "ca": {
+        "value": "Rei",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Král"
+      },
+      "da": {
+        "value": "Konge",
+        "article": "en"
+      },
+      "de": {
+        "value": "König",
+        "article": "der"
+      },
+      "el": {
+        "value": "Βασιλιάς",
+        "article": "ο",
+        "romanization": "Vasilias"
+      },
+      "en": {
+        "value": "King"
+      },
+      "es": {
+        "value": "Rey",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پادشاه",
+        "romanization": "padshah"
+      },
+      "fi": {
+        "value": "Kuningas"
+      },
+      "fil": {
+        "value": "Hari"
+      },
+      "fr": {
+        "value": "Roi",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Rí"
+      },
+      "ha": {
+        "value": "Sarki"
+      },
+      "he": {
+        "value": "מלך",
+        "romanization": "melekh"
+      },
+      "hi": {
+        "value": "राजा",
+        "romanization": "rājā"
+      },
+      "hu": {
+        "value": "Király"
+      },
+      "hr": {
+        "value": "Kralj"
+      },
+      "id": {
+        "value": "Raja"
+      },
+      "is": {
+        "value": "Konungur"
+      },
+      "it": {
+        "value": "Re",
+        "article": "il"
+      },
+      "ja": {
+        "value": "国王",
+        "hiragana": "こくおう",
+        "katakana": "コクオウ",
+        "kanji": "国王",
+        "romanization": "kokuō"
+      },
+      "ko": {
+        "value": "왕",
+        "romanization": "wang"
+      },
+      "lt": {
+        "value": "Karalius"
+      },
+      "lv": {
+        "value": "Karalis"
+      },
+      "mn": {
+        "value": "Хаан",
+        "romanization": "Khaan"
+      },
+      "ms": {
+        "value": "Raja"
+      },
+      "nb": {
+        "value": "Konge",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Koning",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Król"
+      },
+      "pt-BR": {
+        "value": "Rei",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Rei",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Rege"
+      },
+      "ru": {
+        "value": "Король",
+        "romanization": "Korol"
+      },
+      "sk": {
+        "value": "Kráľ"
+      },
+      "sl": {
+        "value": "Kralj"
+      },
+      "sq": {
+        "value": "Mbret"
+      },
+      "sv": {
+        "value": "Kung",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mfalme"
+      },
+      "th": {
+        "value": "กษัตริย์",
+        "romanization": "kasat"
+      },
+      "tr": {
+        "value": "Kral"
+      },
+      "uk": {
+        "value": "Король",
+        "romanization": "Korol"
+      },
+      "ur": {
+        "value": "بادشاہ",
+        "romanization": "bādshāh"
+      },
+      "uz": {
+        "value": "Qirol"
+      },
+      "vi": {
+        "value": "Vua"
+      },
+      "zh": {
+        "value": "国王",
+        "romanization": "guówáng"
+      }
+    },
+    "queen": {
+      "with_image": true,
+      "ar": {
+        "value": "ملكة",
+        "romanization": "malika"
+      },
+      "az": {
+        "value": "Kraliça"
+      },
+      "be": {
+        "value": "Каралева"
+      },
+      "bg": {
+        "value": "Кралица",
+        "romanization": "Kralitsa"
+      },
+      "bn": {
+        "value": "রানি",
+        "romanization": "rani"
+      },
+      "ca": {
+        "value": "Reina",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Královna"
+      },
+      "da": {
+        "value": "Dronning",
+        "article": "en"
+      },
+      "de": {
+        "value": "Königin",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βασίλισσα",
+        "article": "η",
+        "romanization": "Vasilissa"
+      },
+      "en": {
+        "value": "Queen"
+      },
+      "es": {
+        "value": "Reina",
+        "article": "la"
+      },
+      "fa": {
+        "value": "ملکه",
+        "romanization": "malakeh"
+      },
+      "fi": {
+        "value": "Kuningatar"
+      },
+      "fil": {
+        "value": "Reyna"
+      },
+      "fr": {
+        "value": "Reine",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Banríon"
+      },
+      "ha": {
+        "value": "Sarauniya"
+      },
+      "he": {
+        "value": "מלכה",
+        "romanization": "malka"
+      },
+      "hi": {
+        "value": "रानी",
+        "romanization": "rānī"
+      },
+      "hu": {
+        "value": "Királynő"
+      },
+      "hr": {
+        "value": "Kraljica"
+      },
+      "id": {
+        "value": "Ratu"
+      },
+      "is": {
+        "value": "Drottning"
+      },
+      "it": {
+        "value": "Regina",
+        "article": "la"
+      },
+      "ja": {
+        "value": "女王",
+        "hiragana": "じょおう",
+        "katakana": "ジョオウ",
+        "kanji": "女王",
+        "romanization": "joō"
+      },
+      "ko": {
+        "value": "여왕",
+        "romanization": "yeowang"
+      },
+      "lt": {
+        "value": "Karalienė"
+      },
+      "lv": {
+        "value": "Karaliene"
+      },
+      "mn": {
+        "value": "Хатан хаан",
+        "romanization": "Khatan khaan"
+      },
+      "ms": {
+        "value": "Permaisuri"
+      },
+      "nb": {
+        "value": "Dronning",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Koningin",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Królowa"
+      },
+      "pt-BR": {
+        "value": "Rainha",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Rainha",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Regină"
+      },
+      "ru": {
+        "value": "Королева",
+        "romanization": "Koroleva"
+      },
+      "sk": {
+        "value": "Kráľovná"
+      },
+      "sl": {
+        "value": "Kraljica"
+      },
+      "sq": {
+        "value": "Mbretëreshë"
+      },
+      "sv": {
+        "value": "Drottning",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Malkia"
+      },
+      "th": {
+        "value": "ราชินี",
+        "romanization": "ratchini"
+      },
+      "tr": {
+        "value": "Kraliçe"
+      },
+      "uk": {
+        "value": "Королева",
+        "romanization": "Koroleva"
+      },
+      "ur": {
+        "value": "ملکہ",
+        "romanization": "malika"
+      },
+      "uz": {
+        "value": "Qirolicha"
+      },
+      "vi": {
+        "value": "Nữ hoàng"
+      },
+      "zh": {
+        "value": "女王",
+        "romanization": "nǚwáng"
+      }
+    },
+    "prince": {
+      "ar": {
+        "value": "أمير",
+        "romanization": "amir"
+      },
+      "az": {
+        "value": "Şahzadə"
+      },
+      "be": {
+        "value": "Прынц"
+      },
+      "bg": {
+        "value": "Принц",
+        "romanization": "Prints"
+      },
+      "bn": {
+        "value": "রাজপুত্র",
+        "romanization": "rajputro"
+      },
+      "ca": {
+        "value": "Príncep",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Princ"
+      },
+      "da": {
+        "value": "Prins",
+        "article": "en"
+      },
+      "de": {
+        "value": "Prinz",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πρίγκιπας",
+        "article": "ο",
+        "romanization": "Pringipas"
+      },
+      "en": {
+        "value": "Prince"
+      },
+      "es": {
+        "value": "Príncipe",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شاهزاده",
+        "romanization": "shahzadeh"
+      },
+      "fi": {
+        "value": "Prinssi"
+      },
+      "fil": {
+        "value": "Prinsipe"
+      },
+      "fr": {
+        "value": "Prince",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Prionsa"
+      },
+      "ha": {
+        "value": "Yarima"
+      },
+      "he": {
+        "value": "נסיך",
+        "romanization": "nasikh"
+      },
+      "hi": {
+        "value": "राजकुमार",
+        "romanization": "rājkumār"
+      },
+      "hu": {
+        "value": "Herceg"
+      },
+      "hr": {
+        "value": "Princ"
+      },
+      "id": {
+        "value": "Pangeran"
+      },
+      "is": {
+        "value": "Prins"
+      },
+      "it": {
+        "value": "Principe",
+        "article": "il"
+      },
+      "ja": {
+        "value": "王子",
+        "hiragana": "おうじ",
+        "katakana": "オウジ",
+        "kanji": "王子",
+        "romanization": "ōji"
+      },
+      "ko": {
+        "value": "왕자",
+        "romanization": "wangja"
+      },
+      "lt": {
+        "value": "Princas"
+      },
+      "lv": {
+        "value": "Princis"
+      },
+      "mn": {
+        "value": "Хунтайж",
+        "romanization": "Khuntayj"
+      },
+      "ms": {
+        "value": "Putera"
+      },
+      "nb": {
+        "value": "Prins",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Prins",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Książę"
+      },
+      "pt-BR": {
+        "value": "Príncipe",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Príncipe",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Prinț"
+      },
+      "ru": {
+        "value": "Принц",
+        "romanization": "Prints"
+      },
+      "sk": {
+        "value": "Princ"
+      },
+      "sl": {
+        "value": "Princ"
+      },
+      "sq": {
+        "value": "Princ"
+      },
+      "sv": {
+        "value": "Prins",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mwana wa mfalme"
+      },
+      "th": {
+        "value": "เจ้าชาย",
+        "romanization": "chao chai"
+      },
+      "tr": {
+        "value": "Prens"
+      },
+      "uk": {
+        "value": "Принц",
+        "romanization": "Prynts"
+      },
+      "ur": {
+        "value": "شہزادہ",
+        "romanization": "shahzāda"
+      },
+      "uz": {
+        "value": "Shahzoda"
+      },
+      "vi": {
+        "value": "Hoàng tử"
+      },
+      "zh": {
+        "value": "王子",
+        "romanization": "wángzǐ"
+      }
+    },
+    "princess": {
+      "ar": {
+        "value": "أميرة",
+        "romanization": "amira"
+      },
+      "az": {
+        "value": "Şahzadə qız"
+      },
+      "be": {
+        "value": "Прынцэса"
+      },
+      "bg": {
+        "value": "Принцеса",
+        "romanization": "Printsesa"
+      },
+      "bn": {
+        "value": "রাজকন্যা",
+        "romanization": "rajkonna"
+      },
+      "ca": {
+        "value": "Princesa",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Princezna"
+      },
+      "da": {
+        "value": "Prinsesse",
+        "article": "en"
+      },
+      "de": {
+        "value": "Prinzessin",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πριγκίπισσα",
+        "article": "η",
+        "romanization": "Pringipissa"
+      },
+      "en": {
+        "value": "Princess"
+      },
+      "es": {
+        "value": "Princesa",
+        "article": "la"
+      },
+      "fa": {
+        "value": "شاهدخت",
+        "romanization": "shahdokht"
+      },
+      "fi": {
+        "value": "Prinsessa"
+      },
+      "fil": {
+        "value": "Prinsesa"
+      },
+      "fr": {
+        "value": "Princesse",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Banphrionsa"
+      },
+      "ha": {
+        "value": "Gimbiya"
+      },
+      "he": {
+        "value": "נסיכה",
+        "romanization": "nesikha"
+      },
+      "hi": {
+        "value": "राजकुमारी",
+        "romanization": "rājkumārī"
+      },
+      "hu": {
+        "value": "Hercegnő"
+      },
+      "hr": {
+        "value": "Princeza"
+      },
+      "id": {
+        "value": "Putri"
+      },
+      "is": {
+        "value": "Prinsessa"
+      },
+      "it": {
+        "value": "Principessa",
+        "article": "la"
+      },
+      "ja": {
+        "value": "王女",
+        "hiragana": "おうじょ",
+        "katakana": "オウジョ",
+        "kanji": "王女",
+        "romanization": "ōjo"
+      },
+      "ko": {
+        "value": "공주",
+        "romanization": "gongju"
+      },
+      "lt": {
+        "value": "Princesė"
+      },
+      "lv": {
+        "value": "Princese"
+      },
+      "mn": {
+        "value": "Гүнж",
+        "romanization": "Günj"
+      },
+      "ms": {
+        "value": "Puteri"
+      },
+      "nb": {
+        "value": "Prinsesse",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Prinses",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Księżniczka"
+      },
+      "pt-BR": {
+        "value": "Princesa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Princesa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Prințesă"
+      },
+      "ru": {
+        "value": "Принцесса",
+        "romanization": "Printsessa"
+      },
+      "sk": {
+        "value": "Princezná"
+      },
+      "sl": {
+        "value": "Princesa"
+      },
+      "sq": {
+        "value": "Princeshë"
+      },
+      "sv": {
+        "value": "Prinsessa",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Binti wa kifalme"
+      },
+      "th": {
+        "value": "เจ้าหญิง",
+        "romanization": "chao ying"
+      },
+      "tr": {
+        "value": "Prenses"
+      },
+      "uk": {
+        "value": "Принцеса",
+        "romanization": "Pryntsesa"
+      },
+      "ur": {
+        "value": "شہزادی",
+        "romanization": "shahzādī"
+      },
+      "uz": {
+        "value": "Malika"
+      },
+      "vi": {
+        "value": "Công chúa"
+      },
+      "zh": {
+        "value": "公主",
+        "romanization": "gōngzhǔ"
+      }
+    },
+    "royal_family": {
+      "ar": {
+        "value": "عائلة مالكة",
+        "romanization": "'a'ila malika"
+      },
+      "az": {
+        "value": "Kral ailəsi"
+      },
+      "be": {
+        "value": "Каралеўская сям’я"
+      },
+      "bg": {
+        "value": "Кралско семейство",
+        "romanization": "Kralsko semeystvo"
+      },
+      "bn": {
+        "value": "রাজপরিবার",
+        "romanization": "rajporibar"
+      },
+      "ca": {
+        "value": "Família reial",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Královská rodina"
+      },
+      "da": {
+        "value": "Kongefamilien"
+      },
+      "de": {
+        "value": "Königsfamilie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Βασιλική οικογένεια",
+        "article": "η",
+        "romanization": "Vasiliki oikogeneia"
+      },
+      "en": {
+        "value": "Royal family"
+      },
+      "es": {
+        "value": "Familia real",
+        "article": "la"
+      },
+      "fa": {
+        "value": "خانواده سلطنتی",
+        "romanization": "khanevadeh-ye saltanati"
+      },
+      "fi": {
+        "value": "Kuninkaallinen perhe"
+      },
+      "fil": {
+        "value": "Pamilyang maharlika"
+      },
+      "fr": {
+        "value": "Famille royale",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Teaghlach ríoga"
+      },
+      "ha": {
+        "value": "Iyali mai sarauta"
+      },
+      "he": {
+        "value": "המשפחה המלכותית",
+        "romanization": "hamishpakha hamalkhutit"
+      },
+      "hi": {
+        "value": "शाही परिवार",
+        "romanization": "shāhī parivār"
+      },
+      "hu": {
+        "value": "Királyi család"
+      },
+      "hr": {
+        "value": "Kraljevska obitelj"
+      },
+      "id": {
+        "value": "Keluarga Kerajaan"
+      },
+      "is": {
+        "value": "Konungsfjölskylda"
+      },
+      "it": {
+        "value": "Famiglia reale",
+        "article": "la"
+      },
+      "ja": {
+        "value": "王室",
+        "hiragana": "おうしつ",
+        "katakana": "オウシツ",
+        "kanji": "王室",
+        "romanization": "ōshitsu"
+      },
+      "ko": {
+        "value": "왕실",
+        "romanization": "wangsil"
+      },
+      "lt": {
+        "value": "Karališkoji šeima"
+      },
+      "lv": {
+        "value": "Karaliskā ģimene"
+      },
+      "mn": {
+        "value": "Хааны гэр бүл",
+        "romanization": "Khaany ger bül"
+      },
+      "ms": {
+        "value": "Keluarga diraja"
+      },
+      "nb": {
+        "value": "Kongefamilie",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Koninklijke familie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Rodzina królewska"
+      },
+      "pt-BR": {
+        "value": "Família real",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Família real",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Familia regală"
+      },
+      "ru": {
+        "value": "Королевская семья",
+        "romanization": "Korolevskaya semya"
+      },
+      "sk": {
+        "value": "Kráľovská rodina"
+      },
+      "sl": {
+        "value": "Kraljeva družina"
+      },
+      "sq": {
+        "value": "Familja mbretërore"
+      },
+      "sv": {
+        "value": "Kungafamilj",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Familia ya kifalme"
+      },
+      "th": {
+        "value": "พระราชวงศ์",
+        "romanization": "phraratchawong"
+      },
+      "tr": {
+        "value": "Kraliyet ailesi"
+      },
+      "uk": {
+        "value": "Королівська родина",
+        "romanization": "Korolivska rodyna"
+      },
+      "ur": {
+        "value": "شاہی خاندان",
+        "romanization": "shāhī khāndān"
+      },
+      "uz": {
+        "value": "Qirollik oilasi"
+      },
+      "vi": {
+        "value": "Hoàng gia"
+      },
+      "zh": {
+        "value": "王室",
+        "romanization": "wángshì"
+      }
+    },
+    "crown": {
+      "with_image": true,
+      "ar": {
+        "value": "تاج",
+        "romanization": "taj"
+      },
+      "az": {
+        "value": "Tac"
+      },
+      "be": {
+        "value": "Карона"
+      },
+      "bg": {
+        "value": "Корона",
+        "romanization": "Korona"
+      },
+      "bn": {
+        "value": "মুকুট",
+        "romanization": "mukuṭ"
+      },
+      "ca": {
+        "value": "Corona",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Koruna"
+      },
+      "da": {
+        "value": "Krone",
+        "article": "en"
+      },
+      "de": {
+        "value": "Krone",
+        "article": "die"
+      },
+      "el": {
+        "value": "Στέμμα",
+        "article": "το",
+        "romanization": "Stemma"
+      },
+      "en": {
+        "value": "Crown"
+      },
+      "es": {
+        "value": "Corona",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تاج",
+        "romanization": "taj"
+      },
+      "fi": {
+        "value": "Kruunu"
+      },
+      "fil": {
+        "value": "Korona"
+      },
+      "fr": {
+        "value": "Couronne",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Coróin"
+      },
+      "ha": {
+        "value": "Kambi"
+      },
+      "he": {
+        "value": "כתר",
+        "romanization": "keter"
+      },
+      "hi": {
+        "value": "मुकुट",
+        "romanization": "mukuṭ"
+      },
+      "hu": {
+        "value": "Korona"
+      },
+      "hr": {
+        "value": "Kruna"
+      },
+      "id": {
+        "value": "Mahkota"
+      },
+      "is": {
+        "value": "Krúna"
+      },
+      "it": {
+        "value": "Corona",
+        "article": "la"
+      },
+      "ja": {
+        "value": "王冠",
+        "hiragana": "おうかん",
+        "katakana": "オウカン",
+        "kanji": "王冠",
+        "romanization": "ōkan"
+      },
+      "ko": {
+        "value": "왕관",
+        "romanization": "wanggwan"
+      },
+      "lt": {
+        "value": "Karūna"
+      },
+      "lv": {
+        "value": "Kronis"
+      },
+      "mn": {
+        "value": "Титэм",
+        "romanization": "Titem"
+      },
+      "ms": {
+        "value": "Mahkota"
+      },
+      "nb": {
+        "value": "Krone",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Kroon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Korona"
+      },
+      "pt-BR": {
+        "value": "Coroa",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Coroa",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Coroană"
+      },
+      "ru": {
+        "value": "Корона",
+        "romanization": "Korona"
+      },
+      "sk": {
+        "value": "Koruna"
+      },
+      "sl": {
+        "value": "Krona"
+      },
+      "sq": {
+        "value": "Kurorë"
+      },
+      "sv": {
+        "value": "Krona",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Taji"
+      },
+      "th": {
+        "value": "มงกุฎ",
+        "romanization": "mongkut"
+      },
+      "tr": {
+        "value": "Taç"
+      },
+      "uk": {
+        "value": "Корона",
+        "romanization": "Korona"
+      },
+      "ur": {
+        "value": "تاج",
+        "romanization": "tāj"
+      },
+      "uz": {
+        "value": "Toj"
+      },
+      "vi": {
+        "value": "Vương miện"
+      },
+      "zh": {
+        "value": "王冠",
+        "romanization": "wángguān"
+      }
+    },
+    "throne": {
+      "with_image": true,
+      "ar": {
+        "value": "عرش",
+        "romanization": "'arsh"
+      },
+      "az": {
+        "value": "Taxt"
+      },
+      "be": {
+        "value": "Трон"
+      },
+      "bg": {
+        "value": "Трон",
+        "romanization": "Tron"
+      },
+      "bn": {
+        "value": "সিংহাসন",
+        "romanization": "singhason"
+      },
+      "ca": {
+        "value": "Tron",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Trůn"
+      },
+      "da": {
+        "value": "Trone",
+        "article": "en"
+      },
+      "de": {
+        "value": "Thron",
+        "article": "der"
+      },
+      "el": {
+        "value": "Θρόνος",
+        "article": "ο",
+        "romanization": "Thronos"
+      },
+      "en": {
+        "value": "Throne"
+      },
+      "es": {
+        "value": "Trono",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تخت پادشاهی",
+        "romanization": "takht-e padeshahi"
+      },
+      "fi": {
+        "value": "Valtaistuin"
+      },
+      "fil": {
+        "value": "Trono"
+      },
+      "fr": {
+        "value": "Trône",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ríchathaoir"
+      },
+      "ha": {
+        "value": "Kujerar sarauta"
+      },
+      "he": {
+        "value": "כס מלכות",
+        "romanization": "kes malkhut"
+      },
+      "hi": {
+        "value": "सिंहासन",
+        "romanization": "sinhāsan"
+      },
+      "hu": {
+        "value": "Trón"
+      },
+      "hr": {
+        "value": "Prijestolje"
+      },
+      "id": {
+        "value": "Takhta"
+      },
+      "is": {
+        "value": "Hásæti"
+      },
+      "it": {
+        "value": "Trono",
+        "article": "il"
+      },
+      "ja": {
+        "value": "王座",
+        "hiragana": "おうざ",
+        "katakana": "オウザ",
+        "kanji": "王座",
+        "romanization": "ōza"
+      },
+      "ko": {
+        "value": "왕좌",
+        "romanization": "wangjwa"
+      },
+      "lt": {
+        "value": "Sostas"
+      },
+      "lv": {
+        "value": "Tronis"
+      },
+      "mn": {
+        "value": "Сэнтий",
+        "romanization": "Sentiy"
+      },
+      "ms": {
+        "value": "Takhta"
+      },
+      "nb": {
+        "value": "Trone",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Troon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Tron"
+      },
+      "pt-BR": {
+        "value": "Trono",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Trono",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tron"
+      },
+      "ru": {
+        "value": "Трон",
+        "romanization": "Tron"
+      },
+      "sk": {
+        "value": "Trón"
+      },
+      "sl": {
+        "value": "Prestol"
+      },
+      "sq": {
+        "value": "Fron"
+      },
+      "sv": {
+        "value": "Tron",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kiti cha enzi"
+      },
+      "th": {
+        "value": "บัลลังก์",
+        "romanization": "banlang"
+      },
+      "tr": {
+        "value": "Taht"
+      },
+      "uk": {
+        "value": "Трон",
+        "romanization": "Tron"
+      },
+      "ur": {
+        "value": "تخت",
+        "romanization": "takht"
+      },
+      "uz": {
+        "value": "Taxt"
+      },
+      "vi": {
+        "value": "Ngai vàng"
+      },
+      "zh": {
+        "value": "王座",
+        "romanization": "wángzuò"
+      }
+    },
+    "society": {
+      "ar": {
+        "value": "مجتمع",
+        "romanization": "mujtama'"
+      },
+      "az": {
+        "value": "Cəmiyyət"
+      },
+      "be": {
+        "value": "Грамадства"
+      },
+      "bg": {
+        "value": "Общество",
+        "romanization": "Obshtestvo"
+      },
+      "bn": {
+        "value": "সমাজ",
+        "romanization": "somaj"
+      },
+      "ca": {
+        "value": "Societat",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Společnost"
+      },
+      "da": {
+        "value": "Samfund",
+        "article": "et"
+      },
+      "de": {
+        "value": "Gesellschaft",
+        "article": "die"
+      },
+      "el": {
+        "value": "Κοινωνία",
+        "article": "η",
+        "romanization": "Koinonia"
+      },
+      "en": {
+        "value": "Society"
+      },
+      "es": {
+        "value": "Sociedad",
+        "article": "la"
+      },
+      "fa": {
+        "value": "جامعه",
+        "romanization": "jame'eh"
+      },
+      "fi": {
+        "value": "Yhteiskunta"
+      },
+      "fil": {
+        "value": "Lipunan"
+      },
+      "fr": {
+        "value": "Société",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Sochaí"
+      },
+      "ha": {
+        "value": "Al’umma"
+      },
+      "he": {
+        "value": "חברה",
+        "romanization": "khevra"
+      },
+      "hi": {
+        "value": "समाज",
+        "romanization": "samāj"
+      },
+      "hu": {
+        "value": "Társadalom"
+      },
+      "hr": {
+        "value": "Društvo"
+      },
+      "id": {
+        "value": "Masyarakat"
+      },
+      "is": {
+        "value": "Samfélag"
+      },
+      "it": {
+        "value": "Società",
+        "article": "la"
+      },
+      "ja": {
+        "value": "社会",
+        "hiragana": "しゃかい",
+        "katakana": "シャカイ",
+        "kanji": "社会",
+        "romanization": "shakai"
+      },
+      "ko": {
+        "value": "사회",
+        "romanization": "sahoe"
+      },
+      "lt": {
+        "value": "Visuomenė"
+      },
+      "lv": {
+        "value": "Sabiedrība"
+      },
+      "mn": {
+        "value": "Нийгэм",
+        "romanization": "Niygem"
+      },
+      "ms": {
+        "value": "Masyarakat"
+      },
+      "nb": {
+        "value": "Samfunn",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Samenleving",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Społeczeństwo"
+      },
+      "pt-BR": {
+        "value": "Sociedade",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Sociedade",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Societate"
+      },
+      "ru": {
+        "value": "Общество",
+        "romanization": "Obshchestvo"
+      },
+      "sk": {
+        "value": "Spoločnosť"
+      },
+      "sl": {
+        "value": "Družba"
+      },
+      "sq": {
+        "value": "Shoqëri"
+      },
+      "sv": {
+        "value": "Samhälle",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Jamii"
+      },
+      "th": {
+        "value": "สังคม",
+        "romanization": "sangkhom"
+      },
+      "tr": {
+        "value": "Toplum"
+      },
+      "uk": {
+        "value": "Суспільство",
+        "romanization": "Suspilstvo"
+      },
+      "ur": {
+        "value": "معاشرہ",
+        "romanization": "muāshira"
+      },
+      "uz": {
+        "value": "Jamiyat"
+      },
+      "vi": {
+        "value": "Xã hội"
+      },
+      "zh": {
+        "value": "社会",
+        "romanization": "shèhuì"
+      }
+    },
+    "kingdom": {
+      "ar": {
+        "value": "مملكة",
+        "romanization": "mamlaka"
+      },
+      "az": {
+        "value": "Krallıq"
+      },
+      "be": {
+        "value": "Каралеўства"
+      },
+      "bg": {
+        "value": "Кралство",
+        "romanization": "Kralstvo"
+      },
+      "bn": {
+        "value": "রাজ্য",
+        "romanization": "rajjo"
+      },
+      "ca": {
+        "value": "Regne",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Království"
+      },
+      "da": {
+        "value": "Kongerige",
+        "article": "et"
+      },
+      "de": {
+        "value": "Königreich",
+        "article": "das"
+      },
+      "el": {
+        "value": "Βασίλειο",
+        "article": "το",
+        "romanization": "Vasileio"
+      },
+      "en": {
+        "value": "Kingdom"
+      },
+      "es": {
+        "value": "Reino",
+        "article": "el"
+      },
+      "fa": {
+        "value": "پادشاهی",
+        "romanization": "padeshahi"
+      },
+      "fi": {
+        "value": "Kuningaskunta"
+      },
+      "fil": {
+        "value": "Kaharian"
+      },
+      "fr": {
+        "value": "Royaume",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ríocht"
+      },
+      "ha": {
+        "value": "Masarauta"
+      },
+      "he": {
+        "value": "ממלכה",
+        "romanization": "mamlakha"
+      },
+      "hi": {
+        "value": "राज्य",
+        "romanization": "rājya"
+      },
+      "hu": {
+        "value": "Királyság"
+      },
+      "hr": {
+        "value": "Kraljevstvo"
+      },
+      "id": {
+        "value": "Kerajaan"
+      },
+      "is": {
+        "value": "Konungsríki"
+      },
+      "it": {
+        "value": "Regno",
+        "article": "il"
+      },
+      "ja": {
+        "value": "王国",
+        "hiragana": "おうこく",
+        "katakana": "オウコク",
+        "kanji": "王国",
+        "romanization": "ōkoku"
+      },
+      "ko": {
+        "value": "왕국",
+        "romanization": "wangguk"
+      },
+      "lt": {
+        "value": "Karalystė"
+      },
+      "lv": {
+        "value": "Karaliste"
+      },
+      "mn": {
+        "value": "Вант улс",
+        "romanization": "Vant uls"
+      },
+      "ms": {
+        "value": "Kerajaan"
+      },
+      "nb": {
+        "value": "Kongerike",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Koninkrijk",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Królestwo"
+      },
+      "pt-BR": {
+        "value": "Reino",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Reino",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Regat"
+      },
+      "ru": {
+        "value": "Королевство",
+        "romanization": "Korolevstvo"
+      },
+      "sk": {
+        "value": "Kráľovstvo"
+      },
+      "sl": {
+        "value": "Kraljestvo"
+      },
+      "sq": {
+        "value": "Mbretëri"
+      },
+      "sv": {
+        "value": "Kungarike",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Ufalme"
+      },
+      "th": {
+        "value": "ราชอาณาจักร",
+        "romanization": "ratcha-anachak"
+      },
+      "tr": {
+        "value": "Krallık"
+      },
+      "uk": {
+        "value": "Королівство",
+        "romanization": "Korolivstvo"
+      },
+      "ur": {
+        "value": "بادشاہت",
+        "romanization": "bādshāhat"
+      },
+      "uz": {
+        "value": "Qirollik"
+      },
+      "vi": {
+        "value": "Vương quốc"
+      },
+      "zh": {
+        "value": "王国",
+        "romanization": "wángguó"
+      }
+    },
+    "empire": {
+      "ar": {
+        "value": "إمبراطورية",
+        "romanization": "imbiraturiyya"
+      },
+      "az": {
+        "value": "İmperiya"
+      },
+      "be": {
+        "value": "Імперыя"
+      },
+      "bg": {
+        "value": "Империя",
+        "romanization": "Imperiya"
+      },
+      "bn": {
+        "value": "সাম্রাজ্য",
+        "romanization": "samrajjo"
+      },
+      "ca": {
+        "value": "Imperi",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Říše"
+      },
+      "da": {
+        "value": "Imperium",
+        "article": "et"
+      },
+      "de": {
+        "value": "Imperium",
+        "article": "das"
+      },
+      "el": {
+        "value": "Αυτοκρατορία",
+        "article": "η",
+        "romanization": "Aftokratoria"
+      },
+      "en": {
+        "value": "Empire"
+      },
+      "es": {
+        "value": "Imperio",
+        "article": "el"
+      },
+      "fa": {
+        "value": "امپراتوری",
+        "romanization": "emperatori"
+      },
+      "fi": {
+        "value": "Imperiumi"
+      },
+      "fil": {
+        "value": "Imperyo"
+      },
+      "fr": {
+        "value": "Empire",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Impireacht"
+      },
+      "ha": {
+        "value": "Daula"
+      },
+      "he": {
+        "value": "אימפריה",
+        "romanization": "imperya"
+      },
+      "hi": {
+        "value": "साम्राज्य",
+        "romanization": "sāmrājya"
+      },
+      "hu": {
+        "value": "Birodalom"
+      },
+      "hr": {
+        "value": "Carstvo"
+      },
+      "id": {
+        "value": "Kekaisaran"
+      },
+      "is": {
+        "value": "Heimsveldi"
+      },
+      "it": {
+        "value": "Impero",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "帝国",
+        "hiragana": "ていこく",
+        "katakana": "テイコク",
+        "kanji": "帝国",
+        "romanization": "teikoku"
+      },
+      "ko": {
+        "value": "제국",
+        "romanization": "jeguk"
+      },
+      "lt": {
+        "value": "Imperija"
+      },
+      "lv": {
+        "value": "Impērija"
+      },
+      "mn": {
+        "value": "Эзэнт гүрэн",
+        "romanization": "Ezent güren"
+      },
+      "ms": {
+        "value": "Empayar"
+      },
+      "nb": {
+        "value": "Imperium",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Keizerrijk",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Imperium"
+      },
+      "pt-BR": {
+        "value": "Império",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Império",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Imperiu"
+      },
+      "ru": {
+        "value": "Империя",
+        "romanization": "Imperiya"
+      },
+      "sk": {
+        "value": "Ríša"
+      },
+      "sl": {
+        "value": "Imperij"
+      },
+      "sq": {
+        "value": "Perandori"
+      },
+      "sv": {
+        "value": "Imperium",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Dola"
+      },
+      "th": {
+        "value": "จักรวรรดิ",
+        "romanization": "chakkrawat"
+      },
+      "tr": {
+        "value": "İmparatorluk"
+      },
+      "uk": {
+        "value": "Імперія",
+        "romanization": "Imperiya"
+      },
+      "ur": {
+        "value": "سلطنت",
+        "romanization": "saltanat"
+      },
+      "uz": {
+        "value": "Imperiya"
+      },
+      "vi": {
+        "value": "Đế chế"
+      },
+      "zh": {
+        "value": "帝国",
+        "romanization": "dìguó"
+      }
+    },
+    "dynasty": {
+      "ar": {
+        "value": "سلالة حاكمة",
+        "romanization": "sulala hakima"
+      },
+      "az": {
+        "value": "Sülalə"
+      },
+      "be": {
+        "value": "Дынастыя"
+      },
+      "bg": {
+        "value": "Династия",
+        "romanization": "Dinastiya"
+      },
+      "bn": {
+        "value": "রাজবংশ",
+        "romanization": "rajbongsho"
+      },
+      "ca": {
+        "value": "Dinastia",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Dynastie"
+      },
+      "da": {
+        "value": "Dynasti",
+        "article": "et"
+      },
+      "de": {
+        "value": "Dynastie",
+        "article": "die"
+      },
+      "el": {
+        "value": "Δυναστεία",
+        "article": "η",
+        "romanization": "Dynasteia"
+      },
+      "en": {
+        "value": "Dynasty"
+      },
+      "es": {
+        "value": "Dinastía",
+        "article": "la"
+      },
+      "fa": {
+        "value": "سلسله",
+        "romanization": "selseleh"
+      },
+      "fi": {
+        "value": "Dynastia"
+      },
+      "fil": {
+        "value": "Dinastiya"
+      },
+      "fr": {
+        "value": "Dynastie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Ríshliocht"
+      },
+      "ha": {
+        "value": "Daular"
+      },
+      "he": {
+        "value": "שושלת",
+        "romanization": "shoshelet"
+      },
+      "hi": {
+        "value": "राजवंश",
+        "romanization": "rājvansh"
+      },
+      "hu": {
+        "value": "Dinasztia"
+      },
+      "hr": {
+        "value": "Dinastija"
+      },
+      "id": {
+        "value": "Dinasti"
+      },
+      "is": {
+        "value": "Konungsætt"
+      },
+      "it": {
+        "value": "Dinastia",
+        "article": "la"
+      },
+      "ja": {
+        "value": "王朝",
+        "hiragana": "おうちょう",
+        "katakana": "オウチョウ",
+        "kanji": "王朝",
+        "romanization": "ōchō"
+      },
+      "ko": {
+        "value": "왕조",
+        "romanization": "wangjo"
+      },
+      "lt": {
+        "value": "Dinastija"
+      },
+      "lv": {
+        "value": "Dinastija"
+      },
+      "mn": {
+        "value": "Хаант угсаа",
+        "romanization": "Khaant ugsaa"
+      },
+      "ms": {
+        "value": "Dinasti"
+      },
+      "nb": {
+        "value": "Dynasti",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Dynastie",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Dynastia"
+      },
+      "pt-BR": {
+        "value": "Dinastia",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Dinastia",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Dinastie"
+      },
+      "ru": {
+        "value": "Династия",
+        "romanization": "Dinastiya"
+      },
+      "sk": {
+        "value": "Dynastia"
+      },
+      "sl": {
+        "value": "Dinastija"
+      },
+      "sq": {
+        "value": "Dinasti"
+      },
+      "sv": {
+        "value": "Dynasti",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Nasaba"
+      },
+      "th": {
+        "value": "ราชวงศ์",
+        "romanization": "ratchawong"
+      },
+      "tr": {
+        "value": "Hanedan"
+      },
+      "uk": {
+        "value": "Династія",
+        "romanization": "Dynastiya"
+      },
+      "ur": {
+        "value": "شاہی نسل",
+        "romanization": "shāhī nasl"
+      },
+      "uz": {
+        "value": "Sulola"
+      },
+      "vi": {
+        "value": "Triều đại"
+      },
+      "zh": {
+        "value": "朝代",
+        "romanization": "cháodài"
+      }
+    },
+    "war": {
+      "ar": {
+        "value": "حرب",
+        "romanization": "harb"
+      },
+      "az": {
+        "value": "Müharibə"
+      },
+      "be": {
+        "value": "Вайна"
+      },
+      "bg": {
+        "value": "Война",
+        "romanization": "Voyna"
+      },
+      "bn": {
+        "value": "যুদ্ধ",
+        "romanization": "juddho"
+      },
+      "ca": {
+        "value": "Guerra",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Válka"
+      },
+      "da": {
+        "value": "Krig",
+        "article": "en"
+      },
+      "de": {
+        "value": "Krieg",
+        "article": "der"
+      },
+      "el": {
+        "value": "Πόλεμος",
+        "article": "ο",
+        "romanization": "Polemos"
+      },
+      "en": {
+        "value": "War"
+      },
+      "es": {
+        "value": "Guerra",
+        "article": "la"
+      },
+      "fa": {
+        "value": "جنگ",
+        "romanization": "jang"
+      },
+      "fi": {
+        "value": "Sota"
+      },
+      "fil": {
+        "value": "Digmaan"
+      },
+      "fr": {
+        "value": "Guerre",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cogadh"
+      },
+      "ha": {
+        "value": "Yaƙi"
+      },
+      "he": {
+        "value": "מלחמה",
+        "romanization": "milkhama"
+      },
+      "hi": {
+        "value": "युद्ध",
+        "romanization": "yuddh"
+      },
+      "hu": {
+        "value": "Háború"
+      },
+      "hr": {
+        "value": "Rat"
+      },
+      "id": {
+        "value": "Perang"
+      },
+      "is": {
+        "value": "Stríð"
+      },
+      "it": {
+        "value": "Guerra",
+        "article": "la"
+      },
+      "ja": {
+        "value": "戦争",
+        "hiragana": "せんそう",
+        "katakana": "センソウ",
+        "kanji": "戦争",
+        "romanization": "sensō"
+      },
+      "ko": {
+        "value": "전쟁",
+        "romanization": "jeonjaeng"
+      },
+      "lt": {
+        "value": "Karas"
+      },
+      "lv": {
+        "value": "Karš"
+      },
+      "mn": {
+        "value": "Дайн",
+        "romanization": "Dayn"
+      },
+      "ms": {
+        "value": "Perang"
+      },
+      "nb": {
+        "value": "Krig",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Oorlog",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Wojna"
+      },
+      "pt-BR": {
+        "value": "Guerra",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Guerra",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Război"
+      },
+      "ru": {
+        "value": "Война",
+        "romanization": "Voyna"
+      },
+      "sk": {
+        "value": "Vojna"
+      },
+      "sl": {
+        "value": "Vojna"
+      },
+      "sq": {
+        "value": "Luftë"
+      },
+      "sv": {
+        "value": "Krig",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Vita"
+      },
+      "th": {
+        "value": "สงคราม",
+        "romanization": "songkhram"
+      },
+      "tr": {
+        "value": "Savaş"
+      },
+      "uk": {
+        "value": "Війна",
+        "romanization": "Viyna"
+      },
+      "ur": {
+        "value": "جنگ",
+        "romanization": "jang"
+      },
+      "uz": {
+        "value": "Urush"
+      },
+      "vi": {
+        "value": "Chiến tranh"
+      },
+      "zh": {
+        "value": "战争",
+        "romanization": "zhànzhēng"
+      }
+    },
+    "army": {
+      "ar": {
+        "value": "جيش",
+        "romanization": "jaysh"
+      },
+      "az": {
+        "value": "Ordu"
+      },
+      "be": {
+        "value": "Армія"
+      },
+      "bg": {
+        "value": "Армия",
+        "romanization": "Armiya"
+      },
+      "bn": {
+        "value": "সেনাবাহিনী",
+        "romanization": "senabahini"
+      },
+      "ca": {
+        "value": "Exèrcit",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Armáda"
+      },
+      "da": {
+        "value": "Hær",
+        "article": "en"
+      },
+      "de": {
+        "value": "Armee",
+        "article": "die"
+      },
+      "el": {
+        "value": "Στρατός",
+        "article": "ο",
+        "romanization": "Stratos"
+      },
+      "en": {
+        "value": "Army"
+      },
+      "es": {
+        "value": "Ejército",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ارتش",
+        "romanization": "artesh"
+      },
+      "fi": {
+        "value": "Armeija"
+      },
+      "fil": {
+        "value": "Hukbo"
+      },
+      "fr": {
+        "value": "Armée",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Arm"
+      },
+      "ha": {
+        "value": "Sojoji"
+      },
+      "he": {
+        "value": "צבא",
+        "romanization": "tsava"
+      },
+      "hi": {
+        "value": "सेना",
+        "romanization": "senā"
+      },
+      "hu": {
+        "value": "Hadsereg"
+      },
+      "hr": {
+        "value": "Vojska"
+      },
+      "id": {
+        "value": "Tentara"
+      },
+      "is": {
+        "value": "Her"
+      },
+      "it": {
+        "value": "Esercito",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "軍隊",
+        "hiragana": "ぐんたい",
+        "katakana": "グンタイ",
+        "kanji": "軍隊",
+        "romanization": "guntai"
+      },
+      "ko": {
+        "value": "군대",
+        "romanization": "gundae"
+      },
+      "lt": {
+        "value": "Kariuomenė"
+      },
+      "lv": {
+        "value": "Armija"
+      },
+      "mn": {
+        "value": "Арми",
+        "romanization": "Armi"
+      },
+      "ms": {
+        "value": "Tentera"
+      },
+      "nb": {
+        "value": "Hær",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Leger",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Armia"
+      },
+      "pt-BR": {
+        "value": "Exército",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Exército",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Armată"
+      },
+      "ru": {
+        "value": "Армия",
+        "romanization": "Armiya"
+      },
+      "sk": {
+        "value": "Armáda"
+      },
+      "sl": {
+        "value": "Vojska"
+      },
+      "sq": {
+        "value": "Ushtri"
+      },
+      "sv": {
+        "value": "Armé",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Jeshi"
+      },
+      "th": {
+        "value": "กองทัพ",
+        "romanization": "kong thap"
+      },
+      "tr": {
+        "value": "Ordu"
+      },
+      "uk": {
+        "value": "Армія",
+        "romanization": "Armiya"
+      },
+      "ur": {
+        "value": "فوج",
+        "romanization": "fauj"
+      },
+      "uz": {
+        "value": "Armiya"
+      },
+      "vi": {
+        "value": "Quân đội"
+      },
+      "zh": {
+        "value": "军队",
+        "romanization": "jūnduì"
+      }
+    }
+  }
+}

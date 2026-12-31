@@ -1,0 +1,2078 @@
+{
+  "default": {
+    "little": {
+      "ar": {
+        "value": "قليل",
+        "romanization": "qalil"
+      },
+      "az": {
+        "value": "Az"
+      },
+      "be": {
+        "value": "Мала"
+      },
+      "bg": {
+        "value": "Малко",
+        "romanization": "Malko"
+      },
+      "bn": {
+        "value": "সামান্য",
+        "romanization": "samanno"
+      },
+      "ca": {
+        "value": "Poc"
+      },
+      "cs": {
+        "value": "Málo"
+      },
+      "da": {
+        "value": "Lidt"
+      },
+      "de": {
+        "value": "Wenig"
+      },
+      "el": {
+        "value": "Λίγο",
+        "romanization": "Ligo"
+      },
+      "en": {
+        "value": "Little",
+        "description": "not much"
+      },
+      "es": {
+        "value": "Poco"
+      },
+      "fa": {
+        "value": "کم",
+        "romanization": "kam"
+      },
+      "fi": {
+        "value": "Vähän"
+      },
+      "fil": {
+        "value": "Kaunti"
+      },
+      "fr": {
+        "value": "Peu"
+      },
+      "ga": {
+        "value": "Beagán"
+      },
+      "ha": {
+        "value": "Kadan"
+      },
+      "he": {
+        "value": "מעט",
+        "romanization": "me'at"
+      },
+      "hi": {
+        "value": "थोड़ा",
+        "romanization": "thoṛā"
+      },
+      "hu": {
+        "value": "Kevés"
+      },
+      "hr": {
+        "value": "Malo"
+      },
+      "id": {
+        "value": "Sedikit"
+      },
+      "is": {
+        "value": "Lítið"
+      },
+      "it": {
+        "value": "Poco"
+      },
+      "ja": {
+        "value": "少し",
+        "hiragana": "すこし",
+        "katakana": "スコシ",
+        "kanji": "少し",
+        "romanization": "sukoshi"
+      },
+      "ko": {
+        "value": "조금",
+        "romanization": "jogeum"
+      },
+      "lt": {
+        "value": "Mažai"
+      },
+      "lv": {
+        "value": "Maz"
+      },
+      "mn": {
+        "value": "Бага зэрэг",
+        "romanization": "Baga zereg"
+      },
+      "ms": {
+        "value": "Sedikit"
+      },
+      "nb": {
+        "value": "Lite"
+      },
+      "nl": {
+        "value": "Weinig"
+      },
+      "pl": {
+        "value": "Mało"
+      },
+      "pt-BR": {
+        "value": "Pouco"
+      },
+      "pt-PT": {
+        "value": "Pouco"
+      },
+      "ro": {
+        "value": "Puțin"
+      },
+      "ru": {
+        "value": "Мало",
+        "romanization": "Malo"
+      },
+      "sk": {
+        "value": "Málo"
+      },
+      "sl": {
+        "value": "Malo"
+      },
+      "sq": {
+        "value": "Pak"
+      },
+      "sv": {
+        "value": "Lite"
+      },
+      "sw": {
+        "value": "Kidogo"
+      },
+      "th": {
+        "value": "น้อย",
+        "romanization": "noi"
+      },
+      "tr": {
+        "value": "Biraz"
+      },
+      "uk": {
+        "value": "Мало",
+        "romanization": "Malo"
+      },
+      "ur": {
+        "value": "تھوڑا",
+        "romanization": "thoṛā"
+      },
+      "uz": {
+        "value": "Oz"
+      },
+      "vi": {
+        "value": "Ít"
+      },
+      "zh": {
+        "value": "少",
+        "romanization": "shǎo"
+      }
+    },
+    "several": {
+      "ar": {
+        "value": "عدة",
+        "romanization": "idda"
+      },
+      "az": {
+        "value": "Bir neçə"
+      },
+      "be": {
+        "value": "Некалькі"
+      },
+      "bg": {
+        "value": "Няколко",
+        "romanization": "Nyakolko"
+      },
+      "bn": {
+        "value": "বেশ কয়েকটি",
+        "romanization": "besh koyekṭi"
+      },
+      "ca": {
+        "value": "Diversos"
+      },
+      "cs": {
+        "value": "Několik"
+      },
+      "da": {
+        "value": "Adskillige"
+      },
+      "de": {
+        "value": "Mehrere"
+      },
+      "el": {
+        "value": "Αρκετοί",
+        "romanization": "Arketoi"
+      },
+      "en": {
+        "value": "Several"
+      },
+      "es": {
+        "value": "Varios"
+      },
+      "fa": {
+        "value": "چندین",
+        "romanization": "chandin"
+      },
+      "fi": {
+        "value": "Useita"
+      },
+      "fil": {
+        "value": "Ilan"
+      },
+      "fr": {
+        "value": "Plusieurs"
+      },
+      "ga": {
+        "value": "Roinnt"
+      },
+      "ha": {
+        "value": "Da yawa"
+      },
+      "he": {
+        "value": "מספר",
+        "romanization": "mispar"
+      },
+      "hi": {
+        "value": "अनेक",
+        "romanization": "anek"
+      },
+      "hu": {
+        "value": "Számos"
+      },
+      "hr": {
+        "value": "Nekoliko"
+      },
+      "id": {
+        "value": "Beberapa"
+      },
+      "is": {
+        "value": "Nokkrir"
+      },
+      "it": {
+        "value": "Parecchi"
+      },
+      "ja": {
+        "value": "いくつか",
+        "hiragana": "いくつか",
+        "katakana": "イクツカ",
+        "kanji": "幾つか",
+        "romanization": "ikutsuka"
+      },
+      "ko": {
+        "value": "몇몇",
+        "romanization": "myeonmyeot"
+      },
+      "lt": {
+        "value": "Keletas"
+      },
+      "lv": {
+        "value": "Vairāki"
+      },
+      "mn": {
+        "value": "Хэд хэдэн",
+        "romanization": "Khed kheden"
+      },
+      "ms": {
+        "value": "Beberapa"
+      },
+      "nb": {
+        "value": "Flere"
+      },
+      "nl": {
+        "value": "Meerdere"
+      },
+      "pl": {
+        "value": "Kilka"
+      },
+      "pt-BR": {
+        "value": "Diversos"
+      },
+      "pt-PT": {
+        "value": "Vários"
+      },
+      "ro": {
+        "value": "Mai multe"
+      },
+      "ru": {
+        "value": "Несколько",
+        "romanization": "Neskolko"
+      },
+      "sk": {
+        "value": "Niekoľko"
+      },
+      "sl": {
+        "value": "Več"
+      },
+      "sq": {
+        "value": "Disa"
+      },
+      "sv": {
+        "value": "Flera"
+      },
+      "sw": {
+        "value": "Kadhaa"
+      },
+      "th": {
+        "value": "หลาย",
+        "romanization": "lai"
+      },
+      "tr": {
+        "value": "Birkaç"
+      },
+      "uk": {
+        "value": "Кілька",
+        "romanization": "Kilka"
+      },
+      "ur": {
+        "value": "متعدد",
+        "romanization": "muta'addid"
+      },
+      "uz": {
+        "value": "Bir necha"
+      },
+      "vi": {
+        "value": "Vài"
+      },
+      "zh": {
+        "value": "几个",
+        "romanization": "jǐ gè"
+      }
+    },
+    "anywhere": {
+      "ar": {
+        "value": "في أي مكان",
+        "romanization": "fi ayy makan"
+      },
+      "az": {
+        "value": "Hər yerdə",
+        "description": "istənilən yerdə"
+      },
+      "be": {
+        "value": "Дзе заўгодна"
+      },
+      "bg": {
+        "value": "Където и да е",
+        "romanization": "Kadeto i da e"
+      },
+      "bn": {
+        "value": "যেকোনো স্থানে",
+        "romanization": "jekono sthane"
+      },
+      "ca": {
+        "value": "A qualsevol lloc"
+      },
+      "cs": {
+        "value": "Kdekoli"
+      },
+      "da": {
+        "value": "Hvor som helst"
+      },
+      "de": {
+        "value": "Irgendwo"
+      },
+      "el": {
+        "value": "Οπουδήποτε",
+        "romanization": "Opoudipote"
+      },
+      "en": {
+        "value": "Anywhere"
+      },
+      "es": {
+        "value": "En cualquier lugar"
+      },
+      "fa": {
+        "value": "هر جایی",
+        "romanization": "har jayi"
+      },
+      "fi": {
+        "value": "Missä tahansa"
+      },
+      "fil": {
+        "value": "Kahit saan"
+      },
+      "fr": {
+        "value": "N’importe où"
+      },
+      "ga": {
+        "value": "Áit ar bith"
+      },
+      "ha": {
+        "value": "Duk inda"
+      },
+      "he": {
+        "value": "בכל מקום",
+        "description": "מקום מסוים, לא ספציפי",
+        "romanization": "bekhol makom"
+      },
+      "hi": {
+        "value": "कहीं भी",
+        "romanization": "kahīn bhī"
+      },
+      "hu": {
+        "value": "Bárhol"
+      },
+      "hr": {
+        "value": "Bilo gdje"
+      },
+      "id": {
+        "value": "Di mana saja"
+      },
+      "is": {
+        "value": "Hvar sem er"
+      },
+      "it": {
+        "value": "Ovunque"
+      },
+      "ja": {
+        "value": "どこでも",
+        "hiragana": "どこでも",
+        "katakana": "ドコデモ",
+        "romanization": "doko demo"
+      },
+      "ko": {
+        "value": "어디에나",
+        "romanization": "eodiena"
+      },
+      "lt": {
+        "value": "Bet kur"
+      },
+      "lv": {
+        "value": "Jebkur"
+      },
+      "mn": {
+        "value": "Хаана ч",
+        "romanization": "Khaana ch"
+      },
+      "ms": {
+        "value": "Di mana saja"
+      },
+      "nb": {
+        "value": "Hvor som helst"
+      },
+      "nl": {
+        "value": "Waar dan ook"
+      },
+      "pl": {
+        "value": "Gdziekolwiek"
+      },
+      "pt-BR": {
+        "value": "Em qualquer lugar"
+      },
+      "pt-PT": {
+        "value": "Em qualquer lado"
+      },
+      "ro": {
+        "value": "Oriunde"
+      },
+      "ru": {
+        "value": "Где угодно",
+        "romanization": "Gde ugodno"
+      },
+      "sk": {
+        "value": "Kdekoľvek"
+      },
+      "sl": {
+        "value": "Kjerkoli"
+      },
+      "sq": {
+        "value": "Kudo"
+      },
+      "sv": {
+        "value": "Var som helst"
+      },
+      "sw": {
+        "value": "Popote"
+      },
+      "th": {
+        "value": "ที่ไหนก็ได้",
+        "romanization": "thi nai ko dai"
+      },
+      "tr": {
+        "value": "Herhangi bir yerde"
+      },
+      "uk": {
+        "value": "Де завгодно",
+        "romanization": "De zavhodno"
+      },
+      "ur": {
+        "value": "کہیں بھی",
+        "romanization": "kahīn bhī"
+      },
+      "uz": {
+        "value": "Biror joyda"
+      },
+      "vi": {
+        "value": "Ở bất cứ đâu"
+      },
+      "zh": {
+        "value": "任何地方",
+        "romanization": "rènhé dìfāng"
+      },
+      "not_applicable_to": [
+        "az",
+        "he"
+      ]
+    },
+    "everywhere": {
+      "ar": {
+        "value": "في كل مكان",
+        "romanization": "fi kull makan"
+      },
+      "az": {
+        "value": "Hər yerdə",
+        "description": "bütün yerlərdə"
+      },
+      "be": {
+        "value": "Усюды"
+      },
+      "bg": {
+        "value": "Навсякъде",
+        "romanization": "Navsyakade"
+      },
+      "bn": {
+        "value": "সর্বত্র",
+        "romanization": "sorbotro"
+      },
+      "ca": {
+        "value": "A tot arreu"
+      },
+      "cs": {
+        "value": "Všude"
+      },
+      "da": {
+        "value": "Overalt"
+      },
+      "de": {
+        "value": "Überall"
+      },
+      "el": {
+        "value": "Παντού",
+        "romanization": "Pandou"
+      },
+      "en": {
+        "value": "Everywhere"
+      },
+      "es": {
+        "value": "En todas partes"
+      },
+      "fa": {
+        "value": "همه جا",
+        "romanization": "hameh ja"
+      },
+      "fi": {
+        "value": "Kaikkialla"
+      },
+      "fil": {
+        "value": "Saanman"
+      },
+      "fr": {
+        "value": "Partout"
+      },
+      "ga": {
+        "value": "Gach áit"
+      },
+      "ha": {
+        "value": "Ko’ina"
+      },
+      "he": {
+        "value": "בכל מקום",
+        "description": "כל המקומות ללא יוצא מן הכלל",
+        "romanization": "bekhol makom"
+      },
+      "hi": {
+        "value": "हर जगह",
+        "romanization": "har jagah"
+      },
+      "hu": {
+        "value": "Mindenhol"
+      },
+      "hr": {
+        "value": "Svugdje"
+      },
+      "id": {
+        "value": "Di mana-mana"
+      },
+      "is": {
+        "value": "Alls staðar"
+      },
+      "it": {
+        "value": "Dappertutto"
+      },
+      "ja": {
+        "value": "どこにでも",
+        "hiragana": "どこにでも",
+        "katakana": "ドコニデモ",
+        "romanization": "doko ni demo"
+      },
+      "ko": {
+        "value": "모든 곳",
+        "romanization": "modeun got"
+      },
+      "lt": {
+        "value": "Visur"
+      },
+      "lv": {
+        "value": "Visur"
+      },
+      "mn": {
+        "value": "Хаа сайгүй",
+        "romanization": "Khaa saygüy"
+      },
+      "ms": {
+        "value": "Di mana-mana"
+      },
+      "nb": {
+        "value": "Overalt"
+      },
+      "nl": {
+        "value": "Overal"
+      },
+      "pl": {
+        "value": "Wszędzie"
+      },
+      "pt-BR": {
+        "value": "Em todo lugar"
+      },
+      "pt-PT": {
+        "value": "Em todo o lado"
+      },
+      "ro": {
+        "value": "Peste tot"
+      },
+      "ru": {
+        "value": "Везде",
+        "romanization": "Vezde"
+      },
+      "sk": {
+        "value": "Všade"
+      },
+      "sl": {
+        "value": "Povsod"
+      },
+      "sq": {
+        "value": "Gjithkund"
+      },
+      "sv": {
+        "value": "Överallt"
+      },
+      "sw": {
+        "value": "Kila mahali"
+      },
+      "th": {
+        "value": "ทุกหนทุกแห่ง",
+        "romanization": "thuk hon thuk haeng"
+      },
+      "tr": {
+        "value": "Her yerde"
+      },
+      "uk": {
+        "value": "Всюди",
+        "romanization": "Vsyudy"
+      },
+      "ur": {
+        "value": "ہر جگہ",
+        "romanization": "har jagah"
+      },
+      "uz": {
+        "value": "Har joyda"
+      },
+      "vi": {
+        "value": "Ở khắp mọi nơi"
+      },
+      "zh": {
+        "value": "到处",
+        "romanization": "dàochù"
+      }
+    },
+    "somebody": {
+      "ar": {
+        "value": "أحد ما",
+        "romanization": "ahad ma"
+      },
+      "az": {
+        "value": "Kimsə"
+      },
+      "be": {
+        "value": "Хтосьці"
+      },
+      "bg": {
+        "value": "Някой",
+        "romanization": "Nyakoy"
+      },
+      "bn": {
+        "value": "কেউ",
+        "romanization": "keu"
+      },
+      "ca": {
+        "value": "Algú"
+      },
+      "cs": {
+        "value": "Někdo"
+      },
+      "da": {
+        "value": "Nogen"
+      },
+      "de": {
+        "value": "Jemand"
+      },
+      "el": {
+        "value": "Κάποιος",
+        "romanization": "Kapoios"
+      },
+      "en": {
+        "value": "Somebody"
+      },
+      "es": {
+        "value": "Alguien"
+      },
+      "fa": {
+        "value": "کسی",
+        "romanization": "kasi"
+      },
+      "fi": {
+        "value": "Joku"
+      },
+      "fil": {
+        "value": "May tao"
+      },
+      "fr": {
+        "value": "Quelqu’un"
+      },
+      "ga": {
+        "value": "Duine éigin"
+      },
+      "ha": {
+        "value": "Wani"
+      },
+      "he": {
+        "value": "מישהו",
+        "romanization": "mishehu"
+      },
+      "hi": {
+        "value": "कोई",
+        "romanization": "koī"
+      },
+      "hu": {
+        "value": "Valaki"
+      },
+      "hr": {
+        "value": "Netko"
+      },
+      "id": {
+        "value": "Seseorang"
+      },
+      "is": {
+        "value": "Einhver"
+      },
+      "it": {
+        "value": "Qualcuno"
+      },
+      "ja": {
+        "value": "誰か",
+        "hiragana": "だれか",
+        "katakana": "ダレカ",
+        "kanji": "誰か",
+        "romanization": "dare ka"
+      },
+      "ko": {
+        "value": "누군가",
+        "romanization": "nugunga"
+      },
+      "lt": {
+        "value": "Kažkas"
+      },
+      "lv": {
+        "value": "Kāds"
+      },
+      "mn": {
+        "value": "Хэн нэгэн",
+        "romanization": "Khen negen"
+      },
+      "ms": {
+        "value": "Seseorang"
+      },
+      "nb": {
+        "value": "Noen"
+      },
+      "nl": {
+        "value": "Iemand",
+        "description": "een persoon"
+      },
+      "pl": {
+        "value": "Ktoś"
+      },
+      "pt-BR": {
+        "value": "Alguém"
+      },
+      "pt-PT": {
+        "value": "Alguém"
+      },
+      "ro": {
+        "value": "Cineva"
+      },
+      "ru": {
+        "value": "Кто-то",
+        "romanization": "Kto-to"
+      },
+      "sk": {
+        "value": "Niekto"
+      },
+      "sl": {
+        "value": "Nekdo"
+      },
+      "sq": {
+        "value": "Dikush"
+      },
+      "sv": {
+        "value": "Någon"
+      },
+      "sw": {
+        "value": "Mtu fulani"
+      },
+      "th": {
+        "value": "ใครบางคน",
+        "romanization": "khrai bang khon"
+      },
+      "tr": {
+        "value": "Birisi"
+      },
+      "uk": {
+        "value": "Хтось",
+        "romanization": "Khtos"
+      },
+      "ur": {
+        "value": "کوئی",
+        "romanization": "koī"
+      },
+      "uz": {
+        "value": "Kimdir"
+      },
+      "vi": {
+        "value": "Một ai đó"
+      },
+      "zh": {
+        "value": "某人",
+        "romanization": "mǒurén"
+      },
+      "not_applicable_to": [
+        "lt"
+      ]
+    },
+    "anyone": {
+      "ar": {
+        "value": "أي شخص",
+        "romanization": "ayy shakhs"
+      },
+      "az": {
+        "value": "Hər kəs"
+      },
+      "be": {
+        "value": "Любы"
+      },
+      "bg": {
+        "value": "Който и да е",
+        "romanization": "Koyto i da e"
+      },
+      "bn": {
+        "value": "যে কেউ",
+        "romanization": "je keu"
+      },
+      "ca": {
+        "value": "Qualsevol"
+      },
+      "cs": {
+        "value": "Kdokoli"
+      },
+      "da": {
+        "value": "Hvem som helst"
+      },
+      "de": {
+        "value": "Irgendjemand"
+      },
+      "el": {
+        "value": "Οποιοσδήποτε",
+        "romanization": "Opoiosdipote"
+      },
+      "en": {
+        "value": "Anyone"
+      },
+      "es": {
+        "value": "Cualquiera"
+      },
+      "fa": {
+        "value": "هر کسی",
+        "romanization": "har kasi"
+      },
+      "fi": {
+        "value": "Kuka tahansa"
+      },
+      "fil": {
+        "value": "Kahit sino"
+      },
+      "fr": {
+        "value": "N’importe qui"
+      },
+      "ga": {
+        "value": "Aon duine"
+      },
+      "ha": {
+        "value": "Kowa"
+      },
+      "he": {
+        "value": "כל אחד",
+        "romanization": "kol ekhad"
+      },
+      "hi": {
+        "value": "कोई भी",
+        "romanization": "koī bhī"
+      },
+      "hu": {
+        "value": "Bárki"
+      },
+      "hr": {
+        "value": "Bilo tko"
+      },
+      "id": {
+        "value": "Siapa saja"
+      },
+      "is": {
+        "value": "Hver sem er"
+      },
+      "it": {
+        "value": "Chiunque"
+      },
+      "ja": {
+        "value": "誰でも",
+        "hiragana": "だれでも",
+        "katakana": "ダレデモ",
+        "kanji": "誰でも",
+        "romanization": "dare demo"
+      },
+      "ko": {
+        "value": "누구나",
+        "romanization": "nuguna"
+      },
+      "lt": {
+        "value": "Bet kas"
+      },
+      "lv": {
+        "value": "Jebkurš"
+      },
+      "mn": {
+        "value": "Хэн ч",
+        "description": "аль ч хүн",
+        "romanization": "Khen ch"
+      },
+      "ms": {
+        "value": "Sesiapa"
+      },
+      "nb": {
+        "value": "Hvem som helst"
+      },
+      "nl": {
+        "value": "Iemand",
+        "description": "wie dan ook"
+      },
+      "pl": {
+        "value": "Ktokolwiek"
+      },
+      "pt-BR": {
+        "value": "Qualquer um"
+      },
+      "pt-PT": {
+        "value": "Qualquer um"
+      },
+      "ro": {
+        "value": "Oricine"
+      },
+      "ru": {
+        "value": "Кто угодно",
+        "romanization": "Kto ugodno"
+      },
+      "sk": {
+        "value": "Ktokoľvek"
+      },
+      "sl": {
+        "value": "Kdorkoli"
+      },
+      "sq": {
+        "value": "Kushdo"
+      },
+      "sv": {
+        "value": "Vem som helst"
+      },
+      "sw": {
+        "value": "Mtu yeyote"
+      },
+      "th": {
+        "value": "ใครก็ตาม",
+        "romanization": "khrai ko tam"
+      },
+      "tr": {
+        "value": "Herhangi biri"
+      },
+      "uk": {
+        "value": "Будь-хто",
+        "romanization": "Bud-khto"
+      },
+      "ur": {
+        "value": "کوئی بھی",
+        "romanization": "koī bhī"
+      },
+      "uz": {
+        "value": "Har kim"
+      },
+      "vi": {
+        "value": "Bất kỳ ai"
+      },
+      "zh": {
+        "value": "任何人",
+        "romanization": "rènhé rén"
+      },
+      "not_applicable_to": [
+        "lt",
+        "nl"
+      ]
+    },
+    "everyone": {
+      "ar": {
+        "value": "الجميع",
+        "romanization": "al-jami'"
+      },
+      "az": {
+        "value": "Hamı"
+      },
+      "be": {
+        "value": "Усе"
+      },
+      "bg": {
+        "value": "Всеки",
+        "romanization": "Vseki"
+      },
+      "bn": {
+        "value": "সবাই",
+        "romanization": "sobai"
+      },
+      "ca": {
+        "value": "Tothom"
+      },
+      "cs": {
+        "value": "Všichni"
+      },
+      "da": {
+        "value": "Alle"
+      },
+      "de": {
+        "value": "Alle"
+      },
+      "el": {
+        "value": "Όλοι",
+        "romanization": "Oloi"
+      },
+      "en": {
+        "value": "Everyone"
+      },
+      "es": {
+        "value": "Todos"
+      },
+      "fa": {
+        "value": "همه‌کس",
+        "romanization": "hameh kas"
+      },
+      "fi": {
+        "value": "Kaikki"
+      },
+      "fil": {
+        "value": "Lahat ng tao"
+      },
+      "fr": {
+        "value": "Tout le monde"
+      },
+      "ga": {
+        "value": "Gach duine"
+      },
+      "ha": {
+        "value": "Kowa da kowa"
+      },
+      "he": {
+        "value": "כולם",
+        "romanization": "kulam"
+      },
+      "hi": {
+        "value": "सब लोग",
+        "romanization": "sab log"
+      },
+      "hu": {
+        "value": "Mindenki"
+      },
+      "hr": {
+        "value": "Svi"
+      },
+      "id": {
+        "value": "Setiap orang"
+      },
+      "is": {
+        "value": "Allir"
+      },
+      "it": {
+        "value": "Tutti"
+      },
+      "ja": {
+        "value": "みんな",
+        "hiragana": "みんな",
+        "katakana": "ミンナ",
+        "kanji": "皆",
+        "romanization": "minna"
+      },
+      "ko": {
+        "value": "모두",
+        "romanization": "modu"
+      },
+      "lt": {
+        "value": "Visi"
+      },
+      "lv": {
+        "value": "Visi"
+      },
+      "mn": {
+        "value": "Хүн бүр",
+        "romanization": "Khün bür"
+      },
+      "ms": {
+        "value": "Semua orang"
+      },
+      "nb": {
+        "value": "Alle"
+      },
+      "nl": {
+        "value": "Iedereen"
+      },
+      "pl": {
+        "value": "Wszyscy"
+      },
+      "pt-BR": {
+        "value": "Todos"
+      },
+      "pt-PT": {
+        "value": "Todos"
+      },
+      "ro": {
+        "value": "Toată lumea"
+      },
+      "ru": {
+        "value": "Каждый",
+        "romanization": "Kazhdyy"
+      },
+      "sk": {
+        "value": "Každý"
+      },
+      "sl": {
+        "value": "Vsi"
+      },
+      "sq": {
+        "value": "Të gjithë"
+      },
+      "sv": {
+        "value": "Alla"
+      },
+      "sw": {
+        "value": "Kila mtu"
+      },
+      "th": {
+        "value": "ทุกคน",
+        "romanization": "thuk khon"
+      },
+      "tr": {
+        "value": "Herkes"
+      },
+      "uk": {
+        "value": "Всі",
+        "romanization": "Vsi"
+      },
+      "ur": {
+        "value": "سب",
+        "romanization": "sab"
+      },
+      "uz": {
+        "value": "Hamma"
+      },
+      "vi": {
+        "value": "Mọi người"
+      },
+      "zh": {
+        "value": "每个人",
+        "romanization": "měi gè rén"
+      }
+    },
+    "nobody": {
+      "ar": {
+        "value": "لا أحد",
+        "romanization": "la ahad"
+      },
+      "az": {
+        "value": "Heç kim"
+      },
+      "be": {
+        "value": "Ніхто"
+      },
+      "bg": {
+        "value": "Никой",
+        "romanization": "Nikoy"
+      },
+      "bn": {
+        "value": "কেউ না",
+        "romanization": "keu na"
+      },
+      "ca": {
+        "value": "Ningú"
+      },
+      "cs": {
+        "value": "Nikdo"
+      },
+      "da": {
+        "value": "Ingen"
+      },
+      "de": {
+        "value": "Niemand"
+      },
+      "el": {
+        "value": "Κανείς",
+        "romanization": "Kaneis"
+      },
+      "en": {
+        "value": "Nobody"
+      },
+      "es": {
+        "value": "Nadie"
+      },
+      "fa": {
+        "value": "هیچ‌کس",
+        "romanization": "hichkas"
+      },
+      "fi": {
+        "value": "Ei kukaan"
+      },
+      "fil": {
+        "value": "Walang tao"
+      },
+      "fr": {
+        "value": "Personne"
+      },
+      "ga": {
+        "value": "Duine ar bith"
+      },
+      "ha": {
+        "value": "Babu kowa"
+      },
+      "he": {
+        "value": "אף אחד",
+        "romanization": "af ekhad"
+      },
+      "hi": {
+        "value": "कोई नहीं",
+        "romanization": "koī nahīn"
+      },
+      "hu": {
+        "value": "Senki"
+      },
+      "hr": {
+        "value": "Nitko"
+      },
+      "id": {
+        "value": "Tak seorang pun"
+      },
+      "is": {
+        "value": "Enginn"
+      },
+      "it": {
+        "value": "Nessuno",
+        "description": "assenza di persone"
+      },
+      "ja": {
+        "value": "誰もいない",
+        "hiragana": "だれもいない",
+        "katakana": "ダレモイナイ",
+        "kanji": "誰もいない",
+        "romanization": "dare mo inai"
+      },
+      "ko": {
+        "value": "아무도 없다",
+        "romanization": "amudo eopda"
+      },
+      "lt": {
+        "value": "Niekas"
+      },
+      "lv": {
+        "value": "Neviens",
+        "description": "par personu"
+      },
+      "mn": {
+        "value": "Хэн ч",
+        "romanization": "Khen ch"
+      },
+      "ms": {
+        "value": "Tiada sesiapa pun"
+      },
+      "nb": {
+        "value": "Ingen"
+      },
+      "nl": {
+        "value": "Niemand"
+      },
+      "pl": {
+        "value": "Nikt"
+      },
+      "pt-BR": {
+        "value": "Ninguém"
+      },
+      "pt-PT": {
+        "value": "Ninguém"
+      },
+      "ro": {
+        "value": "Nimeni"
+      },
+      "ru": {
+        "value": "Никто",
+        "romanization": "Nikto"
+      },
+      "sk": {
+        "value": "Nikto"
+      },
+      "sl": {
+        "value": "Nihče"
+      },
+      "sq": {
+        "value": "Askush"
+      },
+      "sv": {
+        "value": "Ingen"
+      },
+      "sw": {
+        "value": "Hakuna mtu"
+      },
+      "th": {
+        "value": "ไม่มีใคร",
+        "romanization": "mai mi khrai"
+      },
+      "tr": {
+        "value": "Hiç kimse"
+      },
+      "uk": {
+        "value": "Ніхто",
+        "romanization": "Nikhto"
+      },
+      "ur": {
+        "value": "کوئی نہیں",
+        "romanization": "koī nahīn"
+      },
+      "uz": {
+        "value": "Hech kim"
+      },
+      "vi": {
+        "value": "Không ai"
+      },
+      "zh": {
+        "value": "没有人",
+        "romanization": "méiyǒu rén"
+      },
+      "not_applicable_to": [
+        "mn"
+      ]
+    },
+    "something": {
+      "ar": {
+        "value": "شيء ما",
+        "romanization": "shay' ma"
+      },
+      "az": {
+        "value": "Nəsə"
+      },
+      "be": {
+        "value": "Штосьці"
+      },
+      "bg": {
+        "value": "Нещо",
+        "romanization": "Neshto"
+      },
+      "bn": {
+        "value": "কিছু",
+        "romanization": "kichhu"
+      },
+      "ca": {
+        "value": "Alguna cosa"
+      },
+      "cs": {
+        "value": "Něco"
+      },
+      "da": {
+        "value": "Noget"
+      },
+      "de": {
+        "value": "Etwas"
+      },
+      "el": {
+        "value": "Κάτι",
+        "romanization": "Kati"
+      },
+      "en": {
+        "value": "Something"
+      },
+      "es": {
+        "value": "Algo"
+      },
+      "fa": {
+        "value": "چیزی",
+        "romanization": "chizi"
+      },
+      "fi": {
+        "value": "Jokin"
+      },
+      "fil": {
+        "value": "May bagay"
+      },
+      "fr": {
+        "value": "Quelque chose"
+      },
+      "ga": {
+        "value": "Rud éigin"
+      },
+      "ha": {
+        "value": "Wani abu"
+      },
+      "he": {
+        "value": "משהו",
+        "romanization": "mashehu"
+      },
+      "hi": {
+        "value": "कोई चीज़",
+        "romanization": "koī chīz"
+      },
+      "hu": {
+        "value": "Valami"
+      },
+      "hr": {
+        "value": "Nešto"
+      },
+      "id": {
+        "value": "Sesuatu"
+      },
+      "is": {
+        "value": "Eitthvað"
+      },
+      "it": {
+        "value": "Qualcosa"
+      },
+      "ja": {
+        "value": "何か",
+        "hiragana": "なにか",
+        "katakana": "ナニカ",
+        "kanji": "何か",
+        "romanization": "nanika"
+      },
+      "ko": {
+        "value": "무언가",
+        "romanization": "mueonga"
+      },
+      "lt": {
+        "value": "Kažkas",
+        "description": "apie daiktą ar dalyką"
+      },
+      "lv": {
+        "value": "Kaut kas"
+      },
+      "mn": {
+        "value": "Ямар нэгэн зүйл",
+        "romanization": "Yamar negen züyl"
+      },
+      "ms": {
+        "value": "Sesuatu"
+      },
+      "nb": {
+        "value": "Noe"
+      },
+      "nl": {
+        "value": "Iets",
+        "description": "een ding"
+      },
+      "pl": {
+        "value": "Coś"
+      },
+      "pt-BR": {
+        "value": "Algo"
+      },
+      "pt-PT": {
+        "value": "Algo"
+      },
+      "ro": {
+        "value": "Ceva"
+      },
+      "ru": {
+        "value": "Что-то",
+        "romanization": "Chto-to"
+      },
+      "sk": {
+        "value": "Niečo"
+      },
+      "sl": {
+        "value": "Nekaj"
+      },
+      "sq": {
+        "value": "Diçka"
+      },
+      "sv": {
+        "value": "Någonting"
+      },
+      "sw": {
+        "value": "Kitu fulani"
+      },
+      "th": {
+        "value": "บางอย่าง",
+        "romanization": "bang yang"
+      },
+      "tr": {
+        "value": "Bir şey"
+      },
+      "uk": {
+        "value": "Щось",
+        "romanization": "Shchos"
+      },
+      "ur": {
+        "value": "کچھ",
+        "romanization": "kuchh"
+      },
+      "uz": {
+        "value": "Nimadir"
+      },
+      "vi": {
+        "value": "Cái gì đó"
+      },
+      "zh": {
+        "value": "某物",
+        "romanization": "mǒu wù"
+      }
+    },
+    "anything": {
+      "ar": {
+        "value": "أي شيء",
+        "romanization": "ayy shay'"
+      },
+      "az": {
+        "value": "Hər şey"
+      },
+      "be": {
+        "value": "Што заўгодна"
+      },
+      "bg": {
+        "value": "Каквото и да е",
+        "romanization": "Kakvoto i da e"
+      },
+      "bn": {
+        "value": "যেকোনো কিছু",
+        "romanization": "jekono kichhu"
+      },
+      "ca": {
+        "value": "Qualsevol cosa"
+      },
+      "cs": {
+        "value": "Cokoli"
+      },
+      "da": {
+        "value": "Hvad som helst"
+      },
+      "de": {
+        "value": "Irgendetwas"
+      },
+      "el": {
+        "value": "Οτιδήποτε",
+        "romanization": "Otidipote"
+      },
+      "en": {
+        "value": "Anything"
+      },
+      "es": {
+        "value": "Cualquier cosa"
+      },
+      "fa": {
+        "value": "هر چیز",
+        "romanization": "har chiz"
+      },
+      "fi": {
+        "value": "Mikä tahansa"
+      },
+      "fil": {
+        "value": "Kahit ano"
+      },
+      "fr": {
+        "value": "N’importe quoi"
+      },
+      "ga": {
+        "value": "Rud ar bith"
+      },
+      "ha": {
+        "value": "Komai"
+      },
+      "he": {
+        "value": "כל דבר",
+        "romanization": "kol davar"
+      },
+      "hi": {
+        "value": "कुछ भी",
+        "romanization": "kuchh bhī"
+      },
+      "hu": {
+        "value": "Bármi"
+      },
+      "hr": {
+        "value": "Bilo što"
+      },
+      "id": {
+        "value": "Apa pun"
+      },
+      "is": {
+        "value": "Hvað sem er"
+      },
+      "it": {
+        "value": "Qualsiasi cosa"
+      },
+      "ja": {
+        "value": "何でも",
+        "hiragana": "なんでも",
+        "katakana": "ナンデモ",
+        "kanji": "何でも",
+        "romanization": "nan demo"
+      },
+      "ko": {
+        "value": "무엇이든",
+        "romanization": "mueosideun"
+      },
+      "lt": {
+        "value": "Bet kas",
+        "description": "apie daiktą ar dalyką"
+      },
+      "lv": {
+        "value": "Jebkas"
+      },
+      "mn": {
+        "value": "Юу ч",
+        "romanization": "Yuu ch"
+      },
+      "ms": {
+        "value": "Apa-apa"
+      },
+      "nb": {
+        "value": "Hva som helst"
+      },
+      "nl": {
+        "value": "Iets"
+      },
+      "pl": {
+        "value": "Cokolwiek"
+      },
+      "pt-BR": {
+        "value": "Qualquer coisa"
+      },
+      "pt-PT": {
+        "value": "Qualquer coisa"
+      },
+      "ro": {
+        "value": "Orice"
+      },
+      "ru": {
+        "value": "Что-либо",
+        "romanization": "Chto-libo"
+      },
+      "sk": {
+        "value": "Čokoľvek"
+      },
+      "sl": {
+        "value": "Karkoli"
+      },
+      "sq": {
+        "value": "Çfarëdo"
+      },
+      "sv": {
+        "value": "Vad som helst"
+      },
+      "sw": {
+        "value": "Chochote"
+      },
+      "th": {
+        "value": "อะไรก็ได้",
+        "romanization": "arai ko dai"
+      },
+      "tr": {
+        "value": "Herhangi bir şey"
+      },
+      "uk": {
+        "value": "Будь-що",
+        "romanization": "Bud-shcho"
+      },
+      "ur": {
+        "value": "کچھ بھی",
+        "romanization": "kuchh bhī"
+      },
+      "uz": {
+        "value": "Biror narsa"
+      },
+      "vi": {
+        "value": "Bất cứ điều gì"
+      },
+      "zh": {
+        "value": "任何事物",
+        "romanization": "rènhé shìwù"
+      },
+      "not_applicable_to": [
+        "nl"
+      ]
+    },
+    "none": {
+      "ar": {
+        "value": "لا شيء",
+        "romanization": "la shay'"
+      },
+      "az": {
+        "value": "Heç biri"
+      },
+      "be": {
+        "value": "Ніводны"
+      },
+      "bg": {
+        "value": "Нито един",
+        "romanization": "Nito edin"
+      },
+      "bn": {
+        "value": "কোনোটি না",
+        "romanization": "konoṭi na"
+      },
+      "ca": {
+        "value": "Cap"
+      },
+      "cs": {
+        "value": "Žádný"
+      },
+      "da": {
+        "value": "Intet"
+      },
+      "de": {
+        "value": "Keiner"
+      },
+      "el": {
+        "value": "Κανένα",
+        "romanization": "Kanena"
+      },
+      "en": {
+        "value": "None"
+      },
+      "es": {
+        "value": "Ninguno"
+      },
+      "fa": {
+        "value": "هیچ",
+        "romanization": "hich"
+      },
+      "fi": {
+        "value": "Ei yhtään"
+      },
+      "fil": {
+        "value": "Wala"
+      },
+      "fr": {
+        "value": "Aucun"
+      },
+      "ga": {
+        "value": "Aon cheann"
+      },
+      "ha": {
+        "value": "Babu"
+      },
+      "he": {
+        "value": "אף לא אחד",
+        "romanization": "af lo ekhad"
+      },
+      "hi": {
+        "value": "कोई भी नहीं",
+        "romanization": "koī bhī nahīn"
+      },
+      "hu": {
+        "value": "Egyik sem"
+      },
+      "hr": {
+        "value": "Nijedan"
+      },
+      "id": {
+        "value": "Tidak ada"
+      },
+      "is": {
+        "value": "Ekkert"
+      },
+      "it": {
+        "value": "Nessuno",
+        "description": "assenza di qualcosa di specifico"
+      },
+      "ja": {
+        "value": "何もない",
+        "hiragana": "なにもない",
+        "katakana": "ナニモナイ",
+        "kanji": "何もない",
+        "romanization": "nani mo nai"
+      },
+      "ko": {
+        "value": "아무것도 없다",
+        "romanization": "amugeotdo eopda"
+      },
+      "lt": {
+        "value": "Nė vienas"
+      },
+      "lv": {
+        "value": "Neviens",
+        "description": "par lietu vai daudzumu"
+      },
+      "mn": {
+        "value": "Аль нь ч биш",
+        "romanization": "Ali ni ch bish"
+      },
+      "ms": {
+        "value": "Tiada"
+      },
+      "nb": {
+        "value": "Ingenting"
+      },
+      "nl": {
+        "value": "Geen enkele"
+      },
+      "pl": {
+        "value": "Żaden"
+      },
+      "pt-BR": {
+        "value": "Nenhum"
+      },
+      "pt-PT": {
+        "value": "Nenhum"
+      },
+      "ro": {
+        "value": "Niciunul"
+      },
+      "ru": {
+        "value": "Никакой",
+        "romanization": "Nikakoy"
+      },
+      "sk": {
+        "value": "Žiadny"
+      },
+      "sl": {
+        "value": "Noben"
+      },
+      "sq": {
+        "value": "Asnjë"
+      },
+      "sv": {
+        "value": "Inget"
+      },
+      "sw": {
+        "value": "Hakuna"
+      },
+      "th": {
+        "value": "ไม่มี",
+        "romanization": "mai mi"
+      },
+      "tr": {
+        "value": "Hiçbiri"
+      },
+      "uk": {
+        "value": "Жоден",
+        "romanization": "Zhoden"
+      },
+      "ur": {
+        "value": "کچھ بھی نہیں",
+        "romanization": "kuchh bhī nahīn"
+      },
+      "uz": {
+        "value": "Hech biri"
+      },
+      "vi": {
+        "value": "Không có"
+      },
+      "zh": {
+        "value": "一个也没有",
+        "romanization": "yí gè yě méiyǒu"
+      },
+      "not_applicable_to": [
+        "it",
+        "lv"
+      ]
+    },
+    "others": {
+      "ar": {
+        "value": "آخرون",
+        "romanization": "akharun"
+      },
+      "az": {
+        "value": "Digərləri"
+      },
+      "be": {
+        "value": "Іншыя"
+      },
+      "bg": {
+        "value": "Други",
+        "romanization": "Drugi"
+      },
+      "bn": {
+        "value": "অন্যান্য",
+        "romanization": "onnanno"
+      },
+      "ca": {
+        "value": "Altres"
+      },
+      "cs": {
+        "value": "Ostatní"
+      },
+      "da": {
+        "value": "Andre"
+      },
+      "de": {
+        "value": "Andere"
+      },
+      "el": {
+        "value": "Άλλα",
+        "romanization": "Alla"
+      },
+      "en": {
+        "value": "Others"
+      },
+      "es": {
+        "value": "Otros"
+      },
+      "fa": {
+        "value": "دیگران",
+        "romanization": "digaran"
+      },
+      "fi": {
+        "value": "Muut"
+      },
+      "fil": {
+        "value": "Iba pa"
+      },
+      "fr": {
+        "value": "Autres"
+      },
+      "ga": {
+        "value": "Eile"
+      },
+      "ha": {
+        "value": "Sauran"
+      },
+      "he": {
+        "value": "אחרים",
+        "romanization": "akherim"
+      },
+      "hi": {
+        "value": "अन्य",
+        "romanization": "anya"
+      },
+      "hu": {
+        "value": "Mások"
+      },
+      "hr": {
+        "value": "Drugi"
+      },
+      "id": {
+        "value": "Lainnya"
+      },
+      "is": {
+        "value": "Aðrir"
+      },
+      "it": {
+        "value": "Altri"
+      },
+      "ja": {
+        "value": "その他",
+        "hiragana": "そのた",
+        "katakana": "ソノタ",
+        "kanji": "其の他",
+        "romanization": "sono ta"
+      },
+      "ko": {
+        "value": "기타",
+        "romanization": "gita"
+      },
+      "lt": {
+        "value": "Kiti"
+      },
+      "lv": {
+        "value": "Citi"
+      },
+      "mn": {
+        "value": "Бусад",
+        "romanization": "Busad"
+      },
+      "ms": {
+        "value": "Lain-lain"
+      },
+      "nb": {
+        "value": "Andre"
+      },
+      "nl": {
+        "value": "Anderen"
+      },
+      "pl": {
+        "value": "Inne"
+      },
+      "pt-BR": {
+        "value": "Outros"
+      },
+      "pt-PT": {
+        "value": "Outros"
+      },
+      "ro": {
+        "value": "Altele"
+      },
+      "ru": {
+        "value": "Остальные",
+        "romanization": "Ostalnyye"
+      },
+      "sk": {
+        "value": "Iné"
+      },
+      "sl": {
+        "value": "Drugi"
+      },
+      "sq": {
+        "value": "Të tjerët"
+      },
+      "sv": {
+        "value": "Övriga"
+      },
+      "sw": {
+        "value": "Wengine"
+      },
+      "th": {
+        "value": "อื่นๆ",
+        "romanization": "uen uen"
+      },
+      "tr": {
+        "value": "Diğerleri"
+      },
+      "uk": {
+        "value": "Інші",
+        "romanization": "Inshi"
+      },
+      "ur": {
+        "value": "دیگر",
+        "romanization": "dīgar"
+      },
+      "uz": {
+        "value": "Boshqalar"
+      },
+      "vi": {
+        "value": "Những người khác"
+      },
+      "zh": {
+        "value": "其他",
+        "romanization": "qítā"
+      }
+    }
+  }
+}

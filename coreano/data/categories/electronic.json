@@ -1,0 +1,2921 @@
+{
+  "default": {
+    "laptop": {
+      "with_image": true,
+      "ar": {
+        "value": "حاسوب محمول",
+        "romanization": "hasub mahmul"
+      },
+      "az": {
+        "value": "Noutbuk"
+      },
+      "be": {
+        "value": "Ноўтбук"
+      },
+      "bg": {
+        "value": "Лаптоп",
+        "romanization": "Laptop"
+      },
+      "bn": {
+        "value": "ল্যাপটপ",
+        "romanization": "lapṭop"
+      },
+      "ca": {
+        "value": "Portàtil",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Notebook"
+      },
+      "da": {
+        "value": "Bærbar computer",
+        "article": "en"
+      },
+      "de": {
+        "value": "Laptop",
+        "article": "der"
+      },
+      "el": {
+        "value": "Φορητός υπολογιστής",
+        "article": "ο",
+        "romanization": "Foritos ypologistis"
+      },
+      "en": {
+        "value": "Laptop"
+      },
+      "es": {
+        "value": "Portátil",
+        "article": "el"
+      },
+      "fa": {
+        "value": "لپ‌تاپ",
+        "romanization": "lap-tap"
+      },
+      "fi": {
+        "value": "Kannettava tietokone"
+      },
+      "fil": {
+        "value": "Laptop"
+      },
+      "fr": {
+        "value": "Ordinateur portable",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Ríomhaire glúine"
+      },
+      "ha": {
+        "value": "Kwamfutar tafi-da-gidanka"
+      },
+      "he": {
+        "value": "מחשב נייד",
+        "romanization": "makhshev nayad"
+      },
+      "hi": {
+        "value": "लैपटॉप",
+        "romanization": "laipṭop"
+      },
+      "hu": {
+        "value": "Laptop"
+      },
+      "hr": {
+        "value": "Laptop"
+      },
+      "id": {
+        "value": "Laptop"
+      },
+      "is": {
+        "value": "Fartölva"
+      },
+      "it": {
+        "value": "Portatile",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ノートパソコン",
+        "hiragana": "のーとぱそこん",
+        "katakana": "ノートパソコン",
+        "romanization": "nōtopasokon"
+      },
+      "ko": {
+        "value": "노트북",
+        "romanization": "noteubuk"
+      },
+      "lt": {
+        "value": "Nešiojamasis kompiuteris"
+      },
+      "lv": {
+        "value": "Klēpjdators"
+      },
+      "mn": {
+        "value": "Зөөврийн компьютер",
+        "romanization": "Zöövriyn kompiyuter"
+      },
+      "ms": {
+        "value": "Komputer riba"
+      },
+      "nb": {
+        "value": "Bærbar datamaskin",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Laptop",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Laptop"
+      },
+      "pt-BR": {
+        "value": "Laptop",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Portátil",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Laptop"
+      },
+      "ru": {
+        "value": "Ноутбук",
+        "romanization": "Noutbuk"
+      },
+      "sk": {
+        "value": "Notebook"
+      },
+      "sl": {
+        "value": "Prenosnik"
+      },
+      "sq": {
+        "value": "Laptop"
+      },
+      "sv": {
+        "value": "Laptop",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kompyuta mpakato"
+      },
+      "th": {
+        "value": "แล็ปท็อป",
+        "romanization": "laepthop"
+      },
+      "tr": {
+        "value": "Dizüstü bilgisayar"
+      },
+      "uk": {
+        "value": "Ноутбук",
+        "romanization": "Noutbuk"
+      },
+      "ur": {
+        "value": "لیپ ٹاپ",
+        "romanization": "laip ṭāp"
+      },
+      "uz": {
+        "value": "Noutbuk"
+      },
+      "vi": {
+        "value": "Máy tính xách tay"
+      },
+      "zh": {
+        "value": "笔记本电脑",
+        "romanization": "bǐjìběn diànnǎo"
+      }
+    },
+    "cell_phone": {
+      "with_image": true,
+      "ar": {
+        "value": "هاتف محمول",
+        "romanization": "hatif mahmul"
+      },
+      "az": {
+        "value": "Mobil telefon"
+      },
+      "be": {
+        "value": "Мабільны тэлефон"
+      },
+      "bg": {
+        "value": "Мобилен телефон",
+        "romanization": "Mobilen telefon"
+      },
+      "bn": {
+        "value": "মোবাইল ফোন",
+        "romanization": "mobail phon"
+      },
+      "ca": {
+        "value": "Telèfon mòbil",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Mobil"
+      },
+      "da": {
+        "value": "Mobiltelefon",
+        "article": "en"
+      },
+      "de": {
+        "value": "Handy",
+        "article": "das"
+      },
+      "el": {
+        "value": "Κινητό",
+        "article": "το",
+        "romanization": "Kinito"
+      },
+      "en": {
+        "value": "Cell phone"
+      },
+      "es": {
+        "value": "Teléfono móvil",
+        "article": "el"
+      },
+      "fa": {
+        "value": "تلفن همراه",
+        "romanization": "telefon-e hamrah"
+      },
+      "fi": {
+        "value": "Kännykkä"
+      },
+      "fil": {
+        "value": "Cellphone"
+      },
+      "fr": {
+        "value": "Téléphone portable",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Fón póca"
+      },
+      "ha": {
+        "value": "Wayar hannu"
+      },
+      "he": {
+        "value": "טלפון נייד",
+        "romanization": "telefon nayad"
+      },
+      "hi": {
+        "value": "मोबाइल फ़ोन",
+        "romanization": "mobāil fon"
+      },
+      "hu": {
+        "value": "Mobiltelefon"
+      },
+      "hr": {
+        "value": "Mobitel"
+      },
+      "id": {
+        "value": "Ponsel"
+      },
+      "is": {
+        "value": "Farsími"
+      },
+      "it": {
+        "value": "Cellulare",
+        "article": "il"
+      },
+      "ja": {
+        "value": "携帯電話",
+        "hiragana": "けいたいでんわ",
+        "katakana": "ケイタイデンワ",
+        "kanji": "携帯電話",
+        "romanization": "keitaidenwa"
+      },
+      "ko": {
+        "value": "핸드폰",
+        "romanization": "haendeupon"
+      },
+      "lt": {
+        "value": "Mobilusis telefonas"
+      },
+      "lv": {
+        "value": "Mobilais tālrunis"
+      },
+      "mn": {
+        "value": "Гар утас",
+        "romanization": "Gar utas"
+      },
+      "ms": {
+        "value": "Telefon bimbit"
+      },
+      "nb": {
+        "value": "Mobiltelefon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Mobiele telefoon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Komórka"
+      },
+      "pt-BR": {
+        "value": "Celular",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Telemóvel",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Telefon mobil"
+      },
+      "ru": {
+        "value": "Мобильный телефон",
+        "romanization": "Mobilnyy telefon"
+      },
+      "sk": {
+        "value": "Mobilný telefón"
+      },
+      "sl": {
+        "value": "Mobilni telefon"
+      },
+      "sq": {
+        "value": "Telefon celular"
+      },
+      "sv": {
+        "value": "Mobiltelefon",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Simu ya mkononi"
+      },
+      "th": {
+        "value": "โทรศัพท์มือถือ",
+        "romanization": "thorasap mue thue"
+      },
+      "tr": {
+        "value": "Cep telefonu"
+      },
+      "uk": {
+        "value": "Мобільний телефон",
+        "romanization": "Mobilnyy telefon"
+      },
+      "ur": {
+        "value": "موبائل فون",
+        "romanization": "mobāil fon"
+      },
+      "uz": {
+        "value": "Mobil telefon"
+      },
+      "vi": {
+        "value": "Điện thoại di động"
+      },
+      "zh": {
+        "value": "手机",
+        "romanization": "shǒujī"
+      }
+    },
+    "tablet": {
+      "with_image": true,
+      "ar": {
+        "value": "جهاز لوحي",
+        "romanization": "jihaz lawhi"
+      },
+      "az": {
+        "value": "Planşet"
+      },
+      "be": {
+        "value": "Планшэт"
+      },
+      "bg": {
+        "value": "Таблет",
+        "romanization": "Tablet"
+      },
+      "bn": {
+        "value": "ট্যাবলেট",
+        "romanization": "ṭableṭ"
+      },
+      "ca": {
+        "value": "Tauleta",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Tablet"
+      },
+      "da": {
+        "value": "Tablet",
+        "article": "en"
+      },
+      "de": {
+        "value": "Tablet",
+        "article": "das"
+      },
+      "el": {
+        "value": "Τάμπλετ",
+        "article": "το",
+        "romanization": "Tablet"
+      },
+      "en": {
+        "value": "Tablet"
+      },
+      "es": {
+        "value": "Tableta",
+        "article": "la"
+      },
+      "fa": {
+        "value": "تبلت",
+        "romanization": "tablet"
+      },
+      "fi": {
+        "value": "Tabletti"
+      },
+      "fil": {
+        "value": "Tablet"
+      },
+      "fr": {
+        "value": "Tablette",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Táibléad"
+      },
+      "ha": {
+        "value": "Kwamfutar hannu"
+      },
+      "he": {
+        "value": "טאבלט",
+        "romanization": "tablet"
+      },
+      "hi": {
+        "value": "टैबलेट",
+        "romanization": "ṭaibleṭ"
+      },
+      "hu": {
+        "value": "Tablet"
+      },
+      "hr": {
+        "value": "Tablet"
+      },
+      "id": {
+        "value": "Tablet"
+      },
+      "is": {
+        "value": "Spjaldtölva"
+      },
+      "it": {
+        "value": "Tablet",
+        "article": "il"
+      },
+      "ja": {
+        "value": "タブレット",
+        "hiragana": "たぶれっと",
+        "katakana": "タブレット",
+        "romanization": "taburetto"
+      },
+      "ko": {
+        "value": "태블릿",
+        "romanization": "taebeullit"
+      },
+      "lt": {
+        "value": "Planšetė"
+      },
+      "lv": {
+        "value": "Planšetdators"
+      },
+      "mn": {
+        "value": "Таблет",
+        "romanization": "Tablet"
+      },
+      "ms": {
+        "value": "Tablet"
+      },
+      "nb": {
+        "value": "Nettbrett",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Tablet",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Tablet"
+      },
+      "pt-BR": {
+        "value": "Tablet",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Tablet",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tabletă"
+      },
+      "ru": {
+        "value": "Планшет",
+        "romanization": "Planshet"
+      },
+      "sk": {
+        "value": "Tablet"
+      },
+      "sl": {
+        "value": "Tablični računalnik"
+      },
+      "sq": {
+        "value": "Tablet"
+      },
+      "sv": {
+        "value": "Surfplatta",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Tableti"
+      },
+      "th": {
+        "value": "แท็บเล็ต",
+        "romanization": "thaeplet"
+      },
+      "tr": {
+        "value": "Tablet"
+      },
+      "uk": {
+        "value": "Планшет",
+        "romanization": "Planshet"
+      },
+      "ur": {
+        "value": "ٹیبلٹ",
+        "romanization": "ṭaibleṭ"
+      },
+      "uz": {
+        "value": "Planshet"
+      },
+      "vi": {
+        "value": "Máy tính bảng"
+      },
+      "zh": {
+        "value": "平板电脑",
+        "romanization": "píngbǎn diànnǎo"
+      }
+    },
+    "charger": {
+      "with_image": true,
+      "ar": {
+        "value": "شاحن",
+        "romanization": "shahin"
+      },
+      "az": {
+        "value": "Şarj cihazı"
+      },
+      "be": {
+        "value": "Зарадная прылада"
+      },
+      "bg": {
+        "value": "Зарядно устройство",
+        "romanization": "Zaryadno ustroystvo"
+      },
+      "bn": {
+        "value": "চার্জার",
+        "romanization": "charjar"
+      },
+      "ca": {
+        "value": "Carregador",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Nabíječka"
+      },
+      "da": {
+        "value": "Oplader",
+        "article": "en"
+      },
+      "de": {
+        "value": "Ladegerät",
+        "article": "das"
+      },
+      "el": {
+        "value": "Φορτιστής",
+        "article": "ο",
+        "romanization": "Fortistis"
+      },
+      "en": {
+        "value": "Charger"
+      },
+      "es": {
+        "value": "Cargador",
+        "article": "el"
+      },
+      "fa": {
+        "value": "شارژر",
+        "romanization": "sharzher"
+      },
+      "fi": {
+        "value": "Laturi"
+      },
+      "fil": {
+        "value": "Charger"
+      },
+      "fr": {
+        "value": "Chargeur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Luchtaire"
+      },
+      "ha": {
+        "value": "Caja"
+      },
+      "he": {
+        "value": "מטען",
+        "romanization": "mat'en"
+      },
+      "hi": {
+        "value": "चार्जर",
+        "romanization": "chārjar"
+      },
+      "hu": {
+        "value": "Töltő"
+      },
+      "hr": {
+        "value": "Punjač"
+      },
+      "id": {
+        "value": "Pengisi daya"
+      },
+      "is": {
+        "value": "Hleðslutæki"
+      },
+      "it": {
+        "value": "Caricabatterie",
+        "article": "il"
+      },
+      "ja": {
+        "value": "充電器",
+        "hiragana": "じゅうでんき",
+        "katakana": "ジュウデンキ",
+        "kanji": "充電器",
+        "romanization": "jūdenki"
+      },
+      "ko": {
+        "value": "충전기",
+        "romanization": "chungjeongi"
+      },
+      "lt": {
+        "value": "Įkroviklis"
+      },
+      "lv": {
+        "value": "Lādētājs"
+      },
+      "mn": {
+        "value": "Цэнэглэгч",
+        "romanization": "Tseneglegch"
+      },
+      "ms": {
+        "value": "Pengecas"
+      },
+      "nb": {
+        "value": "Lader",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Oplader",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Ładowarka"
+      },
+      "pt-BR": {
+        "value": "Carregador",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Carregador",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Încărcător"
+      },
+      "ru": {
+        "value": "Зарядное устройство",
+        "romanization": "Zaryadnoye ustroystvo"
+      },
+      "sk": {
+        "value": "Nabíjačka"
+      },
+      "sl": {
+        "value": "Polnilnik"
+      },
+      "sq": {
+        "value": "Karikues"
+      },
+      "sv": {
+        "value": "Laddare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Chaja"
+      },
+      "th": {
+        "value": "ที่ชาร์จ",
+        "romanization": "thi chat"
+      },
+      "tr": {
+        "value": "Şarj cihazı"
+      },
+      "uk": {
+        "value": "Зарядний пристрій",
+        "romanization": "Zaryadnyy prystriy"
+      },
+      "ur": {
+        "value": "چارجر",
+        "romanization": "chārjar"
+      },
+      "uz": {
+        "value": "Zaryadlagich"
+      },
+      "vi": {
+        "value": "Sạc"
+      },
+      "zh": {
+        "value": "充电器",
+        "romanization": "chōngdiànqì"
+      }
+    },
+    "battery": {
+      "with_image": true,
+      "ar": {
+        "value": "بطارية",
+        "romanization": "battariyya"
+      },
+      "az": {
+        "value": "Batareya"
+      },
+      "be": {
+        "value": "Батарэя"
+      },
+      "bg": {
+        "value": "Батерия",
+        "romanization": "Bateriya"
+      },
+      "bn": {
+        "value": "ব্যাটারি",
+        "romanization": "baṭari"
+      },
+      "ca": {
+        "value": "Bateria",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Baterie"
+      },
+      "da": {
+        "value": "Batteri",
+        "article": "et"
+      },
+      "de": {
+        "value": "Akku",
+        "article": "der"
+      },
+      "el": {
+        "value": "Μπαταρία",
+        "article": "η",
+        "romanization": "Bataria"
+      },
+      "en": {
+        "value": "Battery"
+      },
+      "es": {
+        "value": "Batería",
+        "article": "la"
+      },
+      "fa": {
+        "value": "باتری",
+        "romanization": "batri"
+      },
+      "fi": {
+        "value": "Akku"
+      },
+      "fil": {
+        "value": "Baterya"
+      },
+      "fr": {
+        "value": "Batterie",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Cadhnra"
+      },
+      "ha": {
+        "value": "Baturi"
+      },
+      "he": {
+        "value": "סוללה",
+        "romanization": "solela"
+      },
+      "hi": {
+        "value": "बैटरी",
+        "romanization": "baiṭrī"
+      },
+      "hu": {
+        "value": "Akku"
+      },
+      "hr": {
+        "value": "Baterija"
+      },
+      "id": {
+        "value": "Baterai"
+      },
+      "is": {
+        "value": "Rafhlaða"
+      },
+      "it": {
+        "value": "Batteria",
+        "article": "la"
+      },
+      "ja": {
+        "value": "バッテリー",
+        "hiragana": "ばってりー",
+        "katakana": "バッテリー",
+        "romanization": "batterī"
+      },
+      "ko": {
+        "value": "배터리",
+        "romanization": "baeteori"
+      },
+      "lt": {
+        "value": "Baterija"
+      },
+      "lv": {
+        "value": "Baterija"
+      },
+      "mn": {
+        "value": "Зай",
+        "romanization": "Zay"
+      },
+      "ms": {
+        "value": "Bateri"
+      },
+      "nb": {
+        "value": "Batteri",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Batterij",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Bateria"
+      },
+      "pt-BR": {
+        "value": "Bateria",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Bateria",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Baterie"
+      },
+      "ru": {
+        "value": "Батарейка",
+        "romanization": "Batareyka"
+      },
+      "sk": {
+        "value": "Batéria"
+      },
+      "sl": {
+        "value": "Baterija"
+      },
+      "sq": {
+        "value": "Bateri"
+      },
+      "sv": {
+        "value": "Batteri",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Betri"
+      },
+      "th": {
+        "value": "แบตเตอรี่",
+        "romanization": "baettoeri"
+      },
+      "tr": {
+        "value": "Pil"
+      },
+      "uk": {
+        "value": "Батарея",
+        "romanization": "Batareya"
+      },
+      "ur": {
+        "value": "بیٹری",
+        "romanization": "baiṭrī"
+      },
+      "uz": {
+        "value": "Batareya"
+      },
+      "vi": {
+        "value": "Pin"
+      },
+      "zh": {
+        "value": "电池",
+        "romanization": "diànchí"
+      }
+    },
+    "headphones": {
+      "with_image": true,
+      "ar": {
+        "value": "سماعات رأس",
+        "romanization": "samma'at ra's"
+      },
+      "az": {
+        "value": "Qulaqlıq"
+      },
+      "be": {
+        "value": "Навушнікі"
+      },
+      "bg": {
+        "value": "Слушалки",
+        "romanization": "Slushalki"
+      },
+      "bn": {
+        "value": "হেডফোন",
+        "romanization": "heḍphon"
+      },
+      "ca": {
+        "value": "Auriculars",
+        "article": "els"
+      },
+      "cs": {
+        "value": "Sluchátka"
+      },
+      "da": {
+        "value": "Høretelefoner"
+      },
+      "de": {
+        "value": "Kopfhörer",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ακουστικά",
+        "article": "τα",
+        "romanization": "Akoustika"
+      },
+      "en": {
+        "value": "Headphones"
+      },
+      "es": {
+        "value": "Auriculares",
+        "article": "los"
+      },
+      "fa": {
+        "value": "هدفون",
+        "romanization": "hedfon"
+      },
+      "fi": {
+        "value": "Kuulokkeet"
+      },
+      "fil": {
+        "value": "Headphones"
+      },
+      "fr": {
+        "value": "Casque",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cluasáin"
+      },
+      "ha": {
+        "value": "Belun kunne"
+      },
+      "he": {
+        "value": "אוזניות",
+        "romanization": "ozniyot"
+      },
+      "hi": {
+        "value": "हेडफ़ोन",
+        "romanization": "heḍfon"
+      },
+      "hu": {
+        "value": "Fejhallgató"
+      },
+      "hr": {
+        "value": "Slušalice"
+      },
+      "id": {
+        "value": "Headphone"
+      },
+      "is": {
+        "value": "Heyrnartól"
+      },
+      "it": {
+        "value": "Cuffie",
+        "article": "le"
+      },
+      "ja": {
+        "value": "ヘッドフォン",
+        "hiragana": "へっどふぉん",
+        "katakana": "ヘッドフォン",
+        "romanization": "heddofon"
+      },
+      "ko": {
+        "value": "헤드폰",
+        "romanization": "hedeupon"
+      },
+      "lt": {
+        "value": "Ausinės"
+      },
+      "lv": {
+        "value": "Austiņas"
+      },
+      "mn": {
+        "value": "Чихэвч",
+        "romanization": "Chikhevch"
+      },
+      "ms": {
+        "value": "Fon kepala"
+      },
+      "nb": {
+        "value": "Hodetelefoner"
+      },
+      "nl": {
+        "value": "Koptelefoon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Słuchawki"
+      },
+      "pt-BR": {
+        "value": "Fones de ouvido",
+        "article": "os"
+      },
+      "pt-PT": {
+        "value": "Auscultadores",
+        "article": "os"
+      },
+      "ro": {
+        "value": "Căști"
+      },
+      "ru": {
+        "value": "Наушники",
+        "romanization": "Naushniki"
+      },
+      "sk": {
+        "value": "Slúchadlá"
+      },
+      "sl": {
+        "value": "Slušalke"
+      },
+      "sq": {
+        "value": "Kufje"
+      },
+      "sv": {
+        "value": "Hörlurar"
+      },
+      "sw": {
+        "value": "Vipokea sauti"
+      },
+      "th": {
+        "value": "หูฟัง",
+        "romanization": "hu fang"
+      },
+      "tr": {
+        "value": "Kulaklık"
+      },
+      "uk": {
+        "value": "Навушники",
+        "romanization": "Navushnyky"
+      },
+      "ur": {
+        "value": "ہیڈفونز",
+        "romanization": "heḍfonz"
+      },
+      "uz": {
+        "value": "Quloqchinlar"
+      },
+      "vi": {
+        "value": "Tai nghe"
+      },
+      "zh": {
+        "value": "耳机",
+        "romanization": "ěrjī"
+      }
+    },
+    "speaker": {
+      "ar": {
+        "value": "مكبر صوت",
+        "romanization": "mukabbir sawt"
+      },
+      "az": {
+        "value": "Səsucaldan"
+      },
+      "be": {
+        "value": "Гучнамоўца"
+      },
+      "bg": {
+        "value": "Тонколона",
+        "romanization": "Tonkolona"
+      },
+      "bn": {
+        "value": "স্পিকার",
+        "romanization": "spikar"
+      },
+      "ca": {
+        "value": "Altaveu",
+        "article": "l'"
+      },
+      "cs": {
+        "value": "Reproduktor"
+      },
+      "da": {
+        "value": "Højttaler",
+        "article": "en"
+      },
+      "de": {
+        "value": "Lautsprecher",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ηχείο",
+        "article": "το",
+        "romanization": "Icheio"
+      },
+      "en": {
+        "value": "Speaker"
+      },
+      "es": {
+        "value": "Altavoz",
+        "article": "el"
+      },
+      "fa": {
+        "value": "بلندگو",
+        "romanization": "bolandgu"
+      },
+      "fi": {
+        "value": "Kaiutin"
+      },
+      "fil": {
+        "value": "Speaker"
+      },
+      "fr": {
+        "value": "Haut-parleur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cainteoir"
+      },
+      "ha": {
+        "value": "Lasifika"
+      },
+      "he": {
+        "value": "רמקול",
+        "romanization": "ramkol"
+      },
+      "hi": {
+        "value": "स्पीकर",
+        "romanization": "spīkar"
+      },
+      "hu": {
+        "value": "Hangszóró"
+      },
+      "hr": {
+        "value": "Zvučnik"
+      },
+      "id": {
+        "value": "Pengeras suara"
+      },
+      "is": {
+        "value": "Hátalari"
+      },
+      "it": {
+        "value": "Altoparlante",
+        "article": "l'"
+      },
+      "ja": {
+        "value": "スピーカー",
+        "hiragana": "すぴーかー",
+        "katakana": "スピーカー",
+        "romanization": "supīkā"
+      },
+      "ko": {
+        "value": "스피커",
+        "romanization": "seupikeo"
+      },
+      "lt": {
+        "value": "Garsiakalbis"
+      },
+      "lv": {
+        "value": "Skaļrunis"
+      },
+      "mn": {
+        "value": "Чанга яригч",
+        "romanization": "Changa yarigch"
+      },
+      "ms": {
+        "value": "Pembesar suara"
+      },
+      "nb": {
+        "value": "Høyttaler",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Luidspreker",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Głośnik"
+      },
+      "pt-BR": {
+        "value": "Alto-falante",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Coluna",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Difuzor"
+      },
+      "ru": {
+        "value": "Колонка",
+        "romanization": "Kolonka"
+      },
+      "sk": {
+        "value": "Reproduktor"
+      },
+      "sl": {
+        "value": "Zvočnik"
+      },
+      "sq": {
+        "value": "Altoparlant"
+      },
+      "sv": {
+        "value": "Högtalare",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Spika"
+      },
+      "th": {
+        "value": "ลำโพง",
+        "romanization": "lamphong"
+      },
+      "tr": {
+        "value": "Hoparlör"
+      },
+      "uk": {
+        "value": "Гучномовець",
+        "romanization": "Huchnomovets"
+      },
+      "ur": {
+        "value": "اسپیکر",
+        "romanization": "ispīkar"
+      },
+      "uz": {
+        "value": "Dinamik"
+      },
+      "vi": {
+        "value": "Loa"
+      },
+      "zh": {
+        "value": "扬声器",
+        "romanization": "yángshēngqì"
+      }
+    },
+    "microphone": {
+      "with_image": true,
+      "ar": {
+        "value": "ميكروفون",
+        "romanization": "maykrufun"
+      },
+      "az": {
+        "value": "Mikrofon"
+      },
+      "be": {
+        "value": "Мікрафон"
+      },
+      "bg": {
+        "value": "Микрофон",
+        "romanization": "Mikrofon"
+      },
+      "bn": {
+        "value": "মাইক্রোফোন",
+        "romanization": "maikrophon"
+      },
+      "ca": {
+        "value": "Micròfon",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Mikrofon"
+      },
+      "da": {
+        "value": "Mikrofon",
+        "article": "en"
+      },
+      "de": {
+        "value": "Mikrofon",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μικρόφωνο",
+        "article": "το",
+        "romanization": "Mikrofono"
+      },
+      "en": {
+        "value": "Microphone"
+      },
+      "es": {
+        "value": "Micrófono",
+        "article": "el"
+      },
+      "fa": {
+        "value": "میکروفون",
+        "romanization": "mikrofon"
+      },
+      "fi": {
+        "value": "Mikrofoni"
+      },
+      "fil": {
+        "value": "Mikropono"
+      },
+      "fr": {
+        "value": "Microphone",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Micreafón"
+      },
+      "ha": {
+        "value": "Makirufo"
+      },
+      "he": {
+        "value": "מיקרופון",
+        "romanization": "mikrofon"
+      },
+      "hi": {
+        "value": "माइक्रोफ़ोन",
+        "romanization": "māikrofon"
+      },
+      "hu": {
+        "value": "Mikrofon"
+      },
+      "hr": {
+        "value": "Mikrofon"
+      },
+      "id": {
+        "value": "Mikrofon"
+      },
+      "is": {
+        "value": "Hljóðnemi"
+      },
+      "it": {
+        "value": "Microfono",
+        "article": "il"
+      },
+      "ja": {
+        "value": "マイク",
+        "hiragana": "まいく",
+        "katakana": "マイク",
+        "romanization": "maiku"
+      },
+      "ko": {
+        "value": "마이크",
+        "romanization": "maikeu"
+      },
+      "lt": {
+        "value": "Mikrofonas"
+      },
+      "lv": {
+        "value": "Mikrofons"
+      },
+      "mn": {
+        "value": "Микрофон",
+        "romanization": "Mikrofon"
+      },
+      "ms": {
+        "value": "Mikrofon"
+      },
+      "nb": {
+        "value": "Mikrofon",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Microfoon",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Mikrofon"
+      },
+      "pt-BR": {
+        "value": "Microfone",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Microfone",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Microfon"
+      },
+      "ru": {
+        "value": "Микрофон",
+        "romanization": "Mikrofon"
+      },
+      "sk": {
+        "value": "Mikrofón"
+      },
+      "sl": {
+        "value": "Mikrofon"
+      },
+      "sq": {
+        "value": "Mikrofon"
+      },
+      "sv": {
+        "value": "Mikrofon",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Mikrofoni"
+      },
+      "th": {
+        "value": "ไมโครโฟน",
+        "romanization": "maikhrofon"
+      },
+      "tr": {
+        "value": "Mikrofon"
+      },
+      "uk": {
+        "value": "Мікрофон",
+        "romanization": "Mikrofon"
+      },
+      "ur": {
+        "value": "مائیکروفون",
+        "romanization": "māikrofon"
+      },
+      "uz": {
+        "value": "Mikrofon"
+      },
+      "vi": {
+        "value": "Micro"
+      },
+      "zh": {
+        "value": "麦克风",
+        "romanization": "màikèfēng"
+      }
+    },
+    "screen": {
+      "ar": {
+        "value": "شاشة",
+        "romanization": "shasha"
+      },
+      "az": {
+        "value": "Ekran"
+      },
+      "be": {
+        "value": "Экран"
+      },
+      "bg": {
+        "value": "Екран",
+        "romanization": "Ekran"
+      },
+      "bn": {
+        "value": "স্ক্রিন",
+        "romanization": "skrin"
+      },
+      "ca": {
+        "value": "Pantalla",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Obrazovka"
+      },
+      "da": {
+        "value": "Skærm",
+        "article": "en"
+      },
+      "de": {
+        "value": "Bildschirm",
+        "article": "der"
+      },
+      "el": {
+        "value": "Οθόνη",
+        "article": "η",
+        "romanization": "Othoni"
+      },
+      "en": {
+        "value": "Screen"
+      },
+      "es": {
+        "value": "Pantalla",
+        "article": "la"
+      },
+      "fa": {
+        "value": "صفحه‌نمایش",
+        "romanization": "safheh namayesh"
+      },
+      "fi": {
+        "value": "Näyttö"
+      },
+      "fil": {
+        "value": "Screen"
+      },
+      "fr": {
+        "value": "Écran",
+        "article": "l'"
+      },
+      "ga": {
+        "value": "Scáileán"
+      },
+      "ha": {
+        "value": "Allo"
+      },
+      "he": {
+        "value": "מסך",
+        "romanization": "masakh"
+      },
+      "hi": {
+        "value": "स्क्रीन",
+        "romanization": "skrīn"
+      },
+      "hu": {
+        "value": "Képernyő"
+      },
+      "hr": {
+        "value": "Zaslon"
+      },
+      "id": {
+        "value": "Layar"
+      },
+      "is": {
+        "value": "Skjár"
+      },
+      "it": {
+        "value": "Schermo",
+        "article": "lo"
+      },
+      "ja": {
+        "value": "画面",
+        "hiragana": "がめん",
+        "katakana": "ガメン",
+        "kanji": "画面",
+        "romanization": "gamen"
+      },
+      "ko": {
+        "value": "화면",
+        "romanization": "hwamyeon"
+      },
+      "lt": {
+        "value": "Ekranas"
+      },
+      "lv": {
+        "value": "Ekrāns"
+      },
+      "mn": {
+        "value": "Дэлгэц",
+        "romanization": "Delgets"
+      },
+      "ms": {
+        "value": "Skrin"
+      },
+      "nb": {
+        "value": "Skjerm",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Scherm",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Ekran"
+      },
+      "pt-BR": {
+        "value": "Tela",
+        "article": "a"
+      },
+      "pt-PT": {
+        "value": "Ecrã",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Ecran"
+      },
+      "ru": {
+        "value": "Экран",
+        "romanization": "Ekran"
+      },
+      "sk": {
+        "value": "Obrazovka"
+      },
+      "sl": {
+        "value": "Zaslon"
+      },
+      "sq": {
+        "value": "Ekran"
+      },
+      "sv": {
+        "value": "Skärm",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Skrini"
+      },
+      "th": {
+        "value": "หน้าจอ",
+        "romanization": "nacho"
+      },
+      "tr": {
+        "value": "Ekran"
+      },
+      "uk": {
+        "value": "Екран",
+        "romanization": "Ekran"
+      },
+      "ur": {
+        "value": "اسکرین",
+        "romanization": "iskrīn"
+      },
+      "uz": {
+        "value": "Ekran"
+      },
+      "vi": {
+        "value": "Màn hình"
+      },
+      "zh": {
+        "value": "屏幕",
+        "romanization": "píngmù"
+      }
+    },
+    "keyboard": {
+      "with_image": true,
+      "ar": {
+        "value": "لوحة مفاتيح",
+        "romanization": "lawhat mafatih"
+      },
+      "az": {
+        "value": "Klaviatura"
+      },
+      "be": {
+        "value": "Клавіятура"
+      },
+      "bg": {
+        "value": "Клавиатура",
+        "romanization": "Klaviatura"
+      },
+      "bn": {
+        "value": "কীবোর্ড",
+        "romanization": "kiborḍ"
+      },
+      "ca": {
+        "value": "Teclat",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Klávesnice"
+      },
+      "da": {
+        "value": "Tastatur",
+        "article": "et"
+      },
+      "de": {
+        "value": "Tastatur",
+        "article": "die"
+      },
+      "el": {
+        "value": "Πληκτρολόγιο",
+        "article": "το",
+        "romanization": "Pliktrologio"
+      },
+      "en": {
+        "value": "Keyboard"
+      },
+      "es": {
+        "value": "Teclado",
+        "article": "el"
+      },
+      "fa": {
+        "value": "صفحه‌کلید",
+        "romanization": "safheh-kelid"
+      },
+      "fi": {
+        "value": "Näppäimistö"
+      },
+      "fil": {
+        "value": "Keyboard"
+      },
+      "fr": {
+        "value": "Clavier",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Méarchlár"
+      },
+      "ha": {
+        "value": "Madannai kwamfuta"
+      },
+      "he": {
+        "value": "מקלדת",
+        "romanization": "mikledet"
+      },
+      "hi": {
+        "value": "कीबोर्ड",
+        "romanization": "kīborḍ"
+      },
+      "hu": {
+        "value": "Billentyűzet"
+      },
+      "hr": {
+        "value": "Tipkovnica"
+      },
+      "id": {
+        "value": "Papan ketik"
+      },
+      "is": {
+        "value": "Lyklaborð"
+      },
+      "it": {
+        "value": "Tastiera",
+        "article": "la"
+      },
+      "ja": {
+        "value": "キーボード",
+        "hiragana": "きーぼーど",
+        "katakana": "キーボード",
+        "romanization": "kībōdo"
+      },
+      "ko": {
+        "value": "키보드",
+        "romanization": "kibodeu"
+      },
+      "lt": {
+        "value": "Klaviatūra"
+      },
+      "lv": {
+        "value": "Tastatūra"
+      },
+      "mn": {
+        "value": "Компьютерийн гар",
+        "romanization": "Kompiyuteriyn gar"
+      },
+      "ms": {
+        "value": "Papan kekunci"
+      },
+      "nb": {
+        "value": "Tastatur",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Toetsenbord",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Klawiatura"
+      },
+      "pt-BR": {
+        "value": "Teclado",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Teclado",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Tastatură"
+      },
+      "ru": {
+        "value": "Клавиатура",
+        "romanization": "Klaviatura"
+      },
+      "sk": {
+        "value": "Klávesnica"
+      },
+      "sl": {
+        "value": "Tipkovnica"
+      },
+      "sq": {
+        "value": "Tastierë"
+      },
+      "sv": {
+        "value": "Tangentbord",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Kibodi"
+      },
+      "th": {
+        "value": "แป้นพิมพ์",
+        "romanization": "paen phim"
+      },
+      "tr": {
+        "value": "Klavye"
+      },
+      "uk": {
+        "value": "Клавіатура",
+        "romanization": "Klaviatura"
+      },
+      "ur": {
+        "value": "کی بورڈ",
+        "romanization": "kī borḍ"
+      },
+      "uz": {
+        "value": "Klaviatura"
+      },
+      "vi": {
+        "value": "Bàn phím"
+      },
+      "zh": {
+        "value": "键盘",
+        "romanization": "jiànpán"
+      }
+    },
+    "mouse": {
+      "with_image": true,
+      "ar": {
+        "value": "فأرة",
+        "romanization": "fa'ra"
+      },
+      "az": {
+        "value": "Siçan"
+      },
+      "be": {
+        "value": "Мыш"
+      },
+      "bg": {
+        "value": "Мишка",
+        "romanization": "Mishka"
+      },
+      "bn": {
+        "value": "মাউস",
+        "romanization": "maus"
+      },
+      "ca": {
+        "value": "Ratolí",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Myš"
+      },
+      "da": {
+        "value": "Mus",
+        "article": "en"
+      },
+      "de": {
+        "value": "Maus",
+        "article": "die"
+      },
+      "el": {
+        "value": "Ποντίκι",
+        "article": "το",
+        "romanization": "Pondiki"
+      },
+      "en": {
+        "value": "Mouse"
+      },
+      "es": {
+        "value": "Ratón",
+        "article": "el"
+      },
+      "fa": {
+        "value": "ماوس",
+        "romanization": "maus"
+      },
+      "fi": {
+        "value": "Hiiri"
+      },
+      "fil": {
+        "value": "Mouse"
+      },
+      "fr": {
+        "value": "Souris",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Luch"
+      },
+      "ha": {
+        "value": "Linzamin kwamfuta"
+      },
+      "he": {
+        "value": "עכבר",
+        "romanization": "akhbar"
+      },
+      "hi": {
+        "value": "माउस",
+        "romanization": "māus"
+      },
+      "hu": {
+        "value": "Egér"
+      },
+      "hr": {
+        "value": "Miš"
+      },
+      "id": {
+        "value": "Mouse"
+      },
+      "is": {
+        "value": "Mús"
+      },
+      "it": {
+        "value": "Mouse",
+        "article": "il"
+      },
+      "ja": {
+        "value": "マウス",
+        "hiragana": "まうす",
+        "katakana": "マウス",
+        "romanization": "mausu"
+      },
+      "ko": {
+        "value": "마우스",
+        "romanization": "mauseu"
+      },
+      "lt": {
+        "value": "Pelė"
+      },
+      "lv": {
+        "value": "Pele"
+      },
+      "mn": {
+        "value": "Хулгана",
+        "romanization": "Khulgana"
+      },
+      "ms": {
+        "value": "Tetikus"
+      },
+      "nb": {
+        "value": "Mus",
+        "article": "ei"
+      },
+      "nl": {
+        "value": "Muis",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Mysz"
+      },
+      "pt-BR": {
+        "value": "Mouse",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Rato",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Mouse"
+      },
+      "ru": {
+        "value": "Мышь",
+        "romanization": "Mysh"
+      },
+      "sk": {
+        "value": "Myš"
+      },
+      "sl": {
+        "value": "Miška"
+      },
+      "sq": {
+        "value": "Maus"
+      },
+      "sv": {
+        "value": "Mus",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kipanya"
+      },
+      "th": {
+        "value": "เมาส์",
+        "romanization": "mao"
+      },
+      "tr": {
+        "value": "Fare"
+      },
+      "uk": {
+        "value": "Миша",
+        "romanization": "Mysha"
+      },
+      "ur": {
+        "value": "ماؤس",
+        "romanization": "māus"
+      },
+      "uz": {
+        "value": "Sichqoncha"
+      },
+      "vi": {
+        "value": "Chuột máy tính"
+      },
+      "zh": {
+        "value": "鼠标",
+        "romanization": "shǔbiāo"
+      }
+    },
+    "usb_cable": {
+      "ar": {
+        "value": "كابل USB",
+        "romanization": "kabil USB"
+      },
+      "az": {
+        "value": "USB kabeli"
+      },
+      "be": {
+        "value": "USB-кабель"
+      },
+      "bg": {
+        "value": "USB кабел",
+        "romanization": "Yu-es-bi kabel"
+      },
+      "bn": {
+        "value": "ইউএসবি ক্যাবল",
+        "romanization": "iuesbi kabol"
+      },
+      "ca": {
+        "value": "Cable USB",
+        "article": "el"
+      },
+      "cs": {
+        "value": "USB kabel"
+      },
+      "da": {
+        "value": "USB-kabel",
+        "article": "et",
+        "word_with_article": "USB-kabel"
+      },
+      "de": {
+        "value": "USB-Kabel",
+        "article": "das"
+      },
+      "el": {
+        "value": "Καλώδιο USB",
+        "article": "το",
+        "romanization": "Kalodio giou-es-bi"
+      },
+      "en": {
+        "value": "USB cable"
+      },
+      "es": {
+        "value": "Cable USB",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کابل یو‌اس‌بی",
+        "romanization": "kabel-e yu-es-bi"
+      },
+      "fi": {
+        "value": "USB-kaapeli"
+      },
+      "fil": {
+        "value": "USB cable"
+      },
+      "fr": {
+        "value": "Câble USB",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cábla USB"
+      },
+      "ha": {
+        "value": "Kebul na USB"
+      },
+      "he": {
+        "value": "כבל USB",
+        "romanization": "kevel USB"
+      },
+      "hi": {
+        "value": "यूएसबी केबल",
+        "romanization": "yūesbī kebal"
+      },
+      "hu": {
+        "value": "USB-kábel"
+      },
+      "hr": {
+        "value": "USB kabel"
+      },
+      "id": {
+        "value": "Kabel USB"
+      },
+      "is": {
+        "value": "USB-snúra"
+      },
+      "it": {
+        "value": "Cavo USB",
+        "article": "il"
+      },
+      "ja": {
+        "value": "USBケーブル",
+        "hiragana": "ゆーえすびーけーぶる",
+        "katakana": "ユーエスビーケーブル",
+        "romanization": "yūesubīkēburu"
+      },
+      "ko": {
+        "value": "USB 케이블",
+        "romanization": "yueseubi keibeul"
+      },
+      "lt": {
+        "value": "USB kabelis"
+      },
+      "lv": {
+        "value": "USB kabelis"
+      },
+      "mn": {
+        "value": "USB кабель",
+        "romanization": "Yu-es-bi kabeli"
+      },
+      "ms": {
+        "value": "Kabel USB"
+      },
+      "nb": {
+        "value": "USB-kabel",
+        "article": "en",
+        "word_with_article": "USB-kabel"
+      },
+      "nl": {
+        "value": "USB-kabel",
+        "article": "de",
+        "word_with_article": "USB-kabel"
+      },
+      "pl": {
+        "value": "Kabel USB"
+      },
+      "pt-BR": {
+        "value": "Cabo USB",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cabo USB",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cablu USB"
+      },
+      "ru": {
+        "value": "USB-кабель",
+        "romanization": "Yu-es-bi kabel"
+      },
+      "sk": {
+        "value": "USB kábel"
+      },
+      "sl": {
+        "value": "USB kabel"
+      },
+      "sq": {
+        "value": "Kabllo USB"
+      },
+      "sv": {
+        "value": "USB-kabel",
+        "article": "en",
+        "word_with_article": "USB-kabel"
+      },
+      "sw": {
+        "value": "Kebo ya USB"
+      },
+      "th": {
+        "value": "สาย USB",
+        "romanization": "sai USB"
+      },
+      "tr": {
+        "value": "USB kablosu"
+      },
+      "uk": {
+        "value": "USB-кабель",
+        "romanization": "Yu-es-bi kabel"
+      },
+      "ur": {
+        "value": "یو ایس بی کیبل",
+        "romanization": "yū es bī kebal"
+      },
+      "uz": {
+        "value": "USB kabel"
+      },
+      "vi": {
+        "value": "Cáp USB"
+      },
+      "zh": {
+        "value": "USB线",
+        "romanization": "USB xiàn"
+      }
+    },
+    "hdmi_cable": {
+      "ar": {
+        "value": "كابل HDMI",
+        "romanization": "kabil HDMI"
+      },
+      "az": {
+        "value": "HDMI kabeli"
+      },
+      "be": {
+        "value": "HDMI-кабель"
+      },
+      "bg": {
+        "value": "HDMI кабел",
+        "romanization": "Eych-di-em-ay kabel"
+      },
+      "bn": {
+        "value": "এইচডিএমআই ক্যাবল",
+        "romanization": "eichḍiemai kabol"
+      },
+      "ca": {
+        "value": "Cable HDMI",
+        "article": "el"
+      },
+      "cs": {
+        "value": "HDMI kabel"
+      },
+      "da": {
+        "value": "HDMI-kabel",
+        "article": "et",
+        "word_with_article": "HDMI-kabel"
+      },
+      "de": {
+        "value": "HDMI-Kabel",
+        "article": "das"
+      },
+      "el": {
+        "value": "Καλώδιο HDMI",
+        "article": "το",
+        "romanization": "Kalodio eits-di-em-ai"
+      },
+      "en": {
+        "value": "HDMI cable"
+      },
+      "es": {
+        "value": "Cable HDMI",
+        "article": "el"
+      },
+      "fa": {
+        "value": "کابل اچ‌دی‌ام‌آی",
+        "romanization": "kabel-e ech-di-em-ay"
+      },
+      "fi": {
+        "value": "HDMI-kaapeli"
+      },
+      "fil": {
+        "value": "HDMI cable"
+      },
+      "fr": {
+        "value": "Câble HDMI",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Cábla HDMI"
+      },
+      "ha": {
+        "value": "Kebul na HDMI"
+      },
+      "he": {
+        "value": "כבל HDMI",
+        "romanization": "kevel HDMI"
+      },
+      "hi": {
+        "value": "एचडीएमआई केबल",
+        "romanization": "echḍīemāī kebal"
+      },
+      "hu": {
+        "value": "HDMI-kábel"
+      },
+      "hr": {
+        "value": "HDMI kabel"
+      },
+      "id": {
+        "value": "Kabel HDMI"
+      },
+      "is": {
+        "value": "HDMI-snúra"
+      },
+      "it": {
+        "value": "Cavo HDMI",
+        "article": "il"
+      },
+      "ja": {
+        "value": "HDMIケーブル",
+        "hiragana": "えいちでぃーえむあいけーぶる",
+        "katakana": "エイチディーエムアイケーブル",
+        "romanization": "eichidīemuaikēburu"
+      },
+      "ko": {
+        "value": "HDMI 케이블",
+        "romanization": "eichidiemai keibeul"
+      },
+      "lt": {
+        "value": "HDMI kabelis"
+      },
+      "lv": {
+        "value": "HDMI kabelis"
+      },
+      "mn": {
+        "value": "HDMI кабель",
+        "romanization": "Eych-di-em-ay kabeli"
+      },
+      "ms": {
+        "value": "Kabel HDMI"
+      },
+      "nb": {
+        "value": "HDMI-kabel",
+        "article": "en",
+        "word_with_article": "HDMI-kabel"
+      },
+      "nl": {
+        "value": "HDMI-kabel",
+        "article": "de",
+        "word_with_article": "HDMI-kabel"
+      },
+      "pl": {
+        "value": "Kabel HDMI"
+      },
+      "pt-BR": {
+        "value": "Cabo HDMI",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Cabo HDMI",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Cablu HDMI"
+      },
+      "ru": {
+        "value": "HDMI-кабель",
+        "romanization": "Eych-di-em-ay kabel"
+      },
+      "sk": {
+        "value": "HDMI kábel"
+      },
+      "sl": {
+        "value": "HDMI kabel"
+      },
+      "sq": {
+        "value": "Kabllo HDMI"
+      },
+      "sv": {
+        "value": "HDMI-kabel",
+        "article": "en",
+        "word_with_article": "HDMI-kabel"
+      },
+      "sw": {
+        "value": "Kebo ya HDMI"
+      },
+      "th": {
+        "value": "สาย HDMI",
+        "romanization": "sai HDMI"
+      },
+      "tr": {
+        "value": "HDMI kablosu"
+      },
+      "uk": {
+        "value": "HDMI-кабель",
+        "romanization": "Eych-di-em-ay kabel"
+      },
+      "ur": {
+        "value": "ایچ ڈی ایم آئی کیبل",
+        "romanization": "ech ḍī em āī kebal"
+      },
+      "uz": {
+        "value": "HDMI kabel"
+      },
+      "vi": {
+        "value": "Cáp HDMI"
+      },
+      "zh": {
+        "value": "HDMI线",
+        "romanization": "HDMI xiàn"
+      }
+    },
+    "flash_drive": {
+      "with_image": true,
+      "ar": {
+        "value": "ذاكرة فلاش",
+        "romanization": "dhakirat flash"
+      },
+      "az": {
+        "value": "Fleş yaddaş"
+      },
+      "be": {
+        "value": "USB-флэш-накапіцель"
+      },
+      "bg": {
+        "value": "Флаш памет",
+        "romanization": "Flash pamet"
+      },
+      "bn": {
+        "value": "পেনড্রাইভ",
+        "romanization": "penḍraibh"
+      },
+      "ca": {
+        "value": "Memòria USB",
+        "article": "la"
+      },
+      "cs": {
+        "value": "Flash disk"
+      },
+      "da": {
+        "value": "USB-stik",
+        "article": "et",
+        "word_with_article": "USB-stik"
+      },
+      "de": {
+        "value": "USB-Stick",
+        "article": "der"
+      },
+      "el": {
+        "value": "Φλασάκι",
+        "article": "το",
+        "romanization": "Flasaki"
+      },
+      "en": {
+        "value": "Flash drive"
+      },
+      "es": {
+        "value": "Memoria USB",
+        "article": "la"
+      },
+      "fa": {
+        "value": "فلش مموری",
+        "romanization": "flash memori"
+      },
+      "fi": {
+        "value": "Muistitikku"
+      },
+      "fil": {
+        "value": "Flash drive"
+      },
+      "fr": {
+        "value": "Clé USB",
+        "article": "la"
+      },
+      "ga": {
+        "value": "Méaróg chuimhne"
+      },
+      "ha": {
+        "value": "Fulash daraf"
+      },
+      "he": {
+        "value": "דיסק און קי",
+        "romanization": "disk on key"
+      },
+      "hi": {
+        "value": "पेन ड्राइव",
+        "romanization": "pen ḍrāiv"
+      },
+      "hu": {
+        "value": "Pendrive"
+      },
+      "hr": {
+        "value": "USB stick"
+      },
+      "id": {
+        "value": "Flashdisk"
+      },
+      "is": {
+        "value": "Minnislykill"
+      },
+      "it": {
+        "value": "Chiavetta USB",
+        "article": "la"
+      },
+      "ja": {
+        "value": "USBメモリ",
+        "hiragana": "ゆーえすびーめもり",
+        "katakana": "ユーエスビーメモリ",
+        "romanization": "yūesubīmemori"
+      },
+      "ko": {
+        "value": "USB 메모리",
+        "romanization": "yueseubi memori"
+      },
+      "lt": {
+        "value": "USB atmintinė"
+      },
+      "lv": {
+        "value": "Zibatmiņa"
+      },
+      "mn": {
+        "value": "Флаш диск",
+        "romanization": "Flash disk"
+      },
+      "ms": {
+        "value": "Pemacu kilat"
+      },
+      "nb": {
+        "value": "Minnepinne",
+        "article": "en"
+      },
+      "nl": {
+        "value": "USB-stick",
+        "article": "de",
+        "word_with_article": "USB-stick"
+      },
+      "pl": {
+        "value": "Pendrive"
+      },
+      "pt-BR": {
+        "value": "Pen drive",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Pen USB",
+        "article": "a"
+      },
+      "ro": {
+        "value": "Stick USB"
+      },
+      "ru": {
+        "value": "USB-флешка",
+        "romanization": "Yu-es-bi fleshka"
+      },
+      "sk": {
+        "value": "Flash disk"
+      },
+      "sl": {
+        "value": "USB ključek"
+      },
+      "sq": {
+        "value": "USB"
+      },
+      "sv": {
+        "value": "USB-minne",
+        "article": "ett",
+        "word_with_article": "USB-minne"
+      },
+      "sw": {
+        "value": "Fleshi diski"
+      },
+      "th": {
+        "value": "แฟลชไดรฟ์",
+        "romanization": "flaet drai"
+      },
+      "tr": {
+        "value": "USB bellek"
+      },
+      "uk": {
+        "value": "Флешка",
+        "romanization": "Fleshka"
+      },
+      "ur": {
+        "value": "فلیش ڈرائیو",
+        "romanization": "flaish ḍrāiv"
+      },
+      "uz": {
+        "value": "Fleshka"
+      },
+      "vi": {
+        "value": "Ổ đĩa USB"
+      },
+      "zh": {
+        "value": "U盘",
+        "romanization": "U pán"
+      }
+    },
+    "router": {
+      "ar": {
+        "value": "جهاز توجيه",
+        "romanization": "jihaz tawjih"
+      },
+      "az": {
+        "value": "Marşrutlaşdırıcı"
+      },
+      "be": {
+        "value": "Роўтэр"
+      },
+      "bg": {
+        "value": "Рутер",
+        "romanization": "Ruter"
+      },
+      "bn": {
+        "value": "রাউটার",
+        "romanization": "rauṭar"
+      },
+      "ca": {
+        "value": "Router",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Router"
+      },
+      "da": {
+        "value": "Router",
+        "article": "en"
+      },
+      "de": {
+        "value": "Router",
+        "article": "der"
+      },
+      "el": {
+        "value": "Ρούτερ",
+        "article": "το",
+        "romanization": "Router"
+      },
+      "en": {
+        "value": "Router"
+      },
+      "es": {
+        "value": "Router",
+        "article": "el"
+      },
+      "fa": {
+        "value": "روتر",
+        "romanization": "rutar"
+      },
+      "fi": {
+        "value": "Reititin"
+      },
+      "fil": {
+        "value": "Router"
+      },
+      "fr": {
+        "value": "Routeur",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Ródaire"
+      },
+      "ha": {
+        "value": "Rauta"
+      },
+      "he": {
+        "value": "נתב",
+        "romanization": "natav"
+      },
+      "hi": {
+        "value": "राउटर",
+        "romanization": "rāuṭar"
+      },
+      "hu": {
+        "value": "Router"
+      },
+      "hr": {
+        "value": "Router"
+      },
+      "id": {
+        "value": "Router"
+      },
+      "is": {
+        "value": "Beinir"
+      },
+      "it": {
+        "value": "Router",
+        "article": "il"
+      },
+      "ja": {
+        "value": "ルーター",
+        "hiragana": "るーたー",
+        "katakana": "ルーター",
+        "romanization": "rūtā"
+      },
+      "ko": {
+        "value": "라우터",
+        "romanization": "rauteo"
+      },
+      "lt": {
+        "value": "Maršrutizatorius"
+      },
+      "lv": {
+        "value": "Maršrutētājs"
+      },
+      "mn": {
+        "value": "Чиглүүлэгч",
+        "romanization": "Chiglüülegch"
+      },
+      "ms": {
+        "value": "Penghala"
+      },
+      "nb": {
+        "value": "Ruter",
+        "article": "en"
+      },
+      "nl": {
+        "value": "Router",
+        "article": "de"
+      },
+      "pl": {
+        "value": "Router"
+      },
+      "pt-BR": {
+        "value": "Roteador",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Router",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Router"
+      },
+      "ru": {
+        "value": "Роутер",
+        "romanization": "Router"
+      },
+      "sk": {
+        "value": "Router"
+      },
+      "sl": {
+        "value": "Usmerjevalnik"
+      },
+      "sq": {
+        "value": "Ruter"
+      },
+      "sv": {
+        "value": "Router",
+        "article": "en"
+      },
+      "sw": {
+        "value": "Kipanga njia"
+      },
+      "th": {
+        "value": "เราเตอร์",
+        "romanization": "raotoe"
+      },
+      "tr": {
+        "value": "Yönlendirici"
+      },
+      "uk": {
+        "value": "Маршрутизатор",
+        "romanization": "Marshrutyzator"
+      },
+      "ur": {
+        "value": "روٹر",
+        "romanization": "roṭar"
+      },
+      "uz": {
+        "value": "Router"
+      },
+      "vi": {
+        "value": "Bộ định tuyến"
+      },
+      "zh": {
+        "value": "路由器",
+        "romanization": "lùyóuqì"
+      }
+    },
+    "modem": {
+      "ar": {
+        "value": "مودم",
+        "romanization": "mudim"
+      },
+      "az": {
+        "value": "Modem"
+      },
+      "be": {
+        "value": "Модэм"
+      },
+      "bg": {
+        "value": "Модем",
+        "romanization": "Modem"
+      },
+      "bn": {
+        "value": "মডেম",
+        "romanization": "moḍem"
+      },
+      "ca": {
+        "value": "Mòdem",
+        "article": "el"
+      },
+      "cs": {
+        "value": "Modem"
+      },
+      "da": {
+        "value": "Modem",
+        "article": "et"
+      },
+      "de": {
+        "value": "Modem",
+        "article": "das"
+      },
+      "el": {
+        "value": "Μόντεμ",
+        "article": "το",
+        "romanization": "Modem"
+      },
+      "en": {
+        "value": "Modem"
+      },
+      "es": {
+        "value": "Módem",
+        "article": "el"
+      },
+      "fa": {
+        "value": "مودم",
+        "romanization": "modem"
+      },
+      "fi": {
+        "value": "Modeemi"
+      },
+      "fil": {
+        "value": "Modem"
+      },
+      "fr": {
+        "value": "Modem",
+        "article": "le"
+      },
+      "ga": {
+        "value": "Móideim"
+      },
+      "ha": {
+        "value": "Modem"
+      },
+      "he": {
+        "value": "מודם",
+        "romanization": "modem"
+      },
+      "hi": {
+        "value": "मोडेम",
+        "romanization": "moḍem"
+      },
+      "hu": {
+        "value": "Modem"
+      },
+      "hr": {
+        "value": "Modem"
+      },
+      "id": {
+        "value": "Modem"
+      },
+      "is": {
+        "value": "Módem"
+      },
+      "it": {
+        "value": "Modem",
+        "article": "il"
+      },
+      "ja": {
+        "value": "モデム",
+        "hiragana": "もでむ",
+        "katakana": "モデム",
+        "romanization": "modemu"
+      },
+      "ko": {
+        "value": "모뎀",
+        "romanization": "modem"
+      },
+      "lt": {
+        "value": "Modemas"
+      },
+      "lv": {
+        "value": "Modems"
+      },
+      "mn": {
+        "value": "Модем",
+        "romanization": "Modem"
+      },
+      "ms": {
+        "value": "Modem"
+      },
+      "nb": {
+        "value": "Modem",
+        "article": "et"
+      },
+      "nl": {
+        "value": "Modem",
+        "article": "het"
+      },
+      "pl": {
+        "value": "Modem"
+      },
+      "pt-BR": {
+        "value": "Modem",
+        "article": "o"
+      },
+      "pt-PT": {
+        "value": "Modem",
+        "article": "o"
+      },
+      "ro": {
+        "value": "Modem"
+      },
+      "ru": {
+        "value": "Модем",
+        "romanization": "Modem"
+      },
+      "sk": {
+        "value": "Modem"
+      },
+      "sl": {
+        "value": "Modem"
+      },
+      "sq": {
+        "value": "Modem"
+      },
+      "sv": {
+        "value": "Modem",
+        "article": "ett"
+      },
+      "sw": {
+        "value": "Modemu"
+      },
+      "th": {
+        "value": "โมเด็ม",
+        "romanization": "modem"
+      },
+      "tr": {
+        "value": "Modem"
+      },
+      "uk": {
+        "value": "Модем",
+        "romanization": "Modem"
+      },
+      "ur": {
+        "value": "موڈیم",
+        "romanization": "moḍem"
+      },
+      "uz": {
+        "value": "Modem"
+      },
+      "vi": {
+        "value": "Modem"
+      },
+      "zh": {
+        "value": "调制解调器",
+        "romanization": "tiáozhìjiětiáoqì"
+      }
+    }
+  }
+}

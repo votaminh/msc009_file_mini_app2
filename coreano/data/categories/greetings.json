@@ -1,0 +1,2767 @@
+{
+  "default": {
+    "hi": {
+      "ar": {
+        "value": "مرحبا",
+        "romanization": "marhaban"
+      },
+      "az": {
+        "value": "Salam"
+      },
+      "be": {
+        "value": "Прывітанне"
+      },
+      "bg": {
+        "value": "Здравей",
+        "romanization": "Zdravey"
+      },
+      "bn": {
+        "value": "হাই",
+        "romanization": "hai"
+      },
+      "ca": {
+        "value": "Hola"
+      },
+      "cs": {
+        "value": "Ahoj"
+      },
+      "da": {
+        "value": "Hej"
+      },
+      "de": {
+        "value": "Hallo"
+      },
+      "el": {
+        "value": "Γεια σου",
+        "romanization": "Geia sou"
+      },
+      "en": {
+        "value": "Hi"
+      },
+      "es": {
+        "value": "Hola"
+      },
+      "fa": {
+        "value": "سلام",
+        "romanization": "salam"
+      },
+      "fi": {
+        "value": "Hei"
+      },
+      "fil": {
+        "value": "Kumusta"
+      },
+      "fr": {
+        "value": "Salut"
+      },
+      "ga": {
+        "value": "Haigh"
+      },
+      "ha": {
+        "value": "Sannu"
+      },
+      "he": {
+        "value": "שלום",
+        "romanization": "shalom"
+      },
+      "hi": {
+        "value": "नमस्ते",
+        "romanization": "namaste"
+      },
+      "hu": {
+        "value": "Szia"
+      },
+      "hr": {
+        "value": "Bok"
+      },
+      "id": {
+        "value": "Hai"
+      },
+      "is": {
+        "value": "Hæ"
+      },
+      "it": {
+        "value": "Ciao"
+      },
+      "ja": {
+        "value": "やあ",
+        "hiragana": "やあ",
+        "katakana": "ヤア",
+        "romanization": "yā"
+      },
+      "ko": {
+        "value": "안녕하세요",
+        "description": "때와 상관없는 인사",
+        "romanization": "annyeonghaseyo"
+      },
+      "lt": {
+        "value": "Labas"
+      },
+      "lv": {
+        "value": "Sveiki"
+      },
+      "mn": {
+        "value": "Сайн уу",
+        "romanization": "Sayn uu"
+      },
+      "ms": {
+        "value": "Hai"
+      },
+      "nb": {
+        "value": "Hei"
+      },
+      "nl": {
+        "value": "Hallo"
+      },
+      "pl": {
+        "value": "Cześć"
+      },
+      "pt-BR": {
+        "value": "Oi"
+      },
+      "pt-PT": {
+        "value": "Olá"
+      },
+      "ro": {
+        "value": "Salut"
+      },
+      "ru": {
+        "value": "Привет",
+        "romanization": "Privet"
+      },
+      "sk": {
+        "value": "Ahoj"
+      },
+      "sl": {
+        "value": "Živjo"
+      },
+      "sq": {
+        "value": "Përshëndetje"
+      },
+      "sv": {
+        "value": "Hej"
+      },
+      "sw": {
+        "value": "Hujambo"
+      },
+      "th": {
+        "value": "สวัสดี",
+        "romanization": "sawatdi"
+      },
+      "tr": {
+        "value": "Selam"
+      },
+      "uk": {
+        "value": "Привіт",
+        "romanization": "Pryvit"
+      },
+      "ur": {
+        "value": "سلام",
+        "romanization": "salām"
+      },
+      "uz": {
+        "value": "Salom"
+      },
+      "vi": {
+        "value": "Xin chào"
+      },
+      "zh": {
+        "value": "你好",
+        "romanization": "nǐ hǎo"
+      }
+    },
+    "bye": {
+      "ar": {
+        "value": "وداعا",
+        "romanization": "wada'an"
+      },
+      "az": {
+        "value": "Hələlik"
+      },
+      "be": {
+        "value": "Пакуль"
+      },
+      "bg": {
+        "value": "Чао",
+        "romanization": "Chao"
+      },
+      "bn": {
+        "value": "বিদায়",
+        "romanization": "biday"
+      },
+      "ca": {
+        "value": "Adéu"
+      },
+      "cs": {
+        "value": "Čau"
+      },
+      "da": {
+        "value": "Hej hej"
+      },
+      "de": {
+        "value": "Tschüss"
+      },
+      "el": {
+        "value": "Αντίο",
+        "romanization": "Andio"
+      },
+      "en": {
+        "value": "Bye"
+      },
+      "es": {
+        "value": "Adiós"
+      },
+      "fa": {
+        "value": "خداحافظ",
+        "romanization": "khodahafez"
+      },
+      "fi": {
+        "value": "Hei hei"
+      },
+      "fil": {
+        "value": "Paalam"
+      },
+      "fr": {
+        "value": "Au revoir"
+      },
+      "ga": {
+        "value": "Slán"
+      },
+      "ha": {
+        "value": "Sai anjima"
+      },
+      "he": {
+        "value": "להתראות",
+        "romanization": "lehitra'ot"
+      },
+      "hi": {
+        "value": "अलविदा",
+        "romanization": "alvidā"
+      },
+      "hu": {
+        "value": "Viszlát"
+      },
+      "hr": {
+        "value": "Doviđenja"
+      },
+      "id": {
+        "value": "Sampai jumpa"
+      },
+      "is": {
+        "value": "Bless"
+      },
+      "it": {
+        "value": "Arrivederci"
+      },
+      "ja": {
+        "value": "さようなら",
+        "hiragana": "さようなら",
+        "katakana": "サヨウナラ",
+        "romanization": "sayōnara"
+      },
+      "ko": {
+        "value": "안녕히 가세요",
+        "romanization": "annyeonghi gaseyo"
+      },
+      "lt": {
+        "value": "Iki"
+      },
+      "lv": {
+        "value": "Atā"
+      },
+      "mn": {
+        "value": "Баяртай",
+        "romanization": "Bayartay"
+      },
+      "ms": {
+        "value": "Selamat tinggal"
+      },
+      "nb": {
+        "value": "Ha det"
+      },
+      "nl": {
+        "value": "Doei"
+      },
+      "pl": {
+        "value": "Na razie"
+      },
+      "pt-BR": {
+        "value": "Tchau"
+      },
+      "pt-PT": {
+        "value": "Adeus"
+      },
+      "ro": {
+        "value": "Pa"
+      },
+      "ru": {
+        "value": "Пока",
+        "romanization": "Poka"
+      },
+      "sk": {
+        "value": "Čau"
+      },
+      "sl": {
+        "value": "Adijo"
+      },
+      "sq": {
+        "value": "Mirupafshim"
+      },
+      "sv": {
+        "value": "Hej då"
+      },
+      "sw": {
+        "value": "Kwa heri"
+      },
+      "th": {
+        "value": "ลาก่อน",
+        "romanization": "la kon"
+      },
+      "tr": {
+        "value": "Hoşça kal"
+      },
+      "uk": {
+        "value": "Бувай",
+        "romanization": "Buvay"
+      },
+      "ur": {
+        "value": "خدا حافظ",
+        "romanization": "khudā hāfiz"
+      },
+      "uz": {
+        "value": "Xayr"
+      },
+      "vi": {
+        "value": "Tạm biệt"
+      },
+      "zh": {
+        "value": "再见",
+        "romanization": "zàijiàn"
+      }
+    },
+    "yes": {
+      "ar": {
+        "value": "نعم",
+        "romanization": "na'am"
+      },
+      "az": {
+        "value": "Bəli"
+      },
+      "be": {
+        "value": "Так"
+      },
+      "bg": {
+        "value": "Да",
+        "romanization": "Da"
+      },
+      "bn": {
+        "value": "হ্যাঁ",
+        "romanization": "han"
+      },
+      "ca": {
+        "value": "Sí"
+      },
+      "cs": {
+        "value": "Ano"
+      },
+      "da": {
+        "value": "Ja"
+      },
+      "de": {
+        "value": "Ja"
+      },
+      "el": {
+        "value": "Ναι",
+        "romanization": "Nai"
+      },
+      "en": {
+        "value": "Yes"
+      },
+      "es": {
+        "value": "Sí"
+      },
+      "fa": {
+        "value": "بله",
+        "romanization": "baleh"
+      },
+      "fi": {
+        "value": "Kyllä"
+      },
+      "fil": {
+        "value": "Oo"
+      },
+      "fr": {
+        "value": "Oui"
+      },
+      "ga": {
+        "value": "Is ea"
+      },
+      "ha": {
+        "value": "Eh"
+      },
+      "he": {
+        "value": "כן",
+        "romanization": "ken"
+      },
+      "hi": {
+        "value": "हाँ",
+        "romanization": "hān"
+      },
+      "hu": {
+        "value": "Igen"
+      },
+      "hr": {
+        "value": "Da"
+      },
+      "id": {
+        "value": "Ya"
+      },
+      "is": {
+        "value": "Já"
+      },
+      "it": {
+        "value": "Sì"
+      },
+      "ja": {
+        "value": "はい",
+        "hiragana": "はい",
+        "katakana": "ハイ",
+        "romanization": "hai"
+      },
+      "ko": {
+        "value": "네",
+        "romanization": "ne"
+      },
+      "lt": {
+        "value": "Taip"
+      },
+      "lv": {
+        "value": "Jā"
+      },
+      "mn": {
+        "value": "Тийм",
+        "romanization": "Tiym"
+      },
+      "ms": {
+        "value": "Ya"
+      },
+      "nb": {
+        "value": "Ja"
+      },
+      "nl": {
+        "value": "Ja"
+      },
+      "pl": {
+        "value": "Tak"
+      },
+      "pt-BR": {
+        "value": "Sim"
+      },
+      "pt-PT": {
+        "value": "Sim"
+      },
+      "ro": {
+        "value": "Da"
+      },
+      "ru": {
+        "value": "Да",
+        "romanization": "Da"
+      },
+      "sk": {
+        "value": "Áno"
+      },
+      "sl": {
+        "value": "Da"
+      },
+      "sq": {
+        "value": "Po"
+      },
+      "sv": {
+        "value": "Ja"
+      },
+      "sw": {
+        "value": "Ndiyo"
+      },
+      "th": {
+        "value": "ใช่",
+        "romanization": "chai"
+      },
+      "tr": {
+        "value": "Evet"
+      },
+      "uk": {
+        "value": "Так",
+        "romanization": "Tak"
+      },
+      "ur": {
+        "value": "جی ہاں",
+        "romanization": "jī hān"
+      },
+      "uz": {
+        "value": "Ha"
+      },
+      "vi": {
+        "value": "Vâng"
+      },
+      "zh": {
+        "value": "是",
+        "romanization": "shì"
+      }
+    },
+    "no": {
+      "ar": {
+        "value": "لا",
+        "romanization": "la"
+      },
+      "az": {
+        "value": "Xeyr"
+      },
+      "be": {
+        "value": "Не"
+      },
+      "bg": {
+        "value": "Не",
+        "romanization": "Ne"
+      },
+      "bn": {
+        "value": "না",
+        "romanization": "na"
+      },
+      "ca": {
+        "value": "No"
+      },
+      "cs": {
+        "value": "Ne"
+      },
+      "da": {
+        "value": "Nej"
+      },
+      "de": {
+        "value": "Nein"
+      },
+      "el": {
+        "value": "Όχι",
+        "romanization": "Ochi"
+      },
+      "en": {
+        "value": "No"
+      },
+      "es": {
+        "value": "No"
+      },
+      "fa": {
+        "value": "نه",
+        "romanization": "nah"
+      },
+      "fi": {
+        "value": "Ei"
+      },
+      "fil": {
+        "value": "Hindi"
+      },
+      "fr": {
+        "value": "Non"
+      },
+      "ga": {
+        "value": "Ní hea"
+      },
+      "ha": {
+        "value": "A’a"
+      },
+      "he": {
+        "value": "לא",
+        "romanization": "lo"
+      },
+      "hi": {
+        "value": "नहीं",
+        "romanization": "nahīn"
+      },
+      "hu": {
+        "value": "Nem"
+      },
+      "hr": {
+        "value": "Ne"
+      },
+      "id": {
+        "value": "Tidak"
+      },
+      "is": {
+        "value": "Nei"
+      },
+      "it": {
+        "value": "No"
+      },
+      "ja": {
+        "value": "いいえ",
+        "hiragana": "いいえ",
+        "katakana": "イイエ",
+        "romanization": "iie"
+      },
+      "ko": {
+        "value": "아니요",
+        "romanization": "aniyo"
+      },
+      "lt": {
+        "value": "Ne"
+      },
+      "lv": {
+        "value": "Nē"
+      },
+      "mn": {
+        "value": "Үгүй",
+        "romanization": "Ügüy"
+      },
+      "ms": {
+        "value": "Tidak"
+      },
+      "nb": {
+        "value": "Nei"
+      },
+      "nl": {
+        "value": "Nee"
+      },
+      "pl": {
+        "value": "Nie"
+      },
+      "pt-BR": {
+        "value": "Não"
+      },
+      "pt-PT": {
+        "value": "Não"
+      },
+      "ro": {
+        "value": "Nu"
+      },
+      "ru": {
+        "value": "Нет",
+        "romanization": "Net"
+      },
+      "sk": {
+        "value": "Nie"
+      },
+      "sl": {
+        "value": "Ne"
+      },
+      "sq": {
+        "value": "Jo"
+      },
+      "sv": {
+        "value": "Nej"
+      },
+      "sw": {
+        "value": "Hapana"
+      },
+      "th": {
+        "value": "ไม่",
+        "romanization": "mai"
+      },
+      "tr": {
+        "value": "Hayır"
+      },
+      "uk": {
+        "value": "Ні",
+        "romanization": "Ni"
+      },
+      "ur": {
+        "value": "نہیں",
+        "romanization": "nahīn"
+      },
+      "uz": {
+        "value": "Yo‘q"
+      },
+      "vi": {
+        "value": "Không"
+      },
+      "zh": {
+        "value": "不",
+        "romanization": "bù"
+      }
+    },
+    "please": {
+      "ar": {
+        "value": "رجاء",
+        "romanization": "raja'"
+      },
+      "az": {
+        "value": "Zəhmət olmasa"
+      },
+      "be": {
+        "value": "Калі ласка"
+      },
+      "bg": {
+        "value": "Моля",
+        "romanization": "Molya"
+      },
+      "bn": {
+        "value": "অনুগ্রহ করে",
+        "romanization": "onugroho kore"
+      },
+      "ca": {
+        "value": "Si us plau"
+      },
+      "cs": {
+        "value": "Prosím"
+      },
+      "da": {
+        "value": "Vær så venlig"
+      },
+      "de": {
+        "value": "Bitte"
+      },
+      "el": {
+        "value": "Παρακαλώ",
+        "romanization": "Parakalo"
+      },
+      "en": {
+        "value": "Please"
+      },
+      "es": {
+        "value": "Por favor"
+      },
+      "fa": {
+        "value": "لطفاً",
+        "romanization": "lotfan"
+      },
+      "fi": {
+        "value": "Kiitos",
+        "description": "pyynnön lopussa"
+      },
+      "fil": {
+        "value": "Pakiusap"
+      },
+      "fr": {
+        "value": "S’il vous plaît"
+      },
+      "ga": {
+        "value": "Le do thoil"
+      },
+      "ha": {
+        "value": "Don Allah"
+      },
+      "he": {
+        "value": "בבקשה",
+        "romanization": "bevakasha"
+      },
+      "hi": {
+        "value": "कृपया",
+        "romanization": "kripayā"
+      },
+      "hu": {
+        "value": "Kérlek"
+      },
+      "hr": {
+        "value": "Molim"
+      },
+      "id": {
+        "value": "Tolong"
+      },
+      "is": {
+        "value": "Vinsamlegast"
+      },
+      "it": {
+        "value": "Per favore"
+      },
+      "ja": {
+        "value": "お願いします",
+        "hiragana": "おねがいします",
+        "katakana": "オネガイシマス",
+        "kanji": "お願いします",
+        "romanization": "onegai shimasu"
+      },
+      "ko": {
+        "value": "주세요",
+        "romanization": "juseyo"
+      },
+      "lt": {
+        "value": "Prašau"
+      },
+      "lv": {
+        "value": "Lūdzu"
+      },
+      "mn": {
+        "value": "Гуйя",
+        "romanization": "Guyya"
+      },
+      "ms": {
+        "value": "Sila"
+      },
+      "nb": {
+        "value": "Vær så snill"
+      },
+      "nl": {
+        "value": "Alsjeblieft"
+      },
+      "pl": {
+        "value": "Proszę"
+      },
+      "pt-BR": {
+        "value": "Por favor"
+      },
+      "pt-PT": {
+        "value": "Por favor"
+      },
+      "ro": {
+        "value": "Vă rog"
+      },
+      "ru": {
+        "value": "Пожалуйста",
+        "romanization": "Pozhaluysta"
+      },
+      "sk": {
+        "value": "Prosím"
+      },
+      "sl": {
+        "value": "Prosim"
+      },
+      "sq": {
+        "value": "Ju lutem"
+      },
+      "sv": {
+        "value": "Snälla"
+      },
+      "sw": {
+        "value": "Tafadhali"
+      },
+      "th": {
+        "value": "กรุณา",
+        "romanization": "karuna"
+      },
+      "tr": {
+        "value": "Lütfen"
+      },
+      "uk": {
+        "value": "Будь ласка",
+        "romanization": "Bud laska"
+      },
+      "ur": {
+        "value": "براہ مہربانی",
+        "romanization": "barāh-e-mehrbānī"
+      },
+      "uz": {
+        "value": "Iltimos"
+      },
+      "vi": {
+        "value": "Làm ơn"
+      },
+      "zh": {
+        "value": "请",
+        "romanization": "qǐng"
+      },
+      "not_applicable_to": [
+        "fi"
+      ]
+    },
+    "thank_you": {
+      "ar": {
+        "value": "شكرا",
+        "romanization": "shukran"
+      },
+      "az": {
+        "value": "Təşəkkür edirəm"
+      },
+      "be": {
+        "value": "Дзякуй"
+      },
+      "bg": {
+        "value": "Благодаря",
+        "romanization": "Blagodarya"
+      },
+      "bn": {
+        "value": "ধন্যবাদ",
+        "romanization": "dhonnobad"
+      },
+      "ca": {
+        "value": "Gràcies"
+      },
+      "cs": {
+        "value": "Děkuji"
+      },
+      "da": {
+        "value": "Tak"
+      },
+      "de": {
+        "value": "Danke"
+      },
+      "el": {
+        "value": "Ευχαριστώ",
+        "romanization": "Efcharisto"
+      },
+      "en": {
+        "value": "Thank you"
+      },
+      "es": {
+        "value": "Gracias"
+      },
+      "fa": {
+        "value": "ممنون",
+        "romanization": "mamnun"
+      },
+      "fi": {
+        "value": "Kiitos"
+      },
+      "fil": {
+        "value": "Salamat"
+      },
+      "fr": {
+        "value": "Merci"
+      },
+      "ga": {
+        "value": "Go raibh maith agat"
+      },
+      "ha": {
+        "value": "Na gode"
+      },
+      "he": {
+        "value": "תודה",
+        "romanization": "toda"
+      },
+      "hi": {
+        "value": "धन्यवाद",
+        "romanization": "dhanyavād"
+      },
+      "hu": {
+        "value": "Köszönöm"
+      },
+      "hr": {
+        "value": "Hvala"
+      },
+      "id": {
+        "value": "Terima kasih"
+      },
+      "is": {
+        "value": "Takk"
+      },
+      "it": {
+        "value": "Grazie"
+      },
+      "ja": {
+        "value": "ありがとう",
+        "hiragana": "ありがとう",
+        "katakana": "アリガトウ",
+        "kanji": "有難う",
+        "romanization": "arigatō"
+      },
+      "ko": {
+        "value": "감사합니다",
+        "romanization": "gamsahamnida"
+      },
+      "lt": {
+        "value": "Ačiū"
+      },
+      "lv": {
+        "value": "Paldies"
+      },
+      "mn": {
+        "value": "Баярлалаа",
+        "romanization": "Bayarlalaa"
+      },
+      "ms": {
+        "value": "Terima kasih"
+      },
+      "nb": {
+        "value": "Takk"
+      },
+      "nl": {
+        "value": "Dank je wel"
+      },
+      "pl": {
+        "value": "Dziękuję"
+      },
+      "pt-BR": {
+        "value": "Obrigado"
+      },
+      "pt-PT": {
+        "value": "Obrigado"
+      },
+      "ro": {
+        "value": "Mulțumesc"
+      },
+      "ru": {
+        "value": "Спасибо",
+        "romanization": "Spasibo"
+      },
+      "sk": {
+        "value": "Ďakujem"
+      },
+      "sl": {
+        "value": "Hvala"
+      },
+      "sq": {
+        "value": "Faleminderit"
+      },
+      "sv": {
+        "value": "Tack"
+      },
+      "sw": {
+        "value": "Asante"
+      },
+      "th": {
+        "value": "ขอบคุณ",
+        "romanization": "khop khun"
+      },
+      "tr": {
+        "value": "Teşekkürler"
+      },
+      "uk": {
+        "value": "Дякую",
+        "romanization": "Dyakuyu"
+      },
+      "ur": {
+        "value": "شکریہ",
+        "romanization": "shukriya"
+      },
+      "uz": {
+        "value": "Rahmat"
+      },
+      "vi": {
+        "value": "Cảm ơn"
+      },
+      "zh": {
+        "value": "谢谢",
+        "romanization": "xièxiè"
+      }
+    },
+    "youre_welcome": {
+      "ar": {
+        "value": "على الرحب والسعة",
+        "romanization": "ala ar-rahbi wa as-sa'a"
+      },
+      "az": {
+        "value": "Dəyməz"
+      },
+      "be": {
+        "value": "Няма за што"
+      },
+      "bg": {
+        "value": "Няма за какво",
+        "romanization": "Nyama za kakvo"
+      },
+      "bn": {
+        "value": "ধন্যবাদের কিছু নেই",
+        "romanization": "dhonnobader kichhu nei"
+      },
+      "ca": {
+        "value": "De res"
+      },
+      "cs": {
+        "value": "Není zač"
+      },
+      "da": {
+        "value": "Det var så lidt"
+      },
+      "de": {
+        "value": "Gern geschehen"
+      },
+      "el": {
+        "value": "Παρακαλώ",
+        "romanization": "Parakalo"
+      },
+      "en": {
+        "value": "You’re welcome"
+      },
+      "es": {
+        "value": "De nada"
+      },
+      "fa": {
+        "value": "خواهش می‌کنم",
+        "romanization": "khahesh mikonam"
+      },
+      "fi": {
+        "value": "Ei kestä"
+      },
+      "fil": {
+        "value": "Walang anuman"
+      },
+      "fr": {
+        "value": "De rien"
+      },
+      "ga": {
+        "value": "Tá fáilte romhat"
+      },
+      "ha": {
+        "value": "Ba komai"
+      },
+      "he": {
+        "value": "אין בעד מה",
+        "romanization": "ein be'ad ma"
+      },
+      "hi": {
+        "value": "कोई बात नहीं",
+        "romanization": "koī bāt nahīn"
+      },
+      "hu": {
+        "value": "Szívesen"
+      },
+      "hr": {
+        "value": "Nema na čemu"
+      },
+      "id": {
+        "value": "Sama-sama"
+      },
+      "is": {
+        "value": "Ekkert að þakka"
+      },
+      "it": {
+        "value": "Prego"
+      },
+      "ja": {
+        "value": "どういたしまして",
+        "hiragana": "どういたしまして",
+        "katakana": "ドウイタシマシテ",
+        "romanization": "dō itashimashite"
+      },
+      "ko": {
+        "value": "천만에요",
+        "romanization": "cheonmaneyo"
+      },
+      "lt": {
+        "value": "Prašom"
+      },
+      "lv": {
+        "value": "Nav par ko"
+      },
+      "mn": {
+        "value": "Зүгээр дээ",
+        "romanization": "Zügeer dee"
+      },
+      "ms": {
+        "value": "Sama-sama"
+      },
+      "nb": {
+        "value": "Bare hyggelig"
+      },
+      "nl": {
+        "value": "Graag gedaan"
+      },
+      "pl": {
+        "value": "Nie ma za co"
+      },
+      "pt-BR": {
+        "value": "De nada"
+      },
+      "pt-PT": {
+        "value": "De nada"
+      },
+      "ro": {
+        "value": "Cu plăcere"
+      },
+      "ru": {
+        "value": "Не за что",
+        "romanization": "Ne za chto"
+      },
+      "sk": {
+        "value": "Nie je za čo"
+      },
+      "sl": {
+        "value": "Ni za kaj"
+      },
+      "sq": {
+        "value": "S'ka përse"
+      },
+      "sv": {
+        "value": "Ingen orsak"
+      },
+      "sw": {
+        "value": "Karibu sana"
+      },
+      "th": {
+        "value": "ไม่เป็นไร",
+        "romanization": "mai pen rai"
+      },
+      "tr": {
+        "value": "Rica ederim"
+      },
+      "uk": {
+        "value": "Нема за що",
+        "romanization": "Nema za shcho"
+      },
+      "ur": {
+        "value": "کوئی بات نہیں",
+        "romanization": "koī bāt nahīn"
+      },
+      "uz": {
+        "value": "Arzimaydi"
+      },
+      "vi": {
+        "value": "Không có gì"
+      },
+      "zh": {
+        "value": "不客气",
+        "romanization": "bù kèqì"
+      }
+    },
+    "sorry": {
+      "ar": {
+        "value": "آسف",
+        "romanization": "asif"
+      },
+      "az": {
+        "value": "Üzr istəyirəm"
+      },
+      "be": {
+        "value": "Прабачце"
+      },
+      "bg": {
+        "value": "Съжалявам",
+        "romanization": "Sazhalyavam"
+      },
+      "bn": {
+        "value": "দুঃখিত",
+        "romanization": "duhkhito"
+      },
+      "ca": {
+        "value": "Ho sento"
+      },
+      "cs": {
+        "value": "Omlouvám se"
+      },
+      "da": {
+        "value": "Undskyld"
+      },
+      "de": {
+        "value": "Es tut mir leid"
+      },
+      "el": {
+        "value": "Συγγνώμη",
+        "romanization": "Syngnomi"
+      },
+      "en": {
+        "value": "Sorry"
+      },
+      "es": {
+        "value": "Lo siento"
+      },
+      "fa": {
+        "value": "متأسفم",
+        "romanization": "mote'assefam"
+      },
+      "fi": {
+        "value": "Anteeksi",
+        "description": "käytetään pyytäessä anteeksi jotain"
+      },
+      "fil": {
+        "value": "Pasensya na"
+      },
+      "fr": {
+        "value": "Désolé"
+      },
+      "ga": {
+        "value": "Tá brón orm"
+      },
+      "ha": {
+        "value": "Yi hakuri"
+      },
+      "he": {
+        "value": "מצטער",
+        "romanization": "mitsta'er"
+      },
+      "hi": {
+        "value": "क्षमा कीजिए",
+        "romanization": "kshamā kījiye"
+      },
+      "hu": {
+        "value": "Bocsánat"
+      },
+      "hr": {
+        "value": "Žao mi je"
+      },
+      "id": {
+        "value": "Maaf"
+      },
+      "is": {
+        "value": "Fyrirgefðu"
+      },
+      "it": {
+        "value": "Scusa"
+      },
+      "ja": {
+        "value": "ごめんなさい",
+        "hiragana": "ごめんなさい",
+        "katakana": "ゴメンナサイ",
+        "kanji": "御免なさい",
+        "romanization": "gomennasai"
+      },
+      "ko": {
+        "value": "미안해요",
+        "romanization": "mianhaeyo"
+      },
+      "lt": {
+        "value": "Atsiprašau",
+        "description": "atsiprašymas / gailestis"
+      },
+      "lv": {
+        "value": "Piedodiet"
+      },
+      "mn": {
+        "value": "Уучлаарай",
+        "description": "уучлал хүсэх / гэмших",
+        "romanization": "Uuchlaaray"
+      },
+      "ms": {
+        "value": "Maaf"
+      },
+      "nb": {
+        "value": "Unnskyld"
+      },
+      "nl": {
+        "value": "Sorry"
+      },
+      "pl": {
+        "value": "Przepraszam",
+        "description": "Coś, co mówisz, gdy zrobiłeś coś złego"
+      },
+      "pt-BR": {
+        "value": "Desculpe"
+      },
+      "pt-PT": {
+        "value": "Desculpe"
+      },
+      "ro": {
+        "value": "Îmi pare rău"
+      },
+      "ru": {
+        "value": "Простите",
+        "romanization": "Prostite"
+      },
+      "sk": {
+        "value": "Prepáč"
+      },
+      "sl": {
+        "value": "Žal mi je"
+      },
+      "sq": {
+        "value": "Më fal"
+      },
+      "sv": {
+        "value": "Förlåt"
+      },
+      "sw": {
+        "value": "Samahani",
+        "description": "Kuomba msamaha kwa kosa"
+      },
+      "th": {
+        "value": "ขอโทษ",
+        "description": "ใช้เมื่อขอโทษ",
+        "romanization": "kho thot"
+      },
+      "tr": {
+        "value": "Özür dilerim"
+      },
+      "uk": {
+        "value": "Вибачте",
+        "romanization": "Vybachte"
+      },
+      "ur": {
+        "value": "معذرت",
+        "romanization": "māzrat"
+      },
+      "uz": {
+        "value": "Uzr"
+      },
+      "vi": {
+        "value": "Xin lỗi",
+        "description": "khi xin lỗi về một lỗi lầm"
+      },
+      "zh": {
+        "value": "对不起",
+        "romanization": "duìbùqǐ"
+      },
+      "not_applicable_to": [
+        "fi",
+        "lt",
+        "mn",
+        "pl",
+        "sw",
+        "th",
+        "vi"
+      ]
+    },
+    "excuse_me": {
+      "ar": {
+        "value": "عفوا",
+        "romanization": "afwan"
+      },
+      "az": {
+        "value": "Bağışlayın"
+      },
+      "be": {
+        "value": "Выбачайце"
+      },
+      "bg": {
+        "value": "Извинете",
+        "romanization": "Izvinete"
+      },
+      "bn": {
+        "value": "মাফ করবেন",
+        "romanization": "maph korben"
+      },
+      "ca": {
+        "value": "Perdó"
+      },
+      "cs": {
+        "value": "Promiňte"
+      },
+      "da": {
+        "value": "Undskyld mig"
+      },
+      "de": {
+        "value": "Entschuldigung"
+      },
+      "el": {
+        "value": "Με συγχωρείτε",
+        "romanization": "Me synchoreite"
+      },
+      "en": {
+        "value": "Excuse me"
+      },
+      "es": {
+        "value": "Perdona"
+      },
+      "fa": {
+        "value": "ببخشید",
+        "romanization": "bebakhshid"
+      },
+      "fi": {
+        "value": "Anteeksi",
+        "description": "tapana saada kohteliaasti jonkun huomio"
+      },
+      "fil": {
+        "value": "Paumanhin"
+      },
+      "fr": {
+        "value": "Excusez-moi"
+      },
+      "ga": {
+        "value": "Gabh mo leithscéal"
+      },
+      "ha": {
+        "value": "Gafara dai"
+      },
+      "he": {
+        "value": "סליחה",
+        "romanization": "slikha"
+      },
+      "hi": {
+        "value": "माफ़ कीजिए",
+        "romanization": "māf kījiye"
+      },
+      "hu": {
+        "value": "Elnézést"
+      },
+      "hr": {
+        "value": "Oprostite"
+      },
+      "id": {
+        "value": "Permisi"
+      },
+      "is": {
+        "value": "Afsakið"
+      },
+      "it": {
+        "value": "Mi scusi"
+      },
+      "ja": {
+        "value": "すみません",
+        "hiragana": "すみません",
+        "katakana": "スミマセン",
+        "kanji": "済みません",
+        "romanization": "sumimasen"
+      },
+      "ko": {
+        "value": "실례합니다",
+        "romanization": "sillyehamnida"
+      },
+      "lt": {
+        "value": "Atsiprašau",
+        "description": "mandagus kreipinys / dėmesiui atkreipti"
+      },
+      "lv": {
+        "value": "Atvainojiet"
+      },
+      "mn": {
+        "value": "Уучлаарай",
+        "description": "анхаарал татах / зам тавих",
+        "romanization": "Uuchlaaray"
+      },
+      "ms": {
+        "value": "Tumpang lalu"
+      },
+      "nb": {
+        "value": "Unnskyld meg"
+      },
+      "nl": {
+        "value": "Pardon"
+      },
+      "pl": {
+        "value": "Przepraszam",
+        "description": "Grzecznie zwrócić czyjąś uwagę"
+      },
+      "pt-BR": {
+        "value": "Com licença"
+      },
+      "pt-PT": {
+        "value": "Com licença"
+      },
+      "ro": {
+        "value": "Scuzați-mă"
+      },
+      "ru": {
+        "value": "Извините",
+        "romanization": "Izvinite"
+      },
+      "sk": {
+        "value": "Prepáčte"
+      },
+      "sl": {
+        "value": "Oprostite"
+      },
+      "sq": {
+        "value": "Më falni"
+      },
+      "sv": {
+        "value": "Ursäkta mig"
+      },
+      "sw": {
+        "value": "Samahani",
+        "description": "Kuomba nafasi au kuvuta usikivu"
+      },
+      "th": {
+        "value": "ขอโทษ",
+        "description": "ใช้เมื่อขออนุญาต",
+        "romanization": "kho thot"
+      },
+      "tr": {
+        "value": "Affedersiniz"
+      },
+      "uk": {
+        "value": "Перепрошую",
+        "romanization": "Pereproshuyu"
+      },
+      "ur": {
+        "value": "معاف کیجیے گا",
+        "romanization": "māf kījiye gā"
+      },
+      "uz": {
+        "value": "Kechirasiz"
+      },
+      "vi": {
+        "value": "Xin lỗi",
+        "description": "khi muốn thu hút sự chú ý hoặc xin phép"
+      },
+      "zh": {
+        "value": "打扰一下",
+        "romanization": "dǎrǎo yīxià"
+      },
+      "not_applicable_to": [
+        "fi",
+        "lt",
+        "mn",
+        "pl",
+        "sw",
+        "th",
+        "vi"
+      ]
+    },
+    "excuse_me_sorry": {
+      "ar": {
+        "value": "عفوا/آسف",
+        "romanization": "afwan/asif"
+      },
+      "az": {
+        "value": "Bağışlayın/Üzr istəyirəm"
+      },
+      "be": {
+        "value": "Выбачайце/Прабачце"
+      },
+      "bg": {
+        "value": "Извинете/Съжалявам",
+        "romanization": "Izvinete/Sazhalyavam"
+      },
+      "bn": {
+        "value": "মাফ করবেন/দুঃখিত",
+        "romanization": "maph korben/duhkhito"
+      },
+      "ca": {
+        "value": "Perdó/Ho sento"
+      },
+      "cs": {
+        "value": "Promiňte/Omlouvám se"
+      },
+      "da": {
+        "value": "Undskyld mig/Undskyld"
+      },
+      "de": {
+        "value": "Entschuldigung/Es tut mir leid"
+      },
+      "el": {
+        "value": "Με συγχωρείτε/Συγγνώμη",
+        "romanization": "Me synchoreite/Syngnomi"
+      },
+      "en": {
+        "value": "Excuse me/Sorry"
+      },
+      "es": {
+        "value": "Perdona/Lo siento"
+      },
+      "fa": {
+        "value": "ببخشید/متأسفم",
+        "romanization": "bebakhshid/mote'assefam"
+      },
+      "fi": {
+        "value": "Anteeksi"
+      },
+      "fil": {
+        "value": "Paumanhin/Pasensya na"
+      },
+      "fr": {
+        "value": "Excusez-moi/Désolé"
+      },
+      "ga": {
+        "value": "Gabh mo leithscéal/Tá brón orm"
+      },
+      "ha": {
+        "value": "Gafara dai/Yi hakuri"
+      },
+      "he": {
+        "value": "סליחה/מצטער",
+        "romanization": "slikha/mitsta'er"
+      },
+      "hi": {
+        "value": "माफ़ कीजिए/क्षमा कीजिए",
+        "romanization": "māf kījiye/kshamā kījiye"
+      },
+      "hu": {
+        "value": "Elnézést/Bocsánat"
+      },
+      "hr": {
+        "value": "Oprostite/Žao mi je"
+      },
+      "id": {
+        "value": "Permisi/Maaf"
+      },
+      "is": {
+        "value": "Afsakið/Fyrirgefðu"
+      },
+      "it": {
+        "value": "Mi scusi/Scusa"
+      },
+      "ja": {
+        "value": "すみません/ごめんなさい",
+        "hiragana": "すみません/ごめんなさい",
+        "katakana": "スミマセン/ゴメンナサイ",
+        "kanji": "済みません/御免なさい",
+        "romanization": "sumimasen/gomennasai"
+      },
+      "ko": {
+        "value": "실례합니다/미안해요",
+        "romanization": "sillyehamnida/mianhaeyo"
+      },
+      "lt": {
+        "value": "Atsiprašau"
+      },
+      "lv": {
+        "value": "Atvainojiet/Piedodiet"
+      },
+      "mn": {
+        "value": "Уучлаарай",
+        "romanization": "Uuchlaaray"
+      },
+      "ms": {
+        "value": "Tumpang lalu/Maaf"
+      },
+      "nb": {
+        "value": "Unnskyld meg/Unnskyld"
+      },
+      "nl": {
+        "value": "Pardon/Sorry"
+      },
+      "pl": {
+        "value": "Przepraszam"
+      },
+      "pt-BR": {
+        "value": "Com licença/Desculpe"
+      },
+      "pt-PT": {
+        "value": "Com licença/Desculpe"
+      },
+      "ro": {
+        "value": "Scuzați-mă/Îmi pare rău"
+      },
+      "ru": {
+        "value": "Извините/Простите",
+        "romanization": "Izvinite/Prostite"
+      },
+      "sk": {
+        "value": "Prepáčte/Prepáč"
+      },
+      "sl": {
+        "value": "Oprostite/Žal mi je"
+      },
+      "sq": {
+        "value": "Më falni/Më fal"
+      },
+      "sv": {
+        "value": "Ursäkta mig/Förlåt"
+      },
+      "sw": {
+        "value": "Samahani"
+      },
+      "th": {
+        "value": "ขอโทษ",
+        "romanization": "kho thot"
+      },
+      "tr": {
+        "value": "Affedersiniz/Özür dilerim"
+      },
+      "uk": {
+        "value": "Перепрошую/Вибачте",
+        "romanization": "Pereproshuyu/Vybachte"
+      },
+      "ur": {
+        "value": "معاف کیجیے گا/معذرت",
+        "romanization": "māf kījiye gā/māzrat"
+      },
+      "uz": {
+        "value": "Kechirasiz/Uzr"
+      },
+      "vi": {
+        "value": "Xin lỗi"
+      },
+      "zh": {
+        "value": "打扰一下/对不起",
+        "romanization": "dǎrǎo yīxià/duìbùqǐ"
+      },
+      "not_applicable_to": [
+        "ar",
+        "az",
+        "be",
+        "bg",
+        "bn",
+        "ca",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fa",
+        "fil",
+        "fr",
+        "ga",
+        "ha",
+        "he",
+        "hi",
+        "hu",
+        "hr",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "ko",
+        "lv",
+        "ms",
+        "nb",
+        "nl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sq",
+        "sv",
+        "tr",
+        "uk",
+        "ur",
+        "uz",
+        "zh"
+      ]
+    },
+    "good_morning": {
+      "ar": {
+        "value": "صباح الخير",
+        "romanization": "sabah al-khayr"
+      },
+      "az": {
+        "value": "Sabahınız xeyir"
+      },
+      "be": {
+        "value": "Добрай раніцы"
+      },
+      "bg": {
+        "value": "Добро утро",
+        "romanization": "Dobro utro"
+      },
+      "bn": {
+        "value": "শুভ সকাল",
+        "romanization": "shubho sokal"
+      },
+      "ca": {
+        "value": "Bon dia"
+      },
+      "cs": {
+        "value": "Dobré ráno"
+      },
+      "da": {
+        "value": "Godmorgen"
+      },
+      "de": {
+        "value": "Guten Morgen"
+      },
+      "el": {
+        "value": "Καλημέρα",
+        "romanization": "Kalimera"
+      },
+      "en": {
+        "value": "Good morning"
+      },
+      "es": {
+        "value": "Buenos días"
+      },
+      "fa": {
+        "value": "صبح بخیر",
+        "romanization": "sobh bekheir"
+      },
+      "fi": {
+        "value": "Hyvää huomenta"
+      },
+      "fil": {
+        "value": "Magandang umaga"
+      },
+      "fr": {
+        "value": "Bonjour",
+        "description": "Matinée"
+      },
+      "ga": {
+        "value": "Maidin mhaith"
+      },
+      "ha": {
+        "value": "Barka da safiya"
+      },
+      "he": {
+        "value": "בוקר טוב",
+        "romanization": "boker tov"
+      },
+      "hi": {
+        "value": "सुप्रभात",
+        "romanization": "suprabhāt"
+      },
+      "hu": {
+        "value": "Jó reggelt"
+      },
+      "hr": {
+        "value": "Dobro jutro"
+      },
+      "id": {
+        "value": "Selamat pagi"
+      },
+      "is": {
+        "value": "Góðan daginn",
+        "description": "Morgunn"
+      },
+      "it": {
+        "value": "Buongiorno"
+      },
+      "ja": {
+        "value": "おはよう",
+        "hiragana": "おはよう",
+        "katakana": "オハヨウ",
+        "kanji": "お早う",
+        "romanization": "ohayō"
+      },
+      "ko": {
+        "value": "안녕하세요",
+        "description": "아침 인사",
+        "romanization": "annyeonghaseyo"
+      },
+      "lt": {
+        "value": "Labas rytas"
+      },
+      "lv": {
+        "value": "Labrīt"
+      },
+      "mn": {
+        "value": "Өглөөний мэнд",
+        "romanization": "Öglööniy mend"
+      },
+      "ms": {
+        "value": "Selamat pagi"
+      },
+      "nb": {
+        "value": "God morgen"
+      },
+      "nl": {
+        "value": "Goedemorgen"
+      },
+      "pl": {
+        "value": "Dzień dobry",
+        "description": "rano"
+      },
+      "pt-BR": {
+        "value": "Bom dia"
+      },
+      "pt-PT": {
+        "value": "Bom dia"
+      },
+      "ro": {
+        "value": "Bună dimineața"
+      },
+      "ru": {
+        "value": "Доброе утро",
+        "romanization": "Dobroye utro"
+      },
+      "sk": {
+        "value": "Dobré ráno"
+      },
+      "sl": {
+        "value": "Dobro jutro"
+      },
+      "sq": {
+        "value": "Mirëmëngjes"
+      },
+      "sv": {
+        "value": "God morgon"
+      },
+      "sw": {
+        "value": "Habari za asubuhi"
+      },
+      "th": {
+        "value": "อรุณสวัสดิ์",
+        "romanization": "arunsawat"
+      },
+      "tr": {
+        "value": "Günaydın"
+      },
+      "uk": {
+        "value": "Доброго ранку",
+        "romanization": "Dobroho ranku"
+      },
+      "ur": {
+        "value": "صبح بخیر",
+        "romanization": "subah bakhair"
+      },
+      "uz": {
+        "value": "Xayrli tong"
+      },
+      "vi": {
+        "value": "Chào buổi sáng"
+      },
+      "zh": {
+        "value": "早上好",
+        "romanization": "zǎoshang hǎo"
+      },
+      "not_applicable_to": [
+        "fr",
+        "is",
+        "ko",
+        "pl"
+      ]
+    },
+    "good_morning_afternoon": {
+      "ar": {
+        "value": "صباح الخير/مساء الخير",
+        "romanization": "sabah al-khayr/masa' al-khayr"
+      },
+      "az": {
+        "value": "Sabahınız xeyir/Günortanız xeyir"
+      },
+      "be": {
+        "value": "Добрай раніцы/Добры дзень"
+      },
+      "bg": {
+        "value": "Добро утро/Добър ден",
+        "romanization": "Dobro utro/Dobar den"
+      },
+      "bn": {
+        "value": "শুভ সকাল/শুভ অপরাহ্ণ",
+        "romanization": "shubho sokal/shubho oporahno"
+      },
+      "ca": {
+        "value": "Bon dia/Bona tarda"
+      },
+      "cs": {
+        "value": "Dobré ráno/Dobrý den"
+      },
+      "da": {
+        "value": "Godmorgen/God eftermiddag"
+      },
+      "de": {
+        "value": "Guten Morgen/Guten Tag"
+      },
+      "el": {
+        "value": "Καλημέρα/Καλησπέρα",
+        "romanization": "Kalimera/Kalispera"
+      },
+      "en": {
+        "value": "Good morning/Good afternoon"
+      },
+      "es": {
+        "value": "Buenos días/Buenas tardes"
+      },
+      "fa": {
+        "value": "صبح بخیر/بعد از ظهر بخیر",
+        "romanization": "sobh bekheir/ba'd az zohr bekheir"
+      },
+      "fi": {
+        "value": "Hyvää huomenta/Hyvää päivää"
+      },
+      "fil": {
+        "value": "Magandang umaga/Magandang hapon"
+      },
+      "fr": {
+        "value": "Bonjour"
+      },
+      "ga": {
+        "value": "Maidin mhaith/Tráthnóna maith"
+      },
+      "ha": {
+        "value": "Barka da safiya/Barka da rana"
+      },
+      "he": {
+        "value": "בוקר טוב/צהריים טובים",
+        "romanization": "boker tov/tsohorayim tovim"
+      },
+      "hi": {
+        "value": "सुप्रभात/शुभ दोपहर",
+        "romanization": "suprabhāt/shubh dopahar"
+      },
+      "hu": {
+        "value": "Jó reggelt/Jó napot"
+      },
+      "hr": {
+        "value": "Dobro jutro/Dobar dan"
+      },
+      "id": {
+        "value": "Selamat pagi/Selamat sore"
+      },
+      "is": {
+        "value": "Góðan daginn"
+      },
+      "it": {
+        "value": "Buongiorno/Buon pomeriggio"
+      },
+      "ja": {
+        "value": "おはよう/こんにちは",
+        "hiragana": "おはよう/こんにちは",
+        "katakana": "オハヨウ/コンニチハ",
+        "kanji": "お早う/今日は",
+        "romanization": "ohayō/konnichiwa"
+      },
+      "ko": {
+        "value": "안녕하세요",
+        "description": "아침과 오후 인사",
+        "romanization": "annyeonghaseyo"
+      },
+      "lt": {
+        "value": "Labas rytas/Laba diena"
+      },
+      "lv": {
+        "value": "Labrīt/Labdien"
+      },
+      "mn": {
+        "value": "Өглөөний мэнд/Өдрийн мэнд",
+        "romanization": "Öglööniy mend/Ödriyn mend"
+      },
+      "ms": {
+        "value": "Selamat pagi/Selamat tengah hari"
+      },
+      "nb": {
+        "value": "God morgen/God ettermiddag"
+      },
+      "nl": {
+        "value": "Goedemorgen/Goedemiddag"
+      },
+      "pl": {
+        "value": "Dzień dobry"
+      },
+      "pt-BR": {
+        "value": "Bom dia/Boa tarde"
+      },
+      "pt-PT": {
+        "value": "Bom dia/Boa tarde"
+      },
+      "ro": {
+        "value": "Bună dimineața/Bună ziua"
+      },
+      "ru": {
+        "value": "Доброе утро/Добрый день",
+        "romanization": "Dobroye utro/Dobryy den"
+      },
+      "sk": {
+        "value": "Dobré ráno/Dobré popoludnie"
+      },
+      "sl": {
+        "value": "Dobro jutro/Dober dan"
+      },
+      "sq": {
+        "value": "Mirëmëngjes/Mirëdita"
+      },
+      "sv": {
+        "value": "God morgon/God eftermiddag"
+      },
+      "sw": {
+        "value": "Habari za asubuhi/Habari za mchana"
+      },
+      "th": {
+        "value": "อรุณสวัสดิ์/สวัสดีตอนบ่าย",
+        "romanization": "arunsawat/sawatdi ton bai"
+      },
+      "tr": {
+        "value": "Günaydın/İyi günler"
+      },
+      "uk": {
+        "value": "Доброго ранку/Добрий день",
+        "romanization": "Dobroho ranku/Dobryy den"
+      },
+      "ur": {
+        "value": "صبح بخیر/دوپہر بخیر",
+        "romanization": "subah bakhair/dopahar bakhair"
+      },
+      "uz": {
+        "value": "Xayrli tong/Xayrli kun"
+      },
+      "vi": {
+        "value": "Chào buổi sáng/Chào buổi chiều"
+      },
+      "zh": {
+        "value": "早上好/下午好",
+        "romanization": "zǎoshang hǎo/xiàwǔ hǎo"
+      },
+      "not_applicable_to": [
+        "ar",
+        "az",
+        "be",
+        "bg",
+        "bn",
+        "ca",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fa",
+        "fi",
+        "fil",
+        "ga",
+        "ha",
+        "he",
+        "hi",
+        "hu",
+        "hr",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "lt",
+        "lv",
+        "mn",
+        "ms",
+        "nb",
+        "nl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sq",
+        "sv",
+        "sw",
+        "th",
+        "tr",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "zh"
+      ]
+    },
+    "good_afternoon": {
+      "ar": {
+        "value": "مساء الخير",
+        "description": "بعد الظهر",
+        "romanization": "masa' al-khayr"
+      },
+      "az": {
+        "value": "Günortanız xeyir"
+      },
+      "be": {
+        "value": "Добры дзень"
+      },
+      "bg": {
+        "value": "Добър ден",
+        "romanization": "Dobar den"
+      },
+      "bn": {
+        "value": "শুভ অপরাহ্ণ",
+        "romanization": "shubho oporahno"
+      },
+      "ca": {
+        "value": "Bona tarda"
+      },
+      "cs": {
+        "value": "Dobrý den"
+      },
+      "da": {
+        "value": "God eftermiddag"
+      },
+      "de": {
+        "value": "Guten Tag"
+      },
+      "el": {
+        "value": "Καλησπέρα",
+        "description": "χαιρετισμός για το απόγευμα",
+        "romanization": "Kalispera"
+      },
+      "en": {
+        "value": "Good afternoon"
+      },
+      "es": {
+        "value": "Buenas tardes"
+      },
+      "fa": {
+        "value": "بعد از ظهر بخیر",
+        "romanization": "ba'd az zohr bekheir"
+      },
+      "fi": {
+        "value": "Hyvää päivää"
+      },
+      "fil": {
+        "value": "Magandang hapon"
+      },
+      "fr": {
+        "value": "Bonjour",
+        "description": "Après-midi"
+      },
+      "ga": {
+        "value": "Tráthnóna maith",
+        "description": "tráthnóna"
+      },
+      "ha": {
+        "value": "Barka da rana"
+      },
+      "he": {
+        "value": "צהריים טובים",
+        "romanization": "tsohorayim tovim"
+      },
+      "hi": {
+        "value": "शुभ दोपहर",
+        "romanization": "shubh dopahar"
+      },
+      "hu": {
+        "value": "Jó napot"
+      },
+      "hr": {
+        "value": "Dobar dan"
+      },
+      "id": {
+        "value": "Selamat sore"
+      },
+      "is": {
+        "value": "Góðan daginn",
+        "description": "Síðdegi"
+      },
+      "it": {
+        "value": "Buon pomeriggio"
+      },
+      "ja": {
+        "value": "こんにちは",
+        "hiragana": "こんにちは",
+        "katakana": "コンニチハ",
+        "kanji": "今日は",
+        "romanization": "konnichiwa"
+      },
+      "ko": {
+        "value": "안녕하세요",
+        "description": "오후 인사",
+        "romanization": "annyeonghaseyo"
+      },
+      "lt": {
+        "value": "Laba diena"
+      },
+      "lv": {
+        "value": "Labdien"
+      },
+      "mn": {
+        "value": "Өдрийн мэнд",
+        "romanization": "Ödriyn mend"
+      },
+      "ms": {
+        "value": "Selamat tengah hari"
+      },
+      "nb": {
+        "value": "God ettermiddag"
+      },
+      "nl": {
+        "value": "Goedemiddag"
+      },
+      "pl": {
+        "value": "Dzień dobry",
+        "description": "po południu"
+      },
+      "pt-BR": {
+        "value": "Boa tarde"
+      },
+      "pt-PT": {
+        "value": "Boa tarde"
+      },
+      "ro": {
+        "value": "Bună ziua"
+      },
+      "ru": {
+        "value": "Добрый день",
+        "romanization": "Dobryy den"
+      },
+      "sk": {
+        "value": "Dobré popoludnie"
+      },
+      "sl": {
+        "value": "Dober dan"
+      },
+      "sq": {
+        "value": "Mirëdita"
+      },
+      "sv": {
+        "value": "God eftermiddag"
+      },
+      "sw": {
+        "value": "Habari za mchana"
+      },
+      "th": {
+        "value": "สวัสดีตอนบ่าย",
+        "romanization": "sawatdi ton bai"
+      },
+      "tr": {
+        "value": "İyi günler"
+      },
+      "uk": {
+        "value": "Добрий день",
+        "romanization": "Dobryy den"
+      },
+      "ur": {
+        "value": "دوپہر بخیر",
+        "romanization": "dopahar bakhair"
+      },
+      "uz": {
+        "value": "Xayrli kun"
+      },
+      "vi": {
+        "value": "Chào buổi chiều"
+      },
+      "zh": {
+        "value": "下午好",
+        "romanization": "xiàwǔ hǎo"
+      },
+      "not_applicable_to": [
+        "ar",
+        "el",
+        "fr",
+        "ga",
+        "is",
+        "ko",
+        "pl"
+      ]
+    },
+    "good_evening": {
+      "ar": {
+        "value": "مساء الخير",
+        "description": "ليل",
+        "romanization": "masa' al-khayr"
+      },
+      "az": {
+        "value": "Axşamınız xeyir"
+      },
+      "be": {
+        "value": "Добры вечар"
+      },
+      "bg": {
+        "value": "Добър вечер",
+        "romanization": "Dobar vecher"
+      },
+      "bn": {
+        "value": "শুভ সন্ধ্যা",
+        "romanization": "shubho sondha"
+      },
+      "ca": {
+        "value": "Bona nit"
+      },
+      "cs": {
+        "value": "Dobrý večer"
+      },
+      "da": {
+        "value": "Godaften"
+      },
+      "de": {
+        "value": "Guten Abend"
+      },
+      "el": {
+        "value": "Καλησπέρα",
+        "description": "χαιρετισμός για το βράδυ",
+        "romanization": "Kalispera"
+      },
+      "en": {
+        "value": "Good evening"
+      },
+      "es": {
+        "value": "Buenas noches"
+      },
+      "fa": {
+        "value": "عصر بخیر",
+        "romanization": "asr bekheir"
+      },
+      "fi": {
+        "value": "Hyvää iltaa"
+      },
+      "fil": {
+        "value": "Magandang gabi"
+      },
+      "fr": {
+        "value": "Bonsoir"
+      },
+      "ga": {
+        "value": "Tráthnóna maith",
+        "description": "oíche"
+      },
+      "ha": {
+        "value": "Barka da yamma"
+      },
+      "he": {
+        "value": "ערב טוב",
+        "romanization": "erev tov"
+      },
+      "hi": {
+        "value": "शुभ संध्या",
+        "romanization": "shubh sandhyā"
+      },
+      "hu": {
+        "value": "Jó estét"
+      },
+      "hr": {
+        "value": "Dobra večer"
+      },
+      "id": {
+        "value": "Selamat malam"
+      },
+      "is": {
+        "value": "Gott kvöld"
+      },
+      "it": {
+        "value": "Buonasera"
+      },
+      "ja": {
+        "value": "こんばんは",
+        "hiragana": "こんばんは",
+        "katakana": "コンバンハ",
+        "kanji": "今晩は",
+        "romanization": "konbanwa"
+      },
+      "ko": {
+        "value": "안녕하세요",
+        "description": "저녁 인사",
+        "romanization": "annyeonghaseyo"
+      },
+      "lt": {
+        "value": "Labas vakaras"
+      },
+      "lv": {
+        "value": "Labvakar"
+      },
+      "mn": {
+        "value": "Оройн мэнд",
+        "romanization": "Oroyn mend"
+      },
+      "ms": {
+        "value": "Selamat petang"
+      },
+      "nb": {
+        "value": "God kveld"
+      },
+      "nl": {
+        "value": "Goedenavond"
+      },
+      "pl": {
+        "value": "Dobry wieczór"
+      },
+      "pt-BR": {
+        "value": "Boa noite"
+      },
+      "pt-PT": {
+        "value": "Boa noite"
+      },
+      "ro": {
+        "value": "Bună seara"
+      },
+      "ru": {
+        "value": "Добрый вечер",
+        "romanization": "Dobryy vecher"
+      },
+      "sk": {
+        "value": "Dobrý večer"
+      },
+      "sl": {
+        "value": "Dober večer"
+      },
+      "sq": {
+        "value": "Mirëmbrëma"
+      },
+      "sv": {
+        "value": "God kväll"
+      },
+      "sw": {
+        "value": "Jioni njema"
+      },
+      "th": {
+        "value": "สวัสดีตอนเย็น",
+        "romanization": "sawatdi ton yen"
+      },
+      "tr": {
+        "value": "İyi akşamlar"
+      },
+      "uk": {
+        "value": "Добрий вечір",
+        "romanization": "Dobryy vechir"
+      },
+      "ur": {
+        "value": "شام بخیر",
+        "romanization": "shām bakhair"
+      },
+      "uz": {
+        "value": "Xayrli kech"
+      },
+      "vi": {
+        "value": "Chào buổi tối"
+      },
+      "zh": {
+        "value": "晚上好",
+        "romanization": "wǎnshàng hǎo"
+      },
+      "not_applicable_to": [
+        "ar",
+        "el",
+        "ga",
+        "ko"
+      ]
+    },
+    "good_afternoon_evening": {
+      "ar": {
+        "value": "مساء الخير",
+        "romanization": "masa' al-khayr"
+      },
+      "az": {
+        "value": "Günortanız xeyir/Axşamınız xeyir"
+      },
+      "be": {
+        "value": "Добры дзень/Добры вечар"
+      },
+      "bg": {
+        "value": "Добър ден/Добър вечер",
+        "romanization": "Dobar den/Dobar vecher"
+      },
+      "bn": {
+        "value": "শুভ অপরাহ্ণ/শুভ সন্ধ্যা",
+        "romanization": "shubho oporahno/shubho sondha"
+      },
+      "ca": {
+        "value": "Bona tarda/Bona nit"
+      },
+      "cs": {
+        "value": "Dobrý den/Dobrý večer"
+      },
+      "da": {
+        "value": "God eftermiddag/Godaften"
+      },
+      "de": {
+        "value": "Guten Tag/Guten Abend"
+      },
+      "el": {
+        "value": "Καλησπέρα",
+        "romanization": "Kalispera"
+      },
+      "en": {
+        "value": "Good afternoon/Good evening"
+      },
+      "es": {
+        "value": "Buenas tardes/Buenas noches"
+      },
+      "fa": {
+        "value": "بعد از ظهر بخیر/عصر بخیر",
+        "romanization": "ba'd az zohr bekheir/asr bekheir"
+      },
+      "fi": {
+        "value": "Hyvää päivää/Hyvää iltaa"
+      },
+      "fil": {
+        "value": "Magandang hapon/Magandang gabi"
+      },
+      "fr": {
+        "value": "Bonjour/Bonsoir"
+      },
+      "ga": {
+        "value": "Tráthnóna maith"
+      },
+      "ha": {
+        "value": "Barka da rana/Barka da yamma"
+      },
+      "he": {
+        "value": "צהריים טובים/ערב טוב",
+        "romanization": "tsohorayim tovim/erev tov"
+      },
+      "hi": {
+        "value": "शुभ दोपहर/शुभ संध्या",
+        "romanization": "shubh dopahar/shubh sandhyā"
+      },
+      "hu": {
+        "value": "Jó napot/Jó estét"
+      },
+      "hr": {
+        "value": "Dobar dan/Dobra večer"
+      },
+      "id": {
+        "value": "Selamat sore/Selamat malam"
+      },
+      "is": {
+        "value": "Góðan daginn/Gott kvöld"
+      },
+      "it": {
+        "value": "Buon pomeriggio/Buonasera"
+      },
+      "ja": {
+        "value": "こんにちは/こんばんは",
+        "hiragana": "こんにちは/こんばんは",
+        "katakana": "コンニチハ/コンバンハ",
+        "kanji": "今日は/今晩は",
+        "romanization": "konnichiwa/konbanwa"
+      },
+      "ko": {
+        "value": "안녕하세요",
+        "description": "오후와 저녁 인사",
+        "romanization": "annyeonghaseyo"
+      },
+      "lt": {
+        "value": "Laba diena/Labas vakaras"
+      },
+      "lv": {
+        "value": "Labdien/Labvakar"
+      },
+      "mn": {
+        "value": "Өдрийн мэнд/Оройн мэнд",
+        "romanization": "Ödriyn mend/Oroyn mend"
+      },
+      "ms": {
+        "value": "Selamat tengah hari/Selamat petang"
+      },
+      "nb": {
+        "value": "God ettermiddag/God kveld"
+      },
+      "nl": {
+        "value": "Goedemiddag/Goedenavond"
+      },
+      "pl": {
+        "value": "Dzień dobry/Dobry wieczór"
+      },
+      "pt-BR": {
+        "value": "Boa tarde/Boa noite"
+      },
+      "pt-PT": {
+        "value": "Boa tarde/Boa noite"
+      },
+      "ro": {
+        "value": "Bună ziua/Bună seara"
+      },
+      "ru": {
+        "value": "Добрый день/Добрый вечер",
+        "romanization": "Dobryy den/Dobryy vecher"
+      },
+      "sk": {
+        "value": "Dobré popoludnie/Dobrý večer"
+      },
+      "sl": {
+        "value": "Dober dan/Dober večer"
+      },
+      "sq": {
+        "value": "Mirëdita/Mirëmbrëma"
+      },
+      "sv": {
+        "value": "God eftermiddag/God kväll"
+      },
+      "sw": {
+        "value": "Habari za mchana/Jioni njema"
+      },
+      "th": {
+        "value": "สวัสดีตอนบ่าย/สวัสดีตอนเย็น",
+        "romanization": "sawatdi ton bai/sawatdi ton yen"
+      },
+      "tr": {
+        "value": "İyi günler/İyi akşamlar"
+      },
+      "uk": {
+        "value": "Добрий день/Добрий вечір",
+        "romanization": "Dobryy den/Dobryy vechir"
+      },
+      "ur": {
+        "value": "دوپہر بخیر/شام بخیر",
+        "romanization": "dopahar bakhair/shām bakhair"
+      },
+      "uz": {
+        "value": "Xayrli kun/Xayrli kech"
+      },
+      "vi": {
+        "value": "Chào buổi chiều/Chào buổi tối"
+      },
+      "zh": {
+        "value": "下午好/晚上好",
+        "romanization": "xiàwǔ hǎo/wǎnshàng hǎo"
+      },
+      "not_applicable_to": [
+        "az",
+        "be",
+        "bg",
+        "bn",
+        "ca",
+        "cs",
+        "da",
+        "de",
+        "en",
+        "es",
+        "fa",
+        "fi",
+        "fil",
+        "fr",
+        "ha",
+        "he",
+        "hi",
+        "hu",
+        "hr",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "ko",
+        "lt",
+        "lv",
+        "mn",
+        "ms",
+        "nb",
+        "nl",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sq",
+        "sv",
+        "sw",
+        "th",
+        "tr",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "zh"
+      ]
+    }
+  }
+}
